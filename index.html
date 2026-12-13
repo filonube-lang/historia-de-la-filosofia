@@ -9,10 +9,10 @@
 body { margin:0; color:#163b34; background:#f7f5eb; font:1rem/1.5 "Segoe UI",sans-serif }
 header { background:#143a33; color:#fff9e9; overflow:hidden }
 .wrap,main { width:min(88%,1180px); margin:auto }
-.wrap { position:relative; padding:clamp(54px,7vw,100px) 0 }
-header svg { width:60%; position:absolute; bottom:0; right:-8% }
+.wrap { padding:clamp(22px,3vw,38px) 0 }
+header .wrap .label { margin-bottom:9px; color:#d5e4d9 }
 h1,h2 { font:normal 1em/1.04 Georgia,serif; margin:0; letter-spacing:-.04em }
-h1 { position:relative; font-size:clamp(3rem,7.3vw,6.7rem) }
+h1 { position:relative; font-size:clamp(1.75rem,7.9vw,3.8rem) }
 h1 em { color:#f1ce96 }
 .label { position:relative; text-transform:uppercase; font-weight:600; font-size:.76rem; letter-spacing:.15em; margin:0 0 24px }
 main { padding:clamp(36px,5vw,70px) 0 }
@@ -31,8 +31,6 @@ a:after { content:"→"; font-size:1.6rem }
 a:hover,a:focus-visible { transform:translateY(-4px); box-shadow:0 10px 20px #163b3417 }
 @media(max-width:960px){nav{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){
-.wrap { padding:36px 0 0; display:flex; flex-direction:column }
-header svg { position:relative; order:1; display:block; width:95%; margin:-8px 0 0 auto }
 .label { font-size:.68rem; letter-spacing:.1em; margin-bottom:15px }
 nav { gap:12px }
 nav svg { margin-bottom:16px; width:32px }
@@ -50,35 +48,8 @@ small { position:static; display:block }
 </head>
 <body>
 <header><div class="wrap">
-<svg viewBox="0 0 660 370" aria-hidden="true">
-<defs>
- <g id="column" fill="#f3deb4">
-  <path d="M0 0h24v4H0zM2 5h20l-3 6H5zM5 12h14l2 92H3z"/>
-  <path stroke="#b48b60" stroke-width="1.5" d="M9 12l-1 92m6-92v92m4-92 1 92"/>
- </g>
- <path id="tree" d="M0 0q-20-18-1-127Q19-17 0 0" fill="#0b302b"/>
-</defs>
-<circle cx="403" cy="205" r="151" fill="none" stroke="#719383" stroke-width=".8"/>
-<circle cx="403" cy="205" r="126" fill="#efa972"/>
-<path fill="#477368" d="M18 370L178 253 213 259 299 209 480 290 618 170 660 181V370Z"/>
-<path fill="#78998a" d="M0 370L127 307 218 278 304 307 519 239 591 248 660 221V370Z"/>
-<path fill="#284f45" d="M65 370L290 290 546 302 660 268V370Z"/>
-<g transform="translate(282 174)">
- <path fill="#ffeac4" d="M-19-24L121-72 261-24V-19H-19ZM-11-17H253V-2H-11Z"/>
- <path fill="#a96c49" d="M4-27L121-65 238-27Z"/>
- <path fill="#d59663" d="M29-31L121-60 213-31Z"/>
- <path stroke="#986c4c" stroke-width="9" stroke-dasharray="4 9" d="M-8-10H252"/>
- <use href="#column" x="0"/><use href="#column" x="44"/><use href="#column" x="88"/><use href="#column" x="132"/><use href="#column" x="176"/><use href="#column" x="220"/>
- <path fill="#ffeac4" d="M-9 105H253v6H-9zM-18 113H262v6H-18zM-27 121H271v6H-27z"/>
-</g>
-<path fill="#193f35" d="M119 370L256 302H545L660 355V370Z"/>
-<path fill="#0c302a" d="M42 370Q145 323 230 332T415 344Q566 289 660 307V370Z"/>
-<use href="#tree" transform="translate(207 351) scale(1.2)"/><use href="#tree" transform="translate(232 345) scale(.8)"/>
-<use href="#tree" transform="translate(578 333) scale(1.4)"/><use href="#tree" transform="translate(609 338) scale(1.9)"/>
-<path stroke="#ead7ae" stroke-width="2" fill="none" d="M155 155q9-2 16 6 3-10 15-12m7-16q6 0 11 4 3-7 11-8m-8 43q7-2 12 4 3-8 12-9"/>
-</svg>
 <p class="label">PAU · Comunitat Valenciana</p>
-<h1>Historia de<br>la <em>filosofía</em></h1>
+<h1>Historia de la <em>filosofía</em></h1>
 </div></header>
 <main>
 <p class="label">Materiales de estudio</p>

@@ -64,7 +64,12 @@ header a[href="../index.html"]:is(:hover,:focus-visible) { color:white; backgrou
 .notes .reader { max-width:50rem; width:100%; margin:auto; border:0; background:none; padding:12px clamp(4px,2vw,28px); }
 .notes h2 { font-size:clamp(1.9rem,3.2vw,2.85rem); letter-spacing:-.03em; line-height:1.12; text-wrap:balance; }
 .notes .fragment { font-size:clamp(1.08rem,1.4vw,1.21rem); line-height:1.74; margin-top:1.5em; }
-.notes .fragment p { scroll-margin-top:2rem; }
+.notes .fragment h3 {
+  margin:1.75em 0 .55em; color:#205344; font:normal 1.4em/1.22 Georgia,serif;
+  letter-spacing:-.02em; text-wrap:balance; scroll-margin-top:2rem; break-after:avoid;
+}
+.notes .fragment h3:first-child { margin-top:0; }
+.notes .fragment h4 { color:var(--green); margin:1.4em 0 .5em; break-after:avoid; }
 .notes .kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.75rem; }
 .test-link { display:block; padding:14px 0; border-top:1px solid var(--line); font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
 .test-link:hover { text-decoration:underline; }
@@ -210,11 +215,13 @@ function renderNotes() {
     styled(element('h2'), data.topics[topic - 1].replace(/[.]$/, '')));
   const body = element('div', '', 'fragment');
   for (const part of parts) {
-    part.paragraphs.forEach((text, i) => {
-      const p = styled(element('p'), text.replace(/^### /, ''));
-      if (!i) p.id = 'e-' + part.id;
-      body.append(p);
-    });
+    const heading = styled(element('h3'), part.title);
+    heading.id = 'e-' + part.id;
+    body.append(heading);
+    for (const text of part.paragraphs) {
+      const subheading = text.startsWith('### ');
+      body.append(styled(element(subheading ? 'h4' : 'p'), subheading ? text.slice(4) : text));
+    }
   }
   reader.append(body);
 }
