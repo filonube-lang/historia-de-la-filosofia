@@ -312,12 +312,41 @@ def guardar(ruta, nuevo):
         print(f"  sin cambios: {nombre}")
 
 
+SECCIONES = (
+    ("apuntes.html", "Apuntes"),
+    ("comentario-texto-pau.html", "Comentario"),
+    ("vocabulario-filosofia-pau.html", "Vocabulario"),
+    ("redacciones.html", "Redacción"),
+)
+GUIAS = {
+    "comentario-texto-pau.html": ("ayuda-comentario.html", "Cómo se hace un comentario"),
+    "vocabulario-filosofia-pau.html": ("ayuda-vocabulario.html", "Cómo se define un concepto"),
+    "redacciones.html": ("ayuda-redaccion.html", "Cómo se hace una redacción"),
+}
+
+
+def navegacion(destino, prefijo=""):
+    enlaces = []
+    if destino in GUIAS:
+        guia, titulo = GUIAS[destino]
+        enlaces.append(f'<a class="action guia" href="{guia}">{titulo}</a>')
+    for ruta, nombre in SECCIONES:
+        atributo = ' aria-current="page"' if ruta == destino else ''
+        enlaces.append(f'<a class="action" href="{prefijo}{ruta}"{atributo}>{nombre}</a>')
+    if destino == "index.html":
+        enlaces.append('<a class="action" href="index.html" aria-current="page">← Inicio</a>')
+    else:
+        enlaces.append('<a class="action" href="../index.html">← Inicio</a>')
+    return "\n      ".join(enlaces)
+
+
 def escribir_app(plantilla, destino, datos, extra=None):
     texto = leer(RAIZ / "plantillas" / plantilla)
     if "{{DATOS}}" not in texto:
         error(RAIZ / "plantillas" / plantilla, None, "la plantilla no contiene la marca {{DATOS}}")
         return False
     cargado = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    texto = texto.replace("{{NAV}}", navegacion(destino))
     for marca, valor in (extra or {}).items():
         texto = texto.replace("{{" + marca + "}}", valor)
     guardar(RAIZ / "apps" / destino, aplicar_condicionales(texto).replace("{{DATOS}}", cargado))
@@ -326,7 +355,8 @@ def escribir_app(plantilla, destino, datos, extra=None):
 
 def escribir_portada():
     """La portada enlaza una app solo si ya tiene contenido; si no, muestra «Próximamente»."""
-    guardar(RAIZ / "index.html", aplicar_condicionales(leer(RAIZ / "plantillas" / "index.html")))
+    portada = aplicar_condicionales(leer(RAIZ / "plantillas" / "index.html"))
+    guardar(RAIZ / "index.html", portada.replace("{{NAV}}", navegacion("index.html", "apps/")))
 
 
 def main():
@@ -373,7 +403,6 @@ def main():
     ok = escribir_app("vocabulario-filosofia-pau.html", "vocabulario-filosofia-pau.html",
                       {"topics": temas, "entries": vocabulario}) and ok
 
-    enlace_inicio = '<a class="action" href="../index.html">← Inicio</a>'
     ok = escribir_app("banco.html", "redacciones.html", {
         "topics": temas,
         "kinds": [{"id": "redaccion", "singular": "Redacción", "plural": "Redacción"},
@@ -383,9 +412,6 @@ def main():
     }, {
         "TITULO": "Redacción y actualidad PAU",
         "PLACEHOLDER": "Título, tema o palabra clave",
-        "NAV": '<a class="action" href="ayuda-redaccion.html">Cómo se hace una redacción</a>'
-               '<!--SI apuntes--><a class="action" href="apuntes.html">Apuntes</a><!--SINO apuntes--><!--FIN apuntes-->'
-               + enlace_inicio,
     }) and ok
     ok = escribir_app("banco.html", "apuntes.html", {
         "topics": temas,
@@ -397,7 +423,6 @@ def main():
     }, {
         "TITULO": "Apuntes de filosofía",
         "PLACEHOLDER": "Tema, autor o palabra clave",
-        "NAV": enlace_inicio,
     }) and ok
     escribir_portada()
     if errores or not ok:

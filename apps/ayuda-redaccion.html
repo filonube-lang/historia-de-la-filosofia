@@ -12,7 +12,16 @@ a { color:inherit; }
 a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
 header { background:#17372e; color:#f8faf2; }
 .masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
-.nav { display:flex; flex-wrap:wrap; gap:8px; }
+.nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
+header .nav-links a.action { padding-inline:0; white-space:nowrap; }
+header .nav-links [aria-current="page"] { color:#f1ce96; font-weight:600; }
+header .nav-links .guia { color:#f1ce96; }
+@media (max-width:680px) {
+  header .masthead { gap:6px; padding-block:14px; }
+  header .nav-links { gap:0 10px; }
+  header .nav-links .guia { flex-basis:100%; }
+  header .nav-links a.action { min-height:36px; font-size:.82rem; }
+}
 h1, h2, h3, h4, p { margin:0; }
 h1, h2 { font-family:Georgia,serif; }
 h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
@@ -24,7 +33,12 @@ h3, h4 { font-size:1rem; }
 .help-page > .intro { color:var(--muted); }
 .help-content section + section { border-top:1px solid var(--line); margin-top:24px; padding-top:20px; }
 .help-content h2 { margin-bottom:6px; }
-.help-content p { margin-top:8px; max-width:76ch; }
+.help-content p { margin-top:.85em; font:1.08rem/1.7 Georgia,serif; }
+.help-content h3 { margin:1.3em 0 0; color:var(--green,#245544); }
+.help-content section { scroll-margin-top:20px; }
+.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:22px; }
+#ejemplo h3 { font:1.35rem/1.3 Georgia,serif; margin-top:.6em; }
+@media print { .sumario { display:none; } .help-content h2, .help-content h3 { break-after:avoid; } }
 .help-content dl, .help-content dd { margin:0; max-width:76ch; }
 .help-content dt { font-weight:650; margin-top:10px; }
 .help-content dd { margin-top:2px; }
@@ -42,22 +56,92 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <header>
   <div class="masthead">
     <h1>Cómo se hace una redacción</h1>
-    <nav class="nav" aria-label="Navegación">
-      <a class="action" id="volver" href="redacciones.html">← Volver a las redacciones</a>
-      <a class="action" href="../index.html">Inicio</a>
+    <nav class="nav-links" aria-label="Navegación">
+      <a class="action guia" id="volver" href="redacciones.html">← Volver a las redacciones</a>
+      <a class="action" href="apuntes.html">Apuntes</a>
+      <a class="action" href="comentario-texto-pau.html">Comentario</a>
+      <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
+      <a class="action" href="redacciones.html">Redacción</a>
+      <a class="action" href="../index.html">← Inicio</a>
     </nav>
   </div>
 </header>
 <main class="help-page">
   <div class="help-content">
-<section>
-      <h2>Guía en preparación</h2>
-      <p>Aquí se explicará con detalle cómo se desarrolla una redacción y cómo se responde una cuestión de actualidad.</p>
+    <nav class="sumario" aria-label="Apartados de la guía">
+      <a class="action" href="#tema">El desarrollo del tema</a>
+      <a class="action" href="#actualidad">La cuestión de actualidad</a>
+      <a class="action" href="#revision">Revisión final</a>
+      <a class="action" href="#ejemplo">Ejemplo de redacción</a>
+    </nav>
+    <section id="pregunta"><h2>La pregunta 3</h2>
+      <p>La pregunta 3 contiene dos respuestas diferentes que deben redactarse por separado: el desarrollo de un tema filosófico y la respuesta a su cuestión de actualidad asociada. Debes elegir la opción a o b y contestar los dos apartados correspondientes. La extensión orientativa total es de unas 800 palabras, distribuidas aproximadamente en 600 para el tema y 200 para la cuestión de actualidad.</p>
+      <p>Ambos apartados comparten un mismo problema filosófico, pero cumplen funciones distintas. En el primero debes demostrar que comprendes el tema y que sabes explicar las respuestas filosóficas pertinentes. En el segundo debes utilizar ese problema y los conceptos filosóficos expuestos para analizar una cuestión actual. La relación con el presente debe construirse a partir del tema o problema filosófico, no de semejanzas superficiales ni de cualquier asunto relacionado con el autor.</p>
+    </section>
+    <section id="tema"><h2>El desarrollo del tema</h2>
+      <p>La redacción filosófica debe organizarse en introducción, desarrollo y conclusión. Esta estructura permite plantear el problema, explicar las respuestas y recoger el resultado del análisis.</p>
+      <h3>Del título al guion</h3>
+      <p>El primer paso consiste en leer con atención el título y determinar qué se pide exactamente y cuál es su alcance. No es lo mismo desarrollar la concepción de la justicia de un autor que tratar la justicia en una época determinada. El título orienta la selección de contenidos: una idea puede ser correcta y, sin embargo, resultar innecesaria para responder a esa pregunta. Por ejemplo, si el título es «El trabajo del intelectual y la acción política», puedes plantearte si el intelectual debe limitarse a comprender la sociedad o si su actividad implica intervenir en ella.</p>
+      <p>Como el título corresponderá a uno de los saberes básicos, conviene identificar previamente, al preparar cada tema, su problema filosófico y las respuestas que permiten abordarlo. En el examen, recupera ese trabajo previo y concreta el problema que organizará tu redacción. De este modo, los contenidos responderán a una cuestión común en lugar de aparecer como apartados inconexos. Lo esencial es elaborar un guion que permita tener claro cuál es el problema, qué estructura seguirá el texto y qué contenidos conviene incluir o descartar.</p>
+      <p>Para ello, prepara un esquema breve con los conceptos fundamentales, las tesis que vas a explicar, las razones que las sustentan y el orden en que presentarás las ideas y las relacionarás entre sí. Debe servirte para construir la respuesta, no para reproducir todos tus apuntes.</p>
+      <h3>Introducción</h3>
+      <p>La introducción presenta y delimita el problema filosófico que se deduce del título. Debe dejar claro qué cuestión se va a estudiar y por qué tiene relevancia filosófica. Puedes formular una o dos preguntas cuando contribuyan a precisar el problema, aunque no es necesario comenzar siempre de ese modo. Ante el título «El trabajo del intelectual y la acción política», por ejemplo, podríamos preguntar: «¿Debe el intelectual mantenerse al margen de los problemas políticos y sociales de su tiempo, limitándose a analizar la realidad desde la distancia? ¿O debe implicarse activamente en los problemas de su entorno, proponer soluciones y tomar partido?».</p>
+      <p>También puedes aclarar un concepto fundamental, situar brevemente el contexto o anticipar la respuesta principal que vas a explicar. Estos recursos deben utilizarse según las necesidades del tema; no es necesario reunirlos todos. La introducción ha de ser concisa, ya que las explicaciones detalladas corresponden al desarrollo. Un contexto histórico excesivamente amplio o una biografía extensa del autor pueden retrasar innecesariamente el planteamiento del problema.</p>
+      <h3>Desarrollo</h3>
+      <p>El desarrollo constituye el núcleo de la redacción y debe ocupar la mayor parte del texto. Su función es explicar las ideas y mostrar cómo responden al problema planteado. Para ello, selecciona los contenidos necesarios y desarrolla las relaciones entre conceptos, tesis y argumentos. No basta con afirmar que un autor defiende una determinada posición; es necesario explicar en qué consiste y cuáles son las razones que la sostienen.</p>
+      <p>Los conceptos técnicos deben utilizarse con precisión y aclararse dentro de la propia explicación. Si hablas de «libertad», por ejemplo, conviene precisar si se entiende como ausencia de obstáculos externos, como autonomía o como capacidad de elección. Los ejemplos y las comparaciones pueden ser útiles cuando ayudan a comprender una idea, pero no deben sustituir la explicación ni ocupar el espacio reservado a los contenidos centrales.</p>
+      <p>El orden de las ideas debe ser claro y responder al problema planteado. Puedes avanzar desde los fundamentos de una teoría hasta sus consecuencias o comparar distintas respuestas filosóficas a una misma cuestión. Cuando intervengan varios autores, explica las coincidencias y diferencias relevantes entre ellos. Evita encadenar resúmenes breves sin mostrar cómo se relacionan.</p>
+      <p>Cada párrafo debe desarrollar una idea principal y enlazar con el siguiente. Los conectores son útiles cuando expresan relaciones reales de causa, consecuencia, contraste o continuidad. El lenguaje debe ser claro y preciso. Resulta preferible explicar correctamente una idea con palabras comprensibles que complicar la expresión para que parezca más filosófica.</p>
+      <h3>Conclusión</h3>
+      <p>La conclusión recoge de forma breve la respuesta al problema filosófico planteado en la introducción. Debe sintetizar el resultado del desarrollo y mostrar qué se desprende de él. No consiste en repetir una lista de ideas, sino en explicar qué permite concluir el recorrido realizado.</p>
+      <p>También puedes mencionar una consecuencia o una dificultad derivada de lo expuesto. No introduzcas teorías, autores o argumentos nuevos que exigirían otro desarrollo. La conexión con el presente puede quedar apuntada si resulta pertinente, pero su análisis corresponde al segundo apartado y no debe sustituirse por ella.</p>
+      <h3>Distribución orientativa</h3>
+      <p>Como orientación para unas 600 palabras, puedes reservar alrededor de 80 para la introducción, 450 para el desarrollo y 70 para la conclusión. No se trata de una distribución obligatoria; lo importante es que el núcleo del tema reciba el espacio suficiente.</p>
+    </section>
+    <section id="actualidad"><h2>La cuestión de actualidad</h2>
+      <p>La relación del problema filosófico con la actualidad consiste en un análisis breve, de unas 200 palabras, que responde a la cuestión asociada al tema. No se trata de repetir el desarrollo anterior ni de añadir noticias. Debes explicar cómo ese problema filosófico aparece, se transforma o ayuda a comprender una situación actual. Cuando la pregunta plantee un debate, tendrás que defender una posición razonada; cuando pida explicar una relación o un impacto, deberás sostener una idea central mediante argumentos.</p>
+      <h3>Cómo preparar la respuesta</h3>
+      <p>Lee primero la pregunta concreta. No basta con conocer el tema general; es necesario identificar qué te pide explicar, valorar o discutir. Después, recupera el problema filosófico desarrollado y piensa en una situación actual en la que pueda reconocerse. La conexión debe poder explicarse, no limitarse a una coincidencia de palabras o imágenes.</p>
+      <p>Decide entonces qué tesis vas a defender y qué razones la justifican. La tesis puede ser afirmativa, negativa o matizada, pero debe expresar una idea concreta. Si no puedes formularla en una frase, conviene definirla mejor antes de comenzar. Suele ser útil preparar dos argumentos distintos, aunque en un texto tan breve también puede bastar un razonamiento único si está bien desarrollado. No sacrifiques la profundidad por acumular argumentos.</p>
+      <h3>Planteamiento y tesis</h3>
+      <p>La introducción debe delimitar la cuestión actual y establecer su conexión con el problema filosófico. Debe presentar la tesis de forma natural, sin dedicar espacio a anunciar lo que vas a hacer. Explica únicamente los conceptos necesarios para comprender el análisis.</p>
+      <p>Evita tesis cuyo único contenido sea afirmar que el tema «sigue vigente». Esa afirmación no explica por qué resulta relevante hoy ni permite valorar sus consecuencias. En lugar de decir que la libertad continúa siendo importante, puedes sostener que delegar decisiones en un sistema automático no elimina la responsabilidad de quienes deciden utilizarlo.</p>
+      <h3>Argumentación</h3>
+      <p>El desarrollo argumentativo debe mostrar por qué tu respuesta es razonable. Describir un fenómeno actual no equivale a argumentar: tendrás que explicar qué relación guarda con el problema filosófico y qué conclusiones pueden extraerse de esa relación. Si utilizas un ejemplo, aclara qué aspecto ilustra y cómo contribuye a sostener tu tesis. Un ejemplo bien analizado suele ser más útil que una lista de referencias a películas, marcas o noticias.</p>
+      <p>La filosofía debe formar parte del razonamiento. Un concepto o una teoría pueden servir para distinguir situaciones, justificar una posición o reconocer una dificultad. No basta con mencionar a un autor. Tampoco existe un número obligatorio de filósofos que deban aparecer en este apartado; lo importante es utilizar correctamente las ideas relevantes.</p>
+      <p>Al aplicar una teoría al presente, distingue entre lo que sostuvo el autor y la interpretación personal que tú propones. Puedes emplear su concepción de la autonomía para analizar una tecnología actual, pero no atribuirle opiniones sobre cuestiones que no conoció. Del mismo modo, el parecido entre un debate clásico y otro actual no demuestra que exista una relación histórica entre ambos.</p>
+      <p>Si la cuestión lo permite, introduce un matiz que precise el alcance de tu respuesta. Puede consistir en una condición, un límite o una objeción razonable. En el ejemplo anterior, podrías señalar que no todas las personas que utilizan un sistema poseen el mismo nivel de conocimiento ni el mismo grado de control sobre él. En consecuencia, la atribución de responsabilidad debería tener en cuenta esas diferencias. El matiz no debe convertirse en una fórmula vacía ni contradecir la tesis sin resolver la dificultad planteada.</p>
+      <h3>Cierre</h3>
+      <p>La conclusión debe responder brevemente a la pregunta a partir de los argumentos desarrollados. Ha de mostrar qué queda justificado y con qué alcance. No repitas literalmente la introducción ni añadas un nuevo ejemplo. Es posible ofrecer una respuesta clara y matizada sin pretender resolver todos los casos posibles.</p>
+      <h3>Distribución orientativa</h3>
+      <p>Para unas 200 palabras, puedes dedicar aproximadamente 35 al planteamiento, 140 al análisis y 25 al cierre. La respuesta puede organizarse en tres o cuatro párrafos; no es necesario reservar uno para cada argumento o matiz. Esta distribución es solo una orientación destinada a dar espacio al razonamiento.</p>
+    </section>
+    <section id="revision"><h2>Revisión final</h2>
+      <p>Al terminar, revisa primero el contenido. Comprueba que el tema responde al título y desarrolla lo necesario, y que la cuestión de actualidad contesta la pregunta planteada manteniendo la conexión con el mismo problema. Verifica también que las tesis atribuidas a los autores sean correctas y que los ejemplos no conduzcan a conclusiones más amplias de lo que permiten.</p>
+      <p>Después revisa la estructura y la expresión escrita. La introducción debe plantear el problema, el desarrollo debe hacerlo avanzar y la conclusión debe recoger una respuesta. Corrige los errores gramaticales y ortográficos, elimina repeticiones innecesarias y simplifica las frases excesivamente recargadas. Puedes expresar tus ideas de forma directa sin recurrir a fórmulas como «yo creo» o «en mi opinión», aunque su uso no constituye por sí mismo un error.</p>
+    </section>
+    <section id="ejemplo"><h2>Ejemplo de redacción</h2>
+      <h3>El trabajo del intelectual y la acción política</h3>
+      <p>En esta redacción se nos plantea el problema de la relación entre el intelectual y la política, entre la filosofía y la política. ¿Debe el intelectual permanecer al margen de los problemas políticos y sociales de su tiempo, contentándose con analizar la realidad a distancia y sin intentar cambiarla? ¿O, por el contrario, debe de implicarse en los problemas de su entorno, proponer soluciones y tomar partido? A lo largo de la historia del pensamiento ha habido diversas posturas frente a estas cuestiones. Sin duda Platón elige la segunda alternativa. Pero si optamos por ella surgen a su vez nuevos interrogantes: ¿por qué razones debe el intelectual comprometerse políticamente? ¿De qué manera debe incidir el trabajo del intelectual en la acción política? A lo largo de esta redacción trataremos de exponer la postura de Platón en relación con estas cuestiones. El núcleo de nuestra exposición será la doctrina platónica del filósofo-gobernante, que será necesario encuadrar dentro de la filosofía platónica en general y, fundamentalmente, dentro del marco de la Teoría de las Ideas.</p>
+      <p>En la "Carta VII" Platón expone claramente la motivación política de su filosofía. En efecto, después de haber vivido muy de cerca los avatares políticos que conmovieron la vida política de Atenas (la Guerra contra Esparta, el violento y sanguinario gobierno de los Treinta Tiranos, la reinstauración democrática de Trasíbulo y la injusta condena y muerte de Sócrates), Platón llegó a la conclusión de que "todos los estados estaban sin excepción mal gobernados" y de que los males de la humanidad no tendrán remedio hasta que los gobernantes se hagan filósofos o los filósofos ocupen el poder. Esta es, en síntesis, la doctrina del filósofo-gobernante. Pero, ¿cómo la justifica Platón? ¿Por qué el filósofo es el mejor gobernante? Según él, la verdadera filosofía es la única que puede proporcionarnos una visión perfecta y total de lo que es justo, y sólo si los gobernantes tienen esta visión podrán gobernar justamente y será posible la ciudad justa. A la base de esta justificación podemos reconocer la influencia del intelectualismo moral de su maestro Sócrates, para quien la virtud es conocimiento. Sócrates presuponía que es posible alcanzar un conocimiento objetivo y universal de la justicia y de las demás virtudes, y que sin él es imposible llegar a ser justo y virtuoso. Con la Teoría de las Ideas, Platón va todavía más lejos y afirma la existencia de ciertas realidades eternas, inmutables, subsistentes por sí mismas inmateriales, objetivas y perfectamente cognoscibles, que son los modelos ideales o paradigmas que, de manera imperfecta, son imitadas por las cambiantes cosas del mundo sensible y material. Entre estas realidades se encuentran los valores éticos y morales, tales como el Bien en sí, la Justicia en sí y la Belleza en sí, cuyo conocimiento es indispensable para el buen gobernante.</p>
+      <p>Por todo lo expuesto, Platón confiere una importancia fundamental a la educación del gobernante, cuya meta será alcanzar el conocimiento de las Ideas eternas y absolutas, culminando con la contemplación de la Idea de Bien. Conociendo el Bien en sí, el filósofo gobernante conocerá también en qué consiste el bien del Estado y podrá gobernar conforme a ello, inspirándose en los principios eternos de Justicia y de Bien. Platón funda la escuela de filosofía llamada la Academia con la pretensión de educar ahí a los futuros filósofos-gobernantes; sus viajes a Siracusa son también un intento de convertir a la filosofía a los tiranos de esa ciudad y de llevar a la práctica su teoría política. Por último, su obra La República intenta plasmar lo que sería el Estado Ideal, y tiene como necesario trasfondo la Teoría de las Ideas.</p>
+      <p>Platón es, por tanto, un ejemplo vivo de intelectual comprometido con la reforma de la vida política de su tiempo.</p>
+      <p>Sin embargo, la postura de Platón contrasta con la de otros intelectuales de su época: los sofistas. Se trata de intelectuales comprometidos con el régimen político vigente, la democracia. Tal vez injustamente, Platón sólo ve en ellos simples "intelectuales a sueldo" al servicio de quienes acuden a ellos para formarse como políticos de éxito; en opinión de Platón, estos intelectuales se limitan a enseñar y a tomar por justo y bueno lo que a la mayoría, más o menos ignorante, le resulta agradable (empirismo político). Así, no aspiran a cambiar ni a mejorar nada, sino que contribuyen a perpetuar y justificar lo que ya hay.</p>
+      <p>Por otra parte, Platón critica la tendencia del intelectual a contentarse con el puro conocimiento sin pasar a la acción. Por eso afirma que hay que obligar a los filósofos a que se ocupen de los demás y asuman la dirección política del Estado: el filósofo debe ser, a la vez, hombre de conocimiento y hombre de acción. El mito de la caverna lo refleja muy bien: el prisionero liberado, después de alcanzar la visión clara de la verdadera realidad, debe ser obligado a descender al interior de la caverna, seleccionar y educar a las mejores naturalezas, y gobernar al resto, a la luz del conocimiento de la verdadera justicia y del verdadero bien. El filósofo debe ponerse al servicio de la comunidad, el bien general, e incluso sacrificar su propio bien individual, convirtiéndose en reformador político y social, aun cuando para ello ponga en peligro su propia vida, como refleja también el mito.</p>
+      <p>En conclusión, Platón, en respuesta a la situación política de su tiempo,  considera que es vital para el funcionamiento del Estado la formación filosófica, moral e intelectual de los gobernantes, lo cual requiere el conocimiento de las Ideas eternas. De ahí que en el "Libro VII" de República nos exponga con detalle cómo proceder para seleccionar y educar a los mejores. ¿Quiénes, sino los mejores y más sabios, deben de ocuparse de la política, de algo tan importante como la dirección del Estado, aunque ello les suponga renuncias y sacrificios? En definitiva, Platón plantea una cuestión muy actual, la de si los intelectuales deben asumir compromisos políticos. Y responde que existe una indisoluble unión entre filosofía y política, entre trabajo intelectual y acción política. Hemos visto cómo no sólo su obra, sino también su vida, son una clara muestra de esto. Para Platón, el pensamiento y la filosofía sirven de bien poco si no aspiran también a cambiar y a mejorar la realidad.</p>
     </section>
   </div>
   <p class="back-end"><a class="action" href="redacciones.html">← Volver a las redacciones</a></p>
 </main>
 <script>
+// Los saltos del índice no deben interponerse en la vuelta al ejercicio.
+document.querySelectorAll('.sumario a').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    location.replace(link.href);
+  });
+});
 // Si el alumno viene de la app, «volver» regresa a ella tal y como la dejó (mismo texto y tema).
 document.getElementById('volver').addEventListener('click', event => {
   try {

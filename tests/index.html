@@ -20,11 +20,19 @@ button{font:inherit;font-weight:650;border:1px solid #245544;border-radius:.6rem
 button[type=reset]{background:white;color:#245544}
 .feedback{margin:.65rem 0 0;font-weight:550}
 #resultado{font-size:1.2rem;font-weight:700}
+.nav-links { display:flex; flex-wrap:wrap; gap:0 18px; background:#17372e; padding:12px 5%; }
+.nav-links a { color:#e1ebe4; font-size:.875rem; line-height:40px; text-decoration:none; white-space:nowrap; }
+.nav-links a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:5px; }
 </style>
 </head>
 <body>
+<nav class="nav-links" aria-label="Navegación"><a class="action" href="../apps/apuntes.html">Apuntes</a>
+      <a class="action" href="../apps/comentario-texto-pau.html">Comentario</a>
+      <a class="action" href="../apps/vocabulario-filosofia-pau.html">Vocabulario</a>
+      <a class="action" href="../apps/redacciones.html">Redacción</a>
+      <a class="action" href="../index.html">← Inicio</a></nav>
 <main>
-<p style="margin:0 0 1rem"><a href="cuestionarios.html">← Todos los tests</a> · <a href="../apps/apuntes.html#tema-1">Apuntes de este tema</a></p>
+<p style="margin:0 0 1rem"><a href="cuestionarios.html">← Todos los tests</a></p>
 <header>
 <p>Filosofía · 1.º de Bachillerato</p>
 <h1>Del mito al logos</h1>

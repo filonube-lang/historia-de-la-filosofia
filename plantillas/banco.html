@@ -16,7 +16,16 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 [hidden] { display:none !important; }
 header { background:#17372e; color:#f8faf2; }
 .masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
-.nav-links { display:flex; flex-wrap:wrap; gap:8px; }
+.nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
+header .nav-links a.action { padding-inline:0; white-space:nowrap; }
+header .nav-links [aria-current="page"] { color:#f1ce96; font-weight:600; }
+header .nav-links .guia { color:#f1ce96; }
+@media (max-width:680px) {
+  header .masthead { gap:6px; padding-block:14px; }
+  header .nav-links { gap:0 10px; }
+  header .nav-links .guia { flex-basis:100%; }
+  header .nav-links a.action { min-height:36px; font-size:.82rem; }
+}
 h1, h2, h3, p { margin:0; }
 h1, h2, .fragment { font-family:Georgia,serif; }
 h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }

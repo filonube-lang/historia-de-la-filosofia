@@ -12,7 +12,16 @@ a { color:inherit; }
 a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
 header { background:#17372e; color:#f8faf2; }
 .masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
-.nav { display:flex; flex-wrap:wrap; gap:8px; }
+.nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
+header .nav-links a.action { padding-inline:0; white-space:nowrap; }
+header .nav-links [aria-current="page"] { color:#f1ce96; font-weight:600; }
+header .nav-links .guia { color:#f1ce96; }
+@media (max-width:680px) {
+  header .masthead { gap:6px; padding-block:14px; }
+  header .nav-links { gap:0 10px; }
+  header .nav-links .guia { flex-basis:100%; }
+  header .nav-links a.action { min-height:36px; font-size:.82rem; }
+}
 h1, h2, h3, h4, p { margin:0; }
 h1, h2 { font-family:Georgia,serif; }
 h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
@@ -42,9 +51,13 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <header>
   <div class="masthead">
     <h1>Cómo definir un concepto</h1>
-    <nav class="nav" aria-label="Navegación">
-      <a class="action" id="volver" href="vocabulario-filosofia-pau.html">← Volver al vocabulario</a>
-      <a class="action" href="../index.html">Inicio</a>
+    <nav class="nav-links" aria-label="Navegación">
+      <a class="action guia" id="volver" href="vocabulario-filosofia-pau.html">← Volver al vocabulario</a>
+      <a class="action" href="apuntes.html">Apuntes</a>
+      <a class="action" href="comentario-texto-pau.html">Comentario</a>
+      <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
+      <a class="action" href="redacciones.html">Redacción</a>
+      <a class="action" href="../index.html">← Inicio</a>
     </nav>
   </div>
 </header>
