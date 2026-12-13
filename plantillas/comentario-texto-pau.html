@@ -22,9 +22,9 @@ h1, h2, .fragment { font-family:Georgia,serif; }
 h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
 h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 h3, h4 { font-size:1rem; }
-.action { border:1px solid var(--line); background:var(--white); border-radius:5px; padding:8px 13px; font-size:var(--small); font-weight:600; color:var(--ink); text-decoration:none; display:inline-block; }
-.action:disabled { opacity:.55; cursor:default; }
-.action:hover:not(:disabled) { background:var(--soft); }
+.action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
+.action:disabled { text-decoration:none; opacity:.55; cursor:default; }
+.action:is(:hover,:focus-visible):not(:disabled) { text-decoration-color:currentColor; }
 main { display:grid; grid-template-columns:clamp(205px, 20vw, 260px) minmax(0, 1fr); align-items:start; gap:clamp(15px, 2.5vw, 32px); padding:22px clamp(14px, 3vw, 44px) 50px; }
 
 .controls { position:sticky; top:16px; max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); min-height:0; display:flex; flex-direction:column; gap:12px; }
@@ -79,6 +79,8 @@ summary { cursor:pointer; font-weight:650; }
 .answer { margin-top:12px; }
 .answer p { white-space:pre-wrap; margin:4px 0 12px; overflow-wrap:anywhere; }
 
+#reset-progress { font-size:.8125rem; font-weight:400; color:var(--muted); text-decoration-color:#aab8ae; }
+#reset-progress:is(:hover,:focus-visible) { color:#8a3c30; text-decoration-color:currentColor; }
 .progress-box { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; font-size:var(--small); color:var(--muted); padding-top:8px; border-top:1px solid var(--line); }
 @media print {
   header, .controls, .card-tools, .practice-status, dialog { display:none !important; }
@@ -96,8 +98,8 @@ summary { cursor:pointer; font-weight:650; }
 }
 
 .nav-links { display:flex; flex-wrap:wrap; gap:8px; }
-header a[href="../index.html"] { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
-header a[href="../index.html"]:is(:hover,:focus-visible) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
+header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
 </style>
 </head>
 <body>
