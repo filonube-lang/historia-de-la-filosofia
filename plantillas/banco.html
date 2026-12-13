@@ -59,6 +59,16 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
   .controls { position:static; max-height:none; gap:8px; margin-bottom:13px; }
   .text-list { max-height:230px; }
 }
+header a[href="../index.html"] { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
+header a[href="../index.html"]:is(:hover,:focus-visible) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+.notes .reader { max-width:50rem; width:100%; margin:auto; border:0; background:none; padding:12px clamp(4px,2vw,28px); }
+.notes h2 { font-size:clamp(1.9rem,3.2vw,2.85rem); letter-spacing:-.03em; line-height:1.12; text-wrap:balance; }
+.notes .fragment { font-size:clamp(1.08rem,1.4vw,1.21rem); line-height:1.74; margin-top:1.5em; }
+.notes .fragment p { scroll-margin-top:2rem; }
+.notes .kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.75rem; }
+.test-link { display:block; padding:14px 0; border-top:1px solid var(--line); font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
+.test-link:hover { text-decoration:underline; }
+@media screen { .notes main { max-width:78rem; margin:auto; padding-top:clamp(18px,3vw,48px); } }
 </style>
 </head>
 <body>
@@ -90,6 +100,15 @@ const byId = id => document.getElementById(id);
 const data = JSON.parse(byId('data').textContent);
 const entries = data.entries;
 const kinds = data.kinds;
+const notes = kinds[0].id === 'apunte';
+const tests = {
+  1:'01-cosmovision-mitica.html', 2:'02-presocraticos.html',
+  3:'03-filosofia-y-ciudadania.html', 6:'06-debate-politico.html'
+};
+if (notes) {
+  document.body.classList.add('notes');
+  document.querySelector('label[for="query"]').textContent = 'Buscar en los apuntes';
+}
 const query = byId('query');
 const topicSelect = byId('topic');
 const list = byId('list');
@@ -147,6 +166,17 @@ function renderTopics() {
 function renderList(searching) {
   list.replaceChildren();
   const count = byId('result-count');
+  if (notes) {
+    count.hidden = list.hidden = !searching;
+    byId('test-link')?.remove();
+    if (tests[topic]) {
+      const test = element('a', 'Test de autoevaluación →', 'test-link');
+      test.href = '../tests/' + tests[topic];
+      test.id = 'test-link';
+      count.before(test);
+    }
+    if (!searching) return;
+  }
   if (!visible.length) {
     count.textContent = searching ? 'Sin resultados' : '';
     list.append(element('p', searching ? 'Ninguna entrada coincide con la búsqueda.' : 'Todavía no hay contenido en este tema.', 'empty-list'));
@@ -170,8 +200,28 @@ function renderList(searching) {
   }
 }
 
+function renderNotes() {
+  const parts = entriesOfTopic(topic);
+  if (!parts.length) {
+    reader.append(element('p', data.vacio, 'empty-reader'));
+    return;
+  }
+  reader.append(element('p', 'Tema ' + topic, 'kicker'),
+    styled(element('h2'), data.topics[topic - 1].replace(/[.]$/, '')));
+  const body = element('div', '', 'fragment');
+  for (const part of parts) {
+    part.paragraphs.forEach((text, i) => {
+      const p = styled(element('p'), text.replace(/^### /, ''));
+      if (!i) p.id = 'e-' + part.id;
+      body.append(p);
+    });
+  }
+  reader.append(body);
+}
+
 function renderReader() {
   reader.replaceChildren();
+  if (notes) return renderNotes();
   const entry = entries.find(item => item.id === selected);
   if (!entry) {
     const topicEmpty = entries.length && !query.value.trim() && !visible.length;
@@ -216,13 +266,17 @@ function applyAddress() {
     if (entry) { topic = topicOf(entry); selected = entry.id; }
   }
   render();
+  if (notes && hash.startsWith('e-')) byId(hash)?.scrollIntoView();
+  if (notes && asTopic) window.scrollTo(0,0);
 }
 
 query.addEventListener('input', render);
 byId('search-form').addEventListener('submit', event => { event.preventDefault(); });
 topicSelect.addEventListener('change', () => {
   query.value = '';
-  location.hash = '#tema-' + topicSelect.value;
+  const target = '#tema-' + topicSelect.value;
+  if (location.hash === target) applyAddress();
+  else location.hash = target;
 });
 window.addEventListener('hashchange', applyAddress);
 

@@ -1,47 +1,105 @@
 <!doctype html>
-<!-- ARCHIVO GENERADO: no lo edites a mano. Edita plantillas/index.html (ver contenido/LEEME.md). -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Historia de la filosofía · PAU</title>
+<title>Historia de la filosofía · PAU Comunitat Valenciana</title>
 <style>
-:root { color-scheme:light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; }
-* { box-sizing:border-box; }
-body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
-a { color:inherit; }
-a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
-h1, h2, p { margin:0; }
-h1, h2 { font-family:Georgia,serif; font-weight:normal; }
-header { background:#17372e; color:#f8faf2; }
-.masthead { max-width:64rem; margin:0 auto; padding:clamp(26px,5vw,48px) clamp(18px,4vw,40px); }
-h1 { font-size:clamp(2rem,5vw,3.2rem); letter-spacing:-.04em; line-height:1.08; }
-main { max-width:64rem; margin:0 auto; padding:clamp(22px,4vw,44px) clamp(18px,4vw,40px) 60px; }
-.cards { display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(12px,2.5vw,22px); }
-.card { display:flex; align-items:center; justify-content:center; aspect-ratio:1; padding:14px; text-align:center; background:var(--white); border:1px solid var(--line); border-radius:8px; text-decoration:none; }
-.card h2 { font-size:clamp(1.3rem,4.6vw,2.1rem); line-height:1.2; }
-a.card:hover { background:var(--green); border-color:var(--green); color:#f8faf2; }
-a.card:focus-visible { outline-offset:4px; }
-.card.soon { background:transparent; border-style:dashed; color:var(--muted); flex-direction:column; gap:6px; }
-.card.soon span { font-size:.875rem; font-weight:650; }
-@media (min-width:46rem) { .cards { grid-template-columns:repeat(4,1fr); } .card h2 { font-size:clamp(1.25rem,2.4vw,1.7rem); } }
+* { box-sizing:border-box }
+body { margin:0; color:#163b34; background:#f7f5eb; font:1rem/1.5 "Segoe UI",sans-serif }
+header { background:#143a33; color:#fff9e9; overflow:hidden }
+.wrap,main { width:min(88%,1180px); margin:auto }
+.wrap { position:relative; padding:clamp(54px,7vw,100px) 0 }
+header svg { width:60%; position:absolute; bottom:0; right:-8% }
+h1,h2 { font:normal 1em/1.04 Georgia,serif; margin:0; letter-spacing:-.04em }
+h1 { position:relative; font-size:clamp(3rem,7.3vw,6.7rem) }
+h1 em { color:#f1ce96 }
+.label { position:relative; text-transform:uppercase; font-weight:600; font-size:.76rem; letter-spacing:.15em; margin:0 0 24px }
+main { padding:clamp(36px,5vw,70px) 0 }
+main .label { display:flex; align-items:center; gap:20px }
+main .label:after { content:""; height:1px; background:#ccd1c2; flex:1 }
+nav { display:grid; grid-template-columns:repeat(4,1fr); gap:18px }
+nav>* { position:relative; padding:clamp(20px,2vw,30px); border-radius:14px; background:#dde9dc; color:inherit; text-decoration:none; transition:transform .2s,box-shadow .2s }
+nav>:nth-child(2) { background:#f3decd }
+nav>:nth-child(3) { background:#dfe9ef }
+nav>:nth-child(4) { background:#e9e3ef }
+nav svg { width:40px; stroke:currentColor; fill:none; stroke-width:1.75; stroke-linejoin:round; stroke-linecap:round; margin-bottom:34px }
+h2 { font-size:clamp(1.55rem,2.2vw,2rem); line-height:1.08; text-wrap:balance }
+nav p { color:#394f49; font-size:.95rem; margin:.8em 0 0; text-wrap:pretty }
+a:after,small { position:absolute; top:22px; right:22px }
+a:after { content:"→"; font-size:1.6rem }
+a:hover,a:focus-visible { transform:translateY(-4px); box-shadow:0 10px 20px #163b3417 }
+@media(max-width:960px){nav{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){
+.wrap { padding:36px 0 0; display:flex; flex-direction:column }
+header svg { position:relative; order:1; display:block; width:95%; margin:-8px 0 0 auto }
+.label { font-size:.68rem; letter-spacing:.1em; margin-bottom:15px }
+nav { gap:12px }
+nav svg { margin-bottom:16px; width:32px }
+}
+@media(max-width:540px){
+nav { grid-template-columns:1fr }
+nav>* { padding:19px 44px 19px 66px }
+nav svg { position:absolute; left:18px; top:19px }
+nav p { margin-top:5px; font-size:.9rem }
+a:after { top:11px; right:16px }
+small { position:static; display:block }
+}
+@media(prefers-reduced-motion:reduce){nav a{transition:none;transform:none}}
 </style>
 </head>
 <body>
-<header>
-  <div class="masthead">
-    <h1>Historia de la filosofía</h1>
-  </div>
-</header>
+<header><div class="wrap">
+<svg viewBox="0 0 660 370" aria-hidden="true">
+<defs>
+ <g id="column" fill="#f3deb4">
+  <path d="M0 0h24v4H0zM2 5h20l-3 6H5zM5 12h14l2 92H3z"/>
+  <path stroke="#b48b60" stroke-width="1.5" d="M9 12l-1 92m6-92v92m4-92 1 92"/>
+ </g>
+ <path id="tree" d="M0 0q-20-18-1-127Q19-17 0 0" fill="#0b302b"/>
+</defs>
+<circle cx="403" cy="205" r="151" fill="none" stroke="#719383" stroke-width=".8"/>
+<circle cx="403" cy="205" r="126" fill="#efa972"/>
+<path fill="#477368" d="M18 370L178 253 213 259 299 209 480 290 618 170 660 181V370Z"/>
+<path fill="#78998a" d="M0 370L127 307 218 278 304 307 519 239 591 248 660 221V370Z"/>
+<path fill="#284f45" d="M65 370L290 290 546 302 660 268V370Z"/>
+<g transform="translate(282 174)">
+ <path fill="#ffeac4" d="M-19-24L121-72 261-24V-19H-19ZM-11-17H253V-2H-11Z"/>
+ <path fill="#a96c49" d="M4-27L121-65 238-27Z"/>
+ <path fill="#d59663" d="M29-31L121-60 213-31Z"/>
+ <path stroke="#986c4c" stroke-width="9" stroke-dasharray="4 9" d="M-8-10H252"/>
+ <use href="#column" x="0"/><use href="#column" x="44"/><use href="#column" x="88"/><use href="#column" x="132"/><use href="#column" x="176"/><use href="#column" x="220"/>
+ <path fill="#ffeac4" d="M-9 105H253v6H-9zM-18 113H262v6H-18zM-27 121H271v6H-27z"/>
+</g>
+<path fill="#193f35" d="M119 370L256 302H545L660 355V370Z"/>
+<path fill="#0c302a" d="M42 370Q145 323 230 332T415 344Q566 289 660 307V370Z"/>
+<use href="#tree" transform="translate(207 351) scale(1.2)"/><use href="#tree" transform="translate(232 345) scale(.8)"/>
+<use href="#tree" transform="translate(578 333) scale(1.4)"/><use href="#tree" transform="translate(609 338) scale(1.9)"/>
+<path stroke="#ead7ae" stroke-width="2" fill="none" d="M155 155q9-2 16 6 3-10 15-12m7-16q6 0 11 4 3-7 11-8m-8 43q7-2 12 4 3-8 12-9"/>
+</svg>
+<p class="label">PAU · Comunitat Valenciana</p>
+<h1>Historia de<br>la <em>filosofía</em></h1>
+</div></header>
 <main>
-  <div class="cards">
-<!--SI apuntes-->    <a class="card" href="apps/apuntes.html"><h2>Apuntes</h2></a>
-<!--SINO apuntes-->    <div class="card soon" aria-disabled="true"><h2>Apuntes</h2><span>Próximamente</span></div>
-<!--FIN apuntes-->    <a class="card" href="apps/comentario-texto-pau.html"><h2>Comentario de texto</h2></a>
-    <a class="card" href="apps/vocabulario-filosofia-pau.html"><h2>Vocabulario</h2></a>
-<!--SI redacciones-->    <a class="card" href="apps/redacciones.html"><h2>Redacción</h2></a>
-<!--SINO redacciones-->    <div class="card soon" aria-disabled="true"><h2>Redacción</h2><span>Próximamente</span></div>
-<!--FIN redacciones-->  </div>
+<p class="label">Materiales de estudio</p>
+<nav aria-label="Materiales de estudio">
+<!--SI apuntes--><a href="apps/apuntes.html"><!--SINO apuntes--><div aria-disabled="true"><small>Próximamente</small><!--FIN apuntes-->
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 8Q12 6 20 11Q28 6 36 8V32Q28 30 20 35Q12 30 4 32ZM20 11V35M9 14L15 16M9 20L15 22M25 16L31 14M25 22L31 20"/></svg>
+<h2>Apuntes</h2><p>Lee los temas y ponte a prueba.</p>
+<!--SI apuntes--></a><!--SINO apuntes--></div><!--FIN apuntes-->
+<a href="apps/comentario-texto-pau.html">
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 6H35V28H19L10 35V28H5ZM11 14H29M11 20H23"/></svg>
+<h2>Comentario de texto</h2><p>Analiza la tesis, los argumentos y el contexto.</p>
+</a>
+<a href="apps/vocabulario-filosofia-pau.html">
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 32L13 7L23 32M7 23H19M26 18C36 13 36 20 36 24V32M36 23C19 21 24 38 36 29"/></svg>
+<h2>Vocabulario</h2><p>Repasa conceptos por autor y corriente.</p>
+</a>
+<!--SI redacciones--><a href="apps/redacciones.html"><!--SINO redacciones--><div aria-disabled="true"><small>Próximamente</small><!--FIN redacciones-->
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 35L26 14M10 30Q8 9 36 4L32 16L25 19L30 20Q25 30 10 30ZM20 35H36"/></svg>
+<h2>Redacción</h2><p>Desarrolla un tema y relaciónalo con la actualidad.</p>
+<!--SI redacciones--></a><!--SINO redacciones--></div><!--FIN redacciones-->
+</nav>
 </main>
 </body>
 </html>
