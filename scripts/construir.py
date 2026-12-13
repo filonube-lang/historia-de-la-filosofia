@@ -320,6 +320,8 @@ SECCIONES = (
     ("redacciones.html", "Redacción"),
 )
 GUIAS = {
+    "simulador.html": ("instrucciones-pau.html", "Instrucciones del examen"),
+    "instrucciones-pau.html": ("simulador.html", "Simulador de examen PAU"),
     "comentario-texto-pau.html": ("ayuda-comentario.html", "Cómo se hace un comentario"),
     "vocabulario-filosofia-pau.html": ("ayuda-vocabulario.html", "Cómo se define un concepto"),
     "redacciones.html": ("ayuda-redaccion.html", "Cómo se hace una redacción"),
@@ -394,6 +396,10 @@ def main():
     temas = leer_temas()
     videos = leer_videos(temas)
     titulos = leer_temas("titulos-apuntes.md")
+    ruta = CONTENIDO / "simulador.txt"
+    cuestiones = [linea.strip() for linea in leer(ruta).splitlines() if linea.strip()]
+    if len(cuestiones) != len(temas):
+        error(ruta, None, "Debe haber una cuestión de actualidad por tema, en orden")
     if len(titulos) != len(temas):
         error(CONTENIDO / "titulos-apuntes.md", None, "Debe haber un título completo por tema")
     comentarios = reunir("comentarios", leer_comentarios, temas)
@@ -457,6 +463,12 @@ def main():
         "PLACEHOLDER": "Tema, autor o palabra clave",
     }) and ok
     ok = escribir_app("videos.html", "videos.html", {"topics": temas, "videos": videos}) and ok
+    ok = escribir_app("simulador.html", "simulador.html", {
+        "texts": [{k: e[k] for k in ("id", "original", "topics")} for e in comentarios],
+        "terms": [{k: e[k] for k in ("id", "concept", "attribution", "topics")} for e in vocabulario],
+        "essays": [{"id": n, "title": titulo, "question": pregunta}
+                   for n, (titulo, pregunta) in enumerate(zip(titulos, cuestiones), 1)],
+    }) and ok
     escribir_portada()
     if errores or not ok:
         print("\n".join(errores), file=sys.stderr)

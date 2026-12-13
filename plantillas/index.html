@@ -26,9 +26,9 @@ main nav>:nth-child(4) { background:#e9e3ef }
 main nav svg { width:40px; stroke:currentColor; fill:none; stroke-width:1.75; stroke-linejoin:round; stroke-linecap:round; margin-bottom:34px }
 h2 { font-size:clamp(1.55rem,2.2vw,2rem); line-height:1.08; text-wrap:balance }
 main nav p { color:#394f49; font-size:.95rem; margin:.8em 0 0; text-wrap:pretty }
-main a:after,small { position:absolute; top:22px; right:22px }
-main a:after { content:"→"; font-size:1.6rem }
-main a:hover,main a:focus-visible { transform:translateY(-4px); box-shadow:0 10px 20px #163b3417 }
+main nav a:after,small { position:absolute; top:22px; right:22px }
+main nav a:after { content:"→"; font-size:1.6rem }
+main nav a:hover,main nav a:focus-visible { transform:translateY(-4px); box-shadow:0 10px 20px #163b3417 }
 @media(max-width:960px){main nav{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){
 .label { font-size:.68rem; letter-spacing:.1em; margin-bottom:15px }
@@ -40,7 +40,7 @@ main nav { grid-template-columns:1fr }
 main nav>* { padding:19px 44px 19px 66px }
 main nav svg { position:absolute; left:18px; top:19px }
 main nav p { margin-top:5px; font-size:.9rem }
-main a:after { top:11px; right:16px }
+main nav a:after { top:11px; right:16px }
 small { position:static; display:block }
 }
 @media(prefers-reduced-motion:reduce){main nav a{transition:none;transform:none}}
@@ -50,6 +50,9 @@ small { position:static; display:block }
 .nav-links a[aria-current] { color:#f1ce96; font-weight:600 }
 .nav-links a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:5px }
 @media(max-width:680px){.nav-links a{font-size:.82rem;line-height:34px}.wrap{padding:18px 0 10px}}
+.exam-links { display:flex; flex-wrap:wrap; gap:4px 24px; margin-top:18px }
+.exam-links a { color:#486058; font-size:.875rem; padding:6px 0; text-decoration-color:#98a99e; text-underline-offset:4px }
+.exam-links a:is(:hover,:focus-visible) { color:#17372e; text-decoration-color:currentColor }
 </style>
 </head>
 <body>
@@ -78,6 +81,10 @@ small { position:static; display:block }
 <h2>Redacción</h2><p>Desarrolla un tema y relaciónalo con la actualidad.</p>
 <!--SI redacciones--></a><!--SINO redacciones--></div><!--FIN redacciones-->
 </nav>
+<div class="exam-links">
+  <a href="apps/simulador.html">Simulador de examen PAU</a>
+  <a href="apps/instrucciones-pau.html">Instrucciones del examen PAU</a>
+</div>
 </main>
 </body>
 </html>
