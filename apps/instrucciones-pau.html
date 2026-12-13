@@ -30,18 +30,14 @@ h3, h4 { font-size:1rem; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 .action:is(:hover,:focus-visible):not(:disabled) { text-decoration-color:currentColor; }
 .help-page { margin:20px clamp(8px,3vw,48px) 40px; padding:clamp(12px,2vw,26px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
-#comentario { --tint:#f5e2d2; }
-#concepto { --tint:#dfeaf2; }
-#redaccion { --tint:#eae3f3; }
-#observaciones { --tint:#faf0ce; }
-#deducciones { --tint:#f6dfdf; }
-#saberes { --tint:#dfeee1; }
 details { margin-top:10px; scroll-margin-top:16px; }
-summary { background:var(--tint); cursor:pointer; padding:12px 14px; border-radius:5px; }
+summary { background:#dfeee1; cursor:pointer; padding:12px 14px; border-radius:5px; }
 summary h2 { display:inline; font:650 1rem/1.5 "Segoe UI",sans-serif; }
 summary:hover { filter:brightness(.97); }
 summary:focus-visible { outline:3px solid var(--green); outline-offset:2px; }
 .panel { padding:5px clamp(2px,1vw,14px) 14px; }
+.criteria { margin:18px 0 8px; padding:14px clamp(12px,1.5vw,20px); background:#edf6ed; border-left:3px solid #80aa8a; border-radius:5px; }
+.help-content .criteria h3 { margin:0; }
 .help-content > p { margin-bottom:18px; }
 .help-content p { margin-top:.55em; }
 .help-content :is(p, dd):not(td p) { font:1rem/1.72 Georgia,serif; }
@@ -98,6 +94,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <h3>Observaciones</h3>
 <p>El alumnado ha de responder las tres cuestiones sobre el texto elegido.</p>
 <p>Los textos propuestos pueden corresponder a fuentes primarias de la historia de la filosofía y de sus autores o autoras clásicas, o bien a fuentes secundarias que se ocupen de los saberes básicos de la materia. En este último caso, para el desarrollo de las preguntas se tendrá en cuenta la temática o la problemática abordada en el texto, así como, si procede, el autor/a o los autores/as y la/s corriente/s o la/s etapa/s filosófica/s aludidos en él.</p>
+<section class="criteria">
 <h3>Criterios de corrección</h3>
 <p><strong>1.1. Especificar el tema y/o problemática del texto. (Hasta 1 punto)</strong></p>
 <p>• Identificación del tema o asunto general del que trata el texto.</p>
@@ -111,6 +108,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <p>Situar adecuadamente el texto, el tema y la problemática tratada dentro de su contexto histórico‑filosófico, indicando las circunstancias sociales, políticas y/o culturales relevantes que influyen en la cuestión presentada.</p>
 <p><strong>b) Relación con otro/a/s autor/es/as y/o corriente/s. (Hasta 1 punto).</strong></p>
 <p>Conexión con otros pensadores: se relaciona el tema o la problemática del fragmento con al menos otro autor/a o corriente filosófica del mismo periodo o de otros que aborden un tema o problema similar. Esto incluye mencionar sus ideas y cómo se enfrentan a la misma cuestión. Se valorará si el/la estudiante ofrece un análisis crítico sobre las similitudes y diferencias entre las posturas del autor/a del fragmento y los otros autores/corrientes mencionados.</p>
+</section>
 <a class="action" href="ayuda-comentario.html">Cómo se hace un comentario</a>
 </div>
 </details>
@@ -119,9 +117,11 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <div class="panel">
 <p>“Elija uno de estos conceptos y defínalo teniendo en cuenta su época/s y/o autor/a/es de referencia.” (100 palabras, aprox.)</p>
 <p>El alumnado elegirá uno de los cuatro conceptos propuestos y lo definirá.</p>
+<section class="criteria">
 <h3>Criterios de corrección</h3>
 <p>a) Ofrecer una definición clara y concisa del concepto. (Hasta 1 punto).</p>
 <p>b) Ampliar la definición con los conocimientos pertinentes de la época y/o autor/es/as correspondientes. (Hasta 1 punto).</p>
+</section>
 <a class="action" href="ayuda-vocabulario.html">Cómo se define un concepto</a>
 </div>
 </details>
@@ -136,6 +136,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <p>• 3.a/b.1 → aprox. 600 palabras</p>
 <p>• 3.a/b.2 → aprox. 200 palabras</p>
 <p>El alumnado elegirá uno de los temas y responderá también la cuestión asociada.</p>
+<section class="criteria">
 <h3>Criterios de corrección</h3>
 <p><strong>3.a/b.1. Desarrollo del tema. (Hasta 3 puntos)</strong></p>
 <p>1. Estructura: introducción, desarrollo y conclusión, con coherencia argumentativa. (Hasta 1 punto).</p>
@@ -144,6 +145,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <p><strong>3.a/b.2. Relación con la actualidad. (Hasta 1 punto)</strong></p>
 <p>1. Capacidad para ilustrar el impacto del tema en aspectos actuales (científicos, artísticos, históricos, éticos, políticos, filosóficos…).</p>
 <p>2. Profundidad del análisis, usando conceptos pertinentes de corrientes o autores/as relacionados.</p>
+</section>
 <a class="action" href="ayuda-redaccion.html">Cómo se hace una redacción</a>
 </div>
 </details>
