@@ -29,28 +29,30 @@ h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 h3, h4 { font-size:1rem; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 .action:is(:hover,:focus-visible):not(:disabled) { text-decoration-color:currentColor; }
-.help-page { max-width:860px; margin:26px auto 60px; padding:clamp(18px,4vw,34px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
-.help-page > .intro { color:var(--muted); }
-.help-content section + section { border-top:1px solid var(--line); margin-top:24px; padding-top:20px; }
-.help-content h2 { margin-bottom:6px; }
+.help-page { margin:20px clamp(8px,3vw,48px) 40px; padding:clamp(12px,2vw,26px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
+details { margin-top:10px; scroll-margin-top:16px; }
+summary { background:#dfeee1; cursor:pointer; padding:12px 14px; border-radius:5px; }
+summary h2 { display:inline; font:650 1rem/1.5 "Segoe UI",sans-serif; }
+summary:hover { filter:brightness(.97); }
+summary:focus-visible { outline:3px solid var(--green); outline-offset:2px; }
+.panel { padding:5px clamp(2px,1vw,14px) 14px; }
+.criteria { margin:18px 0 8px; padding:14px clamp(12px,1.5vw,20px); background:#edf6ed; border-left:3px solid #80aa8a; border-radius:5px; }
+.help-content .criteria h3 { margin:0; }
+.help-content > p { margin-bottom:18px; }
 .help-content p { margin-top:.55em; }
 .help-content :is(p, dd):not(td p) { font:1rem/1.72 Georgia,serif; }
 .help-content h3 { margin:1.3em 0 0; color:var(--green,#245544); }
-.help-content section { scroll-margin-top:20px; }
-.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:22px; }
-#ejemplo h3 { font:1.35rem/1.3 Georgia,serif; margin-top:.6em; }
-@media print { .sumario { display:none; } .help-content h2, .help-content h3 { break-after:avoid; } }
-.help-content dl, .help-content dd { margin:0; }
-.help-content dt { font-weight:650; margin-top:10px; }
-.help-content dd { margin-top:2px; }
-.concept-example h3 { margin:14px 0 0; }
-.genre-table { overflow:auto; margin-top:10px; }
-.genre-table table { width:100%; min-width:540px; border-collapse:collapse; text-align:left; font-size:var(--small); }
-.genre-table th, .genre-table td { border-bottom:1px solid var(--line); padding:7px; vertical-align:top; }
-.back-end { margin-top:30px; padding-top:18px; border-top:1px solid var(--line); }
+.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:14px; }
+@media print {
+  .sumario { display:none; }
+  summary, .help-content h3 { break-after:avoid; }
+  summary { display:block; padding:0; }
+}
+.back-end { margin-top:18px; padding-top:10px; border-top:1px solid var(--line); }
 @media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+#ejemplo h3 { font:1.35rem/1.3 Georgia,serif; margin-top:.6em; }
 </style>
 </head>
 <body>
@@ -70,17 +72,29 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <main class="help-page">
   <div class="help-content">
     <nav class="sumario" aria-label="Apartados de la guía">
+      <a class="action" href="#pregunta">La pregunta 3</a>
       <a class="action" href="#tema">El desarrollo del tema</a>
       <a class="action" href="#actualidad">La cuestión de actualidad</a>
       <a class="action" href="#revision">Revisión final</a>
       <a class="action" href="#ejemplo">Ejemplo de redacción</a>
     </nav>
-    <section id="pregunta"><h2>La pregunta 3</h2>
+    <p>La pregunta 3 vale 4 puntos. El desarrollo del tema aporta 3 puntos y la respuesta a la cuestión de actualidad, 1.</p>
+    <details id="pregunta">
+      <summary><h2>La pregunta 3</h2></summary>
+      <div class="panel">
       <p>La pregunta 3 contiene dos respuestas diferentes que deben redactarse por separado: el desarrollo de un tema filosófico y la respuesta a su cuestión de actualidad asociada. Debes elegir la opción a o b y contestar los dos apartados correspondientes. La extensión orientativa total es de unas 800 palabras, distribuidas aproximadamente en 600 para el tema y 200 para la cuestión de actualidad.</p>
       <p>Ambos apartados comparten un mismo problema filosófico, pero cumplen funciones distintas. En el primero debes demostrar que comprendes el tema y que sabes explicar las respuestas filosóficas pertinentes. En el segundo debes utilizar ese problema y los conceptos filosóficos expuestos para analizar una cuestión actual. La relación con el presente debe construirse a partir del tema o problema filosófico, no de semejanzas superficiales ni de cualquier asunto relacionado con el autor.</p>
-    </section>
-    <section id="tema"><h2>El desarrollo del tema</h2>
+      </div>
+    </details>
+    <details id="tema">
+      <summary><h2>El desarrollo del tema · 3 puntos</h2></summary>
+      <div class="panel">
       <p>La redacción filosófica debe organizarse en introducción, desarrollo y conclusión. Esta estructura permite plantear el problema, explicar las respuestas y recoger el resultado del análisis.</p>
+      <section class="criteria">
+          <h3>Criterios de corrección</h3>
+          <p><strong>Estructura, hasta 1 punto.</strong> Organiza la respuesta en introducción, desarrollo y conclusión, con un hilo argumental claro.</p>
+          <p><strong>Contenido, hasta 2 puntos.</strong> Explica el epígrafe completo con terminología precisa. Si se pregunta por una época en general, incluye a más de un autor para optar a la máxima puntuación.</p>
+        </section>
       <h3>Del título al guion</h3>
       <p>El primer paso consiste en leer con atención el título y determinar qué se pide exactamente y cuál es su alcance. No es lo mismo desarrollar la concepción de la justicia de un autor que tratar la justicia en una época determinada. El título orienta la selección de contenidos: una idea puede ser correcta y, sin embargo, resultar innecesaria para responder a esa pregunta. Por ejemplo, si el título es «El trabajo del intelectual y la acción política», puedes plantearte si el intelectual debe limitarse a comprender la sociedad o si su actividad implica intervenir en ella.</p>
       <p>Como el título corresponderá a uno de los saberes básicos, conviene identificar previamente, al preparar cada tema, su problema filosófico y las respuestas que permiten abordarlo. En el examen, recupera ese trabajo previo y concreta el problema que organizará tu redacción. De este modo, los contenidos responderán a una cuestión común en lugar de aparecer como apartados inconexos. Lo esencial es elaborar un guion que permita tener claro cuál es el problema, qué estructura seguirá el texto y qué contenidos conviene incluir o descartar.</p>
@@ -98,9 +112,16 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
       <p>También puedes mencionar una consecuencia o una dificultad derivada de lo expuesto. No introduzcas teorías, autores o argumentos nuevos que exigirían otro desarrollo. La conexión con el presente puede quedar apuntada si resulta pertinente, pero su análisis corresponde al segundo apartado y no debe sustituirse por ella.</p>
       <h3>Distribución orientativa</h3>
       <p>Como orientación para unas 600 palabras, puedes reservar alrededor de 80 para la introducción, 450 para el desarrollo y 70 para la conclusión. No se trata de una distribución obligatoria; lo importante es que el núcleo del tema reciba el espacio suficiente.</p>
-    </section>
-    <section id="actualidad"><h2>La cuestión de actualidad</h2>
+      </div>
+    </details>
+    <details id="actualidad">
+      <summary><h2>La cuestión de actualidad · 1 punto</h2></summary>
+      <div class="panel">
       <p>La relación del problema filosófico con la actualidad consiste en un análisis breve, de unas 200 palabras, que responde a la cuestión asociada al tema. No se trata de repetir el desarrollo anterior ni de añadir noticias. Debes explicar cómo ese problema filosófico aparece, se transforma o ayuda a comprender una situación actual. Cuando la pregunta plantee un debate, tendrás que defender una posición razonada; cuando pida explicar una relación o un impacto, deberás sostener una idea central mediante argumentos.</p>
+      <section class="criteria">
+          <h3>Criterios de corrección</h3>
+          <p>Se valora que muestres cómo afecta el problema filosófico a una situación actual y que la analices en profundidad con conceptos de los autores o corrientes pertinentes.</p>
+        </section>
       <h3>Cómo preparar la respuesta</h3>
       <p>Lee primero la pregunta concreta. No basta con conocer el tema general; es necesario identificar qué te pide explicar, valorar o discutir. Después, recupera el problema filosófico desarrollado y piensa en una situación actual en la que pueda reconocerse. La conexión debe poder explicarse, no limitarse a una coincidencia de palabras o imágenes.</p>
       <p>Decide entonces qué tesis vas a defender y qué razones la justifican. La tesis puede ser afirmativa, negativa o matizada, pero debe expresar una idea concreta. Si no puedes formularla en una frase, conviene definirla mejor antes de comenzar. Suele ser útil preparar dos argumentos distintos, aunque en un texto tan breve también puede bastar un razonamiento único si está bien desarrollado. No sacrifiques la profundidad por acumular argumentos.</p>
@@ -116,12 +137,18 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
       <p>La conclusión debe responder brevemente a la pregunta a partir de los argumentos desarrollados. Ha de mostrar qué queda justificado y con qué alcance. No repitas literalmente la introducción ni añadas un nuevo ejemplo. Es posible ofrecer una respuesta clara y matizada sin pretender resolver todos los casos posibles.</p>
       <h3>Distribución orientativa</h3>
       <p>Para unas 200 palabras, puedes dedicar aproximadamente 35 al planteamiento, 140 al análisis y 25 al cierre. La respuesta puede organizarse en tres o cuatro párrafos; no es necesario reservar uno para cada argumento o matiz. Esta distribución es solo una orientación destinada a dar espacio al razonamiento.</p>
-    </section>
-    <section id="revision"><h2>Revisión final</h2>
+      </div>
+    </details>
+    <details id="revision">
+      <summary><h2>Revisión final</h2></summary>
+      <div class="panel">
       <p>Al terminar, revisa primero el contenido. Comprueba que el tema responde al título y desarrolla lo necesario, y que la cuestión de actualidad contesta la pregunta planteada manteniendo la conexión con el mismo problema. Verifica también que las tesis atribuidas a los autores sean correctas y que los ejemplos no conduzcan a conclusiones más amplias de lo que permiten.</p>
       <p>Después revisa la estructura y la expresión escrita. La introducción debe plantear el problema, el desarrollo debe hacerlo avanzar y la conclusión debe recoger una respuesta. Corrige los errores gramaticales y ortográficos, elimina repeticiones innecesarias y simplifica las frases excesivamente recargadas. Puedes expresar tus ideas de forma directa sin recurrir a fórmulas como «yo creo» o «en mi opinión», aunque su uso no constituye por sí mismo un error.</p>
-    </section>
-    <section id="ejemplo"><h2>Ejemplo de redacción</h2>
+      </div>
+    </details>
+    <details id="ejemplo">
+      <summary><h2>Ejemplo de redacción</h2></summary>
+      <div class="panel">
       <h3>El trabajo del intelectual y la acción política</h3>
       <p>En esta redacción se nos plantea el problema de la relación entre el intelectual y la política, entre la filosofía y la política. ¿Debe el intelectual permanecer al margen de los problemas políticos y sociales de su tiempo, contentándose con analizar la realidad a distancia y sin intentar cambiarla? ¿O, por el contrario, debe de implicarse en los problemas de su entorno, proponer soluciones y tomar partido? A lo largo de la historia del pensamiento ha habido diversas posturas frente a estas cuestiones. Sin duda Platón elige la segunda alternativa. Pero si optamos por ella surgen a su vez nuevos interrogantes: ¿por qué razones debe el intelectual comprometerse políticamente? ¿De qué manera debe incidir el trabajo del intelectual en la acción política? A lo largo de esta redacción trataremos de exponer la postura de Platón en relación con estas cuestiones. El núcleo de nuestra exposición será la doctrina platónica del filósofo-gobernante, que será necesario encuadrar dentro de la filosofía platónica en general y, fundamentalmente, dentro del marco de la Teoría de las Ideas.</p>
       <p>En la "Carta VII" Platón expone claramente la motivación política de su filosofía. En efecto, después de haber vivido muy de cerca los avatares políticos que conmovieron la vida política de Atenas (la Guerra contra Esparta, el violento y sanguinario gobierno de los Treinta Tiranos, la reinstauración democrática de Trasíbulo y la injusta condena y muerte de Sócrates), Platón llegó a la conclusión de que "todos los estados estaban sin excepción mal gobernados" y de que los males de la humanidad no tendrán remedio hasta que los gobernantes se hagan filósofos o los filósofos ocupen el poder. Esta es, en síntesis, la doctrina del filósofo-gobernante. Pero, ¿cómo la justifica Platón? ¿Por qué el filósofo es el mejor gobernante? Según él, la verdadera filosofía es la única que puede proporcionarnos una visión perfecta y total de lo que es justo, y sólo si los gobernantes tienen esta visión podrán gobernar justamente y será posible la ciudad justa. A la base de esta justificación podemos reconocer la influencia del intelectualismo moral de su maestro Sócrates, para quien la virtud es conocimiento. Sócrates presuponía que es posible alcanzar un conocimiento objetivo y universal de la justicia y de las demás virtudes, y que sin él es imposible llegar a ser justo y virtuoso. Con la Teoría de las Ideas, Platón va todavía más lejos y afirma la existencia de ciertas realidades eternas, inmutables, subsistentes por sí mismas inmateriales, objetivas y perfectamente cognoscibles, que son los modelos ideales o paradigmas que, de manera imperfecta, son imitadas por las cambiantes cosas del mundo sensible y material. Entre estas realidades se encuentran los valores éticos y morales, tales como el Bien en sí, la Justicia en sí y la Belleza en sí, cuyo conocimiento es indispensable para el buen gobernante.</p>
@@ -130,28 +157,48 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
       <p>Sin embargo, la postura de Platón contrasta con la de otros intelectuales de su época: los sofistas. Se trata de intelectuales comprometidos con el régimen político vigente, la democracia. Tal vez injustamente, Platón sólo ve en ellos simples "intelectuales a sueldo" al servicio de quienes acuden a ellos para formarse como políticos de éxito; en opinión de Platón, estos intelectuales se limitan a enseñar y a tomar por justo y bueno lo que a la mayoría, más o menos ignorante, le resulta agradable (empirismo político). Así, no aspiran a cambiar ni a mejorar nada, sino que contribuyen a perpetuar y justificar lo que ya hay.</p>
       <p>Por otra parte, Platón critica la tendencia del intelectual a contentarse con el puro conocimiento sin pasar a la acción. Por eso afirma que hay que obligar a los filósofos a que se ocupen de los demás y asuman la dirección política del Estado: el filósofo debe ser, a la vez, hombre de conocimiento y hombre de acción. El mito de la caverna lo refleja muy bien: el prisionero liberado, después de alcanzar la visión clara de la verdadera realidad, debe ser obligado a descender al interior de la caverna, seleccionar y educar a las mejores naturalezas, y gobernar al resto, a la luz del conocimiento de la verdadera justicia y del verdadero bien. El filósofo debe ponerse al servicio de la comunidad, el bien general, e incluso sacrificar su propio bien individual, convirtiéndose en reformador político y social, aun cuando para ello ponga en peligro su propia vida, como refleja también el mito.</p>
       <p>En conclusión, Platón, en respuesta a la situación política de su tiempo,  considera que es vital para el funcionamiento del Estado la formación filosófica, moral e intelectual de los gobernantes, lo cual requiere el conocimiento de las Ideas eternas. De ahí que en el "Libro VII" de República nos exponga con detalle cómo proceder para seleccionar y educar a los mejores. ¿Quiénes, sino los mejores y más sabios, deben de ocuparse de la política, de algo tan importante como la dirección del Estado, aunque ello les suponga renuncias y sacrificios? En definitiva, Platón plantea una cuestión muy actual, la de si los intelectuales deben asumir compromisos políticos. Y responde que existe una indisoluble unión entre filosofía y política, entre trabajo intelectual y acción política. Hemos visto cómo no sólo su obra, sino también su vida, son una clara muestra de esto. Para Platón, el pensamiento y la filosofía sirven de bien poco si no aspiran también a cambiar y a mejorar la realidad.</p>
-    </section>
+      </div>
+    </details>
   </div>
   <p class="back-end"><a class="action" href="redacciones.html">← Volver a las redacciones</a></p>
 </main>
 <script>
+function openPanel(hash) {
+  const panel = document.getElementById(hash.slice(1));
+  if (panel instanceof HTMLDetailsElement) panel.open = true;
+}
+window.addEventListener('hashchange', () => openPanel(location.hash));
+openPanel(location.hash);
+
+// Al imprimir, incluir también los apartados que estaban cerrados.
+let closedPanels = [];
+window.addEventListener('beforeprint', () => {
+  closedPanels = [...document.querySelectorAll('details:not([open])')];
+  closedPanels.forEach(panel => panel.open = true);
+});
+window.addEventListener('afterprint', () => {
+  closedPanels.forEach(panel => panel.open = false);
+});
+
 // Los saltos del índice no deben interponerse en la vuelta al ejercicio.
 document.querySelectorAll('.sumario a').forEach(link => {
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    openPanel(link.hash);
     location.replace(link.href);
   });
 });
 // Si el alumno viene de la app, «volver» regresa a ella tal y como la dejó (mismo texto y tema).
-document.getElementById('volver').addEventListener('click', event => {
+document.querySelectorAll('#volver, .back-end a').forEach(back => back.addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   try {
     if (history.length > 1 && new URL(document.referrer).pathname.endsWith('/redacciones.html')) {
       event.preventDefault();
       history.back();
     }
   } catch (e) {}
-});
+}));
 </script>
 </body>
 </html>

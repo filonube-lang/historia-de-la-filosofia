@@ -29,26 +29,32 @@ h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 h3, h4 { font-size:1rem; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 .action:is(:hover,:focus-visible):not(:disabled) { text-decoration-color:currentColor; }
-.help-page { max-width:860px; margin:26px auto 60px; padding:clamp(18px,4vw,34px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
-.help-page > .intro { color:var(--muted); }
-.help-content section + section { border-top:1px solid var(--line); margin-top:24px; padding-top:20px; }
-.help-content h2 { margin-bottom:6px; }
+.help-page { margin:20px clamp(8px,3vw,48px) 40px; padding:clamp(12px,2vw,26px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
+details { margin-top:10px; scroll-margin-top:16px; }
+summary { background:#dfeee1; cursor:pointer; padding:12px 14px; border-radius:5px; }
+summary h2 { display:inline; font:650 1rem/1.5 "Segoe UI",sans-serif; }
+summary:hover { filter:brightness(.97); }
+summary:focus-visible { outline:3px solid var(--green); outline-offset:2px; }
+.panel { padding:5px clamp(2px,1vw,14px) 14px; }
+.criteria { margin:18px 0 8px; padding:14px clamp(12px,1.5vw,20px); background:#edf6ed; border-left:3px solid #80aa8a; border-radius:5px; }
+.help-content .criteria h3 { margin:0; }
+.help-content > p { margin-bottom:18px; }
 .help-content p { margin-top:.55em; }
 .help-content :is(p, dd):not(td p) { font:1rem/1.72 Georgia,serif; }
-.help-content dl, .help-content dd { margin:0; }
-.help-content dt { font-weight:650; margin-top:10px; }
-.help-content dd { margin-top:2px; }
-.concept-example h3 { margin:14px 0 0; }
-.genre-table { overflow:auto; margin-top:10px; }
-.genre-table table { width:100%; min-width:540px; border-collapse:collapse; text-align:left; font-size:var(--small); }
-.genre-table th, .genre-table td { border-bottom:1px solid var(--line); padding:7px; vertical-align:top; }
-.back-end { margin-top:30px; padding-top:18px; border-top:1px solid var(--line); }
+.help-content h3 { margin:1.3em 0 0; color:var(--green,#245544); }
+.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:14px; }
+@media print {
+  .sumario { display:none; }
+  summary, .help-content h3 { break-after:avoid; }
+  summary { display:block; padding:0; }
+}
+.back-end { margin-top:18px; padding-top:10px; border-top:1px solid var(--line); }
 @media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
-.help-content section { scroll-margin-top:20px; }
-.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:22px; }
-@media print { .sumario { display:none; } .help-content h2, .help-content h3 { break-after:avoid; } }
+.help-content dl, .help-content dd { margin:0; }
+.help-content dt { font-weight:650; margin-top:10px; }
+.help-content dd { margin-top:2px; }
 </style>
 </head>
 <body>
@@ -73,10 +79,15 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
         <a class="action" href="#contexto">1.3. Contexto y comparación</a>
         <a class="action" href="#progreso">Textos hechos</a>
       </nav>
+    <p>En la pregunta 1, elige uno de los dos textos y responde a las tres cuestiones sobre ese mismo fragmento. El comentario vale 4 puntos.</p>
 
-      <section id="tema">
-        <h2>1.1. Tema y problemática</h2>
-        <p>En una o dos frases, identifica de qué trata el fragmento y qué cuestión plantea. Puedes indicar el tema, la problemática o ambos si eso hace la respuesta más precisa.</p>
+      <details id="tema">
+      <summary><h2>1.1. Tema y problemática · 1 punto</h2></summary>
+      <div class="panel">
+        <section class="criteria">
+          <h3>Criterios de corrección</h3>
+          <p>En una o dos frases, identifica de qué trata el fragmento y qué cuestión plantea. Puedes indicar el tema, la problemática o ambos si eso hace la respuesta más precisa.</p>
+        </section>
         <dl>
           <dt>Asunto</dt>
           <dd>Es el concepto general del que trata el texto. Se expresa en pocas palabras, como «la libertad».</dd>
@@ -85,10 +96,15 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
           <dt>Problema</dt>
           <dd>Es la pregunta que el texto aborda. Por ejemplo, «¿Las nuevas tecnologías amplían nuestra libertad al ofrecernos más opciones o la reducen al generar nuevas dependencias y formas de control?».</dd>
         </dl>
-      </section>
-      <section id="tesis">
-        <h2>1.2. Tesis y estructura argumentativa</h2>
-        <p>Dedica unas 100 palabras a formular la tesis y explicar cómo la sostiene el texto. La tesis vale 0,5 puntos y la explicación de la estructura, 1 punto.</p>
+      </div>
+    </details>
+      <details id="tesis">
+      <summary><h2>1.2. Tesis y estructura argumentativa · 1,5 puntos</h2></summary>
+      <div class="panel">
+        <section class="criteria">
+          <h3>Criterios de corrección</h3>
+          <p>Dedica unas 100 palabras a formular la tesis y explicar cómo la sostiene el texto. La tesis vale 0,5 puntos y la explicación de la estructura, 1 punto.</p>
+        </section>
         <dl>
           <dt>Tesis</dt>
           <dd>Es la respuesta que defiende el autor ante el problema. Exprésala en una oración clara. Por ejemplo, ante la cuestión de si la neurociencia es compatible con el libre albedrío, una tesis posible sería «El libre albedrío y los hallazgos de la neurociencia son compatibles».</dd>
@@ -96,37 +112,64 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
           <dd>Sigue el orden del fragmento. Selecciona las ideas que sostienen la tesis y explica qué función cumple cada una y cómo se relaciona con las demás. Por ejemplo, una idea puede aportar una razón, introducir una objeción, ilustrar un argumento o extraer una consecuencia.</dd>
         </dl>
         <p>Usa conectores que indiquen esas relaciones, como «comienza planteando», «sin embargo», «a partir de» o «de ahí deduce». Evita repetir el fragmento con otras palabras o forzarlo a encajar en una introducción, un desarrollo y una conclusión. Añade una aclaración del contenido cuando haga falta para entender cómo avanza el argumento.</p>
-      </section>
-      <section id="contexto">
-        <h2>1.3. Contexto histórico-filosófico y comparación</h2>
-        <p>Dedica unas 200 palabras a situar el tema o la problemática del texto en su contexto histórico-filosófico y a relacionarlos con otro autor, autora o corriente, del mismo periodo o de otro, que se enfrente al mismo problema. Vale 1,5 puntos.</p>
+      </div>
+    </details>
+      <details id="contexto">
+      <summary><h2>1.3. Contexto histórico-filosófico y comparación · 1,5 puntos</h2></summary>
+      <div class="panel">
+        <section class="criteria">
+          <h3>Criterios de corrección</h3>
+          <p>Dedica unas 200 palabras a situar el tema o la problemática del texto en su contexto histórico-filosófico y a relacionarlos con otro autor, autora o corriente, del mismo periodo o de otro, que se enfrente al mismo problema. La contextualización vale hasta 0,5 puntos y la comparación, hasta 1 punto.</p>
+        </section>
         <p>Primero explica en qué época y circunstancias se plantea el problema y qué ideas dominaban entonces. Después compara las respuestas: señala en qué coinciden y en qué se diferencian, con conectores como «ambos», «sin embargo» o «frente a».</p>
-      </section>
-      <section id="progreso">
-        <h2>Marcar los textos como hechos</h2>
+      </div>
+    </details>
+      <details id="progreso">
+      <summary><h2>Marcar los textos como hechos</h2></summary>
+      <div class="panel">
         <p>Marca la casilla «Hecho» cuando termines un texto. La marca se guarda solo en este navegador y en este dispositivo. Tu progreso aparece al pie de la lista de textos, donde también puedes borrarlo.</p>
-      </section>
+      </div>
+    </details>
   </div>
   <p class="back-end"><a class="action" href="comentario-texto-pau.html">← Volver al comentario</a></p>
 </main>
 <script>
+function openPanel(hash) {
+  const panel = document.getElementById(hash.slice(1));
+  if (panel instanceof HTMLDetailsElement) panel.open = true;
+}
+window.addEventListener('hashchange', () => openPanel(location.hash));
+openPanel(location.hash);
+
+// Al imprimir, incluir también los apartados que estaban cerrados.
+let closedPanels = [];
+window.addEventListener('beforeprint', () => {
+  closedPanels = [...document.querySelectorAll('details:not([open])')];
+  closedPanels.forEach(panel => panel.open = true);
+});
+window.addEventListener('afterprint', () => {
+  closedPanels.forEach(panel => panel.open = false);
+});
+
 // Los saltos del índice no deben interponerse en la vuelta al ejercicio.
 document.querySelectorAll('.sumario a').forEach(link => {
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    openPanel(link.hash);
     location.replace(link.href);
   });
 });
 // Si el alumno viene de la app, «volver» regresa a ella tal y como la dejó (mismo texto y tema).
-document.getElementById('volver').addEventListener('click', event => {
+document.querySelectorAll('#volver, .back-end a').forEach(back => back.addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   try {
     if (history.length > 1 && new URL(document.referrer).pathname.endsWith('/comentario-texto-pau.html')) {
       event.preventDefault();
       history.back();
     }
   } catch (e) {}
-});
+}));
 </script>
 </body>
 </html>

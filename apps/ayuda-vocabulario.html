@@ -29,26 +29,32 @@ h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 h3, h4 { font-size:1rem; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 .action:is(:hover,:focus-visible):not(:disabled) { text-decoration-color:currentColor; }
-.help-page { max-width:980px; margin:26px auto 60px; padding:clamp(18px,4vw,34px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
-.help-page > .intro { color:var(--muted); }
-.help-content section + section { border-top:1px solid var(--line); margin-top:24px; padding-top:20px; }
-.help-content h2 { margin-bottom:6px; }
+.help-page { margin:20px clamp(8px,3vw,48px) 40px; padding:clamp(12px,2vw,26px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
+details { margin-top:10px; scroll-margin-top:16px; }
+summary { background:#dfeee1; cursor:pointer; padding:12px 14px; border-radius:5px; }
+summary h2 { display:inline; font:650 1rem/1.5 "Segoe UI",sans-serif; }
+summary:hover { filter:brightness(.97); }
+summary:focus-visible { outline:3px solid var(--green); outline-offset:2px; }
+.panel { padding:5px clamp(2px,1vw,14px) 14px; }
+.criteria { margin:18px 0 8px; padding:14px clamp(12px,1.5vw,20px); background:#edf6ed; border-left:3px solid #80aa8a; border-radius:5px; }
+.help-content .criteria h3 { margin:0; }
+.help-content > p { margin-bottom:18px; }
 .help-content p { margin-top:.55em; }
 .help-content :is(p, dd):not(td p) { font:1rem/1.72 Georgia,serif; }
-.help-content dl, .help-content dd { margin:0; }
-.help-content dt { font-weight:650; margin-top:10px; }
-.help-content dd { margin-top:2px; }
-.concept-example h3 { margin:14px 0 0; }
-.genre-table { overflow:auto; margin-top:10px; }
-.genre-table table { width:100%; min-width:540px; border-collapse:collapse; text-align:left; font-size:var(--small); }
-.genre-table th, .genre-table td { border-bottom:1px solid var(--line); padding:7px; vertical-align:top; }
-.back-end { margin-top:30px; padding-top:18px; border-top:1px solid var(--line); }
+.help-content h3 { margin:1.3em 0 0; color:var(--green,#245544); }
+.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:14px; }
+@media print {
+  .sumario { display:none; }
+  summary, .help-content h3 { break-after:avoid; }
+  summary { display:block; padding:0; }
+}
+.back-end { margin-top:18px; padding-top:10px; border-top:1px solid var(--line); }
 @media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
-.help-content section { scroll-margin-top:20px; }
-.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:22px; }
-@media print { .sumario { display:none; } .help-content h2, .help-content h3 { break-after:avoid; } }
+.genre-table { overflow:auto; margin-top:10px; }
+.genre-table table { width:100%; min-width:540px; border-collapse:collapse; text-align:left; font-size:var(--small); }
+.genre-table th, .genre-table td { border-bottom:1px solid var(--line); padding:7px; vertical-align:top; }
 </style>
 </head>
 <body>
@@ -73,20 +79,29 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
         <a class="action" href="#generos">Géneros próximos</a>
         <a class="action" href="#marcas">Marcas de estudio</a>
       </nav>
-      <section id="pregunta">
-        <h2>Qué pide la pregunta</h2>
+    <p>En la pregunta 2, elige uno de los cuatro conceptos. Su definición vale 1 punto y la contextualización, otro.</p>
+      <details id="pregunta">
+      <summary><h2>Qué pide la pregunta</h2></summary>
+      <div class="panel">
         <p>Elige uno de los conceptos y defínelo teniendo en cuenta su época o los autores de referencia. El enunciado orienta a unas 100 palabras. Unas 120 pueden servir de referencia si necesitas desarrollar los dos apartados con precisión.</p>
-        <p><strong>Definición, hasta 1 punto.</strong> Formula una definición clara y concisa. Cuando sea posible, indica primero el género próximo, es decir, la categoría general, y después la diferencia específica, el rasgo que distingue al concepto. Por ejemplo, un triángulo es una figura geométrica que tiene tres lados. En ética, la virtud puede definirse como una disposición del alma que nos inclina a obrar bien.</p>
+        <section class="criteria">
+          <h3>Criterios de corrección</h3>
+          <p><strong>Definición, hasta 1 punto.</strong> Formula una definición clara y concisa. Cuando sea posible, indica primero el género próximo, es decir, la categoría general, y después la diferencia específica, el rasgo que distingue al concepto. Por ejemplo, un triángulo es una figura geométrica que tiene tres lados. En ética, la virtud puede definirse como una disposición del alma que nos inclina a obrar bien.</p>
         <p><strong>Contextualización, hasta 1 punto.</strong> Amplía la definición con los aspectos de la doctrina del autor o de su época que ayuden a entender el concepto. Puedes relacionarlo con otra posición si la comparación es pertinente.</p>
+        </section>
         <p>Por ejemplo, sitúa la Idea de Platón en la distinción entre lo sensible y lo inteligible. También puedes relacionarla con la búsqueda platónica de verdades estables frente al relativismo sofista o con las formas de Aristóteles, presentes en las sustancias sensibles.</p>
-      </section>
-      <section id="ejemplos" class="concept-example">
-        <h2>Ejemplos de definición y contexto</h2>
+      </div>
+    </details>
+      <details id="ejemplos" class="concept-example">
+      <summary><h2>Ejemplos de definición y contexto</h2></summary>
+      <div class="panel">
         <h3><em>Areté</em> para Sócrates</h3><p>Para Sócrates, la <em>areté</em> es la excelencia moral que consiste en conocer el bien y orientar la propia conducta conforme a ese conocimiento.</p><p>El examen socrático busca que la persona comprenda por qué considera buena una acción. Sócrates somete las opiniones del interlocutor a preguntas hasta mostrar sus contradicciones y le pide una explicación que pueda sostener racionalmente. Este ejercicio guarda relación con el intelectualismo moral. Si alguien comprende de verdad qué le hace mejor como persona, no elegirá conscientemente lo que lo perjudica moralmente. El error al actuar se explica, por tanto, por la ignorancia del bien. La educación de la virtud consiste en aprender a juzgar las propias acciones y a vivir de acuerdo con un juicio examinado.</p>
 <h3><em>Areté</em> para los sofistas</h3><p>En la enseñanza sofística, la <em>areté</em> es la competencia que permite al ciudadano intervenir eficazmente en la vida pública mediante el dominio de la palabra y el juicio político.</p><p>En la Atenas del siglo V a. C., los ciudadanos que aspiraban a intervenir en las asambleas o defenderse en los tribunales necesitaban argumentar ante otras personas. Los sofistas ofrecían una formación que incluía la retórica y el examen de posiciones enfrentadas. Su actividad extendía la idea de que la competencia pública podía adquirirse mediante la educación y el ejercicio. En el diálogo <em>Protágoras</em>, Platón vincula esa formación con la capacidad de participar en una comunidad regida por normas compartidas. El criterio de excelencia se aprecia en la acción cívica, donde hay que deliberar, persuadir y responder a circunstancias cambiantes.</p>
-      </section>
-      <section id="generos">
-        <h2>Guía de géneros próximos</h2>
+      </div>
+    </details>
+      <details id="generos">
+      <summary><h2>Guía de géneros próximos</h2></summary>
+      <div class="panel">
         <div class="genre-table" tabindex="0" role="region" aria-label="Ejemplos por ámbito filosófico">
           <table><thead><tr><th scope="col">Ámbito filosófico</th><th scope="col">Géneros próximos posibles</th><th scope="col">Ejemplos de definición</th></tr></thead><tbody><tr><th scope="row">Ontología metafísica</th><td>Ente, entidad, realidad, sustancia, accidente, propiedad, cualidad, cantidad, relación, estado de cosas, hecho, posible, necesario, contingente, proceso, evento, estructura, totalidad, parte</td><td><p>«La sustancia es una entidad que existe por sí misma»</p><p>«la propiedad es un modo de ser de una entidad»</p></td></tr>
 <tr><th scope="row">Epistemología</th><td>Facultad cognoscitiva, capacidad, acto cognoscitivo, proceso de conocimiento, fuente de conocimiento, tipo de conocimiento, contenido mental, representación, juicio, creencia, método, criterio, regla metodológica, error cognoscitivo, límite del conocimiento</td><td><p>«La intuición es una fuente inmediata de conocimiento»</p><p>«la duda es un estado epistémico»</p></td></tr>
@@ -103,32 +118,54 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <tr><th scope="row">Filosofía de la técnica</th><td>Actividad instrumental, procedimiento, artefacto, sistema técnico, mediación, dispositivo, práctica transformadora</td><td><p>«La técnica es una actividad instrumental orientada a transformar la realidad»</p></td></tr>
 <tr><th scope="row">Argumentación</th><td>Razonamiento, argumento, tesis, premisa, conclusión, falacia, estrategia argumentativa, regla de debate, criterio de validez</td><td><p>«Una falacia es un razonamiento aparentemente válido pero defectuoso»</p></td></tr></tbody></table>
         </div>
-      </section>
-      <section id="marcas">
-        <h2>Marcas de estudio</h2>
+      </div>
+    </details>
+      <details id="marcas">
+      <summary><h2>Marcas de estudio</h2></summary>
+      <div class="panel">
         <p>Marca «Estudiado» al repasar una ficha. La marca se guarda en este navegador y en este dispositivo.</p>
-      </section>
+      </div>
+    </details>
   </div>
   <p class="back-end"><a class="action" href="vocabulario-filosofia-pau.html">← Volver al vocabulario</a></p>
 </main>
 <script>
+function openPanel(hash) {
+  const panel = document.getElementById(hash.slice(1));
+  if (panel instanceof HTMLDetailsElement) panel.open = true;
+}
+window.addEventListener('hashchange', () => openPanel(location.hash));
+openPanel(location.hash);
+
+// Al imprimir, incluir también los apartados que estaban cerrados.
+let closedPanels = [];
+window.addEventListener('beforeprint', () => {
+  closedPanels = [...document.querySelectorAll('details:not([open])')];
+  closedPanels.forEach(panel => panel.open = true);
+});
+window.addEventListener('afterprint', () => {
+  closedPanels.forEach(panel => panel.open = false);
+});
+
 // Los saltos del índice no deben interponerse en la vuelta al ejercicio.
 document.querySelectorAll('.sumario a').forEach(link => {
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    openPanel(link.hash);
     location.replace(link.href);
   });
 });
 // Si el alumno viene de la app, «volver» regresa a ella tal y como la dejó (mismo texto y tema).
-document.getElementById('volver').addEventListener('click', event => {
+document.querySelectorAll('#volver, .back-end a').forEach(back => back.addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   try {
     if (history.length > 1 && new URL(document.referrer).pathname.endsWith('/vocabulario-filosofia-pau.html')) {
       event.preventDefault();
       history.back();
     }
   } catch (e) {}
-});
+}));
 </script>
 </body>
 </html>
