@@ -51,6 +51,13 @@ h3, h4 { font-size:1rem; }
 @media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+#saberes ol { margin:.6em 0; padding-left:1.75em; font:1rem/1.72 Georgia,serif; }
+#saberes ol > li { margin:.55em 0; padding-left:.2em; }
+#saberes ul { padding-left:1.25em; }
+#saberes li::marker { color:var(--green); }
+#saberes a { text-decoration-color:#adc2b8; text-underline-offset:4px; }
+#saberes a:is(:hover,:focus-visible) { color:var(--green); text-decoration-color:currentColor; }
+@media print { #saberes li { break-inside:avoid; } #saberes a { text-decoration:none; } }
 </style>
 </head>
 <body>
@@ -73,6 +80,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <a class="action" href="#redaccion">Redacción</a>
 <a class="action" href="#observaciones">Observaciones generales</a>
 <a class="action" href="#deducciones">Deducciones</a>
+<a class="action" href="#saberes">Saberes básicos</a>
 </nav><div class="help-content">
 <p>El examen PAU de Historia de la filosofía tiene tres preguntas. El comentario de texto vale 4 puntos, el concepto 2 y la redacción 4.</p>
 <section id="comentario"><h2>1. Comentario de texto · 4 puntos</h2>
@@ -140,5 +148,39 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <p>• Desde la tercera falta: –0,10 puntos por falta, hasta un máximo de –1 punto.</p>
 <p>• Además, se podrá deducir hasta –0,5 puntos por problemas de redacción, presentación, coherencia, cohesión, léxico o gramática.</p>
 <p>• La penalización máxima conjunta será de –1 punto.</p>
+</section>
+<section id="saberes">
+  <h2>Saberes básicos</h2>
+  <h3>Bloque 1 · Antigua</h3>
+  <ol>
+    <li><a href="apuntes.html#tema-1">Cosmovisión mítica y explicación filosófica.</a></li>
+    <li><a href="apuntes.html#tema-2">El problema de la realidad en los presocráticos.</a></li>
+    <li><a href="apuntes.html#tema-3">Filosofía y ciudadanía en la Ilustración griega.</a> Los sofistas y Sócrates. Aspasia de Mileto y el papel de la mujer en la cultura y la filosofía griega.</li>
+    <li><a href="apuntes.html#tema-4">La antropología en la filosofía clásica.</a> Sócrates y el conocimiento de sí. La psique en Platón y Aristóteles.</li>
+    <li><a href="apuntes.html#tema-5">La discusión ética.</a> El intelectualismo socrático-platónico; la teoría de las virtudes en Platón y el concepto de eudaimonía en Aristóteles.</li>
+    <li><a href="apuntes.html#tema-6">El debate político.</a> Las propuestas platónica y aristotélica sobre el mejor orden social.</li>
+  </ol>
+  <h3>Bloque 2 · Medieval</h3>
+  <ol start="7">
+    <li><a href="apuntes.html#tema-7">La asimilación de la filosofía griega por la teología medieval.</a> El problema de la relación entre fe y razón.
+      <ul><li>Agustín de Hipona e Hipatia de Alejandría.</li></ul>
+    </li>
+  </ol>
+  <h3>Bloque 3 · Moderna</h3>
+  <ol start="8">
+    <li><a href="apuntes.html#tema-8">La necesidad de un fundamento seguro para el conocimiento.</a> Principales figuras del racionalismo y el empirismo.</li>
+    <li><a href="apuntes.html#tema-9">El debate metafísico moderno.</a> La filosofía crítica de Immanuel Kant y el problema de la metafísica como saber.</li>
+    <li><a href="apuntes.html#tema-10">El proyecto ilustrado.</a>
+      <ul>
+        <li>Potencia y límites de la razón.</li>
+        <li>La lucha por los derechos. Mary Wollstonecraft y Olympe de Gouges.</li>
+      </ul>
+    </li>
+  </ol>
+  <h3>Bloque 4 · Contemporánea</h3>
+  <ol start="11">
+    <li><a href="apuntes.html#tema-11">Filosofía de la sospecha: decadencia y disolución de la filosofía occidental.</a> Marx y Nietzsche.</li>
+    <li><a href="apuntes.html#tema-12">El desarrollo del feminismo: Simone de Beauvoir.</a></li>
+  </ol>
 </section>
 </div><div class="back-end"><a class="action" href="simulador.html">Ir al simulador de examen PAU →</a></div></main></body></html>
