@@ -2,7 +2,9 @@
 
 El feminismo es un movimiento social, político y cultural que busca la igualdad de derechos entre mujeres y hombres. No surgió de la nada, sino que es el resultado acumulado de generaciones de pensadoras y pensadores que identificaron una contradicción en el corazón de las sociedades occidentales: proclamar la igualdad universal de los seres humanos mientras se negaba sistemáticamente a las mujeres el acceso a la educación, al trabajo, a la política y a la autonomía personal. Esa contradicción fue el motor del movimiento feminista durante más de tres siglos.
 
-## Los antecedentes: la querella de las mujeres y la Ilustración
+## 1. Los orígenes del feminismo
+
+### Los antecedentes: la querella de las mujeres y la Ilustración
 
 El debate sobre la condición femenina tiene raíces que se remontan al menos al Renacimiento. En ese periodo, la escritora Christine de Pizan publicó La ciudad de las damas, una obra en la que defendía el valor intelectual y moral de las mujeres frente a los estereotipos misóginos que dominaban la literatura de su época. El impacto del libro fue suficiente para generar lo que se conoce como la querella de las mujeres, un largo debate europeo sobre el papel social y educativo de las mujeres. Sin embargo, ese debate no transformó la realidad: las mujeres siguieron excluidas de la educación superior y confinadas al ámbito doméstico durante siglos.
 
@@ -12,7 +14,7 @@ El filósofo cartesiano François Poulain de la Barre fue uno de los primeros en
 
 La Revolución Francesa ilustró de forma brutal esta contradicción. Las primeras declaraciones de derechos —la Declaración de Derechos de Virginia de 1776 y la Declaración de Derechos del Hombre y del Ciudadano de 1789— afirmaban la universalidad de la razón y al mismo tiempo excluían a las mujeres, a las personas negras y a los pueblos colonizados del ejercicio efectivo de esos derechos. Olympe de Gouges respondió en 1791 con su Declaración de Derechos de la Mujer y la Ciudadana, exigiendo coherencia a los revolucionarios. Fue guillotinada en 1793. En Inglaterra, Mary Wollstonecraft publicó Vindicación de los derechos de la mujer en 1792, apelando igualmente a los principios ilustrados para denunciar la exclusión de las mujeres. Ambas representan lo que Beauvoir llamaría el feminismo del siglo XVIII: un feminismo profundamente democrático, empeñado en demostrar que la mujer es un ser humano en el mismo sentido que el varón.
 
-## La primera ola: el sufragismo y la lucha por los derechos civiles
+### La primera ola: el sufragismo y la lucha por los derechos civiles
 
 A lo largo del siglo XIX, la lucha feminista se fue organizando de forma colectiva. El movimiento sufragista centró sus esfuerzos en conquistar el derecho al voto, que simbolizaba la exclusión de las mujeres de la vida política y, por extensión, de la condición plena de ciudadanía.
 
@@ -24,7 +26,9 @@ En el Reino Unido, la lucha por el sufragio adquirió una intensidad particular.
 
 Estas fechas no son meros datos cronológicos. Ilustran una dinámica fundamental: la conquista formal de derechos no garantiza la igualdad real. Tras las dos guerras mundiales, muchas mujeres tenían empleo remunerado y podían votar, pero seguían cargando con las tareas domésticas, el cuidado de los hijos y las personas dependientes, y estaban excluidas de los puestos de decisión. Esa brecha entre igualdad jurídica y desigualdad cotidiana fue el punto de partida del feminismo de posguerra.
 
-## Simone de Beauvoir y El segundo sexo: la pregunta filosófica nueva
+## 2. Simone de Beauvoir y el existencialismo
+
+### Simone de Beauvoir y El segundo sexo: la pregunta filosófica nueva
 
 En ese contexto publica Simone de Beauvoir, en 1949, El segundo sexo. La obra no es un manifiesto de derechos ni un programa político. Es, ante todo, un análisis filosófico. Su contribución específica consiste en aplicar las herramientas del pensamiento a una pregunta que parecía obvia y resultó ser profundamente compleja: ¿qué es una mujer?
 
@@ -36,7 +40,7 @@ La pregunta que abre la obra —¿qué es una mujer?— puede parecer trivial. B
 
 Esta distinción entre biología y construcción cultural anticipa lo que el feminismo de los años setenta llamará la diferencia entre sexo y género. El sexo refiere a las características biológicas; el género, a la construcción cultural que cada sociedad elabora sobre esas diferencias. Beauvoir no utiliza el término género —no existía aún en ese sentido—, pero la distinción está implícita en todo su análisis.
 
-## El marco existencialista: libertad, alteridad y opresión
+### El marco existencialista: libertad, alteridad y opresión
 
 Para entender el argumento de Beauvoir es necesario situarlo en su contexto filosófico. Beauvoir es una pensadora existencialista, corriente que sostiene que el ser humano no posee una esencia fija que determine lo que debe ser. Cada persona se constituye a través de sus propias decisiones y proyectos. La libertad no es una capacidad opcional, sino la condición ontológica del ser humano: lo que somos depende de lo que hacemos.
 
@@ -48,7 +52,7 @@ El método de investigación que Beauvoir despliega en la obra es también signi
 
 En cuanto a los pilares de la emancipación, Beauvoir es clara: una educación realmente igualitaria que permita el acceso al trabajo en condiciones de igualdad, la autonomía económica como base de la independencia personal, la maternidad elegida —no impuesta como destino biológico—, y la distribución social de las tareas de cuidado, que no deberían recaer exclusivamente sobre las mujeres. La libertad erótica completa ese cuadro: solo es posible en relaciones en que ambas personas se reconocen mutuamente como iguales.
 
-## El desarrollo del feminismo contemporáneo
+## 3. El desarrollo del feminismo contemporáneo
 
 La publicación de El segundo sexo no fue el final de un proceso, sino el inicio de uno nuevo. Su impacto se extendió a ambos lados del Atlántico y alimentó el feminismo de las décadas siguientes.
 
@@ -61,6 +65,8 @@ En las últimas décadas del siglo XX adquirió relevancia el feminismo de la di
 Una crítica diferente provino del feminismo queer, cuya representante más conocida es la filósofa Judith Butler. Su argumento va más lejos que el de Beauvoir: no solo el género es una construcción cultural, sino que la propia distinción entre los sexos también lo es. Las categorías de hombre y mujer no corresponden a realidades naturales con una esencia fija, sino a formas sociales de clasificación que pasan por alto la singularidad de cada persona. Butler propone el concepto de performatividad de género: lo que somos como sujetos generizados no es algo que expresamos, sino algo que producimos a través de nuestras acciones repetidas. Cuestionar esa repetición, adoptar formas de vida que no encajen en los modelos binarios establecidos, sería en sí mismo un acto de emancipación.
 
 Finalmente, la filósofa Martha Nussbaum ha argumentado a favor de un feminismo universalista que extienda su mirada más allá de los países ricos. La igualdad entre mujeres y hombres no puede limitarse a las sociedades occidentales desarrolladas: requiere un compromiso global que tome en cuenta las condiciones de vida de las mujeres en África, Asia y otras regiones, sin caer en el paternalismo ni en actitudes neocoloniales. Su enfoque de las capacidades humanas propone que el desarrollo de cada persona —de cualquier género— requiere que se hagan posibles ciertas capacidades fundamentales: educación, salud, participación política, integridad física. Sin esas condiciones, la libertad es solo un concepto abstracto.
+
+## Conclusión
 
 El recorrido por la historia del feminismo muestra que no se trata de un movimiento uniforme ni de una doctrina cerrada. Es una conversación en curso, con tensiones internas, énfasis distintos y debates no resueltos. Pero hay un hilo que lo atraviesa desde Poulain de la Barre hasta Butler: la exigencia de coherencia. Si se afirma que todos los seres humanos son libres e iguales, esa afirmación debe aplicarse sin excepción.
 

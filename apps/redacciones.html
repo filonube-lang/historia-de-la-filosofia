@@ -85,7 +85,6 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .topic-index { border-top:1px solid var(--line); min-height:0; overflow:auto; scrollbar-width:thin; }
 .topic-index summary { position:sticky; top:0; background:var(--paper); cursor:pointer; padding:10px 0; color:var(--green); font-size:.9rem; font-weight:650; }
 .topic-index a { display:block; padding:5px 6px 5px 0; font-size:.86rem; line-height:1.4; text-decoration:none; overflow-wrap:anywhere; }
-.topic-index .sub { margin-left:6px; padding-left:12px; border-left:1px solid var(--line); color:var(--muted); font-size:.82rem; }
 .topic-index a:hover, .topic-index a:focus-visible { text-decoration:underline; text-underline-offset:3px; color:var(--green); }
 .topic-index :focus-visible { outline-offset:-2px; }
 .notes .fragment h4 { scroll-margin-top:2rem; }
@@ -283,8 +282,8 @@ function buildOutline(body) {
   outline.dataset.topic = String(topic);
   outline.replaceChildren();
   topicIndex.open = !compact.matches;
-  for (const heading of body.querySelectorAll('h3,h4')) {
-    const item = element('a', heading.textContent, heading.tagName === 'H4' ? 'sub' : '');
+  for (const heading of body.querySelectorAll('h3')) {
+    const item = element('a', heading.textContent);
     item.href = '#' + encodeURIComponent(heading.id);
     outline.append(item);
   }

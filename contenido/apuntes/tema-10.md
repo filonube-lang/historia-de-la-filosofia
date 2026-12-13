@@ -1,4 +1,4 @@
-## La Ilustración
+## Introducción. La Ilustración
 
 La Ilustración fue un movimiento cultural e intelectual europeo desarrollado entre la Revolución Inglesa (1688) y la Revolución Francesa (1789), conocido como el “Siglo de las Luces”. Su objetivo era difundir el conocimiento racional para superar la ignorancia, la superstición y el dogmatismo. Kant lo resumió con una metáfora: “salir de la minoría de edad”, es decir, aprender a pensar por uno mismo, sin depender de ninguna tutela externa.
 
@@ -10,7 +10,9 @@ Sin embargo, la realidad mostró una contradicción evidente: las mujeres, los e
 
 Partiendo de la igualdad natural de los seres humanos, se derivaba una exigencia política: si todos somos libres e iguales por naturaleza, el poder debe justificarse mediante un pacto, es decir, un acuerdo deliberado entre individuos. Este es el punto de partida de las distintas teorías del contrato social.
 
-## Thomas Hobbes (1588-1679)
+## 1. El contrato social
+
+### Thomas Hobbes (1588-1679)
 
 El primer pensador que puede considerarse contractualista fue Thomas Hobbes. Para entender su propuesta, hay que partir de cómo describía la vida humana en ausencia de sociedad y Estado. A este escenario hipotético lo llamaba estado de naturaleza: no se trata de un período histórico real, sino de un experimento mental, una forma de preguntarse qué seríamos y cómo nos comportaríamos si no existiera ninguna autoridad ni norma común.
 
@@ -24,7 +26,7 @@ El resultado es un Estado de poder absoluto, al que Hobbes llamó Leviatán, en 
 
 El esquema de Hobbes tiene forma contractualista, porque el poder político nace del acuerdo entre los individuos y no de una fuente divina o hereditaria. Pero al mismo tiempo supone una cesión total de derechos al Estado, lo que lo aleja de las versiones más liberales del contrato social, como la de Locke.
 
-## John Locke (1632-1704)
+### John Locke (1632-1704)
 
 Para John Locke, los seres humanos en estado de naturaleza no son violentos ni egoístas, sino básicamente bondadosos. Y lo más importante: ya antes de cualquier pacto poseen tres derechos que les pertenecen por el simple hecho de ser personas: el derecho a la vida, a la libertad y a la propiedad. Nadie se los ha concedido, y nadie puede arrebatárselos legítimamente.
 
@@ -32,7 +34,7 @@ El problema es que en el estado de naturaleza, sin ninguna autoridad que los pro
 
 Para evitar que el poder se concentrara en pocas manos y derivara en tiranía, Locke propuso separar el poder ejecutivo del legislativo, de modo que quienes hacen las leyes no sean los mismos que las aplican. Su modelo era el de una monarquía parlamentaria liberal, en la que el gobierno representa la voluntad de los ciudadanos y la ley protege sus derechos. Sin embargo, también Locke tenía sus límites: consideraba que solo debían participar en política los hombres con propiedades suficientes, dejando fuera a las mujeres y a los varones sin recursos, una contradicción que los siglos siguientes se encargarían de señalar.
 
-## Jean-Jacques Rousseau (1712-1778)
+### Jean-Jacques Rousseau (1712-1778)
 
 Rousseau comparte con Hobbes y Locke la idea de que el poder político debe fundarse en un pacto, pero su punto de partida es radicalmente distinto. Para él, el ser humano en estado de naturaleza no es ni violento ni simplemente pacífico: es un ser bueno, libre y feliz. La famosa idea del buen salvaje no significa que los seres primitivos fueran ingenuos o irracionales, sino que vivían sin las corrupciones que trae consigo la vida social: la vanidad, la desigualdad y el afán de dominio.
 
@@ -50,7 +52,7 @@ Este modelo tiene además una consecuencia política clara sobre la forma de gob
 
 Como los demás ilustrados, Rousseau tampoco estuvo libre de contradicciones. Su pensamiento sobre las mujeres era profundamente conservador: mientras defendía la libertad y la igualdad para los hombres, consideraba que las mujeres debían educarse para agradar y obedecer. Una incoherencia llamativa en alguien que hizo de la libertad el centro de su filosofía.
 
-## De las ideas a la historia: la Revolución y la Declaración de Derechos
+## 2. De las ideas a la historia: la Revolución y la Declaración de Derechos
 
 En 1778, fecha de la muerte de Rousseau, la sociedad francesa seguía organizada en estamentos, los privilegios feudales continuaban en vigor y el rey Luis XVI ejercía un poder absoluto. Apenas once años después, todo aquello sería barrido por la Revolución Francesa, que suprimió la sociedad estamental, decretó la igualdad jurídica de todos los ciudadanos y proclamó la república. El pensamiento ilustrado había dejado de ser teoría para convertirse en programa político.
 
@@ -70,7 +72,9 @@ En ese mismo contexto, y también influida por las ideas ilustradas, la filósof
 
 A pesar de estas imperfecciones y de los debates que suscita su fundamento filosófico, la importancia histórica de la Declaración de 1789 es incuestionable. Desde su redacción ha servido de inspiración para la lucha por la dignidad humana en todo el mundo y ha sido modelo de numerosos documentos legales y filosóficos posteriores, entre los que destaca, por su alcance global, la Declaración Universal de los Derechos Humanos proclamada por la ONU en 1948.
 
-## Olympe de Gouges
+## 3. Los derechos de las mujeres
+
+### Olympe de Gouges
 
 Marie Gouze, cuyo padre reconocido era un carnicero del Languedoc, afirmaba ser hija de un marqués y adoptó el nombre aristocrático de Olympe de Gouges. Ese origen incierto puede explicar, al menos en parte, su defensa apasionada de los hijos ilegítimos.
 
@@ -86,7 +90,7 @@ Fue guillotinada el 3 de noviembre de 1793. Cinco días antes que Madame Roland 
 
 El único derecho que el gobierno revolucionario concedió finalmente a esta defensora de la igualdad entre los sexos fue el reconocido en el artículo X de su propia Declaración: el derecho a subir al cadalso, igual que los hombres.
 
-## Mary Wollstonecraft
+### Mary Wollstonecraft
 
 Mary Wollstonecraft nació el 27 de abril de 1759 en Londres, en el seno de una familia con graves dificultades económicas. Su padre era violento y derrochador, lo que marcó profundamente su infancia. Debido a estas circunstancias, fue en gran medida autodidacta y desde joven tuvo que enfrentarse a las fuertes limitaciones sociales impuestas a las mujeres en el siglo XVIII.
 

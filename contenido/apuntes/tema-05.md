@@ -1,4 +1,6 @@
-## 1. El problema ético: cómo vivir bien
+## Introducción
+
+### El problema ético: cómo vivir bien
 
 La ética griega parte de una pregunta que afecta al conjunto de la existencia: ¿cuál es la mejor manera de vivir para un ser humano? Responder exige algo más que identificar las costumbres de una sociedad o expresar preferencias personales. Se trata de justificar qué hace buena una vida y por qué merece la pena elegirla. Sócrates, Platón y Aristóteles afrontan este problema relacionando el bien, la razón, la virtud y la felicidad, aunque ofrecen respuestas diferentes sobre cómo se conectan estos conceptos.
 
@@ -10,7 +12,7 @@ Dos conceptos articulan el debate. El primero es areté, que suele traducirse co
 
 El segundo concepto es eudaimonía, habitualmente traducido como felicidad. Esta traducción puede resultar engañosa si se entiende como una emoción agradable o un estado de ánimo pasajero. En la ética griega, remite a una vida lograda, a vivir y obrar bien. La cuestión central será, por tanto, cómo se relacionan virtud y felicidad. A ella se añade otra dificultad: ¿basta conocer el bien para practicarlo o necesitamos también educar nuestros deseos y adquirir hábitos? Las respuestas permiten comprender el recorrido desde Sócrates hasta Aristóteles.
 
-## 2. Sócrates: conocer el bien para actuar bien
+## 1. Sócrates: conocer el bien para actuar bien
 
 Frente al relativismo moral asociado a algunos sofistas, Sócrates defiende la búsqueda de criterios racionales sobre lo bueno y lo justo. Si una acción fuera buena únicamente porque alguien la aprueba, resultaría difícil discutir razonadamente sobre cómo debemos vivir. Por eso no se conforma con ejemplos de acciones valientes o justas: busca comprender qué es la valentía o la justicia. El examen de las propias creencias permite descubrir contradicciones y superar opiniones aceptadas sin suficiente reflexión.
 
@@ -22,7 +24,7 @@ De aquí procede la tesis de que nadie obra mal a sabiendas. Parece contradecir 
 
 Esta explicación concede a la educación y al diálogo una función decisiva. Mejorar moralmente exige examinar la propia vida, reconocer la ignorancia y buscar razones que permitan distinguir el bien aparente del verdadero. El cuidado del alma importa más que la acumulación de riquezas o prestigio, porque de su buen estado depende vivir bien. Queda planteada, sin embargo, una dificultad que será central en Aristóteles: si comprender una razón y actuar conforme a ella son siempre lo mismo o pueden separarse.
 
-## 3. Platón: el conocimiento del Bien y el orden del alma
+## 2. Platón: el conocimiento del Bien y el orden del alma
 
 ### El intelectualismo moral y la Idea de Bien
 
@@ -50,7 +52,7 @@ El mito del carro alado, presentado en el Fedro, permite representar este gobier
 
 Platón vincula la felicidad con el orden justo del alma y concede a la vida filosófica el lugar más elevado. En el Fedón destaca el ideal ascético: apartarse del dominio de los placeres corporales para favorecer el conocimiento. Pero su ética también incluye la educación de las motivaciones no racionales, especialmente en la República. Quienes no alcanzan el conocimiento filosófico supremo pueden recibir una educación que favorezca una conducta ordenada.
 
-## 4. Aristóteles: la eudaimonía como actividad conforme a la virtud
+## 3. Aristóteles: la eudaimonía como actividad conforme a la virtud
 
 ### El fin último y la función humana
 
@@ -88,7 +90,7 @@ El ejercicio de la razón práctica sostiene el ideal de vida activa: actuar jus
 
 Aristóteles sitúa, además, la vida contemplativa en el nivel más alto de felicidad. Consiste en ejercer la razón teórica mediante la investigación y el conocimiento de la verdad. Esta actividad se busca por sí misma y realiza de manera excelente la capacidad intelectual. La vida conforme a las virtudes prácticas también es feliz, aunque en un grado secundario. Ambas pueden integrarse en una existencia humana, pues quien contempla sigue necesitando bienes básicos y relaciones justas.
 
-## 5. Comparación y conclusión
+## Conclusión
 
 Sócrates, Platón y Aristóteles coinciden en que la vida buena exige desarrollar la excelencia humana y conceder a la razón una función orientadora. Sócrates identifica la virtud con el conocimiento del bien y explica el mal por la ignorancia. Platón sitúa su fundamento en la Idea de Bien y presenta la justicia como el orden del alma bajo el gobierno racional. Aristóteles entiende la felicidad como una actividad excelente y subraya que el conocimiento debe acompañarse de hábitos, prudencia y condiciones materiales suficientes.
 

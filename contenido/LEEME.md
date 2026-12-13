@@ -111,8 +111,7 @@ Segundo párrafo de la respuesta.
 
 ## Apuntes: `apuntes/tema-NN.md`
 
-Cada apunte es un bloque con su título. Se pueden buscar en la app de Apuntes igual que los textos y el vocabulario.
-Si quieres dividir un apunte en partes, escribe una línea `### Subtítulo`:
+El índice lateral recoge solo los bloques principales marcados con `##`. Para mantener un índice breve, agrupa el tema en cuatro a seis bloques y usa `###` para los subtítulos internos. Los subtítulos se ven en la lectura continua y se pueden buscar.
 
 ```
 ## Del mito al logos

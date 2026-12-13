@@ -4,7 +4,9 @@ Los seres humanos siempre han buscado comprender el mundo en el que viven y enco
 
 Este tema se centra en comprender en qué consiste la cosmovisión mítica y por qué, en un determinado contexto histórico y cultural, comenzó a resultar insuficiente para algunos griegos. El objetivo no es estudiar aún a los filósofos presocráticos ni sus teorías concretas, sino explicar el contexto que hizo posible el nacimiento de la explicación filosófica. Comprender este tránsito permite entender el origen de la filosofía occidental y el sentido mismo de la actividad filosófica como un modo específico de conocimiento.
 
-## La cosmovisión mítica: una forma tradicional de comprender el mundo
+## 1. Características del mito
+
+### La cosmovisión mítica: una forma tradicional de comprender el mundo
 
 Durante siglos, la forma predominante de explicar la realidad en Grecia fue el mito. El término griego mythos significa relato o narración. Los mitos eran historias transmitidas oralmente que ofrecían respuestas a las grandes preguntas humanas: el origen del mundo, el sentido del sufrimiento, el orden social, el destino de los seres humanos o la relación entre los mortales y lo divino. No se trataba de relatos ficticios en el sentido moderno, sino de narraciones que se consideraban verdaderas y que estructuraban la visión del mundo compartida por la comunidad.
 
@@ -12,7 +14,7 @@ Esta cosmovisión mítica se desarrolló especialmente durante la llamada Época
 
 Los mitos eran autovalidantes. Esto significa que no necesitaban pruebas ni argumentos externos: eran verdaderos porque se habían contado siempre y porque toda la comunidad los reconocía como tales. La repetición constante reforzaba su autoridad. Cuanto más antiguo y compartido era un relato, mayor era su valor de verdad.
 
-## Los poemas épicos y la transmisión de valores
+### Los poemas épicos y la transmisión de valores
 
 Los principales referentes de la tradición mítica griega son los poemas atribuidos a Homero y, algo más tarde, las obras de Hesíodo. A través de estos textos podemos reconstruir los rasgos esenciales de la cosmovisión mítica.
 
@@ -22,7 +24,7 @@ La relación entre dioses y hombres es constante y directa. Los dioses intervien
 
 Estos relatos cumplían también una función educativa. A través de las historias heroicas se transmitía un ideal de excelencia, la areté, asociada al valor guerrero, al honor y al prestigio social. El modelo de ser humano admirable era el aristócrata guerrero, fuerte, valiente y reconocido por su linaje. La virtud estaba ligada al nacimiento y a la pertenencia a una élite social.
 
-## Mito y explicación del origen del mundo
+### Mito y explicación del origen del mundo
 
 Uno de los aspectos centrales de la cosmovisión mítica es su manera de explicar el origen del cosmos y de los seres humanos. Estas explicaciones no siguen un esquema único ni coherente. Conviven distintos relatos, a veces contradictorios, sin que esto suponga un problema para quienes los aceptan.
 
@@ -30,7 +32,7 @@ La obra de Hesíodo, especialmente la Teogonía, es un buen ejemplo. En ella se 
 
 Este tipo de explicación muestra que el mito intenta dar cuenta del mundo, pero lo hace recurriendo a esquemas antropomórficos y simbólicos. Los fenómenos naturales no se explican por leyes impersonales, sino por genealogías divinas y acciones intencionales. El cambio de las estaciones, por ejemplo, se entiende como el resultado de los sentimientos de una diosa, no como un proceso natural regular.
 
-## El mito como forma de conocimiento
+### El mito como forma de conocimiento
 
 Aunque desde una perspectiva actual pueda parecer irracional, el mito fue durante mucho tiempo una forma eficaz de conocimiento. Permitía a los seres humanos orientarse en el mundo, comprender su lugar en él y actuar de acuerdo con unas normas compartidas. Los mitos ofrecían sentido y cohesión social en sociedades donde no existían otros tipos de explicación.
 
@@ -38,7 +40,9 @@ Sin embargo, el mito presenta importantes límites racionales. Tolera la contrad
 
 A pesar de ello, el mito no desaparece con la aparición de la filosofía. Incluso cuando comienza a desarrollarse el pensamiento racional, los mitos siguen cumpliendo funciones simbólicas, educativas y culturales. Por ello, el paso del mito al logos no debe entenderse como una sustitución total, sino como una transformación gradual en la forma de explicar la realidad.
 
-## La crisis del mito: cambios históricos y sociales
+## 2. Causas de la aparición del logos
+
+### La crisis del mito: cambios históricos y sociales
 
 A partir del siglo IX a. C., la sociedad griega comenzó a experimentar una serie de transformaciones profundas que alteraron el equilibrio tradicional en el que se sostenía la cosmovisión mítica. Estos cambios no fueron únicamente intelectuales, sino sobre todo sociales, económicos y políticos. El mito no desapareció de forma repentina, pero empezó a mostrar sus límites como forma exclusiva de explicación del mundo.
 
@@ -48,7 +52,7 @@ Junto a la escritura, se produjo un importante desarrollo del comercio marítimo
 
 El comercio favoreció además la aparición de nuevas clases sociales. Junto a la antigua aristocracia guerrera surgieron comerciantes, artesanos y navegantes que acumulaban riqueza sin pertenecer a los linajes nobles. Para estos grupos, el ideal heroico transmitido por los mitos homéricos ya no resultaba convincente. Sus formas de vida y sus intereses no encontraban reflejo en los viejos relatos épicos, lo que contribuyó a una progresiva pérdida de autoridad del mito.
 
-## La transformación de la polis y la nueva idea de orden
+### La transformación de la polis y la nueva idea de orden
 
 Estos cambios sociales tuvieron una expresión política clara en la consolidación de la polis, la ciudad-estado, como forma básica de organización. La polis no era solo un espacio físico, sino una comunidad de ciudadanos que compartían leyes, instituciones y responsabilidades. La vida política exigía nuevas formas de pensamiento, más ajustadas a la deliberación pública y al debate racional.
 
@@ -58,7 +62,9 @@ Este proceso implicó un cambio profundo en la noción de orden. Mientras que en
 
 La experiencia política del debate en la asamblea y del uso de la palabra pública contribuyó decisivamente al desarrollo del logos, entendido como discurso racional. En la vida política ya no bastaba con apelar a la tradición o a la autoridad: era necesario convencer, dar razones y justificar las decisiones. Esta práctica cotidiana del razonamiento fue preparando el terreno para una nueva forma de explicación del mundo.
 
-## Del relato simbólico a la explicación racional
+## 3. Características del logos
+
+### Del relato simbólico a la explicación racional
 
 La crisis del mito no significó un rechazo total de las narraciones tradicionales, sino una toma de distancia crítica. Algunos griegos comenzaron a preguntarse si los fenómenos naturales podían explicarse sin recurrir a dioses caprichosos o a genealogías divinas. Esta actitud no surgió de un simple deseo de negar la religión, sino de la necesidad de encontrar explicaciones más estables, coherentes y universales.
 
@@ -68,7 +74,7 @@ El logos se define, en este contexto, como un discurso que busca razones, causas
 
 Este nuevo modo de pensar exige también una actitud distinta ante el conocimiento. Ya no se trata de repetir lo que siempre se ha dicho, sino de preguntar, dudar y examinar críticamente las respuestas recibidas. El nacimiento de la filosofía está ligado, por tanto, a la aparición del preguntar crítico como práctica intelectual legítima.
 
-## Mito y logos: ruptura y continuidad
+### Mito y logos: ruptura y continuidad
 
 Aunque suele hablarse de un “paso del mito al logos”, conviene evitar una interpretación simplista de esta expresión. No se trata de un salto brusco ni de una sustitución completa. El mito y el logos no se oponen como la falsedad y la verdad, ni como lo irracional y lo racional. Durante mucho tiempo convivieron y, en cierto modo, siguieron haciéndolo incluso después del nacimiento de la filosofía.
 
@@ -76,7 +82,7 @@ El mito continuó cumpliendo funciones simbólicas, educativas y culturales. Pro
 
 Por eso, el paso del mito al logos debe entenderse como un proceso de transformación del modo de explicar, no como una negación absoluta del pasado. La filosofía heredó muchas preguntas del mito, pero cambió radicalmente la manera de responderlas. Allí donde el mito narraba, la filosofía argumenta; donde el mito apelaba a dioses, la filosofía busca principios racionales.
 
-## El surgimiento de la explicación filosófica
+### El surgimiento de la explicación filosófica
 
 El conjunto de transformaciones sociales, políticas y culturales descritas en las partes anteriores hizo posible la aparición de una nueva forma de pensamiento: la explicación filosófica. Esta no surge como una mera curiosidad intelectual ni como un rechazo frontal del mito, sino como una respuesta a una necesidad concreta: explicar el mundo de manera racional, coherente y universalmente válida.
 
@@ -84,7 +90,7 @@ La filosofía nace cuando algunos pensadores griegos comienzan a buscar explicac
 
 Este nuevo modo de explicar la realidad se apoya en el logos, término que puede traducirse como palabra, razón o discurso. El logos no es simplemente hablar, sino dar razones, establecer relaciones lógicas y buscar principios generales que expliquen la multiplicidad de los fenómenos. La explicación filosófica aspira a descubrir qué tienen en común las cosas, qué las hace ser como son y por qué el mundo presenta un cierto orden.
 
-## Características generales del logos filosófico
+### Características generales del logos filosófico
 
 La explicación filosófica se distingue claramente de la explicación mítica por una serie de rasgos fundamentales. En primer lugar, busca causas racionales. Allí donde el mito recurre a la voluntad de los dioses, la filosofía intenta encontrar principios impersonales y necesarios. La naturaleza empieza a entenderse como un ámbito que posee su propio orden y que puede ser conocido por la razón humana.
 
@@ -94,7 +100,7 @@ Otro rasgo esencial es la exigencia de justificación. El filósofo no se limita
 
 Finalmente, la explicación filosófica tiene una clara vocación universal. No se dirige solo a un grupo concreto ni depende de una tradición local. Una explicación racional pretende valer para cualquier persona que razone correctamente, con independencia de su origen o de sus creencias. Esta aspiración a la universalidad es uno de los rasgos que convertirán a la filosofía en un elemento central de la cultura occidental.
 
-## Filosofía, naturaleza y ser humano
+### Filosofía, naturaleza y ser humano
 
 Aunque en este tema no se desarrollan las doctrinas de los primeros filósofos, sí es importante señalar que la explicación filosófica se orienta desde el inicio hacia dos grandes ámbitos: la naturaleza y el ser humano. Los griegos comenzaron a preguntarse qué es el mundo, de qué está hecho, cómo se produce el cambio y si existe un principio común a todas las cosas. Al mismo tiempo, reflexionaron sobre la vida humana, la justicia, la convivencia política y el sentido de la existencia.
 
@@ -102,7 +108,7 @@ Este doble interés muestra que la filosofía no es solo una teoría abstracta, 
 
 La aparición de la filosofía está también relacionada con el tiempo libre y el ocio intelectual, posibles solo cuando las necesidades básicas están cubiertas. En este sentido, la filosofía es un producto de una sociedad que ha alcanzado cierto grado de desarrollo material y organizativo, y que puede permitirse pensar más allá de la mera supervivencia.
 
-## La permanencia del mito y el sentido del cambio
+### La permanencia del mito y el sentido del cambio
 
 Es importante subrayar que el nacimiento de la filosofía no supone la desaparición del mito. Los relatos míticos continúan presentes en la cultura griega y siguen desempeñando funciones simbólicas y educativas. Incluso los propios filósofos recurrirán en ocasiones al mito como recurso expresivo, consciente de su fuerza narrativa.
 

@@ -12,7 +12,7 @@ Freud, por su parte, dirige la sospecha hacia el interior del individuo. Pone en
 
 En los tres casos ocurre lo mismo: las ideas, los valores y las conductas se interpretan como síntomas de algo más profundo, ya sean intereses económicos, luchas de poder o conflictos psíquicos. La filosofía de la sospecha afirma que lo que parece obvio puede tener un origen oculto, y enseña a preguntar siempre por el de dónde viene y el a quién beneficia.
 
-## La filosofía de Karl Marx
+## 1. La filosofía de Karl Marx
 
 Hay pensadores que describen el mundo y hay pensadores que quieren cambiarlo. Marx (1818-1883) pertenece sin duda al segundo grupo, y esa voluntad transformadora impregna cada página de su obra. Nacido en 1818 en Tréveris, en el corazón de una Prusia conservadora y vigilante, Karl Marx desarrolló a lo largo de su vida un sistema filosófico que intentaba explicar cómo funciona la historia, qué nos hace humanos y por qué el capitalismo era, a su juicio, un sistema injusto e insostenible.
 
@@ -94,7 +94,7 @@ El materialismo histórico de Marx explica por qué las ideas y las creencias de
 
 Cabe subrayar que la historia del siglo XX puso a prueba estas ideas con resultados muy complejos. Los regímenes que se reclamaron marxistas en la práctica produjeron formas de dominación que Marx habría reconocido, en muchos casos, como nuevas variantes de alienación política. Pero eso no invalida la potencia del diagnóstico original. La pregunta que Marx planteó (¿cómo organizar una sociedad en la que los seres humanos puedan desarrollar plenamente su capacidad creativa sin ser explotados?) sigue siendo una de las preguntas filosóficas y políticas más urgentes que existen.
 
-## La filosofía de Friedrich Nietzsche
+## 2. La filosofía de Friedrich Nietzsche
 
 Si Marx quería transformar el mundo, Nietzsche quería destruir los fundamentos sobre los que ese mundo se había construido. No para dejar el vacío, sino para que algo nuevo y más auténtico pudiera crecer en su lugar. Su filosofía apunta directamente a las convicciones más arraigadas de nuestra cultura y las declara falsas, cobardes o enfermas.
 

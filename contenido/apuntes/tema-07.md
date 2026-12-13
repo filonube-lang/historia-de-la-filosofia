@@ -212,7 +212,7 @@ En el siglo XIV, Guillermo de Ockham aplicó un criterio más estricto a las dem
 
 El resultado es que la fe y la razón siguen conduciendo a la verdad, pero ya no a las mismas verdades. La razón se ocupa de lo que puede comprobarse mediante la experiencia y los argumentos. La fe se ocupa de lo que se acepta por revelación, y ahí entran muchas verdades sobre Dios que, para Ockham, no se demuestran. Esta postura reduce el alcance de la teología natural, es decir, la investigación racional acerca de Dios, y deja un ámbito más amplio a la fe. Esto no significa que Ockham dudara de la existencia de Dios ni que considerara irracional la fe. Con él, los dos caminos dejan de encontrarse en la misma cima.
 
-## 5. Conclusión
+## Conclusión
 
 Este tema muestra cómo la teología cristiana se apoyó en la filosofía griega para explicar su fe, pero sin aceptarla entera. Agustín es el ejemplo más claro: tomó de Platón y de Plotino la distinción entre lo sensible y lo inteligible, pero corrigió a Platón donde chocaba con la fe, por ejemplo en la creación a partir de la nada, en el papel de la voluntad y de la gracia y en el sentido de la historia. En el siglo V, Hipatia y Agustín simbolizan el paso de la filosofía antigua a la medieval.
 

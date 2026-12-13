@@ -8,7 +8,7 @@ Lo verdaderamente novedoso de los presocráticos no fue solo el contenido de sus
 
 En este contexto surge el problema central que articula su pensamiento: si la naturaleza cambia constantemente, ¿cómo es posible que exista un orden estable?, ¿qué permanece cuando todo parece transformarse?, ¿existe un principio último que explique tanto la diversidad como la regularidad del mundo? A partir de estas preguntas, los presocráticos desarrollaron distintas teorías sobre la physis —la naturaleza entendida como totalidad— y sobre el arjé, el principio originario de todo lo real.
 
-## La physis y el nacimiento del pensamiento racional
+### La physis y el nacimiento del pensamiento racional
 
 Para los primeros filósofos griegos, la physis no se limitaba a un conjunto de objetos naturales, sino que designaba la realidad en su conjunto: el universo, el cosmos ordenado. La naturaleza era concebida como una totalidad dinámica, sometida a procesos de cambio, pero también regida por regularidades constantes. Los movimientos de los astros, la sucesión de las estaciones o los ciclos vitales de los seres vivos mostraban que el cambio no era caótico, sino que parecía obedecer a leyes.
 
@@ -16,7 +16,9 @@ Esta experiencia del orden en medio del cambio llevó a los presocráticos a pla
 
 La búsqueda del arjé supuso un esfuerzo de abstracción sin precedentes. Los filósofos presocráticos intentaron descubrir una realidad subyacente a la multiplicidad de las apariencias, algo común a todos los seres naturales. Este paso marca el tránsito del mito al logos, es decir, del relato simbólico a la explicación racional.
 
-## Los filósofos de Mileto y la respuesta monista
+## 1. Los monistas
+
+### Los filósofos de Mileto y la respuesta monista
 
 Los primeros intentos sistemáticos de responder al problema de la realidad surgieron en la ciudad de Mileto, en la costa de Asia Menor. Allí vivieron Tales, Anaximandro y Anaxímenes, considerados los iniciadores de la filosofía occidental. A pesar de las diferencias entre sus propuestas, los tres compartían una misma convicción: la realidad tiene un único principio fundamental. Por esta razón, sus teorías suelen agruparse bajo el nombre de monismo.
 
@@ -38,7 +40,7 @@ Anaxímenes, continuador de la escuela de Mileto, recuperó un principio materia
 
 Esta explicación permitía comprender el cambio natural de manera continua y gradual, sin recurrir a rupturas bruscas. El aire, como principio único, permanecía, mientras que sus modificaciones explicaban la diversidad del mundo. De este modo, Anaxímenes ofrecía una visión más sistemática del cambio dentro de un marco monista.
 
-## Los pitagóricos: la realidad como estructura numérica
+### Los pitagóricos: la realidad como estructura numérica
 
 Con los pitagóricos se produce un giro significativo en la forma de entender la realidad. Frente a los milesios, que buscaban un principio material, Pitágoras y sus seguidores afirmaron que el arjé de la physis es el número. Según esta concepción, lo fundamental no es la materia, sino la forma, la proporción y la relación.
 
@@ -48,7 +50,7 @@ Esta visión supuso una ampliación decisiva del problema de la realidad. El pri
 
 Hasta este punto, los presocráticos habían tratado de explicar la realidad identificando un principio común que diera cuenta tanto de la unidad como de la diversidad del mundo. Sin embargo, el problema del cambio adquiriría una nueva profundidad con la aparición de dos figuras fundamentales: Heráclito y Parménides, cuyas posiciones opuestas marcaron uno de los debates más influyentes de la filosofía antigua.
 
-## Heráclito y la realidad como devenir
+### Heráclito y la realidad como devenir
 
 Con Heráclito de Éfeso, el problema de la realidad adopta una formulación radicalmente nueva. Frente a los filósofos anteriores, que buscaban un principio estable que permaneciera bajo el cambio, Heráclito situó el cambio mismo en el centro de la realidad. Su pensamiento se resume tradicionalmente en la expresión “todo fluye”, con la que pretendía indicar que nada permanece idéntico a sí mismo en el transcurso del tiempo.
 
@@ -58,7 +60,7 @@ Sin embargo, este cambio constante no implica caos. Heráclito sostiene que el d
 
 El principio simbólico que Heráclito utiliza para representar la realidad es el fuego. El fuego expresa mejor que ningún otro elemento la idea de transformación continua: nunca es idéntico, siempre está consumiendo y generando nuevas formas. Además, el fuego encarna la lucha de contrarios, que para Heráclito es el motor del cambio. La realidad se constituye a partir de tensiones opuestas —día y noche, vida y muerte, frío y calor— que no se eliminan mutuamente, sino que se necesitan para existir.
 
-## Parménides y la afirmación del ser inmutable
+### Parménides y la afirmación del ser inmutable
 
 La filosofía de Parménides de Elea representa la respuesta más contundente y radical al pensamiento de Heráclito. Mientras que Heráclito afirmaba que la realidad es cambio, Parménides sostuvo que el cambio es imposible. Su reflexión parte de una confianza absoluta en la razón y de una desconfianza profunda hacia los sentidos.
 
@@ -68,15 +70,19 @@ Como consecuencia, el ser es único, eterno, ingenerado, inmóvil e indivisible.
 
 Esta concepción plantea una ruptura profunda con la forma habitual de entender el mundo. Aceptar a Parménides implica negar la realidad del cambio y de la pluralidad, lo que genera enormes dificultades para explicar la experiencia cotidiana. No obstante, su pensamiento tuvo una influencia decisiva, ya que obligó a los filósofos posteriores a tomarse en serio la exigencia de coherencia lógica y a replantear el problema del cambio en términos más rigurosos.
 
-## El problema del cambio: Heráclito frente a Parménides
+### El problema del cambio: Heráclito frente a Parménides
 
 La oposición entre Heráclito y Parménides dio lugar a uno de los debates fundamentales de la filosofía antigua: el problema del cambio. ¿Es la realidad esencialmente devenir, como afirmaba Heráclito, o es un ser inmóvil e inmutable, como sostenía Parménides? Ambas posiciones parecen incompatibles, pero cada una capta un aspecto esencial de nuestra experiencia.
 
 Por un lado, el cambio es un hecho evidente: todo nace, se transforma y desaparece. Por otro, la razón parece exigir que algo permanezca para que el conocimiento sea posible. Si todo cambiara absolutamente, nada podría ser pensado ni conocido. Esta tensión entre experiencia y razón se convirtió en un desafío central para la filosofía posterior.
 
+### Zenón de Elea y las paradojas del movimiento
+
 Los discípulos de Parménides, como Zenón de Elea, reforzaron esta problemática mediante paradojas que pretendían demostrar la imposibilidad lógica del movimiento. Con ello, el pensamiento presocrático alcanzó un nivel de abstracción y rigor que obligó a replantear las teorías anteriores.
 
-## Los filósofos pluralistas y la conciliación entre ser y cambio
+## 2. Los pluralistas
+
+### Los filósofos pluralistas y la conciliación entre ser y cambio
 
 Tras Parménides, se hizo evidente la necesidad de encontrar una solución que permitiera explicar el cambio sin renunciar a la permanencia del ser. Los filósofos conocidos como pluralistas intentaron responder a este desafío afirmando que la realidad está compuesta por varios principios eternos e inmutables, cuya combinación y separación explica la diversidad y el movimiento.
 
@@ -100,7 +106,7 @@ La originalidad de su pensamiento reside en la introducción del Nous, una intel
 
 En este punto, el pensamiento presocrático había desarrollado diversas estrategias para explicar la realidad, el cambio y el orden del cosmos. Sin embargo, aún quedaba por formular una interpretación plenamente materialista y mecanicista del universo, que sería elaborada por los filósofos atomistas.
 
-### Los atomistas: una explicación materialista de la realidad
+### Los atomistas: una explicación materialista de la realidad (Leucipo y Demócrito)
 
 La última gran respuesta presocrática al problema de la realidad fue elaborada por los atomistas, principalmente Leucipo y Demócrito. Su propuesta representa un giro decisivo hacia una interpretación materialista y mecanicista del universo. Frente a los pluralistas anteriores, que aún recurrían a fuerzas cósmicas o a una inteligencia ordenadora, los atomistas explicaron la realidad exclusivamente a partir de elementos materiales y sus movimientos.
 

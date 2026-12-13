@@ -4,7 +4,7 @@ Entre los siglos XV y XVII, Europa atravesó una transformación sin precedentes
 
 Este tema recorre las respuestas que ofrecieron las dos grandes corrientes epistemológicas de la Edad Moderna, el racionalismo y el empirismo, a la búsqueda de un fundamento seguro para el conocimiento. Ambas comparten la misma inquietud, pero proponen caminos opuestos. Entender sus argumentos es entender los cimientos sobre los que se construyó la filosofía que vino después.
 
-## El nacimiento de la modernidad europea
+## 1. El nacimiento de la modernidad
 
 ### Del teocentrismo al antropocentrismo
 
@@ -24,7 +24,8 @@ La culminación llegó con Isaac Newton y su ley de la gravitación universal, q
 
 Toda esta transformación desencadenó el resurgimiento del escepticismo, la doctrina que niega la posibilidad de alcanzar un conocimiento seguro. Si la humanidad había vivido engañada durante siglos con el sistema ptolemaico, ¿en qué más podía estar equivocada? La filosofía moderna nace, en buena medida, como respuesta a esa pregunta.
 
-## La necesidad de un fundamento seguro para el conocimiento
+
+## 2. La búsqueda de un fundamento seguro
 
 ### Racionalismo y empirismo: dos respuestas al mismo problema
 
@@ -32,7 +33,7 @@ Frente al escepticismo, surgen dos corrientes que intentan construir el conocimi
 
 La deducción parte de premisas generales para extraer conclusiones particulares: si las premisas son verdaderas, la conclusión lo es necesariamente. La inducción opera al revés: generaliza a partir de casos particulares observados. Ambos métodos responden a la misma urgencia: encontrar un camino fiable hacia la verdad.
 
-## Las figuras del racionalismo
+## 3. El racionalismo
 
 ### Descartes: la duda como método
 
@@ -72,7 +73,7 @@ Las mónadas están separadas entre sí y no interactúan. El orden del universo
 
 Respecto al conocimiento, Leibniz defiende un innatismo virtual: nacemos con conocimientos potenciales que la experiencia debe activar. No somos una hoja en blanco, sino un cúmulo de potencialidades. Distingue entre verdades de razón, necesarias y establecidas a priori mediante el principio de no contradicción, y verdades de hecho, contingentes y apoyadas en el principio de razón suficiente, según el cual todo lo que existe tiene una causa que explica su existencia.
 
-## Las figuras del empirismo
+## 4. El empirismo
 
 ### Locke: la mente como hoja en blanco
 

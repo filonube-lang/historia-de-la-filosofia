@@ -4,7 +4,9 @@ La metafísica es una de las ramas más antiguas de la filosofía. Su objetivo e
 
 Sin embargo, la ciencia moderna demostró que era posible formular leyes universales, necesarias y matemáticamente precisas sobre la naturaleza. Ante este éxito, la metafísica parecía quedar atrapada en disputas interminables, ya que cada autor proponía un sistema distinto y ninguno podía demostrarse de forma definitiva. Esta situación llevó a Kant a plantearse la siguiente cuestión: ¿es posible que la metafísica se convierta en una ciencia?
 
-## 1. Contexto histórico y filosófico
+## 1. El debate metafísico y Hume
+
+### Contexto histórico y filosófico
 
 El debate metafísico moderno se desarrolló durante los siglos XVII y XVIII, un período de profundas transformaciones políticas, culturales y científicas.
 
@@ -24,7 +26,7 @@ El empirismo, en cambio, representado sobre todo por Locke, Berkeley y Hume, afi
 
 Kant admira el progreso de la ciencia, pero observa el desorden de la metafísica tradicional. Por ello, se propone una tarea crítica: examinar las condiciones que hacen posible el conocimiento y determinar hasta dónde puede llegar la razón. Solo así se podrá determinar si la metafísica es un saber auténtico o si, por el contrario, constituye una aspiración que excede nuestras capacidades.
 
-## 2. Crítica de Hume a la metafísica
+### Crítica de Hume a la metafísica
 
 Kant reconoció que Hume lo había despertado de su «sueño dogmático», es decir, de la confianza acrítica en la metafísica racionalista. Hume lleva el empirismo hasta sus últimas consecuencias y aplica un criterio muy exigente: toda idea legítima debe derivarse de una impresión sensible.
 
@@ -42,7 +44,9 @@ Solo podemos tener certeza de los fenómenos, es decir, de aquello que se nos da
 
 Sin embargo, esto no significa que Hume rechace el conocimiento científico. Todo lo contrario, es un filósofo ilustrado que valora la ciencia y la investigación. Aunque, al reducir el conocimiento a la experiencia, pone en cuestión no solo la metafísica, sino también la validez universal y necesaria de la ciencia. Si la causalidad no es más que un hábito, entonces las leyes científicas no expresan una necesidad objetiva, sino una regularidad observada. La razón pierde así su capacidad de fundamentar conocimientos necesarios.
 
-## 3. Giro copernicano de Kant
+## 2. Kant y las condiciones del conocimiento
+
+### Giro copernicano de Kant
 
 El racionalismo había confiado en la razón para conocer realidades metafísicas, pero lo había hecho sin someterla a crítica, cayendo en el dogmatismo. El empirismo, en cambio, había mostrado los límites del conocimiento, pero al precio de desembocar en el escepticismo. Ni uno ni otro ofrecen una solución satisfactoria.
 
@@ -58,7 +62,7 @@ El conocimiento, por tanto, no es una copia pasiva de lo real. El sujeto no se l
 
 Este giro tiene una consecuencia importante para la metafísica. Si conocemos solo aquello que aparece bajo las condiciones del sujeto, no podemos pretender conocer directamente la realidad en sí misma. La metafísica tradicional, que aspiraba a saber qué son el alma, el mundo y Dios en sí mismos, no es posible.
 
-## 4. Los juicios sintéticos a priori
+### Los juicios sintéticos a priori
 
 Para abordar el problema del conocimiento, Kant lleva a cabo un análisis trascendental, cuyo objetivo no es el estudio de los objetos, sino de nuestra facultad de conocer. Su pregunta fundamental es: ¿cómo son posibles los juicios sintéticos a priori en la ciencia?
 
@@ -68,7 +72,7 @@ En segundo lugar, distingue entre juicios a priori y juicios a posteriori, segú
 
 La ciencia utiliza juicios que amplían el conocimiento y, a la vez, son universales y necesarios, es decir, son sintéticos a priori. Un ejemplo es “7 + 5 = 12”, que no se obtiene por simple análisis del concepto, y sin embargo es universal y necesario. Otro ejemplo es “todo lo que sucede tiene una causa”. En este caso, el concepto de “causa” no está contenido en el de “suceso”, por lo que el juicio es sintético; pero tampoco procede de la experiencia, ya que no observamos la necesidad de la conexión causal, sino solo la sucesión de fenómenos. Según Kant, este principio es a priori y expresa una condición que el entendimiento impone para poder ordenar la experiencia.
 
-## 5. La sensibilidad: espacio y tiempo
+### La sensibilidad: espacio y tiempo
 
 Esto plantea una cuestión fundamental: ¿cómo es posible que el conocimiento dependa de la experiencia y, al mismo tiempo, contenga elementos a priori? Para responder a este problema, Kant analiza las facultades que intervienen en el conocimiento. En concreto, distingue entre la sensibilidad y el entendimiento, que cumplen funciones diferentes pero complementarias.
 
@@ -80,7 +84,7 @@ El espacio y el tiempo no son, por tanto, realidades independientes que existan 
 
 Esta tesis permite a Kant explicar por qué las matemáticas son posibles como ciencia. La geometría se fundamenta en el espacio y la aritmética en el tiempo. Dado que ambas son formas a priori, las proposiciones matemáticas no dependen de la experiencia, sino que poseen validez universal y necesaria.
 
-## 6. El entendimiento y las categorías
+### El entendimiento y las categorías
 
 Ahora bien, la sensibilidad por sí sola no basta para el conocimiento. Nos proporciona una multiplicidad de intuiciones ordenadas en el espacio y en el tiempo, pero todavía no constituye un objeto de experiencia en sentido estricto. Para que lo dado en la intuición pueda ser conocido como objeto, es necesario que esa multiplicidad sea unificada mediante conceptos. Sin esta síntesis, habría representaciones sensibles, pero no conocimiento objetivo.
 
@@ -92,7 +96,9 @@ En este punto se sitúa la respuesta de Kant a Hume. La causalidad no procede de
 
 Por eso Kant afirma que las intuiciones sin conceptos son ciegas y los conceptos sin intuiciones están vacíos.
 
-## 7. La razón y sus ideas
+## 3. Los límites de la razón
+
+### La razón y sus ideas
 
 Una vez constituido el conocimiento de los objetos de experiencia mediante la sensibilidad y el entendimiento, la razón permite enlazar los juicios y conducirlos hacia una unidad cada vez más amplia y sistemática. La razón opera mediante inferencias y, en este proceso, busca siempre condiciones más generales que expliquen los conocimientos ya adquiridos.
 
@@ -100,7 +106,7 @@ Sin embargo, esta búsqueda no se detiene en la experiencia. La razón posee una
 
 Estas ideas no proceden de la experiencia ni corresponden a objetos que puedan ser dados en la intuición sensible. No tenemos experiencia del mundo como totalidad, ni del alma como sustancia simple, ni de Dios como ser supremo. Por ello, no pueden dar lugar a conocimiento científico. El problema aparece cuando la razón las toma como si fueran objetos reales y pretende conocerlas teóricamente. En ese momento surge la ilusión trascendental, un error que consiste en extender los principios del pensamiento más allá de los límites de la experiencia.
 
-## 8. Crítica a la metafísica: Fenómeno y noúmeno
+### Crítica a la metafísica: Fenómeno y noúmeno
 
 Este límite se comprende a partir de la distinción entre fenómeno y noúmeno. El fenómeno es el objeto tal como aparece al sujeto, es decir, tal como está configurado por las formas de la sensibilidad (espacio y tiempo) y por las categorías del entendimiento. Todo conocimiento posible se refiere a este ámbito. El noúmeno, o cosa en sí, designa aquello que existiría independientemente de nuestras condiciones de conocimiento. No es un objeto que podamos conocer, sino un concepto límite que señala el alcance de nuestra facultad cognoscitiva.
 
@@ -108,7 +114,7 @@ Desde esta perspectiva, Kant no niega la existencia de lo que está más allá d
 
 De este modo, la crítica kantiana no elimina la metafísica, sino que redefine su función. La metafísica no puede ser una ciencia si pretende conocer realidades suprasensibles, como el alma, el mundo o Dios. Sin embargo, puede convertirse en una reflexión crítica sobre la razón, sus límites y sus posibilidades. Su tarea ya no es describir la realidad última, sino esclarecer qué podemos conocer, cómo lo conocemos y por qué no podemos ir más allá de ciertos límites.
 
-## 9. La razón práctica y la dimensión moral
+## 4. La razón práctica y la dimensión moral
 
 Ahora bien, que la razón teórica no pueda conocer estas realidades no significa que carezcan de valor. La razón humana no solo tiene un uso teórico, orientado al conocimiento, sino también un uso práctico, orientado a la acción. Por eso Kant distingue entre razón teórica y razón práctica.
 
@@ -122,7 +128,7 @@ Esto muestra que el límite del conocimiento no implica una negación de la meta
 
 Por eso Kant no destruye la metafísica, sino que la sitúa en su lugar. Ya no es un saber teórico sobre lo suprasensible, pero sí conserva un sentido práctico, vinculado a la autonomía de la voluntad y a la dignidad de la acción moral.
 
-## 10. Conclusión
+## Conclusión
 
 El debate metafísico moderno culmina en Kant. Frente a la metafísica tradicional, que pretendía conocer directamente la realidad última, Kant propone analizar primero las condiciones del conocimiento.
 
