@@ -39,6 +39,8 @@ HFIL 2BACH - 16 La Ciudad de Dios | https://youtu.be/XETE5s61oU0
 
 ## 8. La necesidad de un fundamento seguro para el conocimiento
 
+Galileo | https://www.youtube.com/watch?v=l59fx7p7VEo
+
 ## 9. El debate metafísico moderno
 
 ## 10. El proyecto ilustrado. Lucha por los derechos
