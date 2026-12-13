@@ -74,7 +74,7 @@ La primacía de la ley refuerza ese orden. Las decisiones personales pueden qued
 
 Aristóteles concede así mayor peso a las condiciones institucionales y sociales de la vida buena, sin prescindir de la virtud de los gobernantes y ciudadanos. La educación, la amistad cívica, los recursos suficientes y una población y un territorio adecuados contribuyen al funcionamiento de la polis. Su propuesta tiene, sin embargo, límites claros: excluye a mujeres y esclavos de la ciudadanía plena y pretende justificar ciertas relaciones de dominio como naturales. El bien común que defiende se refiere a una comunidad políticamente restringida.
 
-## 4. Conclusión: dos respuestas al problema del mejor orden social
+## Conclusión
 
 Platón y Aristóteles coinciden en que la política debe crear las condiciones de una vida buena y que el poder ha de orientarse al bien de la comunidad. Para ambos, la educación y la virtud resultan indispensables. Sus teorías tampoco reconocen una participación igual de todos los habitantes. La justicia política se entiende dentro de organizaciones jerárquicas y de concepciones de la ciudadanía diferentes de las actuales.
 
