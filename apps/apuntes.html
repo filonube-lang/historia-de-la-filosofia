@@ -1,0 +1,235 @@
+<!doctype html>
+<!-- ARCHIVO GENERADO: no lo edites a mano. El contenido está en contenido/ y el diseño en plantillas/banco.html (ver contenido/LEEME.md). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apuntes de filosofía</title>
+<style>
+:root { color-scheme: light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; --small:.875rem; --heading:1.55rem; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
+button, input, select { font:inherit; color:inherit; }
+a { color:inherit; }
+button { cursor:pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
+[hidden] { display:none !important; }
+header { background:#17372e; color:#f8faf2; }
+.masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:8px; }
+h1, h2, h3, p { margin:0; }
+h1, h2, .fragment { font-family:Georgia,serif; }
+h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
+h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
+.action { border:1px solid var(--line); background:var(--white); border-radius:5px; padding:8px 13px; font-size:var(--small); font-weight:600; color:var(--ink); text-decoration:none; display:inline-block; }
+.action:disabled { opacity:.45; cursor:default; }
+.action:hover:not(:disabled) { background:var(--soft); }
+main { display:grid; grid-template-columns:clamp(215px, 22vw, 280px) minmax(0, 1fr); align-items:start; gap:clamp(15px, 2.5vw, 32px); padding:22px clamp(14px, 3vw, 44px) 50px; }
+.controls { position:sticky; top:16px; max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); min-height:0; display:flex; flex-direction:column; gap:12px; }
+.field { min-width:0; }
+.field label { display:block; font-size:var(--small); font-weight:650; margin-bottom:4px; }
+input[type=search], select { width:100%; min-width:0; border:1px solid #9faea2; border-radius:5px; background:var(--white); padding:9px 12px; }
+select { padding:8px 9px; font-size:var(--small); font-weight:550; }
+#result-count { display:block; font-size:var(--small); color:var(--muted); min-height:1.5em; }
+.text-list { display:flex; flex-direction:column; overflow:auto; min-height:0; border-top:1px solid var(--line); }
+.group-title { padding:12px 10px 5px; font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.text-item { display:block; flex:none; width:100%; min-height:40px; overflow-wrap:anywhere; padding:7px 10px; font-size:var(--small); border-bottom:1px solid var(--line); text-decoration:none; }
+.text-item:hover { background:#edf0e9; }
+.text-item[aria-current="true"] { background:var(--soft); color:#143f30; font-weight:650; box-shadow:inset 3px 0 var(--green); }
+.text-item:focus-visible { outline-offset:-3px; }
+.item-context { display:block; font-size:.75rem; font-weight:400; color:var(--muted); margin-top:2px; }
+.empty-list { padding:12px 10px; font-size:var(--small); color:var(--muted); }
+.reader-area { display:grid; min-width:0; gap:18px; }
+.reader { scroll-margin-block-start:18px; padding:clamp(17px,3vw,34px); border:1px solid var(--line); background:var(--white); border-radius:5px; min-width:0; }
+.kicker { color:var(--green); font-size:var(--small); font-weight:650; margin-bottom:6px; }
+.fragment { font-size:1rem; line-height:1.72; margin-top:17px; max-width:72ch; }
+.fragment > p { white-space:pre-wrap; overflow-wrap:anywhere; }
+.fragment > p + p { margin-top:.85em; }
+.fragment > h3 { font-family:"Segoe UI",sans-serif; font-size:1rem; font-weight:700; color:var(--green); margin:1.5em 0 .35em; }
+.pager { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin-top:26px; padding-top:16px; border-top:1px solid var(--line); }
+.empty-reader { color:var(--muted); }
+@media print {
+  header, .controls, .pager { display:none !important; }
+  main { display:block; padding:0; }
+  body { background:#fff; }
+  .reader { border:0; padding:0; }
+}
+@media (max-width:700px) {
+  main { display:block; padding-top:14px; }
+  .controls { position:static; max-height:none; gap:8px; margin-bottom:13px; }
+  .text-list { max-height:230px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="masthead">
+    <h1>Apuntes de filosofía</h1>
+    <nav class="nav-links" aria-label="Navegación"><a class="action" href="../index.html">← Inicio</a></nav>
+  </div>
+</header>
+<main>
+  <aside class="controls" aria-label="Navegación por el contenido">
+    <form class="field" role="search" id="search-form">
+      <label for="query">Buscar en todo el banco</label>
+      <input id="query" type="search" placeholder="Tema, autor o palabra clave" autocomplete="off">
+    </form>
+    <div class="field">
+      <label for="topic">Tema</label>
+      <select id="topic"></select>
+    </div>
+    <span id="result-count" aria-live="polite"></span>
+    <div class="text-list" id="list" role="group" aria-label="Contenido del tema"></div>
+  </aside>
+  <section class="reader-area" aria-label="Lectura"><article class="reader" id="reader"></article></section>
+</main>
+<script id="data" type="application/json">{"topics":["Cosmovisión mítica y explicación filosófica.","El problema de la realidad en los presocráticos","Filosofía y ciudadanía en la Ilustración griega.","La antropología en la filosofía clásica.","La discusión ética.","El debate político.","La asimilación de la filosofía griega por la teología medieval","La necesidad de un fundamento seguro para el conocimiento","El debate metafísico moderno","El proyecto ilustrado. Lucha por los derechos","Filosofía de la sospecha","El desarrollo del feminismo"],"kinds":[{"id":"apunte","singular":"Apuntes","plural":"Apuntes"}],"vacio":"Todavía no hay apuntes publicados.","entries":[]}</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const data = JSON.parse(byId('data').textContent);
+const entries = data.entries;
+const kinds = data.kinds;
+const query = byId('query');
+const topicSelect = byId('topic');
+const list = byId('list');
+const reader = byId('reader');
+const normalize = value => value.toLocaleLowerCase('es').normalize('NFD')
+  .replace(/(?!̃)\p{M}/gu, '').normalize('NFC').replace(/\s+/g, ' ').trim();
+const topicOf = entry => entry.topics[0];
+const kindOf = entry => kinds.find(kind => kind.id === entry.kind);
+const searchText = entry => normalize([entry.title, ...entry.paragraphs, data.topics[topicOf(entry) - 1]].join(' '));
+const searchable = new Map(entries.map(entry => [entry.id, searchText(entry)]));
+const link = entry => '#e-' + encodeURIComponent(entry.id);
+
+let topic = 1;
+let selected = null;
+let visible = [];
+
+function element(tag, value = '', className = '') {
+  const node = document.createElement(tag);
+  if (value) node.textContent = value;
+  if (className) node.className = className;
+  return node;
+}
+// Texto con *cursiva* entre asteriscos.
+function styled(node, value) {
+  for (const [index, part] of value.split(/\*([^*]+)\*/).entries()) {
+    if (!part) continue;
+    node.append(index % 2 ? element('em', part) : document.createTextNode(part));
+  }
+  return node;
+}
+
+function entriesOfTopic(n) { return entries.filter(entry => topicOf(entry) === n); }
+
+function computeVisible() {
+  const words = normalize(query.value).split(' ').filter(Boolean);
+  const base = words.length
+    ? entries.filter(entry => words.every(word => searchable.get(entry.id).includes(word)))
+    : entriesOfTopic(topic);
+  // Se agrupan por tipo, en el orden de data.kinds.
+  visible = kinds.flatMap(kind => base.filter(entry => entry.kind === kind.id));
+  return words.length > 0;
+}
+
+function renderTopics() {
+  topicSelect.replaceChildren();
+  data.topics.forEach((name, index) => {
+    const count = entriesOfTopic(index + 1).length;
+    const option = element('option', (index + 1) + '. ' + name + (count ? '' : ' (sin contenido)'));
+    option.value = String(index + 1);
+    topicSelect.append(option);
+  });
+  topicSelect.value = String(topic);
+}
+
+function renderList(searching) {
+  list.replaceChildren();
+  const count = byId('result-count');
+  if (!visible.length) {
+    count.textContent = searching ? 'Sin resultados' : '';
+    list.append(element('p', searching ? 'Ninguna entrada coincide con la búsqueda.' : 'Todavía no hay contenido en este tema.', 'empty-list'));
+    return;
+  }
+  count.textContent = searching
+    ? visible.length + (visible.length === 1 ? ' resultado' : ' resultados')
+    : visible.length + (visible.length === 1 ? ' entrada en este tema' : ' entradas en este tema');
+  let lastKind = null;
+  for (const entry of visible) {
+    if (kinds.length > 1 && entry.kind !== lastKind) {
+      list.append(element('p', kindOf(entry).plural, 'group-title'));
+      lastKind = entry.kind;
+    }
+    const item = element('a', '', 'text-item');
+    item.href = link(entry);
+    item.append(styled(element('span'), entry.title));
+    if (searching) item.append(element('span', 'Tema ' + topicOf(entry) + ' · ' + kindOf(entry).singular, 'item-context'));
+    if (entry.id === selected) item.setAttribute('aria-current', 'true');
+    list.append(item);
+  }
+}
+
+function renderReader() {
+  reader.replaceChildren();
+  const entry = entries.find(item => item.id === selected);
+  if (!entry) {
+    const topicEmpty = entries.length && !query.value.trim() && !visible.length;
+    reader.append(element('p', !entries.length ? data.vacio : topicEmpty ? 'Todavía no hay contenido en este tema.' : 'Elige una entrada de la lista.', 'empty-reader'));
+    return;
+  }
+  reader.append(element('p', kindOf(entry).singular + ' · Tema ' + topicOf(entry) + '. ' + data.topics[topicOf(entry) - 1], 'kicker'));
+  reader.append(styled(element('h2'), entry.title));
+  const body = element('div', '', 'fragment');
+  for (const paragraph of entry.paragraphs) {
+    if (paragraph.startsWith('### ')) body.append(styled(element('h3'), paragraph.slice(4)));
+    else body.append(styled(element('p'), paragraph));
+  }
+  reader.append(body);
+  const position = visible.findIndex(item => item.id === entry.id);
+  const pager = element('div', '', 'pager');
+  for (const [label, target] of [['← Anterior', visible[position - 1]], ['Siguiente →', visible[position + 1]]]) {
+    const button = element(target ? 'a' : 'button', label, 'action');
+    if (target) button.href = link(target); else button.disabled = true;
+    pager.append(button);
+  }
+  if (visible.length > 1) reader.append(pager);
+}
+
+function render() {
+  const searching = computeVisible();
+  if (!visible.some(entry => entry.id === selected)) selected = visible[0]?.id ?? null;
+  renderTopics();
+  renderList(searching);
+  renderReader();
+}
+
+function applyAddress() {
+  const hash = decodeURIComponent(location.hash.slice(1));
+  const asTopic = hash.match(/^tema-(\d+)$/);
+  if (asTopic && data.topics[Number(asTopic[1]) - 1]) {
+    topic = Number(asTopic[1]);
+    query.value = '';
+    selected = null;
+  } else if (hash.startsWith('e-')) {
+    const entry = entries.find(item => item.id === hash.slice(2));
+    if (entry) { topic = topicOf(entry); selected = entry.id; }
+  }
+  render();
+}
+
+query.addEventListener('input', render);
+byId('search-form').addEventListener('submit', event => { event.preventDefault(); });
+topicSelect.addEventListener('change', () => {
+  query.value = '';
+  location.hash = '#tema-' + topicSelect.value;
+});
+window.addEventListener('hashchange', applyAddress);
+
+// Al abrir sin dirección concreta, se empieza por el primer tema que tenga contenido.
+const firstWithContent = data.topics.findIndex((_, index) => entriesOfTopic(index + 1).length);
+if (firstWithContent >= 0) topic = firstWithContent + 1;
+applyAddress();
+</script>
+</body>
+</html>
