@@ -226,6 +226,11 @@ function renderList(searching) {
       test.id = 'test-link';
       count.before(test);
     }
+    byId('videos-link')?.remove();
+    const videos = element('a', 'Vídeos del tema →', 'test-link');
+    videos.id = 'videos-link';
+    videos.href = 'videos.html#tema-' + topic;
+    count.before(videos);
     if (!searching) return;
   }
   if (!visible.length) {
@@ -314,8 +319,7 @@ let reading = null;
 function setQuizVisible(active) {
   quiz.hidden = !active;
   reader.hidden = active;
-  const link = byId('test-link');
-  if (link) link.hidden = active;
+  for (const link of document.querySelectorAll('.controls .test-link')) link.hidden = active;
 }
 function shuffle(items) {
   const copy = items.slice();

@@ -25,6 +25,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONTENIDO = RAIZ / "contenido"
@@ -359,8 +360,39 @@ def escribir_portada():
     guardar(RAIZ / "index.html", portada.replace("{{NAV}}", navegacion("index.html", "apps/")))
 
 
+def leer_videos(temas):
+    ruta = CONTENIDO / "videos.md"
+    videos = {n: [] for n in range(1, len(temas) + 1)}
+    tema = None
+    for i, linea in enumerate(leer(ruta).splitlines(), 1):
+        linea = linea.strip()
+        if not linea or linea.startswith("# "):
+            continue
+        if linea.startswith("## "):
+            m = re.match(r"## (\d+)(?:\.|$)", linea)
+            tema = int(m[1]) if m else None
+            if tema not in videos:
+                error(ruta, i, "Número de tema no válido")
+            continue
+        campos = [parte.strip() for parte in linea.split("|", 2)]
+        if tema not in videos or len(campos) < 2 or not campos[0]:
+            error(ruta, i, "Escribe Título | Enlace bajo el tema correspondiente")
+            continue
+        try:
+            url = urlsplit(campos[1])
+            if url.scheme != "https" or not url.hostname or re.search(r"\s", campos[1]):
+                raise ValueError
+        except ValueError:
+            error(ruta, i, "El vídeo requiere un enlace HTTPS válido")
+            continue
+        videos[tema].append({"title": campos[0], "url": campos[1],
+                             "description": campos[2] if len(campos) == 3 else ""})
+    return videos
+
+
 def main():
     temas = leer_temas()
+    videos = leer_videos(temas)
     titulos = leer_temas("titulos-apuntes.md")
     if len(titulos) != len(temas):
         error(CONTENIDO / "titulos-apuntes.md", None, "Debe haber un título completo por tema")
@@ -424,6 +456,7 @@ def main():
         "TITULO": "Apuntes de filosofía",
         "PLACEHOLDER": "Tema, autor o palabra clave",
     }) and ok
+    ok = escribir_app("videos.html", "videos.html", {"topics": temas, "videos": videos}) and ok
     escribir_portada()
     if errores or not ok:
         print("\n".join(errores), file=sys.stderr)

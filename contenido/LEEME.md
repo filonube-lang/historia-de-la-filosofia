@@ -153,3 +153,9 @@ Los nombres cortos del selector se editan en `temas.md`. El encabezado de cada t
 Los tests se integran en Apuntes. Para añadir uno, crea `contenido/tests/tema-NN.json` siguiendo el ejemplo del tema 01.
 Cada pregunta contiene `q` (enunciado), `o` (cuatro opciones), `a` (posición correcta de 0 a 3 antes de barajar) y `e` (explicación).
 El enlace aparece automáticamente en el tema. Para compartir el test directamente, usa por ejemplo `apps/apuntes.html#test-2`.
+
+## Vídeos por tema
+
+En `contenido/videos.md`, escribe una línea por vídeo bajo el encabezado del tema.
+Usa `Título | Enlace HTTPS | Breve explicación`. Puedes omitir la última barra y la explicación.
+Los vídeos aparecen en el orden de las líneas. Para compartir la página de un tema, usa por ejemplo `apps/videos.html#tema-3`.
