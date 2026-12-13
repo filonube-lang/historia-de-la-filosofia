@@ -42,7 +42,7 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 .reader-area { display:grid; min-width:0; gap:18px; }
 .reader { scroll-margin-block-start:18px; padding:clamp(17px,3vw,34px); border:1px solid var(--line); background:var(--white); border-radius:5px; min-width:0; }
 .kicker { color:var(--green); font-size:var(--small); font-weight:650; margin-bottom:6px; }
-.fragment { font-size:1rem; line-height:1.72; margin-top:17px; max-width:72ch; }
+.fragment { font-size:1rem; line-height:1.72; margin-top:17px; }
 .fragment > p { white-space:pre-wrap; overflow-wrap:anywhere; }
 .fragment > p + p { margin-top:.85em; }
 .fragment > h3 { font-family:"Segoe UI",sans-serif; font-size:1rem; font-weight:700; color:var(--green); margin:1.5em 0 .35em; }
@@ -61,7 +61,7 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
-.notes .reader { max-width:50rem; width:100%; margin:auto; border:0; background:none; padding:12px clamp(4px,2vw,28px); }
+.notes .reader { border:0; background:none; padding:12px clamp(4px,2vw,28px); }
 .notes h2 { font-size:clamp(1.9rem,3.2vw,2.85rem); letter-spacing:-.03em; line-height:1.12; text-wrap:balance; }
 .notes .fragment { font-size:clamp(1.08rem,1.4vw,1.21rem); line-height:1.74; margin-top:1.5em; }
 .notes .fragment h3 {
@@ -73,7 +73,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .notes .kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.75rem; }
 .test-link { display:block; padding:14px 0; border-top:1px solid var(--line); font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
 .test-link:hover { text-decoration:underline; }
-@media screen { .notes main { max-width:78rem; margin:auto; padding-top:clamp(18px,3vw,48px); } }
+@media screen { .notes main { padding-top:clamp(18px,3vw,48px); } }
 </style>
 </head>
 <body>
