@@ -33,6 +33,10 @@ HFIL 2BACH - 12 La política en Aristóteles | https://youtu.be/LEyJuaeFKdI
 
 ## 7. La asimilación de la filosofía griega por la teología medieval
 
+HFIL 2BACH - 13 Dios en Agustín de Hipona | https://youtu.be/JL_FREdcygI
+HFIL 2BACH - 14 La teoría del conocimiento agustiniana | https://youtu.be/xfSAIzIgf9Y
+HFIL 2BACH - 16 La Ciudad de Dios | https://youtu.be/XETE5s61oU0
+
 ## 8. La necesidad de un fundamento seguro para el conocimiento
 
 ## 9. El debate metafísico moderno
