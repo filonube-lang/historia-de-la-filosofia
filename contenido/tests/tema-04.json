@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Qué problema educativo planteó la democracia ateniense?",
+    "o": [
+      "Distinguir entre persuadir y juzgar lo justo",
+      "Elegir entre educación física y música",
+      "Sustituir las leyes por la tradición",
+      "Reservar el debate a los poetas"
+    ],
+    "a": 0,
+    "e": "Hablar bien daba influencia, pero el éxito del discurso no garantizaba la justicia."
+  },
+  {
+    "q": "¿Por qué cuestiona Sócrates el valor de la riqueza por sí sola?",
+    "o": [
+      "Impide cualquier aprendizaje",
+      "Es inaccesible al ciudadano",
+      "Depende de las Ideas matemáticas",
+      "Puede emplearse bien o mal"
+    ],
+    "a": 3,
+    "e": "Lo decisivo es el criterio de quien utiliza esos bienes."
+  },
+  {
+    "q": "¿Qué significa «conócete a ti mismo» en la vida examinada?",
+    "o": [
+      "Clasificar los propios rasgos físicos",
+      "Aceptar las opiniones de la mayoría",
+      "Revisar las creencias que guían la conducta",
+      "Recordar los éxitos personales"
+    ],
+    "a": 2,
+    "e": "La investigación socrática se dirige al modo en que decidimos vivir."
+  },
+  {
+    "q": "Tras reconocer una contradicción, el alumno busca una definición mejor con ayuda de preguntas. ¿Qué practica?",
+    "o": [
+      "Retórica judicial",
+      "Mayéutica",
+      "Reminiscencia sensible",
+      "Imitación poética"
+    ],
+    "a": 1,
+    "e": "La mayéutica ayuda a elaborar una respuesta razonada mediante el diálogo."
+  },
+  {
+    "q": "¿Qué permite a Platón juzgar acciones distintas como más o menos justas?",
+    "o": [
+      "La antigüedad de cada costumbre",
+      "Su relación con la Idea de Justicia",
+      "El número de quienes las aprueban",
+      "La intensidad del sentimiento que producen"
+    ],
+    "a": 1,
+    "e": "La Idea proporciona un criterio estable para comparar casos cambiantes."
+  },
+  {
+    "q": "¿Qué expresa la participación platónica?",
+    "o": [
+      "La dependencia de lo sensible respecto de las Ideas",
+      "La creación de las Ideas por los sentidos",
+      "La igualdad entre copia y modelo",
+      "La elección política de los gobernantes"
+    ],
+    "a": 0,
+    "e": "La participación explica por qué las cosas son lo que son."
+  },
+  {
+    "q": "¿Por qué compara Platón el Bien con el sol?",
+    "o": [
+      "Produce las imágenes de la imaginación",
+      "Convierte la opinión en percepción",
+      "Explica el movimiento de los astros",
+      "Hace inteligibles las Ideas y fundamenta su ser"
+    ],
+    "a": 3,
+    "e": "La función de la luz en la visión sirve de analogía para la del Bien en el conocimiento."
+  },
+  {
+    "q": "En la clasificación platónica, ¿qué distingue observar una sombra de observar el objeto que la proyecta?",
+    "o": [
+      "Ciencia frente a opinión",
+      "Dialéctica frente a cálculo",
+      "Conjetura frente a creencia",
+      "Creencia frente a intuición del Bien"
+    ],
+    "a": 2,
+    "e": "Ambos grados pertenecen a la opinión, pero uno trata de imágenes y el otro de cosas sensibles."
+  },
+  {
+    "q": "¿Qué presupone la anámnesis platónica?",
+    "o": [
+      "Los sentidos captan directamente lo universal",
+      "Las Ideas cambian con la experiencia",
+      "El alma conoció las Ideas antes de nacer",
+      "El alma nace al aprender a hablar"
+    ],
+    "a": 2,
+    "e": "Los ejemplos sensibles despiertan el recuerdo de un conocimiento anterior."
+  },
+  {
+    "q": "¿En qué se apoya el argumento platónico de la simplicidad?",
+    "o": [
+      "La materia se reproduce indefinidamente",
+      "Lo simple carece de partes que puedan separarse",
+      "La memoria conserva todos los recuerdos",
+      "El cuerpo participa de la eternidad del alma"
+    ],
+    "a": 1,
+    "e": "Platón contrasta la descomposición corporal con la naturaleza simple del alma."
+  },
+  {
+    "q": "¿Qué designa la metempsicosis?",
+    "o": [
+      "El paso del alma a otro cuerpo",
+      "La división de la razón en facultades",
+      "La adquisición de conceptos por abstracción",
+      "La transformación de una opinión en ciencia"
+    ],
+    "a": 0,
+    "e": "La reencarnación presupone que el alma sobrevive a la muerte corporal."
+  },
+  {
+    "q": "¿Qué representa el auriga en el carro alado?",
+    "o": [
+      "El deseo de satisfacción corporal",
+      "La fuerza del reconocimiento social",
+      "La materia que compone el cuerpo",
+      "La razón que orienta las tendencias del alma"
+    ],
+    "a": 3,
+    "e": "Conducir los caballos simboliza la tarea de gobernar impulsos diferentes."
+  },
+  {
+    "q": "¿Qué ilustra el ascenso del prisionero fuera de la caverna?",
+    "o": [
+      "El abandono de toda actividad racional",
+      "La aceptación de las sombras por costumbre",
+      "La formación del cuerpo mediante hábitos",
+      "La reorientación del alma hacia lo inteligible"
+    ],
+    "a": 3,
+    "e": "La educación transforma la dirección de la mirada y exige superar las apariencias."
+  },
+  {
+    "q": "Una persona cambia de lugar sin dejar de ser ella misma. ¿Qué ha cambiado según Aristóteles?",
+    "o": [
+      "La sustancia individual",
+      "La forma sustancial",
+      "Un accidente",
+      "La especie"
+    ],
+    "a": 2,
+    "e": "La localización puede variar mientras persiste el mismo sujeto."
+  },
+  {
+    "q": "¿Qué añade la forma aristotélica a la materia de un organismo?",
+    "o": [
+      "Una imagen exterior separada",
+      "La organización que permite sus funciones",
+      "Otra porción de materia",
+      "Un alma que lo maneja desde fuera"
+    ],
+    "a": 1,
+    "e": "La forma explica la unidad funcional del viviente."
+  },
+  {
+    "q": "Alguien capaz de aprender música llega a tocar una melodía. ¿Qué distinción lo explica?",
+    "o": [
+      "Potencia y acto",
+      "Opinión y conjetura",
+      "Sustancia y sombra",
+      "Materia y extensión"
+    ],
+    "a": 0,
+    "e": "Una capacidad real se actualiza al ejercerse."
+  },
+  {
+    "q": "¿Qué pregunta busca la causa final del ojo?",
+    "o": [
+      "¿Para qué sirve?",
+      "¿De qué tejidos consta?",
+      "¿Cómo se ha formado?",
+      "¿Qué estructura tiene?"
+    ],
+    "a": 0,
+    "e": "La causa final explica una estructura por la función a la que se orienta."
+  },
+  {
+    "q": "¿Por qué un ser vivo dormido sigue teniendo alma para Aristóteles?",
+    "o": [
+      "Está pensando de forma consciente",
+      "Recuerda las Ideas durante el sueño",
+      "Su alma se separa temporalmente",
+      "Conserva organizadas sus capacidades vitales"
+    ],
+    "a": 3,
+    "e": "El acto primero consiste en poseer las capacidades del viviente aunque no se ejerzan todas ahora."
+  },
+  {
+    "q": "¿Qué función comparten una planta, un gato y una persona?",
+    "o": [
+      "Percepción sensible",
+      "Deliberación",
+      "Nutrición",
+      "Imaginación"
+    ],
+    "a": 2,
+    "e": "La función vegetativa es común a los seres vivos."
+  },
+  {
+    "q": "¿Cómo llega Aristóteles al concepto universal a partir de individuos distintos?",
+    "o": [
+      "Recordando un modelo contemplado antes de nacer",
+      "Abstrayendo lo esencial desde la experiencia",
+      "Sumando todas las diferencias accidentales",
+      "Prescindiendo de la percepción desde el inicio"
+    ],
+    "a": 1,
+    "e": "El entendimiento reconoce lo común en los casos que aportan los sentidos."
+  }
+]

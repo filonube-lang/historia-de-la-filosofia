@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Qué une a Marx, Nietzsche y Freud bajo la expresión «filosofía de la sospecha»?",
+    "o": [
+      "Defienden un mismo programa político",
+      "Explican toda conducta por la economía",
+      "Confían en la transparencia de la conciencia",
+      "Investigan fuerzas ocultas tras las creencias conscientes"
+    ],
+    "a": 3,
+    "e": "Ricoeur agrupa tres maneras de cuestionar las explicaciones que damos por evidentes."
+  },
+  {
+    "q": "¿Qué descubre Freud tras decisiones aparentemente conscientes?",
+    "o": [
+      "Relaciones de producción",
+      "Valores aristocráticos",
+      "Motivaciones inconscientes",
+      "Categorías a priori"
+    ],
+    "a": 2,
+    "e": "La sospecha freudiana se dirige al interior del sujeto."
+  },
+  {
+    "q": "¿Qué conserva Marx de Hegel al invertir su perspectiva idealista?",
+    "o": [
+      "La prioridad del Espíritu",
+      "La dinámica dialéctica de las contradicciones",
+      "La independencia de las ideas respecto de la economía",
+      "La historia como sucesión azarosa"
+    ],
+    "a": 1,
+    "e": "Marx sitúa la contradicción histórica en las condiciones materiales de vida."
+  },
+  {
+    "q": "¿Por qué tiene el trabajo un sentido antropológico en Marx?",
+    "o": [
+      "Al transformar la naturaleza nos transformamos",
+      "Toda actividad humana recibe un salario",
+      "El consumo define la esencia humana",
+      "El intercambio elimina la creatividad"
+    ],
+    "a": 0,
+    "e": "El trabajo puede expresar capacidades humanas creativas que exceden el empleo asalariado."
+  },
+  {
+    "q": "Una obrera fabrica objetos que se le enfrentan como riqueza ajena. ¿Qué ilustra?",
+    "o": [
+      "Alienación respecto del producto",
+      "Autorrealización en el trabajo",
+      "Superación de las clases",
+      "Apropiación colectiva"
+    ],
+    "a": 0,
+    "e": "El objeto producido pertenece a otro y deja de ser expresión propia de la trabajadora."
+  },
+  {
+    "q": "¿Dónde localiza Marx la raíz de la alienación económica capitalista?",
+    "o": [
+      "En la existencia de necesidades materiales",
+      "En la diversidad de capacidades individuales",
+      "En la mera transformación de la naturaleza",
+      "En la propiedad privada de los medios de producción"
+    ],
+    "a": 3,
+    "e": "La separación entre productores y medios de producción condiciona el trabajo asalariado."
+  },
+  {
+    "q": "¿Qué pertenece a la infraestructura en el materialismo histórico?",
+    "o": [
+      "La legislación civil",
+      "Las doctrinas religiosas",
+      "Las relaciones de producción",
+      "Las teorías jurídicas"
+    ],
+    "a": 2,
+    "e": "La base económica comprende fuerzas productivas y relaciones de producción."
+  },
+  {
+    "q": "Una desigualdad histórica se presenta como natural y beneficiosa para todos. ¿Qué función cumple ese discurso?",
+    "o": [
+      "Técnica",
+      "Ideológica",
+      "Contemplativa",
+      "Estética"
+    ],
+    "a": 1,
+    "e": "La ideología puede legitimar intereses de clase presentándolos como universales."
+  },
+  {
+    "q": "¿Qué impulsa los cambios históricos según Marx?",
+    "o": [
+      "La evolución autónoma de las religiones",
+      "La lucha entre clases con intereses opuestos",
+      "El despliegue exclusivo de una idea",
+      "El talento aislado de los gobernantes"
+    ],
+    "a": 1,
+    "e": "Las tensiones materiales enfrentan a grupos situados de modo distinto en la producción."
+  },
+  {
+    "q": "Si el trabajo añade 120 euros de valor y el salario equivale a 80, ¿qué plusvalía resulta en este ejemplo simplificado?",
+    "o": [
+      "40 euros",
+      "80 euros",
+      "120 euros",
+      "200 euros"
+    ],
+    "a": 0,
+    "e": "La diferencia entre el nuevo valor producido y el salario es 120 menos 80."
+  },
+  {
+    "q": "¿Por qué acabaría la lucha de clases en el horizonte comunista de Marx?",
+    "o": [
+      "Los salarios aumentarían por decreto",
+      "La competencia privada se intensificaría",
+      "El trabajo humano dejaría de existir",
+      "Desaparecería la división entre propietarios y trabajadores"
+    ],
+    "a": 3,
+    "e": "La propiedad común de los medios de producción eliminaría la base del antagonismo de clase."
+  },
+  {
+    "q": "¿Qué pregunta es propia de la genealogía nietzscheana?",
+    "o": [
+      "¿Qué Idea eterna reproduce este valor?",
+      "¿Qué ley matemática demuestra este deber?",
+      "¿En qué condiciones surgió este valor y a quién favorece?",
+      "¿Qué definición acepta todo el mundo?"
+    ],
+    "a": 2,
+    "e": "La genealogía reconstruye la procedencia y la función vital de los valores."
+  },
+  {
+    "q": "¿Qué objeta Nietzsche al uso de un concepto que reúne muchas hojas distintas bajo una sola palabra?",
+    "o": [
+      "Que conserva todos los detalles de cada hoja",
+      "Que impide cualquier comunicación",
+      "Que borra diferencias entre casos singulares",
+      "Que reproduce una esencia eterna"
+    ],
+    "a": 2,
+    "e": "El concepto es útil porque iguala realidades diferentes, pero puede ocultar esa operación."
+  },
+  {
+    "q": "¿Implica el perspectivismo que todas las interpretaciones valen igual?",
+    "o": [
+      "Sí, porque ninguna tiene consecuencias",
+      "No, pueden ser más o menos fecundas para la vida",
+      "No, una perspectiva carece de punto de vista",
+      "Sí, porque todas son verdades absolutas"
+    ],
+    "a": 1,
+    "e": "Nietzsche permite valorar la riqueza de una interpretación sin exigir una mirada absoluta."
+  },
+  {
+    "q": "¿Por qué critica Nietzsche el dualismo platónico?",
+    "o": [
+      "Subordina el devenir sensible a un mundo superior",
+      "Otorga demasiado valor a la experiencia corporal",
+      "Niega la existencia de verdades eternas",
+      "Reduce el conocimiento a metáforas"
+    ],
+    "a": 0,
+    "e": "Al privilegiar lo inmutable se devalúa la vida cambiante."
+  },
+  {
+    "q": "¿Qué papel desempeña el resentimiento en la moral de esclavos?",
+    "o": [
+      "Fomenta la afirmación espontánea de la fuerza",
+      "Elimina toda distinción entre bien y mal",
+      "Fundamenta el método científico",
+      "Invierte los valores de quienes se consideran fuertes"
+    ],
+    "a": 3,
+    "e": "La reacción contra los poderosos convierte sus cualidades en vicios y la debilidad en mérito."
+  },
+  {
+    "q": "¿Qué crisis expresa la muerte de Dios?",
+    "o": [
+      "La desaparición física de los creyentes",
+      "La demostración científica de una religión",
+      "El retorno de la metafísica platónica",
+      "La pérdida de fundamento de los valores supremos"
+    ],
+    "a": 3,
+    "e": "El nihilismo surge cuando los valores heredados pierden su autoridad."
+  },
+  {
+    "q": "¿Qué busca la transvaloración vinculada a la voluntad de poder?",
+    "o": [
+      "Restaurar las normas por obediencia",
+      "Dominar políticamente a los demás",
+      "Crear valores que afirmen la vida",
+      "Renunciar a toda capacidad de elegir"
+    ],
+    "a": 2,
+    "e": "La superación de valores heredados abre espacio a una creación propia."
+  },
+  {
+    "q": "¿Qué actitud ante el eterno retorno expresa el amor fati?",
+    "o": [
+      "Aceptar repetir solo los momentos felices",
+      "Querer la propia vida incluso con sus sufrimientos",
+      "Confiar en una compensación futura",
+      "Resignarse por miedo al castigo"
+    ],
+    "a": 1,
+    "e": "La repetición de cada instante pone a prueba la afirmación de la existencia entera."
+  },
+  {
+    "q": "¿Qué puede hacer el niño de las metamorfosis que todavía no logra el león?",
+    "o": [
+      "Crear valores nuevos",
+      "Cargar con los deberes recibidos",
+      "Rebelarse contra el mandato",
+      "Destruir los antiguos valores"
+    ],
+    "a": 0,
+    "e": "El camello soporta, el león se libera y el niño inaugura una creación afirmativa."
+  }
+]

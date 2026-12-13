@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Por qué cobra importancia la búsqueda de serenidad en el helenismo?",
+    "o": [
+      "Se amplía el gobierno directo ciudadano",
+      "Desaparece la diversidad cultural",
+      "Se restaura la democracia ateniense",
+      "Disminuye la autonomía política de la polis"
+    ],
+    "a": 3,
+    "e": "La inseguridad política impulsa la búsqueda de orientación individual."
+  },
+  {
+    "q": "¿Qué actitud caracteriza al cinismo antiguo?",
+    "o": [
+      "Acumular bienes para asegurar la paz",
+      "Buscar prestigio en la corte",
+      "Reducir necesidades y cuestionar convenciones",
+      "Subordinar la felicidad al éxito público"
+    ],
+    "a": 2,
+    "e": "Los cínicos defienden la autosuficiencia mediante una vida sencilla."
+  },
+  {
+    "q": "¿Qué escuela conectó especialmente con el ideal romano del deber?",
+    "o": [
+      "Epicureísmo",
+      "Estoicismo",
+      "Escepticismo",
+      "Neoplatonismo"
+    ],
+    "a": 1,
+    "e": "La disciplina y el gobierno racional de uno mismo encajaban en ese ideal."
+  },
+  {
+    "q": "¿Qué tarea emprendió Filón de Alejandría?",
+    "o": [
+      "Interpretar la tradición judía mediante la filosofía griega",
+      "Ordenar los tratados de Aristóteles",
+      "Fundar la escuela estoica",
+      "Editar las Enéadas"
+    ],
+    "a": 0,
+    "e": "Filón anticipa el encuentro entre revelación y pensamiento griego."
+  },
+  {
+    "q": "¿De dónde procede la multiplicidad para Plotino?",
+    "o": [
+      "De la emanación a partir del Uno",
+      "De una combinación azarosa de átomos",
+      "De dos principios igualmente absolutos",
+      "Del conflicto entre ciudades"
+    ],
+    "a": 0,
+    "e": "Los niveles de realidad proceden de una fuente originaria sin agotarla."
+  },
+  {
+    "q": "¿Qué función cumple el Alma del Mundo en Plotino?",
+    "o": [
+      "Sustituir al Uno como origen",
+      "Separar el intelecto de las Ideas",
+      "Crear el Uno desde la materia",
+      "Vincular lo inteligible y lo físico"
+    ],
+    "a": 3,
+    "e": "El Alma contempla las Ideas y comunica orden y vida a la naturaleza."
+  },
+  {
+    "q": "¿Qué muestra la coincidencia histórica de Hipatia y Agustín?",
+    "o": [
+      "El fin de la filosofía antes del cristianismo",
+      "La desaparición de las escuelas griegas en el siglo I",
+      "La convivencia de tradiciones filosóficas distintas",
+      "La unanimidad religiosa del mundo romano"
+    ],
+    "a": 2,
+    "e": "La tradición helénica y la reflexión cristiana coincidieron durante la transición."
+  },
+  {
+    "q": "¿Dónde sitúa Agustín los modelos eternos de las criaturas?",
+    "o": [
+      "En la materia sensible",
+      "En la inteligencia divina",
+      "En un ámbito independiente de Dios",
+      "En las convenciones humanas"
+    ],
+    "a": 1,
+    "e": "Adapta las Ideas platónicas a la doctrina de un Dios creador."
+  },
+  {
+    "q": "¿Cómo entiende Agustín el mal en una creación buena?",
+    "o": [
+      "Como sustancia rival de Dios",
+      "Como privación de un bien debido",
+      "Como propiedad esencial del cuerpo",
+      "Como Idea eterna del mal"
+    ],
+    "a": 1,
+    "e": "Una carencia explica el defecto sin convertirlo en una realidad creada por Dios."
+  },
+  {
+    "q": "¿Qué certeza resiste incluso si me equivoco, según Agustín?",
+    "o": [
+      "Existo mientras me equivoco",
+      "Mis sentidos son infalibles",
+      "Conozco todas las causas",
+      "El mundo carece de cambio"
+    ],
+    "a": 0,
+    "e": "Para errar tiene que existir alguien que yerra."
+  },
+  {
+    "q": "¿Qué explica la iluminación agustiniana?",
+    "o": [
+      "La formación de imágenes sensibles",
+      "La memoria de vidas anteriores",
+      "La transmisión oral de dogmas",
+      "El reconocimiento de verdades eternas"
+    ],
+    "a": 3,
+    "e": "La luz divina permite al entendimiento reconocer verdades superiores a una mente cambiante."
+  },
+  {
+    "q": "¿Qué facultades reflejan la Trinidad en el alma según Agustín?",
+    "o": [
+      "Sensación, imaginación y movimiento",
+      "Razón, ánimo y apetito",
+      "Memoria, entendimiento y voluntad",
+      "Nutrición, percepción y razón"
+    ],
+    "a": 2,
+    "e": "Son tres operaciones distintas de una misma alma."
+  },
+  {
+    "q": "¿Qué significa amar de manera ordenada para Agustín?",
+    "o": [
+      "Apreciar todos los bienes por igual",
+      "Rechazar toda criatura por ser material",
+      "Dar a cada bien su valor y orientar el amor a Dios",
+      "Convertir el éxito político en fin último"
+    ],
+    "a": 2,
+    "e": "El desorden aparece al preferir un bien inferior al supremo."
+  },
+  {
+    "q": "¿Por qué tiene sentido hablar de responsabilidad moral en Agustín?",
+    "o": [
+      "El mal obliga físicamente a actuar",
+      "La voluntad puede elegir bienes inferiores",
+      "La gracia suprime toda elección",
+      "La conducta depende del destino astral"
+    ],
+    "a": 1,
+    "e": "El libre albedrío permite dirigir mal la voluntad y la gracia ayuda a orientarla."
+  },
+  {
+    "q": "¿Qué distingue las dos ciudades agustinianas?",
+    "o": [
+      "El amor que orienta a sus miembros",
+      "Su frontera geográfica",
+      "El idioma de sus habitantes",
+      "Su régimen jurídico"
+    ],
+    "a": 0,
+    "e": "Cada comunidad se define por aquello que toma como fin último."
+  },
+  {
+    "q": "¿Qué bien puede procurar el Estado en Agustín?",
+    "o": [
+      "La salvación eterna",
+      "La iluminación intelectual",
+      "La impecabilidad moral",
+      "La paz terrenal"
+    ],
+    "a": 3,
+    "e": "El orden civil tiene un alcance temporal y limitado."
+  },
+  {
+    "q": "¿Qué favoreció la recuperación medieval de Aristóteles en Occidente?",
+    "o": [
+      "La prohibición de las universidades",
+      "La desaparición de la lógica",
+      "El abandono del contacto entre culturas",
+      "La traducción de textos y comentarios"
+    ],
+    "a": 3,
+    "e": "Los centros de traducción ampliaron las fuentes disponibles para la escolástica."
+  },
+  {
+    "q": "¿Cómo se relacionan fe y razón en Agustín?",
+    "o": [
+      "La razón vuelve innecesaria la fe",
+      "La fe excluye cualquier reflexión",
+      "Creer y comprender se apoyan mutuamente",
+      "Ambas investigan ámbitos sin contacto"
+    ],
+    "a": 2,
+    "e": "La razón prepara la adhesión y profundiza en lo creído."
+  },
+  {
+    "q": "¿Qué distingue Tomás de Aquino al hablar de creación?",
+    "o": [
+      "Materia y mal como principios eternos",
+      "Dependencia de Dios y comienzo temporal",
+      "Fe y razón como verdades contradictorias",
+      "Dos causas primeras independientes"
+    ],
+    "a": 1,
+    "e": "La dependencia puede argumentarse racionalmente, mientras que el inicio temporal se acepta por fe."
+  },
+  {
+    "q": "¿Qué cambio introduce Ockham en la teología racional?",
+    "o": [
+      "Restringe las verdades demostrables acerca de Dios",
+      "Demuestra racionalmente toda la revelación",
+      "Identifica la experiencia con la fe",
+      "Elimina el valor de los argumentos"
+    ],
+    "a": 0,
+    "e": "Su criterio de demostración separa más estrictamente lo probado de lo revelado."
+  }
+]

@@ -1,4 +1,4 @@
-## El debate metafísico moderno. La filosofía crítica de Immanuel Kant y el problema de la metafísica como saber
+## Introducción
 
 La metafísica es una de las ramas más antiguas de la filosofía. Su objetivo es comprender la naturaleza de la realidad y determinar qué existe realmente. Por eso no se limita a describir fenómenos concretos, como hacen las ciencias particulares, sino que aspira a pensar el ser en general y las condiciones más profundas de todo lo real. Los filósofos antiguos y medievales la consideraban la forma de saber más elevada, ya que intentaba explicar el origen, la estructura y el sentido de la realidad.
 

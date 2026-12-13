@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Qué distingue la investigación ética de la descripción de costumbres?",
+    "o": [
+      "Enumera conductas frecuentes",
+      "Pregunta cómo debemos vivir",
+      "Registra cambios lingüísticos",
+      "Clasifica leyes vigentes"
+    ],
+    "a": 1,
+    "e": "La ética busca razones para preferir unas formas de vida a otras."
+  },
+  {
+    "q": "¿Qué significa areté en su sentido general?",
+    "o": [
+      "Excelencia",
+      "Satisfacción",
+      "Obediencia",
+      "Prestigio"
+    ],
+    "a": 0,
+    "e": "La virtud consiste en desarrollar bien las capacidades propias."
+  },
+  {
+    "q": "¿Por qué una tarde agradable no basta para hablar de eudaimonía?",
+    "o": [
+      "Requiere ausencia de placer",
+      "Equivale a recibir honores",
+      "Depende de una emoción intensa",
+      "Se valora una vida en su conjunto"
+    ],
+    "a": 3,
+    "e": "La felicidad griega alude a vivir bien de manera plena."
+  },
+  {
+    "q": "¿Por qué Sócrates pide definir la valentía tras escuchar varios ejemplos?",
+    "o": [
+      "Desea reunir más anécdotas",
+      "Prefiere la costumbre al razonamiento",
+      "Busca el criterio común a todos",
+      "Quiere medir la fuerza física"
+    ],
+    "a": 2,
+    "e": "Una definición permite reconocer la virtud en situaciones nuevas."
+  },
+  {
+    "q": "¿Cómo explica Sócrates una elección perjudicial?",
+    "o": [
+      "Se conoce plenamente el bien y se rechaza",
+      "La razón carece de función moral",
+      "Se confunde un mal con un bien",
+      "Toda elección depende del azar"
+    ],
+    "a": 2,
+    "e": "El intelectualismo moral atribuye el error práctico a la ignorancia."
+  },
+  {
+    "q": "¿Qué objeción plantea quien reconoce lo correcto y actúa en contra?",
+    "o": [
+      "La virtud no admite ejemplos",
+      "Parece que saber no basta para obrar bien",
+      "Toda ley garantiza la felicidad",
+      "La razón elimina cualquier deseo"
+    ],
+    "a": 1,
+    "e": "La experiencia del conflicto entre juicio y acción cuestiona el intelectualismo."
+  },
+  {
+    "q": "¿Qué camino conduce en Platón hacia la comprensión del Bien?",
+    "o": [
+      "La dialéctica",
+      "La acumulación de placeres",
+      "La imitación de las leyes",
+      "La búsqueda de fama"
+    ],
+    "a": 0,
+    "e": "La dialéctica eleva la razón desde las opiniones hasta las Ideas."
+  },
+  {
+    "q": "¿Qué parte del alma platónica delibera sobre el bien del conjunto?",
+    "o": [
+      "Irascible",
+      "Apetitiva",
+      "Vegetativa",
+      "Racional"
+    ],
+    "a": 3,
+    "e": "Gobernar exige conocer lo conveniente para el alma entera."
+  },
+  {
+    "q": "¿Con qué parte del alma relaciona Platón la indignación?",
+    "o": [
+      "Concupiscible",
+      "Vegetativa",
+      "Nutritiva",
+      "Irascible"
+    ],
+    "a": 3,
+    "e": "El ánimo y la aspiración al reconocimiento pertenecen a la dimensión irascible."
+  },
+  {
+    "q": "¿Qué expresa la templanza en Platón?",
+    "o": [
+      "La superioridad del apetito",
+      "La eliminación del ánimo",
+      "El acuerdo sobre qué debe gobernar",
+      "La búsqueda del honor"
+    ],
+    "a": 2,
+    "e": "El dominio de sí implica concordia entre las partes del alma."
+  },
+  {
+    "q": "Un deseo de riqueza acaba dirigiendo todas las decisiones. ¿Qué diagnosticaría Platón?",
+    "o": [
+      "Prudencia práctica",
+      "Injusticia interior",
+      "Equilibrio de las partes",
+      "Excelencia intelectual"
+    ],
+    "a": 1,
+    "e": "La parte apetitiva ha ocupado el lugar de la razón."
+  },
+  {
+    "q": "¿Qué caracteriza al fin último aristotélico?",
+    "o": [
+      "Se desea por sí mismo",
+      "Sirve para conseguir dinero",
+      "Depende de los aplausos",
+      "Es un medio intercambiable"
+    ],
+    "a": 0,
+    "e": "El fin último da sentido a la cadena de elecciones."
+  },
+  {
+    "q": "¿Exige la autosuficiencia aristotélica vivir sin amigos?",
+    "o": [
+      "No, incluye vínculos y comunidad",
+      "Sí, excluye todo vínculo",
+      "Sí, salvo durante la infancia",
+      "No, porque equivale a riqueza"
+    ],
+    "a": 0,
+    "e": "La vida lograda se evalúa teniendo en cuenta nuestra condición social."
+  },
+  {
+    "q": "¿Qué actividad distingue la función humana según Aristóteles?",
+    "o": [
+      "Nutrirse y crecer",
+      "Percibir estímulos",
+      "Evitar el dolor",
+      "Vivir conforme a la razón"
+    ],
+    "a": 3,
+    "e": "La actividad racional realizada con excelencia fundamenta la felicidad."
+  },
+  {
+    "q": "¿Qué ejemplifica la akrasía?",
+    "o": [
+      "Ignorar por completo una norma",
+      "Deliberar con prudencia",
+      "Ceder al deseo contra el propio juicio",
+      "Actuar por coacción física"
+    ],
+    "a": 2,
+    "e": "La incontinencia muestra cómo una pasión puede interferir en la acción."
+  },
+  {
+    "q": "¿Cómo se adquiere una virtud ética aristotélica?",
+    "o": [
+      "Memorizando una definición",
+      "Practicando repetidamente acciones adecuadas",
+      "Esperando que madure por sí sola",
+      "Contemplando una Idea separada"
+    ],
+    "a": 1,
+    "e": "La repetición forma disposiciones estables del carácter."
+  },
+  {
+    "q": "¿Dar la misma cantidad de dinero es igualmente generoso para cualquiera?",
+    "o": [
+      "Sí, si supera la media",
+      "Depende de recursos y circunstancias",
+      "Sí, si se hace públicamente",
+      "Depende solo de la cantidad"
+    ],
+    "a": 1,
+    "e": "El término medio es relativo a la persona y la situación."
+  },
+  {
+    "q": "¿Qué virtud permite deliberar bien ante un caso concreto?",
+    "o": [
+      "Prudencia",
+      "Templanza",
+      "Valentía",
+      "Generosidad"
+    ],
+    "a": 0,
+    "e": "La prudencia aplica la razón práctica a circunstancias variables."
+  },
+  {
+    "q": "¿Qué papel desempeñan los bienes exteriores en Aristóteles?",
+    "o": [
+      "Constituyen por sí solos la felicidad",
+      "Impiden la vida contemplativa",
+      "Sustituyen una buena educación",
+      "Facilitan el ejercicio de la virtud"
+    ],
+    "a": 3,
+    "e": "Las desgracias graves pueden limitar la posibilidad de actuar bien."
+  },
+  {
+    "q": "¿En qué consiste la vida contemplativa?",
+    "o": [
+      "Disfrutar de placeres sensibles",
+      "Administrar los bienes familiares",
+      "Ejercitar la razón teórica buscando la verdad",
+      "Obtener reconocimiento en la polis"
+    ],
+    "a": 2,
+    "e": "La contemplación desarrolla la actividad intelectual en su dimensión teórica."
+  }
+]

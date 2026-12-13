@@ -146,6 +146,8 @@ En estos tres tipos de documento:
 Con Python instalado, ejecuta `python3 scripts/construir.py` en la carpeta del proyecto. Reconstruye las apps
 y te avisa de cualquier error.
 
+Los nombres cortos del selector se editan en `temas.md`. El encabezado de cada tema en Apuntes se edita en `titulos-apuntes.md`, con la misma numeración.
+
 ## Tests de autoevaluación
 
 Los tests se integran en Apuntes. Para añadir uno, crea `contenido/tests/tema-NN.json` siguiendo el ejemplo del tema 01.

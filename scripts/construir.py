@@ -82,8 +82,8 @@ def numero_de_tema(ruta, n_temas):
     return n
 
 
-def leer_temas():
-    ruta = CONTENIDO / "temas.md"
+def leer_temas(archivo="temas.md"):
+    ruta = CONTENIDO / archivo
     temas = []
     for i, linea in enumerate(leer(ruta).split("\n"), 1):
         if not re.match(r"\s*\d", linea):
@@ -331,6 +331,9 @@ def escribir_portada():
 
 def main():
     temas = leer_temas()
+    titulos = leer_temas("titulos-apuntes.md")
+    if len(titulos) != len(temas):
+        error(CONTENIDO / "titulos-apuntes.md", None, "Debe haber un título completo por tema")
     comentarios = reunir("comentarios", leer_comentarios, temas)
     vocabulario = reunir("vocabulario", leer_vocabulario, temas)
     redacciones = reunir("redacciones", lambda r, t: leer_fichas(r, t, "redaccion"), temas)
@@ -390,6 +393,7 @@ def main():
         "vacio": "Todavía no hay apuntes publicados.",
         "entries": apuntes,
         "tests": tests,
+        "noteTitles": titulos,
     }, {
         "TITULO": "Apuntes de filosofía",
         "PLACEHOLDER": "Tema, autor o palabra clave",

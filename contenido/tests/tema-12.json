@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Qué cuestión impulsó la querella de las mujeres?",
+    "o": [
+      "La capacidad intelectual y moral atribuida a las mujeres",
+      "La necesidad de una moneda europea",
+      "La división de poderes en el Estado",
+      "El origen del trabajo industrial"
+    ],
+    "a": 0,
+    "e": "La polémica discutió las justificaciones de la inferioridad femenina."
+  },
+  {
+    "q": "¿Cómo intervino Christine de Pizan en ese debate?",
+    "o": [
+      "Redactó la declaración de Seneca Falls",
+      "Fundó el sufragismo británico",
+      "Escribió El segundo sexo",
+      "Defendió a las mujeres en La ciudad de las damas"
+    ],
+    "a": 3,
+    "e": "Su obra combate estereotipos misóginos difundidos en la literatura."
+  },
+  {
+    "q": "¿Qué hace Poulain de la Barre con la supuesta inferioridad natural femenina?",
+    "o": [
+      "La deduce de la tradición",
+      "La acepta por consenso",
+      "La somete a duda como prejuicio",
+      "La considera un hecho demostrado"
+    ],
+    "a": 2,
+    "e": "Aplica la crítica cartesiana a una creencia social arraigada."
+  },
+  {
+    "q": "¿Qué contradicción de la Ilustración alimentó las reivindicaciones feministas?",
+    "o": [
+      "Rechazar toda justificación racional",
+      "Proclamar igualdad universal y excluir a las mujeres",
+      "Conceder el sufragio antes de debatirlo",
+      "Suprimir las diferencias educativas de inmediato"
+    ],
+    "a": 1,
+    "e": "El principio de igualdad permitió impugnar la exclusión política efectiva."
+  },
+  {
+    "q": "¿Qué reivindicación da nombre al sufragismo?",
+    "o": [
+      "La libertad de comercio",
+      "El derecho al voto",
+      "La propiedad colectiva",
+      "La libertad religiosa"
+    ],
+    "a": 1,
+    "e": "El sufragio permite participar en la elección de representantes."
+  },
+  {
+    "q": "¿Qué relación hubo entre el abolicionismo y Seneca Falls?",
+    "o": [
+      "Activistas contra la esclavitud experimentaron exclusión como mujeres",
+      "El sufragismo surgió para impedir la abolición",
+      "Ambas causas renunciaron a reclamar derechos civiles",
+      "La abolición concedió automáticamente el voto femenino"
+    ],
+    "a": 0,
+    "e": "La discriminación dentro de un movimiento emancipador impulsó la organización por los derechos de las mujeres."
+  },
+  {
+    "q": "¿Qué aporta Sojourner Truth al denunciar su propia situación?",
+    "o": [
+      "Reduce la opresión a la clase social",
+      "Presenta a todas las mujeres como un grupo homogéneo",
+      "Separa la cuestión racial de la experiencia femenina",
+      "Muestra la superposición de exclusiones"
+    ],
+    "a": 3,
+    "e": "Su intervención anticipa el análisis de cómo interactúan género, raza y clase."
+  },
+  {
+    "q": "¿Qué diferencia hay entre igualdad jurídica y emancipación efectiva?",
+    "o": [
+      "El reconocimiento legal modifica inmediatamente toda costumbre",
+      "La emancipación consiste solo en votar",
+      "Los derechos reconocidos pueden coexistir con dependencias sociales",
+      "La igualdad jurídica requiere funciones sociales distintas"
+    ],
+    "a": 2,
+    "e": "La conquista del sufragio dejó abiertas preguntas sobre la vida cotidiana."
+  },
+  {
+    "q": "¿Qué pregunta organiza El segundo sexo de Beauvoir?",
+    "o": [
+      "¿Quién debe ejercer la soberanía?",
+      "¿Qué es una ley natural universal?",
+      "¿Qué es una mujer?",
+      "¿Cómo se distribuye el valor del trabajo?"
+    ],
+    "a": 2,
+    "e": "La pregunta examina cómo se llega a ocupar la posición social de mujer."
+  },
+  {
+    "q": "¿Qué significa «no se nace mujer, se llega a serlo»?",
+    "o": [
+      "La anatomía fija la función social",
+      "La feminidad social se aprende y se construye",
+      "La educación carece de influencia",
+      "Cada persona elige sin condicionamientos"
+    ],
+    "a": 1,
+    "e": "Beauvoir distingue el hecho corporal de las expectativas culturales atribuidas al cuerpo."
+  },
+  {
+    "q": "¿Qué tesis existencialista sostiene la crítica de Beauvoir?",
+    "o": [
+      "La persona se constituye mediante sus proyectos",
+      "Una esencia previa determina cada biografía",
+      "La libertad depende de carecer de cuerpo",
+      "La tradición establece el destino individual"
+    ],
+    "a": 0,
+    "e": "Una identidad impuesta limita la capacidad de construir la propia vida."
+  },
+  {
+    "q": "¿Qué expresa la alteridad en la relación entre los sexos?",
+    "o": [
+      "Ambos sexos se reconocen de forma plenamente simétrica",
+      "Cada persona elige su identidad en aislamiento",
+      "La diferencia corporal garantiza igualdad política",
+      "El varón se toma como sujeto universal y la mujer como lo Otro"
+    ],
+    "a": 3,
+    "e": "La asimetría aparece al definir a las mujeres respecto de una norma masculina."
+  },
+  {
+    "q": "¿Qué situación ilustra la inmanencia impuesta?",
+    "o": [
+      "Iniciar una investigación elegida",
+      "Participar en una asociación política",
+      "Decidir un cambio de profesión",
+      "Quedar confinada a tareas repetitivas sin proyectos propios"
+    ],
+    "a": 3,
+    "e": "La opresión restringe la posibilidad de trascender lo dado mediante proyectos."
+  },
+  {
+    "q": "¿Qué examina la fase regresiva de El segundo sexo?",
+    "o": [
+      "La evolución futura de las leyes electorales",
+      "La eficacia de una reforma fiscal",
+      "La formación histórica de los mitos de feminidad",
+      "La composición de los parlamentos"
+    ],
+    "a": 2,
+    "e": "Beauvoir estudia discursos que han configurado la representación social de las mujeres."
+  },
+  {
+    "q": "¿Qué medida favorece la independencia que defiende Beauvoir?",
+    "o": [
+      "Educación orientada a la dependencia",
+      "Acceso igualitario al trabajo y autonomía económica",
+      "Maternidad como obligación social",
+      "Asignación exclusiva del cuidado a las mujeres"
+    ],
+    "a": 1,
+    "e": "La libertad requiere medios materiales para realizar proyectos propios."
+  },
+  {
+    "q": "¿Qué modelo criticó Betty Friedan en La mística de la feminidad?",
+    "o": [
+      "La realización femenina reducida al hogar y la maternidad",
+      "La participación política de las sufragistas",
+      "La distribución colectiva de cuidados",
+      "La autonomía laboral de las mujeres"
+    ],
+    "a": 0,
+    "e": "Friedan analiza el malestar oculto tras el ideal doméstico de la sociedad de consumo."
+  },
+  {
+    "q": "¿Qué significa «lo personal es político» en el feminismo radical?",
+    "o": [
+      "Las relaciones privadas pueden reproducir poder patriarcal",
+      "La vida doméstica queda fuera del análisis social",
+      "Las elecciones individuales eliminan las estructuras",
+      "La reforma electoral resuelve toda opresión"
+    ],
+    "a": 0,
+    "e": "El poder también organiza relaciones familiares, afectivas y cotidianas."
+  },
+  {
+    "q": "¿Qué objeta el feminismo de la diferencia a cierto ideal de igualdad?",
+    "o": [
+      "Que reconozca demasiado la especificidad femenina",
+      "Que defienda la desigualdad ante la ley",
+      "Que impida toda comparación jurídica",
+      "Que tome la experiencia masculina como única medida"
+    ],
+    "a": 3,
+    "e": "Irigaray y Lonzi cuestionan que emanciparse consista en asimilarse al modelo masculino."
+  },
+  {
+    "q": "¿En qué amplía Judith Butler la crítica a las identidades fijas?",
+    "o": [
+      "Mantiene que el género deriva necesariamente de la anatomía",
+      "Reduce el debate al reconocimiento del voto",
+      "Examina también la construcción de las categorías de sexo",
+      "Defiende una esencia femenina inmutable"
+    ],
+    "a": 2,
+    "e": "La crítica queer interroga las propias clasificaciones que se presentan como naturales."
+  },
+  {
+    "q": "¿Qué propone el universalismo feminista de Martha Nussbaum?",
+    "o": [
+      "Limitar el análisis a las democracias occidentales",
+      "Considerar las condiciones reales de vida de mujeres de todo el mundo",
+      "Suponer idénticas las condiciones de todos los países",
+      "Reducir la justicia al reconocimiento electoral"
+    ],
+    "a": 1,
+    "e": "La perspectiva global incluye las desigualdades materiales que afectan a mujeres de contextos diversos."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Qué cambio expresa el antropocentrismo renacentista?",
+    "o": [
+      "Mayor atención a las capacidades humanas",
+      "Retorno a la autoridad feudal",
+      "Rechazo de toda ciencia natural",
+      "Primacía de la tradición oral"
+    ],
+    "a": 0,
+    "e": "El ser humano adquiere protagonismo intelectual y cultural."
+  },
+  {
+    "q": "¿Cómo contribuyó la Reforma a la crisis de autoridad?",
+    "o": [
+      "Unificó las interpretaciones bíblicas",
+      "Restauró el geocentrismo",
+      "Eliminó las disputas confesionales",
+      "Rompió la unidad religiosa occidental"
+    ],
+    "a": 3,
+    "e": "La pluralidad de interpretaciones cuestionó la existencia de una autoridad indiscutida."
+  },
+  {
+    "q": "¿Qué unificó la gravitación de Newton?",
+    "o": [
+      "Fe y revelación",
+      "Mente y cuerpo",
+      "Movimientos celestes y terrestres",
+      "Geometría y moral"
+    ],
+    "a": 2,
+    "e": "Una misma ley explica la caída de los cuerpos y las órbitas planetarias."
+  },
+  {
+    "q": "¿Qué problema comparten racionalismo y empirismo?",
+    "o": [
+      "Demostrar las ideas innatas",
+      "Fundamentar un conocimiento fiable",
+      "Reducir la razón a sensación",
+      "Probar el monismo"
+    ],
+    "a": 1,
+    "e": "Ambos responden a la crisis de certeza con fundamentos diferentes."
+  },
+  {
+    "q": "¿Qué razonamiento aplica una regla general a un caso particular?",
+    "o": [
+      "Inducción",
+      "Deducción",
+      "Reminiscencia",
+      "Asociación habitual"
+    ],
+    "a": 1,
+    "e": "La conclusión se obtiene a partir de premisas que la implican."
+  },
+  {
+    "q": "¿Qué regla cartesiana aplicas al dividir un problema difícil en cuestiones sencillas?",
+    "o": [
+      "Análisis",
+      "Síntesis",
+      "Enumeración",
+      "Evidencia"
+    ],
+    "a": 0,
+    "e": "El análisis descompone la dificultad para facilitar su resolución."
+  },
+  {
+    "q": "¿Qué exige la evidencia cartesiana?",
+    "o": [
+      "Consenso y tradición",
+      "Frecuencia y costumbre",
+      "Utilidad y placer",
+      "Claridad y distinción"
+    ],
+    "a": 3,
+    "e": "Descartes busca evitar tanto la precipitación como los prejuicios."
+  },
+  {
+    "q": "¿Qué pone en duda el argumento del sueño?",
+    "o": [
+      "La existencia del pensamiento que duda",
+      "La posibilidad de imaginar",
+      "La certeza de estar percibiendo un mundo externo",
+      "La presencia de ideas en la mente"
+    ],
+    "a": 2,
+    "e": "Las experiencias soñadas pueden parecerse a las de la vigilia."
+  },
+  {
+    "q": "¿Por qué resiste el cogito la hipótesis del engaño?",
+    "o": [
+      "Los sentidos corrigen todo engaño",
+      "El cuerpo es conocido antes que la mente",
+      "Ser engañado requiere pensar y existir",
+      "Dudar exige conocer el mundo exterior"
+    ],
+    "a": 2,
+    "e": "El propio acto de dudar confirma la existencia del sujeto pensante."
+  },
+  {
+    "q": "¿Para qué necesita Descartes un Dios veraz tras el cogito?",
+    "o": [
+      "Demostrar que dudar es imposible",
+      "Garantizar la fiabilidad de las ideas claras y distintas",
+      "Negar la existencia de cuerpos",
+      "Explicar el conocimiento por hábito"
+    ],
+    "a": 1,
+    "e": "La veracidad divina permite superar el encierro en la certeza del yo."
+  },
+  {
+    "q": "¿Qué atributo caracteriza la res extensa?",
+    "o": [
+      "Extensión espacial",
+      "Pensamiento",
+      "Voluntad",
+      "Infinitud divina"
+    ],
+    "a": 0,
+    "e": "Los cuerpos ocupan espacio y admiten descripción geométrica."
+  },
+  {
+    "q": "¿Qué significa Deus sive Natura en Spinoza?",
+    "o": [
+      "Dios crea una naturaleza exterior a él",
+      "Cada cuerpo es una sustancia infinita",
+      "La mente existe sin relación con la naturaleza",
+      "Dios y naturaleza son una única sustancia"
+    ],
+    "a": 3,
+    "e": "Las cosas particulares son modos de una realidad única."
+  },
+  {
+    "q": "¿Qué explica la impresión de elegir sin causas según Spinoza?",
+    "o": [
+      "La voluntad queda fuera de la naturaleza",
+      "Las acciones carecen de necesidad",
+      "La mente crea las leyes naturales",
+      "Desconocemos las fuerzas que nos mueven"
+    ],
+    "a": 3,
+    "e": "Ignorar las causas de un deseo puede hacernos creer que lo elegimos libremente."
+  },
+  {
+    "q": "¿Cómo explica Leibniz la coordinación de mónadas que no interactúan?",
+    "o": [
+      "Influencia material recíproca",
+      "Azar de los encuentros",
+      "Armonía preestablecida",
+      "Asociación de impresiones"
+    ],
+    "a": 2,
+    "e": "Dios establece la correspondencia entre sus desarrollos internos."
+  },
+  {
+    "q": "¿Qué implica el innatismo virtual de Leibniz?",
+    "o": [
+      "El recién nacido conoce explícitamente toda verdad",
+      "La experiencia activa disposiciones previas",
+      "La mente comienza sin potencialidades",
+      "Toda idea reproduce una impresión"
+    ],
+    "a": 1,
+    "e": "Lo innato puede estar presente como capacidad aún sin desarrollar."
+  },
+  {
+    "q": "¿Qué fuente de ideas estudia Locke cuando observamos nuestra propia duda?",
+    "o": [
+      "Reflexión",
+      "Sensación externa",
+      "Anámnesis",
+      "Intuición de las mónadas"
+    ],
+    "a": 0,
+    "e": "La reflexión es experiencia de las operaciones mentales."
+  },
+  {
+    "q": "¿Cuál es una cualidad primaria para Locke?",
+    "o": [
+      "La forma de una manzana",
+      "Su sabor dulce",
+      "Su olor",
+      "Su color rojo"
+    ],
+    "a": 0,
+    "e": "La figura pertenece al objeto, mientras que las cualidades secundarias producen sensaciones."
+  },
+  {
+    "q": "¿Por qué persiste una mesa cuando nadie entra en la habitación, según Berkeley?",
+    "o": [
+      "Existe una materia ajena a toda percepción",
+      "La memoria humana la crea continuamente",
+      "Es una mónada independiente",
+      "Dios sigue percibiéndola"
+    ],
+    "a": 3,
+    "e": "La percepción divina asegura la continuidad de los objetos sensibles."
+  },
+  {
+    "q": "¿Qué diferencia una impresión de una idea en Hume?",
+    "o": [
+      "Su necesidad lógica",
+      "Su origen innato",
+      "Su mayor fuerza y vivacidad",
+      "Su carácter universal"
+    ],
+    "a": 2,
+    "e": "Sentir calor es más vivo que recordar ese calor."
+  },
+  {
+    "q": "Tras muchas tormentas esperamos el trueno después del relámpago. ¿Qué explica esa expectativa para Hume?",
+    "o": [
+      "La percepción de un vínculo necesario",
+      "La costumbre de observar la sucesión",
+      "Una deducción matemática",
+      "Una idea innata de tormenta"
+    ],
+    "a": 1,
+    "e": "La repetición genera una expectativa sin mostrar la necesidad de la conexión."
+  }
+]

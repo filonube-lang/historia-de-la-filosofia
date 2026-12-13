@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Qué función política atribuye la Ilustración a la razón?",
+    "o": [
+      "Justificar cualquier costumbre heredada",
+      "Reemplazar las leyes por la tradición",
+      "Examinar la legitimidad de las instituciones",
+      "Reservar el conocimiento a la nobleza"
+    ],
+    "a": 2,
+    "e": "Los ilustrados aplican la crítica racional a la sociedad para reformarla."
+  },
+  {
+    "q": "¿Qué problema plantean los privilegios de nacimiento desde la igualdad natural?",
+    "o": [
+      "Demuestran que el poder es legítimo",
+      "Exigen justificar una desigualdad heredada",
+      "Garantizan la libertad de todos",
+      "Se deducen de los derechos universales"
+    ],
+    "a": 1,
+    "e": "La pertenencia a un estamento pierde fuerza como justificación de derechos exclusivos."
+  },
+  {
+    "q": "¿Qué comparten Hobbes, Locke y Rousseau?",
+    "o": [
+      "Explican la autoridad mediante un pacto",
+      "Apoyan una monarquía absoluta",
+      "Rechazan la propiedad privada",
+      "Defienden la democracia directa"
+    ],
+    "a": 0,
+    "e": "El contractualismo busca en el acuerdo humano el fundamento del poder."
+  },
+  {
+    "q": "¿Qué hace inseguro el estado de naturaleza de Hobbes?",
+    "o": [
+      "Las leyes civiles son demasiado estrictas",
+      "El soberano impide la competencia",
+      "Los ciudadanos delegan el voto",
+      "Falta un poder común que garantice los acuerdos"
+    ],
+    "a": 3,
+    "e": "Sin una autoridad común, la desconfianza favorece el conflicto."
+  },
+  {
+    "q": "¿Qué objetivo prioritario mueve el pacto hobbesiano?",
+    "o": [
+      "Distribuir cargos por sorteo",
+      "Eliminar la propiedad privada",
+      "Promover la autonomía municipal",
+      "Garantizar paz y seguridad"
+    ],
+    "a": 3,
+    "e": "Los individuos aceptan un poder fuerte para salir de la inseguridad."
+  },
+  {
+    "q": "¿Qué paradoja presenta el modelo de Hobbes?",
+    "o": [
+      "La soberanía popular prohíbe todo pacto",
+      "Los derechos naturales nacen del Parlamento",
+      "Un acuerdo voluntario fundamenta el absolutismo",
+      "La libertad exige eliminar el Estado"
+    ],
+    "a": 2,
+    "e": "El origen contractual del poder es compatible en Hobbes con una autoridad soberana absoluta."
+  },
+  {
+    "q": "¿Qué derechos sitúa Locke antes del pacto político?",
+    "o": [
+      "Voto, empleo y educación",
+      "Vida, libertad y propiedad",
+      "Honor, rango y riqueza",
+      "Ciudadanía, sufragio y representación"
+    ],
+    "a": 1,
+    "e": "Los derechos naturales pertenecen a la persona con anterioridad al gobierno."
+  },
+  {
+    "q": "¿Por qué pactar si ya existen derechos naturales según Locke?",
+    "o": [
+      "Falta una autoridad común que los proteja",
+      "El pacto concede por primera vez la vida",
+      "La libertad natural impide poseer bienes",
+      "La igualdad necesita un rey absoluto"
+    ],
+    "a": 0,
+    "e": "El gobierno se crea para defender los derechos frente a quienes los vulneran."
+  },
+  {
+    "q": "¿Qué riesgo pretende evitar Locke separando legislativo y ejecutivo?",
+    "o": [
+      "Que quien dicta la ley la aplique en beneficio propio",
+      "Que la ciudadanía conserve derechos",
+      "Que los ciudadanos recurran a los jueces",
+      "Que la ley limite al gobernante"
+    ],
+    "a": 0,
+    "e": "Distribuir funciones frena la concentración del poder."
+  },
+  {
+    "q": "¿Qué proceso asocia Rousseau con el desarrollo de la desigualdad social?",
+    "o": [
+      "La ausencia de instituciones en la naturaleza",
+      "La educación igualitaria de la ciudadanía",
+      "El ejercicio de la voluntad general",
+      "La consolidación de la propiedad privada"
+    ],
+    "a": 3,
+    "e": "La apropiación de bienes genera dependencias y diferencias entre personas."
+  },
+  {
+    "q": "¿Qué respuesta propone Rousseau ante la corrupción social?",
+    "o": [
+      "Volver literalmente al estado natural",
+      "Entregar la soberanía a un monarca",
+      "Un pacto compatible con la libertad común",
+      "Eliminar toda decisión colectiva"
+    ],
+    "a": 2,
+    "e": "El contrato debe permitir obedecer leyes de las que se es autor como ciudadano."
+  },
+  {
+    "q": "Cada vecino vota pensando solo en su parcela. ¿Qué resulta de sumar esos intereses?",
+    "o": [
+      "Voluntad general",
+      "Voluntad de todos",
+      "Derecho natural",
+      "Soberanía absoluta"
+    ],
+    "a": 1,
+    "e": "La suma de preferencias privadas no garantiza que se busque el bien común."
+  },
+  {
+    "q": "¿Qué criterio orienta la voluntad general?",
+    "o": [
+      "La ventaja del grupo más numeroso",
+      "El interés común",
+      "La preferencia del gobernante",
+      "El acuerdo entre propietarios"
+    ],
+    "a": 1,
+    "e": "Una decisión se orienta al conjunto cuando se adopta desde la perspectiva ciudadana."
+  },
+  {
+    "q": "¿Por qué desconfía Rousseau de delegar permanentemente la soberanía?",
+    "o": [
+      "El pueblo dejaría de gobernarse a sí mismo",
+      "La representación impide recaudar impuestos",
+      "La participación directa refuerza el absolutismo",
+      "El gobierno pierde su carácter hereditario"
+    ],
+    "a": 0,
+    "e": "La libertad política exige mantener activa la capacidad colectiva de decidir."
+  },
+  {
+    "q": "¿Qué huella de Rousseau aparece en la Declaración francesa de 1789?",
+    "o": [
+      "El soberano concentra todo poder",
+      "La propiedad determina la virtud",
+      "La obediencia sustituye al consentimiento",
+      "La ley expresa la voluntad general"
+    ],
+    "a": 3,
+    "e": "La Declaración incorpora la idea de que la ley debe responder al interés común."
+  },
+  {
+    "q": "¿Qué contradicción denuncia Olympe de Gouges en la Revolución?",
+    "o": [
+      "La igualdad suprime los derechos naturales",
+      "La libertad impide aprobar leyes",
+      "La proclamación universal excluye políticamente a las mujeres",
+      "El sufragio femenino anula la ciudadanía"
+    ],
+    "a": 2,
+    "e": "La Declaración de los Derechos de la Mujer y de la Ciudadana exige aplicar los principios proclamados."
+  },
+  {
+    "q": "¿Qué otra causa defendió Gouges mediante el teatro?",
+    "o": [
+      "La restauración de los estamentos",
+      "El poder absoluto del monarca",
+      "La abolición de la esclavitud",
+      "La supresión del debate público"
+    ],
+    "a": 2,
+    "e": "Su obra sobre la esclavitud muestra el alcance de su crítica de la desigualdad."
+  },
+  {
+    "q": "¿Qué proponía la octavilla que precipitó la condena de Gouges?",
+    "o": [
+      "Prohibir la participación política femenina",
+      "Consultar al pueblo sobre la forma de gobierno",
+      "Entregar el gobierno a Robespierre",
+      "Anular los derechos civiles"
+    ],
+    "a": 1,
+    "e": "Pidió un plebiscito entre tres alternativas políticas."
+  },
+  {
+    "q": "¿Qué causa destaca Wollstonecraft en la subordinación femenina?",
+    "o": [
+      "Una educación que fomenta la dependencia",
+      "Una incapacidad racional innata",
+      "La escasez de derechos hereditarios",
+      "La excesiva autonomía intelectual"
+    ],
+    "a": 0,
+    "e": "La formación desigual produce diferencias luego presentadas como naturales."
+  },
+  {
+    "q": "¿Qué relaciona las propuestas de Gouges y Wollstonecraft?",
+    "o": [
+      "Conservar la educación diferenciada por sexo",
+      "Rechazar el valor político de la razón",
+      "Limitar la libertad a la esfera privada",
+      "Extender a las mujeres los principios ilustrados"
+    ],
+    "a": 3,
+    "e": "Gouges reclama ciudadanía y Wollstonecraft destaca la igualdad educativa."
+  }
+]
