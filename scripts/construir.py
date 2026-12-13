@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+"""Construye las apps a partir de los documentos de texto de contenido/.
+
+Lee:
+  contenido/temas.md                  nombres de los temas
+  contenido/comentarios/tema-NN.md    textos y soluciones del comentario
+  contenido/vocabulario/tema-NN.md    conceptos del vocabulario
+  plantillas/*.html                   diseño de cada app (con la marca {{DATOS}})
+
+Escribe:
+  apps/comentario-texto-pau.html
+  apps/vocabulario-filosofia-pau.html
+
+Si algo está mal escrito, explica dónde y no cambia ningún archivo.
+No necesita instalar nada: solo Python 3.
+"""
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+CONTENIDO = RAIZ / "contenido"
+errores = []
+
+
+def error(archivo, linea, mensaje):
+    donde = str(Path(archivo).relative_to(RAIZ)) if archivo else ""
+    if linea:
+        donde += f", línea {linea}"
+    errores.append(f"  · {donde}: {mensaje}" if donde else f"  · {mensaje}")
+
+
+def leer(ruta):
+    texto = Path(ruta).read_text(encoding="utf-8-sig")
+    return texto.replace("\r\n", "\n").replace("\r", "\n")
+
+
+def recortar_vacias(lineas):
+    """Quita las líneas vacías del principio y del final (no toca la sangría)."""
+    lineas = list(lineas)
+    while lineas and not lineas[0].strip():
+        lineas.pop(0)
+    while lineas and not lineas[-1].strip():
+        lineas.pop()
+    return lineas
+
+
+def trocear(lineas, marca):
+    """Divide en bloques que empiezan en una línea con la marca ('## ' o '### ').
+
+    Devuelve (lineas_antes_del_primer_bloque, [(numero_de_linea, titulo, lineas)]).
+    """
+    antes, bloques, actual = [], [], None
+    for i, linea in enumerate(lineas, 1):
+        if linea.startswith(marca):
+            actual = (i, linea[len(marca):].strip(), [])
+            bloques.append(actual)
+        elif actual is None:
+            antes.append((i, linea))
+        else:
+            actual[2].append(linea)
+    return antes, bloques
+
+
+def numero_de_tema(ruta, n_temas):
+    m = re.fullmatch(r"tema-(\d+)\.md", ruta.name)
+    if not m:
+        error(ruta, None, "el nombre debe ser tema-01.md, tema-02.md, etc.")
+        return None
+    n = int(m.group(1))
+    if not 1 <= n <= n_temas:
+        error(ruta, None, f"el tema {n} no existe en contenido/temas.md (hay {n_temas} temas)")
+        return None
+    return n
+
+
+def leer_temas():
+    ruta = CONTENIDO / "temas.md"
+    temas = []
+    for i, linea in enumerate(leer(ruta).split("\n"), 1):
+        if not re.match(r"\s*\d", linea):
+            continue  # títulos y explicaciones: solo cuentan las líneas que empiezan por un número
+        m = re.fullmatch(r"(\d+)\.\s+(.+?)\s*", linea)
+        if not m:
+            error(ruta, i, "cada tema debe escribirse como «1. Nombre del tema»")
+            continue
+        if int(m.group(1)) != len(temas) + 1:
+            error(ruta, i, f"los temas deben numerarse seguidos (se esperaba el {len(temas) + 1})")
+        temas.append(m.group(2))
+    if not temas:
+        error(ruta, None, "no hay ningún tema")
+    return temas
+
+
+def metadatos(lineas_con_numero, ruta, permitidas):
+    """Lee líneas «clave: valor». Devuelve un diccionario."""
+    datos = {}
+    for i, linea in lineas_con_numero:
+        if not linea.strip():
+            continue
+        m = re.fullmatch(r"([A-Za-záéíóúñ-]+):\s*(.*?)\s*", linea)
+        if not m or m.group(1).lower() not in permitidas:
+            error(ruta, i, f"no se entiende «{linea.strip()[:50]}». Aquí solo se admiten: "
+                  + ", ".join(f"{k}:" for k in permitidas))
+            continue
+        datos[m.group(1).lower()] = m.group(2)
+    return datos
+
+
+# ---------------------------------------------------------------- comentarios
+
+RESPUESTAS = ("1.1", "1.2", "1.3")
+SECCIONES_COMENTARIO = ("texto", "notas") + RESPUESTAS
+
+
+def leer_comentarios(ruta, tema):
+    _, bloques = trocear(leer(ruta).split("\n"), "## ")
+    entradas = []
+    for linea_inicio, fuente, cuerpo in bloques:
+        if not fuente:
+            error(ruta, linea_inicio, "falta la fuente después de «##» (autor y obra del texto)")
+            continue
+        sueltas = []
+        for i, l in enumerate(cuerpo, linea_inicio + 1):
+            if l.startswith("### "):
+                break
+            sueltas.append((i, l))
+        meta = metadatos(sueltas, ruta, ("id",))
+        if not meta.get("id"):
+            error(ruta, linea_inicio, f"«{fuente[:40]}»: falta la línea «id: …» justo debajo del título")
+            continue
+        _, secciones = trocear(cuerpo, "### ")
+        partes = {}
+        for n_linea, nombre, lineas in secciones:
+            clave = nombre.split()[0].lower() if nombre else ""
+            if clave not in SECCIONES_COMENTARIO:
+                error(ruta, linea_inicio + n_linea, f"apartado «### {nombre}» no reconocido. "
+                      "Usa: ### Texto, ### Notas, ### 1.1 …, ### 1.2 …, ### 1.3 …")
+                continue
+            if clave in partes:
+                error(ruta, linea_inicio + n_linea, f"el apartado «{nombre}» está repetido")
+                continue
+            partes[clave] = "\n".join(recortar_vacias(lineas))
+        if not partes.get("texto"):
+            error(ruta, linea_inicio, f"«{fuente[:40]}»: falta el apartado «### Texto» o está vacío")
+            continue
+        texto = partes["texto"]
+        original = texto + "\n\t" + fuente
+        if partes.get("notas"):
+            original += "\n" + partes["notas"]
+        respuestas = [partes.get(k, "") for k in RESPUESTAS]
+        while respuestas and not respuestas[-1].strip():
+            respuestas.pop()
+        entradas.append({
+            "id": meta["id"],
+            "topics": [tema],
+            "original": original,
+            "referenceIndex": texto.count("\n") + 1,
+            "source": fuente,
+            "answer": respuestas,
+        })
+    return entradas
+
+
+# ----------------------------------------------------------------- vocabulario
+
+def leer_vocabulario(ruta, tema):
+    _, bloques = trocear(leer(ruta).split("\n"), "## ")
+    entradas = []
+    for linea_inicio, termino, cuerpo in bloques:
+        if not termino:
+            error(ruta, linea_inicio, "falta el término después de «##»")
+            continue
+        cuerpo_n = list(enumerate(cuerpo, linea_inicio + 1))
+        pos = 0
+        while pos < len(cuerpo_n) and not cuerpo_n[pos][1].strip():
+            pos += 1
+        meta_lineas = []
+        while pos < len(cuerpo_n) and cuerpo_n[pos][1].strip():
+            meta_lineas.append(cuerpo_n[pos])
+            pos += 1
+        resto = pos
+        meta =metadatos(meta_lineas, ruta, ("id", "autor", "concepto", "progreso-antiguo"))
+        for obligatoria in ("id", "autor"):
+            if not meta.get(obligatoria):
+                error(ruta, linea_inicio, f"«{termino}»: falta la línea «{obligatoria}: …» debajo del título")
+        if not meta.get("id") or not meta.get("autor"):
+            continue
+        parrafos, actual = [], []
+        for _, l in cuerpo_n[resto:]:
+            if l.strip():
+                actual.append(l.strip())
+            elif actual:
+                parrafos.append("\n".join(actual))
+                actual = []
+        if actual:
+            parrafos.append("\n".join(actual))
+        if not parrafos:
+            error(ruta, linea_inicio, f"«{termino}»: no hay ningún párrafo de definición")
+            continue
+        entrada = {
+            "id": meta["id"],
+            "topics": [tema],
+            "term": termino,
+            "concept": meta.get("concepto") or termino,
+            "attribution": meta["autor"],
+            "paragraphs": parrafos,
+        }
+        if meta.get("progreso-antiguo", "").lower() in ("sí", "si", "true", "1"):
+            entrada["legacyKey"] = True
+        entradas.append(entrada)
+    return entradas
+
+
+# --------------------------------------------------------------------- común
+
+def reunir(carpeta, lector, temas):
+    entradas = []
+    for ruta in sorted((CONTENIDO / carpeta).glob("*.md")):
+        if ruta.name.upper().startswith("LEEME"):
+            continue
+        n = numero_de_tema(ruta, len(temas))
+        if n:
+            entradas.append((n, lector(ruta, n)))
+    entradas.sort(key=lambda par: par[0])
+    todas = [e for _, lista in entradas for e in lista]
+    vistos = {}
+    for e in todas:
+        if e["id"] in vistos:
+            error(None, None, f"el id «{e['id']}» está repetido en {carpeta} "
+                  f"(tema {vistos[e['id']]} y tema {e['topics'][0]}). Cada texto necesita un id distinto.")
+        vistos[e["id"]] = e["topics"][0]
+    return todas
+
+
+def escribir_app(plantilla, destino, datos):
+    texto = leer(RAIZ / "plantillas" / plantilla)
+    if "{{DATOS}}" not in texto:
+        error(RAIZ / "plantillas" / plantilla, None, "la plantilla no contiene la marca {{DATOS}}")
+        return False
+    cargado = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    nuevo = texto.replace("{{DATOS}}", cargado)
+    ruta = RAIZ / "apps" / destino
+    if not ruta.exists() or ruta.read_text(encoding="utf-8") != nuevo:
+        ruta.write_text(nuevo, encoding="utf-8")
+        print(f"  actualizado: apps/{destino}")
+    else:
+        print(f"  sin cambios: apps/{destino}")
+    return True
+
+
+def main():
+    temas = leer_temas()
+    comentarios = reunir("comentarios", leer_comentarios, temas)
+    vocabulario = reunir("vocabulario", leer_vocabulario, temas)
+    if errores:
+        print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
+        print("\n".join(errores), file=sys.stderr)
+        sys.exit(1)
+
+    for n, e in enumerate(comentarios):
+        # El número que ve el alumno ("Texto 2.3") se calcula por la posición en su tema.
+        pos = sum(1 for x in comentarios[:n] if x["topics"] == e["topics"]) + 1
+        e["code"] = f"{e['topics'][0]}.{pos}"
+    comentarios = [{k: e[k] for k in ("id", "code", "topics", "original", "referenceIndex", "source", "answer")}
+                   for e in comentarios]
+    edicion = "base-" + hashlib.sha1(json.dumps(comentarios, ensure_ascii=False).encode()).hexdigest()[:8]
+
+    print(f"{len(comentarios)} textos de comentario, {len(vocabulario)} entradas de vocabulario")
+    ok = escribir_app("comentario-texto-pau.html", "comentario-texto-pau.html",
+                      {"edition": edicion, "topics": temas, "entries": comentarios})
+    ok = escribir_app("vocabulario-filosofia-pau.html", "vocabulario-filosofia-pau.html",
+                      {"topics": temas, "entries": vocabulario}) and ok
+    if errores or not ok:
+        print("\n".join(errores), file=sys.stderr)
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

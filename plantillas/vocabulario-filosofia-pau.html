@@ -1,0 +1,415 @@
+<!doctype html>
+<!-- ARCHIVO GENERADO: no lo edites a mano. Los textos están en contenido/ y el diseño en plantillas/ (ver contenido/LEEME.md). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocabulario de filosofía PAU</title>
+<style>
+:root { color-scheme: light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; --small:.875rem; --heading:1.55rem; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
+button, input { font:inherit; }
+a { color:inherit; }
+button { cursor:pointer; }
+button, input { color:inherit; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
+[hidden] { display:none !important; }
+header { background:#17372e; color:#f8faf2; }
+.masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+h1, h2, h3, h4, p { margin:0; }
+h1, h2, .fragment { font-family:Georgia,serif; }
+h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
+h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
+h3, h4 { font-size:1rem; }
+.action { border:1px solid var(--line); background:var(--white); border-radius:5px; padding:8px 13px; font-size:var(--small); font-weight:600; color:var(--ink); text-decoration:none; display:inline-block; }
+.action:disabled { opacity:.55; cursor:default; }
+.action:hover:not(:disabled) { background:var(--soft); }
+main { display:grid; grid-template-columns:clamp(205px, 20vw, 260px) minmax(0, 1fr); align-items:start; gap:clamp(15px, 2.5vw, 32px); padding:22px clamp(14px, 3vw, 44px) 50px; }
+
+.controls { position:sticky; top:16px; max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); min-height:0; display:flex; flex-direction:column; gap:12px; }
+.field { min-width:0; }
+.field label, .field-label { display:block; font-size:var(--small); font-weight:650; margin-bottom:4px; }
+#result-count { display:block; font-size:var(--small); color:var(--muted); min-height:1.5em; }
+.text-list { display:flex; flex-direction:column; overflow:auto; min-height:0; border-top:1px solid var(--line); }
+.text-item { display:block; flex:none; width:100%; min-height:40px; overflow-wrap:anywhere; padding:7px 10px; text-align:left; font-size:var(--small); background:transparent; border:0; border-bottom:1px solid var(--line); text-decoration:none; }
+.topic-picker { position:relative; background:var(--white); padding:0; border:1px solid #9faea2; border-radius:5px; }
+.topic-picker summary { list-style:none; display:flex; align-items:start; justify-content:space-between; gap:10px; padding:8px 11px; font-size:var(--small); font-weight:550; overflow-wrap:anywhere; }
+.topic-picker summary::-webkit-details-marker { display:none; }
+.topic-picker summary::after { content:""; width:6px; height:6px; flex:none; margin:5px 2px 0; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg); }
+.topic-picker[open] summary::after { transform:rotate(225deg); margin-top:8px; }
+.topic-options { position:absolute; z-index:2; top:calc(100% + 4px); inset-inline:0; max-height:min(52vh,26rem); overflow:auto; background:var(--white); border:1px solid #9faea2; border-radius:5px; box-shadow:0 6px 16px #182c2720; }
+.topic-option { display:block; width:100%; min-height:40px; padding:8px 11px; border:0; background:transparent; color:inherit; text-align:left; font-size:var(--small); line-height:1.4; overflow-wrap:anywhere; }
+.topic-option + .topic-option { border-top:1px solid var(--line); }
+.topic-option:hover, .topic-option[aria-current="true"] { background:var(--soft); }
+.topic-option:focus-visible { outline-offset:-3px; }
+.field .topic-view { display:flex; align-items:baseline; gap:7px; margin:7px 0 0; font-weight:550; cursor:pointer; }
+.topic-view input { flex:none; width:auto; min-width:auto; margin:0; accent-color:var(--green); }
+.practice-tools { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px 10px; }
+.card-head, .variant-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:9px 16px; }
+.concept-variant { margin-top:.6rem; }
+.concept-variant + .concept-variant { margin-top:1.55rem; padding-top:1.2rem; border-top:1px solid var(--line); }
+.variant-author { color:var(--green); font-size:1rem; font-weight:650; }
+.concept-variant .fragment { margin-top:.55rem; }
+.card-tools { display:flex; flex-wrap:wrap; align-items:center; gap:8px 13px; font-size:var(--small); }
+.done-label { display:flex; align-items:baseline; gap:6px; cursor:pointer; font-weight:600; }
+.done-label input { width:auto; min-width:auto; margin:0; accent-color:var(--green); }
+.practice-status { margin-top:5px; }
+.practice-status:empty { display:none; }
+.text-item:hover { background:#edf0e9; }
+.text-item[aria-current="true"] { background:var(--soft); color:#143f30; font-weight:650; box-shadow:inset 3px 0 var(--green); }
+.text-item:focus-visible { outline-offset:-3px; }
+input { width:100%; min-width:0; border:1px solid #9faea2; border-radius:5px; background:var(--white); padding:9px 12px; }
+.reader-area { display:grid; min-width:0; gap:18px; }
+.reader { scroll-margin-block-start:18px; padding:clamp(17px,3vw,34px); border:1px solid var(--line); background:var(--white); border-radius:5px; min-width:0; }
+.muted { color:var(--muted); font-size:var(--small); }
+.fragment { font-size:1rem; line-height:1.72; margin-top:17px; }
+.fragment > p { white-space:pre-wrap; overflow-wrap:anywhere; margin:0; }
+.fragment > p + p { margin-top:.75em; }
+.term-context { display:block; font-size:var(--small); color:var(--muted); margin-top:2px; }
+.text-item[data-done="true"] .term-name::after { content:"✓"; margin-inline-start:.45em; color:var(--green); font-weight:700; }
+.concept-example h4 { margin:13px 0 0; }
+.genre-table { overflow:auto; margin-top:10px; }
+.genre-table table { width:100%; min-width:540px; border-collapse:collapse; text-align:left; font-size:var(--small); }
+.genre-table th, .genre-table td { border-bottom:1px solid var(--line); padding:7px; vertical-align:top; }
+details { background:var(--soft); border-radius:4px; padding:11px 14px; }
+summary { cursor:pointer; font-weight:650; }
+.guide-button { align-self:start; justify-self:start; }
+@media print {
+  header, .controls, .card-tools, .practice-status, dialog { display:none !important; }
+  main { display:block; padding:0; }
+  body { background:#fff; }
+  .reader { border:0; padding:0; }
+}
+@media (max-width:700px) {
+  main { display:block; padding-top:14px; }
+  .controls { position:static; max-height:none; gap:8px; margin-bottom:13px; }
+  .text-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr)); grid-auto-rows:max-content; max-height:140px; }
+  .text-item { text-align:center; }
+}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="masthead">
+    <h1>Vocabulario de filosofía PAU</h1>
+    <a class="action" href="../index.html">← Inicio</a>
+  </div>
+</header>
+<main>
+  <aside class="controls" aria-label="Navegación por los conceptos">
+    <form class="field search" role="search">
+      <label for="query">Buscar en todo el banco</label>
+      <input id="query" type="search" placeholder="Concepto, autor o definición" autocomplete="off">
+    </form>
+    <div class="field topic-field">
+      <span class="field-label" id="topic-label">Tema</span>
+      <details class="topic-picker" id="topic-picker">
+        <summary id="topic-current" aria-labelledby="topic-label topic-current"></summary>
+        <div class="topic-options" id="topic-options" role="group" aria-labelledby="topic-label"></div>
+      </details>
+      <label class="topic-view" id="topic-view-label" hidden>
+        <input type="checkbox" id="topic-view">
+        Ver todos los conceptos del tema
+      </label>
+    </div>
+    <a class="action guide-button" href="ayuda-vocabulario.html">Cómo definir un concepto</a>
+    <div class="practice-tools">
+      <span id="result-count" aria-live="polite"></span>
+      <button class="action" id="random" type="button">Concepto al azar</button>
+    </div>
+    <div class="text-list" id="text-list" role="group" aria-label="Conceptos del tema"></div>
+  </aside>
+  <section class="reader-area" id="reader" aria-label="Lectura"></section>
+
+</main>
+
+<script id="data" type="application/json">{{DATOS}}</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const data = JSON.parse(byId('data').textContent);
+const entries = groupConcepts(data.entries);
+let matches = [];
+let topic = 1;
+let selected = entries[0]?.id;
+
+const query = byId('query');
+const topicPicker = byId('topic-picker');
+const topicCurrent = byId('topic-current');
+const topicOptions = byId('topic-options');
+const textList = byId('text-list');
+const reader = byId('reader');
+const topicView = byId('topic-view');
+const practiceStates = new Map();
+const random = byId('random');
+const fragmentLink = id => '#concepto-' + id;
+const normalize = value => value.toLocaleLowerCase('es').normalize('NFD')
+  .replace(/(?!\u0303)\p{M}/gu, '').normalize('NFC').replace(/\s+/g, ' ').trim();
+
+function element(tag, value = '', className = '') {
+  const node = document.createElement(tag);
+  node.textContent = value;
+  node.className = className;
+  return node;
+}
+
+const italicTerms = /(?<![\p{L}\p{M}])((?:akras[ií]a|[aá]peiron|arj[eé]|arkh[eé]|aret[eé]|eudaimon[ií]a|epoch[eé]|logos|nomos|nous|phil[ií]a|phr[oó]nesis|physis|politeia|polis|a\s+(?:priori|posteriori)|ex\s+nihilo|tabula\s+rasa|summa\s+theologica)|\p{Script=Greek}[\p{Script=Greek}\p{M}]*)(?![\p{L}\p{M}])/giu;
+const workTitles = /(?<![\p{L}\p{M}])((?:(?:[Ll]a\s+)?República|Política|Fedón|Menón|Teeteto|Gorgias|(?<=diálogo\s)Protágoras|Acerca del alma|Sobre el no ser|Ética a Nicómaco|Enéadas|Discurso del método|Discurso sobre el origen de la desigualdad|Meditaciones(?: metafísicas)?|Ensayo sobre el entendimiento humano|Reglas para la dirección del espíritu|Crítica de la razón pura|Fundamentación de la metafísica de las costumbres|Declaración de los Derechos de la Mujer y de la Ciudadana|Declaración de los Derechos del Hombre y del Ciudadano|Segundo tratado sobre el gobierno civil|El espíritu de las leyes|Vindicación de los derechos de la mujer|Manuscritos de 1844|La genealogía de la moral|La ideología alemana|Tesis sobre Feuerbach|El segundo sexo|El género en disputa|(?<=\b[Ee]n\s)El (?:contrato social|capital)))(?![\p{L}\p{M}])/gu;
+function appendVocabularyText(node, value) {
+  for (const [index, part] of value.split(/\*([^*]+)\*/).entries()) {
+    if (!part) continue;
+    if (index % 2) {
+      node.append(element('em', part));
+      continue;
+    }
+    for (const [workIndex, segment] of part.split(workTitles).entries()) {
+      if (!segment) continue;
+      if (workIndex % 2) {
+        node.append(element('em', segment));
+        continue;
+      }
+      for (const [termIndex, text] of segment.split(italicTerms).entries()) {
+        if (text) node.append(termIndex % 2 ? element('em', text) : text);
+      }
+    }
+  }
+  return node;
+}
+
+function groupConcepts(variants) {
+  const groups = new Map();
+  for (const variant of variants) {
+    const key = variant.topics[0] + '|' + variant.concept;
+    if (!groups.has(key)) {
+      groups.set(key, { id: variant.id, term: variant.concept, topics: variant.topics, variants: [] });
+    }
+    groups.get(key).variants.push(variant);
+  }
+  const schoolOrder = ['Los sofistas', 'Sócrates', 'Platón', 'Aristóteles'];
+  for (const group of groups.values()) {
+    group.variants.sort((a, b) => schoolOrder.indexOf(a.attribution) - schoolOrder.indexOf(b.attribution));
+  }
+  return [...groups.values()];
+}
+
+const topicLabels = ['Todos los temas', ...data.topics.map((title, index) => (index + 1) + '. ' + title)];
+function renderTopics() {
+  const activeTopic = normalize(query.value) ? 0 : topic;
+  topicCurrent.textContent = topicLabels[activeTopic];
+  topicOptions.replaceChildren(...topicLabels.map((label, index) => {
+    const button = element('button', label, 'topic-option');
+    button.type = 'button';
+    if (index === activeTopic) button.setAttribute('aria-current', 'true');
+    button.addEventListener('click', () => {
+      topic = index;
+      query.value = '';
+      topicPicker.open = false;
+      applyFilters();
+      if (showingTopic() && reader.getBoundingClientRect().top < 0) {
+        reader.scrollIntoView({ block: 'start' });
+      }
+      topicCurrent.focus({ preventScroll: true });
+    });
+    return button;
+  }));
+}
+function renderResults() {
+  const search = normalize(query.value);
+  topicView.disabled = !topic || Boolean(search);
+  byId('topic-view-label').hidden = topicView.disabled;
+  const keywords = search.split(' ').filter(Boolean);
+  matches = entries.filter(entry => {
+    if (!search) return !topic || entry.topics.includes(topic);
+    return entry.variants.some(variant => {
+      const searchText = normalize([variant.term, variant.attribution, ...variant.paragraphs, data.topics[variant.topics[0] - 1]].join(' '));
+      return keywords.every(keyword => searchText.includes(keyword));
+    });
+  });
+  if (search) {
+    const rank = entry => normalize(entry.term) === search ? 0
+      : keywords.every(keyword => normalize(entry.term).includes(keyword)) ? 1 : 2;
+    matches.sort((a, b) => rank(a) - rank(b));
+  }
+  if (!matches.some(entry => entry.id === selected)) selected = matches[0]?.id;
+  textList.replaceChildren();
+  textList.scrollTop = 0;
+  for (const entry of matches) {
+    const link = element('a', '', 'text-item');
+    link.append(appendVocabularyText(element('span', '', 'term-name'), entry.term));
+    if (search || !topic) link.append(element('span', data.topics[entry.topics[0] - 1], 'term-context'));
+    link.href = fragmentLink(entry.id);
+    link.id = 'indice-' + entry.id;
+    updateDoneLink(link, entry);
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      selectText(entry);
+    });
+    textList.append(link);
+  }
+  updateCount();
+  showSelected();
+}
+function showingTopic() {
+  return topicView.checked && !topicView.disabled;
+}
+function showSelected() {
+  for (const link of textList.children) {
+    if (link.hash === fragmentLink(selected)) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  }
+  random.disabled = matches.length < 2;
+  const view = showingTopic() ? 'tema-' + topic : selected ?? '';
+  if (reader.dataset.view === view) return;
+  reader.dataset.view = view;
+  const visible = showingTopic() ? matches : matches.filter(entry => entry.id === selected);
+  const cards = visible.map(renderCard);
+  reader.replaceChildren(...(cards.length ? cards : [
+    element('p', 'No hay conceptos que coincidan con esta búsqueda.', 'reader'),
+  ]));
+}
+function selectText(entry) {
+  selected = entry.id;
+  if (location.hash !== fragmentLink(selected)) history.pushState(null, '', fragmentLink(selected));
+  showSelected();
+  const card = byId('lectura-' + selected);
+  const top = card.getBoundingClientRect().top;
+  if (showingTopic() || top < 0 || top > window.innerHeight / 2 || window.innerWidth <= 700) {
+    card.scrollIntoView({ block: 'start' });
+  }
+  if (window.innerWidth <= 700) card.querySelector('h2').focus({ preventScroll: true });
+}
+function applyAddress() {
+  const hash = location.hash;
+  const entry = entries.find(item => item.variants.some(variant => fragmentLink(variant.id) === hash));
+  selected = entry?.id || entries[0]?.id;
+  topic = entry?.topics[0] || 1;
+  query.value = '';
+  renderTopics();
+  renderResults();
+}
+function applyFilters() {
+  renderTopics();
+  renderResults();
+  if (selected && location.hash !== fragmentLink(selected)) {
+    history.replaceState(null, '', fragmentLink(selected));
+  }
+}
+function practiceKey(entry) {
+  return 'vocabulario-pau/practica/v1/' + entry.id + (entry.legacyKey ? '/redaccion-pau' : '');
+}
+function practiceState(entry) {
+  if (!practiceStates.has(entry.id)) {
+    let saved;
+    try {
+      saved = JSON.parse(localStorage.getItem(practiceKey(entry)));
+      if (!saved && entry.legacyKey) saved = JSON.parse(localStorage.getItem('vocabulario-pau/practica/v1/' + entry.id));
+    } catch {}
+    practiceStates.set(entry.id, { done: saved?.done === true });
+  }
+  return practiceStates.get(entry.id);
+}
+function savePractice(entry, state, status, message = '') {
+  try {
+    localStorage.setItem(practiceKey(entry), JSON.stringify(state));
+    status.textContent = message;
+  } catch {
+    status.textContent = 'El navegador no ha podido guardar el cambio. Se conserva mientras la página siga abierta.';
+  }
+}
+function isDone(group) {
+  return group.variants.every(variant => practiceState(variant).done);
+}
+function updateDoneLink(link, entry) {
+  if (!link) return;
+  const done = isDone(entry);
+  link.dataset.done = String(done);
+  if (done) link.setAttribute('aria-label', entry.term + ', estudiado');
+  else link.removeAttribute('aria-label');
+}
+function updateCount() {
+  const studied = matches.filter(isDone).length;
+  const total = matches.length === 1 ? '1 concepto' : matches.length + ' conceptos';
+  byId('result-count').textContent = studied ? total + ' · ' + studied + (studied === 1 ? ' estudiado' : ' estudiados') : total;
+}
+function buildCardTools(group, entry, status) {
+  const state = practiceState(entry);
+  const tools = element('div', '', 'card-tools');
+  const label = element('label', '', 'done-label');
+  const done = element('input');
+  done.type = 'checkbox';
+  done.checked = state.done;
+  done.setAttribute('aria-label', 'Marcar «' + group.term + '» (' + entry.attribution + ') como estudiado');
+  label.append(done, 'Estudiado');
+  done.addEventListener('change', () => {
+    state.done = done.checked;
+    updateDoneLink(byId('indice-' + group.id), group);
+    updateCount();
+    savePractice(entry, state, status);
+  });
+  tools.append(label);
+  return tools;
+}
+
+function renderCard(entry) {
+  const card = element('article', '', 'reader');
+  card.id = 'lectura-' + entry.id;
+  const title = appendVocabularyText(element('h2'), entry.term);
+  title.id = 'titulo-' + entry.id;
+  title.tabIndex = -1;
+  card.setAttribute('aria-labelledby', title.id);
+
+  const head = element('div', '', 'card-head');
+  head.append(title);
+  card.append(head);
+  for (const variant of entry.variants) {
+    const section = element('section', '', 'concept-variant');
+    const author = element('h3', variant.attribution, 'variant-author');
+    author.id = 'autor-' + variant.id;
+    section.setAttribute('aria-labelledby', author.id);
+
+    const passage = element('div', '', 'fragment');
+    for (const paragraph of variant.paragraphs) {
+      passage.append(appendVocabularyText(element('p'), paragraph));
+    }
+    const status = element('p', '', 'practice-status muted');
+    status.setAttribute('aria-live', 'polite');
+    const tools = buildCardTools(entry, variant, status);
+    const heading = element('div', '', 'variant-head');
+    heading.append(author);
+    if (entry.variants.length === 1) head.append(tools);
+    else heading.append(tools);
+    section.append(heading, status, passage);
+    card.append(section);
+  }
+  return card;
+}
+
+query.addEventListener('input', applyFilters);
+topicView.addEventListener('change', showSelected);
+document.querySelector('.search').addEventListener('submit', event => {
+  event.preventDefault();
+  if (matches.length) selectText(matches[0]);
+});
+topicPicker.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && topicPicker.open) {
+    event.preventDefault();
+    topicPicker.open = false;
+    topicCurrent.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (topicPicker.open && !topicPicker.contains(event.target)) topicPicker.open = false;
+});
+random.addEventListener('click', () => {
+  const pool = matches.filter(entry => entry.id !== selected);
+  if (pool.length) selectText(pool[Math.floor(Math.random() * pool.length)]);
+});
+window.addEventListener('hashchange', applyAddress);
+applyAddress();
+</script>
+
+</body>
+</html>

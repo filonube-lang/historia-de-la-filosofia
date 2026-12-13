@@ -1,0 +1,507 @@
+<!doctype html>
+<!-- ARCHIVO GENERADO: no lo edites a mano. Los textos están en contenido/ y el diseño en plantillas/ (ver contenido/LEEME.md). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comentario de texto PAU</title>
+<style>
+:root { color-scheme: light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; --small:.875rem; --heading:1.55rem; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
+button, input { font:inherit; }
+a { color:inherit; }
+button { cursor:pointer; }
+button, input { color:inherit; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
+[hidden] { display:none !important; }
+header { background:#17372e; color:#f8faf2; }
+.masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+h1, h2, h3, h4, p { margin:0; }
+h1, h2, .fragment { font-family:Georgia,serif; }
+h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
+h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
+h3, h4 { font-size:1rem; }
+.action { border:1px solid var(--line); background:var(--white); border-radius:5px; padding:8px 13px; font-size:var(--small); font-weight:600; color:var(--ink); text-decoration:none; display:inline-block; }
+.action:disabled { opacity:.55; cursor:default; }
+.action:hover:not(:disabled) { background:var(--soft); }
+main { display:grid; grid-template-columns:clamp(205px, 20vw, 260px) minmax(0, 1fr); align-items:start; gap:clamp(15px, 2.5vw, 32px); padding:22px clamp(14px, 3vw, 44px) 50px; }
+
+.controls { position:sticky; top:16px; max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); min-height:0; display:flex; flex-direction:column; gap:12px; }
+.field { min-width:0; }
+.field label, .field-label { display:block; font-size:var(--small); font-weight:650; margin-bottom:4px; }
+#result-count { display:block; font-size:var(--small); color:var(--muted); min-height:1.5em; }
+.text-list { display:flex; flex-direction:column; overflow:auto; min-height:0; border-top:1px solid var(--line); }
+.text-item { display:block; width:100%; min-height:40px; padding:7px 10px; text-align:left; font-size:var(--small); background:transparent; border:0; border-bottom:1px solid var(--line); text-decoration:none; }
+.topic-picker { position:relative; background:var(--white); padding:0; border:1px solid #9faea2; border-radius:5px; }
+.topic-picker summary { list-style:none; display:flex; align-items:start; justify-content:space-between; gap:10px; padding:8px 11px; font-size:var(--small); font-weight:550; overflow-wrap:anywhere; }
+.topic-picker summary::-webkit-details-marker { display:none; }
+.topic-picker summary::after { content:""; width:6px; height:6px; flex:none; margin:5px 2px 0; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg); }
+.topic-picker[open] summary::after { transform:rotate(225deg); margin-top:8px; }
+.topic-options { position:absolute; z-index:2; top:calc(100% + 4px); inset-inline:0; max-height:min(52vh,26rem); overflow:auto; background:var(--white); border:1px solid #9faea2; border-radius:5px; box-shadow:0 6px 16px #182c2720; }
+.topic-option { display:block; width:100%; min-height:40px; padding:8px 11px; border:0; background:transparent; color:inherit; text-align:left; font-size:var(--small); line-height:1.4; overflow-wrap:anywhere; }
+.topic-option + .topic-option { border-top:1px solid var(--line); }
+.topic-option:hover, .topic-option[aria-current="true"] { background:var(--soft); }
+.topic-option:focus-visible { outline-offset:-3px; }
+.field .topic-view { display:flex; align-items:baseline; gap:7px; margin:7px 0 0; font-weight:550; cursor:pointer; }
+.topic-view input { flex:none; width:auto; min-width:auto; margin:0; accent-color:var(--green); }
+.practice-tools { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px 10px; }
+.text-item[data-done="true"]::after { content:"✓"; margin-inline-start:.45em; color:var(--green); font-weight:700; }
+.card-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:9px 16px; }
+.card-tools { display:flex; flex-wrap:wrap; align-items:center; gap:8px 13px; font-size:var(--small); }
+.done-label { display:flex; align-items:baseline; gap:6px; cursor:pointer; font-weight:600; }
+.done-label input { width:auto; min-width:auto; margin:0; accent-color:var(--green); }
+.practice-status { margin-top:5px; }
+.practice-status:empty { display:none; }
+.text-item:hover { background:#edf0e9; }
+.text-item[aria-current="true"] { background:var(--soft); color:#143f30; font-weight:650; box-shadow:inset 3px 0 var(--green); }
+.text-item:focus-visible { outline-offset:-3px; }
+input { width:100%; min-width:0; border:1px solid #9faea2; border-radius:5px; background:var(--white); padding:9px 12px; }
+.reader-area { display:grid; min-width:0; gap:18px; }
+.reader { scroll-margin-block-start:18px; padding:clamp(17px,3vw,34px); border:1px solid var(--line); background:var(--white); border-radius:5px; min-width:0; }
+.muted { color:var(--muted); font-size:var(--small); }
+.fragment { font-size:1rem; line-height:1.72; margin-top:17px; }
+.fragment > p { white-space:pre-wrap; overflow-wrap:anywhere; margin:0; }
+.fragment > p + p { margin-top:.55em; }
+.fragment > :where(.dialogue-turn) + .dialogue-turn { margin-top:.12em; }
+.fragment > :is(.reference, .comparison-source) + p { margin-top:1.6em; }
+.author { font-variant-caps:small-caps; }
+.reference { color:var(--muted); font-size:var(--small); margin-top:12px; overflow-wrap:anywhere; }
+.notes { margin-top:10px; font-size:var(--small); white-space:pre-wrap; }
+.practice { border-top:1px solid var(--line); padding-top:16px; margin-top:20px; }
+.practice > ul { margin:8px 0 14px; padding:0; list-style:none; }
+.practice > ul > li { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:baseline; gap:2px 9px; margin-bottom:10px; }
+.question-number { color:var(--green); font-weight:700; font-variant-numeric:tabular-nums; }
+.question-guide { grid-column:2; color:var(--muted); font-size:var(--small); }
+details { background:var(--soft); border-radius:4px; padding:11px 14px; }
+summary { cursor:pointer; font-weight:650; }
+.guide-button { align-self:start; justify-self:start; }
+.answer { margin-top:12px; }
+.answer p { white-space:pre-wrap; margin:4px 0 12px; overflow-wrap:anywhere; }
+
+.progress-box { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; font-size:var(--small); color:var(--muted); padding-top:8px; border-top:1px solid var(--line); }
+@media print {
+  header, .controls, .card-tools, .practice-status, dialog { display:none !important; }
+  main { display:block; padding:0; }
+  body { background:#fff; }
+  .reader { border:0; padding:0; }
+  details > summary { display:none; }
+  details { background:none; padding:0; }
+}
+@media (max-width:700px) {
+  main { display:block; padding-top:14px; }
+  .controls { position:static; max-height:none; gap:8px; margin-bottom:13px; }
+  .text-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(85px,1fr)); max-height:120px; }
+  .text-item { text-align:center; }
+}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="masthead">
+    <h1>Comentario de texto PAU</h1>
+    <a class="action" href="../index.html">← Inicio</a>
+  </div>
+</header>
+<main>
+  <aside class="controls" aria-label="Navegación por los textos">
+    <form class="field search" role="search">
+      <label for="query">Buscar en todo el banco</label>
+      <input id="query" type="search" placeholder="Fragmento, autor, obra o número" autocomplete="off">
+    </form>
+    <div class="field topic-field">
+      <span class="field-label" id="topic-label">Tema</span>
+      <details class="topic-picker" id="topic-picker">
+        <summary id="topic-current" aria-labelledby="topic-label topic-current"></summary>
+        <div class="topic-options" id="topic-options" role="group" aria-labelledby="topic-label"></div>
+      </details>
+      <label class="topic-view" id="topic-view-label" hidden>
+        <input type="checkbox" id="topic-view">
+        Ver todos los textos del tema
+      </label>
+    </div>
+    <a class="action guide-button" href="ayuda-comentario.html">Ayuda para el comentario</a>
+    <div class="practice-tools">
+      <span id="result-count" aria-live="polite"></span>
+      <button class="action" id="random" type="button">Texto al azar</button>
+    </div>
+    <div class="text-list" id="text-list" role="group" aria-label="Textos del tema"></div>
+    <div class="progress-box">
+      <span id="progress-text" aria-live="polite"></span>
+      <button class="action" id="reset-progress" type="button">Borrar mi progreso</button>
+    </div>
+  </aside>
+  <section class="reader-area" id="reader" aria-label="Lectura"></section>
+
+</main>
+
+<script id="data" type="application/json">{{DATOS}}</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const data = JSON.parse(byId('data').textContent);
+const entries = data.entries;
+let matches = [];
+let topic = 1;
+let selected = entries[0]?.code;
+
+const query = byId('query');
+const topicPicker = byId('topic-picker');
+const topicCurrent = byId('topic-current');
+const topicOptions = byId('topic-options');
+const textList = byId('text-list');
+const reader = byId('reader');
+const topicView = byId('topic-view');
+const practiceStates = new Map();
+const random = byId('random');
+const hasSolution = entry => entry.answer.some(value => value.trim());
+const fragmentLink = entry => '#texto-' + entry.id;
+const entryByCode = code => entries.find(item => item.code === code);
+const PREFIX = 'banco-filosofico/practica/v1/';
+const questions = [
+  {
+    number: '1.1.',
+    prompt: 'Especifique el tema y/o problemática del texto',
+    guide: '(1 punto). (1 o 2 frases)',
+    solution: '1.1. Tema y problema',
+  },
+  {
+    number: '1.2.',
+    prompt: 'Indique la tesis defendida y explique las ideas en las que esta se apoya en el texto y la relación que guardan entre ellas.',
+    guide: '(1,5 puntos). (100 palabras, aprox.)',
+    solution: '1.2. Tesis y estructura',
+  },
+  {
+    number: '1.3.',
+    prompt: 'Sitúe el tema o problemática del texto en su contexto histórico-filosófico y relaciónela con otro autor, autora o corriente de ese periodo o de otro que se enfrente al mismo problema.',
+    guide: '(1,5 puntos). (200 palabras, aprox.)',
+    solution: '1.3. Contexto y comparación',
+  },
+];
+const normalize = value => value.toLocaleLowerCase('es').normalize('NFD')
+  .replace(/(?!\u0303)\p{M}/gu, '').normalize('NFC').replace(/\s+/g, ' ').trim();
+
+function element(tag, value = '', className = '') {
+  const node = document.createElement(tag);
+  node.textContent = value;
+  node.className = className;
+  return node;
+}
+
+function readParts(entry) {
+  const lines = entry.original.split('\n');
+  if (entry.referenceIndex < 0) return { fragment: entry.original, notes: '' };
+  return {
+    fragment: lines.slice(0, entry.referenceIndex).join('\n').trimEnd(),
+    notes: lines.slice(entry.referenceIndex + 1).join('\n').trim(),
+  };
+}
+
+function referenceNode(source, tag = 'p') {
+  const citation = element(tag, '', 'reference');
+  const chapter = source.match(/^(.+?)(, «.+?», en .+? \(eds\.\), )(.+?)(, .+)$/u);
+  const edition = source.match(/^(.+?)(:\s+|,\s+)(.+?)(, en )(Diálogos [IVX]+)(, .+)$/u);
+  const plain = source.match(/^(.+?)(:\s+)(.+)$/u)
+    || source.match(/^((?:[^,.]|\.(?!\s))+)([,.]\s+)(.+)$/u);
+  function author(value) {
+    return element('span', value.replace(/\p{Lu}{2,}/gu, name => name[0] + name.slice(1).toLocaleLowerCase('es')), 'author');
+  }
+  if (chapter) {
+    citation.append(author(chapter[1]), chapter[2], element('em', chapter[3]), chapter[4]);
+  } else if (edition) {
+    citation.append(author(edition[1]), edition[2], element('em', edition[3]), edition[4], element('em', edition[5]), edition[6]);
+  } else if (plain) {
+    const [, name, separator, work] = plain;
+    const [, title, details = ''] = work.match(/^(.+?)(, ed\..+|\.)?$/u);
+    citation.append(author(name), separator, element('em', title), details);
+  } else {
+    citation.textContent = source;
+  }
+  return citation;
+}
+
+
+const styledTerms = /\(Platón: República\)|\b(?:fisis|physis|logos|eidos|phrónesis|phrónimos|habitus)\b|\p{Script=Greek}[\p{Script=Greek}\p{Mark}]*/giu;
+function appendStyledText(node, value) {
+  let offset = 0;
+  for (const match of value.matchAll(styledTerms)) {
+    if (match.index > offset) node.append(value.slice(offset, match.index));
+    const term = match[0];
+    if (term.startsWith('(')) node.append('(', referenceNode(term.slice(1, -1), 'span'), ')');
+    else node.append(element('em', term));
+    offset = match.index + term.length;
+  }
+  if (offset < value.length) node.append(value.slice(offset));
+  return node;
+}
+
+function splitFirstAnswer(value) {
+  const newline = value.indexOf('\n');
+  if (newline >= 0) return [value.slice(0, newline).trim(), value.slice(newline + 1).trim()];
+  const legacy = value.match(/^(.+?[.!?])\s+(El problema\b.+)$/iu);
+  return legacy ? [legacy[1], legacy[2]] : [value, ''];
+}
+
+const topicLabels = ['Todos los temas', ...data.topics.map((label, index) => (index + 1) + '. ' + label)];
+function renderTopics() {
+  const activeTopic = normalize(query.value) ? 0 : topic;
+  topicCurrent.textContent = topicLabels[activeTopic];
+  topicOptions.replaceChildren(...topicLabels.map((label, index) => {
+    const button = element('button', label, 'topic-option');
+    button.type = 'button';
+    if (index === activeTopic) button.setAttribute('aria-current', 'true');
+    button.addEventListener('click', () => {
+      topic = index;
+      query.value = '';
+      topicPicker.open = false;
+      applyFilters();
+      if (showingTopic() && reader.getBoundingClientRect().top < 0) {
+        reader.scrollIntoView({ block: 'start' });
+      }
+      topicCurrent.focus({ preventScroll: true });
+    });
+    return button;
+  }));
+}
+function renderResults() {
+  const search = normalize(query.value);
+  topicView.disabled = !topic || Boolean(search);
+  byId('topic-view-label').hidden = topicView.disabled;
+  const number = search.match(/^(?:texto\s+)?(\d+\.\d+)$/)?.[1];
+  const terms = search.split(' ').filter(Boolean);
+  matches = entries.filter(entry => {
+    if (!search) return !topic || entry.topics.includes(topic);
+    if (number) return entry.code === number;
+    const searchText = normalize([entry.code, entry.source, entry.original, ...entry.topics.map(id => data.topics[id - 1])].join(' '));
+    return terms.every(term => searchText.includes(term) || searchText.replaceAll('ñ', 'n').includes(term));
+  });
+  if (!matches.some(entry => entry.code === selected)) selected = matches[0]?.code;
+  textList.replaceChildren();
+  textList.scrollTop = 0;
+  for (const entry of matches) {
+    const link = element('a', 'Texto ' + entry.code, 'text-item');
+    link.href = fragmentLink(entry);
+    link.dataset.code = entry.code;
+    link.id = 'indice-' + entry.code;
+    updateDoneLink(link, entry, practiceState(entry).done);
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      selectText(entry);
+    });
+    textList.append(link);
+  }
+  updateCount();
+  showSelected();
+}
+function updateCount() {
+  const done = matches.filter(entry => practiceState(entry).done).length;
+  const total = matches.length === 1 ? '1 texto' : matches.length + ' textos';
+  byId('result-count').textContent = done ? total + ' · ' + done + (done === 1 ? ' hecho' : ' hechos') : total;
+}
+function showingTopic() {
+  return topicView.checked && !topicView.disabled;
+}
+function showSelected() {
+  for (const link of textList.children) {
+    if (link.dataset.code === selected) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  }
+  random.disabled = matches.length < 2;
+  const view = showingTopic() ? 'tema-' + topic : selected ?? '';
+  if (reader.dataset.view === view) return;
+  reader.dataset.view = view;
+  const visible = showingTopic() ? matches : matches.filter(entry => entry.code === selected);
+  const cards = visible.map(renderCard);
+  reader.replaceChildren(...(cards.length ? cards : [
+    element('p', 'No hay textos que coincidan con esta búsqueda.', 'reader'),
+  ]));
+}
+function selectText(entry) {
+  selected = entry.code;
+  if (location.hash !== fragmentLink(entry)) history.pushState(null, '', fragmentLink(entry));
+  showSelected();
+  const card = byId('lectura-' + selected);
+  const top = card.getBoundingClientRect().top;
+  if (showingTopic() || top < 0 || top > window.innerHeight / 2 || window.innerWidth <= 700) {
+    card.scrollIntoView({ block: 'start' });
+  }
+  if (window.innerWidth <= 700) card.querySelector('h2').focus({ preventScroll: true });
+}
+function applyAddress() {
+  const hash = location.hash;
+  const entry = entries.find(item => fragmentLink(item) === hash)
+    || entries.find(item => '#ficha-' + item.code === hash);
+  if (entry && hash !== fragmentLink(entry)) {
+    history.replaceState(null, '', fragmentLink(entry));
+  }
+  selected = entry?.code || entries[0]?.code;
+  topic = entry?.topics[0] || 1;
+  query.value = '';
+  renderTopics();
+  renderResults();
+}
+function applyFilters() {
+  renderTopics();
+  renderResults();
+  const current = entryByCode(selected);
+  if (current && location.hash !== fragmentLink(current)) {
+    history.replaceState(null, '', fragmentLink(current));
+  }
+}
+const dialogStart = /^(?:[—–]|-(?=\S)|\[\p{Lu}[\p{Lu}\p{M} ]+\]|[\p{Lu}\p{M} ]{2,24}(?::|\.\s*—)|(?:Sócrates|Menón)\s*:)/u;
+
+function practiceKey(entry) {
+  return PREFIX + entry.id;
+}
+function practiceState(entry) {
+  if (!practiceStates.has(entry.id)) {
+    let saved;
+    try {
+      saved = JSON.parse(localStorage.getItem(practiceKey(entry)));
+    } catch {}
+    practiceStates.set(entry.id, { done: saved?.done === true });
+  }
+  return practiceStates.get(entry.id);
+}
+function savePractice(entry, state, status, message = '') {
+  try {
+    localStorage.setItem(practiceKey(entry), JSON.stringify(state));
+    status.textContent = message;
+  } catch {
+    status.textContent = 'El navegador no ha podido guardar el cambio. Se conserva mientras la página siga abierta.';
+  }
+}
+function updateDoneLink(link, entry, done) {
+  if (!link) return;
+  link.dataset.done = String(done);
+  if (done) link.setAttribute('aria-label', 'Texto ' + entry.code + ', hecho');
+  else link.removeAttribute('aria-label');
+}
+function buildCardTools(entry, passage, status) {
+  const state = practiceState(entry);
+  const tools = element('div', '', 'card-tools');
+  const label = element('label', '', 'done-label');
+  const done = element('input');
+  done.type = 'checkbox';
+  done.checked = state.done;
+  done.setAttribute('aria-label', 'Marcar el texto ' + entry.code + ' como hecho');
+  label.append(done, 'Hecho');
+  done.addEventListener('change', () => {
+    state.done = done.checked;
+    updateDoneLink(byId('indice-' + entry.code), entry, state.done);
+    updateCount();
+    updateProgress();
+    savePractice(entry, state, status);
+  });
+  tools.append(label);
+  return tools;
+}
+
+function renderCard(entry) {
+  const card = element('article', '', 'reader');
+  card.id = 'lectura-' + entry.code;
+  const title = element('h2', 'Texto ' + entry.code);
+  title.id = 'titulo-' + entry.code;
+  title.tabIndex = -1;
+  card.setAttribute('aria-labelledby', title.id);
+  const { fragment, notes } = readParts(entry);
+  const passage = element('div', '', 'fragment');
+  for (const line of fragment.split('\n')) {
+    const paragraph = line.trim();
+    if (!paragraph) continue;
+    if (paragraph === 'Heráclito de Éfeso: Fragmentos.') {
+      passage.append(referenceNode(paragraph));
+      continue;
+    }
+    const classes = [];
+    if (dialogStart.test(paragraph)) classes.push('dialogue-turn');
+    if (paragraph.endsWith('(Platón: República)')) classes.push('comparison-source');
+    passage.append(appendStyledText(element('p', '', classes.join(' ')), paragraph));
+  }
+  const head = element('div', '', 'card-head');
+  const status = element('p', '', 'practice-status muted');
+  status.setAttribute('aria-live', 'polite');
+  head.append(title, buildCardTools(entry, passage, status));
+  card.append(head, status, passage);
+  if (entry.source) card.append(referenceNode(entry.source));
+  if (notes) card.append(element('p', notes, 'notes'));
+
+  const practice = element('section', '', 'practice');
+  const list = element('ul');
+  for (const question of questions) {
+    const item = element('li');
+    item.append(
+      element('span', question.number, 'question-number'),
+      element('span', question.prompt),
+      element('span', question.guide, 'question-guide'),
+    );
+    list.append(item);
+  }
+  practice.append(element('h3', 'Preguntas para el comentario'), list);
+  if (hasSolution(entry)) {
+    const details = element('details');
+    details.append(element('summary', 'Ver comentario resuelto'));
+    entry.answer.forEach((value, index) => {
+      if (!value.trim()) return;
+      const section = element('section', '', 'answer');
+      section.append(element('h3', questions[index].solution));
+      const paragraphs = index === 0 ? splitFirstAnswer(value) : value.split(/\n{2,}/);
+      section.append(...paragraphs.filter(Boolean).map(paragraph => appendStyledText(element('p'), paragraph)));
+      details.append(section);
+    });
+    if (!(entry.answer[2] || '').trim()) {
+      const pending = element('section', '', 'answer');
+      pending.append(element('h3', questions[2].solution), element('p', 'Comentario pendiente', 'muted'));
+      details.append(pending);
+    }
+    practice.append(details);
+  } else {
+    practice.append(element('p', 'Comentario pendiente', 'muted'));
+  }
+  card.append(practice);
+  return card;
+}
+
+query.addEventListener('input', applyFilters);
+topicView.addEventListener('change', showSelected);
+document.querySelector('.search').addEventListener('submit', event => {
+  event.preventDefault();
+  if (matches.length) selectText(matches[0]);
+});
+function updateProgress() {
+  const done = entries.filter(entry => practiceState(entry).done).length;
+  byId('progress-text').textContent = 'Has marcado ' + done + ' de ' + entries.length + ' textos como hechos.';
+}
+byId('reset-progress').addEventListener('click', () => {
+  if (!confirm('Se borrarán las marcas «Hecho» guardadas en este navegador. ¿Continuar?')) return;
+  try {
+    for (const key of Object.keys(localStorage)) if (key.startsWith(PREFIX)) localStorage.removeItem(key);
+  } catch {}
+  practiceStates.clear();
+  reader.dataset.view = '';
+  renderResults();
+  updateProgress();
+});
+topicPicker.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && topicPicker.open) {
+    event.preventDefault();
+    topicPicker.open = false;
+    topicCurrent.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (topicPicker.open && !topicPicker.contains(event.target)) topicPicker.open = false;
+});
+random.addEventListener('click', () => {
+  const pool = matches.filter(entry => entry.code !== selected);
+  if (pool.length) selectText(pool[Math.floor(Math.random() * pool.length)]);
+});
+window.addEventListener('hashchange', applyAddress);
+applyAddress();
+updateProgress();
+</script>
+
+</body>
+</html>
