@@ -1,4 +1,4 @@
-
+## 
 ¿Cómo debe organizarse la sociedad y quién debe gobernar para que haya justicia? Platón y Aristóteles consideran que la vida en comunidad permite satisfacer nuestras necesidades y crear las condiciones de una vida buena. Por eso relacionan la política con la ética, que estudia cómo debemos vivir, y con la antropología, que estudia qué es el ser humano. Sus respuestas, sin embargo, son distintas: Platón sitúa en el centro el conocimiento del Bien y la distribución de funciones; Aristóteles estudia qué formas de gobierno, leyes y condiciones sociales permiten alcanzar el bien común.
 
 ## 1. Contexto histórico y filosófico
