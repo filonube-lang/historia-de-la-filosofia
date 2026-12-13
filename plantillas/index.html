@@ -4,104 +4,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Historia de la filosofía · Preparación de la PAU</title>
+<title>Historia de la filosofía · PAU</title>
 <style>
-:root { color-scheme:light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; --small:.875rem; }
+:root { color-scheme:light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; }
 * { box-sizing:border-box; }
-body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
+body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
 a { color:inherit; }
 a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
 h1, h2, p { margin:0; }
 h1, h2 { font-family:Georgia,serif; font-weight:normal; }
 header { background:#17372e; color:#f8faf2; }
-.masthead { max-width:64rem; margin:0 auto; padding:clamp(28px,6vw,56px) clamp(18px,4vw,40px); }
-.masthead p { color:#cfe0d4; margin-top:10px; max-width:42rem; }
-h1 { font-size:clamp(2.1rem,5vw,3.4rem); letter-spacing:-.04em; line-height:1.06; }
-main { max-width:64rem; margin:0 auto; padding:clamp(22px,4vw,40px) clamp(18px,4vw,40px) 60px; }
-.section-title { font-size:var(--small); font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:14px; }
-.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,12.5rem),1fr)); gap:16px; }
-.card { display:flex; flex-direction:column; gap:8px; padding:22px; background:var(--white); border:1px solid var(--line); border-radius:6px; text-decoration:none; }
-a.card:hover { border-color:var(--green); background:#fbfcf6; }
-a.card:hover .go { text-decoration:underline; }
-.card h2 { font-size:1.55rem; line-height:1.2; }
-.card p { color:var(--muted); }
-.tag { align-self:flex-start; font-size:var(--small); font-weight:650; color:var(--green); background:var(--soft); border-radius:4px; padding:2px 9px; }
-.go { margin-top:auto; padding-top:10px; font-weight:650; color:var(--green); }
-.card.soon { background:transparent; border-style:dashed; }
-.card.soon h2, .card.soon .go { color:var(--muted); }
-.more { margin-top:42px; }
-.guides { display:flex; flex-wrap:wrap; gap:10px; }
-.action { display:inline-block; border:1px solid var(--line); background:var(--white); color:var(--ink); border-radius:5px; padding:9px 15px; font-weight:600; text-decoration:none; }
-a.action:hover { background:var(--soft); border-color:var(--green); }
-.soon-action { border-style:dashed; background:transparent; color:var(--muted); font-weight:500; }
-.more .card { max-width:34rem; }
+.masthead { max-width:64rem; margin:0 auto; padding:clamp(26px,5vw,48px) clamp(18px,4vw,40px); }
+h1 { font-size:clamp(2rem,5vw,3.2rem); letter-spacing:-.04em; line-height:1.08; }
+main { max-width:64rem; margin:0 auto; padding:clamp(22px,4vw,44px) clamp(18px,4vw,40px) 60px; }
+.cards { display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(12px,2.5vw,22px); }
+.card { display:flex; align-items:center; justify-content:center; aspect-ratio:1; padding:14px; text-align:center; background:var(--white); border:1px solid var(--line); border-radius:8px; text-decoration:none; }
+.card h2 { font-size:clamp(1.3rem,4.6vw,2.1rem); line-height:1.2; }
+a.card:hover { background:var(--green); border-color:var(--green); color:#f8faf2; }
+a.card:focus-visible { outline-offset:4px; }
+.card.soon { background:transparent; border-style:dashed; color:var(--muted); flex-direction:column; gap:6px; }
+.card.soon span { font-size:.875rem; font-weight:650; }
+@media (min-width:46rem) { .cards { grid-template-columns:repeat(4,1fr); } .card h2 { font-size:clamp(1.25rem,2.4vw,1.7rem); } }
 </style>
 </head>
 <body>
 <header>
   <div class="masthead">
     <h1>Historia de la filosofía</h1>
-    <p>Materiales para estudiar y practicar el examen de Filosofía de la PAU en la Comunidad Valenciana.</p>
   </div>
 </header>
 <main>
-  <p class="section-title">Preparación de la PAU · 2.º de Bachillerato</p>
   <div class="cards">
-<!--SI apuntes-->    <a class="card" href="apps/apuntes.html">
-      <span class="tag">Estudiar</span>
-      <h2>Apuntes</h2>
-      <p>Los apuntes de cada tema, con buscador.</p>
-      <span class="go">Leer los apuntes →</span>
-    </a>
-<!--SINO apuntes-->    <div class="card soon" aria-disabled="true">
-      <span class="tag">Próximamente</span>
-      <h2>Apuntes</h2>
-      <p>Los apuntes de cada tema, con buscador.</p>
-      <span class="go">En preparación</span>
-    </div>
-<!--FIN apuntes-->    <a class="card" href="apps/vocabulario-filosofia-pau.html">
-      <span class="tag">Definición de conceptos</span>
-      <h2>Vocabulario</h2>
-      <p>Conceptos clave de cada tema, definidos según el autor o la corriente y con su contexto.</p>
-      <span class="go">Estudiar vocabulario →</span>
-    </a>
-    <a class="card" href="apps/comentario-texto-pau.html">
-      <span class="tag">Pregunta 1</span>
-      <h2>Comentario de texto</h2>
-      <p>Textos de filósofos organizados por temas, con los apartados 1.1, 1.2 y 1.3 resueltos para practicar.</p>
-      <span class="go">Practicar comentarios →</span>
-    </a>
-<!--SI redacciones-->    <a class="card" href="apps/redacciones.html">
-      <span class="tag">Redacción y actualidad</span>
-      <h2>Redacción</h2>
-      <p>Una redacción modelo por tema y varias cuestiones de actualidad con su respuesta.</p>
-      <span class="go">Leer las redacciones →</span>
-    </a>
-<!--SINO redacciones-->    <div class="card soon" aria-disabled="true">
-      <span class="tag">Próximamente</span>
-      <h2>Redacción</h2>
-      <p>Una redacción modelo por tema y varias cuestiones de actualidad con su respuesta.</p>
-      <span class="go">En preparación</span>
-    </div>
+<!--SI apuntes-->    <a class="card" href="apps/apuntes.html"><h2>Apuntes</h2></a>
+<!--SINO apuntes-->    <div class="card soon" aria-disabled="true"><h2>Apuntes</h2><span>Próximamente</span></div>
+<!--FIN apuntes-->    <a class="card" href="apps/comentario-texto-pau.html"><h2>Comentario de texto</h2></a>
+    <a class="card" href="apps/vocabulario-filosofia-pau.html"><h2>Vocabulario</h2></a>
+<!--SI redacciones-->    <a class="card" href="apps/redacciones.html"><h2>Redacción</h2></a>
+<!--SINO redacciones-->    <div class="card soon" aria-disabled="true"><h2>Redacción</h2><span>Próximamente</span></div>
 <!--FIN redacciones-->  </div>
-
-  <section class="more">
-    <p class="section-title">Guías: cómo se hace cada pregunta</p>
-    <div class="guides">
-      <a class="action" href="apps/ayuda-comentario.html">Cómo hacer el comentario de texto</a>
-      <a class="action" href="apps/ayuda-vocabulario.html">Cómo definir un concepto</a>
-      <span class="action soon-action" aria-disabled="true">Cómo hacer una redacción · próximamente</span>
-    </div>
-  </section>
-
-  <section class="more">
-    <p class="section-title">1.º de Bachillerato</p>
-    <a class="card" href="tests/cuestionarios.html">
-      <h2>Tests de filosofía</h2>
-      <p>Cuestionarios de autoevaluación sobre los primeros temas de Historia de la Filosofía.</p>
-      <span class="go">Hacer los tests →</span>
-    </a>
-  </section>
 </main>
 </body>
 </html>
