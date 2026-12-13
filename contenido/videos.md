@@ -10,6 +10,8 @@ HFIL 2BACH - 01 Los presocráticos | https://www.youtube.com/watch?v=IFyiTicxloA
 
 ## 3. Filosofía y ciudadanía en la Ilustración griega.
 
+HFIL 2BACH - 02 Los sofistas y Sócrates | https://youtu.be/FFDtFeDa3ys
+
 ## 4. La antropología en la filosofía clásica.
 
 ## 5. La discusión ética.
