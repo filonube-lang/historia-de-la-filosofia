@@ -1,0 +1,36 @@
+name: Construir las apps
+
+# Cuando cambias algo en contenido/, plantillas/ o scripts/, reconstruye las apps
+# (comentario y vocabulario) y las guarda en apps/. Si hay un error de formato, falla
+# con un aviso y no cambia nada de lo publicado.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "contenido/**"
+      - "plantillas/**"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir las apps
+        run: python3 scripts/construir.py
+      - name: Guardar las apps actualizadas
+        run: |
+          if [ -n "$(git status --porcelain apps)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add apps
+            git commit -m "Reconstruir las apps a partir del contenido"
+            git push
+          else
+            echo "Las apps ya estaban al día."
+          fi
