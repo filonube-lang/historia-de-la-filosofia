@@ -6,6 +6,8 @@
 
 ## 2. El problema de la realidad en los presocráticos
 
+HFIL 2BACH - 01 Los presocráticos | https://www.youtube.com/watch?v=IFyiTicxloA
+
 ## 3. Filosofía y ciudadanía en la Ilustración griega.
 
 ## 4. La antropología en la filosofía clásica.
