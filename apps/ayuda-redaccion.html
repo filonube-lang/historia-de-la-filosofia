@@ -33,13 +33,14 @@ h3, h4 { font-size:1rem; }
 .help-page > .intro { color:var(--muted); }
 .help-content section + section { border-top:1px solid var(--line); margin-top:24px; padding-top:20px; }
 .help-content h2 { margin-bottom:6px; }
-.help-content p { margin-top:.85em; font:1.08rem/1.7 Georgia,serif; }
+.help-content p { margin-top:.55em; }
+.help-content :is(p, dd):not(td p) { font:1rem/1.72 Georgia,serif; }
 .help-content h3 { margin:1.3em 0 0; color:var(--green,#245544); }
 .help-content section { scroll-margin-top:20px; }
 .sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:22px; }
 #ejemplo h3 { font:1.35rem/1.3 Georgia,serif; margin-top:.6em; }
 @media print { .sumario { display:none; } .help-content h2, .help-content h3 { break-after:avoid; } }
-.help-content dl, .help-content dd { margin:0; max-width:76ch; }
+.help-content dl, .help-content dd { margin:0; }
 .help-content dt { font-weight:650; margin-top:10px; }
 .help-content dd { margin-top:2px; }
 .concept-example h3 { margin:14px 0 0; }
