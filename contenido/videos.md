@@ -28,6 +28,9 @@ HFIL 2BACH - 11 La ética aristotélica | https://youtu.be/D4Kd70t9hFg
 
 ## 6. El debate político.
 
+HFIL 2BACH - 07 La teoría política de Platón | https://youtu.be/gA7-x8k-WdY
+HFIL 2BACH - 12 La política en Aristóteles | https://youtu.be/LEyJuaeFKdI
+
 ## 7. La asimilación de la filosofía griega por la teología medieval
 
 ## 8. La necesidad de un fundamento seguro para el conocimiento
