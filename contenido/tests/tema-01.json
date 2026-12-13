@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Cómo entendía la comunidad griega los mitos que transmitía?",
+    "o": [
+      "Como relatos verdaderos que organizaban su visión del mundo.",
+      "Como ficciones recreativas separadas de sus creencias comunes.",
+      "Como hipótesis provisionales sometidas a discusión pública.",
+      "Como descripciones naturales apoyadas en principios impersonales."
+    ],
+    "a": 0,
+    "e": "Los mitos se consideraban verdaderos y estructuraban la visión compartida por la comunidad."
+  },
+  {
+    "q": "¿Qué función desempeñaban los aedos durante la Época Oscura?",
+    "o": [
+      "Recitaban poemas épicos que transmitían valores y creencias.",
+      "Redactaban leyes públicas que regulaban la convivencia ciudadana.",
+      "Comparaban textos escritos para examinar sus contradicciones.",
+      "Argumentaban sobre principios naturales en debates ciudadanos."
+    ],
+    "a": 0,
+    "e": "Los aedos eran poetas profesionales que recitaban poemas en banquetes y celebraciones aristocráticas, conservando la tradición oral."
+  },
+  {
+    "q": "Un relato se acepta porque es antiguo y la comunidad lo ha repetido durante generaciones. ¿En qué se basa su autoridad?",
+    "o": [
+      "En su capacidad de justificar relaciones causales.",
+      "En su pertenencia a una tradición compartida.",
+      "En su resistencia al examen de objeciones.",
+      "En su concordancia con principios impersonales."
+    ],
+    "a": 1,
+    "e": "La autovalidación del mito se apoya en la antigüedad, la repetición y el reconocimiento comunitario, sin exigir argumentos externos."
+  },
+  {
+    "q": "¿Qué significa que los dioses homéricos sean antropomórficos?",
+    "o": [
+      "Que poseen forma humana y experimentan pasiones humanas.",
+      "Que poseen naturaleza abstracta y permanecen fuera del mundo.",
+      "Que encarnan leyes naturales y actúan sin intenciones personales.",
+      "Que representan instituciones políticas y deliberan como ciudadanos."
+    ],
+    "a": 0,
+    "e": "Los dioses homéricos tienen forma y pasiones humanas, aunque son inmortales y más poderosos que los mortales."
+  },
+  {
+    "q": "¿Qué personaje representa mejor el ideal de areté de los poemas homéricos?",
+    "o": [
+      "Un artesano estimado por su habilidad y su riqueza comercial.",
+      "Un legislador valorado por sus normas y sus argumentos públicos.",
+      "Un aristócrata admirado por su valor guerrero y su noble linaje.",
+      "Un pensador reconocido por su crítica y sus principios racionales."
+    ],
+    "a": 2,
+    "e": "La areté homérica se vincula al valor guerrero, el honor, el prestigio y la pertenencia a un linaje aristocrático."
+  },
+  {
+    "q": "¿Qué designa el Kháos al comienzo de la Teogonía?",
+    "o": [
+      "La desorganización de las primeras instituciones humanas.",
+      "La confrontación entre distintas voluntades de los dioses.",
+      "La abertura o el abismo del que surgen otras realidades.",
+      "La regularidad de los procesos que ordenan la naturaleza."
+    ],
+    "a": 2,
+    "e": "El material precisa que Kháos significa abertura o abismo, y no desorden."
+  },
+  {
+    "q": "¿Qué esquema utiliza la Teogonía para explicar el origen del orden del mundo?",
+    "o": [
+      "La deliberación y el acuerdo entre comunidades ciudadanas.",
+      "La generación y el parentesco entre realidades divinizadas.",
+      "La comparación y la revisión de argumentos incompatibles.",
+      "La relación y la dependencia entre principios impersonales."
+    ],
+    "a": 1,
+    "e": "Hesíodo proyecta procesos semejantes al nacimiento y al parentesco sobre el origen de las realidades divinizadas."
+  },
+  {
+    "q": "Una comunidad conserva dos relatos incompatibles sobre el origen del mundo. ¿Qué actitud encaja con la cosmovisión mítica descrita?",
+    "o": [
+      "Revisarlos para construir una explicación causal común.",
+      "Abandonarlos por carecer de una justificación racional.",
+      "Compararlos para decidir cuál evita las contradicciones.",
+      "Aceptarlos como parte de la tradición de la comunidad."
+    ],
+    "a": 3,
+    "e": "La cosmovisión mítica admite la convivencia de relatos contradictorios sin exigir que se resuelva su incompatibilidad."
+  },
+  {
+    "q": "¿Qué aportaba el mito a la vida colectiva de las comunidades griegas?",
+    "o": [
+      "Un método de crítica para revisar sus explicaciones.",
+      "Un conjunto de razones ajenas a la tradición local.",
+      "Un sentido compartido que orientaba normas y conductas.",
+      "Un sistema de causas que describía procesos impersonales."
+    ],
+    "a": 2,
+    "e": "El mito ofrecía orientación, normas compartidas, sentido y cohesión social."
+  },
+  {
+    "q": "¿Por qué la recuperación de la escritura favoreció la reflexión crítica?",
+    "o": [
+      "Permitió fijar los relatos, releerlos y compararlos entre sí.",
+      "Permitió reforzar los linajes, sus privilegios y sus genealogías.",
+      "Permitió vincular los relatos a recitaciones y celebraciones orales.",
+      "Permitió asociar la verdad al prestigio de poetas y narradores."
+    ],
+    "a": 0,
+    "e": "La escritura facilitó la comparación de textos, la detección de contradicciones y la formulación de nuevas preguntas."
+  },
+  {
+    "q": "¿Qué efecto tuvo el contacto comercial con pueblos de otras culturas?",
+    "o": [
+      "Reforzó el valor universal de las creencias de cada ciudad.",
+      "Debilitó la certeza de que los mitos propios fueran universales.",
+      "Fundamentó la autoridad de los relatos en el linaje de los viajeros.",
+      "Convirtió las diferencias religiosas en un orden común de leyes."
+    ],
+    "a": 1,
+    "e": "Conocer otras creencias mostró que los mitos griegos no eran compartidos por todos los pueblos y debilitó su carácter indiscutible."
+  },
+  {
+    "q": "¿Por qué los nuevos comerciantes y artesanos cuestionaron la autoridad del ideal heroico?",
+    "o": [
+      "Porque su riqueza procedía del reconocimiento de linajes nobles.",
+      "Porque sus oficios se organizaban mediante relatos de los aedos.",
+      "Porque su prestigio dependía de hazañas en guerras aristocráticas.",
+      "Porque sus intereses tenían escaso reflejo en los relatos épicos."
+    ],
+    "a": 3,
+    "e": "Estos grupos acumulaban riqueza sin pertenecer a linajes nobles y no encontraban sus formas de vida representadas en el ideal aristocrático."
+  },
+  {
+    "q": "¿Qué caracteriza a la polis como forma de organización?",
+    "o": [
+      "Una red de navegantes vinculados por rutas y acuerdos comerciales.",
+      "Una comunidad de ciudadanos con leyes e instituciones compartidas.",
+      "Una agrupación de aedos dedicada a transmitir los poemas heroicos.",
+      "Una asociación de linajes unidos por genealogías y honores guerreros."
+    ],
+    "a": 1,
+    "e": "La polis era una ciudad-estado y, además de un espacio físico, una comunidad con leyes, instituciones y responsabilidades."
+  },
+  {
+    "q": "¿Qué cambio en la idea de justicia favorecía la labor del legislador?",
+    "o": [
+      "La vinculación de las normas al prestigio de los héroes guerreros.",
+      "La dependencia del orden respecto a las disputas entre divinidades.",
+      "La concepción de la convivencia como un orden escrito y accesible.",
+      "La identificación de las decisiones con la autoridad de cada linaje."
+    ],
+    "a": 2,
+    "e": "Las leyes escritas favorecieron una justicia entendida como orden común, accesible y comprensible para los ciudadanos."
+  },
+  {
+    "q": "Un ciudadano defiende una propuesta en la asamblea. ¿Qué actuación refleja la práctica política que favoreció el logos?",
+    "o": [
+      "Justificar su propuesta mediante razones que otros puedan examinar.",
+      "Respaldar su propuesta mediante el prestigio de su ascendencia noble.",
+      "Vincular su propuesta a una intervención favorable de una divinidad.",
+      "Acreditar su propuesta por la antigüedad de una narración comunitaria."
+    ],
+    "a": 0,
+    "e": "El debate público exigía convencer, dar razones y justificar decisiones, preparando el desarrollo del discurso racional."
+  },
+  {
+    "q": "Ante una tormenta, ¿qué tipo de investigación corresponde al nuevo enfoque filosófico?",
+    "o": [
+      "Identificar la disputa divina que expresa el fenómeno.",
+      "Reconstruir la genealogía sagrada que origina el fenómeno.",
+      "Recuperar la narración heredada que describe el fenómeno.",
+      "Buscar el funcionamiento natural que explica el fenómeno."
+    ],
+    "a": 3,
+    "e": "El nuevo enfoque considera que la naturaleza puede tener un funcionamiento propio y busca causas racionales en lugar de intenciones divinas."
+  },
+  {
+    "q": "Si dos afirmaciones de una explicación filosófica se contradicen, ¿qué exige la coherencia?",
+    "o": [
+      "Conservarlas por el reconocimiento que tengan en la comunidad.",
+      "Revisarlas para corregir o rechazar lo que resulte incompatible.",
+      "Ordenarlas por la antigüedad de las tradiciones que las transmiten.",
+      "Valorarlas por la autoridad de quienes defiendan cada afirmación."
+    ],
+    "a": 1,
+    "e": "La explicación racional exige examinar las contradicciones y revisar, corregir o rechazar las afirmaciones que se oponen."
+  },
+  {
+    "q": "¿Qué implica la vocación universal de una explicación filosófica?",
+    "o": [
+      "Que su validez dependa del reconocimiento de una comunidad local.",
+      "Que su aceptación proceda del respeto por una autoridad religiosa.",
+      "Que sus razones puedan valer para personas de distintos orígenes.",
+      "Que su transmisión conserve los valores de un linaje aristocrático."
+    ],
+    "a": 2,
+    "e": "La filosofía aspira a ofrecer razones comprensibles y válidas para cualquier persona que razone, con independencia de su origen o creencias."
+  },
+  {
+    "q": "¿Qué relación con la vida práctica muestra el doble interés filosófico por la naturaleza y el ser humano?",
+    "o": [
+      "Comprender el mundo y aportar criterios razonados para convivir.",
+      "Interpretar el cosmos y conservar modelos heredados sin discusión.",
+      "Describir el cambio y fundamentar el prestigio de los linajes nobles.",
+      "Examinar la existencia y atribuir la justicia a decisiones divinas."
+    ],
+    "a": 0,
+    "e": "La filosofía busca comprender la realidad y orientar racionalmente la vida humana, la justicia y la convivencia política."
+  },
+  {
+    "q": "Una cultura desarrolla argumentos filosóficos y mantiene relatos míticos con fines educativos. ¿Cómo se interpreta esta situación?",
+    "o": [
+      "Como una vuelta a la autoridad aristocrática que precedió a la polis.",
+      "Como una renuncia a justificar las explicaciones mediante razones.",
+      "Como una sustitución del debate público por la tradición de los aedos.",
+      "Como una convivencia compatible con la transformación de los métodos."
+    ],
+    "a": 3,
+    "e": "El paso del mito al logos fue gradual: cambió la forma de justificar el conocimiento, mientras el mito conservó funciones simbólicas, educativas y culturales."
+  }
+]

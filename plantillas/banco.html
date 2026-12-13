@@ -74,6 +74,24 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .test-link { display:block; padding:14px 0; border-top:1px solid var(--line); font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
 .test-link:hover { text-decoration:underline; }
 @media screen { .notes main { padding-top:clamp(18px,3vw,48px); } }
+html:has(#quiz[open]) { overflow:hidden; }
+#quiz { width:min(94vw,51rem); max-width:96vw; max-height:92dvh; padding:0; border:0; border-radius:12px; color:var(--ink); background:var(--paper); overscroll-behavior:contain; }
+#quiz::backdrop { background:#102f29a8; }
+.quiz-bar { position:sticky; top:0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 12px; padding:12px 5%; color:var(--paper); background:#17372e; }
+.quiz-bar .action { color:white; outline-color:white; }
+.quiz-body { padding:clamp(16px,4vw,36px) 5%; }
+#quiz-title { color:var(--muted); font-size:.93rem; }
+#counter { margin-top:1em; color:var(--green); font-weight:600; }
+#meter { width:100%; height:.5rem; accent-color:var(--green); margin:6px 0 20px; }
+#questions h2 { font-size:clamp(1.3rem,3vw,1.75rem); margin-bottom:18px; outline:none; }
+.choices { display:grid; gap:10px; }
+.choices button { display:flex; align-items:baseline; gap:14px; padding:14px; color:var(--ink); background:var(--white); border:1px solid var(--line); border-radius:8px; text-align:left; }
+.choices button span:first-child { font-weight:700; color:var(--green); }
+.choices button:is(:hover,:focus-visible) { background:var(--soft); border-color:var(--green); }
+#questions section { padding:18px; background:var(--white); border-left:4px solid var(--green); margin-top:20px; }
+#questions .incorrect { border-color:#ad5939; }
+#questions h3 { font:1.2rem/1.35 Georgia,serif; margin:8px 0; }
+#questions section p { margin-top:8px; }
 </style>
 </head>
 <body>
@@ -98,6 +116,18 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
   </aside>
   <section class="reader-area" aria-label="Lectura"><article class="reader" id="reader"></article></section>
 </main>
+<dialog id="quiz" aria-labelledby="quiz-title">
+  <div class="quiz-bar">
+    <strong>Test de autoevaluación</strong>
+    <button id="close-quiz" class="action" type="button">← Volver a los apuntes</button>
+  </div>
+  <div class="quiz-body">
+    <p id="quiz-title"></p>
+    <p id="counter"></p>
+    <progress id="meter" aria-label="Preguntas respondidas" max="1"></progress>
+    <div id="questions"></div>
+  </div>
+</dialog>
 <script id="data" type="application/json">{{DATOS}}</script>
 <script>
 'use strict';
@@ -106,10 +136,7 @@ const data = JSON.parse(byId('data').textContent);
 const entries = data.entries;
 const kinds = data.kinds;
 const notes = kinds[0].id === 'apunte';
-const tests = {
-  1:'01-cosmovision-mitica.html', 2:'02-presocraticos.html',
-  3:'03-filosofia-y-ciudadania.html', 6:'06-debate-politico.html'
-};
+const tests = data.tests || {};
 if (notes) {
   document.body.classList.add('notes');
   document.querySelector('label[for="query"]').textContent = 'Buscar en los apuntes';
@@ -176,7 +203,12 @@ function renderList(searching) {
     byId('test-link')?.remove();
     if (tests[topic]) {
       const test = element('a', 'Test de autoevaluación →', 'test-link');
-      test.href = '../tests/' + tests[topic];
+      test.href = '#test-' + topic;
+      test.onclick = event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        openQuiz(topic);
+      };
       test.id = 'test-link';
       count.before(test);
     }
@@ -261,8 +293,95 @@ function render() {
   renderReader();
 }
 
+// Cada intento conserva el índice original de las opciones al barajarlas.
+const quiz = byId('quiz');
+function shuffle(items) {
+  const copy = items.slice();
+  for (let i=copy.length-1; i>0; i--) {
+    const j = Math.floor(Math.random()*(i+1));
+    [copy[i],copy[j]] = [copy[j],copy[i]];
+  }
+  return copy;
+}
+
+function openQuiz(n) {
+  if (quiz.open) quiz.close();
+  const panel = byId('questions');
+  const items = shuffle(tests[n]);
+  const answers = [];
+  byId('quiz-title').textContent = 'Tema ' + n + ' · ' + data.topics[n-1];
+  quiz.showModal();
+
+  function show(title, ...children) {
+    const heading = element('h2', title);
+    heading.tabIndex = -1;
+    panel.replaceChildren(heading, ...children);
+    heading.focus({preventScroll:true});
+    quiz.scrollTop = 0;
+  }
+  function next() {
+    const i = answers.length;
+    const item = items[i];
+    if (!item) return results();
+    byId('counter').textContent = 'Pregunta ' + (i+1) + ' de ' + items.length;
+    byId('meter').value = i/items.length;
+    const choices = element('div','','choices');
+    shuffle(item.o.map((_,k)=>k)).forEach((key,j)=>{
+      const option = element('button');
+      option.type = 'button';
+      option.append(element('span','ABCD'[j]),element('span',item.o[key]));
+      option.onclick = () => {
+        if (answers.length !== i) return;
+        answers.push(key);
+        next();
+      };
+      choices.append(option);
+    });
+    show(item.q, choices);
+  }
+  function results() {
+    const hits = items.filter((item,i)=>answers[i]===item.a).length;
+    byId('meter').value = 1;
+    byId('counter').textContent = 'Resultados del test';
+    const again = element('button','Repetir test','action');
+    again.onclick = () => openQuiz(n);
+    const review = items.map((item,i)=>{
+      const ok = answers[i]===item.a;
+      const card = element('section','',ok?'correct':'incorrect');
+      card.append(element('strong',(i+1) + (ok?'. Acierto':'. Error')),
+        element('h3',item.q),element('p','Tu respuesta: '+item.o[answers[i]]));
+      if (!ok) card.append(element('p','Respuesta correcta: '+item.o[item.a]));
+      card.append(element('p',item.e));
+      return card;
+    });
+    const grade = (10*hits/items.length).toLocaleString('es-ES',{minimumFractionDigits:1});
+    show(hits+' de '+items.length+' aciertos · '+grade+' / 10',again,...review);
+  }
+  next();
+}
+
+function returnToNotes() {
+  quiz.close();
+  if (location.hash.startsWith('#test-')) {
+    history.replaceState(null,'','#tema-'+topic);
+  }
+}
+byId('close-quiz').onclick = returnToNotes;
+quiz.oncancel = event => { event.preventDefault(); returnToNotes(); };
+
+
 function applyAddress() {
+  if (quiz.open) quiz.close();
   const hash = decodeURIComponent(location.hash.slice(1));
+  const testNumber = Number(hash.match(/^test-(\d+)$/)?.[1]);
+  if (notes && tests[testNumber]) {
+    topic = testNumber;
+    query.value = '';
+    selected = null;
+    render();
+    openQuiz(topic);
+    return;
+  }
   const asTopic = hash.match(/^tema-(\d+)$/);
   if (asTopic && data.topics[Number(asTopic[1]) - 1]) {
     topic = Number(asTopic[1]);

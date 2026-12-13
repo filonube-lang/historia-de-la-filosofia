@@ -336,6 +336,18 @@ def main():
     redacciones = reunir("redacciones", lambda r, t: leer_fichas(r, t, "redaccion"), temas)
     actualidad = reunir("actualidad", lambda r, t: leer_fichas(r, t, "actualidad"), temas)
     apuntes = reunir("apuntes", lambda r, t: leer_fichas(r, t, "apunte"), temas)
+    tests = {}
+    for ruta in sorted((CONTENIDO / "tests").glob("tema-*.json")):
+        numero = int(ruta.stem.split("-")[1])
+        banco = json.loads(leer(ruta))
+        if not (1 <= numero <= len(temas) and isinstance(banco, list) and banco and all(
+            isinstance(f, dict) and isinstance(f.get("o"), list) and len(f["o"]) == 4
+            and type(f.get("a")) is int and f["a"] in range(4)
+            and all(isinstance(t, str) and t.strip() for t in (f.get("q"), f.get("e"), *f["o"]))
+            for f in banco
+        )):
+            error(ruta, None, "Revisa el tema y las preguntas del test")
+        tests[numero] = banco
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
@@ -377,6 +389,7 @@ def main():
         "kinds": [{"id": "apunte", "singular": "Apuntes", "plural": "Apuntes"}],
         "vacio": "Todavía no hay apuntes publicados.",
         "entries": apuntes,
+        "tests": tests,
     }, {
         "TITULO": "Apuntes de filosofía",
         "PLACEHOLDER": "Tema, autor o palabra clave",

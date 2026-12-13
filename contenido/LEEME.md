@@ -145,3 +145,9 @@ En estos tres tipos de documento:
 
 Con Python instalado, ejecuta `python3 scripts/construir.py` en la carpeta del proyecto. Reconstruye las apps
 y te avisa de cualquier error.
+
+## Tests de autoevaluación
+
+Los tests se integran en Apuntes. Para añadir uno, crea `contenido/tests/tema-NN.json` siguiendo el ejemplo del tema 01.
+Cada pregunta contiene `q` (enunciado), `o` (cuatro opciones), `a` (posición correcta de 0 a 3 antes de barajar) y `e` (explicación).
+El enlace aparece automáticamente en el tema. Para compartir el test directamente, usa por ejemplo `apps/apuntes.html#test-2`.

@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Qué caracteriza la investigación presocrática de la realidad?",
+    "o": [
+      "Relacionar observaciones naturales con argumentos racionales.",
+      "Relacionar sucesos naturales con decisiones de los dioses.",
+      "Fundamentar las explicaciones en relatos de héroes antiguos.",
+      "Fundamentar las respuestas en la autoridad de la tradición."
+    ],
+    "a": 0,
+    "e": "Los presocráticos buscaron explicaciones apoyadas en la observación de la naturaleza y el razonamiento."
+  },
+  {
+    "q": "¿Qué significa physis en la reflexión de los primeros filósofos?",
+    "o": [
+      "El principio intelectual que organiza las partículas naturales.",
+      "La realidad en su conjunto, entendida como cosmos ordenado.",
+      "El espacio sin materia que permite los movimientos naturales.",
+      "La proporción matemática que define una figura particular."
+    ],
+    "a": 1,
+    "e": "La physis designa la naturaleza como totalidad: el universo dinámico y sujeto a regularidades."
+  },
+  {
+    "q": "¿Qué busca un pensador cuando investiga el arjé?",
+    "o": [
+      "La primera narración que una comunidad conserva del cosmos.",
+      "La apariencia sensible que distingue a cada objeto particular.",
+      "El fundamento último que explica la existencia de las cosas.",
+      "El acontecimiento reciente que modifica un fenómeno concreto."
+    ],
+    "a": 2,
+    "e": "El arjé no es solo lo primero en el tiempo: es el fundamento de la existencia y el comportamiento de las cosas."
+  },
+  {
+    "q": "Un filósofo propone que la diversidad natural procede de un mismo fundamento. ¿Cómo se clasifica esta propuesta?",
+    "o": [
+      "Como una explicación pluralista de principios permanentes.",
+      "Como una explicación atomista de partículas en el vacío.",
+      "Como una explicación mítica de genealogías entre divinidades.",
+      "Como una explicación monista de un principio fundamental."
+    ],
+    "a": 3,
+    "e": "El monismo afirma que la realidad tiene un único principio fundamental."
+  },
+  {
+    "q": "¿Qué observaciones apoyaban la elección del agua como arjé por Tales?",
+    "o": [
+      "Su presencia en la vida y su capacidad de adoptar distintos estados.",
+      "Su estructura numérica y su capacidad de expresar proporciones.",
+      "Su carácter indeterminado y su independencia de lo perceptible.",
+      "Su naturaleza indivisible y su movimiento en espacios sin materia."
+    ],
+    "a": 0,
+    "e": "Tales vinculó su propuesta a la presencia del agua en los procesos vitales y a sus diferentes estados."
+  },
+  {
+    "q": "¿Por qué Anaximandro propuso un principio indeterminado?",
+    "o": [
+      "Porque los cambios dependían de la condensación de un elemento.",
+      "Porque los elementos concretos mantenían oposiciones entre sí.",
+      "Porque las propiedades sensibles procedían de posiciones atómicas.",
+      "Porque las relaciones matemáticas constituían la forma del cosmos."
+    ],
+    "a": 1,
+    "e": "Consideró que ningún elemento determinado podía ser el principio de todos los demás, pues los elementos se oponen entre sí."
+  },
+  {
+    "q": "¿Qué distingue al ápeiron de un elemento natural concreto?",
+    "o": [
+      "Es una mezcla de cuatro raíces sometidas a fuerzas opuestas.",
+      "Es un conjunto de semillas con propiedades cualitativas distintas.",
+      "Es un principio indefinido que no se observa como una sustancia.",
+      "Es una estructura numérica que expresa proporciones armónicas."
+    ],
+    "a": 2,
+    "e": "El ápeiron es indefinido, infinito e indeterminado: una realidad conceptual, no una sustancia observable."
+  },
+  {
+    "q": "En la teoría de Anaxímenes, ¿cómo aparecen sustancias más densas?",
+    "o": [
+      "Por el predominio de semillas distintas dentro de una mezcla.",
+      "Por la separación de las raíces bajo la acción de una fuerza.",
+      "Por la modificación del orden de los átomos dentro del vacío.",
+      "Por la condensación del aire que constituye el principio común."
+    ],
+    "a": 3,
+    "e": "Anaxímenes explica las diferencias mediante condensación y rarefacción del aire; la condensación produce sustancias más densas."
+  },
+  {
+    "q": "Un investigador busca comprender la armonía natural mediante proporciones. ¿Qué enfoque presocrático está aplicando?",
+    "o": [
+      "El pitagórico, centrado en relaciones y estructuras numéricas.",
+      "El milesio de Tales, centrado en transformaciones del agua.",
+      "El de Empédocles, centrado en mezclas de cuatro raíces.",
+      "El atomista, centrado en choques y disposiciones de partículas."
+    ],
+    "a": 0,
+    "e": "Los pitagóricos destacan la forma, las proporciones y las relaciones matemáticas como fundamento de la naturaleza."
+  },
+  {
+    "q": "¿Cómo concilia Heráclito la transformación continua con el orden del cosmos?",
+    "o": [
+      "Mediante un ser indivisible que excluye las transformaciones.",
+      "Mediante un logos universal que regula el devenir del conjunto.",
+      "Mediante un Nous externo que organiza semillas diferenciadas.",
+      "Mediante unas raíces inalterables que se mezclan por el amor."
+    ],
+    "a": 1,
+    "e": "El devenir está regido por el logos, razón o ley universal que mantiene la armonía del cosmos."
+  },
+  {
+    "q": "¿Qué función cumple el fuego en la explicación de Heráclito presentada en el material?",
+    "o": [
+      "Designa el espacio carente de materia que permite los choques.",
+      "Describe la sustancia inmóvil que permanece ajena al devenir.",
+      "Representa la transformación continua y la tensión de contrarios.",
+      "Identifica la inteligencia que ordena las partículas del universo."
+    ],
+    "a": 2,
+    "e": "El fuego representa simbólicamente la transformación continua y la lucha de contrarios, motor del cambio."
+  },
+  {
+    "q": "¿Por qué Parménides rechaza que algo comience a ser o deje de ser?",
+    "o": [
+      "Porque las variaciones proceden de la rarefacción del aire.",
+      "Porque las cosas incluyen porciones de todas las semillas.",
+      "Porque los cambios obedecen al equilibrio entre contrarios.",
+      "Porque esos procesos implicarían admitir un paso al no-ser."
+    ],
+    "a": 3,
+    "e": "La generación y la destrucción supondrían un tránsito entre ser y no-ser; Parménides afirma que el no-ser no existe."
+  },
+  {
+    "q": "Un observador percibe movimiento, pero quiere conocer la realidad verdadera desde la perspectiva de Parménides. ¿Qué criterio debe seguir?",
+    "o": [
+      "La razón que capta el ser frente a las apariencias sensibles.",
+      "Los sentidos que muestran el devenir frente a la permanencia.",
+      "La proporción que organiza números frente a elementos materiales.",
+      "La mezcla que produce diversidad frente a principios indivisibles."
+    ],
+    "a": 0,
+    "e": "Parménides atribuye a la razón el conocimiento de la verdadera realidad y desconfía de la diversidad y el movimiento sensibles."
+  },
+  {
+    "q": "¿Qué papel desempeñaron las paradojas de Zenón en el debate presocrático?",
+    "o": [
+      "Explicar las diferencias naturales mediante procesos del aire.",
+      "Defender la imposibilidad lógica del movimiento mediante argumentos.",
+      "Mostrar el origen de las cosas mediante genealogías de divinidades.",
+      "Describir el orden natural mediante la acción de una inteligencia."
+    ],
+    "a": 1,
+    "e": "Zenón formuló paradojas que pretendían demostrar la imposibilidad lógica del movimiento."
+  },
+  {
+    "q": "¿Qué solución general ofrecieron los pluralistas al problema del cambio?",
+    "o": [
+      "Un fundamento que modifica su naturaleza para producir cada cosa.",
+      "Un ser que rechaza la multiplicidad percibida mediante los sentidos.",
+      "Varios principios permanentes que se combinan y se separan.",
+      "Un proceso que sustituye la permanencia por la lucha de contrarios."
+    ],
+    "a": 2,
+    "e": "Los pluralistas explican el cambio como reorganización de principios eternos e inmutables."
+  },
+  {
+    "q": "¿Qué conjunto corresponde a las cuatro raíces de Empédocles?",
+    "o": [
+      "Agua, ápeiron, aire y número.",
+      "Tierra, semillas, fuego y vacío.",
+      "Aire, átomos, agua y Nous.",
+      "Tierra, agua, aire y fuego."
+    ],
+    "a": 3,
+    "e": "Las cuatro raíces son tierra, agua, aire y fuego: no se generan ni se destruyen."
+  },
+  {
+    "q": "¿Qué relación entre fuerzas y procesos corresponde a Empédocles?",
+    "o": [
+      "El amor reúne las raíces y el odio las separa.",
+      "El amor condensa el aire y el odio lo rarefacta.",
+      "El amor ordena las semillas y el odio las genera.",
+      "El amor mueve los átomos y el odio los destruye."
+    ],
+    "a": 0,
+    "e": "El amor une los elementos y el odio los separa; las raíces permanecen y sus mezclas producen los seres naturales."
+  },
+  {
+    "q": "En la teoría de Anaxágoras, ¿qué explica la apariencia determinada de una cosa?",
+    "o": [
+      "La proporción armónica entre relaciones numéricas abstractas.",
+      "El predominio de unas semillas en una mezcla que contiene otras.",
+      "La condensación del aire en un proceso continuo de transformación.",
+      "El enfrentamiento entre contrarios en un devenir representado por fuego."
+    ],
+    "a": 1,
+    "e": "En cada cosa hay una porción de todas las demás, pero unas semillas predominan y determinan su apariencia."
+  },
+  {
+    "q": "¿Qué distingue al Nous de las semillas en la explicación de Anaxágoras?",
+    "o": [
+      "Es una raíz material que interviene en las mezclas de elementos.",
+      "Es un espacio sin cuerpo que permite desplazarse a las partículas.",
+      "Es una inteligencia no material que organiza su movimiento.",
+      "Es un elemento indeterminado que origina los contrarios naturales."
+    ],
+    "a": 2,
+    "e": "El Nous es una inteligencia cósmica no material que organiza el movimiento de las semillas."
+  },
+  {
+    "q": "¿Por qué el vacío es necesario en la teoría de Leucipo y Demócrito?",
+    "o": [
+      "Porque proporciona la inteligencia que organiza las partículas.",
+      "Porque produce las cualidades propias de cada clase de átomo.",
+      "Porque transforma el no-ser en nuevos elementos materiales.",
+      "Porque permite que los átomos se muevan y se combinen."
+    ],
+    "a": 3,
+    "e": "Los atomistas admiten el vacío como ausencia de cuerpo, necesaria para el movimiento, los choques y las combinaciones de átomos."
+  }
+]
