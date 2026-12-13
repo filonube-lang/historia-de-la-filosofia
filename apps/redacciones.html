@@ -80,7 +80,17 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .notes .fragment h3:first-child { margin-top:0; }
 .notes .fragment h4 { color:var(--green); margin:1.4em 0 .5em; break-after:avoid; }
 .notes .kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.75rem; }
-.test-link { display:block; padding:14px 0; border-top:1px solid var(--line); font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
+.resources { border-top:1px solid var(--line); padding-top:5px; }
+.test-link { display:block; padding:4px 0; font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
+.topic-index { border-top:1px solid var(--line); min-height:0; overflow:auto; scrollbar-width:thin; }
+.topic-index summary { position:sticky; top:0; background:var(--paper); cursor:pointer; padding:10px 0; color:var(--green); font-size:.9rem; font-weight:650; }
+.topic-index a { display:block; padding:5px 6px 5px 0; font-size:.86rem; line-height:1.4; text-decoration:none; overflow-wrap:anywhere; }
+.topic-index .sub { margin-left:6px; padding-left:12px; border-left:1px solid var(--line); color:var(--muted); font-size:.82rem; }
+.topic-index a:hover, .topic-index a:focus-visible { text-decoration:underline; text-underline-offset:3px; color:var(--green); }
+.topic-index :focus-visible { outline-offset:-2px; }
+.notes .fragment h4 { scroll-margin-top:2rem; }
+@media (max-width:700px) { .topic-index { max-height:40dvh; } }
+@media screen and (min-width:701px) and (max-height:520px) { .notes .controls { position:static; max-height:none; } .topic-index { max-height:55vh; } }
 .test-link:hover { text-decoration:underline; }
 @media screen { .notes main { padding-top:clamp(18px,3vw,48px); } }
 #quiz { min-width:0; padding:0 clamp(4px,2vw,28px); scroll-margin-top:12px; }
@@ -122,6 +132,11 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
       <label for="topic">Tema</label>
       <select id="topic"></select>
     </div>
+    <div class="resources" id="resources" hidden></div>
+    <details class="topic-index" id="topic-index" hidden>
+      <summary>Índice del tema</summary>
+      <nav id="outline" aria-label="Índice del tema"></nav>
+    </details>
     <span id="result-count" aria-live="polite"></span>
     <div class="text-list" id="list" role="group" aria-label="Contenido del tema"></div>
   </aside>
@@ -212,7 +227,10 @@ function renderList(searching) {
   const count = byId('result-count');
   if (notes) {
     count.hidden = list.hidden = !searching;
-    byId('test-link')?.remove();
+    const resources = byId('resources');
+    resources.hidden = false;
+    resources.replaceChildren();
+    byId('topic-index').hidden = searching;
     if (tests[topic]) {
       const test = element('a', 'Test de autoevaluación →', 'test-link');
       test.href = '#test-' + topic;
@@ -224,13 +242,12 @@ function renderList(searching) {
         openQuiz(topic);
       };
       test.id = 'test-link';
-      count.before(test);
+      resources.append(test);
     }
-    byId('videos-link')?.remove();
     const videos = element('a', 'Vídeos del tema →', 'test-link');
     videos.id = 'videos-link';
     videos.href = 'videos.html#tema-' + topic;
-    count.before(videos);
+    resources.append(videos);
     if (!searching) return;
   }
   if (!visible.length) {
@@ -256,8 +273,27 @@ function renderList(searching) {
   }
 }
 
+const compact = matchMedia('(max-width:700px)');
+const topicIndex = byId('topic-index');
+compact.addEventListener('change', () => { topicIndex.open = !compact.matches; });
+
+function buildOutline(body) {
+  const outline = byId('outline');
+  if (outline.dataset.topic === String(topic)) return;
+  outline.dataset.topic = String(topic);
+  outline.replaceChildren();
+  topicIndex.open = !compact.matches;
+  for (const heading of body.querySelectorAll('h3,h4')) {
+    const item = element('a', heading.textContent, heading.tagName === 'H4' ? 'sub' : '');
+    item.href = '#' + encodeURIComponent(heading.id);
+    outline.append(item);
+  }
+  topicIndex.scrollTop = 0;
+}
+
 function renderNotes() {
   const parts = entriesOfTopic(topic);
+  if (!parts.length) topicIndex.hidden = true;
   if (!parts.length) {
     reader.append(element('p', data.vacio, 'empty-reader'));
     return;
@@ -269,12 +305,16 @@ function renderNotes() {
     const heading = styled(element('h3'), part.title);
     heading.id = 'e-' + part.id;
     body.append(heading);
+    let sub = 0;
     for (const text of part.paragraphs) {
       const subheading = text.startsWith('### ');
-      body.append(styled(element(subheading ? 'h4' : 'p'), subheading ? text.slice(4) : text));
+      const block = styled(element(subheading ? 'h4' : 'p'), subheading ? text.slice(4) : text);
+      if (subheading) block.id = heading.id + '~' + (++sub);
+      body.append(block);
     }
   }
   reader.append(body);
+  buildOutline(body);
 }
 
 function renderReader() {
@@ -319,7 +359,10 @@ let reading = null;
 function setQuizVisible(active) {
   quiz.hidden = !active;
   reader.hidden = active;
-  for (const link of document.querySelectorAll('.controls .test-link')) link.hidden = active;
+  if (notes) {
+    byId('resources').hidden = active;
+    topicIndex.hidden = active || !!query.value.trim();
+  }
 }
 function shuffle(items) {
   const copy = items.slice();
@@ -421,7 +464,8 @@ function applyAddress() {
     query.value = '';
     selected = null;
   } else if (hash.startsWith('e-')) {
-    const entry = entries.find(item => item.id === hash.slice(2));
+    const id = notes ? hash.slice(2).replace(/~[0-9]+$/, '') : hash.slice(2);
+    const entry = entries.find(item => item.id === id);
     if (entry) { topic = topicOf(entry); selected = entry.id; }
   }
   render();
