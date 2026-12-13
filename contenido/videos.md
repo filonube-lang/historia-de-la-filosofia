@@ -2,6 +2,8 @@
 
 ## 1. Cosmovisión mítica y explicación filosófica.
 
+1. Cosmovisión mítica y explicación filosófica. | https://youtu.be/gz9E4YPRRxY | Repaso del paso del mito al logos para preparar el tema 1 de la PAU.
+
 ## 2. El problema de la realidad en los presocráticos
 
 ## 3. Filosofía y ciudadanía en la Ilustración griega.
