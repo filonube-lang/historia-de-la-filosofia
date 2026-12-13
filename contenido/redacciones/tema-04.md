@@ -1,0 +1,23 @@
+## La antropología en la filosofía clásica
+
+La antropología filosófica estudia qué es el ser humano y qué lo distingue de otros seres vivos. Para la filosofía clásica, comprender nuestra naturaleza permite orientar nuestra conducta. Por eso, preguntarnos cómo debemos vivir conduce a examinar nuestras capacidades y la relación entre el cuerpo y la psique o alma.
+
+En la Atenas del siglo V a. C., la democracia favoreció el giro antropológico, pues la participación política hizo que los sofistas enseñaran a persuadir, lo que llevó a muchos a aceptar el relativismo moral, según el cual lo bueno y lo justo dependen de opiniones y convenciones.
+
+Sócrates rechazó esta posición, porque pensaba que era posible encontrar un conocimiento del bien válido para todos examinando nuestras creencias, es decir, conociéndonos a nosotros mismos. Este autoconocimiento requiere el diálogo, cuyas preguntas permiten descubrir contradicciones y reconocer nuestra ignorancia mediante la ironía, para después buscar respuestas mediante la mayéutica. Según el intelectualismo moral de Sócrates, con ese conocimiento de uno mismo se puede ser virtuoso y feliz, pues quien conoce verdaderamente el bien actúa conforme a él, mientras que el mal procede de la ignorancia. Platón desarrollará esta tesis analizando la naturaleza del alma.
+
+El ser humano, según Platón, está compuesto por un cuerpo material y mortal y un alma inmaterial e inmortal, que constituye su verdadero yo. Este dualismo antropológico se apoya en su dualismo ontológico, que distingue el mundo sensible, material y cambiante, del inteligible, constituido por Ideas eternas e inmutables. El cuerpo pertenece al mundo sensible, mientras que el alma está vinculada al inteligible.
+
+Su unión es transitoria, pues el alma existe antes de encarnarse y sobrevive a la muerte del cuerpo, reencarnándose en otro cuerpo, según la teoría de la metempsicosis. Esta existencia anterior explica el conocimiento, porque el alma ha contemplado las Ideas. Al encarnarse, olvida lo conocido, pues el cuerpo genera necesidades y deseos que dificultan recuperar la verdad, y queda encerrada en él como en una prisión. Por ello, conocer exige recuperar lo olvidado mediante la reminiscencia y superar el predominio corporal.
+
+Durante esta unión experimentamos conflictos entre razón, emociones y deseos, que Platón explica distinguiendo tres partes del alma: la racional busca la verdad y el bien; la irascible se vincula al valor y al honor; y la apetitiva, a los deseos corporales. En el mito del carro alado, el auriga simboliza la razón, que dirige al caballo blanco, la parte irascible, y al negro, la apetitiva. La educación filosófica debe permitir que la razón, apoyada por la irascible, gobierne los apetitos. Así se alcanza la justicia interior, que consiste en que cada parte cumpla su función, y se favorece la purificación del alma.
+
+Aristóteles aborda la misma cuestión, la relación entre cuerpo y alma, desde otro punto de vista: entiende al ser humano como un único ser constituido por cuerpo y alma. Su hilemorfismo fundamenta esta unidad porque el cuerpo es la materia y el alma es la forma o principio vital que lo organiza. Comprender el alma exige, por tanto, estudiar las funciones que permite realizar al organismo.
+
+El alma humana integra las funciones vegetativa, que permite nutrirse, crecer y reproducirse; sensitiva, que permite percibir y desear; y racional, que permite conocer, deliberar y hablar.
+
+Como la razón es nuestra capacidad característica, nuestro fin o *telos* consiste en desarrollarla de manera excelente mediante el conocimiento y la vida virtuosa. Ahora bien, para alcanzar ese conocimiento solo podemos partir de la experiencia, porque Aristóteles rechaza que las esencias existan separadas de los individuos sensibles. Los sentidos nos permiten percibir esos individuos y, a partir de las imágenes que conservamos de ellos, el intelecto agente hace posible captar sus formas inteligibles mediante la abstracción.
+
+Aristóteles atribuye a este intelecto agente un carácter separable e inmortal. Sin embargo, esto no equivale a defender un alma personal inmortal como la de Platón, pues el alma como principio vital del organismo no subsiste separada de él tras la muerte.
+
+En conclusión, los tres autores vinculan el conocimiento de nuestra naturaleza con una vida guiada por la razón. Sócrates propone el examen de uno mismo y el cuidado del alma para conocer el bien y actuar correctamente. Platón sitúa nuestra identidad en un alma separable e inmortal, mientras que Aristóteles comprende al ser humano desde la unidad del cuerpo y el alma.
