@@ -5,11 +5,17 @@ Lee:
   contenido/temas.md                  nombres de los temas
   contenido/comentarios/tema-NN.md    textos y soluciones del comentario
   contenido/vocabulario/tema-NN.md    conceptos del vocabulario
+  contenido/redacciones/tema-NN.md    redacción (texto modelo) de cada tema
+  contenido/actualidad/tema-NN.md     cuestiones de actualidad de cada tema
+  contenido/apuntes/tema-NN.md        apuntes de cada tema
   plantillas/*.html                   diseño de cada app (con la marca {{DATOS}})
 
 Escribe:
   apps/comentario-texto-pau.html
   apps/vocabulario-filosofia-pau.html
+  apps/redacciones.html
+  apps/apuntes.html
+  index.html                          (la portada solo enlaza lo que ya tiene contenido)
 
 Si algo está mal escrito, explica dónde y no cambia ningún archivo.
 No necesita instalar nada: solo Python 3.
@@ -219,42 +225,118 @@ def leer_vocabulario(ruta, tema):
 def reunir(carpeta, lector, temas):
     entradas = []
     for ruta in sorted((CONTENIDO / carpeta).glob("*.md")):
-        if ruta.name.upper().startswith("LEEME"):
+        if ruta.name.upper().startswith("LEEME") or ruta.name.startswith("_"):
             continue
         n = numero_de_tema(ruta, len(temas))
         if n:
             entradas.append((n, lector(ruta, n)))
     entradas.sort(key=lambda par: par[0])
     todas = [e for _, lista in entradas for e in lista]
-    vistos = {}
-    for e in todas:
-        if e["id"] in vistos:
-            error(None, None, f"el id «{e['id']}» está repetido en {carpeta} "
-                  f"(tema {vistos[e['id']]} y tema {e['topics'][0]}). Cada texto necesita un id distinto.")
-        vistos[e["id"]] = e["topics"][0]
+    comprobar_ids(todas, carpeta)
     return todas
 
 
-def escribir_app(plantilla, destino, datos):
+def comprobar_ids(todas, donde):
+    vistos = {}
+    for e in todas:
+        if e["id"] in vistos:
+            error(None, None, f"el id «{e['id']}» está repetido en {donde} "
+                  f"(tema {vistos[e['id']]} y tema {e['topics'][0]}). Cada entrada necesita un id distinto.")
+        vistos[e["id"]] = e["topics"][0]
+
+
+# ------------------------------------------- fichas sencillas (redacción, actualidad, apuntes)
+
+def leer_fichas(ruta, tema, tipo):
+    """Bloques «## Título», un «id:» opcional y párrafos separados por líneas en blanco.
+
+    Dentro de un párrafo se admite *cursiva*. Una línea «### Subtítulo» crea un subtítulo.
+    """
+    _, bloques = trocear(leer(ruta).split("\n"), "## ")
+    fichas = []
+    for linea_inicio, titulo, cuerpo in bloques:
+        if not titulo:
+            error(ruta, linea_inicio, "falta el título después de «##»")
+            continue
+        cuerpo_n = list(enumerate(cuerpo, linea_inicio + 1))
+        pos = 0
+        while pos < len(cuerpo_n) and not cuerpo_n[pos][1].strip():
+            pos += 1
+        ident = None
+        if pos < len(cuerpo_n):
+            m = re.fullmatch(r"id:\s*(\S.*?)\s*", cuerpo_n[pos][1])
+            if m:
+                ident = m.group(1)
+                pos += 1
+        parrafos, actual = [], []
+        for _, linea in cuerpo_n[pos:]:
+            if linea.startswith("### "):
+                if actual:
+                    parrafos.append("\n".join(actual))
+                    actual = []
+                parrafos.append("### " + linea[4:].strip())
+            elif linea.strip():
+                actual.append(linea.strip())
+            elif actual:
+                parrafos.append("\n".join(actual))
+                actual = []
+        if actual:
+            parrafos.append("\n".join(actual))
+        if not any(not p.startswith("### ") for p in parrafos):
+            error(ruta, linea_inicio, f"«{titulo[:50]}»: no tiene ningún párrafo de texto debajo del título")
+            continue
+        fichas.append({"id": ident, "kind": tipo, "topics": [tema], "title": titulo, "paragraphs": parrafos})
+    # Si no se escribe «id:», se genera uno a partir del tipo, el tema y la posición.
+    for n, ficha in enumerate(fichas, 1):
+        if not ficha["id"]:
+            ficha["id"] = f"{tipo}-{tema:02d}-{n}"
+    return fichas
+
+
+CUANTOS = {}  # cuántas entradas tiene cada sección; lo rellena main()
+
+
+def aplicar_condicionales(texto):
+    """<!--SI nombre-->…<!--SINO nombre-->…<!--FIN nombre--> deja un bloque u otro según haya contenido."""
+    def elegir(m):
+        return m.group(2) if CUANTOS.get(m.group(1)) else m.group(3)
+    return re.sub(r"<!--SI (\w+)-->(.*?)<!--SINO \1-->(.*?)<!--FIN \1-->", elegir, texto, flags=re.S)
+
+
+def guardar(ruta, nuevo):
+    nombre = ruta.relative_to(RAIZ)
+    if not ruta.exists() or ruta.read_text(encoding="utf-8") != nuevo:
+        ruta.write_text(nuevo, encoding="utf-8")
+        print(f"  actualizado: {nombre}")
+    else:
+        print(f"  sin cambios: {nombre}")
+
+
+def escribir_app(plantilla, destino, datos, extra=None):
     texto = leer(RAIZ / "plantillas" / plantilla)
     if "{{DATOS}}" not in texto:
         error(RAIZ / "plantillas" / plantilla, None, "la plantilla no contiene la marca {{DATOS}}")
         return False
     cargado = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    nuevo = texto.replace("{{DATOS}}", cargado)
-    ruta = RAIZ / "apps" / destino
-    if not ruta.exists() or ruta.read_text(encoding="utf-8") != nuevo:
-        ruta.write_text(nuevo, encoding="utf-8")
-        print(f"  actualizado: apps/{destino}")
-    else:
-        print(f"  sin cambios: apps/{destino}")
+    for marca, valor in (extra or {}).items():
+        texto = texto.replace("{{" + marca + "}}", valor)
+    guardar(RAIZ / "apps" / destino, aplicar_condicionales(texto).replace("{{DATOS}}", cargado))
     return True
+
+
+def escribir_portada():
+    """La portada enlaza una app solo si ya tiene contenido; si no, muestra «Próximamente»."""
+    guardar(RAIZ / "index.html", aplicar_condicionales(leer(RAIZ / "plantillas" / "index.html")))
 
 
 def main():
     temas = leer_temas()
     comentarios = reunir("comentarios", leer_comentarios, temas)
     vocabulario = reunir("vocabulario", leer_vocabulario, temas)
+    redacciones = reunir("redacciones", lambda r, t: leer_fichas(r, t, "redaccion"), temas)
+    actualidad = reunir("actualidad", lambda r, t: leer_fichas(r, t, "actualidad"), temas)
+    apuntes = reunir("apuntes", lambda r, t: leer_fichas(r, t, "apunte"), temas)
+    comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
         print("\n".join(errores), file=sys.stderr)
@@ -268,11 +350,39 @@ def main():
                    for e in comentarios]
     edicion = "base-" + hashlib.sha1(json.dumps(comentarios, ensure_ascii=False).encode()).hexdigest()[:8]
 
-    print(f"{len(comentarios)} textos de comentario, {len(vocabulario)} entradas de vocabulario")
+    CUANTOS.update({"redacciones": len(redacciones) + len(actualidad), "apuntes": len(apuntes)})
+    print(f"{len(comentarios)} textos de comentario, {len(vocabulario)} entradas de vocabulario, "
+          f"{len(redacciones)} redacciones, {len(actualidad)} cuestiones de actualidad, {len(apuntes)} apuntes")
     ok = escribir_app("comentario-texto-pau.html", "comentario-texto-pau.html",
                       {"edition": edicion, "topics": temas, "entries": comentarios})
     ok = escribir_app("vocabulario-filosofia-pau.html", "vocabulario-filosofia-pau.html",
                       {"topics": temas, "entries": vocabulario}) and ok
+
+    enlace_inicio = '<a class="action" href="../index.html">← Inicio</a>'
+    ok = escribir_app("banco.html", "redacciones.html", {
+        "topics": temas,
+        "kinds": [{"id": "redaccion", "singular": "Redacción", "plural": "Redacción"},
+                  {"id": "actualidad", "singular": "Cuestión de actualidad", "plural": "Cuestiones de actualidad"}],
+        "vacio": "Todavía no hay redacciones publicadas.",
+        "entries": redacciones + actualidad,
+    }, {
+        "TITULO": "Redacción y actualidad PAU",
+        "PLACEHOLDER": "Título, tema o palabra clave",
+        "NAV": '<a class="action" href="ayuda-redaccion.html">Cómo se hace una redacción</a>'
+               '<!--SI apuntes--><a class="action" href="apuntes.html">Apuntes</a><!--SINO apuntes--><!--FIN apuntes-->'
+               + enlace_inicio,
+    }) and ok
+    ok = escribir_app("banco.html", "apuntes.html", {
+        "topics": temas,
+        "kinds": [{"id": "apunte", "singular": "Apuntes", "plural": "Apuntes"}],
+        "vacio": "Todavía no hay apuntes publicados.",
+        "entries": apuntes,
+    }, {
+        "TITULO": "Apuntes de filosofía",
+        "PLACEHOLDER": "Tema, autor o palabra clave",
+        "NAV": enlace_inicio,
+    }) and ok
+    escribir_portada()
     if errores or not ok:
         print("\n".join(errores), file=sys.stderr)
         sys.exit(1)

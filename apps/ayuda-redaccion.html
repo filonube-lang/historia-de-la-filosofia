@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo se hace una redacción · Redacción y actualidad PAU</title>
+<style>
+:root { color-scheme:light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; --small:.875rem; --heading:1.55rem; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
+a { color:inherit; }
+a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
+header { background:#17372e; color:#f8faf2; }
+.masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+.nav { display:flex; flex-wrap:wrap; gap:8px; }
+h1, h2, h3, h4, p { margin:0; }
+h1, h2 { font-family:Georgia,serif; }
+h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
+h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
+h3, h4 { font-size:1rem; }
+.action { display:inline-block; border:1px solid var(--line); background:var(--white); color:var(--ink); border-radius:5px; padding:8px 13px; font-size:var(--small); font-weight:600; text-decoration:none; }
+.action:hover { background:var(--soft); }
+.help-page { max-width:860px; margin:26px auto 60px; padding:clamp(18px,4vw,34px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
+.help-page > .intro { color:var(--muted); }
+.help-content section + section { border-top:1px solid var(--line); margin-top:24px; padding-top:20px; }
+.help-content h2 { margin-bottom:6px; }
+.help-content p { margin-top:8px; max-width:76ch; }
+.help-content dl, .help-content dd { margin:0; max-width:76ch; }
+.help-content dt { font-weight:650; margin-top:10px; }
+.help-content dd { margin-top:2px; }
+.concept-example h3 { margin:14px 0 0; }
+.genre-table { overflow:auto; margin-top:10px; }
+.genre-table table { width:100%; min-width:540px; border-collapse:collapse; text-align:left; font-size:var(--small); }
+.genre-table th, .genre-table td { border-bottom:1px solid var(--line); padding:7px; vertical-align:top; }
+.back-end { margin-top:30px; padding-top:18px; border-top:1px solid var(--line); }
+@media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="masthead">
+    <h1>Cómo se hace una redacción</h1>
+    <nav class="nav" aria-label="Navegación">
+      <a class="action" id="volver" href="redacciones.html">← Volver a las redacciones</a>
+      <a class="action" href="../index.html">Inicio</a>
+    </nav>
+  </div>
+</header>
+<main class="help-page">
+  <div class="help-content">
+<section>
+      <h2>Guía en preparación</h2>
+      <p>Aquí se explicará con detalle cómo se desarrolla una redacción y cómo se responde una cuestión de actualidad.</p>
+    </section>
+  </div>
+  <p class="back-end"><a class="action" href="redacciones.html">← Volver a las redacciones</a></p>
+</main>
+<script>
+// Si el alumno viene de la app, «volver» regresa a ella tal y como la dejó (mismo texto y tema).
+document.getElementById('volver').addEventListener('click', event => {
+  try {
+    if (history.length > 1 && new URL(document.referrer).pathname.endsWith('/redacciones.html')) {
+      event.preventDefault();
+      history.back();
+    }
+  } catch (e) {}
+});
+</script>
+</body>
+</html>

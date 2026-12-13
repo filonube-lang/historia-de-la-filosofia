@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- ARCHIVO GENERADO: no lo edites a mano. Edita plantillas/index.html (ver contenido/LEEME.md). -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -18,7 +19,7 @@ header { background:#17372e; color:#f8faf2; }
 h1 { font-size:clamp(2.1rem,5vw,3.4rem); letter-spacing:-.04em; line-height:1.06; }
 main { max-width:64rem; margin:0 auto; padding:clamp(22px,4vw,40px) clamp(18px,4vw,40px) 60px; }
 .section-title { font-size:var(--small); font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:14px; }
-.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:16px; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,12.5rem),1fr)); gap:16px; }
 .card { display:flex; flex-direction:column; gap:8px; padding:22px; background:var(--white); border:1px solid var(--line); border-radius:6px; text-decoration:none; }
 a.card:hover { border-color:var(--green); background:#fbfcf6; }
 a.card:hover .go { text-decoration:underline; }
@@ -29,6 +30,10 @@ a.card:hover .go { text-decoration:underline; }
 .card.soon { background:transparent; border-style:dashed; }
 .card.soon h2, .card.soon .go { color:var(--muted); }
 .more { margin-top:42px; }
+.guides { display:flex; flex-wrap:wrap; gap:10px; }
+.action { display:inline-block; border:1px solid var(--line); background:var(--white); color:var(--ink); border-radius:5px; padding:9px 15px; font-weight:600; text-decoration:none; }
+a.action:hover { background:var(--soft); border-color:var(--green); }
+.soon-action { border-style:dashed; background:transparent; color:var(--muted); font-weight:500; }
 .more .card { max-width:34rem; }
 </style>
 </head>
@@ -42,25 +47,40 @@ a.card:hover .go { text-decoration:underline; }
 <main>
   <p class="section-title">Preparación de la PAU · 2.º de Bachillerato</p>
   <div class="cards">
-    <a class="card" href="apps/comentario-texto-pau.html">
-      <span class="tag">Pregunta 1</span>
-      <h2>Comentario de texto</h2>
-      <p>Textos de filósofos organizados por temas, con los apartados 1.1, 1.2 y 1.3 resueltos para practicar.</p>
-      <span class="go">Practicar comentarios →</span>
-    </a>
+    <div class="card soon" aria-disabled="true">
+      <span class="tag">Próximamente</span>
+      <h2>Apuntes</h2>
+      <p>Los apuntes de cada tema, con buscador.</p>
+      <span class="go">En preparación</span>
+    </div>
     <a class="card" href="apps/vocabulario-filosofia-pau.html">
       <span class="tag">Definición de conceptos</span>
       <h2>Vocabulario</h2>
       <p>Conceptos clave de cada tema, definidos según el autor o la corriente y con su contexto.</p>
       <span class="go">Estudiar vocabulario →</span>
     </a>
+    <a class="card" href="apps/comentario-texto-pau.html">
+      <span class="tag">Pregunta 1</span>
+      <h2>Comentario de texto</h2>
+      <p>Textos de filósofos organizados por temas, con los apartados 1.1, 1.2 y 1.3 resueltos para practicar.</p>
+      <span class="go">Practicar comentarios →</span>
+    </a>
     <div class="card soon" aria-disabled="true">
       <span class="tag">Próximamente</span>
       <h2>Redacción</h2>
-      <p>Materiales para preparar la redacción del examen.</p>
+      <p>Una redacción modelo por tema y varias cuestiones de actualidad con su respuesta.</p>
       <span class="go">En preparación</span>
     </div>
   </div>
+
+  <section class="more">
+    <p class="section-title">Guías: cómo se hace cada pregunta</p>
+    <div class="guides">
+      <a class="action" href="apps/ayuda-comentario.html">Cómo hacer el comentario de texto</a>
+      <a class="action" href="apps/ayuda-vocabulario.html">Cómo definir un concepto</a>
+      <span class="action soon-action" aria-disabled="true">Cómo hacer una redacción · próximamente</span>
+    </div>
+  </section>
 
   <section class="more">
     <p class="section-title">1.º de Bachillerato</p>

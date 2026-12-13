@@ -13,9 +13,10 @@ en aproximadamente un minuto.
 Si te equivocas con el formato, la web **no se estropea**: se queda como estaba y GitHub te envía un
 aviso con el motivo (también se puede ver en la pestaña *Actions* del repositorio).
 
-> No edites los archivos de la carpeta `apps/`: se generan automáticamente y tus cambios se perderían.
-> Las páginas de instrucciones (`apps/ayuda-comentario.html` y `apps/ayuda-vocabulario.html`) sí se editan
-> directamente, porque no se generan.
+> No edites a mano `index.html` ni las apps de `apps/` (comentario, vocabulario, redacciones y apuntes): se generan
+> automáticamente y tus cambios se perderían.
+> Las páginas de instrucciones (`apps/ayuda-comentario.html`, `apps/ayuda-vocabulario.html` y
+> `apps/ayuda-redaccion.html`) sí se editan directamente, porque no se generan.
 
 ## Los nombres de los temas
 
@@ -82,11 +83,60 @@ Segundo párrafo: la contextualización.
 - Entre la última línea de datos y el primer párrafo hay una línea en blanco. Un párrafo nuevo se separa con otra línea en blanco.
 - Para una entrada nueva, copia un bloque y cámbiale el `id` por uno que no exista.
 
+## Redacción: `redacciones/tema-NN.md`
+
+Una redacción modelo por tema. El título (`##`) es el título de la redacción y debajo va el texto, con una línea en
+blanco entre párrafos:
+
+```
+## La asimilación de la filosofía griega por el cristianismo
+
+Primer párrafo de la redacción.
+
+Segundo párrafo, con una palabra en *cursiva* si hace falta.
+```
+
+## Cuestiones de actualidad: `actualidad/tema-NN.md`
+
+Varias por tema. El título (`##`) es la pregunta y debajo va la respuesta modelo. Se ven en la misma app que la
+redacción, pero en un apartado aparte («Cuestiones de actualidad»):
+
+```
+## ¿Puede la inteligencia artificial razonar como lo hace un ser humano?
+
+Primer párrafo de la respuesta.
+
+Segundo párrafo de la respuesta.
+```
+
+## Apuntes: `apuntes/tema-NN.md`
+
+Cada apunte es un bloque con su título. Se pueden buscar en la app de Apuntes igual que los textos y el vocabulario.
+Si quieres dividir un apunte en partes, escribe una línea `### Subtítulo`:
+
+```
+## Del mito al logos
+
+Primer párrafo del apunte.
+
+### Los primeros filósofos
+
+Otro párrafo, ya bajo un subtítulo.
+```
+
+En estos tres tipos de documento:
+- La línea `id:` es **opcional**. Si la omites, se genera sola. Solo la necesitas si quieres un enlace fijo a esa entrada.
+- El tema lo decide el nombre del archivo (`tema-07.md` es el tema 7). Para añadir contenido a un tema, crea ese archivo
+  o añade bloques al que ya existe.
+- Hasta que una sección tenga contenido, la portada la muestra como «Próximamente»; en cuanto subes el primer documento,
+  la tarjeta se activa sola.
+
 ## Errores frecuentes
 
 | El aviso dice… | Qué ha pasado |
 | --- | --- |
 | «falta la línea id» | Falta `id:` justo debajo del título `##`. |
+| «no tiene ningún párrafo de texto» | Un bloque de redacción, actualidad o apuntes tiene título pero nada escrito debajo. |
 | «apartado … no reconocido» | Un título `###` está mal escrito. Solo valen `### Texto`, `### Notas`, `### 1.1 …`, `### 1.2 …`, `### 1.3 …`. |
 | «el id … está repetido» | Dos textos tienen el mismo id. Cambia uno. |
 | «el tema N no existe» | Hay un archivo `tema-13.md` pero `temas.md` solo tiene 12 temas. Añade el tema en `temas.md`. |
