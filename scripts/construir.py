@@ -364,6 +364,7 @@ def escribir_portada():
 
 def leer_videos(temas):
     ruta = CONTENIDO / "videos.md"
+    titulos = temas.copy()
     videos = {n: [] for n in range(1, len(temas) + 1)}
     tema = None
     for i, linea in enumerate(leer(ruta).splitlines(), 1):
@@ -375,6 +376,8 @@ def leer_videos(temas):
             tema = int(m[1]) if m else None
             if tema not in videos:
                 error(ruta, i, "Número de tema no válido")
+            elif titulo := linea[m.end():].strip():
+                titulos[tema - 1] = titulo
             continue
         campos = [parte.strip() for parte in linea.split("|", 2)]
         if tema not in videos or len(campos) < 2 or not campos[0]:
@@ -389,12 +392,12 @@ def leer_videos(temas):
             continue
         videos[tema].append({"title": campos[0], "url": campos[1],
                              "description": campos[2] if len(campos) == 3 else ""})
-    return videos
+    return titulos, videos
 
 
 def main():
     temas = leer_temas()
-    videos = leer_videos(temas)
+    titulos_multimedia, videos = leer_videos(temas)
     titulos = leer_temas("titulos-apuntes.md")
     ruta = CONTENIDO / "simulador.txt"
     cuestiones = [linea.strip() for linea in leer(ruta).splitlines() if linea.strip()]
@@ -463,7 +466,7 @@ def main():
         "PLACEHOLDER": "Tema, autor o palabra clave",
     }) and ok
     ok = escribir_app("videos.html", "videos.html",
-                      {"topics": temas, "noteTitles": titulos, "videos": videos}) and ok
+                      {"topics": titulos_multimedia, "videos": videos}) and ok
     ok = escribir_app("simulador.html", "simulador.html", {
         "texts": [{k: e[k] for k in ("id", "original", "topics")} for e in comentarios],
         "terms": [{k: e[k] for k in ("id", "concept", "attribution", "topics")} for e in vocabulario],
