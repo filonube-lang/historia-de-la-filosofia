@@ -83,12 +83,9 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .test-link { display:block; padding:14px 0; border-top:1px solid var(--line); font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
 .test-link:hover { text-decoration:underline; }
 @media screen { .notes main { padding-top:clamp(18px,3vw,48px); } }
-html:has(#quiz[open]) { overflow:hidden; }
-#quiz { width:min(94vw,51rem); max-width:96vw; max-height:92dvh; padding:0; border:0; border-radius:12px; color:var(--ink); background:var(--paper); overscroll-behavior:contain; }
-#quiz::backdrop { background:#102f29a8; }
-.quiz-bar { position:sticky; top:0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 12px; padding:12px 5%; color:var(--paper); background:#17372e; }
-.quiz-bar .action { color:white; outline-color:white; }
-.quiz-body { padding:clamp(16px,4vw,36px) 5%; }
+#quiz { min-width:0; padding:0 clamp(4px,2vw,28px); scroll-margin-top:12px; }
+.quiz-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 12px; padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--line); }
+.quiz-bar strong { font:normal clamp(1.45rem,2.4vw,2rem)/1.2 Georgia,serif; color:var(--green); }
 #quiz-title { color:var(--muted); font-size:.93rem; }
 #counter { margin-top:1em; color:var(--green); font-weight:600; }
 #meter { width:100%; height:.5rem; accent-color:var(--green); margin:6px 0 20px; }
@@ -123,9 +120,8 @@ html:has(#quiz[open]) { overflow:hidden; }
     <span id="result-count" aria-live="polite"></span>
     <div class="text-list" id="list" role="group" aria-label="Contenido del tema"></div>
   </aside>
-  <section class="reader-area" aria-label="Lectura"><article class="reader" id="reader"></article></section>
-</main>
-<dialog id="quiz" aria-labelledby="quiz-title">
+  <section class="reader-area" aria-label="Lectura"><article class="reader" id="reader"></article>
+<section hidden id="quiz" aria-labelledby="quiz-title">
   <div class="quiz-bar">
     <strong>Test de autoevaluación</strong>
     <button id="close-quiz" class="action" type="button">← Volver a los apuntes</button>
@@ -136,7 +132,9 @@ html:has(#quiz[open]) { overflow:hidden; }
     <progress id="meter" aria-label="Preguntas respondidas" max="1"></progress>
     <div id="questions"></div>
   </div>
-</dialog>
+</section>
+  </section>
+</main>
 <script id="data" type="application/json">{{DATOS}}</script>
 <script>
 'use strict';
@@ -216,6 +214,8 @@ function renderList(searching) {
       test.onclick = event => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
+        reading = { hash:location.hash, y:window.scrollY };
+        history.pushState(null, '', test.hash);
         openQuiz(topic);
       };
       test.id = 'test-link';
@@ -304,6 +304,14 @@ function render() {
 
 // Cada intento conserva el índice original de las opciones al barajarlas.
 const quiz = byId('quiz');
+let reading = null;
+
+function setQuizVisible(active) {
+  quiz.hidden = !active;
+  reader.hidden = active;
+  const link = byId('test-link');
+  if (link) link.hidden = active;
+}
 function shuffle(items) {
   const copy = items.slice();
   for (let i=copy.length-1; i>0; i--) {
@@ -314,19 +322,19 @@ function shuffle(items) {
 }
 
 function openQuiz(n) {
-  if (quiz.open) quiz.close();
   const panel = byId('questions');
   const items = shuffle(tests[n]);
   const answers = [];
   byId('quiz-title').textContent = 'Tema ' + n + ' · ' + data.topics[n-1];
-  quiz.showModal();
+  setQuizVisible(true);
 
   function show(title, ...children) {
     const heading = element('h2', title);
     heading.tabIndex = -1;
     panel.replaceChildren(heading, ...children);
     heading.focus({preventScroll:true});
-    quiz.scrollTop = 0;
+    if (window.innerWidth <= 700) quiz.scrollIntoView();
+    else window.scrollTo(0,0);
   }
   function next() {
     const i = answers.length;
@@ -370,17 +378,24 @@ function openQuiz(n) {
 }
 
 function returnToNotes() {
-  quiz.close();
-  if (location.hash.startsWith('#test-')) {
-    history.replaceState(null,'','#tema-'+topic);
-  }
+  setQuizVisible(false);
+  history.replaceState(null, '', reading?.hash || '#tema-' + topic);
+  byId('test-link')?.focus({preventScroll:true});
+  window.scrollTo(0, reading?.y || 0);
+  reading = null;
 }
 byId('close-quiz').onclick = returnToNotes;
-quiz.oncancel = event => { event.preventDefault(); returnToNotes(); };
-
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !quiz.hidden && event.target !== query) returnToNotes();
+});
 
 function applyAddress() {
-  if (quiz.open) quiz.close();
+  if (!quiz.hidden && reading && location.hash === reading.hash) {
+    returnToNotes();
+    return;
+  }
+  reading = null;
+  setQuizVisible(false);
   const hash = decodeURIComponent(location.hash.slice(1));
   const testNumber = Number(hash.match(/^test-(\d+)$/)?.[1]);
   if (notes && tests[testNumber]) {
@@ -405,7 +420,14 @@ function applyAddress() {
   if (notes && asTopic) window.scrollTo(0,0);
 }
 
-query.addEventListener('input', render);
+query.addEventListener('input', () => {
+  if (!quiz.hidden) {
+    setQuizVisible(false);
+    reading = null;
+    history.replaceState(null, '', '#tema-' + topic);
+  }
+  render();
+});
 byId('search-form').addEventListener('submit', event => { event.preventDefault(); });
 topicSelect.addEventListener('change', () => {
   query.value = '';
