@@ -15,6 +15,7 @@ Escribe:
   apps/vocabulario-filosofia-pau.html
   apps/redacciones.html
   apps/apuntes.html
+  apps/word/*.docx                    apuntes individuales y temario completo
   index.html                          (la portada solo enlaza lo que ya tiene contenido)
 
 Si algo está mal escrito, explica dónde y no cambia ningún archivo.
@@ -26,6 +27,8 @@ import re
 import sys
 from pathlib import Path
 from urllib.parse import urlsplit
+
+from apuntes_word import exportar
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONTENIDO = RAIZ / "contenido"
@@ -486,6 +489,8 @@ def main():
     if errores or not ok:
         print("\n".join(errores), file=sys.stderr)
         sys.exit(1)
+
+    exportar(RAIZ / "apps" / "word", temas, titulos, apuntes)
 
 
 if __name__ == "__main__":

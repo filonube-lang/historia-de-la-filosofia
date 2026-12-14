@@ -111,6 +111,8 @@ Segundo párrafo de la respuesta.
 
 ## Apuntes: `apuntes/tema-NN.md`
 
+Al guardar cambios en los apuntes, GitHub genera el Word de cada tema y el temario completo con índice. Edita el Markdown y los títulos en `titulos-apuntes.md`. Los documentos de `apps/word/` se generan automáticamente y cualquier edición directa se perderá al reconstruirlos.
+
 El índice lateral recoge solo los bloques principales marcados con `##`. Para mantener un índice breve, agrupa el tema en cuatro a seis bloques y usa `###` para los subtítulos internos. Los subtítulos se ven en la lectura continua y se pueden buscar.
 
 ```

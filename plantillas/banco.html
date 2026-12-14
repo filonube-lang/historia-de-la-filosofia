@@ -89,7 +89,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .topic-index :focus-visible { outline-offset:-2px; }
 .notes .fragment h4 { scroll-margin-top:2rem; }
 @media (max-width:700px) { .topic-index { max-height:40dvh; } }
-@media screen and (min-width:701px) and (max-height:520px) { .notes .controls { position:static; max-height:none; } .topic-index { max-height:55vh; } }
+@media screen and (min-width:701px) and (max-height:650px) { .notes .controls { position:static; max-height:none; } .topic-index { max-height:55vh; } }
 .test-link[href]:hover { text-decoration:underline; }
 @media screen { .notes main { padding-top:clamp(18px,3vw,48px); } }
 #quiz { min-width:0; padding:0 clamp(4px,2vw,28px); scroll-margin-top:12px; }
@@ -292,6 +292,16 @@ function renderList(searching) {
       test.id = 'test-link';
       resources.append(test);
     }
+    const wordLink = (label, file) => {
+      const link = element('a', label + ' ↓', 'test-link');
+      link.href = 'word/' + file + '.docx';
+      link.download = 'Filosofia-PAU-' + file + '.docx';
+      return link;
+    };
+    if (entriesOfTopic(topic).length) {
+      resources.append(wordLink('Descargar tema ' + topic + ' en Word', 'tema-' + String(topic).padStart(2, '0')));
+    }
+    resources.append(wordLink('Temario completo en Word', 'temario-completo'));
     if (!searching) return;
   }
   if (!visible.length) {
