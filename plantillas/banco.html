@@ -217,13 +217,19 @@ function renderTopics() {
 }
 
 // Enlaces por número de tema. Los recursos pendientes se muestran sin destino.
-const bookLinks = {};
+const bookLinks = {
+  1: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQDRIK5r8FY9S4jGE8cFwv2-AdJV435mrjYqAHQlFtMA9IY?e=i8sb3E'
+};
 const extraLinks = {};
 
 function resourceLink(label, url) {
   const item = element('a', label + ' →', 'test-link');
   if (url) {
     item.href = url;
+    if (url.startsWith('https://')) {
+      item.target = '_blank';
+      item.rel = 'noopener noreferrer';
+    }
   } else {
     item.setAttribute('role', 'link');
     item.setAttribute('aria-disabled', 'true');
