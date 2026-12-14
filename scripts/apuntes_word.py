@@ -13,7 +13,7 @@ TIPOS = f"""<Types xmlns="{PKG}/content-types">
 <Default Extension="xml" ContentType="application/xml"/>
 """ + "".join(
     f'<Override PartName="/word/{nombre}.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.{tipo}+xml"/>'
-    for nombre, tipo in (("document", "document.main"), ("styles", "styles"), ("footer1", "footer"))
+    for nombre, tipo in (("document", "document.main"), ("styles", "styles"), ("footer1", "footer"), ("settings", "settings"))
 ) + "</Types>"
 
 
@@ -25,35 +25,40 @@ def relaciones(*pares):
     return f'<Relationships xmlns="{PKG}/relationships">{enlaces}</Relationships>'
 
 
-def estilo(clave, nombre, fuente, tam, color, antes, despues, nivel=None, negrita=False):
+def estilo(clave, nombre, fuente, tam, color, antes, despues, nivel=None, cursiva=False):
     base = ' w:default="1"' if clave == "Normal" else ""
     unido = "" if clave in ("Normal", "Indice", "Pie") else "<w:keepNext/><w:keepLines/>"
     esquema = "" if nivel is None else f'<w:outlineLvl w:val="{nivel}"/>'
+    formato = '<w:ind w:firstLine="709"/><w:jc w:val="both"/>' if clave == "Normal" or nivel is not None else ""
     return f"""<w:style w:type="paragraph" w:styleId="{clave}"{base}>
 <w:name w:val="{nombre}"/><w:next w:val="Normal"/><w:qFormat/>
 <w:pPr>{unido}<w:widowControl/><w:spacing w:before="{antes}" w:after="{despues}"
- w:line="{300 if clave == 'Normal' else 264}" w:lineRule="auto"/>{esquema}</w:pPr>
-<w:rPr><w:rFonts w:ascii="{fuente}" w:hAnsi="{fuente}"/>{'<w:b/>' if negrita else ''}
+ w:line="{240 if clave == 'Pie' else 259}" w:lineRule="auto"/>{formato}{esquema}</w:pPr>
+<w:rPr><w:rFonts w:ascii="{fuente}" w:hAnsi="{fuente}"/>{'<w:i/>' if cursiva else ''}<w:kern w:val="2"/>
 <w:color w:val="{color}"/><w:sz w:val="{tam}"/><w:lang w:val="es-ES"/></w:rPr></w:style>"""
 
 
-VERDE = "205344"
+AZUL = "215E99"
 ESTILOS = f'<w:styles xmlns:w="{W}">' + "".join([
-    estilo("Normal", "Normal", "Georgia", 23, "182523", 0, 130),
-    estilo("Title", "Title", "Georgia", 45, "000000", 0, 240),
-    estilo("Heading1", "heading 1", "Georgia", 43, "000000", 0, 220, 0),
-    estilo("Heading2", "heading 2", "Georgia", 33, VERDE, 250, 110, 1),
-    estilo("Heading3", "heading 3", "Segoe UI", 25, VERDE, 180, 90, 2, True),
-    estilo("Tema", "Número de tema", "Segoe UI", 21, VERDE, 0, 90, negrita=True),
-    estilo("Indice", "Índice de temas", "Georgia", 23, VERDE, 95, 95),
-    estilo("Pie", "Pie de apuntes", "Segoe UI", 19, "48665C", 0, 0),
+    estilo("Normal", "Normal", "Aptos", 22, "000000", 120, 160),
+    estilo("Title", "Title", "Aptos Display", 56, "000000", 120, 80),
+    estilo("Heading1", "heading 1", "Aptos Display", 24, AZUL, 240, 80, 0),
+    estilo("Heading2", "heading 2", "Aptos Display", 24, AZUL, 240, 80, 1),
+    estilo("Heading3", "heading 3", "Aptos", 24, AZUL, 160, 80, 2, True),
+    estilo("Tema", "Sección", "Aptos Display", 24, AZUL, 240, 80),
+    estilo("Indice", "Índice de temas", "Aptos", 22, AZUL, 120, 160),
+    estilo("Pie", "footer", "Aptos", 22, "000000", 0, 0),
 ]) + "</w:styles>"
 
+AJUSTES = f"""<w:settings xmlns:w="{W}">
+<w:autoHyphenation/><w:hyphenationZone w:val="425"/>
+<w:compat><w:compatSetting w:name="compatibilityMode" w:uri="http://schemas.microsoft.com/office/word" w:val="15"/></w:compat>
+</w:settings>"""
+
 PIE = f"""<w:ftr xmlns:w="{W}"><w:p><w:pPr><w:pStyle w:val="Pie"/>
-<w:tabs><w:tab w:val="right" w:pos="9400"/></w:tabs></w:pPr>
-<w:r><w:t>Historia de la filosofía  ·  PAU</w:t><w:tab/></w:r>
+<w:jc w:val="right"/></w:pPr>
 <w:fldSimple w:instr="PAGE"><w:r><w:t>1</w:t></w:r></w:fldSimple>
-</w:p></w:ftr>"""
+</w:p><w:p><w:pPr><w:pStyle w:val="Pie"/></w:pPr></w:p></w:ftr>"""
 
 
 def texto(valor):
@@ -73,7 +78,7 @@ def texto(valor):
     return "".join(partes)
 
 
-def parrafo(valor, clase="Normal", salto=False, destino=None, enlace=None):
+def parrafo(valor, clase="Normal", salto=False, destino=None, enlace=None, unir=False, entero=False):
     contenido = texto(valor)
     if enlace:
         contenido = f'<w:hyperlink w:anchor="Tema{enlace}">{contenido}</w:hyperlink>'
@@ -81,20 +86,23 @@ def parrafo(valor, clase="Normal", salto=False, destino=None, enlace=None):
         contenido = (f'<w:bookmarkStart w:id="{destino}" w:name="Tema{destino}"/>'
                      + contenido + f'<w:bookmarkEnd w:id="{destino}"/>')
     nueva = "<w:pageBreakBefore/>" if salto else ""
-    return f'<w:p><w:pPr><w:pStyle w:val="{clase}"/>{nueva}</w:pPr>{contenido}</w:p>'
+    grupo = ("<w:keepNext/>" if unir else "") + ("<w:keepLines/>" if entero else "")
+    return f'<w:p><w:pPr><w:pStyle w:val="{clase}"/>{grupo}{nueva}</w:pPr>{contenido}</w:p>'
 
 
 def guardar(ruta, cuerpo):
     documento = f"""<w:document xmlns:w="{W}" xmlns:r="{R}"><w:body>{cuerpo}
 <w:sectPr><w:footerReference w:type="default" r:id="rId2"/>
 <w:pgSz w:w="11906" w:h="16838"/>
-<w:pgMar w:top="1190" w:right="1250" w:bottom="1250" w:left="1250"
- w:header="600" w:footer="650" w:gutter="0"/></w:sectPr></w:body></w:document>"""
+<w:pgMar w:top="1417" w:right="1701" w:bottom="1417" w:left="1701"
+ w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>"""
     archivos = {
         "[Content_Types].xml": TIPOS,
         "_rels/.rels": relaciones(("officeDocument", "word/document.xml")),
-        "word/_rels/document.xml.rels": relaciones(("styles", "styles.xml"), ("footer", "footer1.xml")),
+        "word/_rels/document.xml.rels": relaciones(("styles", "styles.xml"), ("footer", "footer1.xml"),
+                                             ("settings", "settings.xml")),
         "word/styles.xml": ESTILOS,
+        "word/settings.xml": AJUSTES,
         "word/footer1.xml": PIE,
         "word/document.xml": documento,
     }
@@ -114,7 +122,7 @@ def exportar(carpeta, temas, titulos, apuntes):
     carpeta.mkdir(parents=True, exist_ok=True)
     indice = [parrafo("PAU   /   COMUNITAT VALENCIANA", "Tema"),
               parrafo("Historia de la filosofía", "Title"),
-              parrafo("Índice de los apuntes", "Heading2")]
+              parrafo("Índice de los apuntes", "Tema")]
     capitulos = []
     for n, (tema, titulo) in enumerate(zip(temas, titulos), 1):
         fichas = [f for f in apuntes if n in f["topics"]]
@@ -124,12 +132,15 @@ def exportar(carpeta, temas, titulos, apuntes):
         bloques = []
         for ficha in fichas:
             bloques.append(parrafo(ficha["title"], "Heading2"))
-            for p in ficha["paragraphs"]:
-                bloques.append(parrafo(p[4:], "Heading3") if p.startswith("### ") else parrafo(p))
+            parrafos = ficha["paragraphs"]
+            cierre = ficha["title"].casefold() == "conclusión" and sum(map(len, parrafos)) < 1800
+            for i, p in enumerate(parrafos):
+                if p.startswith("### "):
+                    bloques.append(parrafo(p[4:], "Heading3"))
+                else:
+                    bloques.append(parrafo(p, unir=cierre and i < len(parrafos) - 1, entero=cierre))
         cuerpo = "".join(bloques)
-        rotulo = f"TEMA {n:02d}"
-        guardar(carpeta / f"tema-{n:02d}.docx",
-                parrafo(rotulo, "Tema") + parrafo(titulo, "Title") + cuerpo)
-        capitulos.append(parrafo(rotulo, "Tema", salto=True, destino=n)
-                         + parrafo(titulo, "Heading1") + cuerpo)
+        encabezado = f"{n}. {titulo}"
+        guardar(carpeta / f"tema-{n:02d}.docx", parrafo(encabezado, "Heading1") + cuerpo)
+        capitulos.append(parrafo(encabezado, "Heading1", salto=True, destino=n) + cuerpo)
     guardar(carpeta / "temario-completo.docx", "".join(indice + capitulos))
