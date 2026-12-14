@@ -72,24 +72,18 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <main class="help-page">
   <div class="help-content">
     <nav class="sumario" aria-label="Apartados de la guía">
-      <a class="action" href="#pregunta">La pregunta 3</a>
-      <a class="action" href="#tema">El desarrollo del tema</a>
+      <a class="action" href="#pregunta">Redacción- 3 puntos</a>
       <a class="action" href="#actualidad">La cuestión de actualidad</a>
       <a class="action" href="#revision">Revisión final</a>
       <a class="action" href="#ejemplo">Ejemplo de redacción</a>
     </nav>
     <p>La pregunta 3 vale 4 puntos. El desarrollo del tema aporta 3 puntos y la respuesta a la cuestión de actualidad, 1.</p>
     <details id="pregunta">
-      <summary><h2>La pregunta 3</h2></summary>
+      <summary><h2>Redacción- 3 puntos</h2></summary>
       <div class="panel">
       <p>La pregunta 3 contiene dos respuestas diferentes que deben redactarse por separado: el desarrollo de un tema filosófico y la respuesta a su cuestión de actualidad asociada. Debes elegir la opción a o b y contestar los dos apartados correspondientes. La extensión orientativa total es de unas 800 palabras, distribuidas aproximadamente en 600 para el tema y 200 para la cuestión de actualidad.</p>
       <p>Ambos apartados comparten un mismo problema filosófico, pero cumplen funciones distintas. En el primero debes demostrar que comprendes el tema y que sabes explicar las respuestas filosóficas pertinentes. En el segundo debes utilizar ese problema y los conceptos filosóficos expuestos para analizar una cuestión actual. La relación con el presente debe construirse a partir del tema o problema filosófico, no de semejanzas superficiales ni de cualquier asunto relacionado con el autor.</p>
-      </div>
-    </details>
-    <details id="tema">
-      <summary><h2>El desarrollo del tema · 3 puntos</h2></summary>
-      <div class="panel">
-      <p>La redacción filosófica debe organizarse en introducción, desarrollo y conclusión. Esta estructura permite plantear el problema, explicar las respuestas y recoger el resultado del análisis.</p>
+      <p id="tema">La redacción filosófica debe organizarse en introducción, desarrollo y conclusión. Esta estructura permite plantear el problema, explicar las respuestas y recoger el resultado del análisis.</p>
       <section class="criteria">
           <h3>Criterios de corrección</h3>
           <p><strong>Estructura, hasta 1 punto.</strong> Organiza la respuesta en introducción, desarrollo y conclusión, con un hilo argumental claro.</p>
@@ -164,7 +158,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 </main>
 <script>
 function openPanel(hash) {
-  const panel = document.getElementById(hash.slice(1));
+  const panel = document.getElementById(hash.slice(1))?.closest('details');
   if (panel instanceof HTMLDetailsElement) panel.open = true;
 }
 window.addEventListener('hashchange', () => openPanel(location.hash));
