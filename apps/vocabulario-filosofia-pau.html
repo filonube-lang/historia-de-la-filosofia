@@ -125,9 +125,9 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
         <summary id="topic-current" aria-labelledby="topic-label topic-current"></summary>
         <div class="topic-options" id="topic-options" role="group" aria-labelledby="topic-label"></div>
       </details>
-      <label class="topic-view" id="topic-view-label" hidden>
+      <label class="topic-view" id="topic-view-label">
         <input type="checkbox" id="topic-view">
-        Ver todos los conceptos del tema
+        Solo los pendientes de estudiar
       </label>
     </div>
     <div class="practice-tools">
@@ -156,7 +156,7 @@ const topicCurrent = byId('topic-current');
 const topicOptions = byId('topic-options');
 const textList = byId('text-list');
 const reader = byId('reader');
-const topicView = byId('topic-view');
+const pendingOnly = byId('topic-view');
 const practiceStates = new Map();
 const random = byId('random');
 const fragmentLink = id => '#concepto-' + id;
@@ -222,7 +222,7 @@ function renderTopics() {
       query.value = '';
       topicPicker.open = false;
       applyFilters();
-      if (showingTopic() && reader.getBoundingClientRect().top < 0) {
+      if (reader.getBoundingClientRect().top < 0) {
         reader.scrollIntoView({ block: 'start' });
       }
       topicCurrent.focus({ preventScroll: true });
@@ -232,12 +232,12 @@ function renderTopics() {
 }
 function renderResults() {
   const search = normalize(query.value);
-  topicView.disabled = !topic || Boolean(search);
-  byId('topic-view-label').hidden = topicView.disabled;
   const keywords = search.split(' ').filter(Boolean);
   matches = entries.filter(entry => {
+    if (pendingOnly.checked && isDone(entry)) return false;
     if (!search) return !topic || entry.topics.includes(topic);
     return entry.variants.some(variant => {
+      if (pendingOnly.checked && practiceState(variant).done) return false;
       const searchText = normalize([variant.term, variant.attribution, ...variant.paragraphs, data.topics[variant.topics[0] - 1]].join(' '));
       return keywords.every(keyword => searchText.includes(keyword));
     });
@@ -266,9 +266,10 @@ function renderResults() {
   }
   updateCount();
   showSelected();
-}
-function showingTopic() {
-  return topicView.checked && !topicView.disabled;
+  const empty = pendingOnly.checked
+    ? (search ? 'No hay conceptos pendientes para esta búsqueda.' : 'No quedan conceptos pendientes de estudiar.')
+    : 'No hay conceptos que coincidan con esta búsqueda.';
+  reader.replaceChildren(...(matches.length ? matches.map(renderCard) : [element('p', empty, 'reader')]));
 }
 function showSelected() {
   for (const link of textList.children) {
@@ -276,24 +277,13 @@ function showSelected() {
     else link.removeAttribute('aria-current');
   }
   random.disabled = matches.length < 2;
-  const view = showingTopic() ? 'tema-' + topic : selected ?? '';
-  if (reader.dataset.view === view) return;
-  reader.dataset.view = view;
-  const visible = showingTopic() ? matches : matches.filter(entry => entry.id === selected);
-  const cards = visible.map(renderCard);
-  reader.replaceChildren(...(cards.length ? cards : [
-    element('p', 'No hay conceptos que coincidan con esta búsqueda.', 'reader'),
-  ]));
 }
 function selectText(entry) {
   selected = entry.id;
   if (location.hash !== fragmentLink(selected)) history.pushState(null, '', fragmentLink(selected));
   showSelected();
   const card = byId('lectura-' + selected);
-  const top = card.getBoundingClientRect().top;
-  if (showingTopic() || top < 0 || top > window.innerHeight / 2 || window.innerWidth <= 700) {
-    card.scrollIntoView({ block: 'start' });
-  }
+  card.scrollIntoView({ block: 'start' });
   if (window.innerWidth <= 700) card.querySelector('h2').focus({ preventScroll: true });
 }
 function applyAddress() {
@@ -301,9 +291,11 @@ function applyAddress() {
   const entry = entries.find(item => item.variants.some(variant => fragmentLink(variant.id) === hash));
   selected = entry?.id || entries[0]?.id;
   topic = entry?.topics[0] || 1;
+  if (entry && isDone(entry)) pendingOnly.checked = false;
   query.value = '';
   renderTopics();
   renderResults();
+  if (entry) byId('lectura-' + selected).scrollIntoView({ block: 'start' });
 }
 function applyFilters() {
   renderTopics();
@@ -363,6 +355,11 @@ function buildCardTools(group, entry, status) {
     updateDoneLink(byId('indice-' + group.id), group);
     updateCount();
     savePractice(entry, state, status);
+    if (pendingOnly.checked) {
+      const warning = status.textContent;
+      applyFilters();
+      if (warning) byId('result-count').append(' · ' + warning);
+    }
   });
   tools.append(label);
   return tools;
@@ -380,6 +377,7 @@ function renderCard(entry) {
   head.append(title);
   card.append(head);
   for (const variant of entry.variants) {
+    if (pendingOnly.checked && practiceState(variant).done) continue;
     const section = element('section', '', 'concept-variant');
     const author = element('h3', variant.attribution, 'variant-author');
     author.id = 'autor-' + variant.id;
@@ -403,7 +401,7 @@ function renderCard(entry) {
 }
 
 query.addEventListener('input', applyFilters);
-topicView.addEventListener('change', showSelected);
+pendingOnly.addEventListener('change', applyFilters);
 document.querySelector('.search').addEventListener('submit', event => {
   event.preventDefault();
   if (matches.length) selectText(matches[0]);
