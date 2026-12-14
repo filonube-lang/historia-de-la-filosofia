@@ -285,6 +285,13 @@ function renderList(searching) {
       resourceLink('Esquemas', 'esquemas.html#tema-' + topic)
     );
     byId('topic-index').hidden = searching;
+    if (entriesOfTopic(topic).length) {
+      const file = 'tema-' + String(topic).padStart(2, '0') + '.docx';
+      const link = element('a', 'Descargar tema ' + topic + ' en Word ↓', 'test-link');
+      link.href = 'word/' + file;
+      link.download = 'Filosofia-PAU-' + file;
+      resources.prepend(link);
+    }
     if (tests[topic]) {
       const test = resourceLink('Test de autoevaluación', '#test-' + topic);
       test.onclick = event => {
@@ -297,16 +304,6 @@ function renderList(searching) {
       test.id = 'test-link';
       resources.append(test);
     }
-    const wordLink = (label, file) => {
-      const link = element('a', label + ' ↓', 'test-link');
-      link.href = 'word/' + file + '.docx';
-      link.download = 'Filosofia-PAU-' + file + '.docx';
-      return link;
-    };
-    if (entriesOfTopic(topic).length) {
-      resources.append(wordLink('Descargar tema ' + topic + ' en Word', 'tema-' + String(topic).padStart(2, '0')));
-    }
-    resources.append(wordLink('Temario completo en Word', 'temario-completo'));
     if (!searching) return;
   }
   if (!visible.length) {
