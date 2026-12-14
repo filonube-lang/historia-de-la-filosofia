@@ -48,7 +48,7 @@ summary:focus-visible { outline:3px solid var(--green); outline-offset:2px; }
   summary, .help-content h3 { break-after:avoid; }
   summary { display:block; padding:0; }
 }
-.back-end { margin-top:18px; padding-top:10px; border-top:1px solid var(--line); }
+.back-end { display:flex; flex-wrap:wrap; gap:4px 24px; margin-top:18px; padding-top:10px; border-top:1px solid var(--line); }
 @media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
@@ -207,7 +207,12 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
   </ol>
 </div>
 </details>
-</div><div class="back-end"><a class="action" href="simulador.html">Ir al simulador de examen PAU →</a></div></main>
+</div>
+<div class="back-end">
+  <a class="action" href="simulador.html">Ir al simulador de examen PAU →</a>
+  <a class="action" href="https://gs-my.sharepoint.com/:f:/g/personal/gtudela_gruposorolla_es/IgDl1sLRvriGQp0Syl3R4Hr6AR0OTaD4G0pu-AxGGhqFTT8?e=8f7sEC" target="_blank" rel="noopener noreferrer">Exámenes de años anteriores ↗</a>
+</div>
+</main>
 <script>
 function openPanel(hash) {
   const panel = document.getElementById(hash.slice(1));
