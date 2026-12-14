@@ -153,6 +153,12 @@ Los tests se integran en Apuntes. Para añadir uno, crea `contenido/tests/tema-N
 Cada pregunta contiene `q` (enunciado), `o` (cuatro opciones), `a` (posición correcta de 0 a 3 antes de barajar) y `e` (explicación).
 El enlace aparece automáticamente en el tema. Para compartir el test directamente, usa por ejemplo `apps/apuntes.html#test-2`.
 
+## Esquemas por tema
+
+Guarda cada imagen en la carpeta de su tema, por ejemplo `contenido/esquemas/tema-02/`.
+Usa dos cifras para el número del tema. Se admiten PNG, JPG, JPEG y WebP.
+Las imágenes aparecen en orden alfabético y el nombre del archivo sirve de texto alternativo.
+
 ## Vídeos por tema
 
 En `contenido/videos.md`, escribe una línea por vídeo bajo el encabezado del tema.

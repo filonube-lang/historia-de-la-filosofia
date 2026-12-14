@@ -248,7 +248,8 @@ function renderList(searching) {
     resources.replaceChildren(
       resourceLink('Apuntes del libro', bookLinks[topic]),
       resourceLink('Ampliación', extraLinks[topic]),
-      videos
+      videos,
+      resourceLink('Esquemas', 'esquemas.html#tema-' + topic)
     );
     byId('topic-index').hidden = searching;
     if (tests[topic]) {
