@@ -52,9 +52,15 @@ summary:focus-visible { outline:3px solid var(--green); outline-offset:2px; }
 @media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
-.help-content dl, .help-content dd { margin:0; }
-.help-content dt { font-weight:650; margin-top:10px; }
-.help-content dd { margin-top:2px; }
+.help-content .tips { font:650 1.15rem/1.5 "Segoe UI",sans-serif; color:var(--green); margin:1.4em 0 0; break-after:avoid; }
+.help-content table { border-collapse:collapse; width:100%; margin-top:1.5rem; break-inside:avoid; }
+.help-content caption { text-align:left; color:var(--green); font-weight:650; padding-bottom:.6em; }
+.help-content th, .help-content td { text-align:left; padding:.55em .75em; border-bottom:1px solid var(--line); }
+.help-content thead, .help-content tfoot { background:var(--soft); font-weight:650; }
+@media (max-width:540px) {
+  .help-content table { font-size:.875rem; }
+  .help-content th, .help-content td { padding:.5em .3em; }
+}
 </style>
 </head>
 <body>
@@ -74,55 +80,74 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <main class="help-page">
   <div class="help-content">
       <nav class="sumario" aria-label="Apartados de la guía">
-        <a class="action" href="#tema">1.1. Tema y problemática</a>
+        <a class="action" href="#tema">1.1. Asunto, tema o problema</a>
         <a class="action" href="#tesis">1.2. Tesis y estructura</a>
         <a class="action" href="#contexto">1.3. Contexto y comparación</a>
       </nav>
     <p>En la pregunta 1, elige uno de los dos textos y responde a las tres cuestiones sobre ese mismo fragmento. El comentario vale 4 puntos.</p>
 
-      <details id="tema">
-      <summary><h2>1.1. Tema y problemática · 1 punto</h2></summary>
+    <details id="tema">
+      <summary><h2>1.1. Asunto, tema o problema · 1 punto</h2></summary>
       <div class="panel">
         <section class="criteria">
-          <h3>Criterios de corrección</h3>
-          <p>En una o dos frases, identifica de qué trata el fragmento y qué cuestión plantea. Puedes indicar el tema, la problemática o ambos si eso hace la respuesta más precisa.</p>
+          <h3>Enunciado</h3>
+          <p>Especifique el tema y/o problemática del texto. <strong>Extensión orientativa — 1 o 2 frases</strong></p>
         </section>
-        <dl>
-          <dt>Asunto</dt>
-          <dd>Es el concepto general del que trata el texto. Se expresa en pocas palabras, como «la libertad».</dd>
-          <dt>Tema</dt>
-          <dd>Es el enfoque concreto que el texto da a ese asunto, como «la libertad en la era digital». Puedes nombrarlo con un sintagma y usarlo dentro de una frase completa.</dd>
-          <dt>Problema</dt>
-          <dd>Es la pregunta que el texto aborda. Por ejemplo, «¿Las nuevas tecnologías amplían nuestra libertad al ofrecernos más opciones o la reducen al generar nuevas dependencias y formas de control?».</dd>
-        </dl>
+        <p>La primera parte del comentario de texto pide especificar el asunto general, tema o problemática del texto en una o dos oraciones. En la respuesta se pueden mencionar el asunto, el tema y el problema, o simplemente uno de los tres. Tiene un valor de 1 punto y una extensión aproximada de una o dos frases.</p>
+        <h3>Cómo distinguirlos</h3>
+        <p>El <strong>asunto</strong> es aquello de lo que trata el texto y suele expresarse en una o dos palabras. Algunos ejemplos de asuntos son «libertad», «amor», «conciencia humana» o «moralidad».</p>
+        <p>El tema, en cambio, es un enfoque específico de ese asunto y puede integrarse en una oración completa. A partir de un solo asunto pueden derivarse múltiples temas. Por ejemplo, si el asunto es «libertad», se puede desarrollar el tema de «la libertad en la era digital», «la libertad en las redes sociales», «la libertad como construcción social y su relación con la autonomía personal», etc.</p>
+        <p>El <strong>problema</strong> es la cuestión que el autor analiza o intenta resolver en el texto. Por ejemplo, si el tema es «la libertad en la era digital», el problema podría plantearse como: «¿Las nuevas tecnologías aumentan nuestra libertad al ofrecer más opciones y capacidades, o la reducen al generar nuevas dependencias y formas de control?»</p>
+        <p>El <strong>asunto</strong> es el concepto general y abstracto del que trata el texto. El tema concreta ese asunto y el problema expresa la pregunta que el texto aborda sobre ese tema. Tanto el asunto como el tema pueden nombrarse mediante un sintagma nominal. Por sí solos no afirman ni niegan nada, de modo que no cabe decir que sean verdaderos o falsos. El problema se plantea como una pregunta.</p>
       </div>
     </details>
-      <details id="tesis">
+    <details id="tesis">
       <summary><h2>1.2. Tesis y estructura argumentativa · 1,5 puntos</h2></summary>
       <div class="panel">
         <section class="criteria">
-          <h3>Criterios de corrección</h3>
-          <p>Dedica unas 100 palabras a formular la tesis y explicar cómo la sostiene el texto. La tesis vale 0,5 puntos y la explicación de la estructura, 1 punto.</p>
+          <h3>Enunciado</h3>
+          <p>Indique la tesis defendida y explique las ideas en las que esta se apoya en el texto y la relación que guardan entre ellas. <strong>Extensión orientativa — 100 palabras, aprox.</strong></p>
         </section>
-        <dl>
-          <dt>Tesis</dt>
-          <dd>Es la respuesta que defiende el autor ante el problema. Exprésala en una oración clara. Por ejemplo, ante la cuestión de si la neurociencia es compatible con el libre albedrío, una tesis posible sería «El libre albedrío y los hallazgos de la neurociencia son compatibles».</dd>
-          <dt>Estructura argumentativa</dt>
-          <dd>Sigue el orden del fragmento. Selecciona las ideas que sostienen la tesis y explica qué función cumple cada una y cómo se relaciona con las demás. Por ejemplo, una idea puede aportar una razón, introducir una objeción, ilustrar un argumento o extraer una consecuencia.</dd>
-        </dl>
-        <p>Usa conectores que indiquen esas relaciones, como «comienza planteando», «sin embargo», «a partir de» o «de ahí deduce». Evita repetir el fragmento con otras palabras o forzarlo a encajar en una introducción, un desarrollo y una conclusión. Añade una aclaración del contenido cuando haga falta para entender cómo avanza el argumento.</p>
+        <p>La segunda parte del comentario pide que se indique la tesis defendida en el texto y se expliquen las ideas en las que se apoya, es decir, la estructura argumentativa. La tesis tiene el valor de 0,5 puntos y la estructura 1 punto. Aproximadamente hay que escribir 100 palabras.</p>
+        <h3>La tesis · 0,5 puntos</h3>
+        <p>La tesis o idea principal es la respuesta o postura que el autor adopta frente al problema planteado. Es decir, la idea central que el autor defiende y debe poder expresarse en una oración clara y directa. Por ejemplo, si el problema fuera el de la compatibilidad entre el libre albedrío y los descubrimientos de la neurociencia, la tesis podría formularse como: «El libre albedrío y los hallazgos de la neurociencia son compatibles».</p>
+        <h3>La estructura argumentativa · 1 punto</h3>
+        <p>A diferencia del asunto y el tema, la tesis que el autor defiende puede ser verdadera o falsa, por lo cual el texto debe presentar ideas y argumentos que la justifiquen. En la respuesta, por tanto, es necesario realizar un resumen de estos argumentos, siguiendo el orden del texto, para mostrar cómo se relacionan las distintas partes de la estructura argumentativa y permitir que se comprenda cómo se sostiene la tesis.</p>
+        <p>Al redactar la estructura, es fundamental evitar la paráfrasis o la mera sustitución de palabras del texto original sin aportar un análisis profundo. Explica el contenido solo cuando sea necesario para aclarar la estructura argumentativa o expositiva. Respeta el orden del texto original para mostrar cómo el autor construye su argumento y busca convencer al lector. Como trabajas con un fragmento, evita imponerle el esquema de introducción, desarrollo y conclusión. Enlaza las ideas mediante conectores y expresiones como «comienza», «sin embargo», «a partir de», «deduce», «finalmente».</p>
       </div>
     </details>
-      <details id="contexto">
+    <details id="contexto">
       <summary><h2>1.3. Contexto histórico-filosófico y comparación · 1,5 puntos</h2></summary>
       <div class="panel">
         <section class="criteria">
-          <h3>Criterios de corrección</h3>
-          <p>Dedica unas 200 palabras a situar el tema o la problemática del texto en su contexto histórico-filosófico y a relacionarlos con otro autor, autora o corriente, del mismo periodo o de otro, que se enfrente al mismo problema. La contextualización vale hasta 0,5 puntos y la comparación, hasta 1 punto.</p>
+          <h3>Enunciado</h3>
+          <p>Sitúe el tema o la problemática del texto en su contexto histórico-filosófico y relacione esa cuestión con otro autor, autora o corriente que se enfrente al mismo problema, en ese periodo o en otro. <strong>Extensión orientativa — 200 palabras, aprox.</strong></p>
         </section>
-        <p>Primero explica en qué época y circunstancias se plantea el problema y qué ideas dominaban entonces. Después compara las respuestas: señala en qué coinciden y en qué se diferencian, con conectores como «ambos», «sin embargo» o «frente a».</p>
+        <h3>El contexto · 0,5 puntos</h3>
+        <p>Para la tercera parte del comentario, se debe contextualizar o situar histórica y filosóficamente el tema o el problema del texto. Esto significa ubicar la cuestión discutida en el texto dentro de su contexto, explicando las circunstancias que pudieron haber influido en su desarrollo. Este apartado tiene un valor de 0,5 puntos. La extensión aproximada será de unas 75 palabras.</p>
+        <p>El objetivo es relacionar el problema con los acontecimientos y debates de su época. Para ello, el primer paso es identificar con precisión el período histórico en el que fue escrito el texto y aclarar qué significaba vivir y pensar en ese momento específico. Por ejemplo, situar un texto en la Ilustración implica comprender una época caracterizada por la confianza en la razón, el cuestionamiento de la autoridad tradicional y el surgimiento de nuevas formas de organización política y social.</p>
+        <p>A continuación, se debe describir el entorno social, político, cultural y/o filosófico que rodeaba al autor. Este análisis debe incluir los factores más relevantes que influyeron en el desarrollo del tema tratado, considerando las influencias de otros autores y corrientes filosóficas. Además, es útil identificar las posturas opuestas a las defendidas en el texto. Por ejemplo, si el texto aborda cuestiones éticas en la Ilustración, sería importante mencionar el proceso de secularización, el desarrollo del método científico y los debates sobre la fundamentación racional de la moral.</p>
+        <p>También se pueden destacar las novedades que el autor introduce en el tratamiento del problema, así como su proyección o influencia histórica, incluida la relevancia actual del texto, es decir, su aporte en la actualidad.</p>
+        <p>Es fundamental evitar anacronismos, es decir, no atribuir al autor preocupaciones o conceptos propios de nuestra época. Asimismo, conviene no abordar demasiadas perspectivas al interpretar el contexto histórico, ya que esto podría hacer la respuesta confusa.</p>
+        <h3>La relación con otro autor o corriente · 1 punto</h3>
+        <p>La última parte del comentario consiste en relacionar el tema o problema tratado por el texto con otro autor o corriente filosófica relevante de cualquier época. Se trata de realizar un análisis de similitudes y diferencias entre la postura del autor del texto y la de otro autor relevante. Antes de esta comparación se puede justificar la elección realizada. Por ejemplo, puede uno haber influido en el otro, defender posturas contrarias o similares, etc. Esta sección tiene un valor de 1 punto. La extensión aproximada es de 125 palabras.</p>
       </div>
     </details>
+    <h2 class="tips">Consejos para leer y redactar</h2>
+    <p>La principal dificultad al realizar un comentario de texto es comprenderlo a fondo. Por eso, es fundamental leerlo con atención y subrayar las ideas clave. También puede ayudar hacer un breve esquema del texto y releerlo en varias ocasiones.</p>
+    <p>Otra dificultad consiste en escribir con claridad y precisión. Por este motivo, es recomendable estructurar el comentario en párrafos y utilizar oraciones cortas y sencillas, enlazar las ideas con conectores lógicos y emplear un lenguaje riguroso.</p>
+    <table>
+      <caption>Extensión orientativa y puntuación del comentario</caption>
+      <thead><tr><th scope="col">Apartado</th><th scope="col">Extensión</th><th scope="col">Valor</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Asunto, tema o problema</th><td>1 o 2 frases</td><td>1 punto</td></tr>
+        <tr><th scope="row">Tesis</th><td>1 frase</td><td>0,5 puntos</td></tr>
+        <tr><th scope="row">Estructura</th><td>100 palabras aprox.</td><td>1 punto</td></tr>
+        <tr><th scope="row">Contexto</th><td>75 palabras aprox.</td><td>0,5 puntos</td></tr>
+        <tr><th scope="row">Relación con otro autor</th><td>125 palabras aprox.</td><td>1 punto</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row" colspan="2">Total del comentario</th><td>4 puntos</td></tr></tfoot>
+    </table>
   </div>
   <p class="back-end"><a class="action" href="comentario-texto-pau.html">← Volver al comentario</a></p>
 </main>
