@@ -12,5 +12,5 @@ Un tema por línea, con su número. Estos nombres aparecen en el selector de las
 8. Racionalismo y empirismo
 9. Kant y la metafísica
 10. El proyecto ilustrado
-11. Marx y Nietzsche
+11. Filosofía de la sospecha
 12. Simone de Beauvoir
