@@ -61,20 +61,28 @@ PIE = f"""<w:ftr xmlns:w="{W}"><w:p><w:pPr><w:pStyle w:val="Pie"/>
 </w:p><w:p><w:pPr><w:pStyle w:val="Pie"/></w:pPr></w:p></w:ftr>"""
 
 
-def texto(valor):
+FORMATO = re.compile(r"\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![^\W_])_([^_\n]+)_(?![^\W_])|\n")
+
+
+def texto(valor, negrita=False, cursiva=False):
+    marca = ("<w:b/>" if negrita else "") + ("<w:i/>" if cursiva else "")
     partes = []
-    for tramo in re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*|\n)", valor):
-        if not tramo:
-            continue
-        if tramo == "\n":
+
+    def agregar(tramo):
+        if tramo:
+            partes.append(f'<w:r><w:rPr>{marca}</w:rPr><w:t xml:space="preserve">{escape(tramo)}</w:t></w:r>')
+
+    inicio = 0
+    for m in FORMATO.finditer(valor):
+        agregar(valor[inicio:m.start()])
+        if m[0] == "\n":
             partes.append("<w:r><w:br/></w:r>")
-            continue
-        marca = ""
-        if tramo.startswith("**") and tramo.endswith("**") and len(tramo) > 4:
-            marca, tramo = "<w:b/>", tramo[2:-2]
-        elif tramo.startswith("*") and tramo.endswith("*") and len(tramo) > 2:
-            marca, tramo = "<w:i/>", tramo[1:-1]
-        partes.append(f'<w:r><w:rPr>{marca}</w:rPr><w:t xml:space="preserve">{escape(tramo)}</w:t></w:r>')
+        elif m[1]:
+            partes.append(texto(m[1], True, cursiva))
+        else:
+            partes.append(texto(m[2] or m[3], negrita, True))
+        inicio = m.end()
+    agregar(valor[inicio:])
     return "".join(partes)
 
 

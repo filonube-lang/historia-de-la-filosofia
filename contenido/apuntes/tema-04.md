@@ -1,6 +1,6 @@
 ## Introducción
 
-La **antropología filosófica** se pregunta qué es el ser humano y qué lo distingue de los demás seres vivos. En la filosofía griega clásica, esta cuestión está estrechamente vinculada a la educación: para saber cómo educar a una persona, necesitamos comprender qué capacidades posee y hacia qué fines debemos orientar su desarrollo. **Sócrates**, **Platón** y **Aristóteles** respondieron mediante el concepto de alma o psique, relacionándolo con la vida, el conocimiento y la conducta.
+La **antropología filosófica** se pregunta qué es el ser humano y qué lo distingue de los demás seres vivos. En la filosofía griega clásica, esta cuestión está estrechamente vinculada a la educación: para saber cómo educar a una persona, necesitamos comprender qué capacidades posee y hacia qué fines debemos orientar su desarrollo. **Sócrates**, **Platón** y **Aristóteles** respondieron mediante el concepto de alma o _psique_, relacionándolo con la vida, el conocimiento y la conducta.
 
 ## 1. Contexto histórico
 
@@ -8,7 +8,7 @@ Durante el siglo V a. C., la **democracia ateniense** permitió a los ciudadanos
 
 Los **sofistas** respondieron a esta necesidad ofreciendo una formación centrada especialmente en la **argumentación y la retórica**, el arte de persuadir mediante el discurso. Su actividad planteó una cuestión decisiva: ¿qué debe aprender una persona para participar adecuadamente en la ciudad? La educación se convirtió así en un problema filosófico.
 
-Esta cuestión adquiría mayor importancia porque algunos sofistas destacaban que las **leyes y los valores** variaban entre las comunidades. La distinción entre physis, lo que existe por naturaleza, y nomos, lo establecido por convención, permitía preguntar si la justicia tenía un fundamento universal o dependía de acuerdos humanos.
+Esta cuestión adquiría mayor importancia porque algunos sofistas destacaban que las **leyes y los valores** variaban entre las comunidades. La distinción entre _physis_, lo que existe por naturaleza, y _nomos_, lo establecido por convención, permitía preguntar si la justicia tenía un fundamento universal o dependía de acuerdos humanos.
 
 **Sócrates** advirtió que un discurso podía **convencer sin estar suficientemente fundamentado**. Por ello, una buena educación debía enseñar a examinar las creencias sobre lo bueno y lo justo. Para decidir correctamente, era necesario comprender aquello que se defendía y disponer de razones para aceptarlo.
 
@@ -54,7 +54,7 @@ Las Ideas son, por tanto, trascendentes: su existencia es independiente de las c
 
 ### Los grados del conocimiento
 
-Esta organización de la realidad permite explicar el conocimiento humano. La epistemología, o teoría del conocimiento, distingue entre la **opinión**, llamada **doxa**, que se refiere a lo sensible, y el conocimiento inteligible, llamado **epistéme**, que se dirige hacia realidades estables. El valor del conocimiento depende del objeto conocido.
+Esta organización de la realidad permite explicar el conocimiento humano. La epistemología, o teoría del conocimiento, distingue entre la **opinión**, llamada **_doxa_**, que se refiere a lo sensible, y el conocimiento inteligible, llamado **_epistéme_**, que se dirige hacia realidades estables. El valor del conocimiento depende del objeto conocido.
 
 Dentro de la opinión, la **conjetura** se ocupa de imágenes y sombras, mientras que la **creencia** se refiere a objetos sensibles. Dentro del conocimiento inteligible, el **pensamiento discursivo** razona a partir de hipótesis, como sucede en las matemáticas, y la **intelección o inteligencia** comprende las Ideas.
 
@@ -68,7 +68,7 @@ El alma es nuestra dimensión principal y nuestro verdadero yo. Mientras que el 
 
 ### La reminiscencia y la inmortalidad del alma
 
-Para explicar cómo llega a conocerlas, Platón propone la **reminiscencia** o anámnesis: aprender es recordar. El alma habría conocido las Ideas antes de unirse al cuerpo, pero ese saber habría quedado oscurecido al encarnarse. La **experiencia** sensible puede estimular su recuperación, y la reflexión permite aclararlo.
+Para explicar cómo llega a conocerlas, Platón propone la **reminiscencia** o _anámnesis_: aprender es recordar. El alma habría conocido las Ideas antes de unirse al cuerpo, pero ese saber habría quedado oscurecido al encarnarse. La **experiencia** sensible puede estimular su recuperación, y la reflexión permite aclararlo.
 
 Por ejemplo, observar cosas aproximadamente iguales puede llevarnos a pensar en la **igualdad perfecta**. Los ejemplos sensibles despiertan la reflexión, pero conocer la Idea exige actividad intelectual. La educación ayuda a recuperar de manera consciente y fundamentada aquello que el **alma** conoció anteriormente.
 
@@ -76,7 +76,7 @@ Esta explicación relaciona el conocimiento con la **existencia del alma antes d
 
 El **argumento de la simplicidad** sostiene que el cuerpo muere al descomponerse en elementos materiales. El alma, considerada en su dimensión racional e inmaterial, no estaría sometida a esa misma descomposición. **Platón** defiende así que puede sobrevivir al cuerpo y continuar existiendo.
 
-La **inmortalidad** se relaciona con la **reencarnación o metempsicosis**. Después de la muerte, el alma puede unirse a otros cuerpos. Su destino depende de cómo ha vivido: la dedicación al conocimiento y a la virtud favorece su purificación y su liberación del ciclo de reencarnaciones.
+La **inmortalidad** se relaciona con la **reencarnación o _metempsicosis_**. Después de la muerte, el alma puede unirse a otros cuerpos. Su destino depende de cómo ha vivido: la dedicación al conocimiento y a la virtud favorece su purificación y su liberación del ciclo de reencarnaciones.
 
 Por ello, la educación tiene un significado que supera la adquisición de conocimientos. Debe **transformar la orientación del alma**. Siguiendo influencias órficas y pitagóricas, Platón presenta en algunos textos el **cuerpo** como una prisión o sepulcro del alma, porque sus necesidades y apetitos pueden apartarla de la sabiduría.
 
@@ -92,7 +92,7 @@ Estas dimensiones explican tanto los **conflictos interiores** como las distinta
 
 ### El carro alado y la justicia interior
 
-El mito del **carro alado**, expuesto en el Fedro, representa esta estructura. El alma se compara con un carro conducido por un **auriga** y tirado por dos caballos. El auriga representa la razón; el **caballo blanco**, más dócil, simboliza la dimensión irascible; el **caballo negro**, difícil de gobernar, representa la apetitiva.
+El mito del **carro alado**, expuesto en el _Fedro_, representa esta estructura. El alma se compara con un carro conducido por un **auriga** y tirado por dos caballos. El auriga representa la razón; el **caballo blanco**, más dócil, simboliza la dimensión irascible; el **caballo negro**, difícil de gobernar, representa la apetitiva.
 
 El **auriga** debe coordinar sus fuerzas y mantener la dirección. La imagen muestra que la razón necesita gobernar impulsos distintos: algunos pueden colaborar con ella y otros tienden a apartarla de su objetivo. Conducir el carro simboliza la dificultad de alcanzar el dominio de sí.
 
@@ -138,7 +138,7 @@ Aristóteles la define como el **acto primero** de un cuerpo natural organizado 
 
 La muerte supone la **pérdida de esa organización vital**. Pueden permanecer componentes materiales, pero estos ya no forman el mismo organismo vivo. Las funciones vitales ordinarias cesan, por lo que esta concepción dificulta defender una supervivencia personal separada del cuerpo.
 
-Algunos pasajes atribuyen un carácter especial al **intelecto**, o **nous**, y plantean una posible dimensión separable e imperecedera. Su interpretación es discutida. En cualquier caso, la explicación general del ser humano se apoya en la unidad de cuerpo y alma.
+Algunos pasajes atribuyen un carácter especial al **intelecto**, o **_nous_**, y plantean una posible dimensión separable e imperecedera. Su interpretación es discutida. En cualquier caso, la explicación general del ser humano se apoya en la unidad de cuerpo y alma.
 
 ### Las funciones del alma
 
@@ -158,9 +158,9 @@ Por ejemplo, conocemos personas de distintas edades, alturas y apariencias. Al c
 
 Ese **universal** expresa una naturaleza presente en los individuos. La educación debe partir de la **experiencia** y favorecer su comprensión mediante la actividad intelectual. Las capacidades sensibles y racionales cooperan en el aprendizaje.
 
-### El logos y la vida humana
+### El _logos_ y la vida humana
 
-La característica específicamente humana es el **logos**, término que significa razón y lenguaje. Permite conocer la realidad, comunicar juicios sobre lo bueno y lo justo y deliberar. La razón tiene una dimensión teórica, orientada al conocimiento, y otra práctica, dirigida a decidir cómo actuar.
+La característica específicamente humana es el **_logos_**, término que significa razón y lenguaje. Permite conocer la realidad, comunicar juicios sobre lo bueno y lo justo y deliberar. La razón tiene una dimensión teórica, orientada al conocimiento, y otra práctica, dirigida a decidir cómo actuar.
 
 Desde el **finalismo**, desarrollar estas capacidades permite realizar la naturaleza humana. La educación debe cultivar la **inteligencia** y formar los deseos mediante hábitos, porque conocer lo correcto necesita acompañarse de la práctica para actuar bien. La felicidad consiste en ejercer adecuadamente las capacidades humanas de acuerdo con la **virtud**, dentro de las condiciones corporales y sociales de nuestra existencia.
 

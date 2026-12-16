@@ -329,7 +329,8 @@ function buildOutline(body) {
   outline.replaceChildren();
   topicIndex.open = !compact.matches;
   for (const heading of body.querySelectorAll('h3')) {
-    const item = element('a', heading.textContent);
+    const item = element('a');
+    item.append(...Array.from(heading.childNodes, child => child.cloneNode(true)));
     item.href = '#' + encodeURIComponent(heading.id);
     outline.append(item);
   }
