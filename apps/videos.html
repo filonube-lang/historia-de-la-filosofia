@@ -43,6 +43,7 @@ select { width:100%; padding:10px; margin:6px 0 14px; border:1px solid #9faea2; 
 article { padding:20px 0; border-bottom:1px solid var(--line); }
 article iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:6px; background:#182c27; margin:0 0 12px; }
 article:first-child { padding-top:0; }
+article iframe.pdf { aspect-ratio:14/9; min-height:420px; background:var(--white); border:1px solid var(--line); }
 .diagram { display:block; color:var(--green); text-decoration:none; }
 .diagram img { display:block; width:100%; height:auto; border-radius:6px; cursor:zoom-in; }
 .diagram:hover .action { text-decoration-color:currentColor; }
@@ -111,6 +112,22 @@ function youtubeId(url) {
 }
 function diagram(n, filename) {
   const item = document.createElement('article');
+  if (/[.]pdf$/i.test(filename)) {
+    const url = '../contenido/esquemas/tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename);
+    const frame = document.createElement('iframe');
+    frame.className = 'pdf';
+    frame.title = filename.replace(/\.[^.]+$/, '');
+    frame.loading = 'lazy';
+    frame.src = url + '#navpanes=0&view=FitH';
+    const open = document.createElement('a');
+    open.className = 'action';
+    open.href = url;
+    open.target = '_blank';
+    open.rel = 'noopener noreferrer';
+    open.textContent = 'Abrir el PDF en otra pestaña ↗';
+    item.append(frame, open);
+    return item;
+  }
   const link = document.createElement('a');
   link.className = 'diagram';
   link.href = '../contenido/esquemas/tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename);

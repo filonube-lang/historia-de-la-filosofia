@@ -169,7 +169,7 @@ Como el repositorio es público, sube solo enunciados oficiales o material propi
 
 ## Esquemas por tema
 
-Guarda cada imagen en la carpeta de su tema, por ejemplo `contenido/esquemas/tema-02/`.
+Guarda cada imagen en la carpeta de su tema, por ejemplo `contenido/esquemas/tema-02/`. También puedes guardar un PDF: se muestra incrustado en la página, con un enlace para abrirlo en otra pestaña. En el móvil muchos navegadores solo enseñan la primera página dentro de la web, por eso conviene ese enlace.
 Usa dos cifras para el número del tema. Se admiten PNG, JPG, JPEG y WebP.
 Las imágenes aparecen en orden alfabético y el nombre del archivo sirve de texto alternativo.
 
