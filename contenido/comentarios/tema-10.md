@@ -2,6 +2,7 @@
 
 ## Immanuel Kant: Contestación a la pregunta: ¿qué es Ilustración
 id: 10.1
+pau: 2025-julio B
 
 ### Texto
 Ilustración significa el abandono por parte del hombre de una minoría de edad cuyo responsable es él mismo. Esta minoría de edad significa la incapacidad para servirse de su entendimiento sin verse guiado por algún otro. Uno mismo es el culpable de dicha minoría de edad cuando su causa no reside en la falta de entendimiento, sino en la falta de resolución y valor para servirse del suyo propio sin la guía de algún otro. Sapere aude! ¡Ten valor para servirte de tu propio entendimiento! Tal es el lema de la Ilustración.
@@ -230,6 +231,7 @@ El preámbulo atribuye los males públicos a la ignorancia y el menosprecio de l
 
 ## OLYMPE DE GOUGES, Declaración de los Derechos de la Mujer y la Ciudadana (1791).
 id: 10.27
+pau: 2025-junio B
 
 ### Texto
 PREÁMBULO

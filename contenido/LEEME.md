@@ -48,6 +48,10 @@ El contexto histórico-filosófico y la comparación con otro autor.
 - La línea que empieza por `##` es la **fuente** (autor y obra): es la cita que se ve bajo el texto.
 - La línea `id:` identifica el texto y sirve para guardar el progreso de cada alumno.
   **No la cambies en un texto que ya existe.**
+- `pau:` es **opcional** y va justo debajo del `id:`. Marca los textos que ya han salido en un examen de la PAU y añade bajo el
+  texto una nota discreta, «Salió en la PAU: Junio 2025, texto A», con enlace al PDF. Se escribe el nombre del archivo del
+  examen (sin `.pdf`, tal como está en `examenes.md`) y la letra del texto: `pau: 2025-junio A`. Si un texto salió en dos exámenes,
+  se separan con una coma: `pau: 2025-junio A, 2026-ordinaria B`.
 - El número que ven los alumnos («Texto 2.3») se calcula solo según el orden: si cambias de sitio un bloque,
   se renumera. Los ids no cambian, así que el progreso de los alumnos no se pierde.
 - Si todavía no tienes la solución 1.3, simplemente no escribas ese apartado: saldrá «Comentario pendiente».

@@ -36,6 +36,7 @@ from apuntes_word import exportar
 RAIZ = Path(__file__).resolve().parent.parent
 CONTENIDO = RAIZ / "contenido"
 errores = []
+EXAMENES = {}  # «2025-junio» -> (nombre para el alumno, enlace al PDF); lo rellena main()
 
 
 def error(archivo, linea, mensaje):
@@ -140,10 +141,19 @@ def leer_comentarios(ruta, tema):
             if l.startswith("### "):
                 break
             sueltas.append((i, l))
-        meta = metadatos(sueltas, ruta, ("id",))
+        meta = metadatos(sueltas, ruta, ("id", "pau"))
         if not meta.get("id"):
             error(ruta, linea_inicio, f"«{fuente[:40]}»: falta la línea «id: …» justo debajo del título")
             continue
+        pau = []
+        for marca in filter(None, (m.strip() for m in meta.get("pau", "").split(","))):
+            m = re.fullmatch(r"(\S+)\s+([AB])", marca)
+            if not m or m.group(1) not in EXAMENES:
+                error(ruta, linea_inicio, f"«pau: {marca}» no se entiende. Escribe «pau: archivo-del-examen A» "
+                      "(o B), con un archivo que esté en contenido/examenes.md, por ejemplo «pau: 2025-junio B»")
+                continue
+            nombre, enlace = EXAMENES[m.group(1)]
+            pau.append({"label": f"{nombre}, texto {m.group(2)}", "url": enlace})
         _, secciones = trocear(cuerpo, "### ")
         partes = {}
         for n_linea, nombre, lineas in secciones:
@@ -166,14 +176,17 @@ def leer_comentarios(ruta, tema):
         respuestas = [partes.get(k, "") for k in RESPUESTAS]
         while respuestas and not respuestas[-1].strip():
             respuestas.pop()
-        entradas.append({
+        entrada = {
             "id": meta["id"],
             "topics": [tema],
             "original": original,
             "referenceIndex": texto.count("\n") + 1,
             "source": fuente,
             "answer": respuestas,
-        })
+        }
+        if pau:
+            entrada["pau"] = pau
+        entradas.append(entrada)
     return entradas
 
 
@@ -431,7 +444,11 @@ def leer_examenes():
             anio["examenes"].append({"titulo": campos[0], "archivo": campos[1],
                                      "kb": round(archivo.stat().st_size / 1024),
                                      "descripcion": campos[2] if len(campos) == 3 else ""})
-    return [a for a in anios if a["examenes"]]
+    anios = [a for a in anios if a["examenes"]]
+    for a in anios:
+        for e in a["examenes"]:
+            EXAMENES[e["archivo"][:-4]] = (f"{e['titulo']} {a['titulo']}", f"../contenido/examenes/{e['archivo']}")
+    return anios
 
 
 def escribir_examenes(anios):
@@ -488,9 +505,14 @@ def main():
         # El número que ve el alumno ("Texto 2.3") se calcula por la posición en su tema.
         pos = sum(1 for x in comentarios[:n] if x["topics"] == e["topics"]) + 1
         e["code"] = f"{e['topics'][0]}.{pos}"
+    pau_por_id = {e["id"]: e["pau"] for e in comentarios if "pau" in e}
     comentarios = [{k: e[k] for k in ("id", "code", "topics", "original", "referenceIndex", "source", "answer")}
                    for e in comentarios]
+    # La edición (que identifica el progreso guardado de los alumnos) no depende de las etiquetas «pau».
     edicion = "base-" + hashlib.sha1(json.dumps(comentarios, ensure_ascii=False).encode()).hexdigest()[:8]
+    for e in comentarios:
+        if e["id"] in pau_por_id:
+            e["pau"] = pau_por_id[e["id"]]
 
     CUANTOS.update({"redacciones": len(redacciones) + len(actualidad), "apuntes": len(apuntes)})
     print(f"{len(comentarios)} textos de comentario, {len(vocabulario)} entradas de vocabulario, "

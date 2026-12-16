@@ -2,6 +2,7 @@
 
 ## Barnes, J.: Los presocráticos.
 id: 2.1
+pau: 2025-junio A
 
 ### Texto
 Los filósofos presocráticos tenían en común una característica de gran importancia: eran racionales. En primer lugar, esta afirmación no implica que los griegos, como pueblo, fueran especialmente proclives a la razón ni que carecieran especialmente de supersticiones […]. También es un error pensar que la racionalidad es un distintivo o una prerrogativa de las ciencias naturales […]. En tercer lugar, no ha de suponerse que los hombres racionales deban rechazar resueltamente lo sobrenatural […]. Por último, lo racional no siempre es verdadero. Pocas opiniones presocráticas son verdaderas, y menos aún tienen un buen fundamento. Pero, a pesar de todo, son, en un sentido vago, aunque significativo, racionales: se caracterizan por estar apoyadas en el argumento, reforzadas por la razón y basadas en pruebas.

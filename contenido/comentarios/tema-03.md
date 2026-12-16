@@ -230,6 +230,7 @@ Primero compara su caso con el de Sócrates. Ambos carecen de escritos propios c
 
 ## Irene Vallejo, «Aspasia, mujer sabia», en Margarita Borja y Victoria Cansino (eds.), Después de la derrota de Clitemnestra, Instituto de la Mujer de Extremadura y Asociación Clásicas y Modernas, 2019.
 id: 3.12
+pau: 2026-extraordinaria A
 
 ### Texto
 Aspasia de Mileto es una de las figuras más libres y subversivas de la historia y, al mismo tiempo, un personaje esquivo que se resiste a nuestra mirada. Desde la distancia de los siglos, resulta difícil reconstruir su figura y su legado más allá de las calumnias y los interrogantes que la rodean. Son muchos los obstáculos que lo impiden, pero el principal es la desaparición de sus propias palabras, pues fue una escritora cuya obra se ha perdido casi por completo.

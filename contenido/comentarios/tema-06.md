@@ -53,6 +53,7 @@ El texto empieza describiendo el Bien como algo que toda alma persigue, aunque l
 
 ## Platón: La República.
 id: 6.4
+pau: 2025-extra-julio A
 
 ### Texto
 A menos que los filósofos reinen en los Estados, o los que ahora son llamados reyes y gobernantes filosofen de modo genuino y adecuado, y que coincidan en una misma persona el poder político y la filosofía, y que se prohíba rigurosamente que marchen separadamente por cada uno de estos dos caminos las múltiples naturalezas que actualmente hacen así, no habrá, querido Glaucón, fin de los males para los Estados ni tampoco, creo, para el género humano; tampoco antes de eso se producirá, en la medida de lo posible, ni verá la luz del sol, la organización política que ahora acabamos de describir verbalmente. Esto es lo que desde hace rato titubeo en decir, porque veía que era un modo de hablar paradójico; y es difícil advertir que no hay otra manera de ser feliz, tanto en la vida privada como en la pública.

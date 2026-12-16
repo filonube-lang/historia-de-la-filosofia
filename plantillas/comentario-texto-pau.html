@@ -69,6 +69,9 @@ input { width:100%; min-width:0; border:1px solid #9faea2; border-radius:5px; ba
 .fragment > :is(.reference, .comparison-source) + p { margin-top:1.6em; }
 .author { font-variant-caps:small-caps; }
 .reference { color:var(--muted); font-size:var(--small); margin-top:12px; overflow-wrap:anywhere; }
+.pau-note { color:var(--muted); font-size:var(--small); margin-top:4px; }
+.pau-note a { color:inherit; text-underline-offset:3px; text-decoration-color:#8ba89c; }
+.pau-note a:hover { text-decoration-color:currentColor; }
 .notes { margin-top:10px; font-size:var(--small); white-space:pre-wrap; }
 .practice { border-top:1px solid var(--line); padding-top:16px; margin-top:20px; }
 .practice > ul { margin:8px 0 14px; padding:0; list-style:none; }
@@ -292,7 +295,7 @@ function renderResults() {
   matches = entries.filter(entry => {
     if (!search) return !topic || entry.topics.includes(topic);
     if (number) return entry.code === number;
-    const searchText = normalize([entry.code, entry.source, entry.original, ...entry.topics.map(id => data.topics[id - 1])].join(' '));
+    const searchText = normalize([entry.code, entry.source, entry.original, ...(entry.pau || []).map(exam => 'PAU ' + exam.label), ...entry.topics.map(id => data.topics[id - 1])].join(' '));
     return terms.every(term => searchText.includes(term) || searchText.replaceAll('ñ', 'n').includes(term));
   });
   if (!matches.some(entry => entry.code === selected)) selected = matches[0]?.code;
@@ -445,6 +448,18 @@ function renderCard(entry) {
   head.append(title, buildCardTools(entry, passage, status));
   card.append(head, status, passage);
   if (entry.source) card.append(referenceNode(entry.source));
+  if (entry.pau && entry.pau.length) {
+    const pau = element('p', 'Salió en la PAU: ', 'pau-note');
+    entry.pau.forEach((exam, index) => {
+      if (index) pau.append('; ');
+      const link = element('a', exam.label);
+      link.href = exam.url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      pau.append(link);
+    });
+    card.append(pau);
+  }
   if (notes) card.append(styled(element('p', '', 'notes'), notes));
 
   const practice = element('section', '', 'practice');

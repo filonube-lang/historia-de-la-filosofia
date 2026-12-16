@@ -2,6 +2,7 @@
 
 ## Simone de Beauvoir: El segundo sexo.
 id: 12.1
+pau: 2025-junio-reserva B
 
 ### Texto
 La perspectiva que adoptamos es la de la moral existencialista. Todo sujeto se afirma concretamente a través de los proyectos como una trascendencia, solo hace culminar su libertad cuando la supera constantemente hacia otras libertades; no hay más justificación de la existencia presente que su expansión hacia un futuro indefinidamente abierto. Cada vez que la trascendencia vuelve a caer en la inmanencia, se da una degradación de la existencia en un "en sí", de la libertad en artificio; esta caída es una falta moral si el sujeto la consiente; si se le inflige, se transforma en una frustración y una opresión; en ambos casos, se trata de un mal absoluto. Todo individuo que se preocupe por justificar su existencia la vive como una necesidad indefinida de trascenderse. Ahora bien, lo que define de forma singular la situación de la mujer es que, siendo como todo ser humano una libertad autónoma, se descubre y se elige en un mundo en el que los hombres le imponen que se asuma como la Alteridad; se pretende petrificarla como objeto, condenarla a la inmanencia, ya que su trascendencia será permanentemente trascendida por otra conciencia esencial y soberana. El drama de la mujer es este conflicto entre la reivindicación fundamental de todo sujeto que siempre se afirma como esencial y las exigencias de una situación que la convierte en inesencial.
