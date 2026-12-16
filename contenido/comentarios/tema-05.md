@@ -65,6 +65,15 @@ pau: 2026-ordinaria A
 ### Texto
 Decir que la felicidad es lo mejor parece ser algo unánimemente reconocido, pero, con todo, es deseable exponer aún con más claridad lo que es. Acaso se conseguiría esto, si se lograra captar la función del hombre. En efecto, como en el caso de un flautista, de un escultor y de todo artesano, y en general de los que realizan alguna función o actividad parece que lo bueno y el bien están en la función, así también ocurre, sin duda, en el caso del hombre, si hay alguna función que le es propia. ¿Acaso existen funciones y actividades propias del carpintero, del zapatero, pero ninguna del hombre, sino que éste es por naturaleza inactivo? ¿O no es mejor admitir que así como parece que hay alguna función propia del ojo y de la mano y del pie, y en general de cada uno de los miembros, así también pertenecería al hombre alguna función aparte de éstas? ¿Y cuál, precisamente, será esta función? El vivir, en efecto, parece también común a las plantas, y aquí buscamos lo propio. Debemos, pues, dejar de lado la vida de nutrición y crecimiento. Seguiría después la sensitiva, pero parece que también ésta es común al caballo, al buey y a todos los animales. Resta, pues, cierta actividad propia del ente que tiene razón. Pero aquél, por una parte, obedece a la razón, y por otra, la posee y piensa. Y como esta vida racional tiene dos significados, hay que tomarla en sentido activo, pues parece que primordialmente se dice en esta acepción.
 
+### 1.1 Tema y problema
+La función propia del ser humano como criterio para precisar en qué consiste la felicidad.
+¿Qué actividad distingue al hombre de los demás seres vivos y permite definir su bien?
+
+### 1.2 Tesis y estructura
+Aristóteles sostiene que, para saber qué es la felicidad, hay que determinar la función propia del ser humano, que es la actividad del alma racional.
+
+El fragmento admite que la felicidad es lo mejor, pero señala que falta aclarar qué es. Para ello propone buscar la función del hombre. En el flautista, el escultor o el artesano, lo bueno consiste en realizar bien su función. Si el hombre tiene una función propia, el razonamiento será el mismo, igual que ocurre con el ojo, la mano o el pie. Aristóteles la busca por eliminación. La vida de nutrición y crecimiento es común a las plantas y la sensitiva la comparten los animales. Solo queda la actividad del ser que posee razón, que obedece a la razón y que piensa, y que debe entenderse en sentido activo.
+
 ## Aristóteles: Ética a Nicómaco.
 id: 5.5
 

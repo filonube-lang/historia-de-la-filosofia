@@ -40,6 +40,15 @@ pau: 2026-extraordinaria B
 ### Texto
 […], si ahora se preguntase: ¿vivimos actualmente en una época ilustrada?, la respuesta será: No, pero sí vivimos en una época de ilustración. Todavía falta mucho para que los seres humanos en su totalidad, tal como ahora están las cosas, fuesen capaces ya, o al menos pudieran ponerse en condiciones, de servirse bien y con seguridad del propio entendimiento en asuntos de religión, sin dirección ajena. No obstante, tenemos claros indicios, ciertamente, de que ahora se les abre el campo para trabajar libremente en esa dirección y de que paulatinamente van disminuyendo los obstáculos para una Ilustración general, o para la salida de esa minoría de edad de la que ellos son culpables. Mirando así las cosas, esta época es la época de la Ilustración o el siglo de Federico.
 
+### 1.1 Tema y problema
+El grado de Ilustración que ha alcanzado la sociedad de su tiempo.
+¿Vivimos ya en una época ilustrada o solo en un proceso que conduce hacia la Ilustración?
+
+### 1.2 Tesis y estructura
+Kant afirma que no vivimos en una época ilustrada, pero sí en una época de ilustración, es decir, en un proceso de avance hacia la mayoría de edad.
+
+Kant responde a la pregunta con una distinción. Reconoce que falta mucho para que los seres humanos, en su conjunto, puedan servirse con seguridad de su propio entendimiento en asuntos de religión sin dirección ajena. Por eso no se puede hablar de una época ya ilustrada. Pero señala que hay indicios claros de cambio. Se abre ahora el campo para pensar libremente en esa dirección y los obstáculos para una Ilustración general disminuyen poco a poco. De ello concluye que su tiempo es la época de la Ilustración o el siglo de Federico. Así presenta la salida de la minoría de edad como una tarea en marcha y no como un resultado alcanzado.
+
 ## Voltaire. Diccionario filosófico.
 id: 10.10
 
@@ -202,24 +211,6 @@ La opresión masculina sobre las mujeres frente a la cooperación armoniosa de l
 Olympe de Gouges sostiene que el dominio masculino carece de justificación, pues ni la fuerza ni los talentos lo fundan y la naturaleza muestra a los sexos cooperando.
 
 El texto se abre con una interpelación al hombre: ¿es capaz de ser justo y qué le da derecho a oprimir a las mujeres? La autora descarta la fuerza y los talentos y le reta a hallar en la naturaleza un ejemplo de imperio tiránico. Le pide luego que examine animales, elementos y plantas para comprobar que los sexos cooperan en unión armoniosa. La naturaleza no ofrece, pues, base para la desigualdad. Cierra denunciando la incoherencia masculina: en un siglo ilustrado, el hombre quiere mandar como déspota a un sexo plenamente racional y reclama la igualdad solo para sí.
-
-## Declaración de Derechos de la Mujer y de la Ciudadana, 1791.
-id: 10.12
-
-### Texto
-Las madres, las hijas, las hermanas, representantes de la nación, piden constituirse en Asamblea Nacional. Consideran que la ignorancia, el olvido y el menosprecio de los derechos de la mujer son las únicas causas de los desastres públicos y de la corrupción de los Gobiernos, y han decidido exponer en una declaración solemne los derechos naturales, inalienables y sagrados de la mujer. […]
-	Artículo 1. La mujer nace libre e igual al hombre en derechos. Las distinciones sociales no pueden estar fundamentadas sobre el bien común. […]
-	Artículo 6. […] La ley es la expresión de la voluntad general y todos los ciudadanos y ciudadanas deben participar personalmente, o mediante sus representantes, en su elaboración. Todas las ciudadanas y todos los ciudadanos deben ser igualmente admisibles en todas las dignidades, lugares y empleos públicos, según sus capacidades y sin otras distinciones que su talento y su virtud. […]
-	Artículo 10. Nadie debe inquietarse de las opiniones de las mujeres: si la mujer tiene el derecho a montar sobre el patíbulo, también debe tener el derecho a subir a la tribuna, porque sus manifestaciones no perturban el orden público establecido por la ley.
-
-### 1.1 Tema y problema
-La reivindicación de la igualdad de derechos de la mujer y de su participación en la vida pública.
-¿Por qué las mujeres, como los hombres, deben participar en la ley y acceder a los cargos públicos?
-
-### 1.2 Tesis y estructura
-De Gouges sostiene que la mujer nace libre e igual al hombre en derechos y debe participar en la ley y en los cargos públicos.
-
-El preámbulo atribuye los males públicos a la ignorancia y el menosprecio de los derechos de la mujer. El artículo 1 enuncia el principio de partida: la mujer nace libre e igual al hombre. El artículo 6 lo aplica a la ley, expresión de la voluntad general, en cuya elaboración deben intervenir ellas. Además, todos deben acceder a los empleos públicos según su talento y su virtud. El artículo 10 añade un argumento de reciprocidad: si la mujer puede subir al patíbulo, puede subir a la tribuna, pues sus opiniones no perturban el orden legal.
 
 ## Olympe De Gouges: Declaración de Derechos de la Mujer y de la Ciudadana.
 id: 10.21

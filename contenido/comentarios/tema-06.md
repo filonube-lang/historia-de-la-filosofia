@@ -93,6 +93,15 @@ pau: 2025-junio-reserva A
 ### Texto
 Antaño, cuando yo era joven, sentí lo mismo que les pasa a otros muchos. Tenía la idea de dedicarme a la política tan pronto como fuera dueño de mis actos, y las circunstancias en que se me presentaba la situación de mi país eran las siguientes: al ser acosado por muchos lados el régimen político entonces existente, se produjo una revolución; al frente de este cambio político se establecieron como jefes cincuenta y un hombres: once en la ciudad y diez en el Pireo (unos y otros encargados de la administración pública en el ágora y en los asuntos municipales), mientras que treinta se constituyeron con plenos poderes como autoridad suprema. Ocurría que algunos de ellos eran parientes y conocidos míos y, en consecuencia, me invitaron al punto a colaborar en trabajos que, según ellos, me interesaban. Lo que me ocurrió no es de extrañar, dada mi juventud: yo creí que iban a gobernar la ciudad sacándola de un régimen injusto para llevarla a un sistema justo, de modo que puse una enorme atención en ver lo que podía conseguir. En realidad, lo que vi es que en poco tiempo hicieron parecer de oro al antiguo régimen; entre otras cosas, enviaron a mi querido y viejo amigo Sócrates, de quien no tendría ningún reparo en afirmar que fue el hombre más justo de su época, para que, acompañado de otras personas, detuviera a un ciudadano y lo condujera violentamente a su ejecución, con el fin evidente de hacerle cómplice de sus actividades criminales tanto si quería como si no. Pero Sócrates no obedeció y se arriesgó a toda clase de peligros antes que colaborar en sus iniquidades.
 
+### 1.1 Tema y problema
+El desengaño del joven Platón ante el gobierno de los Treinta y el origen de su distancia de la vida política.
+¿Puede esperarse justicia de un cambio de régimen cuando quienes gobiernan recurren a la injusticia?
+
+### 1.2 Tesis y estructura
+Platón explica que su deseo de dedicarse a la política se frustró porque el gobierno de los Treinta, que prometía justicia, resultó peor que el régimen anterior.
+
+Platón comienza contando que, de joven, quería entrar en política en cuanto fuera dueño de sus actos. Describe después la situación de Atenas, con un régimen en crisis y una revolución dirigida por cincuenta y un jefes, entre ellos algunos parientes suyos, que lo invitaron a colaborar. Su esperanza era que llevarían la ciudad de un régimen injusto a otro justo. Sin embargo, enseguida comprobó que hacían parecer de oro el sistema anterior. La prueba es el encargo que dieron a Sócrates, el hombre más justo de su tiempo, para que detuviera a un ciudadano y lo condujera a la muerte, con el fin de hacerle cómplice. Sócrates se negó, aun arriesgando su vida, y no colaboró en sus iniquidades.
+
 ## Aristóteles: Política.
 id: 6.5
 
