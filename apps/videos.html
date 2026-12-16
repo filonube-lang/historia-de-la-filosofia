@@ -72,6 +72,25 @@ h2 a:hover { text-decoration-color:currentColor; }
 <script id="data" type="application/json">{"topics":["Del mito al logos","Los presocráticos","La Ilustración griega","La antropología clásica","La ética clásica","La política clásica","Fe y razón en la Edad Media","Racionalismo y empirismo","Kant y la metafísica","El proyecto ilustrado","Marx y Nietzsche","Simone de Beauvoir"],"videos":{"1":[{"title":"Cosmovisión mítica y explicación filosófica","url":"https://youtu.be/tWqXDTEr2rk","description":"Repaso del paso del mito al logos para preparar el tema 1 de la PAU."}],"2":[{"title":"El problema de la realidad","url":"https://youtu.be/pJBJ5c0YIlE","description":""},{"title":"HFIL 2BACH - 01 Los presocráticos","url":"https://www.youtube.com/watch?v=IFyiTicxloA","description":""}],"3":[{"title":"Sócrates y los sofistas","url":"https://youtu.be/cqW5PIJ1ImM","description":""},{"title":"Aspasia de Mileto, la mujer que enseñó a Atenas","url":"https://youtu.be/v54S7f6aQFo","description":""},{"title":"HFIL 2BACH - 02 Los sofistas y Sócrates","url":"https://youtu.be/FFDtFeDa3ys","description":""}],"4":[{"title":"Antropología","url":"https://youtu.be/iLYtwsVzd9A","description":""},{"title":"HFIL 2BACH - 03 La metafísica dualista de Platón","url":"https://youtu.be/PCMnN4nW3QQ","description":""},{"title":"HFIL 2BACH - 04 La gnoseología de Platón","url":"https://youtu.be/1wSCNKTaDAw","description":""},{"title":"HFIL 2BACH - 05 La antropología platónica","url":"https://youtu.be/zRqF-_dL5rg","description":""},{"title":"HFIL 2BACH - 08 La metafísica de Aristóteles","url":"https://youtu.be/NlO0n6tIdaw","description":""},{"title":"HFIL 2BACH - 09 El conocimiento en Aristóteles","url":"https://youtu.be/ZMs1lprzrlM","description":""},{"title":"HFIL 2BACH - 10 La antropología de Aristóteles","url":"https://youtu.be/JO9pQ9AosIc","description":""}],"5":[{"title":"El debate ético","url":"https://youtu.be/oh1P76xkUtI","description":""},{"title":"HFIL 2BACH - 06 La ética de Platón","url":"https://youtu.be/Nde_ZvhWzik","description":""},{"title":"HFIL 2BACH - 11 La ética aristotélica","url":"https://youtu.be/D4Kd70t9hFg","description":""}],"6":[{"title":"El debate político","url":"https://youtu.be/030KUN9K3Hw","description":""},{"title":"HFIL 2BACH - 07 La teoría política de Platón","url":"https://youtu.be/gA7-x8k-WdY","description":""},{"title":"HFIL 2BACH - 12 La política en Aristóteles","url":"https://youtu.be/LEyJuaeFKdI","description":""}],"7":[{"title":"Filosofía medieval","url":"https://youtu.be/eE5g4gedPfo","description":""},{"title":"HFIL 2BACH - 13 Dios en Agustín de Hipona","url":"https://youtu.be/JL_FREdcygI","description":""},{"title":"HFIL 2BACH - 14 La teoría del conocimiento agustiniana","url":"https://youtu.be/xfSAIzIgf9Y","description":""},{"title":"HFIL 2BACH - 16 La Ciudad de Dios","url":"https://youtu.be/XETE5s61oU0","description":""}],"8":[{"title":"Galileo","url":"https://www.youtube.com/watch?v=l59fx7p7VEo","description":""}],"9":[],"10":[],"11":[{"title":"La filosofía de la sospecha","url":"https://youtu.be/YeFyC3Laa6g","description":""}],"12":[{"title":"El desarrollo del feminismo","url":"https://youtu.be/DqXpsrKvXt8","description":""}]}}</script>
 <script>
 'use strict';
+// Formato común de los materiales. Nunca se interpreta HTML del contenido.
+function styled(node, value, plain = (target, text) => target.append(text)) {
+  const pattern = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
+  let start = 0;
+  for (const match of value.matchAll(pattern)) {
+    if (match.index > start) plain(node, value.slice(start, match.index));
+    const mark = document.createElement(match[1] ? 'strong' : 'em');
+    if (match[1]) plain(mark, match[1]);
+    else mark.textContent = match[2];
+    node.append(mark);
+    start = match.index + match[0].length;
+  }
+  if (start < value.length) plain(node, value.slice(start));
+  return node;
+}
+function unstyled(value) {
+  return value.replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g, '$1$2');
+}
+
 const byId = id => document.getElementById(id);
 const {topics, videos, esquemas} = JSON.parse(byId('data').textContent);
 const select = byId('topic');
@@ -114,7 +133,8 @@ function render() {
   byId('back').href = back;
   document.querySelector('.nav-links a').href = back;
   byId('number').textContent = 'Materiales multimedia · Tema ' + n;
-  byId('title').textContent = topics[n-1].replace(/[.]$/, '');
+  byId('title').replaceChildren();
+  styled(byId('title'), topics[n-1].replace(/[.]$/, ''));
   document.title = byId('title').textContent + ' · ' + byId('number').textContent;
   const list = byId('videos');
   list.replaceChildren();
@@ -148,18 +168,18 @@ function render() {
       link.textContent = 'Abrir en YouTube ↗';
       if (videos[n].length > 1) {
         const heading = document.createElement('h2');
-        heading.textContent = video.title;
+        styled(heading, video.title);
         item.prepend(heading);
       }
     } else {
       const heading = document.createElement('h2');
-      link.textContent = video.title + ' ↗';
+      styled(link, video.title + ' ↗');
       heading.append(link);
       item.append(heading);
     }
     if (video.description) {
       const description = document.createElement('p');
-      description.textContent = video.description;
+      styled(description, video.description);
       item.append(description);
     }
     if (id) item.append(link);

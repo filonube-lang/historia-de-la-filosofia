@@ -72,6 +72,25 @@ h2 a:hover { text-decoration-color:currentColor; }
 <script id="data" type="application/json">{"topics":["Del mito al logos","Los presocráticos","La Ilustración griega","La antropología clásica","La ética clásica","La política clásica","Fe y razón en la Edad Media","Racionalismo y empirismo","Kant y la metafísica","El proyecto ilustrado","Marx y Nietzsche","Simone de Beauvoir"],"esquemas":{"1":["01. El mito y el orden del mundo.png","02. Del mito al logos.png"],"2":["El mapa del arjé - Resumen presocrático.png"],"3":["01. La palabra en la democracia ateniense.png","02. Sócrates, Aspasia y los límites de la polis.png"],"4":["01. Del cuidado del alma al mundo de las Ideas.png","02. Qué somos y cómo conocemos.png"],"5":["01. Basta con conocer el bien.png","02. Aristóteles y la formación del carácter.png"],"6":["01. Platón y la justicia en la ciudad.png","02. Aristóteles y el gobierno del bien común.png"],"7":["01. Del mundo helenístico al cristianismo.png","02. De las Ideas de Platón al Dios de Agustín.png","03. La fe y la razón en la filosofía medieval.png"],"8":["01. Descartes y la búsqueda de la certeza.png","02. Tres respuestas racionalistas.png","03. La experiencia y los límites de las ideas.png"],"9":["01. De dónde viene la necesidad causal.png","02. Cómo se construye el conocimiento.png","03. Kant y la autonomía moral.png"],"10":["01. Por qué aceptar un poder político.png","02. La promesa de igualdad de la Ilustración.png"],"11":["01. Marx y la alienación del trabajo.png","02. El materialismo histórico de Marx.png","03. Nietzsche y la genealogía de los valores.png","04. Marx y Nietzsche ante la resignación.png"],"12":["01. De la querella de las mujeres al sufragismo.png","02. Simone de Beauvoir y El segundo sexo.png","03. Los debates del feminismo contemporáneo.png"]}}</script>
 <script>
 'use strict';
+// Formato común de los materiales. Nunca se interpreta HTML del contenido.
+function styled(node, value, plain = (target, text) => target.append(text)) {
+  const pattern = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
+  let start = 0;
+  for (const match of value.matchAll(pattern)) {
+    if (match.index > start) plain(node, value.slice(start, match.index));
+    const mark = document.createElement(match[1] ? 'strong' : 'em');
+    if (match[1]) plain(mark, match[1]);
+    else mark.textContent = match[2];
+    node.append(mark);
+    start = match.index + match[0].length;
+  }
+  if (start < value.length) plain(node, value.slice(start));
+  return node;
+}
+function unstyled(value) {
+  return value.replace(/\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g, '$1$2');
+}
+
 const byId = id => document.getElementById(id);
 const {topics, videos, esquemas} = JSON.parse(byId('data').textContent);
 const select = byId('topic');
@@ -114,7 +133,8 @@ function render() {
   byId('back').href = back;
   document.querySelector('.nav-links a').href = back;
   byId('number').textContent = 'Esquemas · Tema ' + n;
-  byId('title').textContent = topics[n-1].replace(/[.]$/, '');
+  byId('title').replaceChildren();
+  styled(byId('title'), topics[n-1].replace(/[.]$/, ''));
   document.title = byId('title').textContent + ' · ' + byId('number').textContent;
   const list = byId('videos');
   list.replaceChildren();
@@ -148,18 +168,18 @@ function render() {
       link.textContent = 'Abrir en YouTube ↗';
       if (videos[n].length > 1) {
         const heading = document.createElement('h2');
-        heading.textContent = video.title;
+        styled(heading, video.title);
         item.prepend(heading);
       }
     } else {
       const heading = document.createElement('h2');
-      link.textContent = video.title + ' ↗';
+      styled(link, video.title + ' ↗');
       heading.append(link);
       item.append(heading);
     }
     if (video.description) {
       const description = document.createElement('p');
-      description.textContent = video.description;
+      styled(description, video.description);
       item.append(description);
     }
     if (id) item.append(link);
