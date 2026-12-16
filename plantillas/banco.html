@@ -184,11 +184,17 @@ function element(tag, value = '', className = '') {
   if (className) node.className = className;
   return node;
 }
-// Texto con *cursiva* entre asteriscos.
+// Texto con **negrita** y *cursiva* entre asteriscos.
 function styled(node, value) {
-  for (const [index, part] of value.split(/\*([^*]+)\*/).entries()) {
+  for (const [index, part] of value.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).entries()) {
     if (!part) continue;
-    node.append(index % 2 ? element('em', part) : document.createTextNode(part));
+    if (index % 2 === 0) {
+      node.append(document.createTextNode(part));
+    } else {
+      const bold = part.startsWith('**');
+      const n = bold ? 2 : 1;
+      node.append(element(bold ? 'strong' : 'em', part.slice(n, -n)));
+    }
   }
   return node;
 }
