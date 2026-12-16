@@ -1,8 +1,8 @@
 name: Construir las apps
 
 # Cuando cambias algo en contenido/, plantillas/ o scripts/, reconstruye las apps
-# (comentario y vocabulario) y las guarda en apps/. Si hay un error de formato, falla
-# con un aviso y no cambia nada de lo publicado.
+# (comentario, vocabulario, redacciones, apuntes, simulador...) y las guarda en apps/.
+# Si hay un error de formato, falla con un aviso y no cambia nada de lo publicado.
 
 on:
   push:
@@ -16,13 +16,22 @@ on:
 permissions:
   contents: write
 
+# Si guardas dos cambios seguidos, la construcción espera a la anterior en vez de pisarla.
+concurrency:
+  group: construir
+  cancel-in-progress: false
+
 jobs:
   construir:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Versión fija: así los Word generados no cambian de un día para otro.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Construir las apps
-        run: python3 scripts/construir.py
+        run: python scripts/construir.py
       - name: Guardar las apps actualizadas
         run: |
           if [ -n "$(git status --porcelain apps index.html)" ]; then
@@ -30,6 +39,8 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add apps index.html
             git commit -m "Reconstruir las apps a partir del contenido"
+            # Si has guardado otro cambio mientras tanto, se incorpora antes de subir.
+            git pull --rebase origin main
             git push
           else
             echo "Las apps ya estaban al día."

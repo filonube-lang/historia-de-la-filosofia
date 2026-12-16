@@ -20,7 +20,7 @@ aviso con el motivo (también se puede ver en la pestaña *Actions* del reposito
 
 ## Los nombres de los temas
 
-Están en `temas.md`, uno por línea y con su número. Los usan las dos apps.
+Están en `temas.md`, uno por línea y con su número. Los usan todas las apps.
 
 ## Comentario de texto: `comentarios/tema-NN.md`
 

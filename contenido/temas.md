@@ -1,6 +1,6 @@
 # Temas
 
-Un tema por línea, con su número. Estos nombres aparecen en el selector de las dos apps.
+Un tema por línea, con su número. Estos nombres aparecen en el selector de las apps.
 
 1. Cosmovisión mítica y explicación filosófica.
 2. El problema de la realidad en los presocráticos
