@@ -103,6 +103,7 @@ small { display:block; text-align:right; }
 </main>
 <script id="data" type="application/json">{{DATOS}}</script>
 <script>
+{{FORMATO}}
 const bank = JSON.parse(document.getElementById('data').textContent);
 const $ = id => document.getElementById(id);
 const key = 'filosofia-pau-simulacro-v1';
@@ -149,9 +150,9 @@ function block(id, title, prompt, items, describe) {
     radio.checked=state.selected[id]===i;
     radio.disabled=state.done;
     radio.onchange=()=>{state.selected[id]=i; save();};
-    node(label,'strong','abcd'[i]+') '+describe(item));
-    if(item.original) node(label,'span',item.original,'fragment');
-    if(item.question) node(label,'span',item.question,'fragment');
+    styled(node(label,'strong'),'abcd'[i]+') '+describe(item));
+    if(item.original) styled(node(label,'span','','fragment'),item.original);
+    if(item.question) styled(node(label,'span','','fragment'),item.question);
   });
   return section;
 }

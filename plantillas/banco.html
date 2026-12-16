@@ -152,6 +152,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <script id="data" type="application/json">{{DATOS}}</script>
 <script>
 'use strict';
+{{FORMATO}}
 const byId = id => document.getElementById(id);
 const data = JSON.parse(byId('data').textContent);
 const entries = data.entries;
@@ -166,7 +167,7 @@ const query = byId('query');
 const topicSelect = byId('topic');
 const list = byId('list');
 const reader = byId('reader');
-const normalize = value => value.toLocaleLowerCase('es').normalize('NFD')
+const normalize = value => unstyled(value).toLocaleLowerCase('es').normalize('NFD')
   .replace(/(?!̃)\p{M}/gu, '').normalize('NFC').replace(/\s+/g, ' ').trim();
 const topicOf = entry => entry.topics[0];
 const kindOf = entry => kinds.find(kind => kind.id === entry.kind);
@@ -180,22 +181,9 @@ let visible = [];
 
 function element(tag, value = '', className = '') {
   const node = document.createElement(tag);
-  if (value) node.textContent = value;
+  if (value && tag === 'option') node.textContent = unstyled(value);
+  else if (value) styled(node, value);
   if (className) node.className = className;
-  return node;
-}
-// Texto con **negrita** y *cursiva* entre asteriscos.
-function styled(node, value) {
-  for (const [index, part] of value.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).entries()) {
-    if (!part) continue;
-    if (index % 2 === 0) {
-      node.append(document.createTextNode(part));
-    } else {
-      const bold = part.startsWith('**');
-      const n = bold ? 2 : 1;
-      node.append(element(bold ? 'strong' : 'em', part.slice(n, -n)));
-    }
-  }
   return node;
 }
 
@@ -434,7 +422,7 @@ function openQuiz(n) {
   const panel = byId('questions');
   const items = shuffle(tests[n]);
   const answers = [];
-  byId('quiz-title').textContent = 'Tema ' + n + ' · ' + data.topics[n-1];
+  byId('quiz-title').textContent = 'Tema ' + n + ' · ' + unstyled(data.topics[n-1]);
   setQuizVisible(true);
 
   function show(title, ...children) {

@@ -254,7 +254,7 @@ def comprobar_ids(todas, donde):
 def leer_fichas(ruta, tema, tipo):
     """Bloques «## Título», un «id:» opcional y párrafos separados por líneas en blanco.
 
-    Dentro de un párrafo se admite *cursiva*. Una línea «### Subtítulo» crea un subtítulo.
+    Dentro de un párrafo se admiten **negrita** y *cursiva*. Una línea «### Subtítulo» crea un subtítulo.
     """
     _, bloques = trocear(leer(ruta).split("\n"), "## ")
     fichas = []
@@ -351,6 +351,7 @@ def escribir_app(plantilla, destino, datos, extra=None):
     if "{{DATOS}}" not in texto:
         error(RAIZ / "plantillas" / plantilla, None, "la plantilla no contiene la marca {{DATOS}}")
         return False
+    texto = texto.replace("{{FORMATO}}", leer(RAIZ / "plantillas" / "formato.js"))
     cargado = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     texto = texto.replace("{{NAV}}", navegacion(destino))
     for marca, valor in (extra or {}).items():

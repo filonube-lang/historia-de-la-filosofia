@@ -68,6 +68,7 @@ h2 a:hover { text-decoration-color:currentColor; }
 <script id="data" type="application/json">{{DATOS}}</script>
 <script>
 'use strict';
+{{FORMATO}}
 const byId = id => document.getElementById(id);
 const {topics, videos, esquemas} = JSON.parse(byId('data').textContent);
 const select = byId('topic');
@@ -110,7 +111,8 @@ function render() {
   byId('back').href = back;
   document.querySelector('.nav-links a').href = back;
   byId('number').textContent = '{{TITULO}} · Tema ' + n;
-  byId('title').textContent = topics[n-1].replace(/[.]$/, '');
+  byId('title').replaceChildren();
+  styled(byId('title'), topics[n-1].replace(/[.]$/, ''));
   document.title = byId('title').textContent + ' · ' + byId('number').textContent;
   const list = byId('videos');
   list.replaceChildren();
@@ -144,18 +146,18 @@ function render() {
       link.textContent = 'Abrir en YouTube ↗';
       if (videos[n].length > 1) {
         const heading = document.createElement('h2');
-        heading.textContent = video.title;
+        styled(heading, video.title);
         item.prepend(heading);
       }
     } else {
       const heading = document.createElement('h2');
-      link.textContent = video.title + ' ↗';
+      styled(link, video.title + ' ↗');
       heading.append(link);
       item.append(heading);
     }
     if (video.description) {
       const description = document.createElement('p');
-      description.textContent = video.description;
+      styled(description, video.description);
       item.append(description);
     }
     if (id) item.append(link);

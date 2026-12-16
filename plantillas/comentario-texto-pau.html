@@ -151,6 +151,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 <script id="data" type="application/json">{{DATOS}}</script>
 <script>
 'use strict';
+{{FORMATO}}
 const byId = id => document.getElementById(id);
 const data = JSON.parse(byId('data').textContent);
 const entries = data.entries;
@@ -191,7 +192,7 @@ const questions = [
     solution: '1.3. Contexto y comparación',
   },
 ];
-const normalize = value => value.toLocaleLowerCase('es').normalize('NFD')
+const normalize = value => unstyled(value).toLocaleLowerCase('es').normalize('NFD')
   .replace(/(?!\u0303)\p{M}/gu, '').normalize('NFC').replace(/\s+/g, ' ').trim();
 
 function element(tag, value = '', className = '') {
@@ -212,6 +213,7 @@ function readParts(entry) {
 
 function referenceNode(source, tag = 'p') {
   const citation = element(tag, '', 'reference');
+  if (source.includes('*')) return styled(citation, source);
   const chapter = source.match(/^(.+?)(, «.+?», en .+? \(eds\.\), )(.+?)(, .+)$/u);
   const edition = source.match(/^(.+?)(:\s+|,\s+)(.+?)(, en )(Diálogos [IVX]+)(, .+)$/u);
   const plain = source.match(/^(.+?)(:\s+)(.+)$/u)
@@ -236,6 +238,9 @@ function referenceNode(source, tag = 'p') {
 
 const styledTerms = /\(Platón: República\)|\b(?:fisis|physis|logos|eidos|phrónesis|phrónimos|habitus)\b|\p{Script=Greek}[\p{Script=Greek}\p{Mark}]*/giu;
 function appendStyledText(node, value) {
+  return styled(node, value, appendCommentTerms);
+}
+function appendCommentTerms(node, value) {
   let offset = 0;
   for (const match of value.matchAll(styledTerms)) {
     if (match.index > offset) node.append(value.slice(offset, match.index));
@@ -438,7 +443,7 @@ function renderCard(entry) {
   head.append(title, buildCardTools(entry, passage, status));
   card.append(head, status, passage);
   if (entry.source) card.append(referenceNode(entry.source));
-  if (notes) card.append(element('p', notes, 'notes'));
+  if (notes) card.append(styled(element('p', '', 'notes'), notes));
 
   const practice = element('section', '', 'practice');
   const list = element('ul');
