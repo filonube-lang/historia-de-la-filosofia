@@ -175,6 +175,6 @@ Las imágenes aparecen en orden alfabético y el nombre del archivo sirve de tex
 
 ## Vídeos por tema
 
-En `contenido/videos.md`, escribe una línea por vídeo bajo el encabezado del tema.
+En `contenido/videos.md`, escribe una línea por vídeo bajo el encabezado del tema. Lo que importa del encabezado es el número; el nombre del tema se cambia en `temas.md`.
 Usa `Título | Enlace HTTPS | Breve explicación`. Puedes omitir la última barra y la explicación.
 Los vídeos aparecen en el orden de las líneas. Para compartir la página de un tema, usa por ejemplo `apps/videos.html#tema-3`.

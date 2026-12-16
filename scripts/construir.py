@@ -396,8 +396,6 @@ def leer_videos(temas):
             tema = int(m[1]) if m else None
             if tema not in videos:
                 error(ruta, i, "Número de tema no válido")
-            elif titulo := linea[m.end():].strip():
-                titulos[tema - 1] = titulo
             continue
         campos = [parte.strip() for parte in linea.split("|", 2)]
         if tema not in videos or len(campos) < 2 or not campos[0]:

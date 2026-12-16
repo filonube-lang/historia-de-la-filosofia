@@ -2,15 +2,15 @@
 
 Un tema por línea, con su número. Estos nombres aparecen en el selector de las apps.
 
-1. Cosmovisión mítica y explicación filosófica.
-2. El problema de la realidad en los presocráticos
-3. Filosofía y ciudadanía en la Ilustración griega.
-4. La antropología en la filosofía clásica.
-5. La discusión ética.
-6. El debate político.
-7. La asimilación de la filosofía griega por la teología medieval
-8. La necesidad de un fundamento seguro para el conocimiento
-9. El debate metafísico moderno
-10. El proyecto ilustrado. Lucha por los derechos
-11. Filosofía de la sospecha
-12. El desarrollo del feminismo
+1. Del mito al logos
+2. Los presocráticos
+3. La Ilustración griega
+4. La antropología clásica
+5. La ética clásica
+6. La política clásica
+7. Fe y razón en la Edad Media
+8. Racionalismo y empirismo
+9. Kant y la metafísica
+10. El proyecto ilustrado
+11. Marx y Nietzsche
+12. Simone de Beauvoir
