@@ -15,6 +15,7 @@ Lee `contenido/LEEME.md` para conocer los formatos. Usa UTF-8 y conserva tildes,
 - `plantillas/banco.html` se comparte entre Apuntes y Redacción. Comprueba ambas páginas al modificarla. Los textos están en `contenido/apuntes/`, `contenido/redacciones/` y `contenido/actualidad/`. Admite varias redacciones del mismo tema.
 - Comentario y Vocabulario tienen plantillas propias y sus datos en `contenido/comentarios/` y `contenido/vocabulario/`. Conserva los identificadores, enlaces directos y progreso local de los estudiantes.
 - Edita directamente las cuatro guías de `apps/` llamadas `instrucciones-pau.html`, `ayuda-comentario.html`, `ayuda-vocabulario.html` y `ayuda-redaccion.html`. El resto de las páginas de estudio y la portada se generan desde las fuentes.
+- Los exámenes de la PAU de años anteriores están en `contenido/examenes/` (PDF) y se listan en `contenido/examenes.md`. La página `apps/examenes.html` se genera desde `plantillas/examenes.html` y la portada la enlaza. Comprueba que el archivo existe y que no contiene datos personales antes de publicarlo.
 - Los cuestionarios de autoevaluación de los apuntes están en `contenido/tests/`. La carpeta `tests/` de la raíz contiene otros cuestionarios.
 
 ## Diseño y navegación

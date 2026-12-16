@@ -13,7 +13,7 @@ en aproximadamente un minuto.
 Si te equivocas con el formato, la web **no se estropea**: se queda como estaba y GitHub te envía un
 aviso con el motivo (también se puede ver en la pestaña *Actions* del repositorio).
 
-> No edites a mano `index.html` ni las apps de `apps/` (comentario, vocabulario, redacciones y apuntes): se generan
+> No edites a mano `index.html` ni las apps de `apps/` (comentario, vocabulario, redacciones, apuntes y exámenes): se generan
 > automáticamente y tus cambios se perderían.
 > Las páginas de instrucciones (`apps/ayuda-comentario.html`, `apps/ayuda-vocabulario.html` y
 > `apps/ayuda-redaccion.html`) sí se editan directamente, porque no se generan.
@@ -154,6 +154,14 @@ Los nombres cortos del selector se editan en `temas.md`. El encabezado de cada t
 Los tests se integran en Apuntes. Para añadir uno, crea `contenido/tests/tema-NN.json` siguiendo el ejemplo del tema 01.
 Cada pregunta contiene `q` (enunciado), `o` (cuatro opciones), `a` (posición correcta de 0 a 3 antes de barajar) y `e` (explicación).
 El enlace aparece automáticamente en el tema. Para compartir el test directamente, usa por ejemplo `apps/apuntes.html#test-2`.
+
+## Exámenes de años anteriores
+
+Los PDF se guardan en `contenido/examenes/` con un nombre sencillo, sin espacios ni tildes (por ejemplo `2026-ordinaria.pdf`).
+Para añadir uno: sube el PDF a esa carpeta (**Add file → Upload files**) y escribe una línea en `examenes.md`, bajo el año
+que corresponda, con el formato `Título | archivo.pdf | Descripción opcional`. Si falta el año, crea un encabezado `## 2027`.
+Los años y los exámenes salen en el orden en que están escritos. Si el nombre del archivo no coincide, el aviso de error te lo dice.
+Como el repositorio es público, sube solo enunciados oficiales o material propio, nunca trabajos de alumnos.
 
 ## Esquemas por tema
 

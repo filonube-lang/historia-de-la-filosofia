@@ -8,6 +8,7 @@ Lee:
   contenido/redacciones/tema-NN.md    redacción (texto modelo) de cada tema
   contenido/actualidad/tema-NN.md     cuestiones de actualidad de cada tema
   contenido/apuntes/tema-NN.md        apuntes de cada tema
+  contenido/examenes.md y examenes/   exámenes de la PAU de años anteriores (lista y PDF)
   plantillas/*.html                   diseño de cada app (con la marca {{DATOS}})
 
 Escribe:
@@ -15,6 +16,7 @@ Escribe:
   apps/vocabulario-filosofia-pau.html
   apps/redacciones.html
   apps/apuntes.html
+  apps/examenes.html
   apps/word/*.docx                    apuntes individuales y temario completo
   index.html                          (la portada solo enlaza lo que ya tiene contenido)
 
@@ -22,6 +24,7 @@ Si algo está mal escrito, explica dónde y no cambia ningún archivo.
 No necesita instalar nada: solo Python 3.
 """
 import hashlib
+import html
 import json
 import re
 import sys
@@ -399,9 +402,58 @@ def leer_videos(temas):
     return titulos, videos
 
 
+def leer_examenes():
+    """contenido/examenes.md: «## Año» y, debajo, líneas «Título | archivo.pdf | Descripción»."""
+    ruta = CONTENIDO / "examenes.md"
+    anios, anio = [], None
+    for i, linea in enumerate(leer(ruta).splitlines(), 1):
+        linea = linea.strip()
+        if not linea or linea.startswith("# "):
+            continue
+        if anio is None and not linea.startswith("## "):
+            continue  # explicación antes del primer año
+        if linea.startswith("## "):
+            anio = {"titulo": linea[3:].strip(), "examenes": []}
+            if not anio["titulo"]:
+                error(ruta, i, "falta el año después de «##»")
+            anios.append(anio)
+            continue
+        campos = [c.strip() for c in linea.split("|", 2)]
+        if anio is None or len(campos) < 2 or not campos[0] or not campos[1]:
+            error(ruta, i, "escribe «Título | archivo.pdf» bajo el año correspondiente")
+            continue
+        archivo = CONTENIDO / "examenes" / campos[1]
+        if "/" in campos[1] or not campos[1].lower().endswith(".pdf"):
+            error(ruta, i, "el archivo debe ser un nombre como 2026-ordinaria.pdf, sin carpetas")
+        elif not archivo.is_file():
+            error(ruta, i, f"no existe contenido/examenes/{campos[1]}")
+        else:
+            anio["examenes"].append({"titulo": campos[0], "archivo": campos[1],
+                                     "kb": round(archivo.stat().st_size / 1024),
+                                     "descripcion": campos[2] if len(campos) == 3 else ""})
+    return [a for a in anios if a["examenes"]]
+
+
+def escribir_examenes(anios):
+    texto = leer(RAIZ / "plantillas" / "examenes.html")
+    bloques = []
+    for anio in anios:
+        filas = []
+        for e in anio["examenes"]:
+            descripcion = f'\n<p class="descripcion">{html.escape(e["descripcion"])}</p>' if e["descripcion"] else ""
+            filas.append(
+                f'<li><p class="titulo"><a href="../contenido/examenes/{html.escape(e["archivo"], quote=True)}" '
+                f'target="_blank" rel="noopener">{html.escape(e["titulo"])}</a></p>{descripcion}\n'
+                f'<p class="meta">PDF · {e["kb"]} KB</p></li>')
+        bloques.append(f'<section>\n<h2>{html.escape(anio["titulo"])}</h2>\n<ul>\n' + "\n".join(filas) + "\n</ul>\n</section>")
+    texto = texto.replace("{{NAV}}", navegacion("examenes.html")).replace("{{LISTA}}", "\n".join(bloques))
+    guardar(RAIZ / "apps" / "examenes.html", texto)
+
+
 def main():
     temas = leer_temas()
     titulos_multimedia, videos = leer_videos(temas)
+    examenes = leer_examenes()
     titulos = leer_temas("titulos-apuntes.md")
     ruta = CONTENIDO / "simulador.txt"
     cuestiones = [linea.strip() for linea in leer(ruta).splitlines() if linea.strip()]
@@ -486,6 +538,8 @@ def main():
         "essays": [{"id": n, "title": titulo, "question": pregunta}
                    for n, (titulo, pregunta) in enumerate(zip(titulos, cuestiones), 1)],
     }) and ok
+    escribir_examenes(examenes)
+    CUANTOS.update({"examenes": len(examenes)})
     escribir_portada()
     if errores or not ok:
         print("\n".join(errores), file=sys.stderr)
