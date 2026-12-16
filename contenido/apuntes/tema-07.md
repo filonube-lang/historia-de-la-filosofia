@@ -1,4 +1,4 @@
-## Introducción
+## Introducción 
 
 La **asimilación de la filosofía griega** por parte de la **teología cristiana** fue el proceso por el que los pensadores cristianos adoptaron y reinterpretaron conceptos griegos para formular, explicar y defender su doctrina. No aceptaron la filosofía griega en bloque, sino que rechazaron las ideas que consideraban incompatibles con su fe.
 
