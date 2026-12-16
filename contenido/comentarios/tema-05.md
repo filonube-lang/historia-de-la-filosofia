@@ -59,6 +59,13 @@ Aristóteles plantea que se llama felicidad al fin más alto de la vida práctic
 La reflexión arranca de que toda elección busca algún bien y conduce a preguntar por el bien al que se dirige la política. Hay acuerdo en el nombre y en asociar la felicidad con vivir y obrar bien. A continuación, el fragmento muestra el desacuerdo real mediante ejemplos como el placer, la riqueza y los honores. Incluso la misma persona cambia de respuesta cuando le falta salud o dinero. La referencia final a un bien en sí añade otra posición al debate. El texto establece así el problema que deberá resolver la investigación.
 
 ## Aristóteles: Ética a Nicómaco.
+id: 5.12
+pau: 2026-ordinaria A
+
+### Texto
+Decir que la felicidad es lo mejor parece ser algo unánimemente reconocido, pero, con todo, es deseable exponer aún con más claridad lo que es. Acaso se conseguiría esto, si se lograra captar la función del hombre. En efecto, como en el caso de un flautista, de un escultor y de todo artesano, y en general de los que realizan alguna función o actividad parece que lo bueno y el bien están en la función, así también ocurre, sin duda, en el caso del hombre, si hay alguna función que le es propia. ¿Acaso existen funciones y actividades propias del carpintero, del zapatero, pero ninguna del hombre, sino que éste es por naturaleza inactivo? ¿O no es mejor admitir que así como parece que hay alguna función propia del ojo y de la mano y del pie, y en general de cada uno de los miembros, así también pertenecería al hombre alguna función aparte de éstas? ¿Y cuál, precisamente, será esta función? El vivir, en efecto, parece también común a las plantas, y aquí buscamos lo propio. Debemos, pues, dejar de lado la vida de nutrición y crecimiento. Seguiría después la sensitiva, pero parece que también ésta es común al caballo, al buey y a todos los animales. Resta, pues, cierta actividad propia del ente que tiene razón. Pero aquél, por una parte, obedece a la razón, y por otra, la posee y piensa. Y como esta vida racional tiene dos significados, hay que tomarla en sentido activo, pues parece que primordialmente se dice en esta acepción.
+
+## Aristóteles: Ética a Nicómaco.
 id: 5.5
 
 ### Texto

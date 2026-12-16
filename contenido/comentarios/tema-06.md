@@ -56,7 +56,9 @@ id: 6.4
 pau: 2025-extra-julio A
 
 ### Texto
-A menos que los filósofos reinen en los Estados, o los que ahora son llamados reyes y gobernantes filosofen de modo genuino y adecuado, y que coincidan en una misma persona el poder político y la filosofía, y que se prohíba rigurosamente que marchen separadamente por cada uno de estos dos caminos las múltiples naturalezas que actualmente hacen así, no habrá, querido Glaucón, fin de los males para los Estados ni tampoco, creo, para el género humano; tampoco antes de eso se producirá, en la medida de lo posible, ni verá la luz del sol, la organización política que ahora acabamos de describir verbalmente. Esto es lo que desde hace rato titubeo en decir, porque veía que era un modo de hablar paradójico; y es difícil advertir que no hay otra manera de ser feliz, tanto en la vida privada como en la pública.
+—A menos que los filósofos reinen en los Estados, o los que ahora son llamados reyes y gobernantes filosofen de modo genuino y adecuado, y que coincidan en una misma persona el poder político y la filosofía, y que se prohíba rigurosamente que marchen separadamente por cada uno de estos dos caminos las múltiples naturalezas que actualmente hacen así, no habrá, querido Glaucón, fin de los males para los Estados ni tampoco, creo, para el género humano; tampoco antes de eso se producirá, en la medida de lo posible, ni verá la luz del sol, la organización política que ahora acabamos de describir verbalmente. Esto es lo que desde hace rato titubeo en decir, porque veía que era un modo de hablar paradójico; y es difícil advertir que no hay otra manera de ser feliz, tanto en la vida privada como en la pública.
+Glaucón exclamó:
+—¡Qué palabras, Sócrates, qué discurso has dejado escapar! Después de hablar así, tienes que pensar que se han de echar sobre ti muchos hombres nada insignificantes, se quitarán sus mantos, por así decirlo, y, despojados de éstos, cogerán la primera arma que tengan a mano, dispuestos a hacer cualquier barbaridad; de modo que, si no te defiendes con tu argumento o esquivas los golpes, verdaderamente expiarás tu falta convirtiéndote en objeto de burla.
 
 ### 1.1 Tema y problema
 La unión de la filosofía y el poder como condición del buen gobierno.
@@ -83,6 +85,13 @@ El bien común como fundamento de la obligación política de los filósofos.
 Sócrates sostiene que la ciudad puede exigir que los filósofos formados por ella sirvan a la comunidad y compartan los beneficios de su educación.
 
 El fragmento empieza fijando el fin de la ley. Busca la felicidad del conjunto y promueve una cooperación en la que cada persona aporta lo que puede. De ese principio se deriva la obligación de los filósofos de proteger y cuidar a los demás. Sócrates distingue después dos situaciones. Quienes se han formado por sí mismos en otras ciudades pueden alegar que su educación no depende de la comunidad. La ciudad del diálogo, en cambio, ha formado deliberadamente a sus filósofos. El contraste fundamenta la exigencia de reciprocidad con la que se justifica su participación en el gobierno.
+
+## Platón: Carta Séptima.
+id: 6.11
+pau: 2025-junio-reserva A
+
+### Texto
+Antaño, cuando yo era joven, sentí lo mismo que les pasa a otros muchos. Tenía la idea de dedicarme a la política tan pronto como fuera dueño de mis actos, y las circunstancias en que se me presentaba la situación de mi país eran las siguientes: al ser acosado por muchos lados el régimen político entonces existente, se produjo una revolución; al frente de este cambio político se establecieron como jefes cincuenta y un hombres: once en la ciudad y diez en el Pireo (unos y otros encargados de la administración pública en el ágora y en los asuntos municipales), mientras que treinta se constituyeron con plenos poderes como autoridad suprema. Ocurría que algunos de ellos eran parientes y conocidos míos y, en consecuencia, me invitaron al punto a colaborar en trabajos que, según ellos, me interesaban. Lo que me ocurrió no es de extrañar, dada mi juventud: yo creí que iban a gobernar la ciudad sacándola de un régimen injusto para llevarla a un sistema justo, de modo que puse una enorme atención en ver lo que podía conseguir. En realidad, lo que vi es que en poco tiempo hicieron parecer de oro al antiguo régimen; entre otras cosas, enviaron a mi querido y viejo amigo Sócrates, de quien no tendría ningún reparo en afirmar que fue el hombre más justo de su época, para que, acompañado de otras personas, detuviera a un ciudadano y lo condujera violentamente a su ejecución, con el fin evidente de hacerle cómplice de sus actividades criminales tanto si quería como si no. Pero Sócrates no obedeció y se arriesgó a toda clase de peligros antes que colaborar en sus iniquidades.
 
 ## Aristóteles: Política.
 id: 6.5

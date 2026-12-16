@@ -33,6 +33,13 @@ Kant sostiene que la minoría de edad se ha vuelto casi connatural, que por falt
 
 Kant constata que es difícil escapar de una minoría de edad casi connatural, a la que el individuo se ha encariñado. La raíz de su incapacidad está en que nunca se le dejó probar a pensar por sí mismo. Los reglamentos y fórmulas, usos mecánicos de la razón, son grilletes de esa dependencia. La imagen del salto inseguro sobre una zanja ilustra el temor de quien, libre ya, no sabe moverse sin ataduras. Por eso son muy pocos quienes, cultivando su ingenio, caminan con paso seguro.
 
+## Immanuel Kant: ¿Qué es la Ilustración?
+id: 10.29
+pau: 2026-extraordinaria B
+
+### Texto
+[…], si ahora se preguntase: ¿vivimos actualmente en una época ilustrada?, la respuesta será: No, pero sí vivimos en una época de ilustración. Todavía falta mucho para que los seres humanos en su totalidad, tal como ahora están las cosas, fuesen capaces ya, o al menos pudieran ponerse en condiciones, de servirse bien y con seguridad del propio entendimiento en asuntos de religión, sin dirección ajena. No obstante, tenemos claros indicios, ciertamente, de que ahora se les abre el campo para trabajar libremente en esa dirección y de que paulatinamente van disminuyendo los obstáculos para una Ilustración general, o para la salida de esa minoría de edad de la que ellos son culpables. Mirando así las cosas, esta época es la época de la Ilustración o el siglo de Federico.
+
 ## Voltaire. Diccionario filosófico.
 id: 10.10
 

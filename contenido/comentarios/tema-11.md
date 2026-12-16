@@ -1,5 +1,12 @@
 # Tema 11. Filosofía de la sospecha
 
+## Paul Ricoeur: Freud: una interpretación de la cultura.
+id: 11.23
+pau: 2026-ordinaria B
+
+### Texto
+El filósofo formado en la escuela de Descartes sabe que las cosas son dudosas, que no son tales como aparecen; pero no duda de que la conciencia sea tal como se aparece a sí misma; en ella, sentido y conciencia del sentido coinciden; desde Marx, Nietzsche y Freud, lo dudamos. Después de la duda sobre la cosa, entramos en la duda sobre la conciencia. Pero estos tres maestros de la sospecha no son tres maestros de escepticismo; son seguramente tres grandes «destructores» y, sin embargo, ni siquiera esto debe extraviarnos; (…). Es más allá de la «destrucción» donde se plantea la cuestión de saber lo que todavía significan pensamiento, razón e incluso fe. Ahora bien, los tres despejan el horizonte para una palabra más auténtica, para un nuevo reinado de la Verdad, no sólo por medio de una crítica «destructora» sino mediante la invención de un arte de interpretar. (…) A partir de ellos, la comprensión es una hermenéutica: buscar el sentido, en lo sucesivo, ya no es deletrear la conciencia del sentido, sino descifrar sus expresiones.
+
 ## Karl Marx y Friedrich Engels: La ideología alemana.
 id: 11.1
 
@@ -189,6 +196,13 @@ La dualidad apolínea y dionisíaca del arte y el carácter distinto de la músi
 Nietzsche sostiene que el arte nace de dos impulsos opuestos en esencia, el apolíneo, que transfigura la apariencia individual, y el dionisíaco, que la rompe y se expresa en la música.
 
 Nietzsche rechaza a quienes derivan todas las artes de una fuente única y propone a Apolo y Dioniso como símbolos de dos mundos artísticos distintos. Apolo transfigura el principio de individuación y permite redimirse en la apariencia. El grito de Dioniso rompe ese hechizo y abre el camino al núcleo íntimo de las cosas. Esa antítesis es la que separa el arte plástico de la música. Como apoyo, recuerda que un gran pensador ya distinguió la música de las demás artes, porque no refleja la apariencia, sino la voluntad misma.
+
+## Friedrich Nietzsche: El nacimiento de la tragedia.
+id: 11.24
+pau: 2025-extra-julio B
+
+### Texto
+El cristianismo fue desde el inicio, de manera esencial y fundamental, asco y hastío de la vida respecto a la vida, los cuales, con la creencia en una vida «distinta» o «mejor», sólo conseguían disfrazarse, sólo conseguían ocultarse, sólo conseguían engalanarse. El odio al «mundo», la maldición de los afectos, el miedo a la belleza y a la sensualidad, un más allá inventado para calumniar mejor el más acá, en el fondo un deseo ardiente de adentrarse en la nada, en el final, en el descanso, hasta llegar al «sábado de los sábados» — todo esto, así como la voluntad incondicional del cristianismo de admitir sólo valores morales, me pareció siempre la forma más peligrosa y siniestra de todas las formas posibles de una «voluntad de ocaso», me pareció, cuando menos, un signo de muy grave enfermedad, de muy profundos cansancio, desaliento, agotamiento, empobrecimiento de la vida, — pues ante la moral (especialmente ante la moral cristiana, es decir, ante la moral incondicional) la vida tiene que estar equivocada de manera constante e inevitable, porque la vida es algo esencialmente amoral, — la vida, finalmente, oprimida bajo el peso del desprecio y del eterno no, ha de sentirse como indigna de ser apetecida, como no-válida en sí. La moral misma — ¿cómo?, ¿no sería la moral una «voluntad de negación de la vida», un instinto secreto de aniquilación, un principio de ruina, de empequeñecimiento, de calumnia, un comienzo del final? ¿Y, en consecuencia, el peligro de los peligros?...
 
 ## Friedrich Nietzsche: Sobre verdad y mentira en sentido extramoral.
 id: 11.11
