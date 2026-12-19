@@ -92,6 +92,9 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .notes .fragment h4 { scroll-margin-top:2rem; }
 @media (max-width:700px) { .topic-index { max-height:40dvh; } }
 @media screen and (min-width:701px) and (max-height:650px) { .notes .controls { position:static; max-height:none; } .topic-index { max-height:55vh; } }
+.test-link[aria-disabled="true"] { color:var(--muted); font-weight:400; cursor:default; }
+.quiz-history { font-size:var(--small); color:var(--muted); line-height:1.55; margin:2px 0 6px; }
+.quiz-history .action { font-size:.8125rem; font-weight:400; color:inherit; }
 .test-link[href]:hover { text-decoration:underline; }
 @media screen { .notes main { padding-top:clamp(18px,3vw,48px); } }
 #quiz { min-width:0; padding:0 clamp(4px,2vw,28px); scroll-margin-top:12px; }
@@ -277,7 +280,7 @@ function resourceLink(label, url) {
   } else {
     item.setAttribute('role', 'link');
     item.setAttribute('aria-disabled', 'true');
-    item.title = 'Próximamente';
+    item.textContent = label + ' · Próximamente';
   }
   return item;
 }
@@ -316,6 +319,8 @@ function renderList(searching) {
       };
       test.id = 'test-link';
       resources.append(test);
+      const summary = quizSummary(topic);
+      if (summary) resources.append(summary);
     }
     if (!searching) return;
   }
@@ -443,6 +448,38 @@ function shuffle(items) {
   return copy;
 }
 
+const scoreKey = n => 'filosofia-pau/tests/v1/' + n;
+function readScore(n) {
+  try {
+    const score = JSON.parse(localStorage.getItem(scoreKey(n)));
+    if (Number.isInteger(score?.count) && score.count > 0 &&
+        [score.last, score.best].every(x => Number.isFinite(x) && x >= 0 && x <= 10) &&
+        Number.isFinite(score.date)) return score;
+  } catch {}
+  return null;
+}
+function quizSummary(n) {
+  const score = readScore(n);
+  if (!score) return null;
+  const grade = x => x.toLocaleString('es-ES', {maximumFractionDigits:1}) + '/10';
+  const box = element('div', '', 'quiz-history');
+  const date = new Date(score.date).toLocaleDateString('es-ES');
+  const clear = element('button', 'Borrar resultados', 'action');
+  clear.type = 'button';
+  clear.onclick = () => {
+    if (!confirm('¿Borrar los resultados del test del tema ' + n + ' en este navegador?')) return;
+    try {
+      localStorage.removeItem(scoreKey(n));
+      box.remove();
+      (quiz.hidden ? byId('test-link') : byId('questions').querySelector('h2')).focus();
+    } catch { clear.textContent = 'No se han podido borrar los resultados'; }
+  };
+  box.append(element('div', 'Último intento: ' + grade(score.last) + ' · ' + date),
+    element('div', 'Mejor nota: ' + grade(score.best) + ' · ' + score.count +
+      (score.count === 1 ? ' intento' : ' intentos')), clear);
+  return box;
+}
+
 function openQuiz(n) {
   const panel = byId('questions');
   const items = shuffle(tests[n]);
@@ -494,13 +531,24 @@ function openQuiz(n) {
       return card;
     });
     const grade = (10*hits/items.length).toLocaleString('es-ES',{minimumFractionDigits:1});
-    show(hits+' de '+items.length+' aciertos · '+grade+' / 10',again,...review);
+    const previous = readScore(n);
+    const last = 10*hits/items.length;
+    const score = {last, best:Math.max(last, previous?.best ?? 0),
+      count:(previous?.count ?? 0)+1, date:Date.now()};
+    let summary;
+    try {
+      localStorage.setItem(scoreKey(n), JSON.stringify(score));
+      summary = quizSummary(n);
+    } catch {}
+    show(hits+' de '+items.length+' aciertos · '+grade+' / 10',
+      summary || element('p','No se ha podido guardar la nota en este navegador.'),again,...review);
   }
   next();
 }
 
 function returnToNotes() {
   setQuizVisible(false);
+  renderList(!!query.value.trim());
   history.replaceState(null, '', reading?.hash || '#tema-' + topic);
   byId('test-link')?.focus({preventScroll:true});
   window.scrollTo(0, reading?.y || 0);

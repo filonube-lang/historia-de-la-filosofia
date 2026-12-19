@@ -555,6 +555,8 @@ def main():
     ok = escribir_app("simulador.html", "simulador.html", {
         "texts": [{k: e[k] for k in ("id", "original", "topics")} for e in comentarios],
         "terms": [{k: e[k] for k in ("id", "concept", "attribution", "topics")} for e in vocabulario],
+        "models": [{"id": e["id"], "topic": e["topics"][0], "kind": e["kind"], "title": e["title"]}
+                   for e in redacciones + actualidad],
         "essays": [{"id": n, "title": titulo, "question": pregunta}
                    for n, (titulo, pregunta) in enumerate(zip(titulos, cuestiones), 1)],
     }) and ok

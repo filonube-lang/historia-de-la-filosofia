@@ -143,6 +143,10 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
         <input type="checkbox" id="topic-view">
         Ver todos los textos del tema
       </label>
+      <label class="topic-view">
+        <input type="checkbox" id="pending-only">
+        Solo los pendientes
+      </label>
     </div>
     <div class="practice-tools">
       <span id="result-count" aria-live="polite"></span>
@@ -193,6 +197,7 @@ const topicCurrent = byId('topic-current');
 const topicOptions = byId('topic-options');
 const textList = byId('text-list');
 const reader = byId('reader');
+const pendingOnly = byId('pending-only');
 const topicView = byId('topic-view');
 const practiceStates = new Map();
 const random = byId('random');
@@ -316,6 +321,7 @@ function renderResults() {
   const number = search.match(/^(?:texto\s+)?(\d+\.\d+)$/)?.[1];
   const terms = search.split(' ').filter(Boolean);
   matches = entries.filter(entry => {
+    if (pendingOnly.checked && practiceState(entry).done) return false;
     if (!search) return !topic || entry.topics.includes(topic);
     if (number) return entry.code === number;
     const searchText = normalize([entry.code, entry.source, entry.original, ...(entry.pau || []).map(exam => 'PAU ' + exam.label), ...entry.topics.map(id => data.topics[id - 1])].join(' '));
@@ -338,6 +344,7 @@ function renderResults() {
     textList.append(link);
   }
   updateCount();
+  delete reader.dataset.view;
   showSelected();
 }
 function updateCount() {
@@ -355,12 +362,14 @@ function showSelected() {
   }
   random.disabled = matches.length < 2;
   const view = showingTopic() ? 'tema-' + topic : selected ?? '';
-  if (reader.dataset.view === view) return;
+  if (view && reader.dataset.view === view) return;
   reader.dataset.view = view;
   const visible = showingTopic() ? matches : matches.filter(entry => entry.code === selected);
   const cards = visible.map(renderCard);
   reader.replaceChildren(...(cards.length ? cards : [
-    element('p', 'No hay textos que coincidan con esta búsqueda.', 'reader'),
+    element('p', pendingOnly.checked
+      ? 'No hay textos pendientes con estos filtros.'
+      : 'No hay textos que coincidan con esta búsqueda.', 'reader'),
   ]));
 }
 function selectText(entry) {
@@ -381,6 +390,7 @@ function applyAddress() {
   if (entry && hash !== fragmentLink(entry)) {
     history.replaceState(null, '', fragmentLink(entry));
   }
+  if (entry && practiceState(entry).done) pendingOnly.checked = false;
   selected = entry?.code || entries[0]?.code;
   topic = entry?.topics[0] || 1;
   query.value = '';
@@ -439,6 +449,10 @@ function buildCardTools(entry, passage, status) {
     updateCount();
     updateProgress();
     savePractice(entry, state, status);
+    if (pendingOnly.checked) {
+      applyFilters();
+      if (status.textContent) byId('result-count').append(' · ' + status.textContent);
+    }
   });
   tools.append(label);
   return tools;
@@ -537,10 +551,10 @@ byId('reset-progress').addEventListener('click', () => {
     for (const key of Object.keys(localStorage)) if (key.startsWith(PREFIX)) localStorage.removeItem(key);
   } catch {}
   practiceStates.clear();
-  reader.dataset.view = '';
-  renderResults();
+  applyFilters();
   updateProgress();
 });
+pendingOnly.addEventListener('change', applyFilters);
 topicPicker.addEventListener('keydown', event => {
   if (event.key === 'Escape' && topicPicker.open) {
     event.preventDefault();

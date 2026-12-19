@@ -76,6 +76,9 @@ input { width:100%; min-width:0; border:1px solid #9faea2; border-radius:5px; ba
 .genre-table th, .genre-table td { border-bottom:1px solid var(--line); padding:7px; vertical-align:top; }
 details { background:var(--soft); border-radius:4px; padding:11px 14px; }
 summary { cursor:pointer; font-weight:650; }
+#reset-progress { font-size:.8125rem; font-weight:400; color:var(--muted); text-decoration-color:#aab8ae; }
+#reset-progress:is(:hover,:focus-visible) { color:#8a3c30; text-decoration-color:currentColor; }
+.progress-box { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; font-size:var(--small); color:var(--muted); padding-top:8px; border-top:1px solid var(--line); }
 @media print {
   header, .controls, .card-tools, .practice-status, dialog { display:none !important; }
   main { display:block; padding:0; }
@@ -137,6 +140,10 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
       <button class="action" id="random" type="button">Concepto al azar</button>
     </div>
     <div class="text-list" id="text-list" role="group" aria-label="Conceptos del tema"></div>
+    <div class="progress-box">
+      <span id="progress-text" aria-live="polite"></span>
+      <button class="action" id="reset-progress" type="button">Borrar mi progreso</button>
+    </div>
   </aside>
   <section class="reader-area" id="reader" aria-label="Lectura"></section>
 
@@ -353,6 +360,8 @@ function updateDoneLink(link, entry) {
   else link.removeAttribute('aria-label');
 }
 function updateCount() {
+  const done = entries.filter(isDone).length;
+  byId('progress-text').textContent = 'Has estudiado ' + done + ' de ' + entries.length + ' conceptos.';
   const studied = matches.filter(isDone).length;
   const total = matches.length === 1 ? '1 concepto' : matches.length + ' conceptos';
   byId('result-count').textContent = studied ? total + ' · ' + studied + (studied === 1 ? ' estudiado' : ' estudiados') : total;
@@ -417,6 +426,19 @@ function renderCard(entry) {
 }
 
 query.addEventListener('input', applyFilters);
+byId('reset-progress').addEventListener('click', () => {
+  if (!confirm('Se borrarán las marcas «Estudiado» de todo el vocabulario en este navegador. ¿Continuar?')) return;
+  try {
+    for (const key of Object.keys(localStorage)) {
+      if (key.startsWith('vocabulario-pau/practica/v1/')) localStorage.removeItem(key);
+    }
+  } catch {
+    byId('progress-text').textContent = 'No se ha podido borrar el progreso guardado.';
+    return;
+  }
+  practiceStates.clear();
+  applyFilters();
+});
 pendingOnly.addEventListener('change', applyFilters);
 document.querySelector('.search').addEventListener('submit', event => {
   event.preventDefault();

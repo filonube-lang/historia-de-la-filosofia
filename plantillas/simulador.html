@@ -42,6 +42,10 @@ p, h3 { margin-top:12px; }
 h3, legend { font-size:1rem; font-weight:600; color:var(--green); }
 .row { display:flex; flex-wrap:wrap; align-items:center; gap:4px 20px; }
 #bar { position:sticky; top:0; z-index:1; background:var(--paper); padding:8px 0; border-bottom:1px solid var(--line); }
+.models { width:100%; font-size:var(--small); color:var(--green,#245544); }
+.models summary { cursor:pointer; padding:6px 0; font-weight:600; }
+.models a.action { display:block; min-height:0; margin-left:16px; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 #clock { margin-left:auto; font-variant-numeric:tabular-nums; color:var(--green); font-weight:600; }
 fieldset { padding:0; margin:18px 0; border:0; min-width:0; }
 legend { padding:0; }
@@ -88,7 +92,8 @@ small { display:block; text-align:right; }
   <h2 id="paper">Historia de la filosofía · Simulacro PAU</h2>
   <nav id="bar" class="row" aria-label="Preguntas del examen">
     <a class="action" href="#texto">1. Texto</a><a class="action" href="#concepto">2. Concepto</a><a class="action" href="#tema">3. Redacción</a>
-    <span id="clock"></span>
+    <span id="clock" role="timer" aria-label="Tiempo restante"></span>
+    <span id="time-notice" role="status" class="sr-only"></span>
   </nav>
   <section id="review" hidden>
     <h2>Revisión del examen</h2>
@@ -183,7 +188,7 @@ function link(section,url,title) {
 function render() {
   $('intro').hidden=!!state;
   $('exam').hidden=!state;
-  if(!state) return;
+  if(!state) { tick(); return; }
   $('questions').replaceChildren();
   $('review').hidden=!state.done;
   $('finish').hidden=state.done;
@@ -206,17 +211,47 @@ function render() {
     for(const [section,items,path,title] of groups) {
       const row=node(section,'div','','row');
       items.forEach((item,i)=>{
-        if(state.selected[section.id] == null || state.selected[section.id]===i)
-          link(row,path+item.id,title+' · opción '+'abcd'[i]);
+        if(state.selected[section.id] == null || state.selected[section.id]===i) {
+          const suffix=' · opción '+'abcd'[i];
+          if(section===essay) {
+            for(const kind of ['redaccion','actualidad']) {
+              const models=bank.models.filter(m=>m.topic===item.id && m.kind===kind);
+              if(!models.length) continue;
+              const label=kind==='redaccion'?'Redacción modelo':'Actualidad resuelta';
+              if(models.length===1) {
+                link(row,'redacciones.html#e-'+encodeURIComponent(models[0].id),label+suffix);
+              } else {
+                const details=node(row,'details','','models');
+                const plural=kind==='redaccion'?'Redacciones modelo':'Cuestiones de actualidad resueltas';
+                node(details,'summary',plural+suffix+' ('+models.length+')');
+                for(const model of models) {
+                  const anchor=node(details,'a','','action');
+                  anchor.href='redacciones.html#e-'+encodeURIComponent(model.id);
+                  styled(anchor,model.title);
+                }
+              }
+            }
+          }
+          link(row,path+item.id,title+suffix);
+        }
       });
     }
     link(essay,'ayuda-redaccion.html','Revisar la estructura de la redacción');
   }
   tick();
 }
+let previousSeconds = Infinity;
 function tick() {
-  if(!state || !state.deadline || state.done) { $('clock').textContent=''; return; }
+  if(!state || !state.deadline || state.done) {
+    $('clock').textContent='';
+    $('time-notice').textContent='';
+    previousSeconds=Infinity;
+    return;
+  }
   const sec=Math.max(0,Math.ceil((state.deadline-Date.now())/1000));
+  if(previousSeconds>0 && sec===0) $('time-notice').textContent='Tiempo agotado';
+  else if(previousSeconds>300 && sec<=300 && sec>240) $('time-notice').textContent='Quedan cinco minutos';
+  previousSeconds=sec;
   $('clock').textContent=sec ? Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0') : 'Tiempo agotado';
 }
 $('start').onclick=create;
