@@ -43,6 +43,7 @@ Filosofía medieval | https://youtu.be/eE5g4gedPfo
 HFIL 2BACH - 13 Dios en Agustín de Hipona | https://youtu.be/JL_FREdcygI
 HFIL 2BACH - 14 La teoría del conocimiento agustiniana | https://youtu.be/xfSAIzIgf9Y
 HFIL 2BACH - 16 La Ciudad de Dios | https://youtu.be/XETE5s61oU0
+Película ¨AGORA¨ 2009 Español 1080p | https://youtu.be/krXbpKEJHxQ
 
 ## 8. Racionalismo y empirismo
 
