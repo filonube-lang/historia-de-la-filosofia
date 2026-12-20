@@ -183,7 +183,7 @@ Fechas: 354–430
   - El mal moral procede del uso desordenado de la voluntad.
 ```
 
-Cada título con tres almohadillas abre una diapositiva. Los apartados con dos forman el índice. Escribe una viñeta por línea y usa dos espacios de sangría para el segundo nivel. El doble asterisco destaca un fragmento. La línea final `[portada]` guarda el retrato y se puede omitir. Para sustituirlo usa el editor.
+Cada título con tres almohadillas abre una diapositiva. Los apartados con dos forman el índice. Escribe una viñeta por línea y usa dos espacios de sangría para el segundo nivel. Cada diapositiva necesita al menos una viñeta con texto. Usa `**concepto**` para destacar y `*arjé*` o `_arjé_` para cursiva. El editor personal ofrece «Subrayar» y «Cursiva». La línea final `[portada]` guarda el retrato y se puede omitir. Para sustituirlo usa el editor.
 
 Al compilar con `python scripts/construir.py` desde la raíz, el archivo de texto y `plantillas/presentacion.html` generan una presentación independiente en `apps/presentaciones/tema-NN/`. Los cambios guardados en la rama principal también activan la compilación. Evita editar los archivos generados. Para retirar una presentación elimina explícitamente su fuente, la copia generada y cualquier enlace antiguo que la redirija.
 
@@ -215,3 +215,11 @@ Al guardar los cambios en `main`, GitHub reconstruye la web.
 En `contenido/videos.md`, escribe una línea por vídeo bajo el encabezado del tema. Lo que importa del encabezado es el número; el nombre del tema se cambia en `temas.md`.
 Usa `Título | Enlace HTTPS | Breve explicación`. Puedes omitir la última barra y la explicación.
 Los vídeos aparecen en el orden de las líneas. Para compartir la página de un tema, usa por ejemplo `apps/videos.html#tema-3`.
+
+## Línea del tiempo
+
+1. Edita la ficha correspondiente en `linea-del-tiempo/autores.json`. Para añadir una, copia una existente y asígnale una clave única en minúsculas, por ejemplo `tales`. Usa años negativos antes de Cristo y positivos después. Para una persona viva escribe `null` en muerte. Usa `aproximada` para mostrar «c.». Deja `fecha` vacía salvo en figuras sin un intervalo comparable, como Homero.
+2. En `temas` indica los números de los apuntes relacionados. En `alias` puedes añadir palabras para la búsqueda. Conserva un color del 0 al 13.
+3. Para añadir un retrato, guarda un WebP en `linea-del-tiempo/retratos/` y escribe su nombre en `retrato`, por ejemplo `tales.webp`. Usa letras minúsculas sin tildes, números y guiones. Sin retrato, deja una cadena vacía.
+4. En `linea-del-tiempo/temas.json` hay una lista por tema en orden del 1 al 12. Añade la clave al grupo correspondiente. Puede aparecer en varios temas. Mantén los grupos existentes, que tienen sus títulos en la plantilla.
+5. Ejecuta `python scripts/construir.py` desde la raíz y abre `apps/linea-del-tiempo.html` para revisar las fichas y la comparación. El archivo publicado se reconstruye automáticamente.

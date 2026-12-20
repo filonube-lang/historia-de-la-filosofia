@@ -1,0 +1,1409 @@
+{
+  "tales": {
+    "nombre": "Tales",
+    "nacimiento": -624,
+    "muerte": -546,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Naturaleza y cosmos",
+    "color": 0,
+    "temas": [
+      2,
+      1
+    ],
+    "alias": "de mileto",
+    "pregunta": "¿De qué está hecho el mundo?",
+    "texto": "Tales de Mileto propuso el agua como principio de todas las cosas. Para explicar la diversidad del mundo buscó una causa en la propia naturaleza.",
+    "comparacion": "Compara su propuesta con la de Anaximandro. ¿Puede un elemento concreto explicar también su contrario?",
+    "retrato": "tales.webp"
+  },
+  "anaximandro": {
+    "nombre": "Anaximandro",
+    "nacimiento": -610,
+    "muerte": -546,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Naturaleza y cosmos",
+    "color": 0,
+    "temas": [
+      2
+    ],
+    "alias": "",
+    "pregunta": "Un principio sin límites",
+    "texto": "Anaximandro llamó ápeiron al principio indeterminado del que proceden los contrarios, como lo frío y lo caliente.",
+    "comparacion": "Tales y Anaximandro vivieron en Mileto. Ambos buscaban el arjé, aunque discreparon sobre cómo concebirlo.",
+    "retrato": "anaximandro.webp"
+  },
+  "anaximenes": {
+    "nombre": "Anaxímenes",
+    "nacimiento": -585,
+    "muerte": -528,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Naturaleza y cosmos",
+    "color": 0,
+    "temas": [
+      2
+    ],
+    "alias": "",
+    "pregunta": "El aire y sus transformaciones",
+    "texto": "El aire se convierte en fuego al hacerse más tenue. Cuando se condensa, da lugar al viento, las nubes, el agua, la tierra y la piedra.",
+    "comparacion": "Compara a los tres milesios. ¿Qué añade Anaxímenes al explicar cómo se transforma el principio originario?",
+    "retrato": ""
+  },
+  "pitagoras": {
+    "nombre": "Pitágoras",
+    "nacimiento": -570,
+    "muerte": -495,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Naturaleza y cosmos",
+    "color": 0,
+    "temas": [
+      2
+    ],
+    "alias": "",
+    "pregunta": "El número y la armonía",
+    "texto": "La tradición pitagórica relacionó los intervalos musicales con proporciones numéricas y extendió esa idea al orden del cosmos.",
+    "comparacion": "Mientras los milesios buscaban una materia originaria, los pitagóricos se preguntaron por la estructura matemática de las cosas.",
+    "retrato": "pitagoras.webp"
+  },
+  "heraclito": {
+    "nombre": "Heráclito",
+    "nacimiento": -540,
+    "muerte": -480,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Naturaleza y cosmos",
+    "color": 0,
+    "temas": [
+      2
+    ],
+    "alias": "de efeso",
+    "pregunta": "¿Es el mismo río?",
+    "texto": "El agua que fluye cambia sin cesar y, aun así, reconocemos el río. Para Heráclito, el logos es el orden común que rige las transformaciones.",
+    "comparacion": "Contrasta el devenir de Heráclito con la permanencia del ser en Parménides.",
+    "retrato": "heraclito.webp"
+  },
+  "parmenides": {
+    "nombre": "Parménides",
+    "nacimiento": -515,
+    "muerte": -450,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Naturaleza y cosmos",
+    "color": 0,
+    "temas": [
+      2
+    ],
+    "alias": "de elea",
+    "pregunta": "El ser y la razón",
+    "texto": "Si lo que es no puede surgir de lo que no es, ¿cómo explicar el nacimiento y la desaparición de las cosas? Parménides sostiene que el ser es eterno e inmutable.",
+    "comparacion": "Empédocles y Demócrito recogerán este problema al explicar el cambio como recombinación de elementos permanentes.",
+    "retrato": "parmenides.webp"
+  },
+  "anaxagoras": {
+    "nombre": "Anaxágoras",
+    "nacimiento": -500,
+    "muerte": -428,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Pluralistas",
+    "color": 1,
+    "temas": [
+      2
+    ],
+    "alias": "",
+    "pregunta": "¿Cómo se ordena la mezcla?",
+    "texto": "En cada cosa hay porciones de todas las demás. El Nous, una inteligencia independiente de la mezcla, inicia el movimiento que permite distinguirlas.",
+    "comparacion": "Empédocles explica la diversidad con cuatro raíces. Anaxágoras propone una variedad ilimitada de ingredientes.",
+    "retrato": ""
+  },
+  "empedocles": {
+    "nombre": "Empédocles",
+    "nacimiento": -494,
+    "muerte": -434,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Pluralistas",
+    "color": 1,
+    "temas": [
+      2
+    ],
+    "alias": "",
+    "pregunta": "Cuatro raíces, dos fuerzas",
+    "texto": "Tierra, agua, aire y fuego se combinan en proporciones distintas. El Amor tiende a unir las raíces y la Discordia a separarlas.",
+    "comparacion": "Las raíces permanecen mientras cambian sus mezclas. ¿Qué conserva esta solución de Parménides?",
+    "retrato": "empedocles.webp"
+  },
+  "zenon-de-elea": {
+    "nombre": "Zenón de Elea",
+    "nacimiento": -490,
+    "muerte": -430,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Naturaleza y cosmos",
+    "color": 0,
+    "temas": [
+      2
+    ],
+    "alias": "",
+    "pregunta": "Aquiles y la tortuga",
+    "texto": "Cuando Aquiles alcanza el lugar donde estaba la tortuga, esta ya ha avanzado. El razonamiento se puede repetir indefinidamente.",
+    "comparacion": "Este Zenón defendió a Parménides. El fundador del estoicismo, Zenón de Citio, vivió más de un siglo después.",
+    "retrato": ""
+  },
+  "democrito": {
+    "nombre": "Demócrito",
+    "nacimiento": -460,
+    "muerte": -370,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Pluralistas",
+    "color": 1,
+    "temas": [
+      2,
+      7
+    ],
+    "alias": "",
+    "pregunta": "Átomos y vacío",
+    "texto": "Para Demócrito y Leucipo, las cosas se forman cuando los átomos se agrupan en el vacío. Cambia su disposición, mientras los átomos permanecen.",
+    "comparacion": "Demócrito fue contemporáneo de Sócrates. La etiqueta «presocrático» también agrupa a pensadores por el tipo de problemas que abordan.",
+    "retrato": "democrito.webp"
+  },
+  "protagoras": {
+    "nombre": "Protágoras",
+    "nacimiento": -490,
+    "muerte": -420,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Palabra y ciudadanía",
+    "color": 2,
+    "temas": [
+      3
+    ],
+    "alias": "de abdera sofistas",
+    "pregunta": "¿Quién decide lo verdadero?",
+    "texto": "Un mismo viento parece frío a una persona y templado a otra. Protágoras toma al ser humano como medida de las cosas y obliga a considerar la perspectiva de quien juzga.",
+    "comparacion": "Sócrates también se ocupa de la educación, pero busca una definición de justicia válida para todos los casos.",
+    "retrato": "protagoras.webp"
+  },
+  "gorgias": {
+    "nombre": "Gorgias",
+    "nacimiento": -483,
+    "muerte": -375,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Palabra y ciudadanía",
+    "color": 2,
+    "temas": [
+      3
+    ],
+    "alias": "sofistas",
+    "pregunta": "¿Qué puede hacer un discurso?",
+    "texto": "En el Elogio de Helena, Gorgias compara el efecto de las palabras sobre el alma con el de los fármacos sobre el cuerpo. Un discurso puede despertar miedo, alegría o compasión.",
+    "comparacion": "¿Convencer a un auditorio equivale a demostrar que una afirmación es verdadera?",
+    "retrato": ""
+  },
+  "aspasia": {
+    "nombre": "Aspasia",
+    "nacimiento": -470,
+    "muerte": -400,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Palabra y ciudadanía",
+    "color": 2,
+    "temas": [
+      3
+    ],
+    "alias": "de mileto",
+    "pregunta": "La palabra y la ciudadanía",
+    "texto": "Aspasia de Mileto participó en la vida intelectual ateniense. En el Menéxeno, Platón hace que Sócrates la presente como maestra de retórica. El tono del diálogo exige cautela al interpretarlo.",
+    "comparacion": "Su figura permite preguntar quién podía influir en los debates de Atenas y quién tenía derecho a votar en la asamblea.",
+    "retrato": "aspasia.webp"
+  },
+  "socrates": {
+    "nombre": "Sócrates",
+    "nacimiento": -470,
+    "muerte": -399,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Palabra y ciudadanía",
+    "color": 2,
+    "temas": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "alias": "",
+    "pregunta": "El examen de la propia vida",
+    "texto": "Sócrates pedía a sus interlocutores que justificaran sus creencias. Al descubrir contradicciones podían reconocer su ignorancia y buscar juntos una definición mejor.",
+    "comparacion": "Platón fue discípulo de Sócrates. La condena de su maestro en 399 a. C. marcó su reflexión sobre la justicia.",
+    "retrato": "socrates.webp"
+  },
+  "platon": {
+    "nombre": "Platón",
+    "nacimiento": -427,
+    "muerte": -347,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía clásica",
+    "color": 3,
+    "temas": [
+      4,
+      5,
+      6
+    ],
+    "alias": "",
+    "pregunta": "¿Qué tienen en común las cosas justas?",
+    "texto": "Las acciones particulares cambian, pero la Idea de Justicia permite reconocer lo que tienen en común. Platón distingue el conocimiento inteligible de la opinión sobre lo sensible.",
+    "comparacion": "Platón aprendió de Sócrates y enseñó a Aristóteles en la Academia. Los tres aparecen en el temario, aunque Sócrates y Aristóteles nunca coincidieron en vida.",
+    "retrato": "platon.webp"
+  },
+  "diogenes": {
+    "nombre": "Diógenes",
+    "nacimiento": -412,
+    "muerte": -323,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Cinismo",
+    "color": 4,
+    "temas": [
+      7
+    ],
+    "alias": "de sinope",
+    "pregunta": "Vivir con lo necesario",
+    "texto": "Diógenes de Sinope cuestionó las convenciones de la ciudad mediante su forma de vida. El cinismo buscaba la independencia frente a la riqueza, el prestigio y las necesidades artificiales.",
+    "comparacion": "¿De qué cosas podrías prescindir para depender menos de la opinión ajena?",
+    "retrato": ""
+  },
+  "aristoteles": {
+    "nombre": "Aristóteles",
+    "nacimiento": -384,
+    "muerte": -322,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía clásica",
+    "color": 3,
+    "temas": [
+      4,
+      5,
+      6
+    ],
+    "alias": "",
+    "pregunta": "De la experiencia al concepto",
+    "texto": "Al percibir y recordar seres concretos adquirimos experiencia. Mediante la abstracción, el entendimiento capta lo universal en los individuos.",
+    "comparacion": "Aristóteles estudió en la Academia de Platón. Para comparar a ambos, piensa dónde buscaría cada uno lo que comparten todos los caballos.",
+    "retrato": "aristoteles.webp"
+  },
+  "pirron": {
+    "nombre": "Pirrón",
+    "nacimiento": -360,
+    "muerte": -270,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Escepticismo",
+    "color": 5,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Suspender el juicio",
+    "texto": "La tradición escéptica vinculada a Pirrón de Elis invita a suspender el juicio cuando no hay razones decisivas para elegir entre dos posiciones.",
+    "comparacion": "¿Por qué podría aportar tranquilidad reconocer que no podemos resolver una disputa?",
+    "retrato": ""
+  },
+  "epicuro": {
+    "nombre": "Epicuro",
+    "nacimiento": -341,
+    "muerte": -270,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Epicureísmo",
+    "color": 6,
+    "temas": [
+      7
+    ],
+    "alias": "de samos",
+    "pregunta": "El Jardín y la vida feliz",
+    "texto": "En el Jardín, Epicuro enseñó a distinguir los deseos naturales y necesarios de los que generan inquietud. La amistad y la reflexión ayudan a vivir sin temor y a disfrutar de placeres sencillos.",
+    "comparacion": "Lucrecio llevó a Roma la explicación atomista de la naturaleza que Epicuro había recibido de la tradición de Demócrito.",
+    "retrato": "epicuro.webp"
+  },
+  "zenon-de-citio": {
+    "nombre": "Zenón de Citio",
+    "nacimiento": -334,
+    "muerte": -262,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Estoicismo",
+    "color": 7,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "La escuela del Pórtico",
+    "texto": "Zenón enseñó en un pórtico de Atenas, la Stoa. Para los estoicos, vivir bien consiste en orientar nuestras decisiones de acuerdo con la razón y la naturaleza.",
+    "comparacion": "Compara a los dos Zenones. El de Elea estudió el movimiento. El de Citio fundó el estoicismo.",
+    "retrato": ""
+  },
+  "ciceron": {
+    "nombre": "Cicerón",
+    "nacimiento": -106,
+    "muerte": -43,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía romana",
+    "color": 8,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Filosofar en latín",
+    "texto": "Cicerón trasladó al latín los debates entre escuelas griegas y reflexionó sobre los deberes de quienes participan en la vida pública.",
+    "comparacion": "En Sobre los deberes se pregunta si lo que parece útil puede estar en conflicto con lo moralmente honesto.",
+    "retrato": ""
+  },
+  "lucrecio": {
+    "nombre": "Lucrecio",
+    "nacimiento": -99,
+    "muerte": -55,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Epicureísmo",
+    "color": 6,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "La naturaleza en verso",
+    "texto": "En Sobre la naturaleza de las cosas, Lucrecio expuso la física de Epicuro en un poema latino. Explicar los fenómenos mediante átomos y vacío debía ayudar a vencer el miedo a los dioses y a la muerte.",
+    "comparacion": "Sigue el recorrido del atomismo desde Demócrito hasta Epicuro y Lucrecio.",
+    "retrato": ""
+  },
+  "filon": {
+    "nombre": "Filón",
+    "nacimiento": -20,
+    "muerte": 50,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Judaísmo helenístico",
+    "color": 9,
+    "temas": [
+      7
+    ],
+    "alias": "de alejandria",
+    "pregunta": "Alejandría y la tradición bíblica",
+    "texto": "Filón de Alejandría empleó conceptos de la filosofía griega para interpretar las Escrituras judías. La lectura alegórica le permitía buscar un sentido filosófico en los relatos bíblicos.",
+    "comparacion": "¿Qué posibilidades abre interpretar un relato en varios niveles?",
+    "retrato": ""
+  },
+  "seneca": {
+    "nombre": "Séneca",
+    "nacimiento": -4,
+    "muerte": 65,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Estoicismo",
+    "color": 7,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "¿Cómo empleamos el tiempo?",
+    "texto": "Para Séneca, las ocupaciones, la ambición y el deseo de agradar pueden consumir nuestra vida sin que lleguemos a decidir cómo queremos vivirla. La filosofía ayuda a examinar nuestras prioridades.",
+    "comparacion": "Piensa en una jornada muy ocupada. ¿En qué se distingue estar ocupado de aprovechar el tiempo?",
+    "retrato": "seneca.webp"
+  },
+  "epicteto": {
+    "nombre": "Epicteto",
+    "nacimiento": 50,
+    "muerte": 135,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Estoicismo",
+    "color": 7,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Lo que depende de nosotros",
+    "texto": "Epicteto distingue nuestros juicios y decisiones de lo que escapa a nuestro control, como la fama o la reacción de los demás. Esa distinción orienta la práctica de la libertad interior.",
+    "comparacion": "Al preparar un examen, ¿qué decisiones dependen de ti y qué resultados no puedes garantizar?",
+    "retrato": ""
+  },
+  "marco-aurelio": {
+    "nombre": "Marco Aurelio",
+    "nacimiento": 121,
+    "muerte": 180,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Estoicismo",
+    "color": 7,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "El ejercicio de la filosofía",
+    "texto": "En sus Meditaciones, el emperador Marco Aurelio se recuerda a sí mismo que debe examinar sus juicios y cumplir sus deberes hacia los demás.",
+    "comparacion": "Un antiguo esclavo, Epicteto, y un emperador compartieron la tradición estoica. ¿Cómo entiende cada uno la libertad?",
+    "retrato": ""
+  },
+  "plotino": {
+    "nombre": "Plotino",
+    "nacimiento": 204,
+    "muerte": 270,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Neoplatonismo",
+    "color": 10,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Del Uno a la multiplicidad",
+    "texto": "Plotino sitúa el Uno en el origen de todo. De él procede la Inteligencia, donde se encuentran las formas inteligibles, y de la Inteligencia procede el Alma.",
+    "comparacion": "El neoplatonismo de Plotino ayudará a Agustín a pensar una realidad que no sea corporal.",
+    "retrato": "plotino.webp"
+  },
+  "porfirio": {
+    "nombre": "Porfirio",
+    "nacimiento": 234,
+    "muerte": 305,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Neoplatonismo",
+    "color": 10,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Ordenar una obra filosófica",
+    "texto": "Porfirio fue discípulo de Plotino. Organizó sus escritos en seis grupos de nueve tratados, las Enéadas. También escribió una introducción a las Categorías de Aristóteles.",
+    "comparacion": "¿Qué papel desempeñan los discípulos en la conservación y transmisión de las ideas?",
+    "retrato": ""
+  },
+  "agustin": {
+    "nombre": "Agustín",
+    "nacimiento": 354,
+    "muerte": 430,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Cristianismo",
+    "color": 11,
+    "temas": [
+      7
+    ],
+    "alias": "de hipona",
+    "pregunta": "La búsqueda interior",
+    "texto": "Agustín de Hipona incorporó ideas del platonismo a su reflexión cristiana. La búsqueda de una verdad que no cambia lo lleva de la experiencia exterior a la interioridad y de esta a Dios.",
+    "comparacion": "Fue contemporáneo de Hipatia. En tus apuntes, los dos marcan el paso de la filosofía antigua a la medieval.",
+    "retrato": "agustin.webp"
+  },
+  "hipatia": {
+    "nombre": "Hipatia",
+    "nacimiento": 370,
+    "muerte": 415,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Neoplatonismo",
+    "color": 10,
+    "temas": [
+      7
+    ],
+    "alias": "de alejandria",
+    "pregunta": "La enseñanza en Alejandría",
+    "texto": "Hipatia de Alejandría fue matemática y filósofa neoplatónica. Enseñó filosofía y ciencias en una ciudad atravesada por conflictos políticos y religiosos. Fue asesinada en el año 415.",
+    "comparacion": "Su nacimiento se sitúa entre 350 y 370. Su trayectoria muestra que la enseñanza filosófica griega seguía viva en tiempos de Agustín.",
+    "retrato": "hipatia.webp"
+  },
+  "tertuliano": {
+    "nombre": "Tertuliano",
+    "nacimiento": 160,
+    "muerte": 220,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Cristianismo",
+    "color": 11,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "La revelación y la filosofía",
+    "texto": "Tertuliano desconfía de que las categorías de las escuelas griegas permitan determinar el contenido de la fe cristiana. La revelación constituye su punto de partida.",
+    "comparacion": "Compara su actitud ante la filosofía con la de Agustín.",
+    "retrato": ""
+  },
+  "boecio": {
+    "nombre": "Boecio",
+    "nacimiento": 480,
+    "muerte": 524,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Tradición latina",
+    "color": 0,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "¿Existen los universales?",
+    "texto": "Boecio tradujo y comentó obras de lógica de Aristóteles y estudió la introducción de Porfirio a las categorías.",
+    "comparacion": "Cuando decimos «ser humano», ¿nombramos una realidad común o una manera de clasificar individuos?",
+    "retrato": ""
+  },
+  "avicena": {
+    "nombre": "Avicena",
+    "nacimiento": 980,
+    "muerte": 1037,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Filosofía islámica",
+    "color": 7,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Esencia y existencia",
+    "texto": "Avicena distingue entre comprender qué es algo y saber si existe. Los seres posibles dependen de una causa para existir.",
+    "comparacion": "¿Podemos definir una criatura imaginaria sin creer que existe?",
+    "retrato": "avicena.webp"
+  },
+  "anselmo": {
+    "nombre": "Anselmo",
+    "nacimiento": 1033,
+    "muerte": 1109,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Escolástica",
+    "color": 2,
+    "temas": [
+      7
+    ],
+    "alias": "de Canterbury",
+    "pregunta": "La fe que busca comprender",
+    "texto": "Anselmo de Canterbury parte de la fe e intenta entender racionalmente aquello en lo que cree. En el Proslogion examina el concepto de Dios.",
+    "comparacion": "Relaciona su proyecto con el de Agustín. ¿En qué momento interviene la razón?",
+    "retrato": ""
+  },
+  "averroes": {
+    "nombre": "Averroes",
+    "nacimiento": 1126,
+    "muerte": 1198,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía islámica",
+    "color": 7,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Aristóteles en Córdoba",
+    "texto": "Averroes comentó la obra de Aristóteles y defendió el estudio filosófico. Cuando una demostración entra en conflicto con una lectura literal de la revelación, cabe revisar la interpretación del texto.",
+    "comparacion": "¿Qué distingue una contradicción real de un conflicto entre interpretaciones?",
+    "retrato": "averroes.webp"
+  },
+  "maimonides": {
+    "nombre": "Maimónides",
+    "nacimiento": 1138,
+    "muerte": 1204,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Filosofía judía",
+    "color": 8,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Interpretar las Escrituras",
+    "texto": "En la Guía de perplejos, Maimónides aborda las dificultades de quien conoce la filosofía y desea comprender la tradición judía.",
+    "comparacion": "Si un texto atribuye manos a Dios, ¿qué sucede al interpretarlo literalmente?",
+    "retrato": ""
+  },
+  "tomas-de-aquino": {
+    "nombre": "Tomás de Aquino",
+    "nacimiento": 1225,
+    "muerte": 1274,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Escolástica",
+    "color": 2,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Dos vías hacia la verdad",
+    "texto": "Tomás distingue lo que la razón puede demostrar de los misterios que conocemos por revelación. Si ambas proceden de Dios, una demostración válida y una verdad revelada deben ser compatibles.",
+    "comparacion": "Compara la influencia de Aristóteles en Tomás con la de Platón en Agustín.",
+    "retrato": "tomas-de-aquino.webp"
+  },
+  "guillermo-de-ockham": {
+    "nombre": "Guillermo de Ockham",
+    "nacimiento": 1287,
+    "muerte": 1347,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Escolástica",
+    "color": 2,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "Los límites de la demostración",
+    "texto": "Ockham examina qué conclusiones sobre Dios pueden justificarse mediante argumentos. Restringe el alcance de las pruebas filosóficas en cuestiones de fe.",
+    "comparacion": "¿Es lo mismo aceptar una proposición por fe que haberla demostrado?",
+    "retrato": "guillermo-de-ockham.webp"
+  },
+  "petrarca": {
+    "nombre": "Petrarca",
+    "nacimiento": 1304,
+    "muerte": 1374,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Humanismo",
+    "color": 12,
+    "temas": [
+      8
+    ],
+    "alias": "Francesco",
+    "pregunta": "El regreso a los clásicos",
+    "texto": "Francesco Petrarca recuperó textos antiguos y encontró en ellos interlocutores para pensar la formación personal y la vida moral.",
+    "comparacion": "¿Qué puede enseñarnos la lectura de un autor de otro siglo sobre nuestra propia vida?",
+    "retrato": ""
+  },
+  "christine-de-pizan": {
+    "nombre": "Christine de Pizan",
+    "nacimiento": 1364,
+    "muerte": 1430,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Querella de las mujeres",
+    "color": 3,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "La ciudad de las damas",
+    "texto": "Christine reunió historias de mujeres sabias y creadoras para examinar los prejuicios que las presentaban como inferiores.",
+    "comparacion": "¿Cómo afecta el acceso desigual a la educación a lo que consideramos una capacidad natural?",
+    "retrato": "christine-de-pizan.webp"
+  },
+  "copernico": {
+    "nombre": "Copérnico",
+    "nacimiento": 1473,
+    "muerte": 1543,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Revolución científica",
+    "color": 1,
+    "temas": [
+      8
+    ],
+    "alias": "Nicolás",
+    "pregunta": "Una Tierra en movimiento",
+    "texto": "Nicolás Copérnico explicó los movimientos aparentes de los astros situando a la Tierra entre los planetas que giran alrededor del Sol.",
+    "comparacion": "¿Cómo puede cambiar una explicación cuando cambia el punto de vista del observador?",
+    "retrato": "copernico.webp"
+  },
+  "martin-lutero": {
+    "nombre": "Martín Lutero",
+    "nacimiento": 1483,
+    "muerte": 1546,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Reforma",
+    "color": 5,
+    "temas": [
+      8
+    ],
+    "alias": "",
+    "pregunta": "La cuestión de la autoridad",
+    "texto": "La controversia sobre las indulgencias y la autoridad religiosa impulsó la Reforma. La lectura de las Escrituras adquirió una nueva importancia.",
+    "comparacion": "Cuando dos autoridades discrepan, ¿qué criterio permite decidir?",
+    "retrato": ""
+  },
+  "francis-bacon": {
+    "nombre": "Francis Bacon",
+    "nacimiento": 1561,
+    "muerte": 1626,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Método científico",
+    "color": 0,
+    "temas": [
+      8
+    ],
+    "alias": "",
+    "pregunta": "La inducción",
+    "texto": "Bacon propuso comparar casos y buscar también aquellos en que un fenómeno no se produce. Los prejuicios del investigador pueden desviar la observación.",
+    "comparacion": "¿Por qué conviene buscar casos que pongan en duda nuestra primera explicación?",
+    "retrato": ""
+  },
+  "galileo": {
+    "nombre": "Galileo",
+    "nacimiento": 1564,
+    "muerte": 1642,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Revolución científica",
+    "color": 1,
+    "temas": [
+      8
+    ],
+    "alias": "Galilei",
+    "pregunta": "Observar y medir",
+    "texto": "Galileo combinó matemáticas, observación y experimentación. Las lunas que descubrió alrededor de Júpiter mostraron que había centros de movimiento distintos de la Tierra.",
+    "comparacion": "¿En qué se diferencia observar un fenómeno de diseñar un experimento?",
+    "retrato": "galileo.webp"
+  },
+  "kepler": {
+    "nombre": "Kepler",
+    "nacimiento": 1571,
+    "muerte": 1630,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Revolución científica",
+    "color": 1,
+    "temas": [
+      8
+    ],
+    "alias": "Johannes",
+    "pregunta": "Las órbitas planetarias",
+    "texto": "Johannes Kepler utilizó observaciones astronómicas para establecer que las órbitas planetarias son elípticas.",
+    "comparacion": "¿Qué debe hacer un investigador cuando las mediciones contradicen su modelo?",
+    "retrato": ""
+  },
+  "hobbes": {
+    "nombre": "Hobbes",
+    "nacimiento": 1588,
+    "muerte": 1679,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Contractualismo",
+    "color": 2,
+    "temas": [
+      10
+    ],
+    "alias": "Thomas",
+    "pregunta": "Un pacto para vivir seguros",
+    "texto": "Para Thomas Hobbes, la ausencia de un poder común hace que incluso los fuertes vivan bajo amenaza. El pacto autoriza al soberano a imponer la paz.",
+    "comparacion": "¿Qué estaría dispuesto a ceder un individuo a cambio de seguridad?",
+    "retrato": "hobbes.webp"
+  },
+  "descartes": {
+    "nombre": "Descartes",
+    "nacimiento": 1596,
+    "muerte": 1650,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Racionalismo",
+    "color": 6,
+    "temas": [
+      8
+    ],
+    "alias": "René",
+    "pregunta": "Una certeza que resiste la duda",
+    "texto": "René Descartes somete sus creencias a la duda metódica. Incluso si se equivoca en todo, el propio acto de dudar confirma su existencia como ser pensante.",
+    "comparacion": "¿Por qué la hipótesis del genio maligno refuerza la primera certeza?",
+    "retrato": "descartes.webp"
+  },
+  "locke": {
+    "nombre": "Locke",
+    "nacimiento": 1632,
+    "muerte": 1704,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Empirismo",
+    "color": 1,
+    "temas": [
+      8,
+      10
+    ],
+    "alias": "John",
+    "pregunta": "Experiencia y derechos",
+    "texto": "John Locke explica el origen de las ideas mediante la sensación y la reflexión. En política defiende un poder limitado que debe proteger derechos anteriores al gobierno.",
+    "comparacion": "Compara su crítica de las ideas innatas con su defensa de los derechos naturales. ¿Hablan ambas del mismo problema?",
+    "retrato": "locke.webp"
+  },
+  "spinoza": {
+    "nombre": "Spinoza",
+    "nacimiento": 1632,
+    "muerte": 1677,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Racionalismo",
+    "color": 6,
+    "temas": [
+      8
+    ],
+    "alias": "Baruch",
+    "pregunta": "Dios o la naturaleza",
+    "texto": "Para Baruch Spinoza existe una única sustancia. El pensamiento y la extensión son atributos de esa realidad y cada cosa particular es un modo de ella.",
+    "comparacion": "¿En qué sentido podemos ser libres si todo ocurre necesariamente?",
+    "retrato": "spinoza.webp"
+  },
+  "newton": {
+    "nombre": "Newton",
+    "nacimiento": 1643,
+    "muerte": 1727,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Revolución científica",
+    "color": 1,
+    "temas": [
+      8
+    ],
+    "alias": "Isaac",
+    "pregunta": "Una ley para el cielo y la Tierra",
+    "texto": "Isaac Newton explica mediante la gravitación universal tanto la caída de un objeto como el movimiento orbital de la Luna.",
+    "comparacion": "¿Por qué el éxito de la física llevó a Kant a preguntar por la posibilidad de leyes necesarias?",
+    "retrato": "newton.webp"
+  },
+  "leibniz": {
+    "nombre": "Leibniz",
+    "nacimiento": 1646,
+    "muerte": 1716,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Racionalismo",
+    "color": 6,
+    "temas": [
+      8
+    ],
+    "alias": "Gottfried Wilhelm",
+    "pregunta": "Las mónadas",
+    "texto": "Leibniz concibe una pluralidad de sustancias simples. La armonía preestablecida por Dios explica la correspondencia entre sus estados.",
+    "comparacion": "¿En qué se diferencia una verdad de razón de una verdad de hecho?",
+    "retrato": ""
+  },
+  "poulain-de-la-barre": {
+    "nombre": "Poulain de la Barre",
+    "nacimiento": 1648,
+    "muerte": 1723,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Igualdad y educación",
+    "color": 3,
+    "temas": [
+      12
+    ],
+    "alias": "François",
+    "pregunta": "Dudar del prejuicio",
+    "texto": "François Poulain de la Barre aplicó la duda cartesiana a la supuesta inferioridad intelectual de las mujeres. La costumbre puede adquirir la apariencia de una verdad evidente.",
+    "comparacion": "¿Qué tendríamos que comprobar antes de atribuir una diferencia a la naturaleza?",
+    "retrato": ""
+  },
+  "mary-astell": {
+    "nombre": "Mary Astell",
+    "nacimiento": 1666,
+    "muerte": 1731,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Igualdad y educación",
+    "color": 3,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "La educación de las mujeres",
+    "texto": "Astell defendió que las mujeres debían disponer de tiempo e instituciones para desarrollar su juicio racional y examinó las relaciones de poder dentro del matrimonio.",
+    "comparacion": "¿Cómo se aprende a decidir cuando la educación prepara para obedecer?",
+    "retrato": ""
+  },
+  "berkeley": {
+    "nombre": "Berkeley",
+    "nacimiento": 1685,
+    "muerte": 1753,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Empirismo",
+    "color": 1,
+    "temas": [
+      8
+    ],
+    "alias": "George",
+    "pregunta": "Ser es ser percibido",
+    "texto": "George Berkeley analiza los objetos sensibles como conjuntos de cualidades percibidas. La percepción divina garantiza su continuidad cuando nadie los observa.",
+    "comparacion": "¿Qué conocemos de una manzana si dejamos de lado su color, textura, olor y sabor?",
+    "retrato": ""
+  },
+  "hume": {
+    "nombre": "Hume",
+    "nacimiento": 1711,
+    "muerte": 1776,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Empirismo",
+    "color": 1,
+    "temas": [
+      8,
+      9
+    ],
+    "alias": "David",
+    "pregunta": "El hábito y la causalidad",
+    "texto": "David Hume distingue impresiones e ideas. Al observar dos sucesos que se repiten juntos adquirimos la expectativa de que seguirán unidos.",
+    "comparacion": "¿En qué impresión encontramos la necesidad de que el segundo acontecimiento suceda?",
+    "retrato": "hume.webp"
+  },
+  "rousseau": {
+    "nombre": "Rousseau",
+    "nacimiento": 1712,
+    "muerte": 1778,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Contractualismo",
+    "color": 2,
+    "temas": [
+      10
+    ],
+    "alias": "Jean-Jacques",
+    "pregunta": "La voluntad general",
+    "texto": "Jean-Jacques Rousseau distingue la suma de intereses particulares de aquello que conviene a todos como ciudadanos. La libertad política exige participar en la elaboración de las leyes.",
+    "comparacion": "¿Una mayoría puede votar a favor de una medida contraria al bien común?",
+    "retrato": "rousseau.webp"
+  },
+  "kant": {
+    "nombre": "Kant",
+    "nacimiento": 1724,
+    "muerte": 1804,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Criticismo",
+    "color": 5,
+    "temas": [
+      9
+    ],
+    "alias": "Immanuel",
+    "pregunta": "Las condiciones del conocimiento",
+    "texto": "Immanuel Kant investiga qué aporta el sujeto a la experiencia. El espacio, el tiempo y las categorías permiten conocer fenómenos. En ética sitúa la autonomía en el centro de la moral.",
+    "comparacion": "Compara la causalidad como hábito en Hume y como condición de la experiencia en Kant.",
+    "retrato": "kant.webp"
+  },
+  "olympe-de-gouges": {
+    "nombre": "Olympe de Gouges",
+    "nacimiento": 1748,
+    "muerte": 1793,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Igualdad y ciudadanía",
+    "color": 3,
+    "temas": [
+      10,
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿Quién puede ser ciudadana?",
+    "texto": "La Declaración de los Derechos de la Mujer y de la Ciudadana de 1791 reclama que las mujeres puedan participar en la elaboración de las leyes que deben obedecer.",
+    "comparacion": "¿Qué contradicción encuentra en la proclamación revolucionaria de derechos universales?",
+    "retrato": "olympe-de-gouges.webp"
+  },
+  "mary-wollstonecraft": {
+    "nombre": "Mary Wollstonecraft",
+    "nacimiento": 1759,
+    "muerte": 1797,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Igualdad y ciudadanía",
+    "color": 3,
+    "temas": [
+      10,
+      12
+    ],
+    "alias": "",
+    "pregunta": "Educar para la autonomía",
+    "texto": "Wollstonecraft cuestiona la educación orientada a complacer a los demás. La autonomía requiere formación intelectual e independencia material.",
+    "comparacion": "Compara su defensa de la educación con la reivindicación de ciudadanía de Olympe de Gouges.",
+    "retrato": "mary-wollstonecraft.webp"
+  },
+  "hegel": {
+    "nombre": "Hegel",
+    "nacimiento": 1770,
+    "muerte": 1831,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Idealismo alemán",
+    "color": 2,
+    "temas": [
+      11
+    ],
+    "alias": "Georg Wilhelm Friedrich",
+    "pregunta": "La historia y sus contradicciones",
+    "texto": "Hegel interpreta la historia como un proceso en el que se desarrolla la conciencia de la libertad. Los conflictos internos ayudan a explicar la transformación de las formas de vida.",
+    "comparacion": "¿Qué conserva Marx de la dialéctica de Hegel y qué cambia al partir de las condiciones materiales?",
+    "retrato": "hegel.webp"
+  },
+  "schopenhauer": {
+    "nombre": "Schopenhauer",
+    "nacimiento": 1788,
+    "muerte": 1860,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Voluntad y vida",
+    "color": 0,
+    "temas": [
+      11
+    ],
+    "alias": "Arthur",
+    "pregunta": "El deseo y el sufrimiento",
+    "texto": "Para Schopenhauer, la voluntad se manifiesta como un impulso incesante. Apenas se satisface un deseo, aparece otro o sobreviene el aburrimiento.",
+    "comparacion": "Contrasta la renuncia al deseo con la afirmación de la vida que propone Nietzsche.",
+    "retrato": "schopenhauer.webp"
+  },
+  "sojourner-truth": {
+    "nombre": "Sojourner Truth",
+    "nacimiento": 1797,
+    "muerte": 1883,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Abolicionismo",
+    "color": 7,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿A quién incluye el feminismo?",
+    "texto": "Sojourner Truth denunció a la vez la esclavitud y la subordinación de las mujeres. Su experiencia cuestionaba la idea de que todas compartieran la misma situación.",
+    "comparacion": "¿A quién deja fuera una definición de feminidad basada en la fragilidad y la dependencia?",
+    "retrato": "sojourner-truth.webp"
+  },
+  "feuerbach": {
+    "nombre": "Feuerbach",
+    "nacimiento": 1804,
+    "muerte": 1872,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Materialismo",
+    "color": 8,
+    "temas": [
+      11
+    ],
+    "alias": "Ludwig",
+    "pregunta": "La religión como proyección",
+    "texto": "Ludwig Feuerbach interpreta los atributos divinos como cualidades humanas idealizadas que acabamos considerando ajenas a nosotros.",
+    "comparacion": "Marx añade una pregunta. ¿Qué condiciones de vida hacen necesaria esa proyección?",
+    "retrato": ""
+  },
+  "john-stuart-mill": {
+    "nombre": "John Stuart Mill",
+    "nacimiento": 1806,
+    "muerte": 1873,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Liberalismo",
+    "color": 5,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "Libertad e igualdad jurídica",
+    "texto": "Mill defendió el sufragio femenino y criticó que las leyes limitaran de antemano el desarrollo de las capacidades de una parte de la población.",
+    "comparacion": "Relaciona sus argumentos con el trabajo intelectual y político de Harriet Taylor.",
+    "retrato": "john-stuart-mill.webp"
+  },
+  "harriet-taylor": {
+    "nombre": "Harriet Taylor",
+    "nacimiento": 1807,
+    "muerte": 1858,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Liberalismo",
+    "color": 5,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "La emancipación de las mujeres",
+    "texto": "Harriet Taylor Mill defendió el acceso de las mujeres al voto, la educación y el empleo. Su colaboración intelectual con John Stuart Mill vinculó libertad individual e igualdad civil.",
+    "comparacion": "¿Qué libertad de elección existe cuando una persona depende económicamente de otra?",
+    "retrato": ""
+  },
+  "karl-marx": {
+    "nombre": "Karl Marx",
+    "nacimiento": 1818,
+    "muerte": 1883,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Materialismo histórico",
+    "color": 1,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "El trabajo y la alienación",
+    "texto": "El trabajo permite transformar el mundo y desarrollar nuestras capacidades. Cuando otros controlan el producto y la actividad, el trabajador puede experimentar ambos como algo ajeno.",
+    "comparacion": "¿Qué relación existe entre propiedad de los medios de producción y poder de decisión?",
+    "retrato": "karl-marx.webp"
+  },
+  "nietzsche": {
+    "nombre": "Nietzsche",
+    "nacimiento": 1844,
+    "muerte": 1900,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Genealogía",
+    "color": 6,
+    "temas": [
+      11
+    ],
+    "alias": "Friedrich",
+    "pregunta": "¿Quién decide qué es bueno?",
+    "texto": "Friedrich Nietzsche investiga el origen de las valoraciones morales y pregunta qué formas de vida favorecen. La genealogía estudia cómo cambian el significado y la función de los valores.",
+    "comparacion": "Compara su crítica del resentimiento con la crítica marxista de la ideología.",
+    "retrato": "nietzsche.webp"
+  },
+  "sigmund-freud": {
+    "nombre": "Sigmund Freud",
+    "nacimiento": 1856,
+    "muerte": 1939,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Psicoanálisis",
+    "color": 8,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "La sospecha sobre la conciencia",
+    "texto": "Freud estudia la intervención de deseos y conflictos inconscientes en actos que creemos controlar. Sueños y lapsus pueden ofrecer indicios de esos procesos.",
+    "comparacion": "Marx, Nietzsche y Freud sospechan de las apariencias. ¿Dónde busca cada uno la explicación?",
+    "retrato": "sigmund-freud.webp"
+  },
+  "clara-campoamor": {
+    "nombre": "Clara Campoamor",
+    "nacimiento": 1888,
+    "muerte": 1972,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Sufragismo",
+    "color": 6,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "El voto en España",
+    "texto": "Campoamor defendió el derecho de las mujeres al voto en las Cortes constituyentes de 1931. La ciudadanía política debía reconocerse con independencia de las previsiones electorales.",
+    "comparacion": "¿Puede aplazarse un derecho por temor al uso que hagan de él quienes lo reciben?",
+    "retrato": ""
+  },
+  "jean-paul-sartre": {
+    "nombre": "Jean-Paul Sartre",
+    "nacimiento": 1905,
+    "muerte": 1980,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Existencialismo",
+    "color": 2,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "La existencia precede a la esencia",
+    "texto": "Sartre sostiene que ningún modelo previo decide por completo quiénes seremos. Nuestras elecciones contribuyen a definirnos y nos hacen responsables.",
+    "comparacion": "Compara la libertad existencial con la atención que Beauvoir presta a las condiciones concretas en que elegimos.",
+    "retrato": "jean-paul-sartre.webp"
+  },
+  "simone-de-beauvoir": {
+    "nombre": "Simone de Beauvoir",
+    "nacimiento": 1908,
+    "muerte": 1986,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Existencialismo",
+    "color": 2,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿Qué es una mujer?",
+    "texto": "En El segundo sexo, Beauvoir examina cómo se aprende la feminidad y cómo el varón se ha presentado como sujeto universal. La libertad siempre se ejerce en una situación concreta.",
+    "comparacion": "¿Qué diferencia hay entre disponer de un derecho y poder ejercerlo?",
+    "retrato": "simone-de-beauvoir.webp"
+  },
+  "betty-friedan": {
+    "nombre": "Betty Friedan",
+    "nacimiento": 1921,
+    "muerte": 2006,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Feminismo liberal",
+    "color": 1,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "El malestar doméstico",
+    "texto": "Friedan investigó el malestar de mujeres estadounidenses de clase media educadas para buscar su realización exclusivamente en el hogar.",
+    "comparacion": "¿Cuándo deja de parecer individual un problema que se repite en muchas vidas?",
+    "retrato": "betty-friedan.webp"
+  },
+  "luce-irigaray": {
+    "nombre": "Luce Irigaray",
+    "nacimiento": 1930,
+    "muerte": null,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Feminismo de la diferencia",
+    "color": 3,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "La diferencia sexual",
+    "texto": "Irigaray cuestiona que un modelo masculino de sujeto se presente como medida universal de lo humano.",
+    "comparacion": "¿Cómo reconocer diferencias sin convertirlas en destinos obligatorios?",
+    "retrato": ""
+  },
+  "carla-lonzi": {
+    "nombre": "Carla Lonzi",
+    "nacimiento": 1931,
+    "muerte": 1982,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Feminismo de la diferencia",
+    "color": 3,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿Iguales a quién?",
+    "texto": "Lonzi cuestiona que la emancipación consista en incorporarse a un modelo de vida definido por otros. Destaca la autonomía y la reflexión compartida entre mujeres.",
+    "comparacion": "¿Qué cambia si también se discute el criterio que sirve para medir la igualdad?",
+    "retrato": ""
+  },
+  "kate-millett": {
+    "nombre": "Kate Millett",
+    "nacimiento": 1934,
+    "muerte": 2017,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Feminismo radical",
+    "color": 0,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "Política sexual",
+    "texto": "Millett analiza cómo se reproducen relaciones de poder en la familia, la sexualidad y la literatura. El ámbito privado también puede ser objeto de análisis político.",
+    "comparacion": "¿Qué relaciones de autoridad quedan ocultas al separar lo público y lo privado?",
+    "retrato": ""
+  },
+  "shulamith-firestone": {
+    "nombre": "Shulamith Firestone",
+    "nacimiento": 1945,
+    "muerte": 2012,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Feminismo radical",
+    "color": 0,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "La organización de la reproducción",
+    "texto": "Firestone investiga la relación entre desigualdad sexual, reproducción y organización familiar. Propone transformar las condiciones materiales que generan dependencia.",
+    "comparacion": "¿Qué parte del reparto de los cuidados depende de decisiones sociales?",
+    "retrato": ""
+  },
+  "martha-nussbaum": {
+    "nombre": "Martha Nussbaum",
+    "nacimiento": 1947,
+    "muerte": null,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Capacidades",
+    "color": 12,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿Qué puede hacer cada persona?",
+    "texto": "El enfoque de las capacidades evalúa si cada persona tiene oportunidades reales de cuidar su salud, educarse, elegir sus proyectos y participar en la vida pública.",
+    "comparacion": "¿Qué habría que observar para saber si dos estudiantes disponen de la misma oportunidad de aprender?",
+    "retrato": "martha-nussbaum.webp"
+  },
+  "judith-butler": {
+    "nombre": "Judith Butler",
+    "nacimiento": 1956,
+    "muerte": null,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Teoría queer",
+    "color": 5,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "La performatividad del género",
+    "texto": "Butler analiza cómo la reiteración de normas y prácticas produce la apariencia de una identidad estable. También examina cómo clasificamos los cuerpos.",
+    "comparacion": "¿Qué relación encuentras entre la repetición de normas y la idea de llegar a ser mujer en Beauvoir?",
+    "retrato": ""
+  },
+  "kimberle-crenshaw": {
+    "nombre": "Kimberlé Crenshaw",
+    "nacimiento": 1959,
+    "muerte": null,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Interseccionalidad",
+    "color": 13,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "Cruces de desigualdad",
+    "texto": "Crenshaw muestra que estudiar por separado el racismo y el sexismo puede dejar fuera experiencias específicas de discriminación de las mujeres negras.",
+    "comparacion": "Vuelve al discurso de Sojourner Truth. ¿Qué experiencia resulta difícil explicar si analizamos una sola desigualdad?",
+    "retrato": ""
+  },
+  "elizabeth-cady-stanton": {
+    "nombre": "Elizabeth Cady Stanton",
+    "nacimiento": 1815,
+    "muerte": 1902,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Sufragismo",
+    "color": 6,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "La Declaración de Sentimientos",
+    "texto": "En 1848, Elizabeth Cady Stanton participó en la organización de la convención de Seneca Falls y en la redacción de la Declaración de Sentimientos. El documento denunció las restricciones civiles y políticas que sufrían las mujeres.",
+    "comparacion": "Compara el uso del lenguaje de la independencia estadounidense en Seneca Falls con la revisión de la Declaración francesa que propuso Olympe de Gouges.",
+    "retrato": ""
+  },
+  "homero": {
+    "nombre": "Homero",
+    "nacimiento": -760,
+    "muerte": null,
+    "aproximada": true,
+    "fecha": "Siglo VIII a. C.",
+    "grupo": "Poesía griega",
+    "color": 8,
+    "temas": [
+      1
+    ],
+    "alias": "",
+    "pregunta": "Los poemas homéricos",
+    "texto": "La Ilíada y la Odisea transmiten modelos de conducta y representan a los dioses con pasiones humanas. La tradición atribuye ambos poemas a Homero.",
+    "comparacion": "El siglo indicado sitúa la composición de los poemas. La identidad y las fechas de Homero son inciertas.",
+    "retrato": ""
+  },
+  "hesiodo": {
+    "nombre": "Hesíodo",
+    "nacimiento": -700,
+    "muerte": null,
+    "aproximada": true,
+    "fecha": "Hacia 700 a. C.",
+    "grupo": "Poesía griega",
+    "color": 8,
+    "temas": [
+      1
+    ],
+    "alias": "",
+    "pregunta": "La genealogía de los dioses",
+    "texto": "En la Teogonía, Hesíodo relata el origen del cosmos a través de generaciones de divinidades. La genealogía da un orden al mundo.",
+    "comparacion": "Compara esta explicación con la búsqueda de un principio natural en Tales.",
+    "retrato": ""
+  }
+}

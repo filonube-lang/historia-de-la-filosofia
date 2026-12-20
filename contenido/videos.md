@@ -43,20 +43,20 @@ Filosofía medieval | https://youtu.be/eE5g4gedPfo
 HFIL 2BACH - 13 Dios en Agustín de Hipona | https://youtu.be/JL_FREdcygI
 HFIL 2BACH - 14 La teoría del conocimiento agustiniana | https://youtu.be/xfSAIzIgf9Y
 HFIL 2BACH - 16 La Ciudad de Dios | https://youtu.be/XETE5s61oU0
-Película ¨AGORA¨ 2009 Español 1080p | https://youtu.be/krXbpKEJHxQ
+Ágora (2009) · Película en español | https://youtu.be/krXbpKEJHxQ
 
 ## 8. Racionalismo y empirismo
 
 Galileo | https://www.youtube.com/watch?v=l59fx7p7VEo
-8 Necesidad del fundamento del conocimiento | https://youtu.be/u3lIwv6S2Ek
+Necesidad del fundamento del conocimiento | https://youtu.be/u3lIwv6S2Ek
 
 ## 9. Kant y la metafísica
 
-9 Kant y la Metafísica | https://youtu.be/piXkZVEfylg
+Kant y la metafísica | https://youtu.be/piXkZVEfylg
 
 ## 10. El proyecto ilustrado
 
-10 Proyecto ilustrado | https://youtu.be/VkyoBKHXaos
+Proyecto ilustrado | https://youtu.be/VkyoBKHXaos
 
 ## 11. Marx y Nietzsche
 

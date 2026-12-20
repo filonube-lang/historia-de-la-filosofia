@@ -1,0 +1,276 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Línea del tiempo · Historia de la Filosofía</title>
+{{FAVICON}}
+<style>
+{{ESTILOS_BASE}}
+
+body{margin:0}button,input{font:inherit;color:inherit}button{background:none;border:none;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #bc622f;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2,h3,.name{font-family:Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-.035em}
+h1{font-size:clamp(29px,3vw,48px)}h2{font-size:clamp(30px,3vw,46px)}.k{color:#f3cc8e;font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin-bottom:5px}
+main{width:min(93%,1580px);margin:26px auto 36px}.row,.tools,.links,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.row{justify-content:space-between}.tools{gap:8px}.sub{color:var(--muted);font-size:15px;margin-top:8px}
+.tabs{display:flex;background:#e8ede5;padding:4px;border-radius:8px}.tabs button,.links a{padding:9px 16px;font-weight:600;font-size:15px;border-radius:6px;color:var(--green)}.tabs [aria-pressed=true],.links a:first-child{background:#215542;color:white}.tools input{width:182px;background:var(--white);border:1px solid #bccbbf;border-radius:7px;padding:11px 12px;font-size:15px}
+.sheet{margin-top:22px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:15px 2% 13px}.legend{justify-content:center;gap:10px 24px;font-size:14px;color:#40584f}.legend span:before{content:'';display:inline-block;width:11px;height:11px;border-radius:100%;margin-right:7px;background:var(--c)}
+.g0{--c:#f5d894;--bar:#a45c17}.g1{--c:#abd9ca;--bar:#216955}.g2{--c:#d2c7ee;--bar:#685297}.g3{--c:#f6bfaa;--bar:#964826}
+#portraits{position:relative;margin:20px 6%;height:clamp(454px,54vh,570px);--size:clamp(97px,min(9.4vw,16vh),162px)}
+#portraits:before{content:'';position:absolute;inset:50% -5% auto;height:2px;background:#446e60}
+.person{position:absolute;left:var(--x);bottom:50%;transform:translateX(-50%);display:flex;align-items:center;flex-direction:column;padding:0 0 34px;width:17.3%;line-height:1.35}
+.person:nth-child(even){top:50%;bottom:auto;padding:35px 0 0}
+.person:before,.person:after{content:'';position:absolute;bottom:0;background:#77988b;height:26px;width:1px}
+.person:after{bottom:-7px;width:12px;height:12px;border:2px solid #245544;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--white)}
+.person:nth-child(even):before{top:0}.person:nth-child(even):after{top:-7px}
+.face{display:block;width:var(--size);height:var(--size);border-radius:50%;background:var(--c);overflow:hidden;transition:transform .2s;flex:none}.face img{width:100%;height:100%;object-fit:contain;object-position:center bottom;mix-blend-mode:multiply;padding:5% 3% 0}
+.name{display:block;font-size:clamp(20px,1.7vw,28px);margin:8px 0 3px;color:#173c31}.date{font-size:14px;color:#86502d;font-weight:600;font-variant-numeric:tabular-nums}
+.person:hover .face,.hit .face{transform:scale(1.055);outline:2px solid var(--bar);outline-offset:3px}.person:hover .name,.bar:hover b{text-decoration:underline;text-underline-offset:4px}
+.dim{opacity:.23}.hint{font-size:13px;color:var(--muted);text-align:center;padding-top:10px;border-top:1px solid var(--line)}
+#chart{margin:18px 0;--label:clamp(135px,16vw,240px)}.bar,.scale{display:grid;grid-template-columns:var(--label) 1fr;width:100%;align-items:center;text-align:left;padding:0;height:36px;font-size:15px}.bar:hover{background:#f4f3ed}.bar b{font-weight:550;display:flex;align-items:center;gap:10px}.bar img{width:31px;height:31px;object-fit:contain;mix-blend-mode:multiply}.track{position:relative;height:100%;background:repeating-linear-gradient(to right,#dee6dd 0 1px,transparent 1px 14.285714%)}.track i{display:block;position:absolute;top:24%;height:52%;border-radius:4px;background:var(--c);border-left:3px solid var(--bar);left:var(--l);width:var(--w);font:600 12px/1.5 "Segoe UI",sans-serif;text-align:center}.scale{font-size:13px;color:var(--muted)}.scale span{display:flex;justify-content:space-between}
+details{margin-top:20px;color:var(--green)}summary{cursor:pointer;font-weight:600}.events{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:15px}.events p{border-left:2px solid #d6aa66;padding-left:14px;font-size:15px}.events b{display:block;font:22px Georgia;margin-bottom:6px}
+dialog{background:var(--white);color:var(--ink);border:1px solid #cad6ca;border-radius:12px;width:min(94vw,620px);padding:clamp(20px,4vw,38px)}dialog::backdrop{background:#102e27a8}#close{position:absolute;right:9px;top:4px;font-size:28px}dialog .face{--size:105px}dialog h2{font-size:34px;margin-bottom:4px}dialog .k{color:#466555;font-size:12px}dialog h3{margin:22px 0 12px;font-size:26px}dialog p{font:18px/1.55 Georgia}dialog .compare{font:16px/1.5 "Segoe UI",sans-serif;background:#eff3ea;padding:14px;margin:18px 0}.links{gap:4px}.links a{text-underline-offset:3px}.links a:first-child{text-decoration:none}#status{color:#7b4123}
+@media(max-width:850px){#portraits{margin:12px auto;height:auto;display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:740px}#portraits:before{inset:0 auto 0 50%;height:auto;width:2px}.person,.person:nth-child(even){grid-column:1;grid-row:var(--r);position:relative;inset:auto;transform:none;width:100%;flex-direction:row-reverse;text-align:right;gap:12px;padding:0 28px 0 0;--size:78px}.person:nth-child(even){grid-column:2;flex-direction:row;text-align:left;padding:0 0 0 28px;transform:translateY(40px)}.person:before,.person:nth-child(even):before{top:50%;width:21px;height:1px;right:0}.person:after,.person:nth-child(even):after{top:calc(50% - 8px);right:-9px}.person:nth-child(even):before,.person:nth-child(even):after{right:auto}.person:nth-child(even):before{left:0}.person:nth-child(even):after{left:-7px}#portraits{margin-bottom:55px}.events{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){main{margin-top:18px}.sheet{padding:14px}.tools{width:100%}.tabs{width:100%}.tabs button{flex:1;padding:8px 4px}.tools input{width:100%}.legend{font-size:12px;gap:5px 12px}#portraits{display:block;margin:12px 0 12px 10px}#portraits:before{left:0}.person,.person:nth-child(even){flex-direction:row;text-align:left;transform:none;padding:7px 0 7px 24px;--size:73px}.person:before{left:0}.person:after{left:-7px}.name{font-size:22px;margin-top:0}.events{grid-template-columns:1fr}.track i{font-size:0}#chart{--label:106px}.bar{font-size:14px;height:39px}.bar img{display:none}.scale{font-size:11px}.scale span{width:calc(100% + 15px);margin-left:-7px}.scale em:nth-child(even){visibility:hidden}.scale em{font-size:10px}.track{min-width:0}.links a{padding:8px}dialog .face{--size:76px}dialog h2{font-size:28px}}
+[hidden]{display:none!important}
+.g4{--c:#f7d8ad;--bar:#ab5426}.g5{--c:#d1dfed;--bar:#395d80}.g6{--c:#f1d492;--bar:#974818}.g7{--c:#afdacc;--bar:#206b52}.g8{--c:#e4cec3;--bar:#895340}.g9{--c:#c6dcec;--bar:#385773}.g10{--c:#d6c6eb;--bar:#65418c}.g11{--c:#eabdb0;--bar:#893528}
+#stages{display:flex;gap:25px;border-bottom:1px solid var(--line);margin-top:15px}
+#stages button{padding:9px 0;color:#426458;border-bottom:3px solid transparent;font-size:16px}
+#stages button[aria-pressed=true]{color:#17372e;font-weight:650;border-color:#b26a32}
+.sheet{margin-top:13px}#status button{margin:8px 8px 2px 0;text-decoration:underline;text-underline-offset:4px}
+.person:not(:has(.face)) .name{border-bottom:5px solid var(--c);line-height:1;margin-bottom:6px}
+.person.hit .name{background:#ffefb9}
+#chart{--label:clamp(225px,25vw,300px)}.bar b{justify-content:space-between;padding-right:12px}.bar .date{font-size:13px;font-weight:400}.track{background:linear-gradient(to right,transparent 59.04%,#839788 59.04% 59.14%,transparent 59.14%),repeating-linear-gradient(to right,transparent 0 calc(4.54545% - 1px),#dee6dd calc(4.54545% - 1px) 4.54545%)}.scale span{position:relative;width:100%;margin:0}.scale em{position:absolute;font-style:normal;transform:translateX(-50%);white-space:nowrap}.scale em:first-child{left:4.545%}.scale em:nth-child(2){left:22.727%}.scale em:nth-child(3){left:40.91%}.scale em:nth-child(4){left:59.09%}.scale em:nth-child(5){left:77.18%}.scale em:nth-child(6){left:95.36%}
+.scale{position:sticky;top:0;background:var(--white);z-index:2}.bar:hover .track,.bar.hit .track{background-color:#f1f0e5}
+@media(min-width:851px){.person{width:21.5%}.person:not(:has(.face)){padding-bottom:60px}.person:nth-child(even):not(:has(.face)){padding:60px 0 0}.person:not(:has(.face)):before{height:48px}#portraits{margin:18px 7%;height:clamp(450px,52vh,560px);--size:clamp(98px,min(9.4vw,15vh),150px)}}
+@media(max-width:850px){.person{min-height:84px}#stages{gap:16px}#stages button{font-size:14px}}
+@media(max-width:680px){#stages{gap:8px}#stages button{font-size:13px;flex:1;line-height:1.3}.bar b{display:block;font-size:13px;line-height:1.2}.bar .date{display:block;font-size:10px}#chart{--label:116px}.bar{height:44px}.scale em:nth-child(4){visibility:visible}.scale em:nth-child(3),.scale em:nth-child(5){visibility:hidden}.scale em:first-child{transform:none;left:0}.scale em:last-child{visibility:visible}.scale em:nth-child(4){left:59.09%}.track i{min-width:4px}.person{gap:9px}.person:not(:has(.face)) .name{margin-top:0}}#stages{gap:8px;align-items:center;padding-bottom:10px;flex-wrap:wrap}
+#period,#stages button{background:#fffefa;color:#214d3d;border:1px solid #bfcec3;border-radius:6px;padding:8px 11px;font:600 15px "Segoe UI",sans-serif;height:42px}
+#period{width:min(350px,70%);text-overflow:ellipsis}#stages button{width:44px;font-size:18px}#stages button:hover{background:#e5eee4}#stages button:disabled{opacity:.42}
+#zoom{display:flex;align-items:center;gap:12px;margin-left:auto}#scaleText{font-size:14px;color:#425f53}
+#chart{--label:200px;overflow:auto;max-height:clamp(325px,56vh,720px);border:1px solid #d5ded2;overscroll-behavior:contain;scrollbar-color:#86a099 #ecf1eb;position:relative;margin:0 0 12px;scroll-padding:44px 0 0 var(--label)}
+.axis,.life{display:flex;align-items:stretch;width:calc(var(--label) + var(--years));min-width:100%;padding:0;text-align:left;height:var(--rh);border-bottom:1px solid #e7ece5}
+.axis{position:sticky;top:0;z-index:5;height:42px;background:#e8eee6;font:600 13px/42px "Segoe UI",sans-serif}
+.axis b,.life b{position:sticky;left:0;z-index:2;background:#fffefa;width:var(--label);flex:none;border-right:1px solid #d2dbcf;padding:0 12px}
+.axis b{background:#e8eee6}.axis div,.life>span{position:relative;flex:1}
+.axis span{position:absolute;white-space:nowrap;transform:translateX(-50%)}.axis span:first-child{transform:none}
+.life b{font-size:15px;font-weight:600;line-height:1.13;display:flex;flex-direction:column;justify-content:center}.life .date{font-size:12px;font-weight:400;margin-top:3px}
+.life>span{background:repeating-linear-gradient(to right,#dee6dd 0 1px,transparent 1px var(--unit));background-position:var(--grid) 0}
+.life i{position:absolute;left:var(--start);width:var(--duration);height:18px;top:calc(50% - 9px);background:var(--c);border-left:3px solid var(--bar);border-radius:4px}
+.life .open{background:linear-gradient(to right,var(--c) 78%,transparent)}.life:is(:hover,.hit,:focus-visible),.life:is(:hover,.hit,:focus-visible) b{background-color:#f6efd9}.life:focus-visible{outline-offset:-3px}
+.person{overflow-wrap:anywhere}.person .name{font-size:clamp(19px,1.58vw,26px)}#status{max-height:118px;overflow:auto}#status:not(:empty){margin-bottom:10px}
+@media(min-width:851px){#portraits .person{width:var(--width)}#portraits{margin:24px 8%;height:clamp(490px,55vh,580px)}}
+@media(max-width:850px){.person .name{font-size:20px}}
+@media(max-width:680px){#period{flex:1;min-width:0;font-size:14px}#stages button{flex:none;padding:6px;width:36px}#zoom{margin:0 auto}#chart{--label:clamp(108px,33vw,153px)}.life b,.axis b{font-size:13px;padding:0 6px}.life .date{font-size:10px}.axis{font-size:11px}.sheet:has(#chart:not([hidden])){padding:5px}.person .name{font-size:21px}}
+
+@media(max-width:680px){#zoom{flex-basis:100%;justify-content:center}#period{font-size:13px;padding:4px}#stages{gap:6px}#zoom button{height:34px}}
+@media(min-width:851px){#portraits{margin-left:9%;margin-right:9%}#portraits .person{max-width:21%}}
+.g12{--c:#b7d4ee;--bar:#24517a}.g13{--c:#edcedd;--bar:#8d3f66}
+
+main>.row{display:grid;grid-template-columns:1fr auto;gap:8px 18px;align-items:center}
+.row>div:first-child{display:contents}
+#heading,#guide{grid-column:1/-1}
+#stages{min-width:0;margin:0;padding:0;border:0;gap:6px;flex-wrap:nowrap}
+#period{flex:1;min-width:0;max-width:355px;width:auto}
+#stages button{width:40px;padding:0;flex:none}
+#zoom{gap:7px;margin-left:12px}
+#scaleText{white-space:nowrap;min-width:60px;text-align:center}
+.row>.tools{flex-wrap:nowrap}
+.row .tabs button{padding:6px 12px;white-space:nowrap}
+.row #q{height:42px;width:165px}
+@media(min-width:1280px){
+ main{margin-top:19px}
+ main>.row{grid-template-columns:auto 1fr auto;gap:6px clamp(14px,1.6vw,32px)}
+ #heading{grid-column:1;font-size:clamp(31px,2.52vw,44px)}
+ #guide{grid-row:2;margin:0}
+ #stages{justify-content:center}
+ #chart{max-height:clamp(300px,calc(100svh - 303px),820px)}
+}
+@media(min-width:941px) and (max-width:1099px){
+ main>.row{column-gap:9px}
+ .row #q{width:144px;font-size:14px}
+ .row .tabs button{font-size:14px;padding-inline:8px}
+ #stages button{width:34px}
+ #zoom{margin-left:3px;gap:4px}
+ #period{font-size:14px;padding-inline:5px}
+}
+@media(max-width:940px){
+ main>.row{grid-template-columns:minmax(0,1fr)}
+ .row>.tools{grid-row:3;flex-wrap:wrap}
+ #stages{flex-wrap:wrap}
+ #zoom{margin-left:auto}
+ .row #q{flex:1;min-width:145px}
+ .row .tabs button{padding:7px}
+}
+@media(max-width:680px){
+ #period{max-width:none}
+ #stages button{width:36px}
+ #zoom{margin:0 auto}
+}
+
+@media(min-width:1280px) and (max-height:900px){
+ #portraits{height:clamp(370px,calc(100svh - 365px),510px);margin-block:10px;--size:clamp(78px,calc(43vh - 238px),132px)}
+ #portraits .person:has(.face){padding-bottom:25px}
+ #portraits .person:nth-child(even):has(.face){padding:26px 0 0}
+ #portraits .person:has(.face):before{height:18px}
+ #portraits .name{font-size:clamp(19px,2.7vh,24px)}
+ .legend{gap:4px 16px}
+}
+@media(min-width:941px) and (max-width:1279px){#chart{max-height:clamp(290px,calc(100svh - 350px),720px)}}
+
+#parts{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}#parts:empty{display:none}
+#parts button{font-weight:600;font-size:14px;padding:5px 0;color:#446559;border-bottom:2px solid transparent}
+#parts button[aria-pressed=true]{border-color:#b26a32;color:#18392e}
+.embedded header,.embedded #prev,.embedded #next,.embedded #period,.embedded #guide{display:none}
+.embedded main{margin:0;width:100%;padding:4px 2px 12px}
+.embedded main>.row{display:flex;gap:10px;justify-content:space-between}
+.embedded #heading{font-size:clamp(23px,3vw,34px)}
+.embedded #stages:not(:has(#zoom:not([hidden]))){display:none}
+.embedded #chart{height:445px;max-height:445px}
+.embedded #portraits{--size:93px;height:398px;margin-block:16px}
+.embedded #portraits .name{font-size:19px}
+.embedded #portraits .date{font-size:13px}
+.embedded #zoom{margin-left:0}
+.embedded .row .tabs button{padding-inline:9px}
+.embedded .sheet{margin-top:8px}
+@media(min-width:851px){#portraits{margin-inline:9.5%}.embedded #portraits{height:410px}}
+@media(max-width:850px){.embedded #portraits{height:auto;--size:74px;padding-bottom:38px}.embedded .person{min-height:84px}.embedded main>.row{flex-wrap:wrap}}
+@media(max-width:680px){.embedded #portraits{padding-bottom:0}.embedded .row>.tools{width:100%}.embedded #heading{font-size:24px}.embedded #stages{flex:1}.embedded #zoom{flex-basis:auto}.embedded .tools #q{min-width:100%}}
+
+@media(min-width:851px){#portraits.short{margin-inline:16%}#portraits.short .person{width:30%;max-width:30%}.embedded #portraits.short{--size:109px}}
+@media(min-width:851px) and (max-width:1100px){#portraits .person .name{font-size:17px}#portraits .person .date{font-size:12px}.embedded #portraits{--size:82px}.embedded #portraits .person:has(.face){padding-bottom:25px}.embedded #portraits .person:nth-child(even):has(.face){padding:26px 0 0}}
+</style>
+<header><div class="masthead"><div><div class="k">Esquemas · Historia de la Filosofía</div><h1>Línea del tiempo</h1></div><nav class="nav-links">{{NAV}}</nav></div></header>
+<main><div class="row"><div><h2 id="heading">Filosofía antigua</h2><p class="sub" id="guide">Selecciona un retrato para explorar sus ideas y abrir los apuntes.</p></div><nav id="stages" aria-label="Temas"><button id="prev" aria-label="Tema anterior">←</button><select id="period" aria-label="Ir a un tema"></select><button id="next" aria-label="Tema siguiente">→</button><div id="zoom"><button id="minus" aria-label="Alejar">−</button><span id="scaleText"></span><button id="plus" aria-label="Acercar">+</button></div></nav><div class="tools"><div class="tabs"><button id="a" aria-pressed="true">Por temas</button><button id="b" aria-pressed="false">Comparar vidas</button></div><input id="q" type="search" placeholder="Buscar autor" aria-label="Nombre o escuela"></div></div><nav id="parts" aria-label="Apartados del tema"></nav><div class="sheet"><div class="legend"></div><p id="status" role="status"></p><div id="portraits"></div><div id="chart" tabindex="0" role="region" aria-label="Vidas por año de nacimiento" hidden><div class="scale"><b>Años a. C.</b><span></span></div></div><p class="hint" id="hint"></p></div>
+<details open id="context"></details></main><dialog id="modal"><button id="close" aria-label="Cerrar ficha">×</button><div id="bio"></div></dialog>
+<script>
+const {autores,routes}={{DATOS}}, $=id=>document.getElementById(id),root='';
+const data=autores.map(a=>[a.nombre,-a.nacimiento,a.muerte===null?null:-a.muerte,a.grupo,a.temas,a.pregunta,a.texto,a.comparacion,a.retrato]);
+const periods=['Del mito al logos','Los presocráticos','La Ilustración griega','La antropología clásica','La ética clásica','La política clásica','Fe y razón en la Edad Media','Racionalismo y empirismo','Kant y la metafísica','El proyecto ilustrado','Filosofía de la sospecha','Simone de Beauvoir'];
+const headings=['Del mito al logos','Los presocráticos','Sócrates y los sofistas','Filosofía clásica','Filosofía clásica','Filosofía clásica','De Grecia al Medievo','Filosofía moderna','Kant y la metafísica','El proyecto ilustrado','Filosofía de la sospecha','Simone de Beauvoir'];
+const integrated=window!==top;
+if(integrated)document.documentElement.classList.add('embedded');
+
+const parts={6:['Helenismo y Roma','Antigüedad tardía','Filosofía medieval'],7:['Racionalistas y empiristas','Contexto y revolución científica'],11:['Beauvoir y debates actuales','Antecedentes y sufragismo']};
+const names={6:['Helenismo y Roma','Antigüedad tardía','Filosofía medieval'],7:['Razón y experiencia','Ciencia moderna'],11:['Simone de Beauvoir','Historia del feminismo']};
+function readTopic(){return Number(location.hash.match(/^#tema-([1-9]|1[0-2])$/)?.[1]||1)-1}
+let part=0;
+let stage=readTopic(),chart=false,zoom=2,focusId=0;
+const sort=(i,j)=>data[j][1]-data[i][1],ids=()=>routes[stage][part].slice().sort(sort);
+const group=i=>autores[i].grupo, col=i=>autores[i].color;
+const indices=autores.map((_,i)=>i), comparable=i=>!autores[i].fecha;
+const all=indices.filter(comparable).sort(sort);
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const matches=()=>(integrated&&!chart?routes[stage].flat().filter((v,j,arr)=>arr.indexOf(v)===j):chart?all:[...all,...indices.filter(i=>!comparable(i))]).filter(i=>{let terms=norm(data[i][0]+' '+(autores[i].alias||'')+' '+group(i)+' '+data[i][5]+' '+data[i][6]);return norm($('q').value).split(/\s+/).every(t=>terms.includes(t))}).sort((i,j)=>Number(norm(data[j][0]).includes(norm($('q').value)))-Number(norm(data[i][0]).includes(norm($('q').value))));
+function dates(i){if(!comparable(i))return '<span class="date">'+autores[i].fecha+'</span>';let [,x,y]=data[i];return '<span class="date">'+(autores[i].aproximada?'c. ':'')+(y===null?'n. '+(-x):(x>0&&y<0?x+' a. C.':Math.abs(x))+'–'+Math.abs(y)+(y>0?' a. C.':x>0||-x<500?' d. C.':''))+'</span>'}
+function bio(i){
+const [name,born,end,g,topic,title,body,more,img]=data[i],links=[...topic];
+if(routes[stage].some(r=>r.includes(i)))links.unshift(stage+1);
+$('bio').innerHTML='<div class="tools g'+col(i)+'">'+(img?'<span class="face"><img alt="" src="'+img+'"></span>':'')+'<div><div class="k">'+group(i)+'</div><h2 id="who">'+name+'</h2>'+dates(i)+'</div></div><h3>'+title+'</h3><p>'+body+'</p><p class="compare">'+more+'</p><div class="links">'+[...new Set(links)].map(t=>'<a target="_top" href="'+root+'apuntes.html#tema-'+t+'">Apuntes · T'+t+'</a>').join('')+(links[0]!==7||autores[i].id==='agustin'?'<a target="_top" href="'+'esquemas.html#tema-'+links[0]+'">Presentación ↗</a>':'')+'</div>';
+$('modal').setAttribute('aria-labelledby','who');$('modal').showModal();if(integrated)parent.postMessage({kind:'ficha',y:$('modal').getBoundingClientRect().top},'*');$('modal').scrollTop=0}
+
+const events=[
+[['Siglo VI a. C.','Tras los relatos de Homero y Hesíodo, los milesios buscan causas naturales.'],['508/507 a. C.','Las reformas de Clístenes sientan las bases de la democracia ateniense.'],['Siglo V a. C.','Leucipo y Demócrito explican el cambio mediante los átomos y el vacío.'],['Hacia 460 a. C.','Nace Demócrito, contemporáneo de Sócrates.']],
+[['431–404 a. C.','Atenas y Esparta se enfrentan en la guerra del Peloponeso.'],['399 a. C.','Un tribunal ateniense condena a Sócrates.'],['323 a. C.','Muere Alejandro Magno y comienza la época helenística.'],['Hacia 300 a. C.','Epicuro enseña en el Jardín y Zenón de Citio en el Pórtico.']],
+[['Siglo I a. C.','Lucrecio expone el epicureísmo en versos latinos.'],['Siglos I–II','El estoicismo florece en el Imperio romano.'],['Siglo III','Plotino enseña en Roma.'],['415','Hipatia es asesinada en Alejandría.']]
+,
+[['Hacia 524','Boecio escribe La consolación de la filosofía.'],['Siglo XII','Se traducen al latín en Toledo obras filosóficas y científicas.'],['Siglo XIII','En las universidades se debate la recepción de Aristóteles.'],['1405','Christine de Pizan termina La ciudad de las damas.']],
+[['1517','Lutero cuestiona las indulgencias.'],['1543','Se publica la obra de Copérnico sobre el movimiento de los astros.'],['1610','Galileo publica sus observaciones telescópicas.'],['1637','Descartes publica el Discurso del método.']],
+[['1673','Poulain de la Barre publica De la igualdad de los dos sexos.'],['1687','Newton formula la gravitación universal en los Principia.'],['1762','Rousseau publica El contrato social.'],['1781','Aparece la Crítica de la razón pura de Kant.']],
+[['1789','Comienza la Revolución francesa.'],['1791–1792','De Gouges y Wollstonecraft reivindican los derechos de las mujeres.'],['1848','Se celebra la Convención de Seneca Falls y se publica el Manifiesto comunista.'],['1867','Marx publica el primer libro de El capital.']],
+[['1931','La Constitución española reconoce el voto femenino.'],['1949','Beauvoir publica El segundo sexo.'],['1970','Kate Millett publica Política sexual.'],['1989','Crenshaw introduce el concepto de interseccionalidad.']]];
+const historyByTopic=[
+[[['Siglo VIII a. C.','Los poemas homéricos transmiten modelos de conducta y explicaciones del mundo.'],['Hacia 700 a. C.','Hesíodo organiza en la Teogonía el origen de los dioses y el cosmos.'],['Siglo VI a. C.','En Mileto se buscan causas naturales para explicar los cambios.'],['Del mito al logos','¿Qué cambia cuando podemos discutir las razones de una explicación?']]],
+[events[0]],[ [events[0][1],['Siglo V a. C.','La participación en la asamblea da protagonismo al dominio de la palabra.'],events[1][0],events[1][1]] ],
+...Array(3).fill([[events[1][1],['Hacia 387 a. C.','Platón funda la Academia en Atenas.'],['Hacia 335 a. C.','Aristóteles inicia su enseñanza en el Liceo.'],events[1][2]]]),
+[[events[1][2],events[1][3],events[2][0],events[2][1]],events[2],events[3]],
+[[events[4][3],['1677','Se publica la Ética de Spinoza.'],['1690','El Ensayo de Locke estudia el origen y el alcance del conocimiento.'],['1748','Hume publica su Investigación sobre el entendimiento humano.']],events[4]],
+[[events[5][1],['1748','Hume examina la conexión necesaria entre causa y efecto.'],events[5][3],['1788','Kant publica la Crítica de la razón práctica.']]],
+[[['1651','Hobbes publica Leviatán.'],events[5][2],events[6][0],events[6][1]]],
+[[['Siglo XIX','La industrialización transforma las relaciones laborales.'],events[6][2],events[6][3],['1887','Nietzsche publica La genealogía de la moral.']]],
+[events[7],[events[3][3],events[5][0],events[6][1],events[6][2]]]
+];
+const box=$('chart'),selector=$('period');
+periods.forEach((s,i)=>selector.add(new Option((i+1)+' · '+s,i)));
+function setLabel(){
+ selector.value=stage;$('prev').disabled=!stage;$('next').disabled=stage===periods.length-1;
+ $('heading').textContent=chart?'Comparar vidas':names[stage]?.[part]||headings[stage];
+ document.querySelector('.nav-links a').href='esquemas.html#tema-'+(stage+1);document.querySelector('.nav-links a').textContent='Esquemas · T'+(stage+1)
+}
+function render(){
+ setLabel();$('a').setAttribute('aria-pressed',!chart);$('b').setAttribute('aria-pressed',chart);
+ $('guide').textContent=chart?'Recorre todo el curso. El selector te lleva al tema y las barras indican qué autores coincidieron.':stage>=3&&stage<=5?'Cronología compartida por los temas 4, 5 y 6. Abre una ficha para ir a los apuntes del tema elegido.':stage===0?'Las primeras fechas sitúan las obras de Homero y Hesíodo. Las demás indican la vida de los autores.':'Selecciona un nombre o retrato para explorar sus ideas y abrir los apuntes.';
+ $('hint').textContent=chart?'Escala en años · Las barras abiertas llegan al año actual.':'Orden cronológico · Distancias sin escala · «c.» indica una fecha aproximada.';
+ $('portraits').hidden=chart;box.hidden=!chart;$('zoom').hidden=!chart;$('context').hidden=chart;
+ $('parts').replaceChildren();if(!chart&&parts[stage])parts[stage].forEach((label,j)=>{const a=document.createElement('button');a.textContent=label;a.setAttribute('aria-pressed',j===part);a.onclick=()=>{clearQuery();part=j;focusId=ids()[0];render()};$('parts').append(a)});
+ const visible=ids();$('portraits').classList.toggle('short',visible.length<=5);document.querySelector('.legend').innerHTML=chart?'':[...new Set(visible.map(group))].map(g=>'<span class="g'+col(visible.find(i=>group(i)===g))+'">'+g+'</span>').join('');
+ if(chart){buildChart();return}
+ const p=$('portraits');p.innerHTML='';p.style.setProperty('--width',Math.min(23,191/(visible.length-1))+'%');
+ visible.forEach((i,j)=>{
+ let [name,,,,,,,,img]=data[i];const btn=document.createElement('button');btn.className='person g'+col(i);btn.dataset.i=i;
+ btn.style.cssText='--x:'+j*100/(visible.length-1)+'%;--r:'+(1+Math.floor(j/2));
+ btn.innerHTML=(img?'<span class="face"><img alt="" src="'+img+'"></span>':'')+'<span><span class="name">'+name+'</span>'+dates(i)+'</span>';
+ btn.onclick=()=>{focusId=i;bio(i)};p.append(btn)
+ });
+ $('context').innerHTML='<summary>Contexto histórico · '+periods[stage]+'</summary><div class="events">'+historyByTopic[stage][part].map(([y,t])=>'<p><b>'+y+'</b>'+t+'</p>').join('')+'</div>';
+}
+const year=new Date().getFullYear(),pos=y=>700-y-(y<0?1:0);
+let px=1,lastTop=0,rowHeight=48;
+const labelW=()=>box.querySelector('.corner').offsetWidth;
+function follow(i){
+ let x=pos(data[i][1])*px,w=box.clientWidth-labelW();
+ box.scrollLeft=x-Math.min(95,w*.22)
+}
+function buildChart(){
+ const step=[500,200,100,50,25][zoom];
+ px=[.23,.6,1.3,2.4,4.2][zoom];rowHeight=innerWidth<680?55:48;
+ const width=(700+year+45)*px;
+ box.style.cssText='--grid:'+700*px+'px;--years:'+width+'px;--unit:'+step*px+'px;--rh:'+rowHeight+'px';
+ let ticks='';
+ for(let y=step===500?-500:step===200?-600:-700;y<=year;y+=step){
+ let x=(y===0?700:pos(-y))*px;
+ ticks+='<span style="left:'+x+'px">'+(y===0?'1 d. C.':y<0?-y+' a. C.':y)+'</span>'}
+ box.innerHTML='<div class="axis"><b class="corner">Autor y fechas</b><div>'+ticks+'</div></div>';
+ all.forEach(i=>{
+ const [name,from,to]=data[i],btn=document.createElement('button');
+ btn.className='life g'+col(i);btn.dataset.i=i;btn.style.cssText='--start:'+pos(from)*px+'px;--duration:'+(pos(to??-year)-pos(from))*px+'px';
+ btn.innerHTML='<b>'+name+dates(i)+'</b><span><i class="'+(to===null?'open':'')+'"></i></span>';
+ btn.onclick=()=>{focusId=i;bio(i)};box.append(btn)
+ });
+ $('minus').disabled=zoom===0;$('plus').disabled=zoom===4;$('scaleText').textContent=step+' años';
+ go(focusId)
+}
+function go(i){
+ focusId=i;lastTop=Math.max(0,all.indexOf(i)*rowHeight-2*rowHeight);
+ box.scrollTop=lastTop;lastTop=box.scrollTop;follow(i)
+}
+box.onscroll=()=>{
+ if(box.hidden||Math.abs(box.scrollTop-lastTop)<rowHeight*.55)return;
+ lastTop=box.scrollTop;
+ if(lastTop<rowHeight){focusId=0;box.scrollLeft=0;return}
+ if(lastTop+box.clientHeight>=box.scrollHeight-2){focusId=all.at(-1);box.scrollLeft=box.scrollWidth;return}
+ let i=all[Math.min(all.length-1,Math.floor(lastTop/rowHeight)+Math.floor((box.clientHeight-42)/rowHeight/2))];
+ focusId=i;
+ let x=pos(data[i][1])*px,w=box.clientWidth-labelW();
+ if(x<box.scrollLeft||x>box.scrollLeft+w*.77)follow(i)
+};
+function clearQuery(){$('q').value='';$('status').innerHTML='';document.querySelectorAll('.dim,.hit').forEach(el=>el.classList.remove('dim','hit'))}
+function change(n){clearQuery();stage=n;part=0;focusId=ids().find(comparable);if(!integrated&&readTopic()!==n)history.replaceState(null,'','#tema-'+(n+1));render()}
+window.addEventListener('hashchange',()=>change(readTopic()));
+selector.onchange=()=>change(+selector.value);
+$('prev').onclick=()=>change(stage-1);$('next').onclick=()=>change(stage+1);
+$('a').onclick=()=>{if(chart){clearQuery();chart=false;render()}};
+$('b').onclick=()=>{if(!chart){clearQuery();chart=true;if(!ids().includes(focusId)||!comparable(focusId))focusId=ids().find(comparable);render()}};
+$('plus').onclick=()=>{zoom++;clearQuery();buildChart()};$('minus').onclick=()=>{zoom--;clearQuery();buildChart()};
+$('close').onclick=()=>$('modal').close();
+$('q').oninput=()=>{
+ let v=norm($('q').value),hits=matches();$('status').innerHTML='';
+ if(v&&hits.length){for(let i of hits){
+ const el=document.createElement('button');el.textContent=data[i][0];el.onclick=()=>{
+ clearQuery();focusId=i;
+ if(!chart){if(!routes[stage].some(r=>r.includes(i))){stage=routes.findIndex(rr=>rr.some(r=>r.includes(i)));if(!integrated)history.replaceState(null,'','#tema-'+(stage+1))}if(!ids().includes(i))part=routes[stage].findIndex(r=>r.includes(i))}render();
+ const target=document.querySelector((chart?'#chart':'#portraits')+' [data-i="'+i+'"]');
+ target.classList.add('hit');target.focus({preventScroll:true});bio(i)
+ };$('status').append(el)}
+ }else if(v)$('status').textContent='No hay coincidencias.';
+ document.querySelectorAll('[data-i]').forEach(btn=>{const ok=hits.includes(+btn.dataset.i);btn.classList.toggle('dim',!ok);btn.classList.toggle('hit',!!v&&ok)})
+};
+$('q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('status').querySelector('button')?.click()}};
+window.addEventListener('resize',()=>{if(chart&&rowHeight!==(innerWidth<680?55:48))buildChart()});
+if(integrated){new ResizeObserver(()=>parent.postMessage({kind:'alto-cronologia',height:Math.ceil(document.body.getBoundingClientRect().height)},'*')).observe(document.body)}
+change(stage);
+</script></html>

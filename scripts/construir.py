@@ -25,6 +25,7 @@ Escribe:
 Si algo está mal escrito, explica dónde y no cambia ningún archivo.
 No necesita instalar nada: solo Python 3.
 """
+import base64
 import html
 import json
 import re
@@ -353,7 +354,10 @@ def navegacion(destino, prefijo=""):
     if destino in GUIAS:
         guia, titulo = GUIAS[destino]
         enlaces.append(f'<a class="action guia" href="{guia}">{titulo}</a>')
-    for ruta, nombre in SECCIONES:
+    secciones = SECCIONES
+    if destino == "linea-del-tiempo.html":
+        secciones = (("esquemas.html#tema-2", "Esquemas"),)
+    for ruta, nombre in secciones:
         atributo = ' aria-current="page"' if ruta == destino else ''
         enlaces.append(f'<a class="action" href="{prefijo}{ruta}"{atributo}>{nombre}</a>')
     if destino == "index.html":
@@ -551,6 +555,59 @@ def leer_tests(temas):
     return tests
 
 
+def leer_cronologia(temas):
+    """Resuelve los identificadores y empaqueta los retratos para la consulta sin conexión."""
+    carpeta = CONTENIDO / "linea-del-tiempo"
+    ruta = carpeta / "autores.json"
+    try:
+        fichas = json.loads(leer(ruta))
+        indices = {}
+        autores = []
+        for clave, ficha in fichas.items():
+            indices[clave] = len(autores)
+            if not all(isinstance(ficha[c], str) for c in (
+                    "nombre", "fecha", "grupo", "pregunta", "texto", "comparacion", "alias")):
+                raise ValueError(f"{clave}: revisa los textos de la ficha")
+            inicio, fin = ficha["nacimiento"], ficha["muerte"]
+            if not isinstance(inicio, int) or (fin is not None and
+                    (not isinstance(fin, int) or fin < inicio)):
+                raise ValueError(f"{clave}: revisa las fechas")
+            if not ficha["temas"] or any(n not in range(1, len(temas)+1) for n in ficha["temas"]):
+                raise ValueError(f"{clave}: revisa los enlaces a temas")
+            if ficha["color"] not in range(14) or not isinstance(ficha["aproximada"], bool):
+                raise ValueError(f"{clave}: revisa el color o la indicación de fecha aproximada")
+            imagen = ficha["retrato"]
+            if imagen:
+                if not re.fullmatch(r"[a-z0-9-]+[.]webp", imagen):
+                    raise ValueError(f"{clave}: nombre de retrato no válido")
+                foto = (carpeta / "retratos" / imagen).read_bytes()
+                if foto[:4] != b"RIFF" or foto[8:12] != b"WEBP":
+                    raise ValueError(f"{imagen} no es una imagen WebP")
+                ficha["retrato"] = "data:image/webp;base64," + base64.b64encode(foto).decode()
+            autores.append(dict(ficha, id=clave))
+
+        ruta = carpeta / "temas.json"
+        grupos = json.loads(leer(ruta))
+        if len(grupos) != len(temas):
+            raise ValueError("Se necesita una lista de grupos por tema")
+        usados = set()
+        for n, partes in enumerate(grupos, 1):
+            if not partes:
+                raise ValueError(f"El tema {n} no tiene grupos")
+            for parte in partes:
+                if not parte or len(set(parte)) != len(parte):
+                    raise ValueError(f"Tema {n}: grupo vacío o con nombres repetidos")
+                if not any(not fichas[k]["fecha"] for k in parte):
+                    raise ValueError(f"Tema {n}: falta un autor para comparar vidas")
+                usados.update(parte)
+        if usados != set(indices):
+            raise ValueError(f"Faltan autores en los temas: {sorted(set(indices) - usados)}")
+        rutas = [[[indices[k] for k in parte] for parte in partes] for partes in grupos]
+        return {"autores": autores, "routes": rutas}
+    except (OSError, KeyError, ValueError, TypeError, AttributeError) as exc:
+        error(ruta, None, f"Revisa la línea del tiempo ({exc})")
+
+
 def leer_presentaciones(temas):
     """Comprueba el Markdown antes de generar los HTML portátiles para el alumnado."""
     fuentes = {}
@@ -561,10 +618,14 @@ def leer_presentaciones(temas):
             continue
         texto = leer(ruta)
         titulo = apartado = ficha = hay_fichas = False
+        pendiente = None
         for i, original in enumerate(texto.splitlines(), 1):
             linea = original.strip()
             if not linea or linea == "---":
                 continue
+            if linea.startswith(("# ", "## ", "### ")) and pendiente:
+                error(ruta, pendiente, "Añade al menos una viñeta a la diapositiva")
+                pendiente = None
             if linea.startswith("# "):
                 titulo = True
             elif linea.startswith("## "):
@@ -573,7 +634,9 @@ def leer_presentaciones(temas):
                 if not apartado:
                     error(ruta, i, "Falta el apartado ## antes de esta diapositiva")
                 ficha = hay_fichas = True
+                pendiente = i
             elif linea.startswith("- "):
+                pendiente = None
                 if not ficha:
                     error(ruta, i, "Añade un título ### antes de las viñetas")
             elif linea.startswith("[portada]: "):
@@ -581,6 +644,8 @@ def leer_presentaciones(temas):
                     error(ruta, i, "Usa el editor para cambiar la imagen de portada")
             elif not re.match(r"^(Tema|Fechas|Resumen|Nota):", linea):
                 error(ruta, i, "Revisa el encabezado o comienza la viñeta con un guion y un espacio")
+        if pendiente:
+            error(ruta, pendiente, "Añade al menos una viñeta a la diapositiva")
         if not titulo or not hay_fichas:
             error(ruta, None, "Falta el título # o una diapositiva ###")
         fuentes.setdefault(int(m[1]), {})[ruta.with_suffix(".html").name] = texto
@@ -588,7 +653,8 @@ def leer_presentaciones(temas):
 
 
 def generar_presentaciones(fuentes):
-    plantilla = leer(RAIZ / "plantillas" / "presentacion.html")
+    plantilla = leer_plantilla("presentacion.html")
+    plantilla = plantilla.replace("{{FORMATO}}", leer(RAIZ / "plantillas" / "formato.js"))
     for numero, grupo in fuentes.items():
         carpeta = RAIZ / "apps" / "presentaciones" / f"tema-{numero:02d}"
         carpeta.mkdir(parents=True, exist_ok=True)
@@ -618,6 +684,7 @@ def main():
     enlaces = leer_enlaces(temas)
     tests = leer_tests(temas)
     presentaciones = leer_presentaciones(temas)
+    cronologia = leer_cronologia(temas)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
@@ -662,6 +729,7 @@ def main():
         "PLACEHOLDER": "Tema, autor o palabra clave",
     }) and ok
     generar_presentaciones(presentaciones)
+    ok = escribir_app("linea-del-tiempo.html", "linea-del-tiempo.html", cronologia) and ok
     esquemas = {}
     for n in range(1, len(temas) + 1):
         carpeta = CONTENIDO / "esquemas" / f"tema-{n:02d}"
