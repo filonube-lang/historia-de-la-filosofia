@@ -2,221 +2,551 @@
   {
     "q": "¿Por qué relacionan Platón y Aristóteles la política con la ética y la antropología?",
     "o": [
-      "Porque consideran que la vida en comunidad permite satisfacer necesidades y alcanzar una vida buena.",
-      "Porque sostienen que las leyes de la naturaleza determinan de forma absoluta el poder político.",
-      "Porque afirman que el individuo es independiente de la comunidad y no necesita normas.",
-      "Porque reducen la justicia a un acuerdo puramente convencional entre individuos egoístas."
+      "Porque la política solo sirve para organizar la defensa militar de la ciudad.",
+      "Porque en comunidad se satisfacen necesidades y se logra una vida buena.",
+      "Porque la ética y la antropología se reducen a las leyes escritas de cada polis.",
+      "Porque la comunidad política es un obstáculo para el desarrollo humano."
     ],
-    "a": 0,
-    "e": "Platón y Aristóteles relacionan política, ética y antropología porque la comunidad permite satisfacer necesidades y crear las condiciones para una vida buena."
+    "a": 1,
+    "e": "Ambos consideran que la vida en comunidad permite satisfacer nuestras necesidades y crear las condiciones de una vida buena."
   },
   {
     "q": "¿Cómo era la participación política en la democracia directa de Atenas?",
     "o": [
-      "Todos los habitantes de la ciudad participaban sin excepciones en la asamblea.",
-      "Los ciudadanos varones adultos participaban en la asamblea y muchos cargos se adjudicaban por sorteo.",
-      "El poder se concentraba exclusivamente en un monarca hereditario asesorado por filósofos.",
-      "Los cargos públicos se reservaban exclusivamente a los sabios basándose en exámenes teóricos."
+      "Todos los habitantes de la ciudad votaban en la asamblea, incluidos los esclavos.",
+      "Una minoría de aristócratas decidía las leyes y el resto se limitaba a obedecerlas.",
+      "Los ciudadanos elegían representantes que gobernaban durante toda su vida.",
+      "Los ciudadanos varones participaban en la asamblea y muchos cargos se sorteaban."
     ],
-    "a": 1,
-    "e": "En Atenas la democracia era directa; participaban los varones adultos en la asamblea, mientras mujeres, esclavos y extranjeros quedaban excluidos."
+    "a": 3,
+    "e": "Los ciudadanos participaban en la asamblea y muchos cargos se adjudicaban por sorteo, pero la ciudadanía política excluía a mujeres, esclavos y extranjeros."
   },
   {
-    "q": "¿Qué defendían los sofistas respecto al debate entre physis (naturaleza) y nomos (ley o costumbre)?",
+    "q": "¿Qué sostenían algunos sofistas en el debate entre physis y nomos?",
     "o": [
-      "Que todas las leyes procedían directamente de un mandato divino inalterable.",
-      "Que las normas eran idénticas y naturales en todas las polis griegas.",
-      "Que las leyes tenían con frecuencia un carácter convencional y dependían de acuerdos humanos.",
-      "Que la naturaleza humana impedía la creación de cualquier tipo de orden político."
+      "Que las leyes solían ser convencionales y dependían de acuerdos humanos.",
+      "Que las leyes de todas las ciudades eran idénticas porque nacían de la naturaleza.",
+      "Que la justicia era una Idea eterna que las leyes imitaban imperfectamente.",
+      "Que las leyes eran siempre arbitrarias y por eso carecían de cualquier utilidad."
+    ],
+    "a": 0,
+    "e": "Algunos sofistas destacaron el carácter convencional de las leyes, aunque sus posiciones fueron diversas: reconocer que una norma es creación humana no obliga a considerarla arbitraria o inútil."
+  },
+  {
+    "q": "¿Qué acontecimientos reforzaron la desconfianza de Platón hacia los gobiernos existentes?",
+    "o": [
+      "La victoria de Atenas en la guerra del Peloponeso y la expansión macedonia.",
+      "La caída de la tiranía y la restauración de la monarquía en Atenas.",
+      "La violencia de los Treinta Tiranos y la condena a muerte de Sócrates.",
+      "La derrota de Esparta y la implantación de la democracia directa."
     ],
     "a": 2,
-    "e": "Los sofistas destacaron el carácter convencional de las leyes al observar que estas cambiaban de una ciudad a otra."
+    "e": "Atenas perdió la guerra del Peloponeso en el 404 a. C.; tras el gobierno oligárquico de los Treinta Tiranos, la democracia restaurada condenó a Sócrates en el 399 a. C."
   },
   {
-    "q": "¿Qué acontecimiento histórico contribuyó decisivamente a la desconfianza de Platón hacia los gobiernos existentes?",
+    "q": "¿Qué problema político denuncia Platón mediante el símil del barco?",
     "o": [
-      "La victoria de Atenas frente a Esparta en la guerra del Peloponeso.",
-      "La instauración pacífica de la democracia radical tras las reformas de Pericles.",
-      "La ejecución de Sócrates por la democracia restaurada y la violencia del gobierno de los Treinta Tiranos.",
-      "La expansión pacífica del imperio macedonio sobre el territorio de la Hélade."
-    ],
-    "a": 2,
-    "e": "La violencia de los Treinta Tiranos y la condena a muerte de Sócrates por la democracia reforzaron la desconfianza de Platón hacia los gobiernos de su época."
-  },
-  {
-    "q": "¿Qué problema político principal denuncia Platón mediante el símil del barco?",
-    "o": [
-      "La falta de recursos materiales para abastecer a los marineros en alta mar.",
-      "La separación entre poder y saber, donde se valora la ambición antes que la preparación del piloto.",
-      "La subordinación excesiva de los marineros a las decisiones racionales del capitán.",
-      "La ausencia total de leyes escritas que regulen el comercio marítimo."
+      "La necesidad de que los marineros decidan por mayoría la dirección del barco.",
+      "La separación entre poder y saber: se valora ganar el mando antes que prepararse.",
+      "La importancia de la fuerza militar para defender la ciudad de sus enemigos.",
+      "La conveniencia de que el piloto se disputara el poder con los marineros."
     ],
     "a": 1,
-    "e": "El símil del barco muestra una comunidad que disputa por conquistar el poder sin poseer conocimientos, despreciando al verdadero sabio."
+    "e": "Los marineros se disputan el mando sin conocer el arte de navegar y desprecian al verdadero piloto: la comunidad valora conquistar el poder antes que prepararse para ejercerlo."
   },
   {
     "q": "¿Qué función cumple la Idea de Bien en la propuesta política de Platón?",
     "o": [
-      "Constituir el fundamento del conocimiento y la referencia para orientar justamente la acción del gobernante.",
-      "Asegurar la acumulación de riqueza y propiedad privada entre los guardianes de la ciudad.",
-      "Justificar el predominio de los deseos corporales en la parte apetitiva del alma.",
-      "Sustituir por completo la necesidad de la educación matemática y dialéctica."
+      "Designa el beneficio económico que obtienen los productores de la ciudad.",
+      "Define la ley escrita que deben cumplir todos los ciudadanos por igual.",
+      "Fundamenta el conocimiento y orienta la acción justa del gobernante.",
+      "Representa la voluntad de la mayoría expresada en la asamblea."
     ],
-    "a": 0,
-    "e": "La Idea de Bien es el fundamento del conocimiento y la referencia necesaria para que el gobernante juzgue qué beneficia a la ciudad."
+    "a": 2,
+    "e": "Quien gobierna debe conocer la Idea de Bien para juzgar qué beneficia verdaderamente a la ciudad; su autoridad se justifica por la sabiduría y la virtud."
   },
   {
-    "q": "¿Cómo se relaciona la estructura tripartita del alma con la organización de la ciudad en Platón?",
+    "q": "¿Cómo se corresponde la estructura tripartita del alma con la ciudad en Platón?",
     "o": [
-      "Cada clase social se corresponde con una parte del alma: racional (gobernantes), irascible (guardianes) y apetitiva (productores).",
-      "Todas las clases sociales poseen exclusivamente la parte apetitiva del alma humana.",
-      "Los gobernantes se guían por los apetitos corporales y los productores por la razón pura.",
-      "No existe ninguna correspondencia entre la psicología individual y la estructura política."
+      "Racional con los gobernantes, irascible con los guardianes y apetitiva con los productores.",
+      "Racional con los productores, irascible con los gobernantes y apetitiva con los guardianes.",
+      "Racional con los guardianes, irascible con los productores y apetitiva con los gobernantes.",
+      "Las tres partes corresponden por igual a todos los ciudadanos sin distinción."
     ],
     "a": 0,
-    "e": "Platón establece una correspondencia exacta entre las tres partes del alma (racional, irascible, apetitiva) y los tres grupos de la ciudad."
+    "e": "Platón establece una correspondencia entre la ciudad y el alma: así como la razón debe dirigir al individuo, quienes poseen conocimiento deben dirigir la comunidad."
   },
   {
-    "q": "¿En qué consiste la justicia según Platón, tanto en el individuo como en el Estado?",
+    "q": "¿En qué consiste la justicia, tanto en el individuo como en la ciudad, según Platón?",
     "o": [
-      "En que cada parte o grupo cumpla adecuadamente su propia función bajo la dirección de la razón o el saber.",
-      "En la repartición absolutamente igualitaria de todas las tierras y bienes económicos.",
-      "En la alternancia continua en el poder de todos los ciudadanos por sorteo.",
-      "En la supresión de las leyes para permitir la libertad ilimitada de los ciudadanos."
+      "En que todas las partes tengan exactamente el mismo poder de decisión.",
+      "En que los deseos de la parte apetitiva dirijan al conjunto.",
+      "En que las leyes se obedezcan sin ninguna consideración de la razón.",
+      "En que cada parte cumpla su función bajo la dirección de la razón."
     ],
-    "a": 0,
-    "e": "La justicia es el orden en el que cada parte o grupo cumple su función sin invadir las tareas ajenas, bajo el mandato de la razón."
+    "a": 3,
+    "e": "La justicia política aparece cuando cada grupo cumple su función sin apropiarse de las tareas de los demás."
   },
   {
     "q": "¿Qué medida adopta Platón respecto a la vida privada de los guardianes y gobernantes?",
     "o": [
-      "Les obliga a acumular grandes riquezas privadas para garantizar su independencia.",
-      "Suprime la propiedad privada y la familia tradicional para evitar conflictos de intereses económicos.",
-      "Les permite fundar dinastías hereditarias basadas en el linaje familiar.",
-      "Les exige dedicarse en exclusiva al comercio y a la producción agrícola."
+      "Les concede mayores riquezas para que no necesiten aprovecharse del cargo.",
+      "Suprime su propiedad privada y su familia para evitar conflictos de intereses.",
+      "Les obliga a vivir aislados de la ciudad y de cualquier relación con ella.",
+      "Les permite conservar bienes y familia igual que los productores."
     ],
     "a": 1,
-    "e": "Platón restringe la propiedad privada y la familia entre los guardianes para separar el poder político del interés económico."
+    "e": "Los guardianes carecen de propiedad privada y reciben de la comunidad lo necesario; la finalidad es separar el poder político del interés económico."
   },
   {
     "q": "¿Qué representa la alegoría de la caverna en su aplicación política?",
     "o": [
-      "La necesidad de que el prisionero liberado que ha conocido el Bien regrese para asumir responsabilidades de gobierno.",
-      "La imposibilidad absoluta de que el ser humano conozca la verdad mediante la razón.",
-      "La superioridad del conocimiento sensible frente a las realidades inteligibles.",
-      "La defensa de la democracia como el régimen político más perfecto."
+      "Que quien ha conocido el Bien debe volver y asumir responsabilidades.",
+      "Que los prisioneros deben permanecer en la caverna para conservar el orden.",
+      "Que los gobernantes deben elegirse por sorteo entre todos los ciudadanos.",
+      "Que el conocimiento debe reservarse al filósofo sin compartirlo con nadie."
     ],
     "a": 0,
-    "e": "Quien alcanza el conocimiento del Bien mediante la liberación de la caverna tiene la obligación moral de regresar y gobernar por turnos."
+    "e": "El prisionero liberado que descubre una realidad más verdadera debe volver y asumir responsabilidades; los filósofos gobiernan por turnos porque su educación genera una obligación hacia la ciudad."
   },
   {
     "q": "¿Cómo describe Platón la degradación de los regímenes políticos?",
     "o": [
-      "Desde la monarquía justa hasta la democracia perfecta sin etapas intermedias.",
-      "Desde la aristocracia ideal hacia la timocracia, la oligarquía, la democracia y, finalmente, la tiranía.",
-      "Desde la tiranía inicial hasta la instauración de una república basada en la clase media.",
-      "Los regímenes políticos no sufren ningún proceso de cambio ni deterioro histórico."
+      "De la tiranía a la oligarquía, la democracia, la timocracia y la aristocracia.",
+      "De la monarquía a la democracia, la politeia, la timocracia y la tiranía.",
+      "De la democracia a la aristocracia, la oligarquía, la tiranía y la timocracia.",
+      "De la aristocracia a la timocracia, la oligarquía, la democracia y la tiranía."
     ],
-    "a": 1,
-    "e": "Platón describe una secuencia de deterioro político que va de la aristocracia a la timocracia, oligarquía, democracia y tiranía."
+    "a": 3,
+    "e": "La secuencia relaciona el deterioro político con el predominio de deseos cada vez más alejados de la razón."
   },
   {
     "q": "¿Cómo define Aristóteles la naturaleza del ser humano en relación con la comunidad?",
     "o": [
-      "Como un ser antisocial que solo sobrevive en absoluta aislamiento.",
-      "Como un animal político por naturaleza cuya convivencia plena se alcanza en la polis.",
-      "Como un ser creado exclusivamente para el intercambio comercial internacional.",
-      "Como un individuo guiado únicamente por instintos destructivos."
+      "Como un individuo autosuficiente que forma comunidades solo por conveniencia.",
+      "Como un ser cuyo bien se alcanza únicamente en la vida contemplativa y aislada.",
+      "Como un animal político por naturaleza, que alcanza su plenitud en la polis.",
+      "Como un animal gregario que obedece a la autoridad de un único gobernante."
     ],
-    "a": 1,
-    "e": "Aristóteles afirma expresamente que el ser humano es un animal político por naturaleza y que su convivencia más completa se da en la polis."
+    "a": 2,
+    "e": "La convivencia comienza en la familia, continúa en la aldea y alcanza su forma más completa en la polis, que es autosuficiente."
   },
   {
-    "q": "¿Qué papel desempeña el logos (razón y lenguaje) en la comunidad política según Aristóteles?",
+    "q": "¿Qué papel desempeña el logos en la comunidad política según Aristóteles?",
     "o": [
-      "Permite comunicar lo justo y lo injusto y deliberar sobre lo conveniente para la convivencia.",
-      "Obliga a los ciudadanos a obedecer órdenes sin comprender su significado.",
-      "Sustituye por completo la necesidad de leyes escritas e instituciones estables.",
-      "Impide cualquier forma de acuerdo pacífico entre ciudadanos diversos."
+      "Permite comunicar lo justo y lo injusto y deliberar sobre lo conveniente.",
+      "Permite imponer decisiones por la fuerza a quienes carecen de poder.",
+      "Permite conservar las tradiciones sin someterlas a deliberación alguna.",
+      "Permite alcanzar el conocimiento de las Ideas separadas del mundo."
     ],
     "a": 0,
-    "e": "El logos permite a los humanos comunicar nociones morales como lo justo y lo injusto y deliberar conjuntamente."
+    "e": "El logos, razón y lenguaje, explica la sociabilidad humana: podemos comunicar lo justo y lo injusto, lo conveniente y lo perjudicial, y deliberar sobre ello."
   },
   {
-    "q": "¿Cuál es el criterio principal que utiliza Aristóteles para clasificar y juzgar las formas de gobierno?",
+    "q": "¿Qué criterio utiliza Aristóteles para clasificar los regímenes?",
     "o": [
-      "El número de gobernantes y si el poder se ejerce buscando el bien común o el beneficio particular.",
-      "La cantidad de recursos económicos que posee el territorio de la polis.",
-      "La duración temporal del mandato de los gobernantes en el cargo.",
-      "El grado de subordinación de la ciudad al poder macedonio."
+      "La riqueza de la ciudad y la extensión de su territorio en el mapa.",
+      "La antigüedad de las leyes y la fama de sus legisladores más célebres.",
+      "El número de ciudadanos que saben leer y escribir con soltura.",
+      "El número de gobernantes y si buscan el bien común o el propio."
     ],
-    "a": 0,
-    "e": "Aristóteles distingue los regímenes según cuántos gobiernan y si buscan el bien común o su propio interés particular."
+    "a": 3,
+    "e": "Al combinar la finalidad y el número de gobernantes, Aristóteles distingue seis regímenes."
   },
   {
-    "q": "¿Qué regímenes considera Aristóteles como formas rectas o correctas de gobierno?",
+    "q": "¿Qué regímenes considera Aristóteles formas rectas de gobierno?",
     "o": [
-      "Tiranía, oligarquía y democracia entendida como el gobierno de los pobres.",
-      "Monarquía, aristocracia y república (politeia).",
-      "Democracia radical, timocracia y tiranía militar.",
-      "Oligarquía, tiranía y aristocracia basada en la riqueza."
+      "Tiranía, oligarquía y democracia, que son las desviaciones.",
+      "Timocracia, oligarquía y democracia, según el orden platónico.",
+      "Monarquía, aristocracia y república o politeia.",
+      "Monarquía, tiranía y politeia, mezclando formas rectas y desviadas."
+    ],
+    "a": 2,
+    "e": "Son rectos cuando buscan el bien común: monarquía, aristocracia y politeia. Sus desviaciones son tiranía, oligarquía y democracia."
+  },
+  {
+    "q": "¿Qué caracteriza a la politeia en la propuesta de Aristóteles?",
+    "o": [
+      "Concentra el poder en los más ricos para asegurar la estabilidad.",
+      "Combina elementos democráticos y oligárquicos para equilibrar a los grupos.",
+      "Entrega el gobierno a un único filósofo con pleno conocimiento.",
+      "Elimina las diferencias entre ricos y pobres mediante la propiedad común."
     ],
     "a": 1,
-    "e": "Las formas rectas orientadas al bien común son la monarquía (uno), la aristocracia (pocos) y la república o politeia (muchos)."
+    "e": "La mezcla afecta a las instituciones y a las condiciones de participación, para impedir que ricos o pobres usen el poder solo en su beneficio."
   },
   {
-    "q": "¿Qué características tiene la politeia según la propuesta de Aristóteles?",
+    "q": "¿Por qué favorece una clase media amplia la estabilidad política?",
     "o": [
-      "Un régimen que concentra todo el poder en manos de un único filósofo-rey.",
-      "Un régimen que combina elementos democráticos y oligárquicos para lograr el equilibrio social.",
-      "Un sistema basado en la supresión total de las leyes y de la propiedad privada.",
-      "Una tiranía moderada que beneficia exclusivamente a los ciudadanos más ricos."
+      "Porque la clase media reúne a los ciudadanos con mayor saber filosófico.",
+      "Porque la clase media elimina la necesidad de leyes e instituciones.",
+      "Porque los ricos y los pobres aceptan mejor ser gobernados por una minoría.",
+      "Porque los extremos de riqueza y pobreza alimentan conflictos por el poder."
     ],
-    "a": 1,
-    "e": "La politeia combina elementos de la democracia y de la oligarquía para integrar a distintos grupos y evitar abusos."
-  },
-  {
-    "q": "¿Por qué considera Aristóteles que una clase media amplia favorece la estabilidad política?",
-    "o": [
-      "Porque los extremos de riqueza y pobreza alimentan conflictos, mientras la clase media acepta mejor el equilibrio.",
-      "Porque los ciudadanos de clase media poseen un saber absoluto equiparable al del filósofo-gobernante.",
-      "Porque la clase media queda exenta de cumplir las leyes de la comunidad.",
-      "Porque impide totalmente la existencia de leyes escritas."
-    ],
-    "a": 0,
-    "e": "Una clase media amplia evita los conflictos derivados de los extremos de riqueza y pobreza, favoreciendo la estabilidad."
+    "a": 3,
+    "e": "Quienes poseen bienes suficientes, sin estar en ninguno de los extremos, suelen estar en mejores condiciones para aceptar tanto el mando como la obediencia."
   },
   {
     "q": "¿Qué papel asigna Aristóteles a la ley en la organización política?",
     "o": [
-      "Las leyes son innecesarias si los gobernantes actúan guiados por sus pasiones.",
-      "La ley proporciona criterios estables frente al favoritismo y debe orientarse siempre al bien común.",
-      "La ley debe garantizar exclusivamente el enriquecimiento de la clase gobernante.",
-      "La ley es un obstáculo artificial que destruye la virtud natural del individuo."
-    ],
-    "a": 1,
-    "e": "La primacía de la ley ofrece criterios estables frente a la arbitrariedad, siempre que se oriente al bien común."
-  },
-  {
-    "q": "¿En qué coinciden fundamentalmente las propuestas políticas de Platón y Aristóteles?",
-    "o": [
-      "En que la política debe crear las condiciones de la vida buena, orientándose al bien de la comunidad mediante la virtud y la educación.",
-      "En sufragio universal igualitario para todos los habitantes sin distinción de género.",
-      "En la abolición total de la propiedad privada y de la familia para todos los ciudadanos.",
-      "En la defensa de la democracia ateniense como el mejor sistema posible."
+      "Ofrece criterios estables frente al favoritismo y debe orientarse al bien común.",
+      "Garantiza por sí sola que el régimen sea justo, sea cual sea su orientación.",
+      "Sustituye por completo la prudencia de los gobernantes en los casos concretos.",
+      "Expresa siempre la voluntad de quien ejerce el poder en cada momento."
     ],
     "a": 0,
-    "e": "Ambos coinciden en vincular la política a la vida buena, la virtud y el bien común, apoyándose en la educación."
+    "e": "Las decisiones personales pueden quedar sometidas a la ira, la ambición o el favoritismo; pero la mera existencia de leyes no convierte en justo un régimen."
+  },
+  {
+    "q": "¿En qué coinciden fundamentalmente Platón y Aristóteles en política?",
+    "o": [
+      "En que el gobierno debe corresponder siempre a los más ricos de la ciudad.",
+      "En que todos los habitantes deben participar por igual en el poder.",
+      "En que la política debe crear las condiciones de una vida buena.",
+      "En que las leyes carecen de importancia frente a la voluntad del gobernante."
+    ],
+    "a": 2,
+    "e": "Ambos entienden que el poder debe orientarse al bien de la comunidad y que la educación y la virtud son indispensables; ninguno reconoce una participación igual de todos los habitantes."
   },
   {
     "q": "¿Cómo se diferencian principalmente las soluciones políticas de Platón y Aristóteles?",
     "o": [
-      "Platón confía la dirección al conocimiento superior del Bien y la especialización; Aristóteles atiende más a la pluralidad, las leyes y el equilibrio institucional.",
-      "Platón defiende la democracia radical y Aristóteles la tiranía militar absoluta.",
-      "Platón rechaza la importancia de la educación y Aristóteles la considera irrelevante.",
-      "Platón fundamenta la política en la economía y Aristóteles en la Idea de Bien suprasensible."
+      "Platón confía en las leyes y el equilibrio; Aristóteles, en el saber del Bien.",
+      "Platón confía en el saber del Bien; Aristóteles, en leyes y equilibrio.",
+      "Platón defiende el poder de los ricos; Aristóteles, el de los pobres.",
+      "Platón rechaza la educación del gobernante; Aristóteles la considera esencial."
+    ],
+    "a": 1,
+    "e": "Platón busca asegurar el buen orden mediante el conocimiento del Bien y la especialización; Aristóteles atiende más a la diversidad de la ciudad, a las leyes y a las condiciones de cada régimen."
+  },
+  {
+    "q": "¿Qué era la polis?",
+    "o": [
+      "Un imperio que agrupaba a varias ciudades bajo un único monarca.",
+      "Un santuario religioso donde se reunían los filósofos de la ciudad.",
+      "Una comunidad política formada por un núcleo urbano y su territorio.",
+      "Una escuela donde los sofistas enseñaban retórica a cambio de dinero."
+    ],
+    "a": 2,
+    "e": "La polis era la ciudad-Estado griega: una comunidad política formada por el núcleo urbano y su territorio."
+  },
+  {
+    "q": "¿Quiénes eran ciudadanos de pleno derecho en la Atenas democrática?",
+    "o": [
+      "Todos los habitantes libres de la ciudad, incluidas las mujeres.",
+      "Los varones adultos que reunían las condiciones exigidas.",
+      "Los extranjeros residentes que pagaban impuestos.",
+      "Los esclavos que habían demostrado mayor sabiduría."
+    ],
+    "a": 1,
+    "e": "La ciudadanía política estaba reservada a los varones adultos; mujeres, esclavos y extranjeros residentes quedaban excluidos."
+  },
+  {
+    "q": "¿Qué defiende el sofista en el diálogo Protágoras que escribió Platón?",
+    "o": [
+      "Que la justicia y el respeto son necesarios para la convivencia.",
+      "Que solo los filósofos poseen la capacidad de ser justos y respetuosos.",
+      "Que la justicia carece de valor porque las leyes cambian en cada ciudad.",
+      "Que la convivencia se logra mejor sin virtudes ni normas compartidas."
     ],
     "a": 0,
-    "e": "Platón confía en el saber del filósofo-gobernante y la armonía jerárquica, mientras Aristóteles valora la diversidad, las leyes y el equilibrio social."
+    "e": "En el Protágoras, Platón presenta al sofista defendiendo que la justicia y el respeto son necesarios para la convivencia."
+  },
+  {
+    "q": "¿Qué influencia tuvo Sócrates en la idea platónica de gobierno?",
+    "o": [
+      "Enseñó que gobernar consiste en convencer mejor que los adversarios.",
+      "Sostuvo que el gobierno debe corresponder a los guerreros más valientes.",
+      "Defendió que las leyes son siempre arbitrarias y carecen de valor.",
+      "Mostró que no basta dominar la palabra: hay que conocer qué es bueno y justo."
+    ],
+    "a": 3,
+    "e": "Si gobernar consiste en decidir lo que conviene a la comunidad, no basta con dominar la palabra; hace falta conocer qué es verdaderamente bueno y justo."
+  },
+  {
+    "q": "¿Qué sucedió en Atenas tras perder la guerra del Peloponeso frente a Esparta?",
+    "o": [
+      "Se estableció una monarquía hereditaria de familia macedonia.",
+      "Se instauró una democracia directa en la que votaban las mujeres.",
+      "Se impuso el gobierno oligárquico de los Treinta Tiranos.",
+      "Se aceptó el gobierno de un filósofo elegido por sorteo."
+    ],
+    "a": 2,
+    "e": "Atenas perdió la guerra en el 404 a. C. y se impuso la oligarquía de los Treinta Tiranos, cuya violencia decepcionó a Platón."
+  },
+  {
+    "q": "¿En qué contexto histórico vivió Aristóteles?",
+    "o": [
+      "En el siglo VI a. C., durante el nacimiento de la filosofía en Mileto.",
+      "En el siglo V a. C., durante el gobierno de Pericles en Atenas.",
+      "En el siglo III a. C., durante la caída del imperio macedonio.",
+      "En el siglo IV a. C., durante la expansión macedonia sobre Grecia."
+    ],
+    "a": 3,
+    "e": "Aristóteles fue discípulo de Platón y vivió en el siglo IV a. C., en plena expansión macedonia."
+  },
+  {
+    "q": "¿Por qué surge la ciudad según Platón?",
+    "o": [
+      "Porque los dioses ordenaron a los hombres agruparse en ciudades y obedecerlas.",
+      "Porque nadie es autosuficiente y debemos cooperar para satisfacer necesidades.",
+      "Porque la ambición de unos pocos impone el orden a todos los demás ciudadanos.",
+      "Porque los ciudadanos pactan por conveniencia eliminar las leyes."
+    ],
+    "a": 1,
+    "e": "Necesitamos alimentos, viviendas y otros bienes que no podemos producir solos: la cooperación y la división del trabajo permiten satisfacer esas necesidades."
+  },
+  {
+    "q": "¿Qué principio fundamenta la distribución de funciones en la ciudad platónica?",
+    "o": [
+      "Que cada persona realice la actividad para la que está mejor dotada.",
+      "Que cada persona herede siempre el oficio de sus padres.",
+      "Que cada persona elija libremente su función sin considerar la ciudad.",
+      "Que cada persona rote por turnos entre todas las funciones."
+    ],
+    "a": 0,
+    "e": "Este principio de especialización hace que cada persona desempeñe mejor su tarea y contribuya al conjunto."
+  },
+  {
+    "q": "¿Qué tres grupos distingue Platón en la ciudad?",
+    "o": [
+      "Ciudadanos, esclavos y extranjeros residentes en la ciudad.",
+      "Productores, guardianes auxiliares y gobernantes.",
+      "Aristócratas, comerciantes y sofistas de la Atenas clásica.",
+      "Monarcas, sacerdotes y guerreros de la tradición homérica."
+    ],
+    "a": 1,
+    "e": "Los productores satisfacen las necesidades materiales, los guardianes defienden la comunidad y los gobernantes deliberan sobre el bien de la ciudad."
+  },
+  {
+    "q": "¿Qué función cumplen los guardianes auxiliares?",
+    "o": [
+      "Defienden la comunidad y sostienen el orden político.",
+      "Satisfacen las necesidades materiales de la ciudad.",
+      "Deliberan sobre el bien de la ciudad como filósofos.",
+      "Enseñan retórica a los futuros gobernantes."
+    ],
+    "a": 0,
+    "e": "Los guardianes auxiliares corresponden a la parte irascible del alma y apoyan las decisiones de los gobernantes."
+  },
+  {
+    "q": "¿Qué virtud corresponde a cada grupo de la ciudad platónica?",
+    "o": [
+      "Sabiduría a los productores, valentía a los gobernantes y templanza a los auxiliares.",
+      "Valentía a los gobernantes, sabiduría a los auxiliares y templanza a los productores.",
+      "Templanza a los gobernantes, valentía a los productores y sabiduría a los auxiliares.",
+      "Sabiduría a los gobernantes, valentía a los auxiliares y templanza como acuerdo de todos."
+    ],
+    "a": 3,
+    "e": "La ciudad es sabia por el conocimiento de sus gobernantes y valiente por la firmeza de sus auxiliares; la templanza atraviesa toda la comunidad."
+  },
+  {
+    "q": "¿Qué incluye la educación de los futuros guardianes?",
+    "o": [
+      "Retórica y argumentación para persuadir a los jueces del tribunal.",
+      "Comercio y oficios para que obtengan riqueza y propiedad propias.",
+      "Gimnasia y formación musical y literaria que modela el carácter.",
+      "Contemplación aislada del mundo sin ninguna relación con la ciudad."
+    ],
+    "a": 2,
+    "e": "La formación musical y literaria incluye relatos y prácticas culturales que modelan el carácter."
+  },
+  {
+    "q": "¿Cómo se complementan las matemáticas y la dialéctica en la educación de los gobernantes?",
+    "o": [
+      "Las matemáticas enseñan a persuadir; la dialéctica, a obedecer las leyes.",
+      "Las matemáticas sustituyen a la dialéctica en el estudio del Bien.",
+      "Ambas son innecesarias porque el gobernante nace sabio.",
+      "Las matemáticas preparan para lo inteligible; la dialéctica sube al Bien."
+    ],
+    "a": 3,
+    "e": "Quienes muestran mejores condiciones continúan su formación mediante matemáticas y dialéctica, junto con pruebas de carácter y experiencia pública."
+  },
+  {
+    "q": "¿Qué dice Platón sobre las mujeres y el nacimiento en el reparto de funciones?",
+    "o": [
+      "Que las mujeres deben limitarse siempre a las tareas domésticas del hogar.",
+      "Que cada persona debe heredar siempre la función que tuvieron sus padres.",
+      "Que las mujeres con aptitudes pueden recibir la educación de los guardianes.",
+      "Que la igualdad individual debe ser general para todos los habitantes."
+    ],
+    "a": 2,
+    "e": "La distribución no depende exclusivamente del nacimiento; esta propuesta amplía las funciones de las mujeres, aunque no establece una igualdad individual general."
+  },
+  {
+    "q": "¿Por qué carecen de propiedad privada los guardianes?",
+    "o": [
+      "Para que puedan dedicarse al comercio sin impuestos.",
+      "Para separar el poder político del interés económico.",
+      "Para obligarlos a vivir aislados de la comunidad.",
+      "Para que acumulen riquezas que repartan entre la ciudad."
+    ],
+    "a": 1,
+    "e": "Quienes deben proteger y dirigir la ciudad no han de convertirse en propietarios enfrentados por la acumulación de riqueza."
+  },
+  {
+    "q": "¿Qué busca Platón al suprimir la familia privada entre los guardianes?",
+    "o": [
+      "Evitar favoritismos y la división entre lo propio y lo ajeno.",
+      "Impedir que los guardianes reciban educación en la infancia.",
+      "Asegurar que cada hijo herede el oficio de sus padres.",
+      "Favorecer que los productores gobiernen a los guardianes."
+    ],
+    "a": 0,
+    "e": "También somete la poesía y la música a control educativo por su influencia sobre las emociones."
+  },
+  {
+    "q": "¿Por qué gobiernan los filósofos por turnos, aunque prefieran el conocimiento?",
+    "o": [
+      "Porque el sorteo decide el cargo entre todos los ciudadanos.",
+      "Porque desean acumular riquezas con el ejercicio del poder.",
+      "Porque su educación genera una obligación hacia la ciudad.",
+      "Porque los productores les exigen compartir su propiedad."
+    ],
+    "a": 2,
+    "e": "Los filósofos gobiernan por turnos porque la educación recibida genera una obligación hacia la ciudad, aunque el ejercicio del poder no sea su principal deseo."
+  },
+  {
+    "q": "¿Qué es la aristocracia platónica?",
+    "o": [
+      "Un régimen en que gobiernan los nobles por su riqueza heredada.",
+      "Un régimen en que gobiernan los mejores por su saber y virtud.",
+      "Un régimen en que gobierna el pueblo por mayoría de votos.",
+      "Un régimen en que gobierna un único tirano por la fuerza."
+    ],
+    "a": 1,
+    "e": "Quien gobierna debe conocer la Idea de Bien; su autoridad se justifica por la sabiduría y la virtud, no por su riqueza o su linaje."
+  },
+  {
+    "q": "¿Qué significa que la polis sea natural para Aristóteles?",
+    "o": [
+      "Que cada ley de la polis viene dada por la naturaleza.",
+      "Que el individuo aislado alcanza mejor su desarrollo.",
+      "Que las ciudades surgen por azar sin ningún fin.",
+      "Que la vida política responde al modo de ser humano."
+    ],
+    "a": 3,
+    "e": "Afirmar que la polis es natural no significa que cada ley venga dada por la naturaleza, sino que la vida política permite un desarrollo que el individuo aislado no alcanza."
+  },
+  {
+    "q": "¿Para qué surge y cuál es la finalidad de la polis según Aristóteles?",
+    "o": [
+      "Surge por necesidades vitales, pero su fin es vivir bien.",
+      "Surge para vivir bien, pero su finalidad es atender necesidades.",
+      "Surge y se mantiene solo para defender a sus ciudadanos.",
+      "Surge para acumular riquezas que aseguren el poder del gobernante."
+    ],
+    "a": 0,
+    "e": "La polis es autosuficiente porque proporciona las condiciones para una vida plenamente humana: realizar las capacidades mediante la razón y la virtud."
+  },
+  {
+    "q": "¿En qué difieren Platón y Aristóteles respecto de la unidad de la ciudad?",
+    "o": [
+      "Platón ve una comunidad plural de elementos diversos; Aristóteles busca una fuerte unidad.",
+      "Ambos piden eliminar toda diferencia entre los ciudadanos para asegurar la concordia.",
+      "Ambos rechazan toda unidad política y defienden por completo el individualismo.",
+      "Platón busca una fuerte unidad; Aristóteles, una comunidad de elementos diversos."
+    ],
+    "a": 3,
+    "e": "Una unidad excesiva puede destruir el carácter político de la ciudad; la organización debe construir una comunidad sin suprimir la pluralidad que la constituye."
+  },
+  {
+    "q": "¿Qué crítica hace Aristóteles a la comunidad de bienes y familias de los guardianes?",
+    "o": [
+      "Que los guardianes deberían ser los dueños de todos los bienes.",
+      "Que la familia debe quedar sometida al control de la ley.",
+      "Que eliminar las diferencias no asegura una convivencia mejor.",
+      "Que la comunidad de bienes debería ampliarse a los productores."
+    ],
+    "a": 2,
+    "e": "Aristóteles cuestiona que suprimir las diferencias particulares asegure una convivencia mejor."
+  },
+  {
+    "q": "¿Cuándo es recto un gobierno según el bien común?",
+    "o": [
+      "Cuando gobierna una sola persona con autoridad.",
+      "Cuando busca el beneficio de la comunidad política.",
+      "Cuando gobiernan quienes poseen mayor riqueza.",
+      "Cuando gobierna la mayoría sin ninguna restricción."
+    ],
+    "a": 1,
+    "e": "La cuestión decisiva no es solo cuántos gobiernan, sino para qué gobiernan: un gobierno se desvía cuando favorece exclusivamente a quienes ejercen el poder."
+  },
+  {
+    "q": "¿Cuáles son las desviaciones de la monarquía, la aristocracia y la politeia?",
+    "o": [
+      "Tiranía, oligarquía y democracia, respectivamente.",
+      "Oligarquía, tiranía y timocracia, respectivamente.",
+      "Timocracia, democracia y tiranía, respectivamente.",
+      "Democracia, oligarquía y aristocracia, respectivamente."
+    ],
+    "a": 0,
+    "e": "La tiranía sirve al gobernante; la oligarquía favorece a los ricos; la democracia, en esta clasificación, es el gobierno de los pobres en su propio interés."
+  },
+  {
+    "q": "¿Qué diferencia oligarquía y democracia en Aristóteles?",
+    "o": [
+      "Principalmente la posición económica de los gobernantes: ricos o pobres.",
+      "Principalmente la cantidad de leyes escritas que aplican.",
+      "Principalmente el nivel de conocimiento filosófico de los gobernantes.",
+      "Principalmente la distancia de la ciudad respecto del mar."
+    ],
+    "a": 0,
+    "e": "La democracia aristotélica no equivale sin más a las democracias actuales; la diferencia depende de la posición económica de quienes gobiernan."
+  },
+  {
+    "q": "¿Qué tipo de saber es la política para Aristóteles?",
+    "o": [
+      "Un saber teórico que deduce el régimen ideal con exactitud matemática.",
+      "Un saber técnico que consiste en dominar el arte de persuadir.",
+      "Un saber práctico que necesita prudencia en casos concretos.",
+      "Un saber intuitivo que solo poseen los gobernantes por nacimiento."
+    ],
+    "a": 2,
+    "e": "La política trata sobre acciones humanas y necesita prudencia, la capacidad de deliberar sobre lo conveniente en circunstancias concretas."
+  },
+  {
+    "q": "¿Cómo valoran Platón y Aristóteles la democracia?",
+    "o": [
+      "Platón la presenta como el mejor régimen posible; Aristóteles, como el peor de todos.",
+      "Platón la critica por su libertad sin guía racional; Aristóteles admite variantes.",
+      "Ambos la consideran el régimen ideal por la libertad que da a los ciudadanos libres.",
+      "Ambos la rechazan por igual porque pretende eliminar toda diferencia social."
+    ],
+    "a": 1,
+    "e": "Para Platón la democracia deriva de la oligarquía y puede desembocar en tiranía; Aristóteles admite que una multitud pueda deliberar acertadamente bajo determinadas condiciones."
+  },
+  {
+    "q": "¿Quién debe dirigir la ciudad según Platón y según Aristóteles?",
+    "o": [
+      "Platón, las leyes y los grupos equilibrados en la ciudad; Aristóteles, los sabios.",
+      "Platón, los más ricos de la ciudad entera; Aristóteles, los más pobres de todos.",
+      "Platón, el pueblo reunido en la asamblea; Aristóteles, un único monarca absoluto.",
+      "Platón, quienes conocen el Bien; Aristóteles, instituciones y leyes equilibradas."
+    ],
+    "a": 3,
+    "e": "Platón confía la dirección política a un saber superior; Aristóteles busca construir instituciones que encaucen una comunidad plural hacia una vida virtuosa."
+  },
+  {
+    "q": "¿Qué límites tiene la propuesta política de Aristóteles?",
+    "o": [
+      "Concede la ciudadanía a todos los habitantes por igual.",
+      "Rechaza la educación como medio para formar ciudadanos.",
+      "Excluye a mujeres y esclavos de la ciudadanía plena.",
+      "Niega que el bien común tenga relación con la comunidad."
+    ],
+    "a": 2,
+    "e": "El bien común que defiende se refiere a una comunidad políticamente restringida, y pretende justificar ciertas relaciones de dominio como naturales."
+  },
+  {
+    "q": "¿Qué distinción introduce Aristóteles sobre el mejor régimen?",
+    "o": [
+      "Sostiene que existe un único régimen válido para todas las ciudades.",
+      "Distingue el ideal, el adecuado a una ciudad y el viable en muchas.",
+      "Niega que pueda compararse un régimen con otro por su finalidad.",
+      "Considera que solo la tiranía puede adaptarse a cualquier situación."
+    ],
+    "a": 1,
+    "e": "Aristóteles distingue entre el mejor régimen en condiciones ideales, el más adecuado para una ciudad determinada y el que puede funcionar en muchas comunidades."
   }
 ]

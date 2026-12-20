@@ -2,221 +2,551 @@
   {
     "q": "¿Qué cambio expresa el antropocentrismo renacentista?",
     "o": [
-      "Mayor atención a las capacidades humanas",
-      "Retorno a la autoridad feudal",
-      "Rechazo de toda ciencia natural",
-      "Primacía de la tradición oral"
-    ],
-    "a": 0,
-    "e": "El ser humano adquiere protagonismo intelectual y cultural."
-  },
-  {
-    "q": "¿Cómo contribuyó la Reforma a la crisis de autoridad?",
-    "o": [
-      "Unificó las interpretaciones bíblicas",
-      "Restauró el geocentrismo",
-      "Eliminó las disputas confesionales",
-      "Rompió la unidad religiosa occidental"
-    ],
-    "a": 3,
-    "e": "La pluralidad de interpretaciones cuestionó la existencia de una autoridad indiscutida."
-  },
-  {
-    "q": "¿Qué unificó la gravitación de Newton?",
-    "o": [
-      "Fe y revelación",
-      "Mente y cuerpo",
-      "Movimientos celestes y terrestres",
-      "Geometría y moral"
+      "Un abandono total de la religión y de las obras de la Antigüedad.",
+      "Una subordinación de la investigación científica al poder eclesiástico.",
+      "Un mayor interés por las capacidades y la dignidad del ser humano.",
+      "Una defensa de que Dios ocupa el primer plano en todos los ámbitos."
     ],
     "a": 2,
-    "e": "Una misma ley explica la caída de los cuerpos y las órbitas planetarias."
+    "e": "Petrarca, Erasmo y Pico della Mirandola defienden la dignidad del individuo; el giro no abandona la religión, pero sitúa al ser humano en primer plano."
+  },
+  {
+    "q": "¿Cómo contribuyó la Reforma protestante a la crisis de autoridad?",
+    "o": [
+      "Rompió la unidad religiosa de Occidente y fomentó la autonomía individual.",
+      "Reforzó la autoridad del papa y de la jerarquía eclesiástica en toda Europa.",
+      "Impuso una única interpretación de la Biblia que se aplicó en el sur de Europa.",
+      "Eliminó la fe cristiana del norte y del centro del continente por completo."
+    ],
+    "a": 0,
+    "e": "Lutero propuso una relación directa del creyente con las Escrituras y rechazó la jerarquía papal."
+  },
+  {
+    "q": "¿Qué unificó la ley de gravitación universal de Newton?",
+    "o": [
+      "Las ideas innatas y las ideas adquiridas mediante la experiencia.",
+      "Los movimientos celestes y los terrestres bajo una sola fórmula.",
+      "El método deductivo y el método inductivo en una sola explicación.",
+      "El modelo geocéntrico de Ptolomeo y el modelo heliocéntrico de Copérnico."
+    ],
+    "a": 1,
+    "e": "El universo newtoniano es homogéneo, mecánico y determinista."
   },
   {
     "q": "¿Qué problema comparten racionalismo y empirismo?",
     "o": [
-      "Demostrar las ideas innatas",
-      "Fundamentar un conocimiento fiable",
-      "Reducir la razón a sensación",
-      "Probar el monismo"
+      "Cómo demostrar que no existen ideas ni experiencias en la mente.",
+      "Cómo someter la ciencia a la autoridad de la Iglesia y las Escrituras.",
+      "Cómo conservar la visión geocéntrica del universo ante los avances científicos.",
+      "Cómo fundamentar un conocimiento fiable frente al escepticismo."
     ],
-    "a": 1,
-    "e": "Ambos responden a la crisis de certeza con fundamentos diferentes."
+    "a": 3,
+    "e": "Ambas corrientes comparten la inquietud, aunque proponen caminos opuestos."
   },
   {
     "q": "¿Qué razonamiento aplica una regla general a un caso particular?",
     "o": [
-      "Inducción",
-      "Deducción",
-      "Reminiscencia",
-      "Asociación habitual"
+      "La inducción, que generaliza a partir de casos particulares observados.",
+      "La deducción, que extrae conclusiones particulares de premisas generales.",
+      "La intuición, que capta de golpe una verdad sin ningún razonamiento previo.",
+      "La enumeración, que revisa todo el proceso para no omitir ningún paso."
     ],
     "a": 1,
-    "e": "La conclusión se obtiene a partir de premisas que la implican."
+    "e": "Si las premisas son verdaderas, la conclusión lo es necesariamente."
   },
   {
-    "q": "¿Qué regla cartesiana aplicas al dividir un problema difícil en cuestiones sencillas?",
+    "q": "¿Qué regla cartesiana aplicas al dividir un problema difícil en partes sencillas?",
     "o": [
-      "Análisis",
-      "Síntesis",
-      "Enumeración",
-      "Evidencia"
+      "La síntesis, que recompone las partes mediante la deducción.",
+      "La evidencia, que exige aceptar solo lo claro y distinto de la mente.",
+      "El análisis, que divide el problema en sus partes más simples.",
+      "La enumeración, que revisa por completo todo el proceso de investigación."
     ],
-    "a": 0,
-    "e": "El análisis descompone la dificultad para facilitar su resolución."
+    "a": 2,
+    "e": "Las cuatro reglas son evidencia, análisis, síntesis y enumeración."
   },
   {
-    "q": "¿Qué exige la evidencia cartesiana?",
+    "q": "¿Qué exige la regla de la evidencia en Descartes?",
     "o": [
-      "Consenso y tradición",
-      "Frecuencia y costumbre",
-      "Utilidad y placer",
-      "Claridad y distinción"
+      "Aceptar todo lo que enseñan los sentidos y la tradición heredada.",
+      "Aceptar solo lo que la Iglesia haya aprobado de manera expresa.",
+      "Aceptar lo que se deduce de premisas aunque sean dudosas.",
+      "Aceptar solo lo que se presente de forma clara y distinta."
     ],
     "a": 3,
-    "e": "Descartes busca evitar tanto la precipitación como los prejuicios."
+    "e": "La evidencia evita tanto la precipitación como la prevención."
   },
   {
     "q": "¿Qué pone en duda el argumento del sueño?",
     "o": [
-      "La existencia del pensamiento que duda",
-      "La posibilidad de imaginar",
-      "La certeza de estar percibiendo un mundo externo",
-      "La presencia de ideas en la mente"
+      "La certeza de que percibimos un mundo externo real.",
+      "La certeza de que existe un ser perfecto que nos creó.",
+      "La certeza de que las verdades matemáticas son siempre verdaderas.",
+      "La certeza de que el pensamiento es distinto del cuerpo."
     ],
-    "a": 2,
-    "e": "Las experiencias soñadas pueden parecerse a las de la vigilia."
+    "a": 0,
+    "e": "Si los sueños se confunden con la realidad, no podemos descartar que todo lo percibido sea una ilusión."
+  },
+  {
+    "q": "¿Qué alcance tiene la hipótesis del genio maligno?",
+    "o": [
+      "Demuestra que existe un ser todopoderoso que nos engaña siempre.",
+      "Limita la duda a los sentidos, dejando intactas las matemáticas.",
+      "Afirma que Dios engaña al hombre para que dude de sus sentidos.",
+      "Lleva la duda al extremo: hasta las matemáticas podrían ser falsas."
+    ],
+    "a": 3,
+    "e": "Descartes no afirma que ese ser exista; solo que no podemos excluir la posibilidad."
   },
   {
     "q": "¿Por qué resiste el cogito la hipótesis del engaño?",
     "o": [
-      "Los sentidos corrigen todo engaño",
-      "El cuerpo es conocido antes que la mente",
-      "Ser engañado requiere pensar y existir",
-      "Dudar exige conocer el mundo exterior"
-    ],
-    "a": 2,
-    "e": "El propio acto de dudar confirma la existencia del sujeto pensante."
-  },
-  {
-    "q": "¿Para qué necesita Descartes un Dios veraz tras el cogito?",
-    "o": [
-      "Demostrar que dudar es imposible",
-      "Garantizar la fiabilidad de las ideas claras y distintas",
-      "Negar la existencia de cuerpos",
-      "Explicar el conocimiento por hábito"
+      "Porque el cuerpo es la única realidad que no puede ponerse en duda.",
+      "Porque ser engañado exige pensar y, por tanto, existir como sujeto.",
+      "Porque la experiencia sensible garantiza que el mundo exterior existe.",
+      "Porque Dios, siendo perfecto, impide que el genio maligno nos engañe."
     ],
     "a": 1,
-    "e": "La veracidad divina permite superar el encierro en la certeza del yo."
+    "e": "Si dudo, pienso; si pienso, existo: es una primera verdad captada por intuición."
+  },
+  {
+    "q": "¿Qué diferencia hay entre la duda metódica y la duda escéptica?",
+    "o": [
+      "La metódica es permanente y busca la negación; la escéptica es provisional.",
+      "Ambas buscan instalarse en la negación permanente de todo conocimiento.",
+      "La metódica es provisional y busca lo indudable; la escéptica niega.",
+      "La metódica se limita a los sentidos; la escéptica, a las matemáticas."
+    ],
+    "a": 2,
+    "e": "La duda metódica es un instrumento para hallar una verdad indudable."
+  },
+  {
+    "q": "¿Para qué necesita Descartes demostrar la existencia de un Dios veraz tras el cogito?",
+    "o": [
+      "Para garantizar la fiabilidad de las ideas claras y distintas y salir del solipsismo.",
+      "Para demostrar que el pensamiento puede existir con independencia del cuerpo.",
+      "Para eliminar la hipótesis del sueño mediante la experiencia de los sentidos.",
+      "Para fundamentar el método inductivo que usa la ciencia experimental."
+    ],
+    "a": 0,
+    "e": "Un ser perfecto y bondadoso no puede permitir que vivamos engañados; por tanto, el mundo material existe."
+  },
+  {
+    "q": "¿Qué tipos de ideas distingue Descartes?",
+    "o": [
+      "Simples, complejas y de reflexión.",
+      "Impresiones, ideas y percepciones.",
+      "Primarias, secundarias y terciarias.",
+      "Adventicias, facticias e innatas."
+    ],
+    "a": 3,
+    "e": "Las adventicias vienen de los sentidos, las facticias de la imaginación y las innatas de la propia mente."
+  },
+  {
+    "q": "¿Qué argumento usa Descartes con el principio de adecuación causal?",
+    "o": [
+      "Que el efecto puede ser mayor que su causa en algunos casos.",
+      "Que yo, ser finito, no puedo causar la idea de un ser infinito.",
+      "Que la existencia es una cualidad que se obtiene de la experiencia.",
+      "Que la idea de Dios procede de los sentidos como las adventicias."
+    ],
+    "a": 1,
+    "e": "El efecto no puede ser mayor que su causa; por tanto, la idea de infinito proviene de un ser infinito."
   },
   {
     "q": "¿Qué atributo caracteriza la res extensa?",
     "o": [
-      "Extensión espacial",
-      "Pensamiento",
-      "Voluntad",
-      "Infinitud divina"
+      "El pensamiento y la consciencia del sujeto.",
+      "La infinitud y la perfección absoluta.",
+      "La extensión espacial, es decir, ocupar un lugar.",
+      "La libertad y la inmaterialidad del alma."
+    ],
+    "a": 2,
+    "e": "Las tres sustancias son res cogitans, res infinita y res extensa."
+  },
+  {
+    "q": "¿Qué cualidades considera Descartes objetivas y cuantificables?",
+    "o": [
+      "Las primarias: extensión, figura y movimiento.",
+      "Las secundarias: color, olor y tacto del objeto.",
+      "Las adventicias: ideas que proceden de los sentidos.",
+      "Las innatas: ideas que la mente posee desde el nacimiento."
     ],
     "a": 0,
-    "e": "Los cuerpos ocupan espacio y admiten descripción geométrica."
+    "e": "Las cualidades secundarias dependen del sujeto y son subjetivas."
+  },
+  {
+    "q": "¿Qué consecuencia tiene que el alma sea inmaterial para Descartes?",
+    "o": [
+      "Obedece a leyes causales igual que cualquier otro cuerpo del mundo material.",
+      "Se confunde con el cuerpo y deja de ser una sustancia independiente.",
+      "Depende de la experiencia sensible para conocer las verdades eternas.",
+      "Escapa al determinismo mecánico y permite al ser humano actuar con libertad."
+    ],
+    "a": 3,
+    "e": "La naturaleza funciona como un reloj de cuerda, pero el alma escapa a ese mecanismo."
   },
   {
     "q": "¿Qué significa Deus sive Natura en Spinoza?",
     "o": [
-      "Dios crea una naturaleza exterior a él",
-      "Cada cuerpo es una sustancia infinita",
-      "La mente existe sin relación con la naturaleza",
-      "Dios y naturaleza son una única sustancia"
+      "Que Dios creó la naturaleza desde fuera de ella.",
+      "Que Dios y la naturaleza son una única sustancia.",
+      "Que la naturaleza es una ilusión de los sentidos.",
+      "Que Dios y el mundo son dos sustancias independientes."
     ],
-    "a": 3,
-    "e": "Las cosas particulares son modos de una realidad única."
+    "a": 1,
+    "e": "Spinoza es panteísta: Dios es inmanente al mundo, no trascendente."
   },
   {
-    "q": "¿Qué explica la impresión de elegir sin causas según Spinoza?",
+    "q": "¿Qué relación hay entre atributos, modos y sustancia en Spinoza?",
     "o": [
-      "La voluntad queda fuera de la naturaleza",
-      "Las acciones carecen de necesidad",
-      "La mente crea las leyes naturales",
-      "Desconocemos las fuerzas que nos mueven"
+      "Los atributos expresan la sustancia única; los modos, sus formas concretas.",
+      "Los modos expresan la sustancia única y los atributos son cosas concretas.",
+      "Cada atributo es una sustancia distinta y los modos son sus accidentes.",
+      "La sustancia depende de los modos, que existen por sí mismos."
+    ],
+    "a": 0,
+    "e": "El pensamiento y la extensión son dos de los infinitos atributos de Dios que podemos conocer."
+  },
+  {
+    "q": "¿Qué explica la impresión de elegir sin causas, según Spinoza?",
+    "o": [
+      "Que poseemos un libre albedrío independiente de Dios.",
+      "Que el azar interviene en algunos acontecimientos de la naturaleza.",
+      "Que desconocemos las fuerzas que nos mueven y determinan.",
+      "Que la voluntad humana crea causas nuevas dentro del mundo."
+    ],
+    "a": 2,
+    "e": "Spinoza sostiene el determinismo: todo es manifestación necesaria de Dios."
+  },
+  {
+    "q": "¿Cuáles son los grados de conocimiento en Spinoza?",
+    "o": [
+      "Sensación, reflexión y razón, según el origen de las ideas.",
+      "Impresiones, ideas y percepciones, según su fuerza y vivacidad.",
+      "Evidencia, análisis y síntesis, según las reglas del método.",
+      "Opinión, conocimiento racional y conocimiento intuitivo."
     ],
     "a": 3,
-    "e": "Ignorar las causas de un deseo puede hacernos creer que lo elegimos libremente."
+    "e": "El conocimiento intuitivo ofrece una visión del todo como algo necesariamente conectado."
   },
   {
     "q": "¿Cómo explica Leibniz la coordinación de mónadas que no interactúan?",
     "o": [
-      "Influencia material recíproca",
-      "Azar de los encuentros",
-      "Armonía preestablecida",
-      "Asociación de impresiones"
+      "Mediante la armonía preestablecida que Dios dispuso al crearlas.",
+      "Mediante la comunicación directa entre las mónadas por medio de la extensión.",
+      "Mediante el azar, que con el tiempo ordena a las mónadas entre sí.",
+      "Mediante la experiencia, que las pone en relación con los sentidos."
     ],
-    "a": 2,
-    "e": "Dios establece la correspondencia entre sus desarrollos internos."
+    "a": 0,
+    "e": "Cada mónada actúa como un reloj perfecto programado por Dios."
   },
   {
     "q": "¿Qué implica el innatismo virtual de Leibniz?",
     "o": [
-      "El recién nacido conoce explícitamente toda verdad",
-      "La experiencia activa disposiciones previas",
-      "La mente comienza sin potencialidades",
-      "Toda idea reproduce una impresión"
+      "Que la mente es una hoja en blanco que se llena con la experiencia.",
+      "Que todos nacemos con conocimientos actuales y completos de la realidad.",
+      "Que la experiencia activa disposiciones previas que ya hay en la mente.",
+      "Que las ideas innatas proceden de los sentidos y de la inducción."
+    ],
+    "a": 2,
+    "e": "No somos una hoja en blanco, sino un cúmulo de potencialidades."
+  },
+  {
+    "q": "¿Cómo distingue Leibniz las verdades de razón y las de hecho?",
+    "o": [
+      "Las de razón son contingentes (razón suficiente); las de hecho, necesarias y a priori.",
+      "Las de razón son necesarias (no contradicción); las de hecho, contingentes.",
+      "Ambas son necesarias y se fundan en el principio de no contradicción.",
+      "Las de razón proceden de la experiencia; las de hecho, de ideas innatas."
     ],
     "a": 1,
-    "e": "Lo innato puede estar presente como capacidad aún sin desarrollar."
+    "e": "El principio de razón suficiente afirma que todo lo que existe tiene una causa que lo explica."
+  },
+  {
+    "q": "¿Cómo explica Leibniz el mal en el mejor de los mundos posibles?",
+    "o": [
+      "Porque Dios no pudo evitar el mal al crear las mónadas.",
+      "Porque el mal es una sustancia independiente creada por Dios.",
+      "Porque la libertad humana es una ilusión causada por la ignorancia.",
+      "Porque un mundo perfecto sería indistinguible de Dios."
+    ],
+    "a": 3,
+    "e": "Dios eligió la combinación de mónadas que maximiza la diferencia entre bien y mal."
   },
   {
     "q": "¿Qué fuente de ideas estudia Locke cuando observamos nuestra propia duda?",
     "o": [
-      "Reflexión",
-      "Sensación externa",
-      "Anámnesis",
-      "Intuición de las mónadas"
+      "La sensación, procedente del mundo exterior a través de los sentidos.",
+      "La imaginación, que combina libremente ideas simples a voluntad.",
+      "La reflexión, que deriva de las operaciones internas de la mente.",
+      "La intuición, que capta ideas innatas presentes en la mente."
+    ],
+    "a": 2,
+    "e": "Las ideas simples se reciben pasivamente, ya sea por sensación o por reflexión."
+  },
+  {
+    "q": "¿Cómo se forman las ideas complejas según Locke?",
+    "o": [
+      "Combinando de forma activa y creativa distintas ideas simples.",
+      "Recibiéndolas de forma pasiva desde el mundo exterior y los sentidos.",
+      "Poseyéndolas desde el nacimiento como ideas innatas de la razón.",
+      "Obteniéndolas de la intuición intelectual de la propia razón."
     ],
     "a": 0,
-    "e": "La reflexión es experiencia de las operaciones mentales."
+    "e": "Se clasifican en ideas de sustancia, de modo y de relación."
   },
   {
     "q": "¿Cuál es una cualidad primaria para Locke?",
     "o": [
-      "La forma de una manzana",
-      "Su sabor dulce",
-      "Su olor",
-      "Su color rojo"
+      "El color de una manzana.",
+      "La forma de una manzana.",
+      "El sabor de una manzana.",
+      "El olor de una manzana."
+    ],
+    "a": 1,
+    "e": "Las cualidades primarias existen en el objeto independientemente del sujeto."
+  },
+  {
+    "q": "¿Qué opina Locke sobre la sustancia?",
+    "o": [
+      "Que es un soporte de las cualidades, un «no sé qué» incognoscible.",
+      "Que es una realidad plenamente conocida por la razón y la intuición.",
+      "Que no existe y es solo una agrupación de impresiones de la mente.",
+      "Que es la única realidad, idéntica a Dios y a la naturaleza."
     ],
     "a": 0,
-    "e": "La figura pertenece al objeto, mientras que las cualidades secundarias producen sensaciones."
+    "e": "Aun así, Locke mantiene una posición realista sobre el mundo exterior."
+  },
+  {
+    "q": "¿Qué significa que ser es ser percibido, según Berkeley?",
+    "o": [
+      "Que las cosas existen igualmente con independencia de quien las perciba.",
+      "Que las ideas son copias de impresiones que proceden de una materia.",
+      "Que las cosas son ideas en una mente y no existen sin percepción.",
+      "Que la materia es una sustancia infinita idéntica a Dios."
+    ],
+    "a": 2,
+    "e": "Berkeley niega la existencia de la materia, no la realidad de lo percibido."
   },
   {
     "q": "¿Por qué persiste una mesa cuando nadie entra en la habitación, según Berkeley?",
     "o": [
-      "Existe una materia ajena a toda percepción",
-      "La memoria humana la crea continuamente",
-      "Es una mónada independiente",
-      "Dios sigue percibiéndola"
+      "Porque la materia que la compone existe por sí misma siempre.",
+      "Porque las ideas innatas garantizan su existencia en la mente.",
+      "Porque el hábito nos hace suponer que sigue estando ahí.",
+      "Porque Dios sigue percibiéndola de manera constante y omnisciente."
     ],
     "a": 3,
-    "e": "La percepción divina asegura la continuidad de los objetos sensibles."
+    "e": "La omnisciencia divina garantiza la continuidad de las ideas."
   },
   {
     "q": "¿Qué diferencia una impresión de una idea en Hume?",
     "o": [
-      "Su necesidad lógica",
-      "Su origen innato",
-      "Su mayor fuerza y vivacidad",
-      "Su carácter universal"
+      "La impresión es una copia debilitada; la idea es directa y más viva.",
+      "La impresión es directa y más viva; la idea es su copia debilitada.",
+      "Ambas poseen la misma fuerza y proceden de la razón.",
+      "La impresión es innata y la idea procede de la experiencia."
+    ],
+    "a": 1,
+    "e": "Los contenidos de la mente son percepciones."
+  },
+  {
+    "q": "¿Cómo distingue Hume las relaciones de ideas de las cuestiones de hecho?",
+    "o": [
+      "Las primeras son contingentes y a posteriori; las segundas, necesarias y a priori.",
+      "Las primeras son necesarias, como las matemáticas; las segundas, contingentes.",
+      "Ambas son necesarias y proceden de ideas innatas de la mente.",
+      "Ambas son contingentes y dependen únicamente del hábito."
+    ],
+    "a": 1,
+    "e": "La negación de una relación entre ideas es contradictoria."
+  },
+  {
+    "q": "¿Qué observamos realmente cuando decimos que A causa B, según Hume?",
+    "o": [
+      "Una conexión necesaria que percibimos con los sentidos y la razón.",
+      "Una relación de ideas que se demuestra por la razón pura.",
+      "Contigüidad, sucesión y conjunción constante, no conexión necesaria.",
+      "Una idea innata de causalidad que posee la mente desde siempre."
     ],
     "a": 2,
-    "e": "Sentir calor es más vivo que recordar ese calor."
+    "e": "La conexión necesaria es una asociación psicológica producida por el hábito."
   },
   {
     "q": "Tras muchas tormentas esperamos el trueno después del relámpago. ¿Qué explica esa expectativa para Hume?",
     "o": [
-      "La percepción de un vínculo necesario",
-      "La costumbre de observar la sucesión",
-      "Una deducción matemática",
-      "Una idea innata de tormenta"
+      "La percepción directa de la conexión necesaria.",
+      "Un principio innato de causalidad en la mente.",
+      "La demostración racional de que el futuro repite el pasado.",
+      "La costumbre de observar la sucesión de ambos fenómenos."
+    ],
+    "a": 3,
+    "e": "Lo ocurrido en el pasado no garantiza lo que ocurrirá mañana."
+  },
+  {
+    "q": "¿Qué crítica dirige Hume a la idea de yo?",
+    "o": [
+      "Que no hay impresión del yo, solo un flujo de percepciones.",
+      "Que el yo es una sustancia estable y conocida por intuición.",
+      "Que el yo es una idea innata puesta por Dios en la mente.",
+      "Que el yo se reduce al cuerpo, que es lo único indudable."
+    ],
+    "a": 0,
+    "e": "Hume critica así la concepción de Descartes."
+  },
+  {
+    "q": "¿Qué concluye Hume sobre la metafísica?",
+    "o": [
+      "Que es la ciencia más segura, porque parte de ideas innatas.",
+      "Que debe subordinarse a la teología, que la completa con la fe.",
+      "Que carece de fundamento: solo valen matemáticas y experiencia.",
+      "Que se justifica por la omnisciencia de Dios, como en Berkeley."
+    ],
+    "a": 2,
+    "e": "Todo lo demás puede arrojarse a las llamas."
+  },
+  {
+    "q": "¿En qué se diferencian racionalistas y empiristas sobre el origen del conocimiento?",
+    "o": [
+      "Los racionalistas defienden las ideas innatas; los empiristas, que todo viene de la experiencia.",
+      "Los racionalistas defienden que todo viene de la experiencia; los empiristas, las ideas innatas.",
+      "Ambas corrientes defienden que todas las ideas proceden de los sentidos.",
+      "Ambas corrientes aceptan por igual las ideas innatas y la inducción."
+    ],
+    "a": 0,
+    "e": "El racionalismo floreció en el continente y el empirismo, sobre todo, en las Islas Británicas."
+  },
+  {
+    "q": "¿Cuántas sustancias admiten Descartes, Spinoza y Leibniz respectivamente?",
+    "o": [
+      "Descartes admite una; Spinoza, tres; Leibniz, infinitas mónadas.",
+      "Descartes admite infinitas; Spinoza, tres; Leibniz, una sola.",
+      "Los tres admiten una sola sustancia identificada con Dios.",
+      "Descartes, tres; Spinoza, una sola; Leibniz, infinitas mónadas."
+    ],
+    "a": 3,
+    "e": "Spinoza reduce las tres sustancias cartesianas a atributos de una; Leibniz propone pluralismo."
+  },
+  {
+    "q": "¿En qué difieren las mónadas de Leibniz y los átomos antiguos?",
+    "o": [
+      "Las mónadas son materiales y divisibles como cualquier otro cuerpo.",
+      "Las mónadas son inmateriales, indivisibles y carecen de extensión.",
+      "Las mónadas interactúan entre sí por medio de la extensión.",
+      "Las mónadas son modos de la sustancia única, como en Spinoza."
     ],
     "a": 1,
-    "e": "La repetición genera una expectativa sin mostrar la necesidad de la conexión."
+    "e": "Cada mónada es un átomo espiritual que refleja el universo de forma confusa."
+  },
+  {
+    "q": "¿En qué coinciden Descartes y Spinoza respecto a Dios y en qué difieren?",
+    "o": [
+      "Ambos lo consideran trascendente y distinto del mundo material.",
+      "Descartes lo identifica con la naturaleza; Spinoza lo separa de ella.",
+      "Ambos lo ven como sustancia; Descartes lo separa y Spinoza no.",
+      "Ninguno de los dos lo considera una sustancia, sino solo una idea."
+    ],
+    "a": 2,
+    "e": "Spinoza identifica a Dios con la naturaleza; Descartes distingue tres sustancias."
+  },
+  {
+    "q": "¿Qué diferencia hay entre la libertad en Descartes y en Spinoza?",
+    "o": [
+      "Descartes la considera una ilusión; Spinoza la basa en el alma inmaterial.",
+      "Ambos defienden un libre albedrío independiente de Dios y de la naturaleza.",
+      "Ambos la niegan porque aceptan un determinismo mecánico total.",
+      "Descartes la basa en el alma inmaterial; Spinoza la considera una ilusión."
+    ],
+    "a": 3,
+    "e": "La libertad humana es, para Spinoza, una ilusión causada por la ignorancia de las fuerzas que nos mueven."
+  },
+  {
+    "q": "¿En qué se oponen Leibniz y Locke respecto a las ideas innatas?",
+    "o": [
+      "Leibniz admite un innatismo virtual; Locke las rechaza y propone la hoja en blanco.",
+      "Leibniz las rechaza y propone la hoja en blanco; Locke admite un innatismo virtual.",
+      "Ambos las rechazan porque todo conocimiento procede de la experiencia.",
+      "Ambos admiten ideas innatas completas desde el nacimiento."
+    ],
+    "a": 0,
+    "e": "Locke llama tabula rasa a la mente."
+  },
+  {
+    "q": "¿En qué coinciden Descartes y Locke sobre las cualidades?",
+    "o": [
+      "Ambos niegan las cualidades primarias y consideran todo subjetivo.",
+      "Ambos distinguen cualidades primarias, objetivas, y secundarias.",
+      "Descartes las acepta; Locke las rechaza porque niega la materia.",
+      "Ambos creen que color y olor existen en el objeto igual que la figura."
+    ],
+    "a": 1,
+    "e": "Locke adopta esa distinción y mantiene una posición realista."
+  },
+  {
+    "q": "¿En qué se distinguen Locke y Berkeley respecto a la materia?",
+    "o": [
+      "Locke admite una sustancia incognoscible; Berkeley niega la materia.",
+      "Locke niega que exista la materia; Berkeley admite una sustancia material.",
+      "Ambos defienden que la materia existe y se conoce con claridad.",
+      "Ambos niegan la materia, porque solo existe la razón divina."
+    ],
+    "a": 0,
+    "e": "Berkeley radicaliza el empirismo hasta un idealismo inmaterialista."
+  },
+  {
+    "q": "¿Qué dice cada empirista sobre la sustancia?",
+    "o": [
+      "Locke la ve cognoscible; Berkeley la defiende; Hume la demuestra por razón.",
+      "Locke la niega; Berkeley la ve incognoscible; Hume la conoce por intuición.",
+      "Locke la ve incognoscible; Berkeley la niega; Hume no tiene impresión de ella.",
+      "Los tres empiristas la consideran la base segura de todo conocimiento."
+    ],
+    "a": 2,
+    "e": "Hume extiende su crítica a la sustancia, al yo y a Dios."
+  },
+  {
+    "q": "¿Qué diferencia hay entre el yo para Descartes y para Hume?",
+    "o": [
+      "Descartes lo ve como flujo de percepciones; Hume, como una sustancia pensante.",
+      "Descartes lo ve como sustancia pensante; Hume, como un flujo de percepciones.",
+      "Ambos lo consideran una sustancia estable captada por intuición.",
+      "Ambos creen que el yo se identifica con el cuerpo material."
+    ],
+    "a": 1,
+    "e": "El yo no es una entidad estable e inmutable, según Hume."
+  },
+  {
+    "q": "¿Cuál es la diferencia entre la causalidad en Spinoza y en Hume?",
+    "o": [
+      "Spinoza no percibe la conexión necesaria; Hume la ve como necesidad.",
+      "Ambos la consideran una costumbre psicológica del hábito.",
+      "Ambos la consideran una impresión recibida de los sentidos.",
+      "Spinoza la ve como necesidad; Hume no percibe conexión necesaria."
+    ],
+    "a": 3,
+    "e": "Para Spinoza todo es manifestación necesaria de Dios, y no hay lugar para el azar."
+  },
+  {
+    "q": "¿Qué método puso en práctica Galileo?",
+    "o": [
+      "El hipotético-deductivo: observar, formular hipótesis y contrastarlas.",
+      "El de la duda metódica: dudar de los sentidos y de las matemáticas.",
+      "El de la tradición: aceptar los principios heredados de Aristóteles y Ptolomeo.",
+      "El de la intuición: captar de golpe las ideas innatas de la mente."
+    ],
+    "a": 0,
+    "e": "Galileo observó con el telescopio los montes de la Luna, las manchas solares y los satélites de Júpiter."
+  },
+  {
+    "q": "¿Por qué resurge el escepticismo en la Edad Moderna?",
+    "o": [
+      "Porque la Iglesia católica prohibió la investigación de la naturaleza.",
+      "Porque el heliocentrismo fue rechazado y el modelo ptolemaico se reforzó.",
+      "Porque el derrumbe del geocentrismo hizo dudar de todo conocimiento.",
+      "Porque los empiristas demostraron que la experiencia siempre es engañosa."
+    ],
+    "a": 2,
+    "e": "Si la humanidad vivió engañada con el sistema ptolemaico, ¿en qué más podía estar equivocada?"
   }
 ]

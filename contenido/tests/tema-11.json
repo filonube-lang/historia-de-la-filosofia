@@ -2,221 +2,551 @@
   {
     "q": "¿Qué une a Marx, Nietzsche y Freud bajo la expresión «filosofía de la sospecha»?",
     "o": [
-      "Defienden un mismo programa político",
-      "Explican toda conducta por la economía",
-      "Confían en la transparencia de la conciencia",
-      "Investigan fuerzas ocultas tras las creencias conscientes"
+      "Defienden que la conciencia es transparente y que conoce toda la realidad.",
+      "Comparten un mismo proyecto político basado en la revolución del proletariado.",
+      "Aceptan que los valores tradicionales son eternos y se fundan en la razón.",
+      "Buscan fuerzas ocultas detrás de las creencias que parecen conscientes."
     ],
     "a": 3,
-    "e": "Ricoeur agrupa tres maneras de cuestionar las explicaciones que damos por evidentes."
+    "e": "Expresión de Paul Ricoeur: la verdad está oculta bajo estructuras económicas, pulsiones inconscientes o moralidades resentidas."
   },
   {
     "q": "¿Qué descubre Freud tras decisiones aparentemente conscientes?",
     "o": [
-      "Relaciones de producción",
-      "Valores aristocráticos",
-      "Motivaciones inconscientes",
-      "Categorías a priori"
+      "Motivaciones inconscientes, como deseos reprimidos que no reconoce.",
+      "Intereses económicos de la clase social a la que pertenece el sujeto.",
+      "Valores creados por el resentimiento de los débiles contra los fuertes.",
+      "Ideas innatas que la razón conoce por intuición intelectual."
     ],
-    "a": 2,
-    "e": "La sospecha freudiana se dirige al interior del sujeto."
+    "a": 0,
+    "e": "Gran parte de la vida psíquica es inconsciente."
   },
   {
     "q": "¿Qué conserva Marx de Hegel al invertir su perspectiva idealista?",
     "o": [
-      "La prioridad del Espíritu",
-      "La dinámica dialéctica de las contradicciones",
-      "La independencia de las ideas respecto de la economía",
-      "La historia como sucesión azarosa"
+      "La idea de que el Espíritu es el motor de la historia humana.",
+      "La dinámica dialéctica de las contradicciones históricas.",
+      "La tesis de que Dios es una proyección de los deseos humanos.",
+      "La división de la realidad en un mundo sensible y otro de Ideas."
     ],
     "a": 1,
-    "e": "Marx sitúa la contradicción histórica en las condiciones materiales de vida."
+    "e": "Marx admiraba el método dialéctico, pero rechazaba su punto de partida idealista."
   },
   {
     "q": "¿Por qué tiene el trabajo un sentido antropológico en Marx?",
     "o": [
-      "Al transformar la naturaleza nos transformamos",
-      "Toda actividad humana recibe un salario",
-      "El consumo define la esencia humana",
-      "El intercambio elimina la creatividad"
+      "Porque el trabajo es el empleo asalariado que da sustento al obrero.",
+      "Porque el trabajo es un castigo que se soporta únicamente por el salario.",
+      "Porque al transformar la naturaleza nos realizamos como seres humanos.",
+      "Porque el trabajo es una actividad instintiva igual que la de los animales."
     ],
-    "a": 0,
-    "e": "El trabajo puede expresar capacidades humanas creativas que exceden el empleo asalariado."
+    "a": 2,
+    "e": "El trabajo es cualquier actividad que convierte una intención mental en realidad material."
   },
   {
     "q": "Una obrera fabrica objetos que se le enfrentan como riqueza ajena. ¿Qué ilustra?",
     "o": [
-      "Alienación respecto del producto",
-      "Autorrealización en el trabajo",
-      "Superación de las clases",
-      "Apropiación colectiva"
+      "La alienación respecto del proceso mismo de trabajar.",
+      "La alienación respecto de la esencia humana en general.",
+      "La alienación respecto del producto de su trabajo.",
+      "La alienación religiosa que adormece el sufrimiento."
     ],
-    "a": 0,
-    "e": "El objeto producido pertenece a otro y deja de ser expresión propia de la trabajadora."
+    "a": 2,
+    "e": "El fruto de su esfuerzo se convierte en una mercancía ajena que enriquece al propietario."
   },
   {
     "q": "¿Dónde localiza Marx la raíz de la alienación económica capitalista?",
     "o": [
-      "En la existencia de necesidades materiales",
-      "En la diversidad de capacidades individuales",
-      "En la mera transformación de la naturaleza",
-      "En la propiedad privada de los medios de producción"
+      "En el exceso de ideas equivocadas sobre la religión.",
+      "En la propiedad privada de los medios de producción.",
+      "En el resentimiento de los débiles frente a los fuertes.",
+      "En la falta de una moral universal y de valores eternos."
     ],
-    "a": 3,
-    "e": "La separación entre productores y medios de producción condiciona el trabajo asalariado."
+    "a": 1,
+    "e": "Por eso la solución no puede ser una reforma parcial: hay que cambiar el sistema de raíz."
   },
   {
     "q": "¿Qué pertenece a la infraestructura en el materialismo histórico?",
     "o": [
-      "La legislación civil",
-      "Las doctrinas religiosas",
-      "Las relaciones de producción",
-      "Las teorías jurídicas"
+      "Las fuerzas productivas y las relaciones de producción.",
+      "Las leyes, las instituciones políticas y la religión.",
+      "El arte, la filosofía y los valores morales.",
+      "La ideología que legitima los intereses de la clase dominante."
     ],
-    "a": 2,
-    "e": "La base económica comprende fuerzas productivas y relaciones de producción."
+    "a": 0,
+    "e": "Las leyes, las instituciones y las ideas pertenecen a la superestructura."
   },
   {
     "q": "Una desigualdad histórica se presenta como natural y beneficiosa para todos. ¿Qué función cumple ese discurso?",
     "o": [
-      "Técnica",
-      "Ideológica",
-      "Contemplativa",
-      "Estética"
+      "Una función científica, pues describe con neutralidad las leyes naturales.",
+      "Una función genealógica, pues revela el origen de un valor eterno.",
+      "Una función dialéctica, pues resuelve la contradicción entre clases.",
+      "Una función ideológica, pues legitima los intereses de la clase dominante."
     ],
-    "a": 1,
-    "e": "La ideología puede legitimar intereses de clase presentándolos como universales."
+    "a": 3,
+    "e": "La ideología es una visión distorsionada que incluso los explotados viven como natural."
   },
   {
     "q": "¿Qué impulsa los cambios históricos según Marx?",
     "o": [
-      "La evolución autónoma de las religiones",
-      "La lucha entre clases con intereses opuestos",
-      "El despliegue exclusivo de una idea",
-      "El talento aislado de los gobernantes"
+      "La lucha entre clases con intereses opuestos.",
+      "El despliegue del Espíritu a través del tiempo.",
+      "La voluntad de poder de los individuos más fuertes.",
+      "El conocimiento científico que progresa de modo constante."
     ],
-    "a": 1,
-    "e": "Las tensiones materiales enfrentan a grupos situados de modo distinto en la producción."
+    "a": 0,
+    "e": "Surge de la tensión entre fuerzas productivas y relaciones de producción."
   },
   {
     "q": "Si el trabajo añade 120 euros de valor y el salario equivale a 80, ¿qué plusvalía resulta en este ejemplo simplificado?",
     "o": [
-      "40 euros",
-      "80 euros",
-      "120 euros",
-      "200 euros"
+      "80 euros.",
+      "40 euros.",
+      "120 euros.",
+      "200 euros."
     ],
-    "a": 0,
-    "e": "La diferencia entre el nuevo valor producido y el salario es 120 menos 80."
+    "a": 1,
+    "e": "La plusvalía es la diferencia entre el valor producido y el salario: 120 − 80 = 40."
   },
   {
     "q": "¿Por qué acabaría la lucha de clases en el horizonte comunista de Marx?",
     "o": [
-      "Los salarios aumentarían por decreto",
-      "La competencia privada se intensificaría",
-      "El trabajo humano dejaría de existir",
-      "Desaparecería la división entre propietarios y trabajadores"
+      "Porque el Estado absorbería todas las diferencias entre las personas.",
+      "Porque la burguesía lograría asegurar el bienestar de todos.",
+      "Porque desaparecería la división entre propietarios y trabajadores.",
+      "Porque la religión reconciliaría a explotadores y explotados."
     ],
-    "a": 3,
-    "e": "La propiedad común de los medios de producción eliminaría la base del antagonismo de clase."
+    "a": 2,
+    "e": "Al no haber propiedad privada de los medios de producción, desaparecerían la explotación y la alienación."
   },
   {
     "q": "¿Qué pregunta es propia de la genealogía nietzscheana?",
     "o": [
-      "¿Qué Idea eterna reproduce este valor?",
-      "¿Qué ley matemática demuestra este deber?",
-      "¿En qué condiciones surgió este valor y a quién favorece?",
-      "¿Qué definición acepta todo el mundo?"
+      "¿Qué clase social se beneficia de la ley que se proclama justa?",
+      "¿Qué deseos reprimidos impulsan este acto aparentemente racional?",
+      "¿Qué esencia permanente tiene este valor, más allá del cambio?",
+      "¿En qué condiciones surgió este valor y a quién favorece?"
     ],
-    "a": 2,
-    "e": "La genealogía reconstruye la procedencia y la función vital de los valores."
+    "a": 3,
+    "e": "No basta con preguntar si algo es verdadero o bueno; hay que saber quién lo inventó y para qué."
   },
   {
     "q": "¿Qué objeta Nietzsche al uso de un concepto que reúne muchas hojas distintas bajo una sola palabra?",
     "o": [
-      "Que conserva todos los detalles de cada hoja",
-      "Que impide cualquier comunicación",
-      "Que borra diferencias entre casos singulares",
-      "Que reproduce una esencia eterna"
+      "Que impide que podamos orientarnos en el mundo.",
+      "Que borra las diferencias entre casos singulares distintos.",
+      "Que es una copia imperfecta de la Idea de árbol.",
+      "Que depende de la lucha de clases y de la ideología."
     ],
-    "a": 2,
-    "e": "El concepto es útil porque iguala realidades diferentes, pero puede ocultar esa operación."
+    "a": 1,
+    "e": "Los conceptos son metáforas fosilizadas, útiles pero no verdades eternas."
   },
   {
     "q": "¿Implica el perspectivismo que todas las interpretaciones valen igual?",
     "o": [
-      "Sí, porque ninguna tiene consecuencias",
-      "No, pueden ser más o menos fecundas para la vida",
-      "No, una perspectiva carece de punto de vista",
-      "Sí, porque todas son verdades absolutas"
+      "Sí: no existe criterio alguno para comparar las perspectivas.",
+      "Sí: toda perspectiva alcanza la verdad absoluta y universal.",
+      "No: solo la ciencia positivista accede a la verdad objetiva.",
+      "No: unas perspectivas son más fecundas para la vida."
     ],
-    "a": 1,
-    "e": "Nietzsche permite valorar la riqueza de una interpretación sin exigir una mirada absoluta."
+    "a": 3,
+    "e": "No existe una verdad absoluta, pero hay perspectivas más ricas, vitales y creadoras."
   },
   {
     "q": "¿Por qué critica Nietzsche el dualismo platónico?",
     "o": [
-      "Subordina el devenir sensible a un mundo superior",
-      "Otorga demasiado valor a la experiencia corporal",
-      "Niega la existencia de verdades eternas",
-      "Reduce el conocimiento a metáforas"
+      "Porque subordina el devenir sensible a un mundo ideal superior.",
+      "Porque defiende que solo existe el mundo de las Ideas y no el sensible.",
+      "Porque exalta la vida terrenal frente a la promesa de salvación.",
+      "Porque prefiere el conocimiento científico a cualquier metafísica."
     ],
     "a": 0,
-    "e": "Al privilegiar lo inmutable se devalúa la vida cambiante."
+    "e": "Solo existe este mundo, el sensible, con su perpetuo cambio."
   },
   {
     "q": "¿Qué papel desempeña el resentimiento en la moral de esclavos?",
     "o": [
-      "Fomenta la afirmación espontánea de la fuerza",
-      "Elimina toda distinción entre bien y mal",
-      "Fundamenta el método científico",
-      "Invierte los valores de quienes se consideran fuertes"
+      "Lleva a los fuertes a imponer su fuerza como único valor moral.",
+      "Lleva a los nobles a despreciar la humildad y la compasión ajena.",
+      "Lleva a los débiles a invertir los valores de los fuertes.",
+      "Lleva a los individuos a afirmar la vida con plenitud."
     ],
-    "a": 3,
-    "e": "La reacción contra los poderosos convierte sus cualidades en vicios y la debilidad en mérito."
+    "a": 2,
+    "e": "Lo bueno pasó a ser pecado y lo malo —la debilidad, la sumisión— pasó a ser virtud."
   },
   {
     "q": "¿Qué crisis expresa la muerte de Dios?",
     "o": [
-      "La desaparición física de los creyentes",
-      "La demostración científica de una religión",
-      "El retorno de la metafísica platónica",
-      "La pérdida de fundamento de los valores supremos"
+      "La pérdida del fundamento de los valores supremos de Occidente.",
+      "La desaparición de la ciencia y de la técnica en toda Europa.",
+      "La victoria definitiva del cristianismo sobre los demás cultos religiosos.",
+      "El fin de la historia al desaparecer todas las clases sociales."
     ],
-    "a": 3,
-    "e": "El nihilismo surge cuando los valores heredados pierden su autoridad."
+    "a": 0,
+    "e": "No es un enunciado teológico, sino un diagnóstico cultural."
   },
   {
     "q": "¿Qué busca la transvaloración vinculada a la voluntad de poder?",
     "o": [
-      "Restaurar las normas por obediencia",
-      "Dominar políticamente a los demás",
-      "Crear valores que afirmen la vida",
-      "Renunciar a toda capacidad de elegir"
+      "Restaurar los valores de la moral cristiana del rebaño.",
+      "Crear valores nuevos que afirmen y potencien la vida.",
+      "Imponer el dominio de unos individuos sobre los demás.",
+      "Fundar una moral universal e igualitaria para todos."
     ],
-    "a": 2,
-    "e": "La superación de valores heredados abre espacio a una creación propia."
+    "a": 1,
+    "e": "Bueno es lo que aumenta la vida; malo, lo que la debilita o la niega."
   },
   {
     "q": "¿Qué actitud ante el eterno retorno expresa el amor fati?",
     "o": [
-      "Aceptar repetir solo los momentos felices",
-      "Querer la propia vida incluso con sus sufrimientos",
-      "Confiar en una compensación futura",
-      "Resignarse por miedo al castigo"
+      "Resignarse ante el destino igual que haría un sabio estoico.",
+      "Esperar un juicio final que corrija los errores de la vida.",
+      "Querer la propia vida tal como fue, con sufrimiento.",
+      "Huir del sufrimiento mediante la renuncia ascética."
     ],
-    "a": 1,
-    "e": "La repetición de cada instante pone a prueba la afirmación de la existencia entera."
+    "a": 2,
+    "e": "No es resignación estoica, sino afirmación activa."
   },
   {
     "q": "¿Qué puede hacer el niño de las metamorfosis que todavía no logra el león?",
     "o": [
-      "Crear valores nuevos",
-      "Cargar con los deberes recibidos",
-      "Rebelarse contra el mandato",
-      "Destruir los antiguos valores"
+      "Cargar con los valores impuestos por la tradición.",
+      "Rebelarse contra los valores diciendo «yo quiero».",
+      "Obedecer el «tú debes» de la moral cristiana.",
+      "Crear valores nuevos desde cero con inocencia."
+    ],
+    "a": 3,
+    "e": "El niño es la imagen del superhombre: no el que destruye, sino el que crea."
+  },
+  {
+    "q": "¿Qué sospecha cada uno de los tres maestros de la sospecha?",
+    "o": [
+      "Marx, de la conciencia; Nietzsche, de la ideología; Freud, de la moral.",
+      "Marx, de la ideología; Nietzsche, de la moral; Freud, de la conciencia.",
+      "Marx, de la moral; Nietzsche, de la conciencia; Freud, de la ideología.",
+      "Los tres sospechan únicamente de la ciencia positivista."
+    ],
+    "a": 1,
+    "e": "Marx dirige la sospecha a la economía, Nietzsche a los valores y Freud al interior del individuo."
+  },
+  {
+    "q": "¿Qué contexto social explica el pensamiento de Marx?",
+    "o": [
+      "La Revolución Industrial y la dura vida de los obreros en las fábricas.",
+      "El optimismo positivista de la ciencia en el siglo XIX europeo.",
+      "La caída del feudalismo tras las revoluciones burguesas inglesas.",
+      "La influencia del Romanticismo y de la música de Wagner sobre él."
     ],
     "a": 0,
-    "e": "El camello soporta, el león se libera y el niño inaugura una creación afirmativa."
+    "e": "Aparecieron los primeros sindicatos y el pensamiento socialista."
+  },
+  {
+    "q": "¿Qué influencia ejerció Feuerbach en el joven Marx?",
+    "o": [
+      "Le enseñó que el Espíritu es el motor de la historia.",
+      "Le dio el método dialéctico de tesis, antítesis y síntesis.",
+      "Le mostró que Dios es una proyección de los deseos humanos.",
+      "Le propuso que la realidad se divide en dos mundos."
+    ],
+    "a": 2,
+    "e": "Feuerbach explicó la alienación religiosa; Marx la consideró insuficiente por quedarse en las ideas."
+  },
+  {
+    "q": "¿Qué crítica hace Marx a los jóvenes hegelianos?",
+    "o": [
+      "Que se quedaban en la acción política, sin examinar las ideas ni la religión.",
+      "Que rechazaban la dialéctica de Hegel por considerarla idealista y oscura.",
+      "Que defendían el capitalismo frente a los socialistas europeos.",
+      "Que se quedaban en las ideas, sin cambiar el mundo material."
+    ],
+    "a": 3,
+    "e": "Para Marx las ideas no son la causa, sino el efecto."
+  },
+  {
+    "q": "¿Cómo define Marx al ser humano frente a la tradición filosófica?",
+    "o": [
+      "Por su capacidad de razonar y de construir conceptos abstractos.",
+      "Por su capacidad creativa de transformar la realidad: el trabajo.",
+      "Por su capacidad de someterse a los instintos como los animales.",
+      "Por su capacidad de contemplar el mundo de las Ideas eternas."
+    ],
+    "a": 1,
+    "e": "Marx no niega que seamos racionales, pero considera que no es el rasgo definitorio más importante."
+  },
+  {
+    "q": "¿Qué es la praxis para Marx?",
+    "o": [
+      "La contemplación teórica de la verdad más allá del mundo material.",
+      "La obediencia a las normas del Estado y de la religión establecida.",
+      "El empleo asalariado que se realiza a cambio de una paga mensual.",
+      "La dimensión creativa por la que nos realizamos transformando el mundo."
+    ],
+    "a": 3,
+    "e": "Cualquier sistema que nos prive de esa creatividad nos arrebata lo más humano."
+  },
+  {
+    "q": "¿Qué dimensiones tiene la alienación económica?",
+    "o": [
+      "Respecto al producto, al proceso y a la esencia humana.",
+      "Respecto a la religión, al Estado y a la filosofía burguesa.",
+      "Respecto a la burguesía, al proletariado y al campesinado rural.",
+      "Respecto al pasado, al presente y al futuro del obrero industrial."
+    ],
+    "a": 0,
+    "e": "Las otras alienaciones, como la social, la política y la religiosa, se derivan de la económica."
+  },
+  {
+    "q": "¿Qué significa que la religión es el opio del pueblo?",
+    "o": [
+      "Que cura el sufrimiento atacando su causa material.",
+      "Que expresa la voluntad colectiva del proletariado.",
+      "Que adormece el sufrimiento sin atacar su causa.",
+      "Que fortalece a los débiles frente a los fuertes."
+    ],
+    "a": 2,
+    "e": "La alienación religiosa mantiene a los trabajadores en la pasividad."
+  },
+  {
+    "q": "¿Qué es la alienación política?",
+    "o": [
+      "Que el Estado sirve como instrumento a la clase dominante.",
+      "Que el obrero trabaja con materiales que no le pertenecen.",
+      "Que los intelectuales construyen sistemas que justifican el mundo.",
+      "Que la sociedad se divide en dos clases antagónicas."
+    ],
+    "a": 0,
+    "e": "El proletariado experimenta el poder político como algo ajeno y hostil."
+  },
+  {
+    "q": "¿Qué diferencia hay entre fuerzas productivas y relaciones de producción?",
+    "o": [
+      "Las fuerzas son la forma de organizarse; las relaciones, los medios para producir.",
+      "Las fuerzas son los medios para producir; las relaciones, la forma de organizarse.",
+      "Las fuerzas son las ideas dominantes; las relaciones, las leyes del Estado.",
+      "Ambas son partes de la superestructura ideológica."
+    ],
+    "a": 1,
+    "e": "Las relaciones de producción definen las clases sociales."
+  },
+  {
+    "q": "¿Qué relación hay entre infraestructura y superestructura?",
+    "o": [
+      "La superestructura determina por completo la infraestructura económica.",
+      "Ambas son independientes y no se influyen nunca entre sí.",
+      "La infraestructura condiciona la superestructura sin determinarla mecánicamente.",
+      "La infraestructura produce la superestructura de manera automática y total."
+    ],
+    "a": 2,
+    "e": "Existen márgenes de autonomía y retroalimentaciones mutuas."
+  },
+  {
+    "q": "¿Qué finalidad tiene la historia según Marx?",
+    "o": [
+      "La victoria del Espíritu absoluto sobre la materia y la historia.",
+      "El eterno retorno de todo lo vivido infinitamente y sin cambios.",
+      "La vuelta al estado de naturaleza anterior al capitalismo industrial.",
+      "La sociedad comunista, sin propiedad privada de los medios."
+    ],
+    "a": 3,
+    "e": "Su principio distributivo es: de cada cual según sus capacidades, a cada cual según sus necesidades."
+  },
+  {
+    "q": "¿Por qué el capitalismo llevaría en sí las semillas de su destrucción, según Marx?",
+    "o": [
+      "Porque el Estado aboliría la propiedad por decreto inmediato.",
+      "Porque la burguesía renunciaría voluntariamente a sus ganancias.",
+      "Porque su dinámica genera crisis y polarización social crecientes.",
+      "Porque el capitalismo se reformaría gradualmente desde dentro."
+    ],
+    "a": 2,
+    "e": "La clase obrera, tomando conciencia, derrocaría el sistema mediante la revolución."
+  },
+  {
+    "q": "¿Qué recibió Nietzsche de Schopenhauer?",
+    "o": [
+      "La idea de que la realidad última es el Espíritu racional.",
+      "Que la realidad última es una voluntad irracional y ciega.",
+      "La idea de que la realidad última es la materia en movimiento.",
+      "La idea de que la realidad última es un mundo de Ideas."
+    ],
+    "a": 1,
+    "e": "Para Schopenhauer la salida era la renuncia ascética o la contemplación estética."
+  },
+  {
+    "q": "¿Qué son los conceptos para Nietzsche?",
+    "o": [
+      "Metáforas fosilizadas que se tomaron por verdades eternas.",
+      "Copias exactas de las esencias permanentes de toda la realidad.",
+      "Ideas innatas que la razón posee desde el nacimiento mismo.",
+      "Resultados de la lucha de clases en cada época."
+    ],
+    "a": 0,
+    "e": "Nietzsche acepta que son útiles, pero rechaza que sean algo más."
+  },
+  {
+    "q": "¿Qué relación ve Nietzsche entre Platón y el cristianismo?",
+    "o": [
+      "El cristianismo es lo opuesto al platonismo, porque defiende este mundo.",
+      "El cristianismo es una ciencia positiva que supera por completo la metafísica.",
+      "El cristianismo es una moral de señores que exalta siempre la fuerza.",
+      "El cristianismo es platonismo para el pueblo, con estructura dualista."
+    ],
+    "a": 3,
+    "e": "El cielo hace el papel del mundo de las Ideas."
+  },
+  {
+    "q": "¿Qué le reprocha Nietzsche principalmente al cristianismo?",
+    "o": [
+      "Su falsedad teológica en sí misma.",
+      "Su defensa de la propiedad privada y de la burguesía.",
+      "Su exaltación del orgullo y del deseo.",
+      "Su hostilidad hacia la vida y hacia lo terrenal."
+    ],
+    "a": 3,
+    "e": "Enseña a menospreciar la intensidad de la experiencia, el orgullo, el deseo y la fuerza."
+  },
+  {
+    "q": "¿Qué significaba «bueno» en la moral de señores?",
+    "o": [
+      "Noble, fuerte, vigoroso, orgulloso y seguro.",
+      "Humilde, resignado, compasivo y pacífico.",
+      "Igual, universal, racional y moderado.",
+      "Útil, científico, objetivo y neutral."
+    ],
+    "a": 0,
+    "e": "Aquiles es el arquetipo de esta moral de la Grecia homérica."
+  },
+  {
+    "q": "¿Quién inventó la moral de esclavos y con qué instrumento histórico?",
+    "o": [
+      "Los señores nobles, con la ciencia como instrumento para dominar.",
+      "La burguesía, con la ideología como instrumento de legitimación.",
+      "Los débiles resentidos, con el cristianismo como instrumento.",
+      "Los filósofos presocráticos, con el devenir como instrumento."
+    ],
+    "a": 2,
+    "e": "El sermón de la montaña es la expresión más clara de esa victoria de los débiles."
+  },
+  {
+    "q": "¿Qué es el nihilismo para Nietzsche?",
+    "o": [
+      "La afirmación de una verdad absoluta y universal para todos.",
+      "La experiencia de que los valores supremos carecen de sentido.",
+      "La creencia ciega en el progreso de la ciencia y la técnica.",
+      "La doctrina de que Dios garantiza el sentido de toda la historia."
+    ],
+    "a": 1,
+    "e": "Es el umbral para crear valores genuinamente nuevos, no el destino."
+  },
+  {
+    "q": "¿Qué es la voluntad de poder según Nietzsche?",
+    "o": [
+      "El deseo de dominar a los demás y subyugarlos.",
+      "El impulso de superarse a uno mismo y vivir con plenitud.",
+      "La fuerza ciega e irracional que Schopenhauer quería negar.",
+      "La necesidad económica de poseer los medios de producción."
+    ],
+    "a": 1,
+    "e": "Tiene poco que ver con el deseo de dominar a otros."
+  },
+  {
+    "q": "¿Por qué critica Nietzsche la democracia y el socialismo?",
+    "o": [
+      "Porque los ve como herencias del igualitarismo cristiano que nivela.",
+      "Porque los ve como formas de aristocracia que favorecen a los fuertes siempre.",
+      "Porque los ve como obstáculos para el avance de la ciencia moderna.",
+      "Porque los ve como sistemas que fortalecen la voluntad de poder de todos."
+    ],
+    "a": 0,
+    "e": "Reconoce que los seres humanos no somos iguales."
+  },
+  {
+    "q": "¿Qué plantea la doctrina del eterno retorno?",
+    "o": [
+      "Que la vida avanza linealmente hacia un juicio final y definitivo.",
+      "Que cada vida futura será distinta y mejor que la presente.",
+      "Que el tiempo es una ilusión inventada por el sufrimiento.",
+      "Que cada momento de la vida se repetirá idéntico, sin fin."
+    ],
+    "a": 3,
+    "e": "Funciona como una prueba radical de autenticidad vital."
+  },
+  {
+    "q": "¿Qué diferencia hay entre el tiempo del cristianismo y el del eterno retorno?",
+    "o": [
+      "El cristiano es circular y sin fin; el eterno retorno es lineal también.",
+      "Ambos son lineales y tienen un principio y un fin definidos.",
+      "El cristiano es lineal, con principio y fin; el eterno retorno es circular.",
+      "Ambos son circulares y carecen por completo de principio y fin."
+    ],
+    "a": 2,
+    "e": "El eterno retorno recupera la visión circular de los griegos."
+  },
+  {
+    "q": "¿Qué es el superhombre?",
+    "o": [
+      "Un tipo biológico superior que domina a los demás seres humanos.",
+      "Un tirano que impone su voluntad por la fuerza.",
+      "Un ser que se somete a los valores de la tradición.",
+      "Quien supera la moral de esclavos y crea valores propios."
+    ],
+    "a": 3,
+    "e": "Puede decir sí a la vida incluso bajo el peso del eterno retorno."
+  },
+  {
+    "q": "¿Qué relación hay entre Nietzsche y el nazismo?",
+    "o": [
+      "Fue un defensor del nazismo y del nacionalismo alemán de su época.",
+      "Fue un crítico del nazismo, que apoyó el materialismo histórico marxista.",
+      "Fue manipulado por el nazismo, pese a criticar el nacionalismo.",
+      "Fue un teórico del nazismo, que fundó el Estado totalitario alemán."
+    ],
+    "a": 2,
+    "e": "Su hermana Elisabeth intervino en sus manuscritos póstumos."
+  },
+  {
+    "q": "¿En qué se diferencia la sospecha de Marx y la de Nietzsche sobre los valores?",
+    "o": [
+      "Marx, por el resentimiento; Nietzsche, por intereses de clase.",
+      "Marx, por intereses de clase; Nietzsche, por el resentimiento.",
+      "Ambos los explican por deseos reprimidos del inconsciente humano.",
+      "Ambos los consideran verdades universales e inmutables de la razón."
+    ],
+    "a": 1,
+    "e": "Marx mira la economía; Nietzsche, la genealogía de la moral."
+  },
+  {
+    "q": "¿Qué diferencia hay entre el proyecto de Marx y el de Nietzsche?",
+    "o": [
+      "Marx quiere transformar el mundo; Nietzsche, destruir sus fundamentos.",
+      "Marx quiere destruir sus fundamentos; Nietzsche, transformar el mundo.",
+      "Ambos quieren conservar los valores tradicionales de Occidente intactos.",
+      "Ambos quieren restaurar la moral cristiana en toda la sociedad."
+    ],
+    "a": 0,
+    "e": "Marx apunta a la economía y la historia; Nietzsche, a las convicciones más arraigadas de la cultura."
+  },
+  {
+    "q": "¿Cómo se opone Nietzsche a Platón en su idea de la realidad?",
+    "o": [
+      "Platón, un mundo de Ideas; Nietzsche, solo este mundo cambiante.",
+      "Platón, solo este mundo; Nietzsche, un mundo de Ideas eternas.",
+      "Ambos afirman que existe un mundo de Ideas eternas y perfectas.",
+      "Ambos niegan que exista un mundo sensible y cambiante."
+    ],
+    "a": 0,
+    "e": "Nietzsche da la razón a Heráclito: todo fluye."
+  },
+  {
+    "q": "¿En qué se diferencia Marx de Hegel sobre el motor de la historia?",
+    "o": [
+      "Para Hegel, la organización material; para Marx, el Espíritu.",
+      "Para ambos es el Espíritu que se despliega en el tiempo histórico.",
+      "Para Hegel, el Espíritu; para Marx, la organización material.",
+      "Para ambos es la voluntad de poder de los individuos más fuertes."
+    ],
+    "a": 2,
+    "e": "Marx responde que el Espíritu no existe, sino los seres humanos de carne y hueso."
   }
 ]

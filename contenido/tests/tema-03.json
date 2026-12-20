@@ -2,221 +2,551 @@
   {
     "q": "¿En qué consiste el giro antropológico de la filosofía griega?",
     "o": [
-      "En orientar la reflexión hacia la moral, la educación y la vida política.",
-      "En orientar la reflexión hacia el origen material y el cambio del cosmos.",
-      "En fundamentar las normas mediante las genealogías de dioses y héroes.",
-      "En fundamentar la ciudadanía mediante el nacimiento y el linaje noble."
+      "En orientar la reflexión hacia la moral, la educación y la política.",
+      "En volver a estudiar solo la naturaleza con métodos más rigurosos.",
+      "En sustituir el debate público por la autoridad de la tradición.",
+      "En defender que los dioses intervienen directamente en la polis."
     ],
     "a": 0,
-    "e": "El giro antropológico desplaza el interés desde la naturaleza hacia los asuntos humanos, el lenguaje y la vida en la polis."
+    "e": "Frente a los presocráticos, que se ocupaban de la phýsis, los pensadores del siglo V a. C. se interesan por la moral, la política, la educación y el lenguaje."
   },
   {
     "q": "¿Qué forma de participación caracterizaba la democracia directa ateniense?",
     "o": [
-      "Elegir representantes encargados de deliberar en lugar de los ciudadanos.",
-      "Intervenir personalmente en la Asamblea y en las decisiones públicas.",
-      "Delegar las decisiones públicas en maestros profesionales de retórica.",
-      "Reservar la deliberación política a familias de ascendencia aristocrática."
+      "Elegir a representantes que decidieran por toda la ciudad.",
+      "Intervenir personalmente en la Asamblea y en las decisiones.",
+      "Obedecer las decisiones tomadas por un grupo de aristócratas.",
+      "Delegar los asuntos judiciales en sacerdotes y adivinos."
     ],
     "a": 1,
-    "e": "Los ciudadanos participaban personalmente en la Asamblea, debatían leyes y ejercían funciones judiciales."
+    "e": "Los ciudadanos participaban personalmente en la Asamblea, debatían leyes, tomaban decisiones políticas y ejercían funciones judiciales."
   },
   {
     "q": "¿Qué conjunto de personas quedaba excluido de la ciudadanía política ateniense?",
     "o": [
-      "Los varones libres nacidos de padres atenienses.",
-      "Los ciudadanos que ejercían funciones judiciales.",
+      "Los comerciantes, los artesanos y los navegantes enriquecidos.",
+      "Los jóvenes, los soldados y los magistrados de la ciudad.",
       "Las mujeres, los esclavos y los extranjeros.",
-      "Los ciudadanos que intervenían en la Asamblea."
+      "Los varones libres nacidos de padres atenienses."
     ],
     "a": 2,
-    "e": "El material distingue a los varones libres de padres atenienses de los grupos excluidos: mujeres, esclavos y extranjeros."
+    "e": "Solo eran ciudadanos de pleno derecho los varones libres nacidos de padres atenienses; mujeres, esclavos y extranjeros quedaban excluidos."
   },
   {
     "q": "¿Por qué aumentó la demanda de formación en argumentación en Atenas?",
     "o": [
-      "Porque el estudio natural exigía identificar un principio material común.",
-      "Porque la posición política se transmitía a través del linaje familiar.",
-      "Porque la tradición épica requería recitar los relatos de los héroes.",
-      "Porque la vida pública exigía defender ideas y convencer a otros."
+      "Porque la ley prohibía a los aristócratas hablar en la Asamblea.",
+      "Porque los mitos homéricos exigían una preparación para recitarlos.",
+      "Porque los extranjeros necesitaban aprender la lengua de la ciudad.",
+      "Porque la vida pública exigía saber argumentar y convencer."
     ],
     "a": 3,
-    "e": "La participación en asambleas y tribunales requería hablar, argumentar y defender públicamente las propias ideas."
+    "e": "En la Asamblea y en los tribunales no bastaba con tener razón: era necesario saber argumentar, convencer y defender públicamente las propias ideas."
   },
   {
     "q": "¿Qué descripción corresponde a la actividad educativa de los sofistas?",
     "o": [
       "Maestros itinerantes que cobraban por enseñar habilidades cívicas.",
-      "Investigadores naturales que buscaban un fundamento material común.",
-      "Interlocutores públicos que rechazaban transmitir saber por dinero.",
-      "Poetas tradicionales que recitaban narraciones de héroes y dioses."
+      "Poetas que recitaban en banquetes aristocráticos sin cobrar nada.",
+      "Sacerdotes que enseñaban la voluntad de los dioses a los jóvenes.",
+      "Magistrados que juzgaban a los ciudadanos en los tribunales."
     ],
     "a": 0,
-    "e": "Los sofistas profesionalizaron una enseñanza remunerada de retórica, argumentación y otras habilidades para la vida pública."
+    "e": "Los sofistas ofrecían educación a cambio de dinero y respondían a la demanda de formar ciudadanos capaces de hablar en público y participar en la Asamblea."
   },
   {
     "q": "¿Qué ruptura introdujo la concepción sofista de la areté?",
     "o": [
-      "Asoció la excelencia al silencio y la discreción dentro del hogar.",
-      "Consideró que la excelencia podía adquirirse mediante la educación.",
-      "Vinculó la excelencia a la posición heredada de las familias nobles.",
-      "Identificó la excelencia con el conocimiento universal del bien."
+      "Afirmó que la excelencia dependía del nacimiento y del linaje.",
+      "Sostuvo que la excelencia era un don que solo poseían los dioses.",
+      "Defendió que la excelencia se medía por la riqueza acumulada.",
+      "Consideró que la excelencia podía aprenderse mediante la educación."
     ],
-    "a": 1,
-    "e": "Los sofistas defendían que la areté se aprendía, frente a su vinculación aristocrática con el nacimiento y el linaje."
+    "a": 3,
+    "e": "Frente a la concepción aristocrática, para los sofistas la virtud es una habilidad práctica que se adquiere mediante la educación y el ejercicio."
   },
   {
     "q": "¿Qué limitaba la democratización del saber promovida por los sofistas?",
     "o": [
-      "La necesidad de pertenecer a un linaje aristocrático para aprender.",
-      "La obligación de dedicarse al estudio de la naturaleza para formarse.",
-      "La necesidad de disponer de recursos para pagar sus enseñanzas.",
-      "La obligación de abandonar el debate político al iniciar la formación."
+      "Solo podían acceder los descendientes de familias aristocráticas.",
+      "Solo podían acceder los ciudadanos que habían servido en el ejército.",
+      "Solo podían acceder quienes podían pagar sus enseñanzas.",
+      "Solo podían acceder los esclavos liberados por sus antiguos amos."
     ],
     "a": 2,
-    "e": "Su enseñanza ampliaba el acceso al saber, pero estaba limitada a quienes podían pagarla."
+    "e": "Contribuyeron a una cierta democratización del saber, aunque limitada a quienes podían pagar su enseñanza."
   },
   {
     "q": "Una ciudad modifica por acuerdo una norma que otra ciudad mantiene. ¿Qué distinción sofista ayuda a interpretar esa diferencia?",
     "o": [
-      "La distinción entre conocimiento del bien y bien aparente.",
-      "La distinción entre ironía crítica y elaboración mayéutica.",
-      "La distinción entre excelencia heredada y formación retórica.",
-      "La distinción entre naturaleza necesaria y norma convencional."
+      "La distinción entre ironía y mayéutica en el método del diálogo socrático.",
+      "La distinción entre phýsis, necesaria, y nómos, convencional.",
+      "La distinción entre virtud aprendida y virtud heredada.",
+      "La distinción entre el gineceo y la vida pública."
     ],
-    "a": 3,
-    "e": "La oposición phýsis-nómos distingue lo natural, independiente de acuerdos, de las leyes sociales modificables."
+    "a": 1,
+    "e": "La phýsis es lo necesario y no depende de acuerdos humanos; el nómos es la norma establecida por la sociedad y, por tanto, modificable."
   },
   {
     "q": "¿Cómo interpreta el material la expresión de Protágoras «el hombre es la medida de todas las cosas»?",
     "o": [
-      "La verdad depende del punto de vista del sujeto que juzga.",
-      "La verdad procede del linaje de quien participa en el debate.",
-      "La verdad se obtiene mediante una definición universal del bien.",
-      "La verdad se fundamenta en el origen material de la naturaleza."
+      "La verdad depende del punto de vista de quien juzga.",
+      "La verdad es independiente de cualquier ser humano.",
+      "La verdad solo la conocen quienes dominan la retórica.",
+      "La verdad coincide siempre con la opinión de la mayoría."
     ],
     "a": 0,
-    "e": "El material presenta esta expresión como una formulación del relativismo: la verdad depende del punto de vista humano."
+    "e": "Con esta frase Protágoras quiere decir que no existe una verdad objetiva independiente del ser humano: toda verdad depende del punto de vista del sujeto."
   },
   {
     "q": "¿Qué tensión cívica suscitaba el relativismo sofista?",
     "o": [
-      "Favorecía la autoridad heredada, pero debilitaba el prestigio del linaje.",
-      "Favorecía la crítica de normas, pero inquietaba sobre su fundamento moral.",
-      "Favorecía la vida doméstica, pero dificultaba administrar los hogares.",
-      "Favorecía el estudio natural, pero excluía investigar el orden del cosmos."
+      "Aseguraba la estabilidad moral de la polis frente a los cambios.",
+      "Favorecía la crítica de las normas, pero inquietaba por su moral.",
+      "Impedía criticar las tradiciones y las instituciones políticas.",
+      "Garantizaba una justicia absoluta válida para todas las ciudades."
     ],
     "a": 1,
-    "e": "El relativismo permitía cuestionar convenciones, pero provocaba recelos sobre la estabilidad moral y la justificación de las acciones."
+    "e": "Por un lado fomentó una actitud crítica; por otro, despertó recelos porque parecía poner en peligro la estabilidad moral de la polis: si todo es relativo, ¿qué impide justificar cualquier acción?"
   },
   {
     "q": "Un orador busca influir en las emociones del público para lograr su apoyo. ¿Qué aspecto de la retórica destaca esa actuación?",
     "o": [
-      "La identificación de la virtud con el conocimiento racional del bien.",
-      "La revisión de definiciones para descubrir contradicciones propias.",
+      "El método para alumbrar las ideas que el interlocutor lleva dentro.",
+      "La búsqueda de definiciones universales de la justicia.",
       "El poder persuasivo del lenguaje sobre las decisiones de los oyentes.",
-      "El descubrimiento de principios naturales independientes del acuerdo."
+      "La obediencia a las leyes por encima del interés personal."
     ],
     "a": 2,
-    "e": "El material destaca, con Gorgias, la capacidad de la palabra para influir en emociones y decisiones."
+    "e": "Algunos sofistas, como Gorgias, sostuvieron que la palabra tiene un poder casi mágico para influir en las emociones y las decisiones de los oyentes."
   },
   {
     "q": "¿Qué distingue el propósito del diálogo socrático de la búsqueda de éxito persuasivo?",
     "o": [
-      "La conservación de las opiniones que cuentan con más seguidores.",
-      "La transmisión de técnicas eficaces para imponerse en los tribunales.",
-      "La aceptación de creencias que proceden de tradiciones compartidas.",
-      "El examen de la coherencia y el fundamento de las propias creencias."
+      "El éxito en convencer al interlocutor de la propia opinión.",
+      "La demostración de que la verdad depende del punto de vista.",
+      "La enseñanza de técnicas para hablar bien en público.",
+      "El examen de la coherencia y del fundamento de las creencias."
     ],
     "a": 3,
-    "e": "Sócrates busca la verdad mediante la crítica racional de las creencias, en lugar de limitarse a convencer."
+    "e": "Para Sócrates el objetivo del diálogo no es convencer, sino ayudar al interlocutor a descubrir si sus creencias son coherentes y están bien fundamentadas."
   },
   {
     "q": "En un diálogo, Sócrates pide una definición y sus preguntas revelan que es insuficiente. ¿Qué momento del método se manifiesta?",
     "o": [
-      "La ironía, que pone en evidencia la seguridad de un saber aparente.",
-      "La mayéutica, que desarrolla ideas tras reconocer la propia ignorancia.",
-      "La retórica, que busca persuadir mediante las emociones del público.",
-      "El relativismo, que vincula los juicios a las convenciones de la ciudad."
+      "La mayéutica, que ayuda a dar a luz ideas propias.",
+      "La retórica, que busca convencer a los oyentes.",
+      "La ironía, que revela la falsa seguridad de quien creía saber.",
+      "El relativismo, que niega la existencia de normas universales."
     ],
-    "a": 0,
-    "e": "La ironía socrática parte de una ignorancia fingida y lleva al interlocutor a reconocer contradicciones o insuficiencias."
+    "a": 2,
+    "e": "En la ironía, Sócrates finge ignorancia y el interlocutor descubre que sus definiciones son contradictorias o insuficientes: se pone en evidencia su falsa seguridad."
   },
   {
     "q": "Tras reconocer su ignorancia, una persona elabora ideas mediante preguntas orientadoras. ¿Qué caracteriza esta fase socrática?",
     "o": [
-      "Recibir una doctrina acabada de un maestro que posee la verdad.",
-      "Desarrollar las ideas mediante el diálogo y el ejercicio de la razón.",
-      "Elegir la opinión que obtiene mayor respaldo entre los ciudadanos.",
-      "Conservar la definición heredada por respeto a la tradición común."
+      "Aceptar las ideas que el maestro transmite desde fuera.",
+      "Desarrollar ideas propias mediante el diálogo y la razón.",
+      "Persuadir al interlocutor con un discurso brillante.",
+      "Reconocer que ninguna definición puede alcanzarse nunca."
     ],
     "a": 1,
-    "e": "La mayéutica ayuda al interlocutor a alumbrar ideas mediante preguntas; el conocimiento no se impone desde fuera."
+    "e": "En la mayéutica, Sócrates no introduce conocimientos desde fuera, sino que ayuda a alumbrar las ideas que el interlocutor lleva dentro."
   },
   {
     "q": "¿Cómo explica el intelectualismo moral socrático una acción injusta?",
     "o": [
-      "Como resultado de carecer de ascendencia social prestigiosa.",
-      "Como resultado de emplear una técnica de oratoria insuficiente.",
-      "Como resultado de ignorar el bien o confundirlo con uno aparente.",
-      "Como resultado de discrepar de una costumbre mayoritaria local."
+      "Como ignorancia del bien o confusión con un bien aparente.",
+      "Como resultado de una elección consciente del mal.",
+      "Como consecuencia de pertenecer a un linaje poco virtuoso.",
+      "Como efecto de la falta de habilidad para persuadir."
     ],
-    "a": 2,
-    "e": "Para Sócrates, la virtud es conocimiento y la injusticia procede de la ignorancia del bien o de su confusión con un bien aparente."
+    "a": 0,
+    "e": "Para Sócrates nadie obra mal a sabiendas: quien actúa injustamente ignora en qué consiste la justicia o confunde el bien con un bien aparente."
   },
   {
     "q": "¿Qué peligro denuncia Sócrates en las decisiones democráticas?",
     "o": [
-      "Que los ciudadanos examinen las razones de sus propias opiniones.",
-      "Que el diálogo ponga en cuestión creencias aceptadas por tradición.",
-      "Que la educación vincule la conducta con una búsqueda racional.",
+      "Que los ciudadanos participen personalmente en la Asamblea.",
+      "Que los tribunales juzguen conforme a las leyes escritas.",
+      "Que las mujeres no tengan acceso a la vida pública.",
       "Que la mayoría decida sin conocimiento ni reflexión suficiente."
     ],
     "a": 3,
-    "e": "Su crítica se dirige a la mera suma de opiniones cuando no está guiada por el conocimiento y la reflexión."
+    "e": "Sócrates no rechazó la democracia, pero denunció sus peligros cuando se reduce a la mera suma de opiniones sin reflexión."
   },
   {
     "q": "¿Qué sentido atribuye el material a la decisión de Sócrates de aceptar la sentencia y no huir?",
     "o": [
-      "Expresa su compromiso cívico mediante la obediencia a las leyes.",
-      "Expresa su aceptación de la mayoría como criterio de verdad moral.",
-      "Expresa su renuncia al examen crítico de las opiniones ciudadanas.",
-      "Expresa su preferencia por el éxito político frente al saber racional."
+      "Expresa su convicción de que las leyes son meras convenciones.",
+      "Expresa su desconfianza hacia el conocimiento racional.",
+      "Expresa su deseo de evitar la crítica pública.",
+      "Expresa su compromiso cívico mediante la obediencia a las leyes."
     ],
-    "a": 0,
-    "e": "El material explica esa decisión por su compromiso con las leyes de la ciudad y la coherencia entre pensamiento y acción."
+    "a": 3,
+    "e": "Sócrates consideraba que obedecer las leyes de la ciudad formaba parte de su compromiso cívico; su muerte es un testimonio extremo de coherencia entre pensamiento y acción."
   },
   {
     "q": "¿Qué significa que el giro antropológico fuera androcéntrico?",
     "o": [
-      "Que la reflexión humana adoptaba las costumbres de otras ciudades.",
+      "Que la reflexión se centraba en la naturaleza y no en el ser humano.",
+      "Que la reflexión rechazaba por completo la democracia.",
       "Que la reflexión humana tomaba al varón como experiencia central.",
-      "Que la reflexión humana regresaba al estudio de causas naturales.",
-      "Que la reflexión humana prescindía del lenguaje y de la educación."
+      "Que la reflexión solo trataba cuestiones de carácter religioso."
     ],
-    "a": 1,
-    "e": "La virtud y la ciudadanía se abordaban principalmente desde la experiencia masculina, mientras las mujeres tenían un acceso muy limitado a la vida pública."
+    "a": 2,
+    "e": "Aunque Sócrates y los sofistas centran la filosofía en el ser humano, hablaban de virtud, justicia o ciudadanía pensando en la experiencia masculina."
   },
   {
     "q": "¿Qué diferencia describe el material entre las hetairas y las esposas atenienses?",
     "o": [
-      "Las hetairas accedían a cargos públicos y las esposas dirigían tribunales.",
-      "Las hetairas heredaban el poder político y las esposas recibían linajes.",
-      "Las hetairas tenían mayor acceso a conversaciones y ambientes cultos.",
-      "Las hetairas representaban a la Asamblea y las esposas elegían cargos."
+      "Las hetairas vivían recluidas en el gineceo, ocupadas de sus hijos legítimos.",
+      "Las hetairas tenían más acceso a conversaciones y ambientes cultos.",
+      "Las hetairas eran ciudadanas con derechos políticos plenos.",
+      "Las hetairas participaban en la Asamblea y en los tribunales."
     ],
-    "a": 2,
-    "e": "Algunas hetairas recibían formación intelectual y participaban en banquetes y círculos culturales, aunque sufrían estigma social."
+    "a": 1,
+    "e": "Las hetairas, generalmente extranjeras, podían circular libremente, asistir a banquetes y relacionarse con hombres influyentes; muchas recibían una notable formación intelectual."
   },
   {
     "q": "¿Por qué resulta difícil reconstruir con precisión el pensamiento de Aspasia?",
     "o": [
-      "Porque su actividad se centró en explicar el origen material del cosmos.",
-      "Porque su ciudadanía le exigía limitar su enseñanza a la Asamblea.",
-      "Porque sus ideas se transmitieron como leyes oficiales de la ciudad.",
-      "Porque no dejó obras escritas y su aportación se conoce indirectamente."
+      "Porque no dejó obras escritas y se la conoce de forma indirecta.",
+      "Porque sus obras fueron destruidas tras su condena por impiedad.",
+      "Porque escribió únicamente en el dialecto de su ciudad de origen.",
+      "Porque sus textos se atribuyeron a Pericles después de su muerte."
+    ],
+    "a": 0,
+    "e": "Aspasia no dejó obras escritas, aunque su presencia en las fuentes filosóficas y literarias indica que fue una figura intelectualmente influyente."
+  },
+  {
+    "q": "¿Dónde y cuándo se sitúa la llamada Ilustración griega?",
+    "o": [
+      "En Mileto, durante el siglo VI a. C.",
+      "En Esparta, durante el siglo V a. C.",
+      "En Atenas, durante el siglo IV a. C.",
+      "En Atenas, durante el siglo V a. C."
     ],
     "a": 3,
-    "e": "La ausencia de obras escritas dificulta reconstruir su pensamiento; las fuentes filosóficas y literarias permiten conocer su influencia de manera indirecta."
+    "e": "La Ilustración griega fue un movimiento cultural e intelectual del siglo V a. C. en Atenas."
+  },
+  {
+    "q": "¿Cómo era la Atenas de Pericles?",
+    "o": [
+      "Una monarquía hereditaria con una asamblea de aristócratas ricos de la ciudad.",
+      "Una república gobernada por los filósofos y los sacerdotes del templo.",
+      "Una democracia directa limitada a los varones libres atenienses.",
+      "Una democracia en la que votaban mujeres y extranjeros."
+    ],
+    "a": 2,
+    "e": "Atenas era una democracia directa con límites muy claros: solo eran ciudadanos de pleno derecho los varones libres nacidos de padres atenienses."
+  },
+  {
+    "q": "¿De qué pasó a depender la participación política con la democracia ateniense?",
+    "o": [
+      "Del linaje aristocrático de cada familia ateniense.",
+      "De la competencia para argumentar y convencer con la palabra.",
+      "De la riqueza que cada ciudadano hubiera heredado.",
+      "Del número de campañas militares en las que había combatido."
+    ],
+    "a": 1,
+    "e": "La participación política dejó de depender del linaje aristocrático y pasó a requerir competencia en el uso de la palabra."
+  },
+  {
+    "q": "¿Qué diferencia hay entre los intereses de los presocráticos y los de los pensadores del siglo V a. C.?",
+    "o": [
+      "Los presocráticos se ocupaban de la phýsis; los del siglo V, de lo humano.",
+      "Los presocráticos se ocupaban de la educación; los del siglo V, del cosmos.",
+      "Ambos se ocupaban exclusivamente de la moral y de la política.",
+      "Los presocráticos defendían la democracia; los del siglo V, la aristocracia."
+    ],
+    "a": 0,
+    "e": "El giro antropológico trasladó el interés filosófico de la naturaleza al ser humano, la política y la sociedad."
+  },
+  {
+    "q": "¿Qué quiere decir Sócrates al afirmar que los campos y los árboles no pueden enseñarle nada, pero sí los hombres de la ciudad?",
+    "o": [
+      "Que la naturaleza es la única fuente de conocimiento fiable.",
+      "Que la filosofía debe ocuparse de la vida humana en común.",
+      "Que los campos enseñan a quienes saben observarlos con paciencia.",
+      "Que solo los dioses pueden instruir a los hombres de la ciudad."
+    ],
+    "a": 1,
+    "e": "Con esta frase se expresa el giro antropológico: la filosofía baja del cielo a la plaza pública y se convierte en una reflexión sobre la vida humana en común."
+  },
+  {
+    "q": "¿Qué significa el término «sofista»?",
+    "o": [
+      "Procede de nómos, ley: es quien redacta las normas de la ciudad.",
+      "Procede de phýsis, naturaleza: es quien investiga el cosmos.",
+      "Procede de areté, excelencia: es el aristócrata virtuoso.",
+      "Procede de sophía, sabiduría: quien posee un saber y lo transmite."
+    ],
+    "a": 3,
+    "e": "El término procede de sophía, sabiduría. En sentido originario, el sofista es alguien que posee un saber y lo transmite."
+  },
+  {
+    "q": "¿Qué enseñaban los sofistas?",
+    "o": [
+      "Astronomía, geometría y teoría de los números y las proporciones.",
+      "Ritos religiosos, genealogías divinas y poesía épica.",
+      "Retórica, argumentación, gramática y nociones de política.",
+      "Técnicas militares, caza y administración del hogar familiar."
+    ],
+    "a": 2,
+    "e": "Su actividad respondía a la demanda de formar ciudadanos capaces de hablar en público, defenderse en los tribunales y participar en la Asamblea."
+  },
+  {
+    "q": "¿En qué se diferencian los sofistas de los filósofos presocráticos?",
+    "o": [
+      "Los presocráticos estudiaban la naturaleza; los sofistas, la vida pública.",
+      "Los presocráticos enseñaban retórica; los sofistas buscaban el principio de todo.",
+      "Ambos buscaban sobre todo el arjé de la phýsis, con distintos métodos.",
+      "Los presocráticos cobraban por enseñar; los sofistas buscaban un principio común."
+    ],
+    "a": 0,
+    "e": "A diferencia de los presocráticos, los sofistas no se dedican a investigar la naturaleza, sino a enseñar a los ciudadanos las habilidades necesarias para la vida pública."
+  },
+  {
+    "q": "¿Cómo entendían la areté la concepción aristocrática y los sofistas?",
+    "o": [
+      "Para los aristócratas se aprendía; para los sofistas, dependía del linaje.",
+      "Para ambos era un conocimiento racional y universal que todos poseen.",
+      "Para los aristócratas dependía del linaje; para los sofistas, de la educación.",
+      "Para ambos era un don divino que solo se concedía a los héroes."
+    ],
+    "a": 2,
+    "e": "Los sofistas rompieron con la concepción aristocrática: la virtud no depende del nacimiento, sino que se adquiere mediante la educación y el ejercicio."
+  },
+  {
+    "q": "¿Cómo distinguen los sofistas entre phýsis y nómos?",
+    "o": [
+      "La phýsis es la norma social; el nómos, lo que depende de la naturaleza.",
+      "Ambas son leyes naturales que no dependen de acuerdos humanos.",
+      "Ambas son convenciones que se modifican con el paso del tiempo.",
+      "La phýsis es lo necesario; el nómos, la norma establecida por la sociedad."
+    ],
+    "a": 3,
+    "e": "Para los sofistas, las leyes no tienen un fundamento natural, sino que son productos del acuerdo y, por tanto, modificables."
+  },
+  {
+    "q": "¿A qué conclusión llegan muchos sofistas al observar que las leyes varían de una ciudad a otra?",
+    "o": [
+      "A que existe una única justicia válida en todas las ciudades.",
+      "A que no hay normas morales universales, solo convenciones humanas.",
+      "A que las leyes tienen un fundamento natural e inmutable.",
+      "A que la virtud depende únicamente del linaje de cada persona."
+    ],
+    "a": 1,
+    "e": "Lo que se considera justo en Atenas puede no serlo en Esparta; de esta constatación se concluye que las normas son convenciones."
+  },
+  {
+    "q": "¿Qué defendió el sofista Gorgias sobre la palabra?",
+    "o": [
+      "Que tiene un poder casi mágico sobre emociones y decisiones.",
+      "Que debe servir para ayudar a alumbrar las ideas del interlocutor.",
+      "Que debe expresar que la virtud es conocimiento y nadie obra mal.",
+      "Que debe reflejar una verdad independiente del punto de vista humano."
+    ],
+    "a": 0,
+    "e": "Algunos sofistas, como Gorgias, llegaron a sostener que la palabra tiene un poder casi mágico para influir en las emociones y las decisiones de los oyentes."
+  },
+  {
+    "q": "¿Qué lugar ocupa la verdad en la concepción sofista de la retórica?",
+    "o": [
+      "Es lo único importante: un argumento solo vale si es verdadero.",
+      "Se identifica con la tradición aceptada por toda la comunidad.",
+      "Pasa a segundo plano: importa más que el argumento convenza.",
+      "Se alcanza siempre mediante el arte de dar a luz las ideas."
+    ],
+    "a": 2,
+    "e": "Lo importante no es tanto que un argumento sea verdadero, sino que resulte convincente. Sócrates y Platón verán en ello un riesgo de manipulación de la ciudadanía."
+  },
+  {
+    "q": "¿Qué comparten Sócrates y los sofistas, y en qué se diferencian?",
+    "o": [
+      "Comparten el interés por el arjé, pero difieren en cuál sea su naturaleza.",
+      "Comparten el interés por lo humano, pero lo entienden de forma distinta.",
+      "Comparten la tesis de que la virtud es una habilidad para el éxito.",
+      "Comparten la idea de que no existen normas morales universales."
+    ],
+    "a": 1,
+    "e": "Sócrates comparte con los sofistas el interés por los asuntos humanos, pero su manera de entender la filosofía es radicalmente distinta."
+  },
+  {
+    "q": "¿Cómo debe interpretarse la declaración socrática «solo sé que no sé nada»?",
+    "o": [
+      "Como una prueba de su escepticismo ante todo conocimiento.",
+      "Como una estrategia retórica para cobrar más por enseñar.",
+      "Como una confesión de que renunciaba a buscar la verdad.",
+      "Como el punto de partida de su método, no como escepticismo."
+    ],
+    "a": 3,
+    "e": "Esta declaración, lejos de ser una muestra de escepticismo, constituye el punto de partida de su método filosófico."
+  },
+  {
+    "q": "¿Qué diferencia hay entre la actitud de Sócrates y la de los sofistas ante la enseñanza?",
+    "o": [
+      "Sócrates no cobraba ni afirmaba poseer la verdad; los sofistas, sí cobraban.",
+      "Sócrates cobraba por sus diálogos con los jóvenes; los sofistas enseñaban gratis.",
+      "Sócrates transmitía un saber cerrado; los sofistas dudaban de todo.",
+      "Ambos enseñaban a cambio de dinero y se creían poseedores de la verdad."
+    ],
+    "a": 0,
+    "e": "Sócrates no se presenta como un maestro que transmite saber a cambio de dinero, ni como alguien que posee la verdad."
+  },
+  {
+    "q": "¿Cómo entienden la virtud los sofistas y Sócrates?",
+    "o": [
+      "Para los sofistas es un conocimiento universal; para Sócrates, una habilidad.",
+      "Para los sofistas es una habilidad práctica; para Sócrates, un conocimiento.",
+      "Para ambos es una cualidad que depende exclusivamente del nacimiento.",
+      "Para ambos es una convención que cambia según la ciudad."
+    ],
+    "a": 1,
+    "e": "Los sofistas consideran la virtud una habilidad orientada al éxito; Sócrates afirma que tiene un fundamento racional y universal."
+  },
+  {
+    "q": "¿Cómo se relacionan con la verdad los sofistas y Sócrates?",
+    "o": [
+      "Los sofistas la buscan mediante el diálogo; Sócrates la hace depender de la opinión.",
+      "Ambos la identifican con la opinión que sostiene la mayoría de la ciudad.",
+      "Ambos creen poseerla ya y la transmiten a sus discípulos.",
+      "Los sofistas la hacen depender del punto de vista; Sócrates la busca con la razón."
+    ],
+    "a": 3,
+    "e": "Sócrates concibe la filosofía como una búsqueda racional de la verdad, no como un arte de persuasión; los sofistas, relativistas, la vinculan al punto de vista del sujeto."
+  },
+  {
+    "q": "¿Qué hace Sócrates en el momento de la ironía?",
+    "o": [
+      "Finge ignorancia y pide definir conceptos como justicia o valentía.",
+      "Expone discursos brillantes para convencer a un auditorio numeroso.",
+      "Recita genealogías divinas para educar a los jóvenes de la ciudad.",
+      "Compara las leyes de varias ciudades para mostrar su variedad."
+    ],
+    "a": 0,
+    "e": "La ironía socrática consiste en fingir ignorancia y pedir al interlocutor que defina conceptos; así descubre que sus definiciones son contradictorias o insuficientes."
+  },
+  {
+    "q": "¿Qué significa literalmente el término «mayéutica»?",
+    "o": [
+      "«Arte de hablar bien»: enseña a convencer a los oyentes.",
+      "«Arte de gobernar»: forma ciudadanos para la Asamblea.",
+      "«Arte de dar a luz»: ayuda a alumbrar las ideas propias.",
+      "«Arte de medir»: determina el valor de cada opinión."
+    ],
+    "a": 2,
+    "e": "Sócrates compara su labor con la de una comadrona: no introduce conocimientos desde fuera, sino que ayuda a alumbrar las ideas que el interlocutor lleva dentro."
+  },
+  {
+    "q": "¿Qué refuerza el método socrático respecto a la razón?",
+    "o": [
+      "La idea de que solo un maestro experto puede transmitir el conocimiento.",
+      "La idea de que solo los aristócratas pueden examinar sus creencias.",
+      "La idea de que la razón es compartida y cualquier ciudadano puede conocer.",
+      "La idea de que el conocimiento depende de quien paga la enseñanza."
+    ],
+    "a": 2,
+    "e": "El método refuerza la idea de que la razón es compartida y de que cualquier ciudadano puede acceder al conocimiento si se ejercita críticamente."
+  },
+  {
+    "q": "¿Qué opina Sócrates sobre quién puede ser virtuoso?",
+    "o": [
+      "Solo quien haya nacido en una familia noble de la ciudad.",
+      "Cualquiera que conozca el bien, sin importar su origen social.",
+      "Quien siga la opinión mayoritaria de los ciudadanos libres.",
+      "Quien pague a un maestro que le enseñe la habilidad."
+    ],
+    "a": 1,
+    "e": "Frente a la concepción aristocrática, Sócrates sostiene que cualquiera puede ser virtuoso si conoce el bien."
+  },
+  {
+    "q": "¿Qué consecuencia política tiene el intelectualismo moral?",
+    "o": [
+      "Que una polis justa necesita ciudadanos educados racionalmente.",
+      "Que la ignorancia moral es un asunto privado sin consecuencias.",
+      "Que basta con que gobiernen los ciudadanos más ricos de la ciudad.",
+      "Que la polis debe prohibir el debate para conservar la estabilidad."
+    ],
+    "a": 0,
+    "e": "Si la virtud es conocimiento, la ignorancia moral no es un problema privado, sino un riesgo para la comunidad."
+  },
+  {
+    "q": "¿Cómo fue la relación de Sócrates con la democracia ateniense?",
+    "o": [
+      "Rechazó por completo la democracia como forma de gobierno.",
+      "Defendió que toda opinión mayoritaria era válida sin necesidad de reflexión.",
+      "Se desentendió de los asuntos políticos para estudiar la naturaleza.",
+      "Exigía libertad de palabra, pero criticaba las opiniones sin reflexión."
+    ],
+    "a": 3,
+    "e": "Su filosofía solo era posible en una ciudad con libertad de palabra, pero su actitud crítica lo llevó a desconfiar de la opinión de la mayoría cuando no está guiada por el conocimiento."
+  },
+  {
+    "q": "¿De qué fue acusado Sócrates en su proceso?",
+    "o": [
+      "De traición a la ciudad y de robar bienes públicos.",
+      "De enseñar retórica a cambio de dinero a los jóvenes.",
+      "De impiedad y de corromper a los jóvenes.",
+      "De rechazar las leyes y de huir de Atenas."
+    ],
+    "a": 2,
+    "e": "Fue acusado de impiedad y de corromper a los jóvenes. Su condena pone de manifiesto la dificultad de la democracia ateniense de tolerar una crítica radical."
+  },
+  {
+    "q": "¿Qué paralelismo hay entre las acusaciones contra Aspasia y contra Sócrates?",
+    "o": [
+      "Ambos fueron acusados de impiedad y los dos fueron absueltos.",
+      "Ambos fueron acusados de impiedad, pero Aspasia fue absuelta.",
+      "Ambos fueron condenados a muerte por corromper a los jóvenes.",
+      "Solo Aspasia fue acusada de impiedad ante los tribunales."
+    ],
+    "a": 1,
+    "e": "Aspasia fue acusada de impiedad, una acusación similar a la que más tarde se formularía contra Sócrates, aunque fue finalmente absuelta."
+  },
+  {
+    "q": "¿Por qué Aspasia no podía casarse legalmente con un ateniense?",
+    "o": [
+      "Porque era extranjera y se la consideraba meteca.",
+      "Porque era una esclava liberada por Pericles.",
+      "Porque era una esposa ateniense ya casada con otro ciudadano.",
+      "Porque era sacerdotisa y debía mantenerse soltera."
+    ],
+    "a": 0,
+    "e": "Aspasia nació en Mileto y, al ser extranjera, era meteca; esta condición le dio paradójicamente mayor libertad que a las mujeres atenienses."
+  },
+  {
+    "q": "¿Qué relación mantuvo Aspasia con Pericles?",
+    "o": [
+      "Un matrimonio legal celebrado ante la Asamblea.",
+      "Una relación de esclava doméstica con su amo.",
+      "Una rivalidad política por dirigir la ciudad.",
+      "Una relación estable de la que nació un hijo en común."
+    ],
+    "a": 3,
+    "e": "Aunque no podían casarse legalmente, su unión fue duradera y tuvieron un hijo; su cercanía a Pericles la situó en el centro de la vida cultural ateniense."
+  },
+  {
+    "q": "¿Cómo presenta Platón a Aspasia en el Menéxeno?",
+    "o": [
+      "Como autora de una obra sobre las leyes de la ciudad.",
+      "Como discípula de Sócrates en cuestiones de ética.",
+      "Como maestra de retórica, con un posible tono irónico.",
+      "Como crítica de los sofistas y de su relativismo."
+    ],
+    "a": 2,
+    "e": "Platón la menciona en el diálogo Menéxeno como maestra de retórica, aunque el tono del texto permite interpretaciones irónicas."
+  },
+  {
+    "q": "¿Qué demuestra el caso de Aspasia sobre la exclusión de las mujeres?",
+    "o": [
+      "Que era cultural y no fruto de una incapacidad natural.",
+      "Que las mujeres no razonaban del mismo modo que los varones.",
+      "Que la democracia ateniense era plenamente inclusiva.",
+      "Que solo las extranjeras poseían derechos políticos plenos."
+    ],
+    "a": 0,
+    "e": "Aspasia demuestra que la exclusión de las mujeres no se basaba en una incapacidad natural, sino en convenciones sociales profundamente arraigadas."
   }
 ]

@@ -2,221 +2,551 @@
   {
     "q": "¿Qué función política atribuye la Ilustración a la razón?",
     "o": [
-      "Justificar cualquier costumbre heredada",
-      "Reemplazar las leyes por la tradición",
-      "Examinar la legitimidad de las instituciones",
-      "Reservar el conocimiento a la nobleza"
+      "Garantizar la obediencia a las tradiciones y a las autoridades.",
+      "Justificar el origen divino del poder de los monarcas absolutos.",
+      "Sustituir las leyes por la voluntad personal de cada ciudadano.",
+      "Examinar la legitimidad de las instituciones y del poder político."
     ],
-    "a": 2,
-    "e": "Los ilustrados aplican la crítica racional a la sociedad para reformarla."
+    "a": 3,
+    "e": "Si la razón descubrió las leyes del mundo físico, podía descubrir las que debían regir la convivencia humana."
   },
   {
     "q": "¿Qué problema plantean los privilegios de nacimiento desde la igualdad natural?",
     "o": [
-      "Demuestran que el poder es legítimo",
-      "Exigen justificar una desigualdad heredada",
-      "Garantizan la libertad de todos",
-      "Se deducen de los derechos universales"
+      "Exigen justificar una desigualdad heredada entre seres iguales.",
+      "Exigen justificar una igualdad que no existe entre los seres humanos.",
+      "Exigen reforzar la autoridad del rey por encima de los ciudadanos.",
+      "Exigen eliminar la razón como criterio del conocimiento humano."
     ],
-    "a": 1,
-    "e": "La pertenencia a un estamento pierde fuerza como justificación de derechos exclusivos."
+    "a": 0,
+    "e": "Si todos los seres humanos comparten la capacidad racional, son iguales y nadie puede gobernar a otro sin su consentimiento."
   },
   {
     "q": "¿Qué comparten Hobbes, Locke y Rousseau?",
     "o": [
-      "Explican la autoridad mediante un pacto",
-      "Apoyan una monarquía absoluta",
-      "Rechazan la propiedad privada",
-      "Defienden la democracia directa"
+      "Defienden que el poder del soberano procede directamente de Dios.",
+      "Sostienen que la autoridad política es hereditaria y no se discute.",
+      "Explican la autoridad política mediante un pacto entre individuos.",
+      "Piensan que el estado de naturaleza es siempre pacífico y feliz."
     ],
-    "a": 0,
-    "e": "El contractualismo busca en el acuerdo humano el fundamento del poder."
+    "a": 2,
+    "e": "Es el punto de partida de las distintas teorías del contrato social."
   },
   {
     "q": "¿Qué hace inseguro el estado de naturaleza de Hobbes?",
     "o": [
-      "Las leyes civiles son demasiado estrictas",
-      "El soberano impide la competencia",
-      "Los ciudadanos delegan el voto",
-      "Falta un poder común que garantice los acuerdos"
+      "La maldad natural que hace violentos a todos los seres humanos.",
+      "La ausencia de un poder común que garantice los acuerdos y la paz.",
+      "La existencia de un soberano absoluto que castiga sin límite.",
+      "La falta de derechos naturales que protejan a los individuos."
     ],
-    "a": 3,
-    "e": "Sin una autoridad común, la desconfianza favorece el conflicto."
+    "a": 1,
+    "e": "No es que seamos malos, sino que atacar primero es lo más racional cuando no hay garantías."
   },
   {
     "q": "¿Qué objetivo prioritario mueve el pacto hobbesiano?",
     "o": [
-      "Distribuir cargos por sorteo",
-      "Eliminar la propiedad privada",
-      "Promover la autonomía municipal",
-      "Garantizar paz y seguridad"
+      "Garantizar la paz y la seguridad de todos.",
+      "Proteger la propiedad privada frente al poder del Estado.",
+      "Alcanzar la voluntad general de la comunidad.",
+      "Conseguir la libertad natural plena de cada individuo."
     ],
-    "a": 3,
-    "e": "Los individuos aceptan un poder fuerte para salir de la inseguridad."
+    "a": 0,
+    "e": "Los individuos renuncian a su libertad natural a cambio de seguridad."
   },
   {
     "q": "¿Qué paradoja presenta el modelo de Hobbes?",
     "o": [
-      "La soberanía popular prohíbe todo pacto",
-      "Los derechos naturales nacen del Parlamento",
-      "Un acuerdo voluntario fundamenta el absolutismo",
-      "La libertad exige eliminar el Estado"
+      "Un poder absoluto de origen divino fundamenta un acuerdo voluntario.",
+      "Un acuerdo con el soberano limita el poder de los ciudadanos.",
+      "Un acuerdo voluntario entre individuos fundamenta un poder absoluto.",
+      "Un poder limitado fundamenta el derecho a rebelarse."
     ],
     "a": 2,
-    "e": "El origen contractual del poder es compatible en Hobbes con una autoridad soberana absoluta."
+    "e": "El soberano queda fuera del contrato y no contrae obligaciones con los súbditos."
   },
   {
     "q": "¿Qué derechos sitúa Locke antes del pacto político?",
     "o": [
-      "Voto, empleo y educación",
-      "Vida, libertad y propiedad",
-      "Honor, rango y riqueza",
-      "Ciudadanía, sufragio y representación"
+      "La seguridad, la igualdad y la fraternidad.",
+      "La vida, la libertad y la propiedad.",
+      "La voluntad, la razón y la educación.",
+      "El poder, la fama y la riqueza personal."
     ],
     "a": 1,
-    "e": "Los derechos naturales pertenecen a la persona con anterioridad al gobierno."
+    "e": "Nadie los ha concedido y nadie puede arrebatarlos legítimamente."
   },
   {
     "q": "¿Por qué pactar si ya existen derechos naturales según Locke?",
     "o": [
-      "Falta una autoridad común que los proteja",
-      "El pacto concede por primera vez la vida",
-      "La libertad natural impide poseer bienes",
-      "La igualdad necesita un rey absoluto"
+      "Porque los derechos naturales solo existen una vez firmado el pacto.",
+      "Porque el soberano debe poseer un poder absoluto sobre todos.",
+      "Porque la propiedad privada corrompe a los individuos desde el principio.",
+      "Porque falta una autoridad común que los proteja de quien los viole."
     ],
-    "a": 0,
-    "e": "El gobierno se crea para defender los derechos frente a quienes los vulneran."
+    "a": 3,
+    "e": "El gobierno se crea con un fin concreto: garantizar el respeto a esos derechos."
   },
   {
-    "q": "¿Qué riesgo pretende evitar Locke separando legislativo y ejecutivo?",
+    "q": "¿Qué riesgo pretende evitar Locke separando el poder legislativo del ejecutivo?",
     "o": [
-      "Que quien dicta la ley la aplique en beneficio propio",
-      "Que la ciudadanía conserve derechos",
-      "Que los ciudadanos recurran a los jueces",
-      "Que la ley limite al gobernante"
+      "Que el pueblo delegue la soberanía de forma permanente en representantes.",
+      "Que el monarca pierda su origen divino frente al Parlamento.",
+      "Que quien dicta la ley la aplique en beneficio propio y caiga en tiranía.",
+      "Que los ciudadanos pierdan la propiedad que habían acumulado."
     ],
-    "a": 0,
-    "e": "Distribuir funciones frena la concentración del poder."
+    "a": 2,
+    "e": "Su modelo era una monarquía parlamentaria liberal."
   },
   {
     "q": "¿Qué proceso asocia Rousseau con el desarrollo de la desigualdad social?",
     "o": [
-      "La ausencia de instituciones en la naturaleza",
-      "La educación igualitaria de la ciudadanía",
-      "El ejercicio de la voluntad general",
-      "La consolidación de la propiedad privada"
+      "La difusión de la educación entre los ciudadanos.",
+      "La reducción de la vida social y de la competencia.",
+      "El aumento de la autoridad religiosa sobre los individuos.",
+      "La consolidación de la propiedad privada y su reparto."
     ],
     "a": 3,
-    "e": "La apropiación de bienes genera dependencias y diferencias entre personas."
+    "e": "Quien cercó un terreno y dijo «esto es mío» inició la desigualdad."
   },
   {
     "q": "¿Qué respuesta propone Rousseau ante la corrupción social?",
     "o": [
-      "Volver literalmente al estado natural",
-      "Entregar la soberanía a un monarca",
-      "Un pacto compatible con la libertad común",
-      "Eliminar toda decisión colectiva"
+      "Un nuevo contrato compatible con la libertad de todos los ciudadanos.",
+      "Un regreso a la naturaleza, al estado anterior a la sociedad.",
+      "Un pacto de sumisión a un soberano de poder absoluto.",
+      "Un gobierno representativo que ejerza la soberanía por el pueblo."
     ],
-    "a": 2,
-    "e": "El contrato debe permitir obedecer leyes de las que se es autor como ciudadano."
+    "a": 0,
+    "e": "Rousseau consideraba imposible volver a la naturaleza."
   },
   {
     "q": "Cada vecino vota pensando solo en su parcela. ¿Qué resulta de sumar esos intereses?",
     "o": [
-      "Voluntad general",
-      "Voluntad de todos",
-      "Derecho natural",
-      "Soberanía absoluta"
+      "La voluntad general, orientada al bien de toda la comunidad.",
+      "La voluntad de todos, un agregado de intereses particulares.",
+      "La voluntad del soberano, que no depende de la comunidad.",
+      "La voluntad natural, anterior a cualquier forma de sociedad."
     ],
     "a": 1,
-    "e": "La suma de preferencias privadas no garantiza que se busque el bien común."
+    "e": "La voluntad de todos es una suma de egoísmos, no necesariamente justa."
   },
   {
     "q": "¿Qué criterio orienta la voluntad general?",
     "o": [
-      "La ventaja del grupo más numeroso",
-      "El interés común",
-      "La preferencia del gobernante",
-      "El acuerdo entre propietarios"
+      "La suma de los intereses particulares de los individuos.",
+      "El poder del soberano sobre los súbditos obedientes.",
+      "El interés común de la comunidad como ciudadanos.",
+      "La conservación de la propiedad privada de cada uno."
     ],
-    "a": 1,
-    "e": "Una decisión se orienta al conjunto cuando se adopta desde la perspectiva ciudadana."
+    "a": 2,
+    "e": "Es lo que querría cualquier ciudadano racional si pensara como ciudadano y no como individuo."
   },
   {
     "q": "¿Por qué desconfía Rousseau de delegar permanentemente la soberanía?",
     "o": [
-      "El pueblo dejaría de gobernarse a sí mismo",
-      "La representación impide recaudar impuestos",
-      "La participación directa refuerza el absolutismo",
-      "El gobierno pierde su carácter hereditario"
+      "Porque los representantes siempre están más informados que el pueblo.",
+      "Porque la soberanía pertenece a un soberano que está fuera del pacto.",
+      "Porque la propiedad privada impide la participación política directa.",
+      "Porque el pueblo dejaría de gobernarse a sí mismo y de ser libre."
     ],
-    "a": 0,
-    "e": "La libertad política exige mantener activa la capacidad colectiva de decidir."
+    "a": 3,
+    "e": "La participación directa de los ciudadanos era, para él, irrenunciable."
   },
   {
     "q": "¿Qué huella de Rousseau aparece en la Declaración francesa de 1789?",
     "o": [
-      "El soberano concentra todo poder",
-      "La propiedad determina la virtud",
-      "La obediencia sustituye al consentimiento",
-      "La ley expresa la voluntad general"
+      "El concepto de que la ley expresa la voluntad general.",
+      "La separación entre los poderes legislativo y ejecutivo.",
+      "El derecho a rebelarse contra un gobierno tiránico.",
+      "La defensa del poder absoluto del soberano."
     ],
-    "a": 3,
-    "e": "La Declaración incorpora la idea de que la ley debe responder al interés común."
+    "a": 0,
+    "e": "También recoge los derechos naturales de Locke y los límites al Estado defendidos por Voltaire."
   },
   {
     "q": "¿Qué contradicción denuncia Olympe de Gouges en la Revolución?",
     "o": [
-      "La igualdad suprime los derechos naturales",
-      "La libertad impide aprobar leyes",
-      "La proclamación universal excluye políticamente a las mujeres",
-      "El sufragio femenino anula la ciudadanía"
+      "Que la Revolución aplica los derechos a todas las mujeres y hombres.",
+      "Que una proclamación universal excluye políticamente a las mujeres.",
+      "Que la Revolución abolió los estamentos sin garantizar la propiedad.",
+      "Que la Revolución dio poder absoluto al rey frente al pueblo."
     ],
-    "a": 2,
-    "e": "La Declaración de los Derechos de la Mujer y de la Ciudadana exige aplicar los principios proclamados."
+    "a": 1,
+    "e": "La Declaración de 1789 habla de los derechos del «hombre» sin mencionar a las mujeres."
   },
   {
     "q": "¿Qué otra causa defendió Gouges mediante el teatro?",
     "o": [
-      "La restauración de los estamentos",
-      "El poder absoluto del monarca",
-      "La abolición de la esclavitud",
-      "La supresión del debate público"
+      "La defensa de la monarquía absoluta.",
+      "La abolición de la esclavitud y su trata.",
+      "La supresión de la propiedad privada.",
+      "La educación racional de las niñas."
     ],
-    "a": 2,
-    "e": "Su obra sobre la esclavitud muestra el alcance de su crítica de la desigualdad."
+    "a": 1,
+    "e": "Intentó que se representara su obra La esclavitud de los negros."
   },
   {
     "q": "¿Qué proponía la octavilla que precipitó la condena de Gouges?",
     "o": [
-      "Prohibir la participación política femenina",
-      "Consultar al pueblo sobre la forma de gobierno",
-      "Entregar el gobierno a Robespierre",
-      "Anular los derechos civiles"
+      "Consultar al pueblo sobre la forma de gobierno que prefería.",
+      "Restaurar el poder absoluto de la monarquía en Francia.",
+      "Suprimir por ley las sociedades populares de mujeres.",
+      "Entregar todo el poder a Robespierre como dictador."
     ],
-    "a": 1,
-    "e": "Pidió un plebiscito entre tres alternativas políticas."
+    "a": 0,
+    "e": "Debía elegirse entre república unitaria, federación o monarquía constitucional."
   },
   {
     "q": "¿Qué causa destaca Wollstonecraft en la subordinación femenina?",
     "o": [
-      "Una educación que fomenta la dependencia",
-      "Una incapacidad racional innata",
-      "La escasez de derechos hereditarios",
-      "La excesiva autonomía intelectual"
+      "Una naturaleza que destina a las mujeres al ámbito doméstico.",
+      "Una ley que prohíbe a las mujeres tener propiedades.",
+      "Una religión que niega a las mujeres cualquier derecho.",
+      "Una educación que fomenta la dependencia y no el razonamiento."
     ],
-    "a": 0,
-    "e": "La formación desigual produce diferencias luego presentadas como naturales."
+    "a": 3,
+    "e": "La subordinación no es natural, sino fruto de una educación deliberadamente deficiente."
   },
   {
     "q": "¿Qué relaciona las propuestas de Gouges y Wollstonecraft?",
     "o": [
-      "Conservar la educación diferenciada por sexo",
-      "Rechazar el valor político de la razón",
-      "Limitar la libertad a la esfera privada",
-      "Extender a las mujeres los principios ilustrados"
+      "Rechazar los principios ilustrados por su carácter masculino.",
+      "Defender la monarquía frente a la Revolución francesa.",
+      "Extender a las mujeres la igualdad y la libertad ilustradas.",
+      "Mantener la separación de las mujeres respecto de la política."
+    ],
+    "a": 2,
+    "e": "Ambas son textos fundacionales del feminismo moderno."
+  },
+  {
+    "q": "¿Qué significa «salir de la minoría de edad» en la metáfora de Kant?",
+    "o": [
+      "Aprender a pensar por uno mismo, sin depender de tutela externa.",
+      "Alcanzar la edad legal que da derecho a votar y a heredar bienes.",
+      "Obedecer sin discusión a los príncipes y a la Iglesia católica.",
+      "Recordar con respeto las tradiciones de los antepasados y la fe."
+    ],
+    "a": 0,
+    "e": "La Ilustración difundía el conocimiento racional para superar la ignorancia, la superstición y el dogmatismo."
+  },
+  {
+    "q": "¿Qué es el estado de naturaleza para Hobbes?",
+    "o": [
+      "Un período histórico real en el que existió el Leviatán.",
+      "Una época pacífica en la que los seres humanos eran felices.",
+      "Un experimento mental sobre cómo seríamos sin autoridad.",
+      "Un estado de derechos naturales protegidos por la propiedad."
+    ],
+    "a": 2,
+    "e": "No es un período real, sino una forma de preguntarse qué seríamos sin autoridad."
+  },
+  {
+    "q": "¿Qué significa la expresión homo homini lupus?",
+    "o": [
+      "Que el hombre es naturalmente bueno y la sociedad lo corrompe.",
+      "Que el hombre es un lobo para el hombre en el estado de naturaleza.",
+      "Que el hombre posee derechos naturales a la vida y a la propiedad.",
+      "Que el hombre obedece a la voluntad general como ciudadano."
+    ],
+    "a": 1,
+    "e": "La vida humana sería «solitaria, pobre, desagradable, brutal y corta»."
+  },
+  {
+    "q": "¿Qué papel tiene el soberano en el contrato de Hobbes?",
+    "o": [
+      "Forma parte del contrato y se compromete a respetar los derechos de todos.",
+      "Es elegido por voto de los ciudadanos y rinde cuentas periódicamente.",
+      "Es el pueblo mismo, que fusiona su poder en una voluntad colectiva.",
+      "No forma parte del contrato, por lo que no contrae obligaciones con los súbditos."
     ],
     "a": 3,
-    "e": "Gouges reclama ciudadanía y Wollstonecraft destaca la igualdad educativa."
+    "e": "El pacto se produce entre los propios individuos, que se comprometen a obedecer a quien gobierne."
+  },
+  {
+    "q": "¿Qué es el Leviatán?",
+    "o": [
+      "El estado de naturaleza en el que reina la guerra.",
+      "El derecho de rebelión contra un gobierno injusto.",
+      "El Estado de poder absoluto que garantiza la convivencia.",
+      "El conjunto de ciudadanos reunidos en la voluntad general."
+    ],
+    "a": 2,
+    "e": "El nombre alude al monstruoso ser marino de la Biblia."
+  },
+  {
+    "q": "¿Cómo describe Locke el estado de naturaleza?",
+    "o": [
+      "Como una guerra permanente de todos contra todos por la seguridad.",
+      "Como un estado de seres bondadosos, con derechos naturales.",
+      "Como un estado de felicidad anterior a la propiedad privada.",
+      "Como un estado sin ningún derecho anterior al contrato social."
+    ],
+    "a": 1,
+    "e": "Sin autoridad que los proteja, esos derechos pueden ser violados por quienes anteponen sus intereses."
+  },
+  {
+    "q": "¿Qué derecho tienen los ciudadanos si el gobernante vulnera sus derechos, según Locke?",
+    "o": [
+      "El deber de obedecer, porque el soberano no se equivoca nunca.",
+      "El derecho a ser obligados a ser libres por la voluntad general.",
+      "El deber de aceptar la desigualdad que traen las propiedades.",
+      "El derecho a rebelarse y a retirarle la autoridad concedida."
+    ],
+    "a": 3,
+    "e": "El gobierno recibe un poder limitado y condicionado."
+  },
+  {
+    "q": "¿Qué limitación tenía la propuesta política de Locke?",
+    "o": [
+      "Solo los hombres con propiedades suficientes debían participar en política.",
+      "Todos los hombres y mujeres participaban en igualdad de condiciones políticas.",
+      "Solo los nobles hereditarios podían ocupar los cargos públicos del Estado.",
+      "Solo el monarca poseía derecho a participar en la elaboración de las leyes."
+    ],
+    "a": 0,
+    "e": "Se dejaba fuera a las mujeres y a los varones sin recursos."
+  },
+  {
+    "q": "¿Cómo es el ser humano en estado de naturaleza según Rousseau?",
+    "o": [
+      "Violento y egoísta, en guerra con todos los demás.",
+      "Bondadoso, pero con derechos que necesitan protección.",
+      "Racional y calculador, que ataca primero por seguridad.",
+      "Bueno, libre y feliz, sin las corrupciones sociales."
+    ],
+    "a": 3,
+    "e": "La idea del buen salvaje no significa que fuera ingenuo o irracional."
+  },
+  {
+    "q": "¿Qué quiere decir que la voluntad general «obliga a ser libre»?",
+    "o": [
+      "Que el pueblo puede ser forzado a obedecer a un soberano absoluto y externo.",
+      "Que los individuos siempre tienen derecho a no obedecer ninguna ley.",
+      "Que quien se opone al bien común actúa por egoísmo y no sabe lo que le conviene.",
+      "Que la libertad consiste en seguir siempre los intereses particulares."
+    ],
+    "a": 2,
+    "e": "La idea fundamenta la soberanía popular, pero abre la puerta a justificar el autoritarismo."
+  },
+  {
+    "q": "¿Qué diferencia hay entre el pacto de Rousseau y el de Hobbes?",
+    "o": [
+      "En Rousseau el poder se cede a la voluntad general, no a un soberano.",
+      "En Rousseau se cede un poder absoluto a un soberano externo al pacto.",
+      "En Rousseau el soberano es parte del contrato y pone límites a todos.",
+      "En Rousseau no existe ningún pacto, solo la autoridad divina del rey."
+    ],
+    "a": 0,
+    "e": "Los individuos fusionan su poder en una voluntad colectiva."
+  },
+  {
+    "q": "¿Qué diferencia hay entre el estado de naturaleza de Hobbes y el de Rousseau?",
+    "o": [
+      "Para Hobbes es un estado bueno; para Rousseau, una guerra de todos contra todos.",
+      "Para Hobbes, una guerra de todos contra todos; para Rousseau, un estado bueno.",
+      "Para ambos es un estado pacífico donde existe la propiedad y la desigualdad.",
+      "Para ambos es un período histórico real que existió en el pasado remoto."
+    ],
+    "a": 1,
+    "e": "Hobbes lo concibe violento por la lógica de la seguridad; Rousseau, corrompido luego por la sociedad."
+  },
+  {
+    "q": "¿En qué difieren Hobbes y Locke sobre el poder del gobierno?",
+    "o": [
+      "Hobbes defiende un poder limitado; Locke, uno absoluto que protege derechos.",
+      "Ambos defienden un poder absoluto que no admite rebelión.",
+      "Hobbes defiende un poder absoluto; Locke, uno limitado que protege derechos.",
+      "Ambos defienden que el pueblo mantiene la soberanía de forma directa."
+    ],
+    "a": 2,
+    "e": "La versión de Hobbes supone una cesión total de derechos al Estado."
+  },
+  {
+    "q": "¿Quién sostiene que la soberanía es indelegable?",
+    "o": [
+      "Hobbes, que cree que el soberano debe actuar por el pueblo.",
+      "Rousseau, que desconfía de los sistemas representativos.",
+      "Locke, que prefiere un gobierno de representantes con propiedades.",
+      "Wollstonecraft, que pide un parlamento solo de mujeres."
+    ],
+    "a": 1,
+    "e": "Cuando un pueblo elige representantes y se desentiende, deja de ser libre."
+  },
+  {
+    "q": "¿Qué tienen en común Locke y la Declaración de Independencia de 1776?",
+    "o": [
+      "Ambos defienden el poder absoluto de un soberano que no se limita a sí mismo.",
+      "Ambos defienden la voluntad general como fuente de toda ley política.",
+      "Ambos rechazan que existan derechos anteriores a la propia sociedad.",
+      "Ambos afirman la igualdad humana y que el gobierno garantiza derechos naturales."
+    ],
+    "a": 3,
+    "e": "Las colonias americanas se constituyeron como una democracia republicana."
+  },
+  {
+    "q": "¿Qué cambios trajo la Revolución francesa respecto del Antiguo Régimen?",
+    "o": [
+      "Suprimió la sociedad estamental y decretó la igualdad jurídica.",
+      "Reforzó los privilegios feudales y el poder absoluto del rey Luis XVI.",
+      "Eliminó los derechos naturales y aumentó la autoridad de la Iglesia católica.",
+      "Estableció una monarquía absoluta de origen divino y hereditario."
+    ],
+    "a": 0,
+    "e": "Luis XVI ejercía un poder absoluto en 1778; apenas once años después todo sería barrido."
+  },
+  {
+    "q": "¿Cuál es la fecha y qué órgano proclamó la Declaración de los Derechos del Hombre y del Ciudadano?",
+    "o": [
+      "El 14 de julio de 1789, por el rey Luis XVI en Versalles.",
+      "El 26 de agosto de 1789, por la Asamblea Constituyente.",
+      "El 4 de julio de 1776, por las colonias americanas de Inglaterra.",
+      "El 3 de noviembre de 1793, por el gobierno revolucionario de Robespierre."
+    ],
+    "a": 1,
+    "e": "Se redactó antes de elaborar la nueva Constitución."
+  },
+  {
+    "q": "¿Qué derechos reconoce la Declaración de 1789 a todos los seres humanos?",
+    "o": [
+      "Solo la libertad de los franceses varones nacidos nobles en el reino.",
+      "Solo la propiedad de quienes hubieran firmado el pacto social original.",
+      "Solo la seguridad que garantiza un soberano absoluto sobre sus súbditos.",
+      "La libertad, la propiedad y la seguridad personal, de forma universal."
+    ],
+    "a": 3,
+    "e": "Estos derechos se declaran universales: no se aplican únicamente a los franceses."
+  },
+  {
+    "q": "¿Por qué excluía la Declaración de 1789 a las mujeres?",
+    "o": [
+      "Porque las mujeres no deseaban participar en la vida pública.",
+      "Porque la Declaración trataba solo de los derechos de los nobles.",
+      "Porque se creía que su destino natural era el ámbito doméstico.",
+      "Porque la Asamblea quería proteger a las mujeres de la política."
+    ],
+    "a": 2,
+    "e": "Esa convicción, ampliamente compartida, se consagraría después en las leyes."
+  },
+  {
+    "q": "¿Qué reclamaba el primer artículo de la Declaración de Gouges?",
+    "o": [
+      "Que la mujer nace libre y permanece igual al hombre en derechos.",
+      "Que el hombre nace libre y permanece igual a la mujer en deberes.",
+      "Que la mujer debe educarse para agradar y obedecer al hombre.",
+      "Que el soberano debe garantizar la seguridad de todos."
+    ],
+    "a": 0,
+    "e": "Era una réplica directa al documento revolucionario."
+  },
+  {
+    "q": "¿A quién dedicó Gouges su Declaración y qué posición política defendía?",
+    "o": [
+      "A Robespierre, desde una república de partido único y centralizada.",
+      "A la reina María Antonieta, desde una monarquía constitucional.",
+      "A Luis XVI, desde una monarquía absoluta de origen divino y hereditario.",
+      "A Rousseau, desde una democracia participativa y directa del pueblo."
+    ],
+    "a": 1,
+    "e": "No hay indicios de que la reina se interesara por la causa."
+  },
+  {
+    "q": "¿Qué simboliza la ejecución de Olympe de Gouges?",
+    "o": [
+      "El triunfo de la igualdad universal tras la Revolución francesa.",
+      "El fracaso de la monarquía constitucional frente al poder de Robespierre.",
+      "Los límites de la igualdad revolucionaria respecto de las mujeres.",
+      "La victoria del poder absoluto sobre los derechos naturales de todos."
+    ],
+    "a": 2,
+    "e": "Ese mismo año se prohibieron los clubes y sociedades populares de mujeres."
+  },
+  {
+    "q": "¿Qué obra publicó Wollstonecraft en 1792?",
+    "o": [
+      "Declaración de los Derechos de la Mujer y de la Ciudadana.",
+      "La ciudad de las damas.",
+      "Reflexiones sobre la educación de las hijas.",
+      "Vindicación de los derechos de la mujer."
+    ],
+    "a": 3,
+    "e": "Se considera un texto fundacional del feminismo moderno."
+  },
+  {
+    "q": "¿Qué reclamaba Wollstonecraft para lograr la verdadera igualdad?",
+    "o": [
+      "Una educación racional equivalente a la de los hombres.",
+      "Que tuvieran derecho a ocupar el trono por herencia familiar.",
+      "Que fueran educadas para agradar y servir en el hogar.",
+      "Que se retiraran de la vida pública por su naturaleza."
+    ],
+    "a": 0,
+    "e": "Si la Ilustración significaba «salir de la minoría de edad», no podía aplicarse a la mitad de la humanidad."
+  },
+  {
+    "q": "¿Qué diferencia hay entre la reivindicación de Gouges y la de Wollstonecraft?",
+    "o": [
+      "Gouges insiste en la educación; Wollstonecraft proclama derechos políticos.",
+      "Ambas piden que las mujeres sigan en el ámbito doméstico y familiar.",
+      "Gouges proclama derechos políticos; Wollstonecraft insiste en la educación.",
+      "Ambas defienden el poder absoluto de la monarquía y de la Iglesia."
+    ],
+    "a": 2,
+    "e": "Gouges extendió la exigencia a esclavos, pobres y niños; Wollstonecraft argumentó que la subordinación no es natural."
+  },
+  {
+    "q": "¿Qué contradicción hay en el pensamiento de Rousseau sobre las mujeres?",
+    "o": [
+      "Defendía libertad e igualdad de todas las personas, incluidas las mujeres.",
+      "Defendía que las mujeres debían gobernar por su propia naturaleza racional.",
+      "Defendía la propiedad de las mujeres como base de la soberanía popular.",
+      "Defendía libertad e igualdad para los hombres, pero educaba a las mujeres para obedecer."
+    ],
+    "a": 3,
+    "e": "Una incoherencia llamativa en alguien que hizo de la libertad el centro de su filosofía."
+  },
+  {
+    "q": "¿Qué es la querella de las mujeres?",
+    "o": [
+      "Una guerra civil entre las monarquías europeas por el poder absoluto.",
+      "Una controversia sobre los derechos femeninos que duró siglos.",
+      "Una disputa sobre la propiedad privada entre Locke y Rousseau en Inglaterra.",
+      "Un tribunal revolucionario que condenó a Olympe de Gouges a morir."
+    ],
+    "a": 1,
+    "e": "Participaron figuras como Christine de Pizan, Poullain de la Barre, D'Alembert o Mary Astell."
+  },
+  {
+    "q": "¿Qué relación hay entre la Declaración de 1789 y la Declaración Universal de 1948?",
+    "o": [
+      "La de 1789 sirvió de inspiración y modelo para la de la ONU.",
+      "La de 1948 derogó y anuló los derechos universales de 1789.",
+      "La de 1789 copió literalmente la de la ONU.",
+      "No guardan ninguna relación histórica ni filosófica."
+    ],
+    "a": 0,
+    "e": "Ha inspirado la lucha por la dignidad humana en todo el mundo."
+  },
+  {
+    "q": "¿Por qué se dice que la Ilustración tuvo límites?",
+    "o": [
+      "Porque no confió en la razón como instrumento del progreso humano ni social.",
+      "Porque defendió solo el poder absoluto de los monarcas europeos de su época.",
+      "Porque rechazó la ciencia y el conocimiento de la naturaleza física.",
+      "Porque mujeres, esclavos y pobres quedaron excluidos de derechos universales."
+    ],
+    "a": 3,
+    "e": "Olympe de Gouges y Mary Wollstonecraft lo señalaron y exigieron que los ideales se aplicaran también a ellas."
+  },
+  {
+    "q": "¿Qué diferencia hay entre Locke y Rousseau respecto de la propiedad?",
+    "o": [
+      "Para Locke es origen de la desigualdad; para Rousseau, un derecho natural.",
+      "Para ambos es una concesión del soberano a los súbditos.",
+      "Para Locke es un derecho natural; para Rousseau, origen de la desigualdad.",
+      "Para ambos es irrelevante en la formación del Estado."
+    ],
+    "a": 2,
+    "e": "Rousseau consideraba que la civilización introdujo competencia, envidia y dependencia."
   }
 ]

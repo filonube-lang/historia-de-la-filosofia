@@ -1,222 +1,552 @@
 [
   {
-    "q": "¿Qué contraste motiva la crítica kantiana?",
+    "q": "¿Qué contraste motiva la crítica kantiana de la metafísica?",
     "o": [
-      "Acuerdo metafísico y fracaso matemático",
-      "Progreso científico y disputas metafísicas persistentes",
-      "Declive de la física y auge de la escolástica",
-      "Identidad entre fe y ciencia"
+      "Que la metafísica avanza con resultados claros mientras la ciencia sigue en disputas.",
+      "Que la ciencia y la metafísica llegan siempre a conclusiones exactamente iguales.",
+      "Que la ciencia avanza con resultados claros mientras la metafísica sigue en disputas.",
+      "Que la religión impide por completo el avance de la ciencia experimental."
     ],
-    "a": 1,
-    "e": "Kant pregunta por qué la metafísica carece de la seguridad alcanzada por otras disciplinas."
+    "a": 2,
+    "e": "Kant admira el progreso científico y observa el desorden de la metafísica tradicional."
   },
   {
     "q": "¿Qué exigencia aplica Hume a una idea que pretende describir la realidad?",
     "o": [
-      "Rastrear su origen en impresiones",
-      "Derivarla de una sustancia perfecta",
-      "Probar que es innata",
-      "Buscarla en la tradición"
+      "Que sea una idea innata puesta en la mente por Dios.",
+      "Que se deduzca con evidencia de principios universales y necesarios.",
+      "Que coincida con el sistema metafísico de los racionalistas.",
+      "Que se pueda rastrear su origen hasta una impresión sensible."
     ],
-    "a": 0,
-    "e": "La crítica empirista investiga la base de nuestras ideas en la experiencia."
+    "a": 3,
+    "e": "Si no existe una impresión de la que derive, la idea carece de fundamento."
   },
   {
     "q": "¿Por qué cuestiona Hume el yo como sustancia permanente?",
     "o": [
-      "Observa directamente un alma inmutable",
-      "Niega que existan recuerdos",
-      "Identifica la mente con una categoría pura",
-      "Encuentra percepciones sucesivas y variables"
+      "Porque al mirar dentro solo encuentra percepciones sucesivas.",
+      "Porque al mirar al interior encuentra siempre un yo fijo e inmutable.",
+      "Porque el yo es un concepto puro del entendimiento sin ninguna impresión.",
+      "Porque el yo solo puede conocerse mediante los sentidos del cuerpo."
     ],
-    "a": 3,
-    "e": "No encuentra una impresión constante de un sujeto separado de las percepciones."
+    "a": 0,
+    "e": "El yo es un flujo de percepciones unidas por la memoria y el hábito."
   },
   {
     "q": "¿Qué inquietud provoca en Kant la crítica de Hume a la causalidad?",
     "o": [
-      "Cómo medir el tamaño de las sustancias",
-      "Cómo explicar la existencia del lenguaje",
-      "Cómo justificar la necesidad de las leyes científicas",
-      "Cómo sustituir la física por lógica"
+      "Cómo demostrar la existencia de Dios mediante argumentos racionales.",
+      "Cómo justificar la necesidad de las leyes científicas.",
+      "Cómo conservar el poder del rey frente a las revoluciones políticas.",
+      "Cómo recuperar la confianza ciega en la metafísica racionalista."
     ],
-    "a": 2,
-    "e": "La sucesión observada no basta para justificar una conexión necesaria."
+    "a": 1,
+    "e": "Si la causalidad fuera solo un hábito, las leyes no expresarían una necesidad objetiva."
   },
   {
     "q": "¿Qué somete Kant a examen en su proyecto crítico?",
     "o": [
-      "La fiabilidad de una sola observación",
-      "La antigüedad de cada doctrina",
-      "Las capacidades y límites de la razón",
-      "El origen histórico de las lenguas"
+      "Las instituciones políticas del despotismo ilustrado.",
+      "Los textos de la Biblia y la doctrina de la Iglesia.",
+      "Los resultados de la ciencia experimental de su época.",
+      "Las capacidades y los límites de la razón."
     ],
-    "a": 2,
-    "e": "Antes de hacer metafísica hay que determinar qué podemos conocer."
+    "a": 3,
+    "e": "Se trata de examinar la razón para descubrir qué puede conocer legítimamente y qué no."
   },
   {
-    "q": "¿Por qué el conocimiento comienza con la experiencia sin proceder enteramente de ella?",
+    "q": "¿Por qué comienza el conocimiento con la experiencia sin proceder enteramente de ella?",
     "o": [
-      "Los sentidos contienen las categorías",
-      "El sujeto aporta condiciones a priori",
-      "Las ideas innatas sustituyen toda percepción",
-      "La razón crea las sensaciones a voluntad"
+      "Porque la experiencia proporciona también las condiciones universales del conocimiento.",
+      "Porque el sujeto aporta formas y conceptos a priori que hacen posible la experiencia.",
+      "Porque las ideas innatas sustituyen a la experiencia en el conocimiento científico.",
+      "Porque la razón pura conoce los objetos sin necesidad de recibir datos."
     ],
     "a": 1,
-    "e": "Recibimos datos y los organizamos mediante formas que no extraemos de ellos."
+    "e": "La experiencia proporciona el contenido, pero no explica por sí sola la validez universal y necesaria."
   },
   {
     "q": "¿Qué cambia con el giro copernicano de Kant?",
     "o": [
-      "El objeto conocido se ajusta a condiciones del sujeto",
-      "El sujeto copia pasivamente la cosa en sí",
-      "La astronomía reemplaza a la filosofía",
-      "Cada individuo decide qué leyes son verdaderas"
+      "Que el sujeto se ajusta a los objetos para poder conocerlos.",
+      "Que la Tierra gira alrededor del Sol y no al revés.",
+      "Que los objetos se ajustan a las condiciones del sujeto.",
+      "Que el sujeto inventa por completo la realidad que conoce."
     ],
-    "a": 0,
-    "e": "Las condiciones universales del conocimiento hacen posible la experiencia objetiva."
+    "a": 2,
+    "e": "El sujeto no inventa la realidad: solo puede conocerla mediante ciertas formas y reglas propias."
   },
   {
     "q": "¿Qué identifica un juicio analítico?",
     "o": [
-      "El predicado añade información empírica",
-      "Su validez depende de un experimento",
-      "Expresa una relación causal observada",
-      "El predicado está contenido en el sujeto"
+      "Que el predicado está contenido en el sujeto.",
+      "Que el predicado añade información nueva al sujeto.",
+      "Que su verdad depende de cómo es la realidad exterior.",
+      "Que se basa en la experiencia y resulta contingente."
     ],
-    "a": 3,
-    "e": "Basta analizar el concepto para reconocer lo afirmado."
+    "a": 0,
+    "e": "Su verdad no depende de la experiencia, pero no amplía el conocimiento."
   },
   {
-    "q": "¿Qué distingue a priori de a posteriori?",
+    "q": "¿Qué distingue un juicio a priori de uno a posteriori?",
     "o": [
-      "La longitud del razonamiento",
-      "La utilidad práctica del juicio",
-      "La presencia de un sujeto gramatical",
-      "La dependencia respecto de la experiencia"
+      "Que el predicado esté o no contenido en el sujeto.",
+      "Que el juicio sea o no verdadero en todos los casos.",
+      "Que el juicio proceda del entendimiento o de la fe.",
+      "Su dependencia respecto de la experiencia."
     ],
     "a": 3,
-    "e": "Un juicio a priori se justifica independientemente de observaciones particulares."
+    "e": "Los a priori son universales y necesarios; los a posteriori son contingentes."
   },
   {
-    "q": "¿Cómo clasifica Kant «7 + 5 = 12»?",
+    "q": "¿Cómo clasifica Kant el juicio «7 + 5 = 12»?",
     "o": [
-      "Analítico a posteriori",
-      "Sintético a posteriori",
-      "Sintético a priori",
-      "Analítico a priori"
+      "Como sintético a priori.",
+      "Como analítico a priori.",
+      "Como sintético a posteriori.",
+      "Como analítico a posteriori."
     ],
-    "a": 2,
-    "e": "Para Kant amplía el conocimiento y tiene validez universal y necesaria."
+    "a": 0,
+    "e": "No se obtiene por simple análisis del concepto, y sin embargo es universal y necesario."
   },
   {
     "q": "¿Qué clase de juicio es «esta mesa está fría»?",
     "o": [
-      "Analítico a priori",
-      "Sintético a posteriori",
-      "Sintético a priori",
-      "Analítico a posteriori"
+      "Un juicio analítico a priori.",
+      "Un juicio sintético a priori.",
+      "Un juicio sintético a posteriori.",
+      "Un juicio analítico a posteriori."
     ],
-    "a": 1,
-    "e": "La temperatura añade información que hay que comprobar por experiencia."
+    "a": 2,
+    "e": "Añade información nueva y su verdad depende de la experiencia."
   },
   {
-    "q": "¿Qué son espacio y tiempo en la teoría kantiana?",
+    "q": "¿Qué son el espacio y el tiempo en la teoría kantiana?",
     "o": [
-      "Formas a priori de la sensibilidad",
-      "Ideas de la razón pura",
-      "Categorías del entendimiento",
-      "Propiedades conocidas de la cosa en sí"
+      "Realidades independientes que existen fuera de nosotros mismos.",
+      "Formas a priori de la sensibilidad del sujeto.",
+      "Categorías puras del entendimiento sobre los objetos de experiencia.",
+      "Ideas innatas de la razón que apuntan a lo incondicionado y absoluto."
     ],
-    "a": 0,
-    "e": "Ordenan de antemano cómo pueden darse los fenómenos."
+    "a": 1,
+    "e": "Todo lo que percibimos aparece situado en un lugar y en un momento porque así está organizada nuestra percepción."
   },
   {
     "q": "¿Qué aporta el entendimiento a las intuiciones sensibles?",
     "o": [
-      "Conceptos que unifican los datos",
-      "Sensaciones de color y sonido",
-      "La intuición pura del tiempo",
-      "Una percepción directa de Dios"
+      "Datos inmediatos que proceden directamente de los objetos.",
+      "Formas de espacio y de tiempo que ordenan la percepción.",
+      "Conceptos que organizan y unifican los datos recibidos.",
+      "Ideas del alma, del mundo y de Dios como totalidades."
     ],
-    "a": 0,
-    "e": "Las categorías permiten pensar lo dado como un objeto."
+    "a": 2,
+    "e": "Sin la sensibilidad no habría contenido, y sin el entendimiento no habría conocimiento."
   },
   {
-    "q": "¿Dónde sitúa Kant la causalidad frente a Hume?",
+    "q": "¿Dónde sitúa Kant la causalidad, frente a Hume?",
     "o": [
-      "En una costumbre psicológica",
-      "En una impresión especialmente viva",
-      "En una idea de la razón sin uso científico",
-      "En una categoría a priori"
+      "En una categoría a priori del entendimiento.",
+      "En el hábito producido por la repetición de los casos.",
+      "En una impresión sensible que percibimos en las cosas.",
+      "En una idea innata que nos puso Dios en el alma."
     ],
-    "a": 3,
-    "e": "El entendimiento organiza los acontecimientos mediante la relación causal."
+    "a": 0,
+    "e": "No la extraemos de la experiencia, sino que la aplicamos a lo dado para que haya conocimiento objetivo."
   },
   {
     "q": "¿Qué ocurre si usamos categorías sin intuiciones que les correspondan?",
     "o": [
-      "Conocemos directamente el noúmeno",
-      "Obtenemos datos sensibles más precisos",
-      "Falta contenido para conocer objetos",
-      "Demostramos la existencia del alma"
+      "Falta forma para conocer objetos: las intuiciones quedan ciegas.",
+      "Se obtiene el conocimiento de las cosas en sí mismas.",
+      "Se obtiene una certeza mayor que la de la ciencia.",
+      "Falta contenido: los conceptos quedan vacíos."
     ],
-    "a": 2,
-    "e": "Las categorías necesitan una materia sensible a la que aplicarse."
+    "a": 3,
+    "e": "Las intuiciones sin conceptos son ciegas y los conceptos sin intuiciones están vacíos."
   },
   {
     "q": "¿Qué busca la razón al formular las ideas de alma, mundo y Dios?",
     "o": [
-      "Una sensación más intensa",
-      "Lo incondicionado que unificaría el saber",
-      "Un nuevo sentido corporal",
-      "La medida exacta del espacio"
+      "Los datos de la sensibilidad que completen la experiencia.",
+      "Lo incondicionado que daría unidad y cierre a todo el saber.",
+      "Las categorías del entendimiento que organizan los fenómenos.",
+      "La ley moral que guía la acción por deber y sin fines."
     ],
     "a": 1,
-    "e": "La razón busca completar las series de condiciones de la experiencia."
+    "e": "La razón tiende a ir más allá de la experiencia en busca de un fundamento último."
   },
   {
-    "q": "¿En qué consiste la ilusión metafísica?",
+    "q": "¿En qué consiste la ilusión trascendental?",
     "o": [
-      "Ordenar fenómenos mediante conceptos",
-      "Tratar ideas de la razón como objetos conocidos",
-      "Investigar las causas de un suceso",
-      "Reconocer los límites de la experiencia"
+      "En confundir las impresiones con las ideas más débiles.",
+      "En tratar las ideas de la razón como objetos conocidos.",
+      "En aplicar las categorías a los datos de la sensibilidad.",
+      "En creer que los juicios analíticos amplían el conocimiento."
     ],
     "a": 1,
-    "e": "No podemos dar en la intuición sensible las totalidades que la razón piensa."
+    "e": "Extiende los principios del pensamiento más allá de los límites de la experiencia."
   },
   {
     "q": "¿Qué llama Kant fenómeno?",
     "o": [
-      "El objeto tal como podemos experimentarlo",
-      "La cosa al margen de nuestras condiciones",
-      "Una falsedad producida por los sentidos",
-      "Una realidad accesible solo a la fe"
+      "La cosa tal como existe con independencia de todo sujeto.",
+      "La impresión inmediata y viva, sin ninguna forma a priori.",
+      "El objeto tal como aparece al sujeto bajo sus condiciones.",
+      "La idea de la razón sobre la totalidad del mundo."
     ],
-    "a": 0,
-    "e": "El fenómeno es objeto de conocimiento válido bajo nuestras formas de conocer."
+    "a": 2,
+    "e": "Todo conocimiento posible se refiere al ámbito de los fenómenos."
   },
   {
     "q": "«Si quieres aprobar, estudia». ¿Qué tipo de imperativo es?",
     "o": [
-      "Categórico",
-      "Postulado de la razón práctica",
-      "Juicio analítico",
-      "Hipotético"
+      "Categórico, porque ordena de forma incondicional el deber.",
+      "Universal, porque toda máxima puede ser ley de la naturaleza.",
+      "Trascendental, porque expresa una condición del entendimiento.",
+      "Hipotético, porque la acción es un medio para un fin."
     ],
     "a": 3,
-    "e": "El mandato depende de que se quiera alcanzar un fin."
+    "e": "Los imperativos hipotéticos dependen de los deseos o intereses del sujeto."
   },
   {
     "q": "¿Por qué postula Kant la libertad en el ámbito práctico?",
     "o": [
-      "La física la mide experimentalmente",
-      "El entendimiento la deduce de la causalidad natural",
-      "El deber supone poder elegir cómo actuar",
-      "La sensibilidad la percibe como objeto"
+      "Porque el deber supone que podemos elegir cómo actuar.",
+      "Porque la ciencia demuestra que la voluntad es libre.",
+      "Porque la libertad se percibe en la experiencia sensible.",
+      "Porque la libertad garantiza la conexión entre virtud y felicidad."
+    ],
+    "a": 0,
+    "e": "La libertad es condición de posibilidad del deber."
+  },
+  {
+    "q": "¿Qué rey gobernaba Königsberg en la época de Kant y qué tipo de gobierno representaba?",
+    "o": [
+      "Luis XVI de Francia, un representante de la monarquía parlamentaria.",
+      "Federico Guillermo II, un defensor de las revoluciones inglesas.",
+      "Jorge III de Inglaterra, un partidario del contrato social.",
+      "Federico II de Prusia, un representante del despotismo ilustrado."
+    ],
+    "a": 3,
+    "e": "Su sucesor, Federico Guillermo II, fue más conservador y aumentó la censura."
+  },
+  {
+    "q": "¿Qué es el deísmo?",
+    "o": [
+      "Una fe que se apoya solo en la autoridad de la Biblia.",
+      "Una fe basada en la lógica y la razón, y no en lo sobrenatural.",
+      "Una doctrina que niega la existencia de Dios en cualquier caso.",
+      "Una doctrina que identifica a Dios con la naturaleza."
+    ],
+    "a": 1,
+    "e": "Es un antecedente de la filosofía kantiana, que delimita qué podemos saber y qué debemos creer."
+  },
+  {
+    "q": "¿Cómo se sitúan los racionalistas ante la metafísica?",
+    "o": [
+      "Desconfían de ella porque no proviene de impresiones sensibles.",
+      "La consideran imposible porque la razón carece de ideas innatas.",
+      "Confían en que la razón puede conocer el alma y a Dios.",
+      "La reducen a hábitos psicológicos que ordenan las percepciones."
     ],
     "a": 2,
-    "e": "La responsabilidad moral presupone libertad aunque la razón teórica no pueda demostrarla."
+    "e": "Descartes, Spinoza y Leibniz creen que la razón alcanza verdades universales y necesarias."
+  },
+  {
+    "q": "¿Cómo se sitúan los empiristas ante la metafísica?",
+    "o": [
+      "Limitan su alcance, pues no se puede sostener lo que carece de impresión.",
+      "Amplían su alcance, pues la razón conoce lo que escapa a los sentidos de las personas.",
+      "La defienden como ciencia más rigurosa, apoyada en las ideas innatas de la mente.",
+      "La consideran la forma más elevada del saber humano."
+    ],
+    "a": 0,
+    "e": "Locke, Berkeley y Hume afirman que todo conocimiento procede de la experiencia sensible."
+  },
+  {
+    "q": "¿En qué se diferencia Kant de los racionalistas anteriores?",
+    "o": [
+      "En que confía en la razón sin límites para conocer lo metafísico.",
+      "En que rechaza toda aportación del sujeto al conocimiento.",
+      "En que reduce la razón a hábito y a costumbre psicológica.",
+      "En que somete la razón a crítica antes de confiar en ella."
+    ],
+    "a": 3,
+    "e": "El racionalismo cayó en el dogmatismo, al no examinar la razón."
+  },
+  {
+    "q": "¿En qué se diferencia Kant de los empiristas anteriores?",
+    "o": [
+      "En que reconoce condiciones a priori que fundan la ciencia.",
+      "En que cree que todo conocimiento procede de las impresiones.",
+      "En que rechaza que la experiencia aporte contenido al conocimiento.",
+      "En que reduce las leyes científicas a regularidades observadas."
+    ],
+    "a": 0,
+    "e": "El empirismo mostró los límites del conocimiento, pero desembocó en el escepticismo."
+  },
+  {
+    "q": "¿En qué coinciden Hume y Kant respecto a la metafísica tradicional?",
+    "o": [
+      "En que la metafísica es el saber más seguro de todos los saberes.",
+      "En que la razón conoce a Dios mediante argumentos necesarios.",
+      "En que no se puede conocer con certeza el alma, el mundo y Dios.",
+      "En que el alma se conoce como sustancia por intuición."
+    ],
+    "a": 2,
+    "e": "Hume la rechaza por falta de impresiones; Kant, por exceder los límites de la experiencia posible."
+  },
+  {
+    "q": "¿Qué causa tiene la causalidad para Hume y para Kant?",
+    "o": [
+      "Para Hume es una categoría a priori; para Kant, un hábito psicológico.",
+      "Para Hume es hábito psicológico; para Kant, una categoría a priori.",
+      "Para ambos es una impresión que percibimos en las cosas.",
+      "Para ambos es una idea innata que Dios puso en la mente."
+    ],
+    "a": 1,
+    "e": "Kant responde a Hume: sin categorías no habría ciencia de la naturaleza."
+  },
+  {
+    "q": "¿Cómo trata Hume la existencia de Dios?",
+    "o": [
+      "Que se demuestra con un razonamiento causal legítimo y necesario.",
+      "Que es una verdad analítica cuya negación resulta contradictoria.",
+      "Que se capta por intuición inmediata como una idea innata.",
+      "Que no se da en la experiencia ni es contradictorio negarlo."
+    ],
+    "a": 3,
+    "e": "Por eso no puede demostrarse racionalmente como una verdad necesaria."
+  },
+  {
+    "q": "¿Qué consecuencia tiene la crítica de Hume para la ciencia?",
+    "o": [
+      "Que las leyes serían regularidades observadas, no necesidades objetivas.",
+      "Que las leyes científicas dejarían de tener cualquier utilidad práctica alguna.",
+      "Que las leyes científicas serían verdades analíticas y necesarias por completo.",
+      "Que las leyes científicas se fundarían en ideas innatas de la mente."
+    ],
+    "a": 0,
+    "e": "Hume es un filósofo ilustrado que valora la ciencia, pero su análisis socava su necesidad."
+  },
+  {
+    "q": "¿Qué es el análisis trascendental de Kant?",
+    "o": [
+      "El estudio de los objetos tal como existen en sí mismos.",
+      "El estudio de nuestra facultad de conocer.",
+      "El estudio de las impresiones y de su origen en la experiencia.",
+      "El estudio de las leyes morales que rigen la voluntad."
+    ],
+    "a": 1,
+    "e": "Su pregunta fundamental es cómo son posibles los juicios sintéticos a priori en la ciencia."
+  },
+  {
+    "q": "¿Por qué «todo lo que sucede tiene una causa» es un juicio sintético a priori?",
+    "o": [
+      "Porque la causa está contenida en el suceso y sale del análisis de conceptos.",
+      "Porque la causa se observa directamente y depende de la experiencia sensible.",
+      "Porque la causa no está en el suceso y su necesidad no se observa.",
+      "Porque la causa es un hábito que procede de la costumbre y la repetición."
+    ],
+    "a": 2,
+    "e": "Solo observamos la sucesión de fenómenos; el principio es una condición que el entendimiento impone."
+  },
+  {
+    "q": "¿Qué diferencia hay entre sensibilidad y entendimiento?",
+    "o": [
+      "La sensibilidad recibe los datos; el entendimiento los piensa.",
+      "La sensibilidad piensa los datos; el entendimiento los recibe pasivamente.",
+      "Ambos son facultades que proporcionan ideas innatas al sujeto.",
+      "Ambas son funciones de la razón práctica dedicada a la moral."
+    ],
+    "a": 0,
+    "e": "Cumplen funciones diferentes pero complementarias."
+  },
+  {
+    "q": "¿Cómo explica Kant la posibilidad de las matemáticas?",
+    "o": [
+      "La geometría se funda en el tiempo y la aritmética en el espacio.",
+      "Las matemáticas se fundan en las impresiones de la experiencia sensible.",
+      "Las matemáticas se fundan en las ideas innatas puestas por Dios.",
+      "La geometría se funda en el espacio y la aritmética en el tiempo."
+    ],
+    "a": 3,
+    "e": "Como son formas a priori, las proposiciones matemáticas tienen validez universal y necesaria."
+  },
+  {
+    "q": "¿Qué son las categorías?",
+    "o": [
+      "Impresiones vivas que recibimos de los objetos externos.",
+      "Formas de la sensibilidad que ordenan los datos en lugar y momento.",
+      "Conceptos puros del entendimiento que hacen posible pensar objetos.",
+      "Ideas de la razón que apuntan a lo incondicionado."
+    ],
+    "a": 2,
+    "e": "Entre las más importantes están la sustancia y la causalidad."
+  },
+  {
+    "q": "¿Qué permite pensar la categoría de sustancia?",
+    "o": [
+      "Una sucesión de fenómenos como conexión necesaria.",
+      "Algo como una realidad permanente a través de todos sus cambios.",
+      "Una impresión constante de la cualidad de los objetos.",
+      "Una totalidad absoluta de todos los fenómenos del mundo."
+    ],
+    "a": 1,
+    "e": "La categoría de causalidad permite pensar la sucesión de fenómenos como conexión necesaria según una regla."
+  },
+  {
+    "q": "¿Cuáles son las tres Ideas de la razón en Kant?",
+    "o": [
+      "El espacio, el tiempo y la causalidad.",
+      "La libertad, la sustancia y la categoría.",
+      "El alma, el mundo y Dios como totalidades.",
+      "La sensibilidad, el entendimiento y la razón."
+    ],
+    "a": 2,
+    "e": "Son unidad absoluta del sujeto, totalidad de los fenómenos y fundamento último de la realidad."
+  },
+  {
+    "q": "¿Por qué no pueden las Ideas de la razón dar lugar a conocimiento científico?",
+    "o": [
+      "Porque no proceden de la razón, sino de las impresiones.",
+      "Porque son juicios analíticos que no amplían el conocimiento.",
+      "Porque son formas de la sensibilidad sin contenido empírico.",
+      "Porque no corresponden a objetos dados en la intuición."
+    ],
+    "a": 3,
+    "e": "No tenemos experiencia del mundo como totalidad, del alma como sustancia simple ni de Dios como ser supremo."
+  },
+  {
+    "q": "¿Qué es el noúmeno?",
+    "o": [
+      "La cosa en sí, un concepto límite que no podemos conocer teóricamente.",
+      "El objeto tal como aparece bajo el espacio y el tiempo.",
+      "La idea de la razón sobre la totalidad de los fenómenos.",
+      "La impresión inmediata y viva de la experiencia."
+    ],
+    "a": 0,
+    "e": "Señala el alcance de nuestra facultad cognoscitiva."
+  },
+  {
+    "q": "¿Niega Kant la existencia de lo que está más allá de la experiencia?",
+    "o": [
+      "Sí: afirma que no existe nada más allá de la experiencia.",
+      "No: sostiene que no podemos conocerlo teóricamente.",
+      "No: afirma que lo conocemos por intuición intelectual.",
+      "Sí: afirma que solo existe lo que se percibe."
+    ],
+    "a": 1,
+    "e": "Nuestro conocimiento se limita a la experiencia posible."
+  },
+  {
+    "q": "¿Qué función conserva la metafísica tras la crítica kantiana?",
+    "o": [
+      "Sigue siendo un saber teórico sobre lo suprasensible.",
+      "Desaparece por completo, sustituida por la ciencia natural.",
+      "Se convierte en una reflexión crítica sobre la razón.",
+      "Pasa a ser una ciencia de las impresiones y de los hábitos."
+    ],
+    "a": 2,
+    "e": "Ya no describe la realidad última, sino que esclarece qué podemos conocer."
+  },
+  {
+    "q": "¿Qué distingue la razón teórica de la razón práctica?",
+    "o": [
+      "La teórica se orienta al conocimiento; la práctica, a la acción moral.",
+      "La teórica se orienta a la acción moral; la práctica, al conocimiento.",
+      "Ambas se orientan al conocimiento de los fenómenos.",
+      "Ambas dependen de la experiencia y de las consecuencias."
+    ],
+    "a": 0,
+    "e": "La cuestión central de la razón práctica es cómo debemos actuar."
+  },
+  {
+    "q": "¿Qué es lo único absolutamente bueno según Kant?",
+    "o": [
+      "La felicidad, que resulta de obtener los fines deseados.",
+      "La inteligencia, que conoce los principios de la naturaleza.",
+      "La utilidad, que se mide por las consecuencias de la acción.",
+      "La buena voluntad, que actúa por deber."
+    ],
+    "a": 3,
+    "e": "El fundamento de la moral no depende de la experiencia ni de las consecuencias."
+  },
+  {
+    "q": "¿Qué formula el imperativo categórico?",
+    "o": [
+      "Actuar según el interés personal que se obtenga como fin.",
+      "Actuar según una máxima que pueda ser ley universal.",
+      "Actuar según la costumbre que se haya repetido en la sociedad.",
+      "Actuar según lo que ordene una autoridad religiosa."
+    ],
+    "a": 1,
+    "e": "La razón se da a sí misma la ley, lo que fundamenta la autonomía moral."
+  },
+  {
+    "q": "¿Qué diferencia hay entre imperativo categórico e hipotético?",
+    "o": [
+      "El categórico es incondicional; el hipotético depende de un fin.",
+      "El categórico depende de un fin; el hipotético es incondicional.",
+      "Ambos dependen de los deseos y de los intereses del sujeto.",
+      "Ambos son juicios sintéticos a posteriori sobre la experiencia."
+    ],
+    "a": 0,
+    "e": "Aquí se funda la autonomía de la voluntad."
+  },
+  {
+    "q": "¿Qué son los postulados de la razón práctica?",
+    "o": [
+      "El espacio, el tiempo y la causalidad, necesarios para que haya ciencia natural.",
+      "El alma, el mundo y Dios, demostrados por la razón teórica en la ciencia.",
+      "La libertad, la inmortalidad del alma y Dios, necesarios para la moral.",
+      "La sustancia, el yo y Dios, derivados de las impresiones sensibles."
+    ],
+    "a": 2,
+    "e": "No se pueden probar teóricamente, pero son necesarios para el deber."
+  },
+  {
+    "q": "¿Qué papel cumple Dios entre los postulados prácticos?",
+    "o": [
+      "Demuestra que la libertad es un hecho observable.",
+      "Explica la causalidad como categoría del entendimiento.",
+      "Permite conocer la cosa en sí mediante intuición.",
+      "Garantiza la conexión entre virtud y felicidad."
+    ],
+    "a": 3,
+    "e": "La inmortalidad permite pensar la realización completa de la ley moral."
+  },
+  {
+    "q": "¿Qué relación guarda la crítica de Hume con el «sueño dogmático» de Kant?",
+    "o": [
+      "Hume lo confirmó en la confianza acrítica en la metafísica racionalista.",
+      "Hume lo despertó de la confianza acrítica en la metafísica racionalista.",
+      "Hume lo convenció de que la experiencia no aporta nada al conocimiento.",
+      "Hume lo llevó a defender las ideas innatas de Leibniz."
+    ],
+    "a": 1,
+    "e": "Kant lleva el análisis más lejos que Hume: la causalidad no es hábito, sino condición del conocimiento."
+  },
+  {
+    "q": "¿Qué quiere decir que el conocimiento no es una copia pasiva de lo real?",
+    "o": [
+      "Que el sujeto organiza, unifica y da forma a la experiencia.",
+      "Que el sujeto recibe los datos y los refleja tal como son.",
+      "Que el sujeto inventa la realidad de acuerdo con sus deseos.",
+      "Que el sujeto conoce la realidad sin ninguna estructura previa."
+    ],
+    "a": 0,
+    "e": "Por eso el sujeto aporta las condiciones que hacen posible que algo sea conocido como objeto."
+  },
+  {
+    "q": "¿Qué consecuencia tiene el giro copernicano para la metafísica tradicional?",
+    "o": [
+      "Que podemos conocer la realidad en sí gracias a las categorías.",
+      "Que la metafísica se convierte en la ciencia más segura de todas.",
+      "Que la metafísica queda reducida a una opinión basada en hábitos.",
+      "Que no conocemos la realidad en sí ni el alma, el mundo o Dios."
+    ],
+    "a": 3,
+    "e": "Solo conocemos lo que aparece bajo las condiciones del sujeto."
   }
 ]

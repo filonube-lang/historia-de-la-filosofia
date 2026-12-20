@@ -2,221 +2,551 @@
   {
     "q": "¿Qué problema educativo planteó la democracia ateniense?",
     "o": [
-      "Distinguir entre persuadir y juzgar lo justo",
-      "Elegir entre educación física y música",
-      "Sustituir las leyes por la tradición",
-      "Reservar el debate a los poetas"
+      "Cómo evitar que los ciudadanos participaran en las decisiones públicas.",
+      "Qué debe aprender una persona para participar adecuadamente en la ciudad.",
+      "Cómo sustituir la palabra por la tradición de las familias aristocráticas.",
+      "Cómo enseñar a los esclavos a intervenir en la Asamblea ateniense."
     ],
-    "a": 0,
-    "e": "Hablar bien daba influencia, pero el éxito del discurso no garantizaba la justicia."
+    "a": 1,
+    "e": "Los sofistas ofrecieron formación en argumentación y retórica, y su actividad planteó una cuestión decisiva: qué debe aprender una persona para participar en la ciudad. La educación se convirtió en un problema filosófico."
   },
   {
     "q": "¿Por qué cuestiona Sócrates el valor de la riqueza por sí sola?",
     "o": [
-      "Impide cualquier aprendizaje",
-      "Es inaccesible al ciudadano",
-      "Depende de las Ideas matemáticas",
-      "Puede emplearse bien o mal"
-    ],
-    "a": 3,
-    "e": "Lo decisivo es el criterio de quien utiliza esos bienes."
-  },
-  {
-    "q": "¿Qué significa «conócete a ti mismo» en la vida examinada?",
-    "o": [
-      "Clasificar los propios rasgos físicos",
-      "Aceptar las opiniones de la mayoría",
-      "Revisar las creencias que guían la conducta",
-      "Recordar los éxitos personales"
+      "Porque la riqueza impide que el alma racional se una a un cuerpo.",
+      "Porque solo los aristócratas saben administrarla de forma correcta.",
+      "Porque esos bienes pueden utilizarse de maneras diferentes.",
+      "Porque la riqueza depende del linaje y no del esfuerzo personal."
     ],
     "a": 2,
-    "e": "La investigación socrática se dirige al modo en que decidimos vivir."
+    "e": "Tener dinero, poder o prestigio no garantiza vivir bien, porque esos bienes pueden usarse de maneras diferentes. Lo importante es aprender a distinguir qué es bueno."
+  },
+  {
+    "q": "¿Qué significa «conócete a ti mismo» en la vida examinada de Sócrates?",
+    "o": [
+      "Revisar las ideas que dirigen la conducta y su fundamento.",
+      "Aceptar las creencias recibidas de la comunidad sin discutirlas.",
+      "Describir con precisión el propio cuerpo y sus apetitos.",
+      "Recordar las Ideas que el alma conoció antes de nacer."
+    ],
+    "a": 0,
+    "e": "Examinarse significa revisar las ideas que dirigen nuestra vida y reconocer lo que no se sabe; Sócrates llama vida examinada a esta manera de reflexionar sobre las propias creencias."
   },
   {
     "q": "Tras reconocer una contradicción, el alumno busca una definición mejor con ayuda de preguntas. ¿Qué practica?",
     "o": [
-      "Retórica judicial",
-      "Mayéutica",
-      "Reminiscencia sensible",
-      "Imitación poética"
+      "Ironía, que le revela las contradicciones que ignoraba.",
+      "Dialéctica ascendente, que lo conduce hasta la Idea de Bien.",
+      "Retórica, que le enseña a persuadir con discursos eficaces.",
+      "Mayéutica, que le ayuda a razonar mejores respuestas."
     ],
-    "a": 1,
-    "e": "La mayéutica ayuda a elaborar una respuesta razonada mediante el diálogo."
+    "a": 3,
+    "e": "Después de la ironía, que descubre contradicciones, la mayéutica ayuda al alumno a buscar respuestas mejor razonadas: debe comprender por sí mismo, como quien «da a luz»."
   },
   {
     "q": "¿Qué permite a Platón juzgar acciones distintas como más o menos justas?",
     "o": [
-      "La antigüedad de cada costumbre",
-      "Su relación con la Idea de Justicia",
-      "El número de quienes las aprueban",
-      "La intensidad del sentimiento que producen"
+      "Su utilidad para el éxito de quien actúa en la ciudad.",
+      "La opinión que mantiene la mayoría de los ciudadanos libres.",
+      "Su relación con la Idea de Justicia, que es un criterio estable.",
+      "La costumbre que domina en la comunidad en cada época."
     ],
-    "a": 1,
-    "e": "La Idea proporciona un criterio estable para comparar casos cambiantes."
+    "a": 2,
+    "e": "Las Ideas existen con independencia de nuestras opiniones y permiten juzgar los casos concretos desde un criterio estable; las acciones particulares son justas en distinto grado."
   },
   {
     "q": "¿Qué expresa la participación platónica?",
     "o": [
-      "La dependencia de lo sensible respecto de las Ideas",
-      "La creación de las Ideas por los sentidos",
-      "La igualdad entre copia y modelo",
-      "La elección política de los gobernantes"
+      "La dependencia de lo sensible respecto de las Ideas.",
+      "La separación completa entre el alma y el cuerpo.",
+      "La unidad entre materia y forma en una misma sustancia.",
+      "La superioridad de la experiencia sobre el pensamiento."
     ],
     "a": 0,
-    "e": "La participación explica por qué las cosas son lo que son."
+    "e": "Las cosas sensibles participan de las Ideas o las imitan: es una dependencia ontológica, es decir, una dependencia en el ser."
   },
   {
     "q": "¿Por qué compara Platón el Bien con el sol?",
     "o": [
-      "Produce las imágenes de la imaginación",
-      "Convierte la opinión en percepción",
-      "Explica el movimiento de los astros",
-      "Hace inteligibles las Ideas y fundamenta su ser"
+      "Porque ilumina las cosas sensibles para que los ojos las perciban mejor.",
+      "Porque hace crecer las plantas igual que el alma crece en el cuerpo.",
+      "Porque representa el castigo que reciben las almas tras la muerte.",
+      "Porque hace inteligibles las Ideas y fundamenta su realidad."
     ],
     "a": 3,
-    "e": "La función de la luz en la visión sirve de analogía para la del Bien en el conocimiento."
+    "e": "Como la luz solar permite que los objetos sean visibles, el Bien hace que las realidades inteligibles puedan ser conocidas y fundamenta su realidad."
   },
   {
     "q": "En la clasificación platónica, ¿qué distingue observar una sombra de observar el objeto que la proyecta?",
     "o": [
-      "Ciencia frente a opinión",
-      "Dialéctica frente a cálculo",
-      "Conjetura frente a creencia",
-      "Creencia frente a intuición del Bien"
+      "Creencia frente a conjetura.",
+      "Conjetura frente a creencia.",
+      "Pensamiento discursivo frente a intelección.",
+      "Epistéme frente a doxa en general."
     ],
-    "a": 2,
-    "e": "Ambos grados pertenecen a la opinión, pero uno trata de imágenes y el otro de cosas sensibles."
+    "a": 1,
+    "e": "Dentro de la opinión, la conjetura se ocupa de imágenes y sombras, y la creencia se refiere a los objetos sensibles."
   },
   {
     "q": "¿Qué presupone la anámnesis platónica?",
     "o": [
-      "Los sentidos captan directamente lo universal",
-      "Las Ideas cambian con la experiencia",
-      "El alma conoció las Ideas antes de nacer",
-      "El alma nace al aprender a hablar"
+      "Que el alma conoció las Ideas antes de unirse al cuerpo.",
+      "Que el alma aprende únicamente a partir de la experiencia sensible.",
+      "Que el conocimiento nace de comparar individuos concretos entre sí.",
+      "Que el alma muere con el cuerpo que organiza y mantiene vivo."
     ],
-    "a": 2,
-    "e": "Los ejemplos sensibles despiertan el recuerdo de un conocimiento anterior."
+    "a": 0,
+    "e": "Aprender es recordar: el alma habría conocido las Ideas antes de encarnarse, pero ese saber quedó oscurecido."
   },
   {
     "q": "¿En qué se apoya el argumento platónico de la simplicidad?",
     "o": [
-      "La materia se reproduce indefinidamente",
-      "Lo simple carece de partes que puedan separarse",
-      "La memoria conserva todos los recuerdos",
-      "El cuerpo participa de la eternidad del alma"
+      "En que todo lo que cambia puede recordar lo que fue antes de nacer.",
+      "En que el cuerpo participa de las Ideas y por eso no se destruye.",
+      "En que el alma dirige al cuerpo desde fuera como un auriga.",
+      "En que lo simple carece de partes y no puede descomponerse."
     ],
-    "a": 1,
-    "e": "Platón contrasta la descomposición corporal con la naturaleza simple del alma."
+    "a": 3,
+    "e": "El cuerpo muere al descomponerse en elementos materiales; el alma, racional e inmaterial, no estaría sometida a esa descomposición."
   },
   {
     "q": "¿Qué designa la metempsicosis?",
     "o": [
-      "El paso del alma a otro cuerpo",
-      "La división de la razón en facultades",
-      "La adquisición de conceptos por abstracción",
-      "La transformación de una opinión en ciencia"
+      "El recuerdo de las Ideas conocidas antes del nacimiento.",
+      "La armonía de las tres partes del alma bajo la razón.",
+      "El paso del alma a otros cuerpos tras la muerte.",
+      "La descomposición del cuerpo en sus elementos materiales."
     ],
-    "a": 0,
-    "e": "La reencarnación presupone que el alma sobrevive a la muerte corporal."
+    "a": 2,
+    "e": "La reencarnación o metempsicosis es la unión del alma con otros cuerpos tras la muerte; su destino depende de cómo ha vivido."
   },
   {
-    "q": "¿Qué representa el auriga en el carro alado?",
+    "q": "¿Qué representa el auriga en el mito del carro alado?",
     "o": [
-      "El deseo de satisfacción corporal",
-      "La fuerza del reconocimiento social",
-      "La materia que compone el cuerpo",
-      "La razón que orienta las tendencias del alma"
+      "La parte irascible, que apoya las decisiones de la razón.",
+      "La razón, que debe orientar las tendencias del alma.",
+      "La parte apetitiva, de dócil comportamiento y fácil gobierno.",
+      "La Idea de Bien, que fundamenta las demás Ideas."
     ],
-    "a": 3,
-    "e": "Conducir los caballos simboliza la tarea de gobernar impulsos diferentes."
+    "a": 1,
+    "e": "El auriga representa la razón, que debe coordinar sus fuerzas y mantener la dirección frente a impulsos distintos."
   },
   {
     "q": "¿Qué ilustra el ascenso del prisionero fuera de la caverna?",
     "o": [
-      "El abandono de toda actividad racional",
-      "La aceptación de las sombras por costumbre",
-      "La formación del cuerpo mediante hábitos",
-      "La reorientación del alma hacia lo inteligible"
+      "La caída del alma al unirse a un cuerpo mortal.",
+      "La reorientación del alma hacia lo inteligible.",
+      "El conflicto entre la razón y los apetitos corporales.",
+      "La preexistencia del alma antes del nacimiento."
     ],
-    "a": 3,
-    "e": "La educación transforma la dirección de la mirada y exige superar las apariencias."
+    "a": 1,
+    "e": "Salir de la caverna simboliza aprender a comprender lo real hasta alcanzar el Bien: la educación transforma al ser humano al cambiar lo que conoce y cómo orienta su vida."
   },
   {
     "q": "Una persona cambia de lugar sin dejar de ser ella misma. ¿Qué ha cambiado según Aristóteles?",
     "o": [
-      "La sustancia individual",
-      "La forma sustancial",
-      "Un accidente",
-      "La especie"
+      "La sustancia, porque deja de ser la misma persona.",
+      "La esencia, porque cambia el individuo completo.",
+      "La forma sustancial, aunque conserve su cuerpo.",
+      "Un accidente, que no afecta a la sustancia."
     ],
-    "a": 2,
-    "e": "La localización puede variar mientras persiste el mismo sujeto."
+    "a": 3,
+    "e": "La posición es un accidente: existe en una sustancia y depende de ella. Una persona puede cambiar de aspecto o de lugar sin dejar de ser el mismo individuo."
   },
   {
     "q": "¿Qué añade la forma aristotélica a la materia de un organismo?",
     "o": [
-      "Una imagen exterior separada",
-      "La organización que permite sus funciones",
-      "Otra porción de materia",
-      "Un alma que lo maneja desde fuera"
+      "Una Idea separada que existe en el mundo inteligible.",
+      "El conjunto de elementos materiales de los que está hecho.",
+      "La organización que permite sus funciones.",
+      "Un accidente como el color, el tamaño o la posición."
     ],
-    "a": 1,
-    "e": "La forma explica la unidad funcional del viviente."
+    "a": 2,
+    "e": "La forma es inmanente: en un organismo designa la organización que permite realizar sus actividades, y es inseparable de la materia."
   },
   {
     "q": "Alguien capaz de aprender música llega a tocar una melodía. ¿Qué distinción lo explica?",
     "o": [
-      "Potencia y acto",
-      "Opinión y conjetura",
-      "Sustancia y sombra",
-      "Materia y extensión"
+      "La distinción entre potencia y acto.",
+      "La distinción entre sustancia y accidente.",
+      "La distinción entre materia y forma.",
+      "La distinción entre doxa y epistéme."
     ],
     "a": 0,
-    "e": "Una capacidad real se actualiza al ejercerse."
+    "e": "La potencia es una capacidad real de llegar a ser o de realizar algo; el acto es su realización."
   },
   {
     "q": "¿Qué pregunta busca la causa final del ojo?",
     "o": [
+      "¿De qué está hecho?",
       "¿Para qué sirve?",
-      "¿De qué tejidos consta?",
-      "¿Cómo se ha formado?",
-      "¿Qué estructura tiene?"
+      "¿Quién lo produjo?",
+      "¿Cómo se parece a otros órganos?"
     ],
-    "a": 0,
-    "e": "La causa final explica una estructura por la función a la que se orienta."
+    "a": 1,
+    "e": "La causa final es aquello para lo que se realiza una actividad o se desarrolla una estructura: la función del ojo es ver."
   },
   {
     "q": "¿Por qué un ser vivo dormido sigue teniendo alma para Aristóteles?",
     "o": [
-      "Está pensando de forma consciente",
-      "Recuerda las Ideas durante el sueño",
-      "Su alma se separa temporalmente",
-      "Conserva organizadas sus capacidades vitales"
+      "Porque conserva una inteligencia separada del cuerpo.",
+      "Porque mantiene activas todas las funciones racionales.",
+      "Porque conserva organizadas sus capacidades vitales.",
+      "Porque conserva una existencia anterior a su nacimiento."
     ],
-    "a": 3,
-    "e": "El acto primero consiste en poseer las capacidades del viviente aunque no se ejerzan todas ahora."
+    "a": 2,
+    "e": "El alma es acto primero: el organismo posee efectivamente sus capacidades vitales aunque no las ejerza todas continuamente. Una persona dormida conserva la capacidad de percibir y razonar."
   },
   {
     "q": "¿Qué función comparten una planta, un gato y una persona?",
     "o": [
-      "Percepción sensible",
-      "Deliberación",
-      "Nutrición",
-      "Imaginación"
+      "La sensitiva: percibir el entorno y sentir placer o dolor.",
+      "La racional: comprender conceptos y deliberar.",
+      "La irascible: indignarse y buscar reconocimiento.",
+      "La vegetativa: nutrirse, crecer y reproducirse."
     ],
-    "a": 2,
-    "e": "La función vegetativa es común a los seres vivos."
+    "a": 3,
+    "e": "La función vegetativa está presente en plantas, animales y seres humanos; la sensitiva, en animales y humanos; la racional, solo en los humanos."
   },
   {
     "q": "¿Cómo llega Aristóteles al concepto universal a partir de individuos distintos?",
     "o": [
-      "Recordando un modelo contemplado antes de nacer",
-      "Abstrayendo lo esencial desde la experiencia",
-      "Sumando todas las diferencias accidentales",
-      "Prescindiendo de la percepción desde el inicio"
+      "Abstrayendo lo esencial común desde la experiencia.",
+      "Recordando lo que el alma conoció antes de nacer.",
+      "Contemplando Ideas separadas de los individuos.",
+      "Aplicando la ironía a las opiniones de los demás."
+    ],
+    "a": 0,
+    "e": "El entendimiento capta lo esencial compartido y lo distingue de lo accidental: así se forma el concepto universal, que expresa una naturaleza presente en los individuos."
+  },
+  {
+    "q": "¿Qué pregunta plantea la antropología filosófica?",
+    "o": [
+      "Qué es la realidad en su conjunto y cuál es su principio.",
+      "Qué es el conocimiento y cómo puede justificarse la verdad.",
+      "Qué es la ciudad ideal y cómo debe gobernarse la polis.",
+      "Qué es el ser humano y qué lo distingue de otros seres vivos."
+    ],
+    "a": 3,
+    "e": "La antropología filosófica se pregunta qué es el ser humano. En la filosofía griega clásica esta cuestión está vinculada a la educación."
+  },
+  {
+    "q": "¿Qué concepto utilizaron Sócrates, Platón y Aristóteles para responder a la pregunta por el ser humano?",
+    "o": [
+      "El número, entendido como principio de la armonía del cosmos.",
+      "El átomo, entendido como partícula indivisible del universo.",
+      "El alma o psique, ligada a la vida, el conocimiento y la conducta.",
+      "La retórica, entendida como arte de persuadir en la Asamblea."
+    ],
+    "a": 2,
+    "e": "Los tres respondieron mediante el concepto de alma o psique, aunque cada uno la entendió de manera distinta."
+  },
+  {
+    "q": "¿A qué dimensión se dirige la educación socrática?",
+    "o": [
+      "Al alma racional, capacidad de pensar y orientar la conducta.",
+      "Al alma apetitiva, fuente de los deseos corporales.",
+      "A la función vegetativa, que permite nutrirse y crecer.",
+      "Al cuerpo, considerado una prisión del alma."
+    ],
+    "a": 0,
+    "e": "Para Sócrates, el alma racional es la dimensión más importante: cuidarla significa aprender a juzgar mejor."
+  },
+  {
+    "q": "¿Qué distingue la educación socrática de la formación sofista basada en la retórica?",
+    "o": [
+      "Enseña a persuadir con discursos eficaces sin examinar su fundamento.",
+      "Enseña a examinar las creencias sobre lo bueno y lo justo.",
+      "Enseña que no hay verdad y que toda opinión es igualmente válida.",
+      "Enseña a obedecer las leyes sin cuestionar nunca su origen."
     ],
     "a": 1,
-    "e": "El entendimiento reconoce lo común en los casos que aportan los sentidos."
+    "e": "Sócrates advirtió que un discurso podía convencer sin estar suficientemente fundamentado; una buena educación debe enseñar a examinar las creencias."
+  },
+  {
+    "q": "¿Qué permitía preguntar la distinción entre physis y nomos?",
+    "o": [
+      "Si la justicia era universal o dependía de acuerdos humanos.",
+      "Si el alma es mortal o inmortal tras la muerte del cuerpo.",
+      "Si el principio de todo es el agua, el aire o el número.",
+      "Si la materia puede existir sin forma alguna."
+    ],
+    "a": 0,
+    "e": "La physis es lo que existe por naturaleza y el nomos, lo establecido por convención; la distinción planteó si la justicia era universal o convencional."
+  },
+  {
+    "q": "¿Qué relación establece Sócrates entre conocimiento y conducta?",
+    "o": [
+      "Quien conoce el bien puede elegir libremente no seguirlo.",
+      "El conocimiento es irrelevante: la conducta depende de la costumbre.",
+      "La conducta depende siempre de las opiniones de la mayoría.",
+      "Quien conoce verdaderamente el bien actúa conforme a él."
+    ],
+    "a": 3,
+    "e": "Este es el intelectualismo moral: cuando alguien obra mal, confunde lo bueno con algo conveniente; mejorar el conocimiento del bien permite mejorar la conducta."
+  },
+  {
+    "q": "¿Qué dificultad lleva a Platón a ir más allá de la respuesta de Sócrates?",
+    "o": [
+      "Explicar cómo ordenar los deseos corporales mediante hábitos.",
+      "Explicar cómo conocer verdades universales entre cosas cambiantes.",
+      "Explicar por qué los sofistas cobraban por sus enseñanzas.",
+      "Explicar cómo se forman los conceptos a partir de lo sensible."
+    ],
+    "a": 1,
+    "e": "Platón recoge de Sócrates la importancia del alma racional, pero necesita explicar cómo es posible conocer verdades universales si vivimos entre cosas que cambian."
+  },
+  {
+    "q": "¿En qué consiste el dualismo ontológico de Platón?",
+    "o": [
+      "En distinguir el cuerpo material del alma inmaterial.",
+      "En distinguir la materia de la forma en la sustancia.",
+      "En distinguir el mundo sensible del mundo inteligible.",
+      "En distinguir la potencia del acto en el desarrollo."
+    ],
+    "a": 2,
+    "e": "Platón distingue el mundo sensible, formado por cosas materiales, y el mundo inteligible, accesible mediante la inteligencia."
+  },
+  {
+    "q": "¿Cómo son las Ideas o Formas según Platón?",
+    "o": [
+      "Particulares, cambiantes y perecederas.",
+      "Inmanentes, corpóreas y dependientes de los individuos.",
+      "Objetivas, inmateriales, eternas e inmutables.",
+      "Subjetivas y ligadas a la opinión de cada persona."
+    ],
+    "a": 2,
+    "e": "Las cosas sensibles son particulares, cambiantes y perecederas; las Ideas, en cambio, son realidades objetivas, inmateriales, eternas e inmutables."
+  },
+  {
+    "q": "¿Qué lugar ocupa la Idea de Bien entre las Ideas?",
+    "o": [
+      "Es una Idea más, sin relación de dependencia con las otras.",
+      "Ocupa el lugar superior y fundamenta el ser de las demás Ideas.",
+      "Es el alma que gobierna el carro alado y lo dirige.",
+      "Es la causa final que orienta los procesos naturales del cosmos."
+    ],
+    "a": 1,
+    "e": "Las Ideas están jerarquizadas: la Idea de Bien ocupa el lugar superior y hace posible su conocimiento."
+  },
+  {
+    "q": "¿En qué consiste el dualismo antropológico de Platón?",
+    "o": [
+      "En que el ser humano es una sola sustancia cuya forma es el alma.",
+      "En que el ser humano posee únicamente funciones vegetativas y sensitivas.",
+      "En que el ser humano es solo materia y carece de alma.",
+      "En que el ser humano se compone de cuerpo material y alma inmaterial."
+    ],
+    "a": 3,
+    "e": "Para Platón estamos compuestos por un cuerpo material, cambiante y mortal, y un alma inmaterial, capaz de conocer lo inteligible."
+  },
+  {
+    "q": "¿Cómo entiende Platón la relación entre el alma y el cuerpo?",
+    "o": [
+      "El alma es el verdadero yo y el cuerpo la aparta de la sabiduría.",
+      "El alma y el cuerpo forman una unión sustancial inseparable.",
+      "El cuerpo es la causa final de la actividad del alma.",
+      "El alma depende del cuerpo para existir y para conocer las Ideas."
+    ],
+    "a": 0,
+    "e": "El alma es nuestro verdadero yo, afín a las Ideas; el cuerpo pertenece al mundo sensible y, en algunos textos, se presenta como prisión o sepulcro del alma."
+  },
+  {
+    "q": "¿Qué fenómeno pretende explicar la teoría tripartita del alma?",
+    "o": [
+      "El paso del alma a otros cuerpos tras la muerte del cuerpo anterior.",
+      "La participación de las cosas sensibles en las Ideas.",
+      "Los conflictos entre lo que se sabe conveniente y lo que se desea.",
+      "La abstracción de lo común a partir de los individuos concretos."
+    ],
+    "a": 2,
+    "e": "Una persona puede saber qué le conviene y sentir deseos que la impulsan en otra dirección; la teoría distingue tres dimensiones con motivaciones diferentes."
+  },
+  {
+    "q": "¿Qué tres partes distingue Platón en el alma?",
+    "o": [
+      "Vegetativa, sensitiva y racional.",
+      "Conjetura, creencia e intelección.",
+      "Materia, forma y compuesto.",
+      "Racional, irascible y apetitiva."
+    ],
+    "a": 3,
+    "e": "La parte racional busca la verdad, la irascible se relaciona con el valor y el reconocimiento, y la apetitiva produce los deseos corporales."
+  },
+  {
+    "q": "¿Qué simbolizan los dos caballos del carro alado?",
+    "o": [
+      "El blanco, la parte apetitiva; el negro, la parte irascible.",
+      "El blanco, la parte irascible; el negro, la parte apetitiva.",
+      "El blanco, la razón; el negro, el cuerpo en su conjunto.",
+      "Ambos, la parte racional dividida en dos partes."
+    ],
+    "a": 1,
+    "e": "El caballo blanco, más dócil, simboliza la dimensión irascible; el negro, difícil de gobernar, la apetitiva."
+  },
+  {
+    "q": "¿En qué consiste la justicia del alma según Platón?",
+    "o": [
+      "En la armonía de sus partes bajo el gobierno de la razón.",
+      "En el predominio de los apetitos sobre las demás partes.",
+      "En la ausencia total de deseos y de emociones.",
+      "En la obediencia a la opinión de la mayoría de la ciudad."
+    ],
+    "a": 0,
+    "e": "La razón dirige, la parte irascible sostiene sus decisiones y los apetitos se moderan."
+  },
+  {
+    "q": "¿Qué crítica hace Aristóteles a Platón?",
+    "o": [
+      "Que las esencias existen separadas en un mundo inteligible.",
+      "Que las esencias están en los individuos, no en otro mundo.",
+      "Que los individuos concretos son sombras sin esencia alguna.",
+      "Que las esencias dependen de las opiniones humanas."
+    ],
+    "a": 1,
+    "e": "Aristóteles considera que las esencias de los seres naturales se encuentran en los propios individuos, en lugar de existir separadas en otro mundo."
+  },
+  {
+    "q": "¿Dónde sitúan Platón y Aristóteles las esencias?",
+    "o": [
+      "Platón, en Ideas separadas; Aristóteles, en los propios individuos.",
+      "Platón, en los propios individuos; Aristóteles, en Ideas separadas.",
+      "Ambos, en un mundo inteligible separado de las cosas sensibles.",
+      "Ambos, en las opiniones compartidas por los ciudadanos."
+    ],
+    "a": 0,
+    "e": "Para Platón las Ideas son trascendentes; para Aristóteles la forma es inmanente a la sustancia."
+  },
+  {
+    "q": "¿Cómo conciben Platón y Aristóteles la relación entre alma y cuerpo?",
+    "o": [
+      "Para Platón son una unión sustancial; para Aristóteles, realidades distintas.",
+      "Para ambos el cuerpo es una prisión que aparta el alma de la sabiduría.",
+      "Para ambos el alma es solo el principio de las funciones vegetativas.",
+      "Para Platón son realidades distintas; para Aristóteles, una unión sustancial."
+    ],
+    "a": 3,
+    "e": "Para Platón, alma y cuerpo son dos realidades; para Aristóteles, el cuerpo es materia y el alma su forma: ambos constituyen una unión sustancial."
+  },
+  {
+    "q": "¿Qué distinción hace Aristóteles entre sustancia y accidente?",
+    "o": [
+      "El accidente existe por sí mismo; la sustancia depende de él.",
+      "Ambos existen en el mundo inteligible, con independencia de las cosas.",
+      "La sustancia existe por sí misma; el accidente depende de ella.",
+      "Ambos son conceptos universales formados por abstracción."
+    ],
+    "a": 2,
+    "e": "Una sustancia, como un árbol o un ser humano, existe por sí misma; sus propiedades (color, tamaño, posición) son accidentes."
+  },
+  {
+    "q": "¿Qué afirma el hilemorfismo?",
+    "o": [
+      "Que existen un mundo sensible y otro inteligible, separados entre sí.",
+      "Que el alma racional preexiste al cuerpo que la acoge al nacer.",
+      "Que las sustancias naturales se componen de materia y forma.",
+      "Que las cosas sensibles participan de las Ideas."
+    ],
+    "a": 2,
+    "e": "La materia es aquello de lo que están hechas las cosas; la forma, el principio que determina qué son y cómo se organizan."
+  },
+  {
+    "q": "¿Qué significa que la forma aristotélica sea inmanente?",
+    "o": [
+      "Que existe separada de las cosas, en un mundo aparte.",
+      "Que es una Idea que el alma recuerda al conocer.",
+      "Que es un accidente que puede cambiar sin consecuencias.",
+      "Que se encuentra en el propio ser, no separada de él."
+    ],
+    "a": 3,
+    "e": "La forma es inmanente y, junto con la materia, forma un principio inseparable de la misma sustancia."
+  },
+  {
+    "q": "¿Cómo define Aristóteles el alma en el ser humano?",
+    "o": [
+      "Como el principio vital de organización del cuerpo vivo.",
+      "Como una entidad inmaterial alojada en el cuerpo que lo dirige desde fuera.",
+      "Como el conjunto de las partículas más finas que componen el cuerpo.",
+      "Como la parte irascible que acompaña a la razón en sus decisiones."
+    ],
+    "a": 0,
+    "e": "El alma se entiende como principio de organización y actividad del cuerpo vivo, no como una entidad alojada en él."
+  },
+  {
+    "q": "¿Qué significa que el alma sea el «acto primero» de un cuerpo natural organizado?",
+    "o": [
+      "Que ejerce siempre todas sus capacidades a la vez y sin pausa.",
+      "Que posee sus capacidades vitales aunque no las ejerza todas.",
+      "Que carece de capacidades hasta que alcanza la madurez completa.",
+      "Que es anterior al cuerpo y lo precede en el tiempo."
+    ],
+    "a": 1,
+    "e": "El acto primero indica que el organismo posee sus capacidades vitales, aunque no las ejerza todas continuamente."
+  },
+  {
+    "q": "¿Cómo entiende Aristóteles la muerte?",
+    "o": [
+      "Como el paso del alma a otro cuerpo según su conducta.",
+      "Como la liberación del alma de su prisión corporal.",
+      "Como una reencarnación según el grado de purificación.",
+      "Como la pérdida de la organización vital del cuerpo."
+    ],
+    "a": 3,
+    "e": "Pueden permanecer componentes materiales, pero ya no forman el mismo organismo vivo; por eso esta concepción dificulta defender una supervivencia personal separada del cuerpo."
+  },
+  {
+    "q": "¿Qué función es exclusiva del ser humano según Aristóteles?",
+    "o": [
+      "La racional: comprender, formular conceptos y deliberar.",
+      "La vegetativa, que permite nutrirse, crecer y reproducirse.",
+      "La sensitiva, que permite percibir el entorno y desear.",
+      "La apetitiva, que produce los deseos corporales."
+    ],
+    "a": 0,
+    "e": "La función racional caracteriza al ser humano; la vegetativa y la sensitiva las comparte con plantas y animales."
+  },
+  {
+    "q": "¿Cómo explican el conocimiento Platón y Aristóteles?",
+    "o": [
+      "Platón, por abstracción de lo sensible; Aristóteles, por reminiscencia.",
+      "Platón, por reminiscencia; Aristóteles, por abstracción de lo sensible.",
+      "Ambos, por reminiscencia de Ideas conocidas antes de nacer.",
+      "Ambos, por la persuasión retórica de los oyentes."
+    ],
+    "a": 1,
+    "e": "Para Platón aprender es recordar lo que el alma conoció; para Aristóteles, el conocimiento comienza con los sentidos y el entendimiento abstrae lo esencial."
+  },
+  {
+    "q": "¿Qué sostiene el finalismo aristotélico?",
+    "o": [
+      "Que los procesos naturales dependen de la intención consciente del organismo.",
+      "Que los fines de la naturaleza están fuera del mundo sensible.",
+      "Que los procesos naturales se comprenden atendiendo a sus fines.",
+      "Que la naturaleza carece de fines y obedece solo al azar."
+    ],
+    "a": 2,
+    "e": "Esta orientación no exige una intención consciente del organismo: expresa que sus partes y procesos contribuyen a realizar su vida."
+  },
+  {
+    "q": "¿Cómo se relaciona la educación con la antropología en Sócrates, Platón y Aristóteles?",
+    "o": [
+      "Sócrates, examinar el alma; Platón, orientarla a las Ideas; Aristóteles, cultivar capacidades.",
+      "Sócrates, enseñar retórica a los jóvenes; Platón, formar atletas; Aristóteles, memorizar leyes.",
+      "Los tres coinciden en que educar consiste en memorizar las tradiciones de la ciudad.",
+      "Sócrates, formar oradores; Platón, ordenar el mundo sensible; Aristóteles, negar el alma."
+    ],
+    "a": 0,
+    "e": "Cada concepción humana fundamenta una manera de educar: Sócrates propone examinar el alma racional; Platón, dirigirla hacia las Ideas y ordenar sus deseos; Aristóteles, desarrollar las capacidades del organismo."
+  },
+  {
+    "q": "¿En qué consiste la felicidad para Aristóteles?",
+    "o": [
+      "En satisfacer los deseos corporales sin restricción alguna.",
+      "En liberar el alma del ciclo de reencarnaciones.",
+      "En obtener honor y reconocimiento de la comunidad entera.",
+      "En ejercer las capacidades humanas de acuerdo con la virtud."
+    ],
+    "a": 3,
+    "e": "La felicidad consiste en ejercer adecuadamente las capacidades humanas de acuerdo con la virtud, dentro de las condiciones corporales y sociales de la existencia."
   }
 ]

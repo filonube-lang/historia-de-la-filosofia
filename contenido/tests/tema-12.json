@@ -2,221 +2,551 @@
   {
     "q": "¿Qué cuestión impulsó la querella de las mujeres?",
     "o": [
-      "La capacidad intelectual y moral atribuida a las mujeres",
-      "La necesidad de una moneda europea",
-      "La división de poderes en el Estado",
-      "El origen del trabajo industrial"
+      "La conveniencia de extender el voto a todas las mujeres adultas.",
+      "El valor intelectual y moral que debía atribuirse a las mujeres.",
+      "El derecho de las mujeres a participar en las asambleas políticas.",
+      "La necesidad de abolir la esclavitud en las colonias europeas."
     ],
-    "a": 0,
-    "e": "La polémica discutió las justificaciones de la inferioridad femenina."
+    "a": 1,
+    "e": "Fue un largo debate europeo sobre el papel social y educativo de las mujeres."
   },
   {
     "q": "¿Cómo intervino Christine de Pizan en ese debate?",
     "o": [
-      "Redactó la declaración de Seneca Falls",
-      "Fundó el sufragismo británico",
-      "Escribió El segundo sexo",
-      "Defendió a las mujeres en La ciudad de las damas"
+      "Defendió la igualdad de los sexos aplicando el método de Descartes.",
+      "Reclamó el sufragio femenino en una declaración pública en Seneca Falls.",
+      "Analizó la mística de la feminidad en la sociedad de consumo.",
+      "Defendió a las mujeres frente a la misoginia en La ciudad de las damas."
     ],
     "a": 3,
-    "e": "Su obra combate estereotipos misóginos difundidos en la literatura."
+    "e": "Su obra fue suficiente para generar la querella, pero el debate no transformó la realidad."
   },
   {
     "q": "¿Qué hace Poulain de la Barre con la supuesta inferioridad natural femenina?",
     "o": [
-      "La deduce de la tradición",
-      "La acepta por consenso",
-      "La somete a duda como prejuicio",
-      "La considera un hecho demostrado"
+      "La somete a duda y la presenta como un prejuicio arraigado.",
+      "La acepta como un hecho demostrado por la biología.",
+      "La explica por la influencia de la sociedad capitalista.",
+      "La justifica por la división del trabajo en el hogar."
     ],
-    "a": 2,
-    "e": "Aplica la crítica cartesiana a una creencia social arraigada."
+    "a": 0,
+    "e": "Aplicó el método cartesiano: no reconocer más autoridad que la propia razón."
   },
   {
     "q": "¿Qué contradicción de la Ilustración alimentó las reivindicaciones feministas?",
     "o": [
-      "Rechazar toda justificación racional",
-      "Proclamar igualdad universal y excluir a las mujeres",
-      "Conceder el sufragio antes de debatirlo",
-      "Suprimir las diferencias educativas de inmediato"
+      "Defender la razón universal y negar toda libertad a los varones.",
+      "Aceptar el voto de las mujeres y negar su educación elemental.",
+      "Proclamar la igualdad universal y excluir a las mujeres de los derechos.",
+      "Admitir la ciudadanía femenina y restringir los derechos de los hombres."
     ],
-    "a": 1,
-    "e": "El principio de igualdad permitió impugnar la exclusión política efectiva."
+    "a": 2,
+    "e": "Si la razón es común a todos, ¿por qué quedan excluidas las mujeres?"
   },
   {
     "q": "¿Qué reivindicación da nombre al sufragismo?",
     "o": [
-      "La libertad de comercio",
-      "El derecho al voto",
-      "La propiedad colectiva",
-      "La libertad religiosa"
+      "El derecho a la educación superior.",
+      "El derecho al voto de las mujeres.",
+      "El derecho a la libertad de pensamiento.",
+      "El derecho al divorcio y a la propiedad."
     ],
     "a": 1,
-    "e": "El sufragio permite participar en la elección de representantes."
+    "e": "El voto simbolizaba la exclusión de las mujeres de la vida política."
   },
   {
     "q": "¿Qué relación hubo entre el abolicionismo y Seneca Falls?",
     "o": [
-      "Activistas contra la esclavitud experimentaron exclusión como mujeres",
-      "El sufragismo surgió para impedir la abolición",
-      "Ambas causas renunciaron a reclamar derechos civiles",
-      "La abolición concedió automáticamente el voto femenino"
+      "Activistas por el voto femenino lograron abolir la esclavitud en Inglaterra.",
+      "Activistas negras fundaron la primera organización feminista de Londres.",
+      "Activistas antiesclavistas fueron excluidas por ser mujeres en un congreso.",
+      "Activistas feministas rechazaron apoyar el movimiento abolicionista."
     ],
-    "a": 0,
-    "e": "La discriminación dentro de un movimiento emancipador impulsó la organización por los derechos de las mujeres."
+    "a": 2,
+    "e": "Se les prohibió intervenir en un congreso abolicionista en Londres por el hecho de ser mujeres."
   },
   {
     "q": "¿Qué aporta Sojourner Truth al denunciar su propia situación?",
     "o": [
-      "Reduce la opresión a la clase social",
-      "Presenta a todas las mujeres como un grupo homogéneo",
-      "Separa la cuestión racial de la experiencia femenina",
-      "Muestra la superposición de exclusiones"
+      "Muestra que la discriminación se superpone: raza, género y clase.",
+      "Muestra que la discriminación afecta solo al género y no a la raza.",
+      "Muestra que la discriminación desaparece cuando se obtiene el voto.",
+      "Muestra que la discriminación es un problema exclusivo de Estados Unidos."
     ],
-    "a": 3,
-    "e": "Su intervención anticipa el análisis de cómo interactúan género, raza y clase."
+    "a": 0,
+    "e": "Su pregunta, ¿acaso no soy yo una mujer?, anticipa lo que hoy se llama interseccionalidad."
   },
   {
     "q": "¿Qué diferencia hay entre igualdad jurídica y emancipación efectiva?",
     "o": [
-      "El reconocimiento legal modifica inmediatamente toda costumbre",
-      "La emancipación consiste solo en votar",
-      "Los derechos reconocidos pueden coexistir con dependencias sociales",
-      "La igualdad jurídica requiere funciones sociales distintas"
+      "Los derechos reconocidos garantizan por sí solos la igualdad real.",
+      "Los derechos reconocidos son siempre anteriores a toda igualdad social.",
+      "Los derechos reconocidos eliminan la necesidad de la educación.",
+      "Los derechos reconocidos coexisten con dependencias sociales."
     ],
-    "a": 2,
-    "e": "La conquista del sufragio dejó abiertas preguntas sobre la vida cotidiana."
+    "a": 3,
+    "e": "Muchas mujeres votaban y trabajaban, pero cargaban con las tareas domésticas y los cuidados."
   },
   {
     "q": "¿Qué pregunta organiza El segundo sexo de Beauvoir?",
     "o": [
-      "¿Quién debe ejercer la soberanía?",
-      "¿Qué es una ley natural universal?",
       "¿Qué es una mujer?",
-      "¿Cómo se distribuye el valor del trabajo?"
+      "¿Qué derechos tienen ellas?",
+      "¿Cómo lograr el voto?",
+      "¿Quién manda en casa?"
     ],
-    "a": 2,
-    "e": "La pregunta examina cómo se llega a ocupar la posición social de mujer."
+    "a": 0,
+    "e": "No es un manifiesto de derechos, sino un análisis filosófico."
   },
   {
     "q": "¿Qué significa «no se nace mujer, se llega a serlo»?",
     "o": [
-      "La anatomía fija la función social",
-      "La feminidad social se aprende y se construye",
-      "La educación carece de influencia",
-      "Cada persona elige sin condicionamientos"
+      "Que la feminidad depende de rasgos biológicos fijos de nacimiento.",
+      "Que la feminidad se adquiere solo con la maternidad y el matrimonio.",
+      "Que la feminidad es una esencia natural que se desarrolla con la edad.",
+      "Que la feminidad social se aprende y se construye culturalmente."
     ],
-    "a": 1,
-    "e": "Beauvoir distingue el hecho corporal de las expectativas culturales atribuidas al cuerpo."
+    "a": 3,
+    "e": "Anticipa la distinción entre sexo y género."
   },
   {
     "q": "¿Qué tesis existencialista sostiene la crítica de Beauvoir?",
     "o": [
-      "La persona se constituye mediante sus proyectos",
-      "Una esencia previa determina cada biografía",
-      "La libertad depende de carecer de cuerpo",
-      "La tradición establece el destino individual"
+      "Que la persona posee una esencia fija que determina su destino.",
+      "Que la persona se constituye mediante sus decisiones y proyectos.",
+      "Que la persona está determinada por su clase social de origen.",
+      "Que la persona depende de las pulsiones de su inconsciente."
     ],
-    "a": 0,
-    "e": "Una identidad impuesta limita la capacidad de construir la propia vida."
+    "a": 1,
+    "e": "Lo que somos depende de lo que hacemos."
   },
   {
     "q": "¿Qué expresa la alteridad en la relación entre los sexos?",
     "o": [
-      "Ambos sexos se reconocen de forma plenamente simétrica",
-      "Cada persona elige su identidad en aislamiento",
-      "La diferencia corporal garantiza igualdad política",
-      "El varón se toma como sujeto universal y la mujer como lo Otro"
+      "Que el varón y la mujer son sujetos simétricos y complementarios.",
+      "Que la mujer se define a sí misma y el varón en relación con ella.",
+      "Que el varón es el sujeto universal y la mujer, la Otra.",
+      "Que ambos sexos se reconocen como iguales en su libertad."
     ],
-    "a": 3,
-    "e": "La asimetría aparece al definir a las mujeres respecto de una norma masculina."
+    "a": 2,
+    "e": "No son categorías simétricas: la mujer es definida en relación con el varón."
   },
   {
     "q": "¿Qué situación ilustra la inmanencia impuesta?",
     "o": [
-      "Iniciar una investigación elegida",
-      "Participar en una asociación política",
-      "Decidir un cambio de profesión",
-      "Quedar confinada a tareas repetitivas sin proyectos propios"
+      "Proyectarse hacia el futuro y construir la propia vida con libertad.",
+      "Elegir de forma autónoma la maternidad y la profesión deseadas.",
+      "Participar en la vida política con derechos iguales a los varones.",
+      "Quedar confinada a tareas repetitivas sin proyectos propios."
     ],
     "a": 3,
-    "e": "La opresión restringe la posibilidad de trascender lo dado mediante proyectos."
+    "e": "La trascendencia, en cambio, es la capacidad de proyectarse más allá de lo dado."
   },
   {
     "q": "¿Qué examina la fase regresiva de El segundo sexo?",
     "o": [
-      "La evolución futura de las leyes electorales",
-      "La eficacia de una reforma fiscal",
-      "La formación histórica de los mitos de feminidad",
-      "La composición de los parlamentos"
+      "La formación histórica de los mitos y discursos sobre la feminidad.",
+      "La experiencia vivida por las mujeres concretas en cada etapa.",
+      "Las medidas políticas que deben aprobarse para lograr la igualdad.",
+      "Las diferencias biológicas que explican el comportamiento femenino."
     ],
-    "a": 2,
-    "e": "Beauvoir estudia discursos que han configurado la representación social de las mujeres."
+    "a": 0,
+    "e": "La fase progresiva, en el segundo volumen, estudia la experiencia vivida."
   },
   {
     "q": "¿Qué medida favorece la independencia que defiende Beauvoir?",
     "o": [
-      "Educación orientada a la dependencia",
-      "Acceso igualitario al trabajo y autonomía económica",
-      "Maternidad como obligación social",
-      "Asignación exclusiva del cuidado a las mujeres"
+      "La dependencia económica respecto del marido o del Estado.",
+      "La maternidad impuesta como destino biológico de las mujeres.",
+      "El acceso igualitario al trabajo y la autonomía económica.",
+      "La exclusión de los varones del cuidado de las personas."
     ],
-    "a": 1,
-    "e": "La libertad requiere medios materiales para realizar proyectos propios."
+    "a": 2,
+    "e": "También la maternidad elegida y la distribución social de las tareas de cuidado."
   },
   {
     "q": "¿Qué modelo criticó Betty Friedan en La mística de la feminidad?",
     "o": [
-      "La realización femenina reducida al hogar y la maternidad",
-      "La participación política de las sufragistas",
-      "La distribución colectiva de cuidados",
-      "La autonomía laboral de las mujeres"
+      "La igualdad jurídica entre mujeres y hombres ya conseguida.",
+      "La realización femenina reducida al hogar y la maternidad.",
+      "La participación femenina en el trabajo asalariado fuera del hogar.",
+      "La educación de las mujeres en la universidad moderna."
     ],
-    "a": 0,
-    "e": "Friedan analiza el malestar oculto tras el ideal doméstico de la sociedad de consumo."
+    "a": 1,
+    "e": "Su enfoque es representativo del feminismo liberal."
   },
   {
     "q": "¿Qué significa «lo personal es político» en el feminismo radical?",
     "o": [
-      "Las relaciones privadas pueden reproducir poder patriarcal",
-      "La vida doméstica queda fuera del análisis social",
-      "Las elecciones individuales eliminan las estructuras",
-      "La reforma electoral resuelve toda opresión"
+      "Que la política debe limitarse a los asuntos públicos del Estado.",
+      "Que la vida privada es irrelevante para la lucha por la igualdad.",
+      "Que las relaciones privadas pueden reproducir el poder patriarcal.",
+      "Que los derechos políticos bastan para lograr la igualdad real."
     ],
-    "a": 0,
-    "e": "El poder también organiza relaciones familiares, afectivas y cotidianas."
+    "a": 2,
+    "e": "La opresión impregna la vida cotidiana, las relaciones afectivas, la sexualidad y la familia."
   },
   {
     "q": "¿Qué objeta el feminismo de la diferencia a cierto ideal de igualdad?",
     "o": [
-      "Que reconozca demasiado la especificidad femenina",
-      "Que defienda la desigualdad ante la ley",
-      "Que impida toda comparación jurídica",
-      "Que tome la experiencia masculina como única medida"
+      "Que toma la experiencia masculina como la única medida válida.",
+      "Que elimina las diferencias biológicas entre sexos por completo.",
+      "Que reconoce la especificidad de las mujeres en exceso.",
+      "Que niega toda construcción cultural del género."
     ],
-    "a": 3,
-    "e": "Irigaray y Lonzi cuestionan que emanciparse consista en asimilarse al modelo masculino."
+    "a": 0,
+    "e": "Su objetivo no es la asimilación, sino una igualdad que preserve las diferencias."
   },
   {
     "q": "¿En qué amplía Judith Butler la crítica a las identidades fijas?",
     "o": [
-      "Mantiene que el género deriva necesariamente de la anatomía",
-      "Reduce el debate al reconocimiento del voto",
-      "Examina también la construcción de las categorías de sexo",
-      "Defiende una esencia femenina inmutable"
+      "Acepta que el sexo es natural y solo el género es una construcción.",
+      "Examina también la construcción cultural de las categorías de sexo.",
+      "Defiende que el género es una esencia biológica que no cambia.",
+      "Propone que las mujeres deben conservar su identidad tradicional."
     ],
-    "a": 2,
-    "e": "La crítica queer interroga las propias clasificaciones que se presentan como naturales."
+    "a": 1,
+    "e": "Introduce el concepto de performatividad del género."
   },
   {
     "q": "¿Qué propone el universalismo feminista de Martha Nussbaum?",
     "o": [
-      "Limitar el análisis a las democracias occidentales",
-      "Considerar las condiciones reales de vida de mujeres de todo el mundo",
-      "Suponer idénticas las condiciones de todos los países",
-      "Reducir la justicia al reconocimiento electoral"
+      "Limitar el feminismo a las sociedades occidentales desarrolladas.",
+      "Aplicar a todos los países el modelo de igualdad de Occidente.",
+      "Rechazar cualquier compromiso global en favor de las mujeres.",
+      "Atender a las condiciones reales de las mujeres de todo el mundo."
+    ],
+    "a": 3,
+    "e": "Evita el paternalismo y las actitudes neocoloniales."
+  },
+  {
+    "q": "¿Qué es el feminismo?",
+    "o": [
+      "Una doctrina filosófica que defiende la superioridad de las mujeres sobre los hombres.",
+      "Un partido político que reclamó el sufragio universal en toda Europa.",
+      "Un movimiento social que busca la igualdad de derechos entre mujeres y hombres.",
+      "Una corriente literaria que critica los estereotipos de los hombres en la novela."
+    ],
+    "a": 2,
+    "e": "Es el resultado acumulado de generaciones que identificaron una contradicción en las sociedades occidentales."
+  },
+  {
+    "q": "¿Qué consecuencia tuvo la querella de las mujeres en la realidad social?",
+    "o": [
+      "Ninguna: las mujeres siguieron excluidas de la educación superior.",
+      "Una reforma educativa que abrió las universidades a todas las mujeres.",
+      "El reconocimiento del sufragio femenino en casi toda Europa occidental.",
+      "La abolición de la esclavitud y la plena igualdad civil de las mujeres."
+    ],
+    "a": 0,
+    "e": "Las mujeres siguieron confinadas al ámbito doméstico durante siglos."
+  },
+  {
+    "q": "¿Qué obra publicó Poulain de la Barre en 1673?",
+    "o": [
+      "La ciudad de las damas.",
+      "De la igualdad de los sexos.",
+      "Vindicación de los derechos de la mujer.",
+      "El segundo sexo."
     ],
     "a": 1,
-    "e": "La perspectiva global incluye las desigualdades materiales que afectan a mujeres de contextos diversos."
+    "e": "Beauvoir lo tomó como referente en el epígrafe de El segundo sexo."
+  },
+  {
+    "q": "¿Qué frase de Poulain de la Barre usa Beauvoir como epígrafe?",
+    "o": [
+      "Todo lo que las mujeres escriben sobre los hombres es una forma de prejuicio.",
+      "No se nace mujer, se llega a serlo mediante la educación que se recibe.",
+      "Lo personal es político en la vida cotidiana de toda la sociedad moderna.",
+      "Lo que los hombres escriben sobre las mujeres es sospechoso: son juez y parte."
+    ],
+    "a": 3,
+    "e": "Aplicando el método de Descartes, el prejuicio no resistía el escrutinio crítico."
+  },
+  {
+    "q": "¿Qué comparten Olympe de Gouges y Mary Wollstonecraft?",
+    "o": [
+      "Rechazan los principios ilustrados por considerarlos demasiado masculinos.",
+      "Apelan a los principios ilustrados contra la exclusión de las mujeres.",
+      "Piden restaurar el poder absoluto de la monarquía francesa del Antiguo Régimen.",
+      "Defienden la maternidad como destino natural y biológico de las mujeres."
+    ],
+    "a": 1,
+    "e": "Representan lo que Beauvoir llamaría el feminismo del siglo XVIII."
+  },
+  {
+    "q": "¿Qué caracteriza al feminismo del siglo XVIII según Beauvoir?",
+    "o": [
+      "Un feminismo democrático: la mujer es un ser humano igual que el varón en derechos.",
+      "Un feminismo radical que ataca el patriarcado desde la vida privada y familiar.",
+      "Un feminismo de la diferencia que reivindica la especificidad femenina y su valor.",
+      "Un feminismo queer que cuestiona la propia distinción entre los sexos y géneros."
+    ],
+    "a": 0,
+    "e": "Exigía coherencia a los revolucionarios ilustrados."
+  },
+  {
+    "q": "¿Qué excluían las primeras declaraciones de derechos?",
+    "o": [
+      "A los varones nobles y a los miembros del clero de la Iglesia católica.",
+      "A los propietarios y a los habitantes de las ciudades más grandes.",
+      "A las mujeres, a las personas negras y a los pueblos colonizados por Europa.",
+      "A los extranjeros residentes y a los trabajadores agrícolas del campo."
+    ],
+    "a": 2,
+    "e": "Se citan la Declaración de Virginia de 1776 y la de Derechos del Hombre de 1789."
+  },
+  {
+    "q": "¿Qué fue la Declaración de Seneca Falls?",
+    "o": [
+      "Un tratado de 1791 que proclamaba los derechos de la mujer y la ciudadana.",
+      "Una ley de 1918 que concedió el voto a las mujeres británicas mayores.",
+      "Un manifiesto de 1971 que pedía legalizar el aborto en Francia.",
+      "Un documento de 1848 que reclamaba derechos, entre ellos el voto."
+    ],
+    "a": 3,
+    "e": "Fue impulsada por Elizabeth Cady Stanton, Lucretia Mott y Susan B. Anthony."
+  },
+  {
+    "q": "¿Qué es la interseccionalidad?",
+    "o": [
+      "El análisis de cómo se superponen la raza, el género y la clase.",
+      "La distinción entre el sexo biológico y el género cultural en la sociedad.",
+      "La teoría de que el género se produce por acciones que se repiten.",
+      "La defensa de la igualdad entre todos los seres humanos sin excepción."
+    ],
+    "a": 0,
+    "e": "El término fue acuñado por Kimberlé Crenshaw en los años ochenta."
+  },
+  {
+    "q": "¿Qué papel tuvo John Stuart Mill en el sufragismo?",
+    "o": [
+      "Dirigió la organización sufragista que usó la desobediencia civil en Londres.",
+      "Redactó la Declaración de Seneca Falls junto a sus compañeras de Nueva York.",
+      "Pronunció en 1867 el primer alegato parlamentario por el voto femenino.",
+      "Consiguió introducir el sufragio femenino en la Constitución española de 1931."
+    ],
+    "a": 2,
+    "e": "Harriet Taylor fue coautora de muchas de sus obras."
+  },
+  {
+    "q": "¿Qué hizo la Women's Social and Political Union?",
+    "o": [
+      "Redactó la primera declaración de derechos de la mujer en Francia en 1791.",
+      "Organizó desobediencia civil, huelgas de hambre e interrupciones parlamentarias.",
+      "Fundó la primera universidad abierta a mujeres en Inglaterra y Escocia.",
+      "Propuso un modelo de feminismo liberal para Estados Unidos y Canadá."
+    ],
+    "a": 1,
+    "e": "Estuvo liderada por Emmeline y Christabel Pankhurst."
+  },
+  {
+    "q": "¿Quién consiguió introducir el sufragio femenino en la Constitución española de 1931?",
+    "o": [
+      "Emmeline Pankhurst, tras una campaña de desobediencia civil.",
+      "Olympe de Gouges, con una declaración de derechos femeninos.",
+      "Simone de Beauvoir, con un manifiesto público de apoyo.",
+      "Clara Campoamor, tras duros debates parlamentarios en las Cortes."
+    ],
+    "a": 3,
+    "e": "Las mujeres afroamericanas no pudieron ejercer el voto hasta 1965."
+  },
+  {
+    "q": "¿Qué enseñan las fechas del voto femenino en distintos países?",
+    "o": [
+      "Que el voto femenino se consiguió en todo el mundo a la vez.",
+      "Que la igualdad real llegó al obtener el voto en cada país.",
+      "Que la conquista formal de derechos no garantiza la igualdad real.",
+      "Que el voto femenino fue una concesión de los gobiernos."
+    ],
+    "a": 2,
+    "e": "Ese desfase fue el punto de partida del feminismo de posguerra."
+  },
+  {
+    "q": "¿En qué contexto vital escribe Beauvoir El segundo sexo?",
+    "o": [
+      "Cuando ya era la líder del movimiento sufragista francés de su época.",
+      "Cuando redactaba un manifiesto de derechos y un programa político partidista.",
+      "Cuando trabajaba como profesora de psicoanálisis en la Sorbona de París.",
+      "Cuando aún no era militante: la investigación la hizo feminista."
+    ],
+    "a": 3,
+    "e": "El libro parte de un esfuerzo genuino por comprender, no de una convicción previa."
+  },
+  {
+    "q": "¿Qué implica que el concepto de mujer sea una construcción sociológica?",
+    "o": [
+      "Que la sociedad edifica roles sobre ciertas características biológicas.",
+      "Que las características biológicas determinan por sí solas el rol social de cada persona.",
+      "Que el concepto de mujer describe una esencia natural e inmutable de todos.",
+      "Que el sexo y el género son idénticos en cualquier sociedad humana."
+    ],
+    "a": 0,
+    "e": "Beauvoir anticipa la distinción entre sexo y género, aunque no use el término."
+  },
+  {
+    "q": "¿Qué diferencia hay entre sexo y género?",
+    "o": [
+      "El sexo, a la construcción cultural; el género, a rasgos biológicos.",
+      "El sexo, a rasgos biológicos; el género, a su construcción cultural.",
+      "Ambos remiten a rasgos biológicos que no cambian nunca en la historia.",
+      "Ambos remiten a construcciones culturales sin base alguna en la naturaleza."
+    ],
+    "a": 1,
+    "e": "El feminismo de los años setenta le dio ese sentido."
+  },
+  {
+    "q": "¿Qué diferencia hay entre trascendencia e inmanencia?",
+    "o": [
+      "Trascendencia: proyectarse al futuro; inmanencia: quedar atrapada en lo dado.",
+      "Trascendencia: quedar atrapada en lo dado; inmanencia: proyectarse al futuro.",
+      "Ambas son formas de proyectarse con libertad hacia el futuro propio.",
+      "Ambas son formas de quedar reducida a la repetición de lo mismo."
+    ],
+    "a": 0,
+    "e": "La sociedad patriarcal condena a las mujeres a la inmanencia."
+  },
+  {
+    "q": "¿Por qué es la libertad central en el análisis de Beauvoir?",
+    "o": [
+      "Porque la libertad solo importa en el ámbito político y legal.",
+      "Porque la libertad es una capacidad que se puede perder sin daño alguno.",
+      "Porque impedirla degrada la existencia, no solo la justicia.",
+      "Porque la libertad se adquiere únicamente con el voto y la ley."
+    ],
+    "a": 2,
+    "e": "La libertad es la condición ontológica del ser humano."
+  },
+  {
+    "q": "¿Qué condición exige Beauvoir para una libertad erótica plena?",
+    "o": [
+      "Que la mujer sea definida en relación con el varón.",
+      "Que se cumpla el destino biológico de la maternidad.",
+      "Que ninguna persona se reconozca como sujeto libre.",
+      "Que ambas personas se reconozcan como iguales entre sí."
+    ],
+    "a": 3,
+    "e": "La libertad erótica completa los pilares de la emancipación."
+  },
+  {
+    "q": "¿Cuál es la fase progresiva de El segundo sexo?",
+    "o": [
+      "El análisis de cómo se constituyó el concepto de feminidad.",
+      "El análisis de cómo viven las mujeres su situación concreta.",
+      "El análisis de los discursos biológicos, psicológicos y literarios.",
+      "El análisis de la maternidad impuesta como destino natural."
+    ],
+    "a": 1,
+    "e": "Corresponde al segundo volumen, La experiencia vivida."
+  },
+  {
+    "q": "¿Qué corriente representa Betty Friedan?",
+    "o": [
+      "El feminismo radical, que ataca el sistema patriarcal.",
+      "El feminismo de la diferencia, que reivindica lo específico.",
+      "El feminismo queer, que cuestiona las categorías de sexo.",
+      "El feminismo liberal, reformista y centrado en derechos."
+    ],
+    "a": 3,
+    "e": "Fundó la Organización Nacional de Mujeres."
+  },
+  {
+    "q": "¿Por qué criticó el feminismo radical al feminismo liberal?",
+    "o": [
+      "Porque las leyes ya garantizaban la igualdad real entre los sexos humanos.",
+      "Porque la raíz del problema era la falta de educación en las mujeres.",
+      "Porque había que atacar el patriarcado de raíz, no solo reformar leyes.",
+      "Porque el patriarcado desaparecería con el sufragio universal masculino."
+    ],
+    "a": 2,
+    "e": "Representantes: Kate Millett y Shulamith Firestone."
+  },
+  {
+    "q": "¿Qué diferencia hay entre el feminismo de la igualdad y el de la diferencia?",
+    "o": [
+      "Igualdad: equiparar a mujeres y hombres; diferencia: reivindicar la especificidad.",
+      "Igualdad: reivindicar la especificidad; diferencia: equiparar a mujeres y hombres.",
+      "Ambos buscan que las mujeres se asimilen siempre al modelo masculino.",
+      "Ambos rechazan toda forma de igualdad entre los géneros humanos."
+    ],
+    "a": 0,
+    "e": "Sus representantes son Luce Irigaray y Carla Lonzi."
+  },
+  {
+    "q": "¿En qué va más lejos Butler que Beauvoir?",
+    "o": [
+      "En que el género es natural y el sexo es una construcción.",
+      "En que también la distinción entre sexos es construida.",
+      "En que ni el género ni el sexo se construyen socialmente.",
+      "En que el sexo biológico determina el género de cada persona."
+    ],
+    "a": 1,
+    "e": "Las categorías hombre y mujer son formas sociales de clasificación."
+  },
+  {
+    "q": "¿Qué es la performatividad del género?",
+    "o": [
+      "La idea de que el género es una esencia natural que se expresa.",
+      "La idea de que el género depende del sexo biológico de nacimiento.",
+      "La idea de que el género se produce con acciones repetidas.",
+      "La idea de que el género se elige libremente cada día."
+    ],
+    "a": 2,
+    "e": "Cuestionar esa repetición sería en sí mismo un acto de emancipación."
+  },
+  {
+    "q": "¿Qué propone el enfoque de las capacidades de Nussbaum?",
+    "o": [
+      "Que cada país necesita un modelo único de desarrollo económico igual.",
+      "Que cada mujer debe aceptar las normas de su cultura de origen siempre.",
+      "Que cada Estado debe limitarse a garantizar el voto femenino.",
+      "Que cada persona necesita capacidades básicas, como educación y salud."
+    ],
+    "a": 3,
+    "e": "Sin esas condiciones, la libertad es solo un concepto abstracto."
+  },
+  {
+    "q": "¿En qué se diferencia Beauvoir de Butler?",
+    "o": [
+      "Butler distingue lo biológico de lo construido; Beauvoir lo cuestiona.",
+      "Beauvoir distingue lo biológico de lo construido; Butler lo cuestiona.",
+      "Ambas defienden que el sexo y el género son realidades naturales.",
+      "Ambas defienden que el género es una esencia fija e inmutable."
+    ],
+    "a": 1,
+    "e": "Butler llama performatividad a la producción del género mediante acciones repetidas."
+  },
+  {
+    "q": "¿En qué se diferencian Friedan y las feministas radicales?",
+    "o": [
+      "Friedan busca integrar a las mujeres; las radicales atacan el patriarcado.",
+      "Friedan ataca el patriarcado; las radicales buscan integrar a las mujeres.",
+      "Ambas defienden solo el sufragio y la reforma de las leyes civiles.",
+      "Ambas rechazan toda reivindicación de igualdad jurídica entre sexos."
+    ],
+    "a": 0,
+    "e": "Para las radicales lo personal es político."
+  },
+  {
+    "q": "¿Qué hilo atraviesa el feminismo, de Poulain de la Barre a Butler?",
+    "o": [
+      "La exigencia de superioridad de las mujeres sobre los hombres siempre.",
+      "La exigencia de coherencia: la igualdad debe aplicarse sin excepción.",
+      "La exigencia de un único modelo de feminismo para todas las mujeres.",
+      "La exigencia de volver a las esencias fijas de cada sexo natural."
+    ],
+    "a": 1,
+    "e": "Es una conversación en curso, con tensiones y debates no resueltos."
+  },
+  {
+    "q": "¿Qué aportó Beauvoir al feminismo, según la conclusión?",
+    "o": [
+      "Un programa político y un partido que luchó por el sufragio femenino.",
+      "Una teoría biológica que explicaba la inferioridad femenina con datos.",
+      "Un fundamento conceptual: la subordinación no es natural, sino histórica.",
+      "Una doctrina que atribuye las diferencias a la voluntad divina de Dios."
+    ],
+    "a": 2,
+    "e": "También la centralidad de la libertad y la crítica de los mitos que naturalizan la desigualdad."
   }
 ]

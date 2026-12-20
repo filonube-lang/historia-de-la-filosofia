@@ -2,221 +2,551 @@
   {
     "q": "¿Cómo entendía la comunidad griega los mitos que transmitía?",
     "o": [
-      "Como relatos verdaderos que organizaban su visión del mundo.",
       "Como ficciones recreativas separadas de sus creencias comunes.",
-      "Como hipótesis provisionales sometidas a discusión pública.",
-      "Como descripciones naturales apoyadas en principios impersonales."
+      "Como relatos verdaderos que daban forma a su visión del mundo.",
+      "Como hipótesis provisionales que cualquiera podía poner a prueba.",
+      "Como descripciones de leyes naturales aplicables a todo el cosmos."
     ],
-    "a": 0,
-    "e": "Los mitos se consideraban verdaderos y estructuraban la visión compartida por la comunidad."
+    "a": 1,
+    "e": "Los mitos no eran ficción en sentido moderno: se consideraban verdaderos y estructuraban la visión del mundo compartida por la comunidad."
   },
   {
     "q": "¿Qué función desempeñaban los aedos durante la Época Oscura?",
     "o": [
+      "Redactaban leyes públicas que regulaban la vida de la ciudad.",
+      "Comparaban textos escritos para detectar contradicciones en ellos.",
       "Recitaban poemas épicos que transmitían valores y creencias.",
-      "Redactaban leyes públicas que regulaban la convivencia ciudadana.",
-      "Comparaban textos escritos para examinar sus contradicciones.",
-      "Argumentaban sobre principios naturales en debates ciudadanos."
+      "Defendían en la asamblea explicaciones basadas en razones."
     ],
-    "a": 0,
-    "e": "Los aedos eran poetas profesionales que recitaban poemas en banquetes y celebraciones aristocráticas, conservando la tradición oral."
+    "a": 2,
+    "e": "Los aedos eran poetas profesionales que recitaban poemas épicos en banquetes y celebraciones aristocráticas, conservando así la tradición oral."
   },
   {
     "q": "Un relato se acepta porque es antiguo y la comunidad lo ha repetido durante generaciones. ¿En qué se basa su autoridad?",
     "o": [
-      "En su capacidad de justificar relaciones causales.",
-      "En su pertenencia a una tradición compartida.",
-      "En su resistencia al examen de objeciones.",
-      "En su concordancia con principios impersonales."
+      "En poder justificar con claridad las causas de lo que cuenta.",
+      "En resistir con éxito las objeciones de quienes lo examinan.",
+      "En coincidir con principios impersonales y necesarios.",
+      "En pertenecer a una tradición que la comunidad reconoce como suya."
     ],
-    "a": 1,
-    "e": "La autovalidación del mito se apoya en la antigüedad, la repetición y el reconocimiento comunitario, sin exigir argumentos externos."
+    "a": 3,
+    "e": "Los mitos eran autovalidantes: su autoridad procedía de la antigüedad, la repetición y el reconocimiento de la comunidad, sin exigir argumentos externos."
   },
   {
     "q": "¿Qué significa que los dioses homéricos sean antropomórficos?",
     "o": [
-      "Que poseen forma humana y experimentan pasiones humanas.",
-      "Que poseen naturaleza abstracta y permanecen fuera del mundo.",
-      "Que encarnan leyes naturales y actúan sin intenciones personales.",
-      "Que representan instituciones políticas y deliberan como ciudadanos."
+      "Que tienen forma humana y sienten pasiones como las de las personas.",
+      "Que son seres abstractos y trascendentes, ajenos al mundo humano.",
+      "Que representan fuerzas naturales sin voluntad ni intenciones propias.",
+      "Que nacen de los mortales y mueren como cualquier ser humano."
     ],
     "a": 0,
-    "e": "Los dioses homéricos tienen forma y pasiones humanas, aunque son inmortales y más poderosos que los mortales."
+    "e": "Los dioses homéricos aman, odian, sienten celos y se vengan. Son inmortales y muy poderosos, pero viven en el mismo mundo que los humanos."
   },
   {
     "q": "¿Qué personaje representa mejor el ideal de areté de los poemas homéricos?",
     "o": [
-      "Un artesano estimado por su habilidad y su riqueza comercial.",
-      "Un legislador valorado por sus normas y sus argumentos públicos.",
+      "Un comerciante enriquecido que administra bien su patrimonio.",
+      "Un legislador que fija por escrito las normas de la ciudad.",
       "Un aristócrata admirado por su valor guerrero y su noble linaje.",
-      "Un pensador reconocido por su crítica y sus principios racionales."
+      "Un artesano reconocido por la calidad de su trabajo."
     ],
     "a": 2,
-    "e": "La areté homérica se vincula al valor guerrero, el honor, el prestigio y la pertenencia a un linaje aristocrático."
+    "e": "La areté mítica se asociaba al valor guerrero, al honor y al prestigio social, y estaba ligada al nacimiento y a la pertenencia a una élite."
   },
   {
     "q": "¿Qué designa el Kháos al comienzo de la Teogonía?",
     "o": [
-      "La desorganización de las primeras instituciones humanas.",
-      "La confrontación entre distintas voluntades de los dioses.",
-      "La abertura o el abismo del que surgen otras realidades.",
-      "La regularidad de los procesos que ordenan la naturaleza."
+      "Un desorden violento que los dioses vencen tras una gran guerra.",
+      "Una abertura o abismo inicial del que surgen otras realidades.",
+      "Un dios guerrero que ordena el mundo mediante su fuerza.",
+      "Un principio impersonal del que derivan las leyes naturales."
     ],
-    "a": 2,
-    "e": "El material precisa que Kháos significa abertura o abismo, y no desorden."
+    "a": 1,
+    "e": "Kháos no significa desorden, sino abertura o abismo. De este principio surgen progresivamente la Tierra, el Cielo o el Amor."
   },
   {
     "q": "¿Qué esquema utiliza la Teogonía para explicar el origen del orden del mundo?",
     "o": [
-      "La deliberación y el acuerdo entre comunidades ciudadanas.",
       "La generación y el parentesco entre realidades divinizadas.",
-      "La comparación y la revisión de argumentos incompatibles.",
-      "La relación y la dependencia entre principios impersonales."
+      "La acción de un artesano divino que construye el mundo según un plan.",
+      "La combinación de elementos naturales conforme a leyes necesarias.",
+      "La decisión de un único dios que crea el cosmos desde la nada."
     ],
-    "a": 1,
-    "e": "Hesíodo proyecta procesos semejantes al nacimiento y al parentesco sobre el origen de las realidades divinizadas."
+    "a": 0,
+    "e": "Hesíodo proyecta las experiencias humanas de nacimiento y parentesco sobre la totalidad de la realidad: el mundo se explica por genealogías divinas."
   },
   {
-    "q": "Una comunidad conserva dos relatos incompatibles sobre el origen del mundo. ¿Qué actitud encaja con la cosmovisión mítica descrita?",
+    "q": "Una comunidad conserva dos relatos incompatibles sobre el origen del mundo. ¿Qué actitud encaja con la cosmovisión mítica?",
     "o": [
-      "Revisarlos para construir una explicación causal común.",
-      "Abandonarlos por carecer de una justificación racional.",
-      "Compararlos para decidir cuál evita las contradicciones.",
-      "Aceptarlos como parte de la tradición de la comunidad."
+      "Rechazar uno de los dos hasta eliminar la contradicción.",
+      "Examinar cuál es más coherente y descartar el otro.",
+      "Exigir pruebas externas antes de aceptar cualquiera de ellos.",
+      "Aceptar ambos como parte de la tradición compartida."
     ],
     "a": 3,
-    "e": "La cosmovisión mítica admite la convivencia de relatos contradictorios sin exigir que se resuelva su incompatibilidad."
+    "e": "El mito tolera la contradicción: conviven relatos distintos, a veces incompatibles, sin que esto suponga un problema para quienes los aceptan."
   },
   {
     "q": "¿Qué aportaba el mito a la vida colectiva de las comunidades griegas?",
     "o": [
-      "Un método de crítica para revisar sus explicaciones.",
-      "Un conjunto de razones ajenas a la tradición local.",
-      "Un sentido compartido que orientaba normas y conductas.",
-      "Un sistema de causas que describía procesos impersonales."
+      "Un sentido compartido que orientaba las normas y la conducta.",
+      "Un método de contraste para decidir qué creencias eran falsas.",
+      "Una explicación de la naturaleza basada en causas impersonales.",
+      "Un procedimiento para aprobar leyes escritas en la asamblea."
     ],
-    "a": 2,
-    "e": "El mito ofrecía orientación, normas compartidas, sentido y cohesión social."
+    "a": 0,
+    "e": "El mito fue una forma eficaz de conocimiento: permitía orientarse en el mundo, comprender el lugar propio y actuar según normas compartidas, con sentido y cohesión social."
   },
   {
     "q": "¿Por qué la recuperación de la escritura favoreció la reflexión crítica?",
     "o": [
+      "Eliminó la necesidad de relatos sobre el origen del mundo.",
       "Permitió fijar los relatos, releerlos y compararlos entre sí.",
-      "Permitió reforzar los linajes, sus privilegios y sus genealogías.",
-      "Permitió vincular los relatos a recitaciones y celebraciones orales.",
-      "Permitió asociar la verdad al prestigio de poetas y narradores."
+      "Aseguró que cada relato quedara protegido de cualquier crítica.",
+      "Hizo que la autoridad del narrador fuera aún más incuestionable."
     ],
-    "a": 0,
-    "e": "La escritura facilitó la comparación de textos, la detección de contradicciones y la formulación de nuevas preguntas."
+    "a": 1,
+    "e": "Un texto podía leerse, releerse y confrontarse con otros textos, lo que abría la puerta a detectar contradicciones y a formular preguntas nuevas."
   },
   {
     "q": "¿Qué efecto tuvo el contacto comercial con pueblos de otras culturas?",
     "o": [
-      "Reforzó el valor universal de las creencias de cada ciudad.",
-      "Debilitó la certeza de que los mitos propios fueran universales.",
-      "Fundamentó la autoridad de los relatos en el linaje de los viajeros.",
-      "Convirtió las diferencias religiosas en un orden común de leyes."
+      "Reforzó la creencia en que los dioses griegos eran universales.",
+      "Hizo desaparecer los poemas homéricos de la vida pública.",
+      "Convenció a los griegos de adoptar los mitos de otros pueblos.",
+      "Debilitó la certeza de que los mitos propios valieran para todos."
     ],
-    "a": 1,
-    "e": "Conocer otras creencias mostró que los mitos griegos no eran compartidos por todos los pueblos y debilitó su carácter indiscutible."
+    "a": 3,
+    "e": "El contacto con otros pueblos mostró que no todos compartían los mismos mitos, lo que debilitó la idea de que los relatos tradicionales eran verdades universales."
   },
   {
     "q": "¿Por qué los nuevos comerciantes y artesanos cuestionaron la autoridad del ideal heroico?",
     "o": [
-      "Porque su riqueza procedía del reconocimiento de linajes nobles.",
-      "Porque sus oficios se organizaban mediante relatos de los aedos.",
-      "Porque su prestigio dependía de hazañas en guerras aristocráticas.",
-      "Porque sus intereses tenían escaso reflejo en los relatos épicos."
+      "Porque la aristocracia les impedía conocer los poemas homéricos.",
+      "Porque preferían la tradición oral a la nueva escritura.",
+      "Porque su forma de vida apenas aparecía en los relatos épicos.",
+      "Porque ya habían demostrado que los dioses no existían."
     ],
-    "a": 3,
-    "e": "Estos grupos acumulaban riqueza sin pertenecer a linajes nobles y no encontraban sus formas de vida representadas en el ideal aristocrático."
+    "a": 2,
+    "e": "Comerciantes, artesanos y navegantes acumulaban riqueza sin pertenecer a los linajes nobles; sus intereses no encontraban reflejo en los viejos relatos épicos."
   },
   {
     "q": "¿Qué caracteriza a la polis como forma de organización?",
     "o": [
-      "Una red de navegantes vinculados por rutas y acuerdos comerciales.",
-      "Una comunidad de ciudadanos con leyes e instituciones compartidas.",
-      "Una agrupación de aedos dedicada a transmitir los poemas heroicos.",
-      "Una asociación de linajes unidos por genealogías y honores guerreros."
+      "Un santuario donde los aedos conservaban la tradición oral.",
+      "Un territorio gobernado por un linaje aristocrático hereditario.",
+      "Una colonia comercial sin leyes propias ni vida política.",
+      "Una comunidad de ciudadanos con leyes e instituciones compartidas."
     ],
-    "a": 1,
-    "e": "La polis era una ciudad-estado y, además de un espacio físico, una comunidad con leyes, instituciones y responsabilidades."
+    "a": 3,
+    "e": "La polis no era solo un espacio físico, sino una comunidad de ciudadanos que compartían leyes, instituciones y responsabilidades."
   },
   {
     "q": "¿Qué cambio en la idea de justicia favorecía la labor del legislador?",
     "o": [
-      "La vinculación de las normas al prestigio de los héroes guerreros.",
-      "La dependencia del orden respecto a las disputas entre divinidades.",
-      "La concepción de la convivencia como un orden escrito y accesible.",
-      "La identificación de las decisiones con la autoridad de cada linaje."
+      "Se concebía la justicia como un orden común, accesible y comprensible.",
+      "Se concebía como una decisión arbitraria de los poderosos o los dioses.",
+      "Se concebía como un privilegio ligado al linaje aristocrático.",
+      "Se concebía como un secreto que transmitían oralmente los aedos."
     ],
-    "a": 2,
-    "e": "Las leyes escritas favorecieron una justicia entendida como orden común, accesible y comprensible para los ciudadanos."
+    "a": 0,
+    "e": "La ley escrita sustituyó a la tradición oral y a la autoridad del linaje; la justicia pasó a verse como un orden común que los ciudadanos podían entender."
   },
   {
     "q": "Un ciudadano defiende una propuesta en la asamblea. ¿Qué actuación refleja la práctica política que favoreció el logos?",
     "o": [
-      "Justificar su propuesta mediante razones que otros puedan examinar.",
-      "Respaldar su propuesta mediante el prestigio de su ascendencia noble.",
-      "Vincular su propuesta a una intervención favorable de una divinidad.",
-      "Acreditar su propuesta por la antigüedad de una narración comunitaria."
+      "Apelar a la antigüedad de la costumbre para evitar el debate.",
+      "Recitar un poema épico que muestre la voluntad de los dioses.",
+      "Justificar su propuesta con razones que los demás puedan examinar.",
+      "Imponer su decisión por pertenecer a un linaje noble."
     ],
-    "a": 0,
-    "e": "El debate público exigía convencer, dar razones y justificar decisiones, preparando el desarrollo del discurso racional."
+    "a": 2,
+    "e": "En la vida política ya no bastaba apelar a la tradición o a la autoridad: era necesario convencer, dar razones y justificar las decisiones."
   },
   {
     "q": "Ante una tormenta, ¿qué tipo de investigación corresponde al nuevo enfoque filosófico?",
     "o": [
-      "Identificar la disputa divina que expresa el fenómeno.",
-      "Reconstruir la genealogía sagrada que origina el fenómeno.",
-      "Recuperar la narración heredada que describe el fenómeno.",
-      "Buscar el funcionamiento natural que explica el fenómeno."
+      "Averiguar qué dios está enfadado y qué falta se ha cometido.",
+      "Buscar un funcionamiento natural que explique el fenómeno.",
+      "Recitar el relato tradicional que cuenta el origen de las tormentas.",
+      "Acudir a la autoridad del narrador más antiguo de la comunidad."
     ],
-    "a": 3,
-    "e": "El nuevo enfoque considera que la naturaleza puede tener un funcionamiento propio y busca causas racionales en lugar de intenciones divinas."
+    "a": 1,
+    "e": "Frente a la explicación mítica, que atribuye los fenómenos a voluntades personales, se abrió paso la idea de que la naturaleza tiene un funcionamiento propio."
   },
   {
     "q": "Si dos afirmaciones de una explicación filosófica se contradicen, ¿qué exige la coherencia?",
     "o": [
-      "Conservarlas por el reconocimiento que tengan en la comunidad.",
-      "Revisarlas para corregir o rechazar lo que resulte incompatible.",
-      "Ordenarlas por la antigüedad de las tradiciones que las transmiten.",
-      "Valorarlas por la autoridad de quienes defiendan cada afirmación."
+      "Conservar ambas, como hacía la tradición mítica con sus relatos.",
+      "Escoger la más antigua, porque la antigüedad prueba su verdad.",
+      "Aceptar la que defienda quien tenga mayor autoridad social.",
+      "Revisarlas para corregir o rechazar lo que resulte incompatible."
     ],
-    "a": 1,
-    "e": "La explicación racional exige examinar las contradicciones y revisar, corregir o rechazar las afirmaciones que se oponen."
+    "a": 3,
+    "e": "Una explicación racional no puede aceptar contradicciones sin más: si dos afirmaciones se oponen, hay que revisarlas, corregirlas o rechazarlas."
   },
   {
     "q": "¿Qué implica la vocación universal de una explicación filosófica?",
     "o": [
-      "Que su validez dependa del reconocimiento de una comunidad local.",
-      "Que su aceptación proceda del respeto por una autoridad religiosa.",
-      "Que sus razones puedan valer para personas de distintos orígenes.",
-      "Que su transmisión conserve los valores de un linaje aristocrático."
+      "Que solo sea válida para los miembros de la polis que la formula.",
+      "Que sus razones puedan valer para personas de cualquier origen.",
+      "Que dependa de la tradición religiosa propia de cada comunidad.",
+      "Que se transmita únicamente por vía oral de generación en generación."
     ],
-    "a": 2,
-    "e": "La filosofía aspira a ofrecer razones comprensibles y válidas para cualquier persona que razone, con independencia de su origen o creencias."
+    "a": 1,
+    "e": "Una explicación racional pretende valer para cualquiera que razone correctamente, con independencia de su origen o de sus creencias."
   },
   {
     "q": "¿Qué relación con la vida práctica muestra el doble interés filosófico por la naturaleza y el ser humano?",
     "o": [
-      "Comprender el mundo y aportar criterios razonados para convivir.",
-      "Interpretar el cosmos y conservar modelos heredados sin discusión.",
-      "Describir el cambio y fundamentar el prestigio de los linajes nobles.",
-      "Examinar la existencia y atribuir la justicia a decisiones divinas."
+      "Sustituir las normas de conducta por la simple observación del cosmos.",
+      "Mantener los modelos heroicos como único criterio de la conducta.",
+      "Comprender el mundo y ofrecer criterios razonados para vivir y convivir.",
+      "Limitar la reflexión a la naturaleza sin tratar la vida humana."
     ],
-    "a": 0,
-    "e": "La filosofía busca comprender la realidad y orientar racionalmente la vida humana, la justicia y la convivencia política."
+    "a": 2,
+    "e": "La filosofía no es solo teoría abstracta: pretende ofrecer criterios racionales para vivir y convivir mejor, igual que el mito ofrecía modelos de conducta."
   },
   {
     "q": "Una cultura desarrolla argumentos filosóficos y mantiene relatos míticos con fines educativos. ¿Cómo se interpreta esta situación?",
     "o": [
-      "Como una vuelta a la autoridad aristocrática que precedió a la polis.",
-      "Como una renuncia a justificar las explicaciones mediante razones.",
-      "Como una sustitución del debate público por la tradición de los aedos.",
-      "Como una convivencia compatible con la transformación de los métodos."
+      "Como una convivencia compatible con el cambio de método.",
+      "Como una contradicción que obliga a abandonar la filosofía.",
+      "Como un retroceso al mito provocado por la escritura.",
+      "Como la prueba de que el logos nunca llegó a establecerse."
+    ],
+    "a": 0,
+    "e": "El paso del mito al logos no es una sustitución total: el mito siguió cumpliendo funciones simbólicas, educativas y culturales junto a la filosofía."
+  },
+  {
+    "q": "¿Entre qué siglos se produjo la transformación que se conoce como paso del mito al logos?",
+    "o": [
+      "Entre los siglos XII y IX a. C.",
+      "Entre los siglos V y IV a. C.",
+      "Entre los siglos III y II a. C.",
+      "Entre los siglos VII y VI a. C."
     ],
     "a": 3,
-    "e": "El paso del mito al logos fue gradual: cambió la forma de justificar el conocimiento, mientras el mito conservó funciones simbólicas, educativas y culturales."
+    "e": "Según el tema, la transformación en la manera de entender el cosmos, la naturaleza y la acción humana se produjo en Grecia entre los siglos VII y VI a. C. La Época Oscura va aproximadamente del XII al IX a. C."
+  },
+  {
+    "q": "¿Por qué se conservan pocos testimonios escritos de la Época Oscura?",
+    "o": [
+      "Porque la escritura había desaparecido durante ese periodo.",
+      "Porque los aedos prohibieron fijar los poemas por escrito.",
+      "Porque los comerciantes se llevaron los textos a las colonias.",
+      "Porque la aristocracia destruyó los relatos de la tradición."
+    ],
+    "a": 0,
+    "e": "La Época Oscura es un periodo del que se conservan pocos testimonios escritos debido a la desaparición de la escritura; por eso la tradición oral cumplía una función central."
+  },
+  {
+    "q": "¿Qué diferencia general hay entre los poemas de Homero y la Teogonía de Hesíodo?",
+    "o": [
+      "Homero explica el origen del cosmos con principios impersonales y necesarios; Hesíodo, con genealogías de seres divinos.",
+      "Homero escribe leyes para regular la polis; Hesíodo recita poemas épicos en los banquetes de la aristocracia.",
+      "Homero muestra dioses que intervienen entre los humanos; Hesíodo narra el origen de los dioses y del mundo.",
+      "Homero defiende la explicación racional del mundo; Hesíodo conserva la explicación mítica."
+    ],
+    "a": 2,
+    "e": "En la Ilíada y la Odisea los dioses participan en las guerras y la vida cotidiana. En la Teogonía, Hesíodo narra cómo surgen los dioses y, con ellos, el orden del mundo."
+  },
+  {
+    "q": "¿Qué comparten Homero y Hesíodo según el tema?",
+    "o": [
+      "Ambos criticaron los relatos tradicionales y propusieron principios impersonales.",
+      "Ambos son referentes de la tradición mítica y reflejan su cosmovisión.",
+      "Ambos fueron legisladores que fijaron por escrito las normas de la polis.",
+      "Ambos iniciaron la explicación filosófica al buscar la causa natural del cambio."
+    ],
+    "a": 1,
+    "e": "Los poemas atribuidos a Homero y, algo más tarde, las obras de Hesíodo son los principales referentes de la tradición mítica griega."
+  },
+  {
+    "q": "¿En qué se diferencia la fuente de autoridad del mito y la del logos?",
+    "o": [
+      "El mito se apoya en la coherencia interna; el logos, en la tradición compartida.",
+      "El mito se apoya en la tradición; el logos, en la coherencia de las razones.",
+      "El mito se apoya en la escritura; el logos, en la memoria de los aedos.",
+      "Ambos se apoyan en la autoridad del narrador que los transmite."
+    ],
+    "a": 1,
+    "e": "El mito no busca convencer con razones, sino transmitir una tradición. El logos no se apoya en la autoridad de la tradición, sino en la coherencia interna del razonamiento."
+  },
+  {
+    "q": "¿Cómo tratan la contradicción el mito y el logos?",
+    "o": [
+      "El mito exige coherencia entre relatos; el logos tolera relatos incompatibles.",
+      "Ambos aceptan las contradicciones siempre que sean antiguas.",
+      "Ambos las rechazan, pero solo el logos recurre a los dioses.",
+      "El mito tolera relatos incompatibles; el logos exige coherencia."
+    ],
+    "a": 3,
+    "e": "Esta es una diferencia decisiva: el mito tolera la convivencia de relatos incompatibles sin cuestionarlos; la explicación racional exige revisar lo que se contradice."
+  },
+  {
+    "q": "¿Cómo explican un fenómeno natural el mito y el logos?",
+    "o": [
+      "El mito busca leyes naturales; el logos recurre a genealogías divinas.",
+      "Ambos lo explican por la voluntad de los dioses, con distinto lenguaje.",
+      "El mito lo atribuye a voluntades personales; el logos, a causas impersonales.",
+      "El mito lo atribuye al azar; el logos, a la decisión de un único dios."
+    ],
+    "a": 2,
+    "e": "Si hay una tormenta, el mito dice que un dios está enfadado. El logos busca razones, causas y principios generales que no dependen de intenciones divinas."
+  },
+  {
+    "q": "¿Cómo debe entenderse la expresión paso del mito al logos?",
+    "o": [
+      "Como una transformación gradual del modo de explicar, no como una sustitución total.",
+      "Como la desaparición inmediata de los mitos al aparecer la filosofía.",
+      "Como un rechazo de la religión tradicional por parte de los primeros filósofos griegos.",
+      "Como una oposición entre la falsedad del mito y la verdad del logos."
+    ],
+    "a": 0,
+    "e": "El mito y el logos no se oponen como lo falso y lo verdadero ni como lo irracional y lo racional: convivieron durante mucho tiempo."
+  },
+  {
+    "q": "¿Qué relación pueden mantener los filósofos con el mito?",
+    "o": [
+      "Lo evitan siempre, porque lo consideran incompatible con la razón.",
+      "Pueden usarlo como recurso expresivo, por su fuerza narrativa.",
+      "Lo usan como prueba de que sus argumentos son verdaderos.",
+      "Lo sustituyen por completo en la educación de los ciudadanos."
+    ],
+    "a": 1,
+    "e": "Incluso los propios filósofos recurrirán en ocasiones al mito como recurso expresivo, conscientes de su fuerza narrativa."
+  },
+  {
+    "q": "¿Qué indica la relación entre el nacimiento de la filosofía y el ocio intelectual?",
+    "o": [
+      "Que la filosofía surge en una sociedad con las necesidades básicas cubiertas.",
+      "Que los primeros filósofos eran aristócratas guerreros sin ocupaciones públicas.",
+      "Que la filosofía nace del aburrimiento y no de una necesidad concreta.",
+      "Que solo los comerciantes disponían de tiempo para dedicarse a pensar."
+    ],
+    "a": 0,
+    "e": "El ocio intelectual solo es posible cuando las necesidades básicas están cubiertas: la filosofía es producto de una sociedad con cierto desarrollo material y organizativo."
+  },
+  {
+    "q": "¿Qué ideal de excelencia transmitían los relatos heroicos?",
+    "o": [
+      "El de una excelencia ligada al conocimiento de las causas naturales.",
+      "El de una excelencia ligada a la riqueza obtenida con el comercio.",
+      "El de una excelencia ligada al valor guerrero, al honor y al linaje.",
+      "El de una excelencia ligada al cumplimiento de las leyes escritas."
+    ],
+    "a": 2,
+    "e": "A través de las historias heroicas se transmitía la areté, asociada al valor guerrero, al honor y al prestigio social del aristócrata."
+  },
+  {
+    "q": "¿Cómo entiende el mito el cambio de las estaciones?",
+    "o": [
+      "Como efecto de la rotación regular de elementos naturales impersonales.",
+      "Como consecuencia de ciclos repetidos que cualquiera podría calcular.",
+      "Como un orden fijado por las leyes escritas del legislador.",
+      "Como resultado de los sentimientos de una diosa, no de un proceso regular."
+    ],
+    "a": 3,
+    "e": "El mito recurre a esquemas antropomórficos y simbólicos: los fenómenos no se explican por leyes impersonales, sino por acciones intencionales de seres divinos."
+  },
+  {
+    "q": "¿De dónde procede el alfabeto que usaron los griegos para volver a escribir?",
+    "o": [
+      "Del alfabeto egipcio, tomado por los comerciantes griegos.",
+      "De la escritura de los aedos de la Época Oscura.",
+      "De un invento de los legisladores de la polis.",
+      "Del alfabeto fenicio, adaptado por los propios griegos."
+    ],
+    "a": 3,
+    "e": "El renacimiento de la escritura se produjo gracias a la adopción del alfabeto fenicio, adaptado por los griegos."
+  },
+  {
+    "q": "¿En qué zonas del Mediterráneo se fundaron especialmente las colonias griegas?",
+    "o": [
+      "En el norte de África y en la península ibérica.",
+      "En las islas del Egeo y en el norte de Grecia.",
+      "En la costa de Asia Menor y en el sur de Italia.",
+      "En el interior de la península balcánica y en Egipto."
+    ],
+    "a": 2,
+    "e": "Las ciudades griegas se expandieron por el Mediterráneo mediante colonias, especialmente en la costa de Asia Menor y el sur de Italia."
+  },
+  {
+    "q": "¿Qué significa el término griego logos en este tema?",
+    "o": [
+      "Relato tradicional que se transmite oralmente por los aedos.",
+      "Palabra, razón o discurso, entendido como dar razones.",
+      "Ley escrita fijada por el legislador para toda la ciudad.",
+      "Voluntad caprichosa de los dioses sobre los asuntos humanos."
+    ],
+    "a": 1,
+    "e": "El logos puede traducirse como palabra, razón o discurso, pero no es simplemente hablar: es dar razones, establecer relaciones lógicas y buscar principios generales."
+  },
+  {
+    "q": "¿Qué significa el término griego mythos?",
+    "o": [
+      "Relato o narración que se transmite oralmente.",
+      "Razón o argumento que justifica una explicación.",
+      "Ley escrita que regula la convivencia de la ciudad.",
+      "Orden armónico del universo y de la ciudad."
+    ],
+    "a": 0,
+    "e": "Mythos significa relato o narración. Los mitos eran historias transmitidas oralmente que daban respuestas a las grandes preguntas humanas."
+  },
+  {
+    "q": "¿Qué significa que la ciudad debía funcionar como un cosmos?",
+    "o": [
+      "Que debía depender de la voluntad cambiante de los dioses.",
+      "Que debía regirse por la autoridad del aristócrata más antiguo de la ciudad.",
+      "Que debía evitar toda discusión para conservar el orden heredado.",
+      "Que debía ser un conjunto ordenado en el que cada parte ocupa su lugar."
+    ],
+    "a": 3,
+    "e": "En la polis se impuso la idea de un orden humano, estable y racional, apoyado en normas claras, argumentos y razones compartidas."
+  },
+  {
+    "q": "¿Cómo se concebía el orden en el mito y cómo en la polis?",
+    "o": [
+      "En el mito dependía de las leyes escritas; en la polis, de la voluntad divina.",
+      "En el mito dependía de la voluntad divina; en la polis, de normas y razones humanas.",
+      "En ambos dependía de la autoridad del legislador y de sus normas escritas.",
+      "En ambos dependía de las disputas entre dioses que alteraban el mundo."
+    ],
+    "a": 1,
+    "e": "En el mito el orden del mundo dependía de la voluntad divina y podía alterarse por disputas entre dioses. En la polis se fue imponiendo un orden humano, estable y racional."
+  },
+  {
+    "q": "¿Qué nuevos grupos sociales aparecieron junto a la antigua aristocracia guerrera?",
+    "o": [
+      "Aedos y poetas que vivían de recitar en las fiestas aristocráticas.",
+      "Guerreros que acumulaban prestigio por su linaje y su valor.",
+      "Comerciantes, artesanos y navegantes ajenos a los linajes nobles.",
+      "Legisladores que fijaban por escrito las normas de la ciudad."
+    ],
+    "a": 2,
+    "e": "El comercio favoreció la aparición de nuevas clases sociales cuya forma de vida y cuyos intereses no encontraban reflejo en los viejos relatos épicos."
+  },
+  {
+    "q": "¿Qué significa que los mitos eran autovalidantes?",
+    "o": [
+      "Que no necesitaban pruebas: eran verdaderos porque siempre se habían contado.",
+      "Que eran verdaderos porque se habían demostrado mediante argumentos y pruebas externas.",
+      "Que el narrador los validaba con su autoridad personal ante la asamblea.",
+      "Que se comprobaban comparándolos con otros relatos escritos."
+    ],
+    "a": 0,
+    "e": "Los mitos no necesitaban pruebas ni argumentos externos: eran verdaderos porque se habían contado siempre y la comunidad los reconocía como tales."
+  },
+  {
+    "q": "¿Cuáles son algunos límites racionales del mito?",
+    "o": [
+      "Exige precisión causal y rechaza cualquier tradición compartida.",
+      "Busca convencer mediante razones que cualquiera pueda examinar.",
+      "Se apoya en la coherencia interna y rechaza el argumento de autoridad.",
+      "Tolera la contradicción y se apoya en la autoridad del narrador."
+    ],
+    "a": 3,
+    "e": "El mito tolera la contradicción, no exige precisión temporal ni causal y se apoya en la autoridad del narrador. No busca convencer con razones, sino transmitir una tradición."
+  },
+  {
+    "q": "¿Qué práctica intelectual se considera legítima con el nacimiento de la filosofía?",
+    "o": [
+      "Repetir fielmente lo que siempre se ha dicho en la comunidad.",
+      "Aceptar las respuestas por ser antiguas o por ser sagradas.",
+      "Preguntar, dudar y examinar críticamente las respuestas recibidas.",
+      "Defender una única tradición frente a las de otras culturas."
+    ],
+    "a": 2,
+    "e": "El nacimiento de la filosofía está ligado a la aparición del preguntar crítico: ya no se trata de repetir lo que siempre se ha dicho."
+  },
+  {
+    "q": "¿Por qué la filosofía está estrechamente ligada al diálogo y a la discusión?",
+    "o": [
+      "Porque el saber se acepta por ser antiguo y estar compartido.",
+      "Porque las ideas se confrontan, se mejoran o se abandonan.",
+      "Porque el filósofo debe obedecer siempre la opinión de la mayoría.",
+      "Porque el diálogo sustituye la necesidad de justificar lo afirmado."
+    ],
+    "a": 1,
+    "e": "El conocimiento filosófico no se apoya en el argumento de autoridad, sino en la fuerza de las razones; por eso las ideas se discuten, se mejoran o se abandonan."
+  },
+  {
+    "q": "¿En qué consiste la exigencia de justificación propia de la filosofía?",
+    "o": [
+      "En explicar por qué se sostiene algo, sin apelar a la autoridad.",
+      "En afirmar con seguridad lo que sostiene la tradición de la comunidad.",
+      "En demostrar que lo dicho concuerda con lo que narraron los aedos.",
+      "En citar a un autor reconocido para dar fuerza a la propia tesis."
+    ],
+    "a": 0,
+    "e": "El filósofo no se limita a afirmar: debe explicar por qué sostiene lo que sostiene."
+  },
+  {
+    "q": "Un maestro dice a sus alumnos que algo es cierto porque «así se ha dicho siempre». ¿Con qué forma de explicación coincide su actitud?",
+    "o": [
+      "Con la filosófica, porque busca el principio común de todas las cosas.",
+      "Con la filosófica, porque exige coherencia entre las afirmaciones.",
+      "Con la mítica, porque se apoya en la autoridad de la tradición.",
+      "Con ninguna, porque no ofrece explicación alguna del mundo ni de la conducta."
+    ],
+    "a": 2,
+    "e": "El mito era verdadero porque se había contado siempre y toda la comunidad lo reconocía. Su autoridad residía en la tradición, no en las razones."
+  },
+  {
+    "q": "Un mercader griego descubre que en otra ciudad se cuentan mitos distintos de los suyos. ¿Qué consecuencia intelectual puede tener esto?",
+    "o": [
+      "Puede dudar de que sus mitos valgan para todos.",
+      "Debe concluir que los mitos de la otra ciudad son falsos.",
+      "Debe reforzar su fe en que los dioses griegos gobiernan todo.",
+      "Debe renunciar a cualquier explicación del mundo."
+    ],
+    "a": 0,
+    "e": "El contacto constante con otros pueblos hizo evidente que no todos compartían los mismos mitos, lo que debilitó la idea de que fueran verdades universales e indiscutibles."
+  },
+  {
+    "q": "Un lector compara dos versiones escritas de un mismo relato y encuentra diferencias entre ellas. ¿Qué posibilidad abre esto?",
+    "o": [
+      "Fijar la versión más antigua como la única verdadera.",
+      "Aceptar ambas versiones sin discutir sus diferencias.",
+      "Evitar cualquier examen crítico para preservar la tradición.",
+      "Detectar contradicciones y plantear preguntas nuevas."
+    ],
+    "a": 3,
+    "e": "La palabra escrita facilitaba la reflexión crítica: un texto podía leerse, releerse y confrontarse con otros, lo que permitía detectar contradicciones."
+  },
+  {
+    "q": "¿Qué busca descubrir la explicación filosófica sobre las cosas?",
+    "o": [
+      "Qué dioses protegen cada cosa y qué castigos imponen a los hombres.",
+      "Qué tienen en común, qué las hace ser como son y por qué hay orden.",
+      "Qué relato tradicional explica mejor su origen y sus genealogías.",
+      "Qué linaje aristocrático tiene derecho a decidir su valor."
+    ],
+    "a": 1,
+    "e": "La explicación filosófica busca principios generales que expliquen la multiplicidad de los fenómenos y el orden que presenta el mundo."
+  },
+  {
+    "q": "¿Qué hereda la filosofía del mito?",
+    "o": [
+      "Sus respuestas, que acepta como verdaderas por ser antiguas.",
+      "Su método de narrar genealogías divinas para explicar el mundo.",
+      "Nada, porque rompió por completo con las preguntas del mito.",
+      "Muchas preguntas, aunque cambia la manera de responderlas."
+    ],
+    "a": 3,
+    "e": "La filosofía heredó muchas preguntas del mito, pero donde el mito narraba, la filosofía argumenta; donde el mito apelaba a dioses, busca principios racionales."
+  },
+  {
+    "q": "¿Qué concepción del conocimiento introduce la filosofía frente al mito?",
+    "o": [
+      "Una visión cerrada, heredada y aceptada sin discusión.",
+      "Un saber poseído por una élite de narradores profesionales.",
+      "Una tarea inacabada, abierta a la revisión y a la crítica.",
+      "Una verdad revelada cuya garantía es la tradición religiosa."
+    ],
+    "a": 2,
+    "e": "El mito expresa una visión cerrada y heredada; la filosofía introduce la idea de que el conocimiento es una tarea inacabada, abierta a la revisión."
   }
 ]

@@ -1,222 +1,552 @@
 [
   {
-    "q": "¿Por qué cobra importancia la búsqueda de serenidad en el helenismo?",
+    "q": "¿Por qué cobra importancia la búsqueda de serenidad en la filosofía helenística?",
     "o": [
-      "Se amplía el gobierno directo ciudadano",
-      "Desaparece la diversidad cultural",
-      "Se restaura la democracia ateniense",
-      "Disminuye la autonomía política de la polis"
+      "Porque las polis griegas lograron una autonomía política mucho mayor que antes.",
+      "Porque la polis perdió su autonomía y la ética se volvió un arte de vivir.",
+      "Porque la ciencia alejandrina demostró que la felicidad era imposible de alcanzar.",
+      "Porque los ciudadanos participaban cada vez más en las asambleas de Atenas."
     ],
-    "a": 3,
-    "e": "La inseguridad política impulsa la búsqueda de orientación individual."
+    "a": 1,
+    "e": "Tras la muerte de Alejandro desaparece la autonomía de la polis y el ciudadano pierde su participación política directa; la filosofía se centra en la felicidad y la paz interior."
   },
   {
     "q": "¿Qué actitud caracteriza al cinismo antiguo?",
     "o": [
-      "Acumular bienes para asegurar la paz",
-      "Buscar prestigio en la corte",
-      "Reducir necesidades y cuestionar convenciones",
-      "Subordinar la felicidad al éxito público"
+      "Un hedonismo moderado que busca el placer mediante los deseos naturales y necesarios.",
+      "Una aceptación serena del destino que se rige por el Logos divino del cosmos.",
+      "Una suspensión del juicio que evita pronunciarse sobre cualquier opinión dada.",
+      "Una autosuficiencia radical que desprecia riquezas, fama y convenciones sociales."
     ],
-    "a": 2,
-    "e": "Los cínicos defienden la autosuficiencia mediante una vida sencilla."
+    "a": 3,
+    "e": "Antístenes, Diógenes de Sinope, Crates e Hiparquia practicaban una austeridad extrema para mostrar que quien vive conforme a la naturaleza no necesita nada externo para ser libre."
   },
   {
-    "q": "¿Qué escuela conectó especialmente con el ideal romano del deber?",
+    "q": "¿Qué escuela conectó mejor con el ideal romano del deber y el servicio público?",
     "o": [
-      "Epicureísmo",
-      "Estoicismo",
-      "Escepticismo",
-      "Neoplatonismo"
+      "El epicureísmo, que aconsejaba retirarse al Jardín y evitar los asuntos públicos.",
+      "El cinismo, que se burlaba de las convenciones sociales y de los cargos públicos.",
+      "El estoicismo, introducido y renovado en Roma por Panecio y por Posidonio.",
+      "El escepticismo, que sostenía la suspensión del juicio en cuestiones políticas."
     ],
-    "a": 1,
-    "e": "La disciplina y el gobierno racional de uno mismo encajaban en ese ideal."
+    "a": 2,
+    "e": "El estoicismo encajaba con la austeridad, el deber y el servicio público romanos."
   },
   {
     "q": "¿Qué tarea emprendió Filón de Alejandría?",
     "o": [
-      "Interpretar la tradición judía mediante la filosofía griega",
-      "Ordenar los tratados de Aristóteles",
-      "Fundar la escuela estoica",
-      "Editar las Enéadas"
+      "Interpretar la Biblia con el platonismo y concebir el Logos como intermediario.",
+      "Defender el cristianismo ante los filósofos paganos del siglo II como apologista.",
+      "Traducir la Biblia al latín para que fuera el texto de referencia de Occidente.",
+      "Fundar una escuela neoplatónica en Roma que rechazaba la emanación del Uno."
     ],
     "a": 0,
-    "e": "Filón anticipa el encuentro entre revelación y pensamiento griego."
+    "e": "Filón, pensador judío, concibió a Dios como un ser único y trascendente que crea mediante el Logos, donde residen las ideas eternas."
   },
   {
-    "q": "¿De dónde procede la multiplicidad para Plotino?",
+    "q": "¿De dónde procede la multiplicidad del universo según Plotino?",
     "o": [
-      "De la emanación a partir del Uno",
-      "De una combinación azarosa de átomos",
-      "De dos principios igualmente absolutos",
-      "Del conflicto entre ciudades"
+      "De la creación libre y ex nihilo de un Dios personal que decide hacerlo.",
+      "De la emanación a partir del Uno, sin que este se divida ni cambie.",
+      "De la acción de un demiurgo que ordena una materia ya existente en el mundo.",
+      "De la lucha eterna entre dos principios opuestos, el del bien y el del mal."
+    ],
+    "a": 1,
+    "e": "La emanación es natural y eterna, como una luz que alumbra sin perder brillo."
+  },
+  {
+    "q": "¿Qué función cumple el Alma del Mundo en el sistema de Plotino?",
+    "o": [
+      "Une lo inteligible con lo físico y da vida y orden a la naturaleza.",
+      "Contiene en su interior los modelos eternos de todas las cosas del mundo.",
+      "Constituye el principio supremo, que supera al ser y al pensamiento.",
+      "Representa la materia como ausencia de ser y de bien en la realidad."
     ],
     "a": 0,
-    "e": "Los niveles de realidad proceden de una fuente originaria sin agotarla."
-  },
-  {
-    "q": "¿Qué función cumple el Alma del Mundo en Plotino?",
-    "o": [
-      "Sustituir al Uno como origen",
-      "Separar el intelecto de las Ideas",
-      "Crear el Uno desde la materia",
-      "Vincular lo inteligible y lo físico"
-    ],
-    "a": 3,
-    "e": "El Alma contempla las Ideas y comunica orden y vida a la naturaleza."
+    "e": "El Alma contempla las Ideas y organiza el mundo físico, originando también las almas individuales."
   },
   {
     "q": "¿Qué muestra la coincidencia histórica de Hipatia y Agustín?",
     "o": [
-      "El fin de la filosofía antes del cristianismo",
-      "La desaparición de las escuelas griegas en el siglo I",
-      "La convivencia de tradiciones filosóficas distintas",
-      "La unanimidad religiosa del mundo romano"
+      "Que el platonismo desapareció del Imperio cuando el cristianismo se hizo oficial.",
+      "Que ambos defendían el mismo uso del neoplatonismo al servicio de la teología.",
+      "Que la filosofía pagana se mantuvo intacta hasta el reinado de Constantino.",
+      "Dos usos del platonismo: saber independiente de la fe o instrumento cristiano."
     ],
-    "a": 2,
-    "e": "La tradición helénica y la reflexión cristiana coincidieron durante la transición."
+    "a": 3,
+    "e": "Ambos parten de la tradición platónica renovada por Plotino: ella simboliza el final de la filosofía griega pagana y él el inicio del pensamiento medieval."
   },
   {
     "q": "¿Dónde sitúa Agustín los modelos eternos de las criaturas?",
     "o": [
-      "En la materia sensible",
-      "En la inteligencia divina",
-      "En un ámbito independiente de Dios",
-      "En las convenciones humanas"
+      "En un mundo inteligible independiente que Dios contempla antes de crear.",
+      "En la materia preexistente, que Dios ordena como lo haría un demiurgo.",
+      "En el entendimiento de Dios, y no en un mundo inteligible independiente.",
+      "En el alma del mundo, que los transmite a las almas de los seres vivos."
     ],
-    "a": 1,
-    "e": "Adapta las Ideas platónicas a la doctrina de un Dios creador."
+    "a": 2,
+    "e": "Las ideas divinas son los modelos con los que Dios crea; por eso su doctrina se llama ejemplarismo."
   },
   {
     "q": "¿Cómo entiende Agustín el mal en una creación buena?",
     "o": [
-      "Como sustancia rival de Dios",
-      "Como privación de un bien debido",
-      "Como propiedad esencial del cuerpo",
-      "Como Idea eterna del mal"
+      "Como un principio opuesto al bien que lucha con él desde siempre.",
+      "Como una sustancia creada por Dios que sirve para probar a los hombres.",
+      "Como una ilusión de la ignorancia, que desaparece al alcanzar el conocimiento.",
+      "Como privación de un bien que corresponde a un ser, no como sustancia."
     ],
-    "a": 1,
-    "e": "Una carencia explica el defecto sin convertirlo en una realidad creada por Dios."
+    "a": 3,
+    "e": "Frente al maniqueísmo, Agustín sostiene que el mal no es una realidad creada, sino una carencia en seres que tienen algo de bien."
   },
   {
     "q": "¿Qué certeza resiste incluso si me equivoco, según Agustín?",
     "o": [
-      "Existo mientras me equivoco",
-      "Mis sentidos son infalibles",
-      "Conozco todas las causas",
-      "El mundo carece de cambio"
+      "La de mi propia existencia: si me equivoco, existo como sujeto pensante.",
+      "La de las cosas sensibles que percibo con los sentidos y con la experiencia.",
+      "La de las opiniones heredadas, que se confirman en la tradición de la Iglesia.",
+      "La de los números, que dependen de la opinión de quien realiza la suma."
     ],
     "a": 0,
-    "e": "Para errar tiene que existir alguien que yerra."
+    "e": "Quien se equivoca existe necesariamente; esta certeza abre el camino de la interioridad."
   },
   {
-    "q": "¿Qué explica la iluminación agustiniana?",
+    "q": "¿Qué explica la teoría de la iluminación agustiniana?",
     "o": [
-      "La formación de imágenes sensibles",
-      "La memoria de vidas anteriores",
-      "La transmisión oral de dogmas",
-      "El reconocimiento de verdades eternas"
-    ],
-    "a": 3,
-    "e": "La luz divina permite al entendimiento reconocer verdades superiores a una mente cambiante."
-  },
-  {
-    "q": "¿Qué facultades reflejan la Trinidad en el alma según Agustín?",
-    "o": [
-      "Sensación, imaginación y movimiento",
-      "Razón, ánimo y apetito",
-      "Memoria, entendimiento y voluntad",
-      "Nutrición, percepción y razón"
+      "Cómo recordamos las Ideas que el alma contempló antes de unirse al cuerpo.",
+      "Cómo los sentidos nos informan de las realidades particulares y cambiantes.",
+      "Cómo reconocemos verdades eternas gracias a la ayuda de Dios a la mente.",
+      "Cómo la fe sustituye a la razón en el conocimiento de las verdades eternas."
     ],
     "a": 2,
-    "e": "Son tres operaciones distintas de una misma alma."
+    "e": "Agustín reelabora la reminiscencia platónica: rechaza la preexistencia del alma y fundamenta el conocimiento en la iluminación divina."
+  },
+  {
+    "q": "¿Qué facultades del alma reflejan la Trinidad según Agustín?",
+    "o": [
+      "Razón, apetito y pasión, según la tripartición del alma platónica.",
+      "Memoria, entendimiento y voluntad, unidas en una sola mente.",
+      "Sensación, imaginación y razón, ordenadas según los grados del conocimiento.",
+      "Esencia, hipóstasis y persona, tomadas de los Padres Capadocios."
+    ],
+    "a": 1,
+    "e": "Las tres facultades son distintas pero forman una sola mente, como las tres personas forman un solo Dios."
   },
   {
     "q": "¿Qué significa amar de manera ordenada para Agustín?",
     "o": [
-      "Apreciar todos los bienes por igual",
-      "Rechazar toda criatura por ser material",
-      "Dar a cada bien su valor y orientar el amor a Dios",
-      "Convertir el éxito político en fin último"
+      "Amar todo por igual, sin distinguir entre bienes superiores e inferiores.",
+      "Amar solo los bienes corporales, porque son los únicos que se perciben.",
+      "Amar a Dios sin prestar atención a los bienes ni a las personas.",
+      "Amar cada bien según su valor y orientar el amor hacia Dios como fin."
     ],
-    "a": 2,
-    "e": "El desorden aparece al preferir un bien inferior al supremo."
+    "a": 3,
+    "e": "Solo Dios merece ser gozado; los demás bienes deben usarse en relación con Él."
   },
   {
     "q": "¿Por qué tiene sentido hablar de responsabilidad moral en Agustín?",
     "o": [
-      "El mal obliga físicamente a actuar",
-      "La voluntad puede elegir bienes inferiores",
-      "La gracia suprime toda elección",
-      "La conducta depende del destino astral"
-    ],
-    "a": 1,
-    "e": "El libre albedrío permite dirigir mal la voluntad y la gracia ayuda a orientarla."
-  },
-  {
-    "q": "¿Qué distingue las dos ciudades agustinianas?",
-    "o": [
-      "El amor que orienta a sus miembros",
-      "Su frontera geográfica",
-      "El idioma de sus habitantes",
-      "Su régimen jurídico"
+      "Porque la voluntad puede elegir bienes inferiores en lugar de superiores.",
+      "Porque el mal procede de la materia, que arrastra al alma hacia el pecado.",
+      "Porque conocer el bien basta para practicarlo y el mal es solo ignorancia.",
+      "Porque el destino fija nuestros actos y nada de lo que hacemos depende de nosotros."
     ],
     "a": 0,
-    "e": "Cada comunidad se define por aquello que toma como fin último."
+    "e": "A diferencia del intelectualismo moral, el mal moral se explica por el mal uso de la voluntad, no por ignorancia ni por la materia."
   },
   {
-    "q": "¿Qué bien puede procurar el Estado en Agustín?",
+    "q": "¿Qué distingue a las dos ciudades agustinianas?",
     "o": [
-      "La salvación eterna",
-      "La iluminación intelectual",
-      "La impecabilidad moral",
-      "La paz terrenal"
+      "La separación entre la Iglesia institucional y los Estados políticos.",
+      "La diferencia entre la ciudad de los ricos y la de los pobres de Roma.",
+      "El amor que orienta a sus miembros: el amor de sí mismos o de Dios.",
+      "La frontera entre las ciudades paganas y las ciudades cristianas del Imperio."
     ],
-    "a": 3,
-    "e": "El orden civil tiene un alcance temporal y limitado."
+    "a": 2,
+    "e": "Las ciudades conviven mezcladas en la historia; solo quedarán claramente separadas en el juicio final."
+  },
+  {
+    "q": "¿Qué bien puede procurar el Estado según Agustín?",
+    "o": [
+      "La salvación de los ciudadanos mediante la aplicación estricta de las leyes.",
+      "El orden y la paz terrenales, pero no la salvación ni una justicia perfecta.",
+      "La justicia plena, si lo gobiernan los filósofos como proponía Platón.",
+      "La armonía completa de la ciudad de Dios, que se realiza ya en este mundo."
+    ],
+    "a": 1,
+    "e": "Agustín conserva la justicia como criterio, pero no cree que ningún Estado realice plenamente el modelo."
   },
   {
     "q": "¿Qué favoreció la recuperación medieval de Aristóteles en Occidente?",
     "o": [
-      "La prohibición de las universidades",
-      "La desaparición de la lógica",
-      "El abandono del contacto entre culturas",
-      "La traducción de textos y comentarios"
+      "La traducción de sus obras y de sus comentaristas, como Avicena y Averroes.",
+      "La edición de Andrónico de Rodas, que ya estaba extendida en el siglo V.",
+      "La fundación de monasterios que rechazaban toda filosofía de la antigüedad.",
+      "La condena de 1277, que impulsó el estudio de sus tratados en las universidades."
     ],
-    "a": 3,
-    "e": "Los centros de traducción ampliaron las fuentes disponibles para la escolástica."
+    "a": 0,
+    "e": "En el siglo XII y XIII se tradujeron obras de Aristóteles en ciudades como Toledo, y nacieron las universidades."
   },
   {
     "q": "¿Cómo se relacionan fe y razón en Agustín?",
     "o": [
-      "La razón vuelve innecesaria la fe",
-      "La fe excluye cualquier reflexión",
-      "Creer y comprender se apoyan mutuamente",
-      "Ambas investigan ámbitos sin contacto"
+      "La razón demuestra por sí sola lo que luego la fe se limita a confirmar.",
+      "Creer y comprender se apoyan mutuamente: la fe orienta y la razón aclara.",
+      "La fe y la razón se oponen radicalmente, y la verdad exige renunciar a una.",
+      "La razón y la fe llevan a verdades distintas que no vuelven a encontrarse."
     ],
-    "a": 2,
-    "e": "La razón prepara la adhesión y profundiza en lo creído."
+    "a": 1,
+    "e": "Agustín resume su postura con dos fórmulas complementarias: cree para comprender y comprende para creer."
   },
   {
     "q": "¿Qué distingue Tomás de Aquino al hablar de creación?",
     "o": [
-      "Materia y mal como principios eternos",
-      "Dependencia de Dios y comienzo temporal",
-      "Fe y razón como verdades contradictorias",
-      "Dos causas primeras independientes"
+      "Que el mundo dependa de Dios es indemostrable; su comienzo temporal se demuestra racionalmente.",
+      "Que el mundo sea eterno es imposible; la dependencia de Dios solo se conoce por fe.",
+      "Que el mundo dependa de Dios es demostrable; su comienzo temporal se conoce por revelación.",
+      "Que el mundo se crea de la nada es una tesis que la filosofía griega ya había probado."
     ],
-    "a": 1,
-    "e": "La dependencia puede argumentarse racionalmente, mientras que el inicio temporal se acepta por fe."
+    "a": 2,
+    "e": "La razón puede argumentar a favor de la dependencia del mundo respecto de Dios; el comienzo temporal solo se conoce por revelación."
   },
   {
     "q": "¿Qué cambio introduce Ockham en la teología racional?",
     "o": [
-      "Restringe las verdades demostrables acerca de Dios",
-      "Demuestra racionalmente toda la revelación",
-      "Identifica la experiencia con la fe",
-      "Elimina el valor de los argumentos"
+      "Amplía las demostraciones racionales sobre Dios y sus atributos al máximo.",
+      "Defiende que la fe debe someterse siempre al juicio de las escuelas filosóficas.",
+      "Sostiene que la razón y la fe conducen siempre a las mismas verdades.",
+      "Limita lo que la razón puede demostrar acerca de Dios y sus atributos."
+    ],
+    "a": 3,
+    "e": "Para Ockham los argumentos solo prueban lo que permiten sus premisas, lo que reduce el alcance de la teología natural."
+  },
+  {
+    "q": "¿Qué entendía Epicuro por placer?",
+    "o": [
+      "El disfrute de todos los deseos sin distinguir su naturaleza ni sus consecuencias.",
+      "La ausencia de pasiones que nace de aceptar el destino fijado por el Logos.",
+      "La ausencia de dolor físico y de turbación del alma, llamada ataraxia.",
+      "La calma que se obtiene al suspender el juicio ante cualquier opinión."
+    ],
+    "a": 2,
+    "e": "Epicuro no defendía el desenfreno: solo los deseos naturales y necesarios deben satisfacerse con moderación."
+  },
+  {
+    "q": "¿Cómo explica Epicuro que no debamos temer a la muerte?",
+    "o": [
+      "Porque el alma inmortal vuelve al Logos divino tras abandonar el cuerpo.",
+      "Porque el alma, hecha de átomos, se dispersa y cesa toda sensación.",
+      "Porque los dioses premian a los sabios con una vida tras la muerte.",
+      "Porque la muerte es una ilusión que desaparece al suspender el juicio."
+    ],
+    "a": 1,
+    "e": "La física atomista disolvía el miedo a los dioses y a la muerte, en la línea de la Carta a Meneceo."
+  },
+  {
+    "q": "¿Qué diferencia fundamental separa a epicúreos y estoicos?",
+    "o": [
+      "Los epicúreos buscan la apatheia mediante el Logos; los estoicos, la ataraxia con átomos.",
+      "Los epicúreos aceptan el destino cósmico; los estoicos rechazan toda ley natural.",
+      "Los epicúreos suspenden el juicio; los estoicos defienden el desprecio del mundo.",
+      "Los epicúreos buscan la ataraxia con átomos; los estoicos viven según el Logos."
+    ],
+    "a": 3,
+    "e": "El epicúreo busca la serenidad en un universo de átomos; el estoico, en un universo ordenado por la razón divina."
+  },
+  {
+    "q": "¿Qué distinguen los estoicos entre lo que depende y lo que no depende de nosotros?",
+    "o": [
+      "Nuestros juicios dependen de nosotros; la salud y la fortuna, no.",
+      "La salud y la riqueza dependen de nosotros; nuestros juicios, no.",
+      "Todo depende de nosotros si nos entrenamos en el dominio de los deseos.",
+      "Nada depende de nosotros, y por eso debemos renunciar a actuar."
     ],
     "a": 0,
-    "e": "Su criterio de demostración separa más estrictamente lo probado de lo revelado."
+    "e": "El sabio estoico interviene en la vida pública, pero desde la calma racional y sin dejarse arrastrar por la ira."
+  },
+  {
+    "q": "¿Qué significa la apatheia estoica?",
+    "o": [
+      "Desgana o indiferencia ante todo lo que sucede en la vida pública.",
+      "Placer moderado que se obtiene al satisfacer los deseos naturales.",
+      "Duda sistemática que evita pronunciarse sobre cualquier asunto.",
+      "Ausencia de pasiones que nace de aceptar serenamente lo inevitable."
+    ],
+    "a": 3,
+    "e": "No debe confundirse con la apatía actual, ni con el fatalismo o la pasividad."
+  },
+  {
+    "q": "¿Qué propusieron los escépticos como camino hacia la calma espiritual?",
+    "o": [
+      "La aceptación del destino, o apatheia, ante los sucesos inevitables.",
+      "La autosuficiencia, o autarquía, que desprecia las riquezas y la fama.",
+      "La suspensión del juicio, o epojé, ante opiniones igualmente sólidas.",
+      "La contemplación del Uno, o éxtasis, que supera al ser y al pensamiento."
+    ],
+    "a": 2,
+    "e": "Pirrón de Elis fundó esta corriente, y la Academia con Arcesilao adoptó después una postura crítica semejante."
+  },
+  {
+    "q": "¿Qué aportó Cicerón a la tradición filosófica occidental?",
+    "o": [
+      "Un vocabulario filosófico en latín y una síntesis ecléctica de escuelas.",
+      "Una teoría de la emanación que explicaba el origen del universo.",
+      "Una traducción de la Biblia al latín que se volvió texto de referencia.",
+      "Una refutación del maniqueísmo que desarrolló la tesis del libre albedrío."
+    ],
+    "a": 0,
+    "e": "Cicerón se formó en la Academia escéptica e integró elementos del escepticismo, el estoicismo y el platonismo."
+  },
+  {
+    "q": "¿Qué tesis cristianas resultaban extrañas a la mentalidad filosófica griega?",
+    "o": [
+      "La eternidad del cosmos, el tiempo cíclico y el mal como ignorancia.",
+      "La creación ex nihilo, el tiempo lineal y el pecado como decisión libre.",
+      "La existencia de un demiurgo, la reminiscencia y la inmortalidad del alma.",
+      "La naturaleza racional del universo, el Logos y el destino inexorable."
+    ],
+    "a": 1,
+    "e": "Los griegos concebían un cosmos eterno o un demiurgo ordenando materia preexistente, un tiempo cíclico y un mal ligado a la ignorancia."
+  },
+  {
+    "q": "¿Qué sostuvo el apologista Justino sobre la filosofía griega?",
+    "o": [
+      "Que los filósofos paganos eran herejes que solo ofrecían opiniones enfrentadas.",
+      "Que pensadores como Sócrates captaron parte del Logos divino y preparaban la fe.",
+      "Que la filosofía y la fe llevan a ámbitos distintos que ya no se encuentran.",
+      "Que las Ideas son la única realidad y la materia es algo malo."
+    ],
+    "a": 1,
+    "e": "Su postura contrasta con la desconfianza de Tertuliano hacia la filosofía."
+  },
+  {
+    "q": "¿Qué criticaron los autores cristianos de las corrientes gnósticas?",
+    "o": [
+      "Que defendieran un único Dios creador que produce el mundo libremente.",
+      "Que afirmaran la libertad de la voluntad frente a cualquier determinismo.",
+      "Que aceptaran la resurrección de los cuerpos y la linealidad de la historia.",
+      "Que consideraran la materia como algo malo, pues Dios la creó de la nada."
+    ],
+    "a": 3,
+    "e": "La creación ex nihilo implica que el mundo material y el cuerpo humano son buenos."
+  },
+  {
+    "q": "¿Qué camino propone Plotino al ser humano?",
+    "o": [
+      "Un descenso desde el Uno hasta la materia mediante la emanación.",
+      "Una suspensión del juicio que evite cualquier tipo de afirmación.",
+      "Un ascenso por la virtud y la contemplación hasta el Uno.",
+      "Una obediencia al Logos que acepte el destino sin rebelarse."
+    ],
+    "a": 2,
+    "e": "A la bajada o emanación le corresponde en el ser humano el ascenso o retorno, que culmina en el éxtasis."
+  },
+  {
+    "q": "¿Cómo valoraba Tertuliano la filosofía pagana?",
+    "o": [
+      "Con desconfianza, porque temía que alterara la revelación cristiana.",
+      "Con entusiasmo, porque pensaba que preparaba a los griegos para la fe.",
+      "Con indiferencia, porque creía que la razón ya llegaba a las mismas verdades.",
+      "Con interés, porque quería demostrar la fe con argumentos filosóficos."
+    ],
+    "a": 0,
+    "e": "Su pregunta célebre: ¿qué tienen que ver Atenas y Jerusalén?"
+  },
+  {
+    "q": "¿En qué se diferencian Tertuliano y Clemente de Alejandría?",
+    "o": [
+      "Tertuliano desconfía de la filosofía; Clemente la ve como preparación.",
+      "Tertuliano ve la filosofía como preparación; Clemente la considera una amenaza.",
+      "Ambos rechazan por completo la filosofía pagana como fuente de verdad.",
+      "Ambos defienden que la filosofía demuestra todas las verdades de la fe."
+    ],
+    "a": 0,
+    "e": "Clemente compara a la filosofía con la ley de Moisés, que preparó al pueblo judío."
+  },
+  {
+    "q": "¿Qué defendió Orígenes en su obra Sobre los principios?",
+    "o": [
+      "Una teología que rechaza la filosofía y se basa solo en la Escritura.",
+      "Una teología que usa la filosofía y defiende el libre albedrío.",
+      "Una refutación del maniqueísmo que niega que el mal sea una sustancia.",
+      "Una explicación del mundo como emanación necesaria desde el Uno."
+    ],
+    "a": 1,
+    "e": "Orígenes defendió la libertad humana frente a cualquier determinismo."
+  },
+  {
+    "q": "¿Qué resolvió el Concilio de Nicea del año 325?",
+    "o": [
+      "Que el Hijo fue creado por el Padre y es inferior a él, como defendía Arrio.",
+      "Que el cristianismo pasaba a ser la religión oficial del Imperio romano.",
+      "Que la Biblia debía traducirse al latín para toda la Europa medieval.",
+      "Que el Padre y el Hijo comparten la misma naturaleza, frente a Arrio."
+    ],
+    "a": 3,
+    "e": "Se proclamó que el Padre y el Hijo son consubstanciales, es decir, homoousios."
+  },
+  {
+    "q": "¿Qué distinción introdujeron los Padres Capadocios?",
+    "o": [
+      "Una única persona y tres esencias que forman la divinidad.",
+      "Tres Ideas eternas contenidas en el entendimiento de Dios.",
+      "Una única esencia o ousía y tres hipóstasis o personas reales.",
+      "Tres facultades del alma humana que reflejan la Trinidad."
+    ],
+    "a": 2,
+    "e": "Dieron un sentido nuevo al término hipóstasis, clave en Plotino."
+  },
+  {
+    "q": "¿Qué problema formula la Isagoge de Porfirio?",
+    "o": [
+      "Si el alma humana existe antes del cuerpo y pasa de unos cuerpos a otros.",
+      "Si el mundo tuvo un primer instante en el tiempo o es eterno.",
+      "Si la voluntad puede elegir el bien sin la ayuda de la gracia.",
+      "Si los conceptos generales existen realmente o son meros nombres."
+    ],
+    "a": 3,
+    "e": "Es el problema de los universales, central en la filosofía medieval."
+  },
+  {
+    "q": "¿Cuál era la visión agustiniana del cuerpo, frente a la de Platón?",
+    "o": [
+      "El cuerpo es bueno, pues forma parte de la creación, y los cuerpos resucitarán.",
+      "El cuerpo es una cárcel para el alma, de la que debe escapar para salvarse.",
+      "El cuerpo es indiferente, porque solo importa la parte racional del alma.",
+      "El cuerpo es una ilusión de los sentidos que desaparece al conocer las Ideas."
+    ],
+    "a": 0,
+    "e": "Agustín mantiene el dualismo y la inmortalidad del alma, pero rechaza la preexistencia y la metempsicosis."
+  },
+  {
+    "q": "¿Qué diferencia hay entre libre albedrío y libertad en Agustín?",
+    "o": [
+      "El libre albedrío es querer el verdadero bien; la libertad es poder elegir.",
+      "El libre albedrío es la capacidad de elegir; la libertad, querer el bien.",
+      "Ambos significan lo mismo: actuar según el propio impulso o capricho.",
+      "El libre albedrío desaparece con el pecado original, y la libertad queda intacta."
+    ],
+    "a": 1,
+    "e": "El adicto tiene libre albedrío, pero no es libre, pues su voluntad no le permite hacer lo que le conviene."
+  },
+  {
+    "q": "¿Qué discuten Agustín y Pelagio?",
+    "o": [
+      "Si Cristo es creado por el Padre o es consubstancial con él.",
+      "Si el mal es una sustancia opuesta al bien o una privación.",
+      "Si el ser humano puede obrar bien solo o necesita la gracia.",
+      "Si el mundo es eterno o tuvo un primer instante en el tiempo."
+    ],
+    "a": 2,
+    "e": "Para Agustín la gracia sana y fortalece la voluntad sin anular su libertad ni su responsabilidad."
+  },
+  {
+    "q": "¿Qué concepto de tiempo defiende Agustín?",
+    "o": [
+      "Un tiempo cíclico en el que los acontecimientos se repiten sin fin.",
+      "Un tiempo infinito, anterior a la creación y ajeno a la eternidad divina.",
+      "Un tiempo ilusorio que desaparece cuando el sabio alcanza el éxtasis.",
+      "Un tiempo creado con el mundo y medido en el alma por memoria y espera."
+    ],
+    "a": 3,
+    "e": "La eternidad divina pertenece a un orden distinto del tiempo."
+  },
+  {
+    "q": "¿Qué posición adopta Agustín frente a la idea platónica del gobierno de los sabios?",
+    "o": [
+      "La acepta íntegramente y propone que gobiernen los filósofos.",
+      "La rechaza por completo y niega que la justicia sea criterio político.",
+      "Conserva la justicia como criterio, pero niega que un Estado la realice.",
+      "La limita a la Iglesia, que debe sustituir al Estado en toda la historia."
+    ],
+    "a": 2,
+    "e": "La plenitud solo llegará al final de la historia, no con el gobierno de los sabios."
+  },
+  {
+    "q": "¿Cómo entiende Agustín la historia, frente al pensamiento griego?",
+    "o": [
+      "Como un ciclo que se repite sin fin, igual que los astros.",
+      "Como un proceso lineal con principio, dirección y final.",
+      "Como una caída continua desde una edad dorada hasta la ruina.",
+      "Como un azar sin sentido, que depende de la fortuna de los pueblos."
+    ],
+    "a": 1,
+    "e": "Las dos ciudades conviven mezcladas hasta el desenlace en el que serán separadas."
+  },
+  {
+    "q": "¿Por qué se dice que Agustín asimila a Platón y no solo lo copia?",
+    "o": [
+      "Conserva su estructura, pero lo corrige donde choca con la fe.",
+      "Repite sus tesis sin cambios y añade ejemplos de la Biblia.",
+      "Rechaza todo el platonismo y adopta el aristotelismo de forma completa.",
+      "Sustituye la razón por la fe y anula la distinción entre lo sensible y lo inteligible."
+    ],
+    "a": 0,
+    "e": "Corrige en la creación libre, el conocimiento de verdades eternas, la voluntad y la gracia, el cuerpo y el sentido de la historia."
+  },
+  {
+    "q": "¿Qué hizo Tomás de Aquino con Aristóteles, de modo semejante a Agustín con Platón?",
+    "o": [
+      "Lo rechazó por completo, porque defendía la eternidad del mundo.",
+      "Lo incorporó al cristianismo y lo corrigió donde hacía falta.",
+      "Lo tradujo al latín, pero no lo usó para elaborar su teología.",
+      "Lo sustituyó por Platón, que le parecía más compatible con la fe."
+    ],
+    "a": 1,
+    "e": "Su síntesis surgió tras la llegada de Aristóteles y la condena de algunas tesis suyas en París en 1277."
+  },
+  {
+    "q": "¿Qué son los preámbulos de la fe para Tomás de Aquino?",
+    "o": [
+      "Verdades que solo se conocen por revelación, como la Trinidad.",
+      "Verdades de la ciencia natural, como el estudio del movimiento.",
+      "Verdades reveladas que la razón también alcanza, como la existencia divina.",
+      "Argumentos contradictorios entre la fe y la razón que deben resolverse."
+    ],
+    "a": 2,
+    "e": "Las cinco vías intentan demostrar esa existencia a partir de rasgos del mundo observable."
+  },
+  {
+    "q": "¿Qué significa que la gracia no destruye la naturaleza, sino que la perfecciona?",
+    "o": [
+      "Que la fe sustituye a la razón en todas las verdades naturales.",
+      "Que la razón es suficiente y la gracia carece de papel alguno.",
+      "Que la razón y la fe conducen siempre a ámbitos que no se encuentran.",
+      "Que la fe supera a la razón sin anularla ni contradecirla."
+    ],
+    "a": 3,
+    "e": "Si hay conflicto aparente, hay que revisar el argumento filosófico o la interpretación de lo revelado."
+  },
+  {
+    "q": "¿Qué afirma la navaja de Ockham?",
+    "o": [
+      "Que no deben multiplicarse los entes sin una necesidad que lo justifique.",
+      "Que el mundo depende de Dios para existir, aunque no tenga comienzo.",
+      "Que la razón demuestra la existencia de Dios mediante cinco vías.",
+      "Que la verdad es una y la fe y la razón nunca pueden contradecirse."
+    ],
+    "a": 0,
+    "e": "Se relaciona con su criterio de no admitir más de lo que los argumentos permiten probar."
+  },
+  {
+    "q": "¿Por qué Ockham no cree demostrable que la primera causa sea el Dios único de la fe?",
+    "o": [
+      "Porque dudaba de la existencia de Dios y consideraba irracional la fe.",
+      "Porque pensaba que la fe contradice a la razón en todos los casos.",
+      "Porque aceptaba sin reservas las cinco vías de Tomás de Aquino.",
+      "Porque la conclusión no debe exceder lo que sus premisas establecen."
+    ],
+    "a": 3,
+    "e": "Admitir una primera causa y demostrar que es el Dios de la fe son cosas distintas que requieren una justificación adicional."
+  },
+  {
+    "q": "¿Cómo se diferencian Tomás de Aquino y Ockham en la relación entre fe y razón?",
+    "o": [
+      "Para Tomás llevan a verdades distintas; para Ockham, a la misma verdad.",
+      "Para Tomás llevan a la misma verdad; para Ockham, a verdades distintas.",
+      "Para ambos, la razón no puede alcanzar ninguna verdad sobre Dios.",
+      "Para ambos, la razón demuestra todas las verdades que la fe enseña."
+    ],
+    "a": 1,
+    "e": "Con Ockham los dos caminos dejan de encontrarse en la misma cima y se separan los ámbitos de la fe y la razón."
   }
 ]

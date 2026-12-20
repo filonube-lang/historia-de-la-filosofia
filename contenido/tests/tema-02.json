@@ -2,221 +2,551 @@
   {
     "q": "¿Qué caracteriza la investigación presocrática de la realidad?",
     "o": [
-      "Relacionar observaciones naturales con argumentos racionales.",
-      "Relacionar sucesos naturales con decisiones de los dioses.",
-      "Fundamentar las explicaciones en relatos de héroes antiguos.",
-      "Fundamentar las respuestas en la autoridad de la tradición."
+      "Atribuir el orden del mundo a la acción de los dioses olímpicos.",
+      "Relacionar observaciones de la naturaleza con razonamientos.",
+      "Transmitir relatos tradicionales sin someterlos a ninguna crítica.",
+      "Sustituir la observación por la autoridad de un narrador."
     ],
-    "a": 0,
-    "e": "Los presocráticos buscaron explicaciones apoyadas en la observación de la naturaleza y el razonamiento."
+    "a": 1,
+    "e": "Frente a las explicaciones míticas, los presocráticos buscaron explicaciones racionales apoyadas en la observación de la naturaleza y en el razonamiento."
   },
   {
     "q": "¿Qué significa physis en la reflexión de los primeros filósofos?",
     "o": [
-      "El principio intelectual que organiza las partículas naturales.",
+      "El conjunto de objetos naturales que se pueden observar con los sentidos.",
+      "La razón universal que gobierna el devenir de todas las cosas.",
       "La realidad en su conjunto, entendida como cosmos ordenado.",
-      "El espacio sin materia que permite los movimientos naturales.",
-      "La proporción matemática que define una figura particular."
+      "El principio material único del que proceden todos los seres."
     ],
-    "a": 1,
-    "e": "La physis designa la naturaleza como totalidad: el universo dinámico y sujeto a regularidades."
+    "a": 2,
+    "e": "La physis no se limitaba a un conjunto de objetos naturales: designaba la realidad en su conjunto, el universo o cosmos ordenado."
   },
   {
     "q": "¿Qué busca un pensador cuando investiga el arjé?",
     "o": [
-      "La primera narración que una comunidad conserva del cosmos.",
-      "La apariencia sensible que distingue a cada objeto particular.",
-      "El fundamento último que explica la existencia de las cosas.",
-      "El acontecimiento reciente que modifica un fenómeno concreto."
+      "El fundamento último de la existencia y del comportamiento de las cosas.",
+      "El primer instante en el tiempo en que apareció el universo físico.",
+      "La ley universal que regula el cambio de todas las cosas naturales.",
+      "El conjunto de elementos observables que componen la naturaleza."
     ],
-    "a": 2,
-    "e": "El arjé no es solo lo primero en el tiempo: es el fundamento de la existencia y el comportamiento de las cosas."
+    "a": 0,
+    "e": "El arjé significa principio u origen, pero no solo lo primero en el tiempo: es el fundamento último que explica la existencia y el comportamiento de todas las cosas."
   },
   {
     "q": "Un filósofo propone que la diversidad natural procede de un mismo fundamento. ¿Cómo se clasifica esta propuesta?",
     "o": [
-      "Como una explicación pluralista de principios permanentes.",
-      "Como una explicación atomista de partículas en el vacío.",
-      "Como una explicación mítica de genealogías entre divinidades.",
-      "Como una explicación monista de un principio fundamental."
+      "Como una explicación pluralista, que admite varios principios eternos.",
+      "Como una explicación atomista, que reduce todo a átomos y vacío.",
+      "Como una explicación mítica, que atribuye el origen a los dioses.",
+      "Como una explicación monista, que reconoce un único principio."
     ],
     "a": 3,
-    "e": "El monismo afirma que la realidad tiene un único principio fundamental."
+    "e": "Tales, Anaximandro y Anaxímenes compartían la convicción de que la realidad tiene un único principio fundamental, por eso sus teorías se agrupan bajo el nombre de monismo."
   },
   {
     "q": "¿Qué observaciones apoyaban la elección del agua como arjé por Tales?",
     "o": [
-      "Su presencia en la vida y su capacidad de adoptar distintos estados.",
-      "Su estructura numérica y su capacidad de expresar proporciones.",
-      "Su carácter indeterminado y su independencia de lo perceptible.",
-      "Su naturaleza indivisible y su movimiento en espacios sin materia."
+      "Su presencia en los procesos vitales y su capacidad de adoptar distintos estados.",
+      "Su carácter indeterminado, infinito y distinto de cualquier elemento concreto.",
+      "Su capacidad de condensarse y rarefactarse para formar otras sustancias.",
+      "Su relación con las proporciones numéricas que ordenan el cosmos."
     ],
     "a": 0,
-    "e": "Tales vinculó su propuesta a la presencia del agua en los procesos vitales y a sus diferentes estados."
+    "e": "Para Tales el agua era el fundamento de toda transformación: su presencia en los procesos vitales y su capacidad de adoptar distintos estados justificaban su papel como principio."
   },
   {
     "q": "¿Por qué Anaximandro propuso un principio indeterminado?",
     "o": [
-      "Porque los cambios dependían de la condensación de un elemento.",
-      "Porque los elementos concretos mantenían oposiciones entre sí.",
-      "Porque las propiedades sensibles procedían de posiciones atómicas.",
-      "Porque las relaciones matemáticas constituían la forma del cosmos."
+      "Porque el agua no explicaba el cambio de los seres vivos.",
+      "Porque el aire no podía adoptar distintos estados físicos.",
+      "Porque los elementos determinados se oponen entre sí.",
+      "Porque un principio material solo podía ser percibido por los sentidos."
     ],
-    "a": 1,
-    "e": "Consideró que ningún elemento determinado podía ser el principio de todos los demás, pues los elementos se oponen entre sí."
+    "a": 2,
+    "e": "Anaximandro consideró que ningún elemento concreto podía ser principio de todas las cosas, ya que los elementos determinados se oponen entre sí."
   },
   {
     "q": "¿Qué distingue al ápeiron de un elemento natural concreto?",
     "o": [
-      "Es una mezcla de cuatro raíces sometidas a fuerzas opuestas.",
-      "Es un conjunto de semillas con propiedades cualitativas distintas.",
-      "Es un principio indefinido que no se observa como una sustancia.",
-      "Es una estructura numérica que expresa proporciones armónicas."
+      "Es un elemento material concreto que se identifica con el aire.",
+      "Es una inteligencia cósmica que ordena el movimiento de las semillas.",
+      "Es un vacío en el que se mueven partículas indivisibles.",
+      "Es un principio indefinido e infinito que no se observa como sustancia."
     ],
-    "a": 2,
-    "e": "El ápeiron es indefinido, infinito e indeterminado: una realidad conceptual, no una sustancia observable."
+    "a": 3,
+    "e": "El ápeiron es un principio indefinido, infinito e indeterminado: una realidad conceptual que engloba y supera a los elementos concretos."
   },
   {
     "q": "En la teoría de Anaxímenes, ¿cómo aparecen sustancias más densas?",
     "o": [
-      "Por el predominio de semillas distintas dentro de una mezcla.",
-      "Por la separación de las raíces bajo la acción de una fuerza.",
-      "Por la modificación del orden de los átomos dentro del vacío.",
-      "Por la condensación del aire que constituye el principio común."
+      "Por la mezcla del amor y el odio entre cuatro raíces eternas.",
+      "Por la condensación del aire, que es el principio común.",
+      "Por la combinación de átomos distintos en forma y tamaño.",
+      "Por la lucha de contrarios que mantiene el fuego en movimiento."
     ],
-    "a": 3,
-    "e": "Anaxímenes explica las diferencias mediante condensación y rarefacción del aire; la condensación produce sustancias más densas."
+    "a": 1,
+    "e": "Según Anaxímenes, cuando el aire se condensa da lugar a sustancias más densas y cuando se rarefacta se transforma en fuego."
   },
   {
     "q": "Un investigador busca comprender la armonía natural mediante proporciones. ¿Qué enfoque presocrático está aplicando?",
     "o": [
-      "El pitagórico, centrado en relaciones y estructuras numéricas.",
-      "El milesio de Tales, centrado en transformaciones del agua.",
-      "El de Empédocles, centrado en mezclas de cuatro raíces.",
-      "El atomista, centrado en choques y disposiciones de partículas."
+      "El de Tales, que busca un principio material como el agua.",
+      "El de Heráclito, que sitúa el cambio continuo en el centro de la realidad.",
+      "El de Parménides, que sostiene que el ser es inmóvil e indivisible.",
+      "El pitagórico, que explica lo real por estructuras numéricas."
     ],
-    "a": 0,
-    "e": "Los pitagóricos destacan la forma, las proporciones y las relaciones matemáticas como fundamento de la naturaleza."
+    "a": 3,
+    "e": "Los pitagóricos afirmaron que el arjé es el número: la naturaleza está organizada de manera armónica y puede comprenderse mediante relaciones matemáticas."
   },
   {
     "q": "¿Cómo concilia Heráclito la transformación continua con el orden del cosmos?",
     "o": [
-      "Mediante un ser indivisible que excluye las transformaciones.",
       "Mediante un logos universal que regula el devenir del conjunto.",
-      "Mediante un Nous externo que organiza semillas diferenciadas.",
-      "Mediante unas raíces inalterables que se mezclan por el amor."
+      "Mediante un ser inmóvil que no admite generación ni destrucción.",
+      "Mediante un principio indeterminado del que surgen los contrarios.",
+      "Mediante una inteligencia no material que ordena las semillas."
     ],
-    "a": 1,
-    "e": "El devenir está regido por el logos, razón o ley universal que mantiene la armonía del cosmos."
+    "a": 0,
+    "e": "El devenir está regido por el logos, una razón o ley universal. El mundo es un equilibrio dinámico, no una realidad desordenada."
   },
   {
     "q": "¿Qué función cumple el fuego en la explicación de Heráclito presentada en el material?",
     "o": [
-      "Designa el espacio carente de materia que permite los choques.",
-      "Describe la sustancia inmóvil que permanece ajena al devenir.",
-      "Representa la transformación continua y la tensión de contrarios.",
-      "Identifica la inteligencia que ordena las partículas del universo."
+      "Es el principio material único que explica todo por condensación.",
+      "Es una de las cuatro raíces que el amor une y el odio separa.",
+      "Simboliza la transformación continua y la lucha de contrarios.",
+      "Es la prueba de que el cambio es una apariencia de los sentidos."
     ],
     "a": 2,
-    "e": "El fuego representa simbólicamente la transformación continua y la lucha de contrarios, motor del cambio."
+    "e": "El fuego expresa la transformación continua y encarna la lucha de contrarios, que para Heráclito es el motor del cambio."
   },
   {
     "q": "¿Por qué Parménides rechaza que algo comience a ser o deje de ser?",
     "o": [
-      "Porque las variaciones proceden de la rarefacción del aire.",
-      "Porque las cosas incluyen porciones de todas las semillas.",
-      "Porque los cambios obedecen al equilibrio entre contrarios.",
-      "Porque esos procesos implicarían admitir un paso al no-ser."
+      "Porque los sentidos muestran que nada se transforma en realidad.",
+      "Porque implicaría un paso del ser al no-ser, que no existe.",
+      "Porque el vacío impide que los átomos puedan combinarse.",
+      "Porque el cambio es siempre producto de la voluntad de los dioses."
     ],
-    "a": 3,
-    "e": "La generación y la destrucción supondrían un tránsito entre ser y no-ser; Parménides afirma que el no-ser no existe."
+    "a": 1,
+    "e": "Si algo es, no puede dejar de ser, porque pasaría al no-ser; y nada puede comenzar a ser, porque antes no era. El no-ser no existe."
   },
   {
     "q": "Un observador percibe movimiento, pero quiere conocer la realidad verdadera desde la perspectiva de Parménides. ¿Qué criterio debe seguir?",
     "o": [
-      "La razón que capta el ser frente a las apariencias sensibles.",
-      "Los sentidos que muestran el devenir frente a la permanencia.",
-      "La proporción que organiza números frente a elementos materiales.",
-      "La mezcla que produce diversidad frente a principios indivisibles."
-    ],
-    "a": 0,
-    "e": "Parménides atribuye a la razón el conocimiento de la verdadera realidad y desconfía de la diversidad y el movimiento sensibles."
-  },
-  {
-    "q": "¿Qué papel desempeñaron las paradojas de Zenón en el debate presocrático?",
-    "o": [
-      "Explicar las diferencias naturales mediante procesos del aire.",
-      "Defender la imposibilidad lógica del movimiento mediante argumentos.",
-      "Mostrar el origen de las cosas mediante genealogías de divinidades.",
-      "Describir el orden natural mediante la acción de una inteligencia."
+      "La experiencia sensible, que muestra el devenir de las cosas.",
+      "La razón, que capta el ser frente a las apariencias sensibles.",
+      "La observación de los ciclos naturales de los astros y las estaciones.",
+      "La proporción numérica que ordena el cosmos."
     ],
     "a": 1,
-    "e": "Zenón formuló paradojas que pretendían demostrar la imposibilidad lógica del movimiento."
+    "e": "Parménides confía en la razón y desconfía de los sentidos: la diversidad y el movimiento son apariencias engañosas y la verdadera realidad solo la capta el pensamiento."
+  },
+  {
+    "q": "¿Qué papel desempeñaron las paradojas de Zenón de Elea?",
+    "o": [
+      "Pretendían demostrar que el movimiento es lógicamente imposible.",
+      "Servían para probar que el cambio es la esencia de la realidad.",
+      "Apoyaban la existencia del vacío entre los átomos en movimiento.",
+      "Mostraban que la realidad se compone de partículas infinitas."
+    ],
+    "a": 0,
+    "e": "Zenón, discípulo de Parménides, reforzó la problemática con paradojas que pretendían demostrar la imposibilidad lógica del movimiento."
   },
   {
     "q": "¿Qué solución general ofrecieron los pluralistas al problema del cambio?",
     "o": [
-      "Un fundamento que modifica su naturaleza para producir cada cosa.",
-      "Un ser que rechaza la multiplicidad percibida mediante los sentidos.",
+      "Un único principio material que se transforma por condensación.",
+      "Un ser único, inmóvil e indivisible que excluye el cambio.",
       "Varios principios permanentes que se combinan y se separan.",
-      "Un proceso que sustituye la permanencia por la lucha de contrarios."
+      "Un devenir continuo regido por la lucha de contrarios."
     ],
     "a": 2,
-    "e": "Los pluralistas explican el cambio como reorganización de principios eternos e inmutables."
+    "e": "Los pluralistas afirmaron que la realidad está compuesta por varios principios eternos e inmutables, cuya combinación y separación explica la diversidad y el movimiento."
   },
   {
     "q": "¿Qué conjunto corresponde a las cuatro raíces de Empédocles?",
     "o": [
-      "Agua, ápeiron, aire y número.",
-      "Tierra, semillas, fuego y vacío.",
-      "Aire, átomos, agua y Nous.",
+      "Agua, aire, fuego y número.",
+      "Tierra, agua, fuego y átomos.",
+      "Agua, aire, vacío y semillas.",
       "Tierra, agua, aire y fuego."
     ],
     "a": 3,
-    "e": "Las cuatro raíces son tierra, agua, aire y fuego: no se generan ni se destruyen."
+    "e": "Empédocles propuso cuatro elementos fundamentales, a los que llamó raíces: tierra, agua, aire y fuego."
   },
   {
     "q": "¿Qué relación entre fuerzas y procesos corresponde a Empédocles?",
     "o": [
-      "El amor reúne las raíces y el odio las separa.",
-      "El amor condensa el aire y el odio lo rarefacta.",
-      "El amor ordena las semillas y el odio las genera.",
-      "El amor mueve los átomos y el odio los destruye."
+      "El odio reúne las raíces y el amor las separa.",
+      "El Nous reúne las semillas y el vacío las separa.",
+      "La condensación reúne las raíces y la rarefacción las separa.",
+      "El amor reúne las raíces y el odio las separa."
     ],
-    "a": 0,
-    "e": "El amor une los elementos y el odio los separa; las raíces permanecen y sus mezclas producen los seres naturales."
+    "a": 3,
+    "e": "El cambio se explica por la acción de dos fuerzas opuestas: el amor, que une los elementos, y el odio, que los separa."
   },
   {
     "q": "En la teoría de Anaxágoras, ¿qué explica la apariencia determinada de una cosa?",
     "o": [
-      "La proporción armónica entre relaciones numéricas abstractas.",
-      "El predominio de unas semillas en una mezcla que contiene otras.",
-      "La condensación del aire en un proceso continuo de transformación.",
-      "El enfrentamiento entre contrarios en un devenir representado por fuego."
+      "La presencia de una única clase de semillas que excluye a todas las demás.",
+      "La forma, el tamaño y la posición de átomos cualitativamente iguales.",
+      "El predominio de unas semillas en una mezcla con porciones de todas.",
+      "La acción del amor y el odio sobre las cuatro raíces."
     ],
-    "a": 1,
-    "e": "En cada cosa hay una porción de todas las demás, pero unas semillas predominan y determinan su apariencia."
+    "a": 2,
+    "e": "En cada cosa hay una porción de todas las demás, pero una predomina y determina su apariencia."
   },
   {
     "q": "¿Qué distingue al Nous de las semillas en la explicación de Anaxágoras?",
     "o": [
-      "Es una raíz material que interviene en las mezclas de elementos.",
-      "Es un espacio sin cuerpo que permite desplazarse a las partículas.",
       "Es una inteligencia no material que organiza su movimiento.",
-      "Es un elemento indeterminado que origina los contrarios naturales."
+      "Es una semilla más, aunque de mayor tamaño que las otras.",
+      "Es una fuerza que une los elementos y se opone al odio.",
+      "Es un principio material indefinido que contiene todas las cosas."
     ],
-    "a": 2,
-    "e": "El Nous es una inteligencia cósmica no material que organiza el movimiento de las semillas."
+    "a": 0,
+    "e": "El Nous no es material y actúa como principio racional que explica el orden del universo."
   },
   {
     "q": "¿Por qué el vacío es necesario en la teoría de Leucipo y Demócrito?",
     "o": [
-      "Porque proporciona la inteligencia que organiza las partículas.",
-      "Porque produce las cualidades propias de cada clase de átomo.",
-      "Porque transforma el no-ser en nuevos elementos materiales.",
-      "Porque permite que los átomos se muevan y se combinen."
+      "Porque demuestra que el no-ser es más real que los átomos.",
+      "Porque permite que los átomos se muevan, choquen y se combinen.",
+      "Porque ocupa el lugar de la inteligencia que ordena el cosmos.",
+      "Porque explica que los átomos sean cualitativamente distintos."
+    ],
+    "a": 1,
+    "e": "Para que los átomos puedan moverse, chocar y combinarse es necesario un espacio carente de materia."
+  },
+  {
+    "q": "¿Entre qué siglos desarrollaron sus reflexiones los presocráticos?",
+    "o": [
+      "Entre los siglos VIII y VII a. C.",
+      "Entre los siglos VI y V a. C.",
+      "Entre los siglos IV y III a. C.",
+      "Entre los siglos XII y IX a. C."
+    ],
+    "a": 1,
+    "e": "Los presocráticos desarrollaron sus reflexiones entre los siglos VI y V a. C. y marcaron un punto de inflexión decisivo en la historia de la filosofía."
+  },
+  {
+    "q": "¿Qué comparten Tales, Anaximandro y Anaxímenes, los filósofos de Mileto?",
+    "o": [
+      "La creencia de que el principio de todo es siempre un elemento perceptible.",
+      "La defensa de que el cambio es una apariencia engañosa de los sentidos.",
+      "La convicción de que la realidad tiene un único principio fundamental.",
+      "La explicación de que la realidad se compone de átomos y de vacío."
+    ],
+    "a": 2,
+    "e": "A pesar de las diferencias entre sus propuestas, los tres compartían la convicción de que la realidad tiene un único principio; por eso se habla de monismo."
+  },
+  {
+    "q": "¿En qué se diferencian las propuestas de Tales y de Anaximandro?",
+    "o": [
+      "Tales lo identifica con el agua; Anaximandro, con algo indeterminado.",
+      "Tales propone un principio indeterminado; Anaximandro, el agua.",
+      "Tales defiende varios principios; Anaximandro, un único principio material.",
+      "Tales propone el número; Anaximandro, el aire en sus distintos estados."
+    ],
+    "a": 0,
+    "e": "Tales sostuvo que el arjé es el agua. Su discípulo Anaximandro dio un paso hacia la abstracción: propuso el ápeiron, indefinido, infinito e indeterminado."
+  },
+  {
+    "q": "¿Qué recupera Anaxímenes respecto de Anaximandro?",
+    "o": [
+      "Un principio indeterminado, frente al agua que defendía Tales.",
+      "Un principio numérico, frente a los elementos materiales de Mileto.",
+      "Un principio intelectual, frente a los procesos naturales de cambio.",
+      "Un principio material concreto, el aire, frente al ápeiron indeterminado."
     ],
     "a": 3,
-    "e": "Los atomistas admiten el vacío como ausencia de cuerpo, necesaria para el movimiento, los choques y las combinaciones de átomos."
+    "e": "Anaxímenes recuperó un principio material concreto, el aire, pero añadió un elemento explicativo nuevo: los procesos de condensación y rarefacción."
+  },
+  {
+    "q": "¿Qué aportó Anaxímenes a la explicación del cambio dentro del monismo?",
+    "o": [
+      "Explicar las diferencias entre las cosas por condensación y rarefacción del aire.",
+      "Explicar el cambio por la mezcla de elementos eternos movidos por fuerzas opuestas.",
+      "Explicar el cambio por la reordenación de átomos que se mueven en el vacío.",
+      "Explicar el cambio como una lucha de contrarios regulada por el logos."
+    ],
+    "a": 0,
+    "e": "Esta explicación permitía comprender el cambio de manera continua y gradual: el aire permanecía y sus modificaciones explicaban la diversidad del mundo."
+  },
+  {
+    "q": "¿En qué se diferencian los milesios y los pitagóricos?",
+    "o": [
+      "Los milesios defendían el número; los pitagóricos, un principio material.",
+      "Los milesios negaban el cambio; los pitagóricos lo situaban en el centro.",
+      "Los milesios buscaban un principio material; los pitagóricos, uno formal.",
+      "Los milesios defendían varios principios; los pitagóricos, uno solo: el agua."
+    ],
+    "a": 2,
+    "e": "Frente a los milesios, los pitagóricos afirmaron que lo fundamental no es la materia, sino la forma, la proporción y la relación."
+  },
+  {
+    "q": "¿Qué sostienen los pitagóricos al afirmar que el arjé es el número?",
+    "o": [
+      "Que la realidad es solo un instrumento para contar y describir cantidades.",
+      "Que la realidad es un flujo continuo en el que no hay proporción alguna.",
+      "Que la realidad es una mezcla de semillas cualitativamente distintas.",
+      "Que la realidad es una estructura ordenada accesible mediante la matemática."
+    ],
+    "a": 3,
+    "e": "Las proporciones numéricas no son un simple instrumento para describir la realidad, sino el principio que la estructura y la hace posible."
+  },
+  {
+    "q": "¿Qué ampliación del problema de la realidad supuso el principio pitagórico?",
+    "o": [
+      "El principio último pasó de ser una estructura formal a ser una sustancia material.",
+      "El principio último pasó de ser una sustancia material a ser una estructura formal.",
+      "El principio último pasó de ser permanente a ser un cambio sin orden.",
+      "El principio último pasó de ser único a ser un conjunto de átomos."
+    ],
+    "a": 1,
+    "e": "El principio último ya no era una sustancia material, sino una estructura formal que da orden al conjunto de lo existente."
+  },
+  {
+    "q": "¿Qué distingue a Heráclito de los filósofos anteriores?",
+    "o": [
+      "Busca bajo el cambio un principio estable que permanezca siempre.",
+      "Niega que el cambio exista y defiende un ser único e inmutable.",
+      "Explica la realidad solo mediante relaciones matemáticas y proporciones.",
+      "Pone el cambio mismo en el centro de la realidad, no un principio fijo."
+    ],
+    "a": 3,
+    "e": "Frente a quienes buscaban un principio estable bajo el cambio, Heráclito situó el cambio mismo en el centro de la realidad: «todo fluye»."
+  },
+  {
+    "q": "¿Cómo conciben el cambio Heráclito y Parménides?",
+    "o": [
+      "Para Heráclito el cambio es imposible; para Parménides es la realidad misma.",
+      "Para Heráclito el cambio es la realidad misma; para Parménides es imposible.",
+      "Ambos lo explican mediante la combinación de elementos permanentes.",
+      "Ambos lo reducen a un engaño que se produce solo en la razón."
+    ],
+    "a": 1,
+    "e": "Heráclito afirmaba que la realidad es cambio; Parménides, la respuesta más radical, sostuvo que el cambio es imposible."
+  },
+  {
+    "q": "¿Qué considera apariencia cada uno de estos dos filósofos?",
+    "o": [
+      "Heráclito, la estabilidad de las cosas; Parménides, el cambio y la pluralidad.",
+      "Heráclito, el cambio de las cosas; Parménides, la estabilidad del ser.",
+      "Ambos consideran que el cambio es lo único que los sentidos muestran con verdad.",
+      "Ambos consideran que la estabilidad es lo único que la razón puede negar."
+    ],
+    "a": 0,
+    "e": "Para Heráclito, la estabilidad que creemos percibir es una apariencia producida por los sentidos. Para Parménides, la diversidad y el movimiento son apariencias engañosas."
+  },
+  {
+    "q": "¿Qué rasgos atribuye Parménides al ser?",
+    "o": [
+      "Es múltiple, eterno, ingenerado, móvil y divisible.",
+      "Es único, cambiante, engendrado, móvil y divisible.",
+      "Es único, eterno, ingenerado, inmóvil e indivisible.",
+      "Es múltiple, perecedero, cambiante, inmóvil y compuesto."
+    ],
+    "a": 2,
+    "e": "El ser no admite multiplicidad ni cambio: es único, eterno, ingenerado, inmóvil e indivisible."
+  },
+  {
+    "q": "¿Qué consecuencia se deriva de la tesis «el ser es y el no-ser no es»?",
+    "o": [
+      "Se hace necesario admitir el vacío entre las partículas.",
+      "Se excluye toda generación, destrucción o movimiento.",
+      "Se debe aceptar que todo fluye como el agua de un río.",
+      "Se pueden explicar los cambios mediante el amor y el odio."
+    ],
+    "a": 1,
+    "e": "Si el no-ser no existe, nada puede nacer ni perecer, y el ser queda sin generación, destrucción ni movimiento."
+  },
+  {
+    "q": "¿Qué dificultad plantea aceptar la filosofía de Parménides?",
+    "o": [
+      "Obliga a negar la realidad del cambio y de la pluralidad.",
+      "Obliga a admitir un principio indeterminado e infinito.",
+      "Obliga a explicar el mundo sin el uso de la razón.",
+      "Obliga a reducir toda la realidad a relaciones numéricas."
+    ],
+    "a": 0,
+    "e": "Aceptar a Parménides implica negar el cambio y la pluralidad, lo que genera enormes dificultades para explicar la experiencia cotidiana."
+  },
+  {
+    "q": "¿Qué tensión muestra el debate entre Heráclito y Parménides?",
+    "o": [
+      "El cambio es una ilusión y la razón lo confirma con claridad.",
+      "La razón exige que todo cambie por completo para ser conocido.",
+      "La experiencia muestra un ser inmóvil y la razón un devenir continuo.",
+      "El cambio es evidente, pero la razón exige algo que permanezca."
+    ],
+    "a": 3,
+    "e": "Si todo cambiara absolutamente, nada podría ser pensado ni conocido: de ahí la tensión entre experiencia y razón."
+  },
+  {
+    "q": "¿Cómo aceptan los pluralistas la exigencia de Parménides de que lo real no nace ni perece?",
+    "o": [
+      "Aceptando que el cambio consiste en pasar del ser al no-ser.",
+      "Negando la permanencia y afirmando un devenir absoluto.",
+      "Entendiendo el cambio como reorganización de elementos permanentes.",
+      "Rechazando la razón y defendiendo solo la experiencia sensible."
+    ],
+    "a": 2,
+    "e": "El cambio ya no consistía en el paso del ser al no-ser, sino en la reorganización de elementos permanentes."
+  },
+  {
+    "q": "¿Qué diferencia hay entre los principios de Empédocles y los de Anaxágoras?",
+    "o": [
+      "Empédocles propone infinitas semillas distintas; Anaxágoras, cuatro raíces eternas.",
+      "Empédocles propone átomos y vacío; Anaxágoras, números y proporciones.",
+      "Empédocles propone cuatro raíces; Anaxágoras, infinitas semillas distintas.",
+      "Ambos proponen un único elemento material que cambia de forma."
+    ],
+    "a": 2,
+    "e": "Empédocles habló de cuatro raíces (tierra, agua, aire y fuego) y Anaxágoras de una cantidad infinita de partículas diminutas, las semillas u homeomerías."
+  },
+  {
+    "q": "¿Qué explica el orden del cambio en Empédocles y en Anaxágoras?",
+    "o": [
+      "En Empédocles, el Nous; en Anaxágoras, el amor y el odio.",
+      "En ambos, la necesidad de los choques entre átomos.",
+      "En ambos, un logos universal que regula el devenir.",
+      "En Empédocles, el amor y el odio; en Anaxágoras, el Nous."
+    ],
+    "a": 3,
+    "e": "Empédocles recurre a dos fuerzas opuestas, el amor y el odio; Anaxágoras introduce una inteligencia cósmica, el Nous."
+  },
+  {
+    "q": "¿Qué novedad introduce Anaxágoras en la explicación de la naturaleza?",
+    "o": [
+      "Una explicación que solo recurre a movimientos materiales y choques.",
+      "Un principio intelectual explícito que ordena las semillas.",
+      "Una reducción de la realidad a proporciones numéricas y armonía.",
+      "Una negación de que existan partículas elementales y eternas."
+    ],
+    "a": 1,
+    "e": "Con el Nous, Anaxágoras incorporó por primera vez un principio intelectual explícito en la explicación de la naturaleza."
+  },
+  {
+    "q": "¿Cómo respeta Anaxágoras el principio parmenídeo de que nada surge de la nada?",
+    "o": [
+      "El cambio es combinación y separación de semillas, no creación.",
+      "Declarando que el cambio no existe y es una mera apariencia de los sentidos.",
+      "Afirmando que las semillas nacen y mueren con cada cosa.",
+      "Sustituyendo las semillas por un único principio indeterminado."
+    ],
+    "a": 0,
+    "e": "El cambio no consiste en la creación o destrucción de las semillas, sino en su combinación y separación."
+  },
+  {
+    "q": "¿En qué se diferencian los atomistas de los pluralistas anteriores?",
+    "o": [
+      "Añaden una inteligencia cósmica que ordena el movimiento de los átomos.",
+      "Recurren al amor y al odio como fuerzas cósmicas que unen y separan los elementos.",
+      "Niegan que existan partículas permanentes y eternas.",
+      "Explican todo con materia y movimiento, sin fuerzas ni inteligencia ordenadora."
+    ],
+    "a": 3,
+    "e": "Frente a los pluralistas anteriores, que aún recurrían a fuerzas cósmicas o a una inteligencia ordenadora, los atomistas explicaron la realidad solo con elementos materiales y sus movimientos."
+  },
+  {
+    "q": "¿Cómo son los átomos según Leucipo y Demócrito?",
+    "o": [
+      "Divisibles, perecederos y cualitativamente distintos entre sí.",
+      "Indivisibles, cambiantes y con cualidades propias.",
+      "Indivisibles, eternos, inmutables y cualitativamente iguales.",
+      "Eternos, pero con color, sabor y temperatura propios."
+    ],
+    "a": 2,
+    "e": "Los átomos son partículas indivisibles, eternas e inmutables, y son cualitativamente iguales entre sí."
+  },
+  {
+    "q": "¿En qué se diferencian los átomos entre sí?",
+    "o": [
+      "En su color, sabor y temperatura propios.",
+      "En su forma, tamaño, orden y posición.",
+      "En el predominio de unas cualidades sobre otras.",
+      "En el amor o el odio que los une o los separa."
+    ],
+    "a": 1,
+    "e": "A partir de diferencias cuantitativas se explica la variedad cualitativa del mundo sensible."
+  },
+  {
+    "q": "¿Cómo explican los atomistas las propiedades sensibles, como el color o el sabor?",
+    "o": [
+      "Resultan de la disposición de los átomos y de su relación con los sentidos.",
+      "Pertenecen a los átomos en sí mismos, como cualidades propias de cada uno.",
+      "Dependen de la acción ordenadora de una inteligencia cósmica.",
+      "Son cualidades de las semillas que predominan en cada cosa."
+    ],
+    "a": 0,
+    "e": "Las propiedades que percibimos no pertenecen a las cosas en sí mismas, sino que resultan de la disposición de los átomos y de su interacción con nuestros sentidos."
+  },
+  {
+    "q": "¿Por qué resultaba problemática la afirmación del vacío para la tradición filosófica griega?",
+    "o": [
+      "Porque la tradición influida por Parménides negaba el no-ser.",
+      "Porque contradecía la existencia de átomos indivisibles y eternos.",
+      "Porque exigía una inteligencia que ordenara el espacio vacío.",
+      "Porque impedía que los átomos pudieran moverse y chocar."
+    ],
+    "a": 0,
+    "e": "Los atomistas sostuvieron que el vacío, entendido como ausencia de cuerpo, es tan necesario como los propios átomos."
+  },
+  {
+    "q": "¿Cómo se concibe el universo en la teoría atomista?",
+    "o": [
+      "Como un sistema dirigido por una inteligencia hacia un fin determinado.",
+      "Como un sistema sometido a fuerzas cósmicas de atracción y repulsión.",
+      "Como un sistema en el que todo cambio es una apariencia de los sentidos.",
+      "Como un sistema regido por leyes necesarias, sin finalidad externa."
+    ],
+    "a": 3,
+    "e": "No hay un orden impuesto desde fuera ni una inteligencia que dirija los procesos: todo sucede por el movimiento eterno de los átomos y por sus choques."
+  },
+  {
+    "q": "Un pensador sostiene que el cambio consiste en reordenar partículas eternas que ya existen. ¿Con qué exigencia de Parménides es compatible su postura?",
+    "o": [
+      "Con que el cambio no existe en ningún sentido.",
+      "Con que el ser es único, inmóvil e indivisible.",
+      "Con que lo real no nace ni perece.",
+      "Con que los sentidos muestran la verdadera realidad."
+    ],
+    "a": 2,
+    "e": "Los atomistas respetan la exigencia parmenídea de permanencia del ser: el cambio es la reordenación de átomos que ya existen, no la aparición o desaparición de lo real."
+  },
+  {
+    "q": "Un estudiante afirma que, si todo cambiara absolutamente, no podríamos conocer nada. ¿Qué tensión presocrática ilustra su observación?",
+    "o": [
+      "La tensión entre el monismo de los milesios y el atomismo materialista.",
+      "La tensión entre la experiencia del cambio y la exigencia de permanencia.",
+      "La tensión entre el mito y el logos en la explicación del cosmos.",
+      "La tensión entre el número y el agua como principios materiales."
+    ],
+    "a": 1,
+    "e": "Esta tensión entre experiencia y razón se convirtió en un desafío central para la filosofía posterior."
+  },
+  {
+    "q": "¿Qué convicción compartieron todos los presocráticos, pese a sus diferencias?",
+    "o": [
+      "Que el principio de todo es siempre una sustancia material observable.",
+      "Que el cambio es una apariencia sin ninguna realidad en la naturaleza.",
+      "Que el mundo posee un orden racional que la razón humana puede comprender.",
+      "Que la naturaleza obedece a la voluntad cambiante de los dioses."
+    ],
+    "a": 2,
+    "e": "Desde los monistas hasta los atomistas, todos compartieron la convicción de que el mundo posee un orden racional que puede ser comprendido por la razón."
+  },
+  {
+    "q": "¿Qué supone el ápeiron de Anaximandro respecto del agua de Tales?",
+    "o": [
+      "Un retroceso al mito: el principio vuelve a ser una divinidad.",
+      "Un paso hacia el materialismo: el principio pasa a ser un átomo.",
+      "Un cambio de asunto: del origen del cosmos al conocimiento humano.",
+      "Un paso hacia una mayor abstracción: el principio ya no es algo perceptible."
+    ],
+    "a": 3,
+    "e": "Con el ápeiron, Anaximandro mostró que el arjé no tenía por qué identificarse con algo directamente perceptible."
   }
 ]

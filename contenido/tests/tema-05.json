@@ -1,222 +1,552 @@
 [
   {
-    "q": "¿Qué distingue la investigación ética de la descripción de costumbres?",
+    "q": "¿Qué distingue la investigación ética de la simple descripción de costumbres?",
     "o": [
-      "Enumera conductas frecuentes",
-      "Pregunta cómo debemos vivir",
-      "Registra cambios lingüísticos",
-      "Clasifica leyes vigentes"
+      "Justifica qué hace buena una vida y por qué conviene elegirla.",
+      "Registra las costumbres de cada sociedad sin valorarlas nunca.",
+      "Expresa las preferencias personales de quien investiga el asunto.",
+      "Enumera los bienes que la mayoría de los ciudadanos persigue."
     ],
-    "a": 1,
-    "e": "La ética busca razones para preferir unas formas de vida a otras."
+    "a": 0,
+    "e": "Responder a cómo vivir bien exige algo más que identificar costumbres o expresar preferencias: se trata de justificar qué hace buena una vida y por qué merece la pena elegirla."
   },
   {
     "q": "¿Qué significa areté en su sentido general?",
     "o": [
-      "Excelencia",
-      "Satisfacción",
-      "Obediencia",
-      "Prestigio"
+      "Obediencia: el cumplimiento fiel de las órdenes de la ciudad.",
+      "Placer: el estado agradable que acompaña a los deseos cumplidos.",
+      "Excelencia: la cualidad que permite realizar bien una función.",
+      "Riqueza: la posesión de bienes que garantiza la independencia."
     ],
-    "a": 0,
-    "e": "La virtud consiste en desarrollar bien las capacidades propias."
+    "a": 2,
+    "e": "La areté suele traducirse como virtud o excelencia; designa la cualidad que permite realizar bien una función."
   },
   {
     "q": "¿Por qué una tarde agradable no basta para hablar de eudaimonía?",
     "o": [
-      "Requiere ausencia de placer",
-      "Equivale a recibir honores",
-      "Depende de una emoción intensa",
-      "Se valora una vida en su conjunto"
+      "Porque la eudaimonía consiste en una emoción agradable y pasajera.",
+      "Porque la eudaimonía se valora en una vida considerada en su conjunto.",
+      "Porque la eudaimonía solo se alcanza mediante honores concedidos en público.",
+      "Porque la eudaimonía exige eliminar todos los placeres del cuerpo."
     ],
-    "a": 3,
-    "e": "La felicidad griega alude a vivir bien de manera plena."
+    "a": 1,
+    "e": "La eudaimonía no es una emoción ni un estado de ánimo pasajero: remite a una vida lograda, a vivir y obrar bien. Un momento favorable no basta para juzgar toda una existencia."
   },
   {
-    "q": "¿Por qué Sócrates pide definir la valentía tras escuchar varios ejemplos?",
+    "q": "¿Por qué Sócrates pide definir la valentía tras escuchar varios ejemplos de acciones valientes?",
     "o": [
-      "Desea reunir más anécdotas",
-      "Prefiere la costumbre al razonamiento",
-      "Busca el criterio común a todos",
-      "Quiere medir la fuerza física"
+      "Porque prefiere ejemplos concretos, pues la valentía depende de cada caso.",
+      "Porque quiere enseñar a persuadir mejor a los jueces de la ciudad.",
+      "Porque pretende demostrar que la valentía es una mera convención.",
+      "Porque busca el criterio común a todas las acciones valientes."
     ],
-    "a": 2,
-    "e": "Una definición permite reconocer la virtud en situaciones nuevas."
+    "a": 3,
+    "e": "Sócrates no se conforma con ejemplos de acciones valientes o justas: busca comprender qué es la valentía o la justicia."
   },
   {
     "q": "¿Cómo explica Sócrates una elección perjudicial?",
     "o": [
-      "Se conoce plenamente el bien y se rechaza",
-      "La razón carece de función moral",
-      "Se confunde un mal con un bien",
-      "Toda elección depende del azar"
+      "Se elige el mal sabiendo que perjudica al propio alma.",
+      "Se obedece una ley de la ciudad contra el propio juicio.",
+      "Se actúa así por falta de recursos materiales suficientes.",
+      "Se confunde un beneficio aparente con el verdadero bien."
     ],
-    "a": 2,
-    "e": "El intelectualismo moral atribuye el error práctico a la ignorancia."
+    "a": 3,
+    "e": "Todos deseamos nuestro bien; quien elige algo perjudicial lo confunde con un beneficio. El error es juzgar equivocadamente qué merece ser deseado."
   },
   {
     "q": "¿Qué objeción plantea quien reconoce lo correcto y actúa en contra?",
     "o": [
-      "La virtud no admite ejemplos",
-      "Parece que saber no basta para obrar bien",
-      "Toda ley garantiza la felicidad",
-      "La razón elimina cualquier deseo"
+      "Parece que saber lo bueno no basta para obrar bien.",
+      "Parece que la ignorancia nunca perjudica al ser humano.",
+      "Parece que la virtud depende únicamente del linaje.",
+      "Parece que las leyes crean por sí solas el bien y el mal."
     ],
-    "a": 1,
-    "e": "La experiencia del conflicto entre juicio y acción cuestiona el intelectualismo."
+    "a": 0,
+    "e": "Esta experiencia habitual parece contradecir que nadie obre mal a sabiendas. Sócrates respondería que esa persona no posee un conocimiento auténtico del bien."
   },
   {
     "q": "¿Qué camino conduce en Platón hacia la comprensión del Bien?",
     "o": [
-      "La dialéctica",
-      "La acumulación de placeres",
-      "La imitación de las leyes",
-      "La búsqueda de fama"
+      "La retórica, arte de persuadir a los ciudadanos reunidos.",
+      "La dialéctica, que asciende de las opiniones a las Ideas.",
+      "La prudencia, que delibera sobre los casos concretos.",
+      "La mayéutica, que ayuda a dar a luz las ideas propias."
     ],
-    "a": 0,
-    "e": "La dialéctica eleva la razón desde las opiniones hasta las Ideas."
+    "a": 1,
+    "e": "Una ascensión intelectual que culmina en la dialéctica conduce desde las opiniones hasta la comprensión racional de las Ideas y, finalmente, del Bien."
   },
   {
     "q": "¿Qué parte del alma platónica delibera sobre el bien del conjunto?",
     "o": [
-      "Irascible",
-      "Apetitiva",
-      "Vegetativa",
-      "Racional"
+      "La irascible, vinculada al ánimo y a la indignación.",
+      "La apetitiva, que busca la satisfacción corporal.",
+      "La racional, que busca el conocimiento y delibera.",
+      "Ninguna de ellas, porque el alma no delibera."
     ],
-    "a": 3,
-    "e": "Gobernar exige conocer lo conveniente para el alma entera."
+    "a": 2,
+    "e": "La parte racional busca el conocimiento y debe deliberar sobre lo conveniente para el alma entera; su virtud es la sabiduría."
   },
   {
     "q": "¿Con qué parte del alma relaciona Platón la indignación?",
     "o": [
-      "Concupiscible",
-      "Vegetativa",
-      "Nutritiva",
-      "Irascible"
+      "Con la parte racional, que busca el conocimiento.",
+      "Con la parte apetitiva, que busca la satisfacción corporal.",
+      "Con la parte irascible, ligada al ánimo y al reconocimiento.",
+      "Con ninguna de las tres: es un accidente del cuerpo."
     ],
-    "a": 3,
-    "e": "El ánimo y la aspiración al reconocimiento pertenecen a la dimensión irascible."
+    "a": 2,
+    "e": "La parte irascible está relacionada con el ánimo, la indignación y el deseo de reconocimiento; su virtud es la valentía."
   },
   {
     "q": "¿Qué expresa la templanza en Platón?",
     "o": [
-      "La superioridad del apetito",
-      "La eliminación del ánimo",
-      "El acuerdo sobre qué debe gobernar",
-      "La búsqueda del honor"
-    ],
-    "a": 2,
-    "e": "El dominio de sí implica concordia entre las partes del alma."
-  },
-  {
-    "q": "Un deseo de riqueza acaba dirigiendo todas las decisiones. ¿Qué diagnosticaría Platón?",
-    "o": [
-      "Prudencia práctica",
-      "Injusticia interior",
-      "Equilibrio de las partes",
-      "Excelencia intelectual"
+      "El control exclusivo de los apetitos por la parte irascible.",
+      "El acuerdo de todas las partes en que la razón debe gobernar.",
+      "La supresión completa de todos los deseos corporales.",
+      "La indiferencia ante el dolor y el miedo."
     ],
     "a": 1,
-    "e": "La parte apetitiva ha ocupado el lugar de la razón."
+    "e": "En sentido completo la templanza consiste en el acuerdo de todas las partes acerca de que la razón debe gobernar; es dominio de sí basado en la concordia interior."
+  },
+  {
+    "q": "Un deseo de riqueza acaba dirigiendo todas las decisiones de una persona. ¿Qué diagnosticaría Platón?",
+    "o": [
+      "Injusticia interior: una parte que debía obedecer pasa a dirigir.",
+      "Justicia interior: los apetitos aceptan sus propios límites.",
+      "Valentía: el ánimo mantiene lo que la razón ha establecido ante el miedo.",
+      "Sabiduría: la razón gobierna el alma entera con acierto."
+    ],
+    "a": 0,
+    "e": "La injusticia aparece cuando una parte que debería obedecer pretende dirigir el conjunto: se puede obtener satisfacciones y, sin embargo, vivir sometido al desorden interior."
   },
   {
     "q": "¿Qué caracteriza al fin último aristotélico?",
     "o": [
-      "Se desea por sí mismo",
-      "Sirve para conseguir dinero",
-      "Depende de los aplausos",
-      "Es un medio intercambiable"
+      "Se busca siempre como medio para obtener más riquezas y poder.",
+      "Se alcanza únicamente mediante el placer del cuerpo.",
+      "Se identifica con los honores que conceden otras personas.",
+      "Se elige por sí mismo y no necesita otro fin que lo justifique."
     ],
-    "a": 0,
-    "e": "El fin último da sentido a la cadena de elecciones."
+    "a": 3,
+    "e": "La felicidad es un fin perfecto porque se elige por sí mismo, y autosuficiente porque hace deseable una vida sin necesitar otro fin superior."
   },
   {
     "q": "¿Exige la autosuficiencia aristotélica vivir sin amigos?",
     "o": [
-      "No, incluye vínculos y comunidad",
-      "Sí, excluye todo vínculo",
-      "Sí, salvo durante la infancia",
-      "No, porque equivale a riqueza"
+      "Sí: exige vivir al margen de la ciudad y de sus leyes.",
+      "No: la vida humana incluye familia, amigos y comunidad.",
+      "Sí: los vínculos con los demás convierten los bienes en instrumentos.",
+      "No, pero excluye la participación política del ciudadano."
     ],
-    "a": 0,
-    "e": "La vida lograda se evalúa teniendo en cuenta nuestra condición social."
+    "a": 1,
+    "e": "Autosuficiencia no significa aislamiento: la vida humana incluye familia, amigos y comunidad."
   },
   {
     "q": "¿Qué actividad distingue la función humana según Aristóteles?",
     "o": [
-      "Nutrirse y crecer",
-      "Percibir estímulos",
-      "Evitar el dolor",
-      "Vivir conforme a la razón"
+      "Nutrirse y crecer, actividades que comparte con las plantas.",
+      "Sentir placer y dolor, que comparte con los demás animales.",
+      "Obedecer las órdenes de la comunidad política en la que vive.",
+      "Vivir conforme a la razón, que es lo propio del ser humano."
     ],
     "a": 3,
-    "e": "La actividad racional realizada con excelencia fundamenta la felicidad."
+    "e": "Nutrirse y crecer se comparten con las plantas y sentir con otros animales; la capacidad específicamente humana es la razón."
   },
   {
     "q": "¿Qué ejemplifica la akrasía?",
     "o": [
-      "Ignorar por completo una norma",
-      "Deliberar con prudencia",
-      "Ceder al deseo contra el propio juicio",
-      "Actuar por coacción física"
+      "Ceder al deseo en contra del propio juicio.",
+      "Obrar bien por casualidad sin conocer qué es el bien.",
+      "Moderar los apetitos con ayuda de la razón práctica.",
+      "Alcanzar un término medio entre un exceso y un defecto."
     ],
-    "a": 2,
-    "e": "La incontinencia muestra cómo una pasión puede interferir en la acción."
+    "a": 0,
+    "e": "La akrasía es la incontinencia o falta de dominio de sí: bajo una pasión, el conocimiento puede quedar sin eficacia práctica."
   },
   {
     "q": "¿Cómo se adquiere una virtud ética aristotélica?",
     "o": [
-      "Memorizando una definición",
-      "Practicando repetidamente acciones adecuadas",
-      "Esperando que madure por sí sola",
-      "Contemplando una Idea separada"
+      "Memorizando definiciones universales del bien en la escuela de filosofía.",
+      "Contemplando las Ideas que están separadas de las cosas.",
+      "Practicando repetidamente acciones adecuadas hasta formar el carácter.",
+      "Recibiéndola como herencia del linaje de la propia familia."
     ],
-    "a": 1,
-    "e": "La repetición forma disposiciones estables del carácter."
+    "a": 2,
+    "e": "Nos hacemos justos realizando acciones justas y valientes afrontando adecuadamente los peligros: las virtudes éticas se adquieren mediante la práctica."
   },
   {
-    "q": "¿Dar la misma cantidad de dinero es igualmente generoso para cualquiera?",
+    "q": "¿Es igualmente generoso dar la misma cantidad de dinero para cualquiera?",
     "o": [
-      "Sí, si supera la media",
-      "Depende de recursos y circunstancias",
-      "Sí, si se hace públicamente",
-      "Depende solo de la cantidad"
+      "Sí: la virtud se mide siempre por una cantidad exacta.",
+      "Sí: el término medio es siempre un cálculo aritmético.",
+      "No: depende de los recursos y las circunstancias de quien da.",
+      "No: la generosidad solo la pueden practicar los más ricos."
     ],
-    "a": 1,
-    "e": "El término medio es relativo a la persona y la situación."
+    "a": 2,
+    "e": "Lo adecuado depende de quién actúa, de sus recursos, del momento y de los motivos: el término medio es relativo a nosotros."
   },
   {
     "q": "¿Qué virtud permite deliberar bien ante un caso concreto?",
     "o": [
-      "Prudencia",
-      "Templanza",
-      "Valentía",
-      "Generosidad"
+      "La sophía, que es la sabiduría teórica de los principios.",
+      "La templanza, que modera el dominio de los apetitos.",
+      "La valentía, que sostiene la firmeza ante el peligro.",
+      "La prudencia o phrónesis, virtud intelectual práctica."
     ],
-    "a": 0,
-    "e": "La prudencia aplica la razón práctica a circunstancias variables."
+    "a": 3,
+    "e": "La prudencia es una virtud intelectual que permite deliberar bien sobre lo conveniente para la vida humana, atendiendo a los casos particulares."
   },
   {
     "q": "¿Qué papel desempeñan los bienes exteriores en Aristóteles?",
     "o": [
-      "Constituyen por sí solos la felicidad",
-      "Impiden la vida contemplativa",
-      "Sustituyen una buena educación",
-      "Facilitan el ejercicio de la virtud"
+      "Sustituyen a la virtud como fuente principal de la felicidad.",
+      "Facilitan el ejercicio de la virtud, aunque no la sustituyen.",
+      "Impiden la felicidad porque apartan al ser humano de la razón.",
+      "Carecen de importancia: la felicidad solo depende del carácter."
     ],
-    "a": 3,
-    "e": "Las desgracias graves pueden limitar la posibilidad de actuar bien."
+    "a": 1,
+    "e": "La felicidad necesita ciertos bienes exteriores y condiciones corporales, pero acumular riqueza no garantiza la felicidad."
   },
   {
     "q": "¿En qué consiste la vida contemplativa?",
     "o": [
-      "Disfrutar de placeres sensibles",
-      "Administrar los bienes familiares",
-      "Ejercitar la razón teórica buscando la verdad",
-      "Obtener reconocimiento en la polis"
+      "En ejercer la razón teórica buscando la verdad por sí misma.",
+      "En participar en la comunidad actuando de manera justa.",
+      "En acumular honores y reconocimiento público.",
+      "En satisfacer con moderación los placeres del cuerpo."
+    ],
+    "a": 0,
+    "e": "Aristóteles sitúa la vida contemplativa en el nivel más alto de felicidad: consiste en ejercer la razón teórica mediante la investigación y el conocimiento de la verdad."
+  },
+  {
+    "q": "¿Por qué hace falta distinguir entre lo que parece bueno y lo que contribuye a una vida lograda?",
+    "o": [
+      "Porque todas las personas desean exactamente los mismos bienes.",
+      "Porque la ley decide siempre lo que es bueno para cada uno.",
+      "Porque los bienes del cuerpo carecen de valor para la vida.",
+      "Porque obtener lo deseado no garantiza vivir bien."
+    ],
+    "a": 3,
+    "e": "Las personas persiguen bienes distintos y a veces incompatibles, y alguien puede enriquecerse injustamente o satisfacer un deseo que termina perjudicándolo."
+  },
+  {
+    "q": "¿Por qué la pregunta ética se relaciona con la política en la polis?",
+    "o": [
+      "Porque las leyes, la educación y las relaciones influían en el carácter.",
+      "Porque la ética era una disciplina completamente ajena a la política.",
+      "Porque los filósofos rechazaban toda forma de vida en común.",
+      "Porque el carácter se decidía únicamente por el nacimiento."
+    ],
+    "a": 0,
+    "e": "La vida personal estaba estrechamente vinculada con la comunidad política: preguntarse cómo debe vivir una persona conduce a examinar cómo debe organizarse la convivencia."
+  },
+  {
+    "q": "¿Cómo debe entenderse la eudaimonía en la ética griega?",
+    "o": [
+      "Como un estado de ánimo agradable y pasajero.",
+      "Como una vida lograda, un vivir y obrar bien.",
+      "Como la suma de los placeres obtenidos a lo largo de la vida.",
+      "Como el reconocimiento social conseguido por las propias hazañas."
+    ],
+    "a": 1,
+    "e": "Traducirla como felicidad puede resultar engañoso si se entiende como una emoción agradable; en la ética griega remite a una vida lograda."
+  },
+  {
+    "q": "¿Cómo se opone Sócrates al relativismo moral de algunos sofistas?",
+    "o": [
+      "Sostiene que algo es bueno si alguien lo aprueba.",
+      "Niega que pueda discutirse razonadamente cómo vivir.",
+      "Busca criterios racionales sobre lo bueno y lo justo.",
+      "Reduce la ética a las costumbres de cada ciudad."
     ],
     "a": 2,
-    "e": "La contemplación desarrolla la actividad intelectual en su dimensión teórica."
+    "e": "Si una acción fuera buena únicamente porque alguien la aprueba, resultaría difícil discutir razonadamente cómo debemos vivir."
+  },
+  {
+    "q": "¿En qué consiste el intelectualismo moral de Sócrates?",
+    "o": [
+      "En que la virtud depende de los hábitos y el mal, de una mala educación recibida.",
+      "En que la virtud depende del conocimiento del bien y el mal, de la ignorancia.",
+      "En que la virtud depende de la Idea de Bien y el mal, del cuerpo.",
+      "En que la virtud depende de los bienes exteriores y el mal, de la pobreza."
+    ],
+    "a": 1,
+    "e": "Para Sócrates el conocimiento no es solo una ayuda: es condición necesaria y suficiente de la conducta virtuosa."
+  },
+  {
+    "q": "¿Qué significa que nadie obra mal a sabiendas?",
+    "o": [
+      "Que quien conoce el bien puede elegir el mal por pura rebeldía.",
+      "Que quien obra mal lo hace siempre por desconocer las leyes escritas de la ciudad.",
+      "Que quien obra mal lo hace por carecer de bienes exteriores.",
+      "Que quien comprendiera que obrar injustamente lo perjudica no lo elegiría."
+    ],
+    "a": 3,
+    "e": "El intelectualismo niega que el conocimiento verdadero pueda ser derrotado por el deseo: la elección equivocada revela una comprensión insuficiente del bien."
+  },
+  {
+    "q": "¿Qué valor da Sócrates al cuidado del alma?",
+    "o": [
+      "Importa más que acumular riquezas o prestigio.",
+      "Importa menos que la reputación ante la ciudad.",
+      "Solo es posible para quien posee una gran fortuna.",
+      "Se consigue obedeciendo la opinión de la mayoría."
+    ],
+    "a": 0,
+    "e": "El cuidado del alma importa más que la acumulación de riquezas o prestigio, porque de su buen estado depende vivir bien."
+  },
+  {
+    "q": "¿Qué conserva Platón de la herencia socrática y qué añade?",
+    "o": [
+      "Rechaza la razón y fundamenta el bien en las costumbres de la ciudad.",
+      "Mantiene que el bien es relativo a cada ciudad concreta.",
+      "Mantiene la confianza en la razón y funda el bien en las Ideas.",
+      "Reduce el bien a un cálculo del placer de cada persona."
+    ],
+    "a": 2,
+    "e": "Platón recoge la confianza socrática en la razón y en la existencia de criterios morales objetivos, pero sitúa su fundamento en la teoría de las Ideas."
+  },
+  {
+    "q": "¿Qué es la Idea de Bien?",
+    "o": [
+      "Un bien particular, como la salud, la riqueza o el reconocimiento.",
+      "El principio que permite comprender el valor de la realidad.",
+      "La suma de todos los placeres que alcanza el alma en su vida.",
+      "Un fin práctico que cualquiera puede alcanzar en la vida cotidiana."
+    ],
+    "a": 1,
+    "e": "No es un bien particular, sino el principio que ocupa la posición suprema en el orden inteligible y permite comprender el valor y el orden de la realidad."
+  },
+  {
+    "q": "¿Por qué propone Platón que gobiernen los filósofos?",
+    "o": [
+      "Porque quienes conocen el bien pueden orientar su vida y la comunidad.",
+      "Porque quienes poseen riqueza aseguran la estabilidad de la ciudad.",
+      "Porque quienes nacen en linajes nobles tienen derecho a mandar.",
+      "Porque quienes persuaden mejor a la Asamblea deben dirigirla."
+    ],
+    "a": 0,
+    "e": "Conocer el bien debe permitir orientar tanto la propia vida como la comunidad hacia un orden justo."
+  },
+  {
+    "q": "¿Qué virtud asocia Platón a cada parte del alma?",
+    "o": [
+      "Valentía a la racional, sabiduría a la irascible y moderación a la apetitiva.",
+      "Sabiduría a la apetitiva, valentía a la racional y justicia a la irascible.",
+      "Justicia a la racional, moderación a la irascible y valentía a la apetitiva.",
+      "Sabiduría a la racional, valentía a la irascible y moderación a la apetitiva."
+    ],
+    "a": 3,
+    "e": "La razón tiene como virtud la sabiduría; la parte irascible, la valentía o fortaleza; la apetitiva requiere moderación o templanza."
+  },
+  {
+    "q": "¿Qué es la justicia para Platón?",
+    "o": [
+      "La virtud de la parte apetitiva, que modera los deseos del cuerpo.",
+      "La virtud exclusiva de los gobernantes y de los soldados.",
+      "La virtud del alma entera, con cada parte cumpliendo su función.",
+      "La obediencia a las leyes escritas de la ciudad."
+    ],
+    "a": 2,
+    "e": "La razón gobierna, el ánimo la apoya y los apetitos aceptan sus límites; integra sabiduría, valentía y templanza en una vida armoniosa."
+  },
+  {
+    "q": "¿En qué consiste la valentía como virtud de la parte irascible?",
+    "o": [
+      "En reaccionar con violencia ante cualquier amenaza.",
+      "En carecer por completo de temor ante el dolor.",
+      "En conservar lo que la razón establece sobre lo temible.",
+      "En obedecer sin examen las órdenes que dan los superiores."
+    ],
+    "a": 2,
+    "e": "La valentía no consiste en reaccionar violentamente ni en carecer de temor, sino en conservar lo que la razón establece sobre lo que debe temerse."
+  },
+  {
+    "q": "¿Qué muestra el mito del carro alado sobre el gobierno del alma?",
+    "o": [
+      "Que las almas pasan de un cuerpo a otro tras la muerte del anterior.",
+      "Que la razón debe conducir fuerzas distintas hacia un fin superior.",
+      "Que el prisionero asciende desde las sombras hasta el sol.",
+      "Que la sustancia conserva su identidad pese a sus accidentes."
+    ],
+    "a": 1,
+    "e": "El auriga simboliza la razón y los dos caballos, fuerzas de diferente carácter que deben ser conducidas y coordinadas."
+  },
+  {
+    "q": "¿Con qué vincula Platón la felicidad?",
+    "o": [
+      "Con el orden justo del alma y la vida filosófica.",
+      "Con la satisfacción máxima de los deseos del cuerpo.",
+      "Con los honores y la riqueza obtenidos en la ciudad.",
+      "Con la imitación de las costumbres de la mayoría."
+    ],
+    "a": 0,
+    "e": "Platón vincula la felicidad con el orden justo del alma y concede a la vida filosófica el lugar más elevado."
+  },
+  {
+    "q": "¿Qué diferencia hay entre Platón y Aristóteles respecto del fundamento del bien?",
+    "o": [
+      "Aristóteles acepta una Idea de Bien separada como fundamento de la ética.",
+      "Aristóteles niega que exista un fin último de las acciones humanas.",
+      "Aristóteles reduce el bien al placer inmediato de cada persona.",
+      "Aristóteles rechaza una Idea de Bien separada y estudia el bien alcanzable."
+    ],
+    "a": 3,
+    "e": "Aristóteles rechaza que la ética deba fundamentarse en una Idea de Bien separada; su objeto es el bien que los seres humanos pueden realizar mediante sus acciones."
+  },
+  {
+    "q": "¿Por qué se llama teleológica la ética de Aristóteles?",
+    "o": [
+      "Porque explica la acción por la ignorancia de quien actúa.",
+      "Porque explica la acción atendiendo a los fines que persigue.",
+      "Porque explica la acción por la voluntad de los dioses.",
+      "Porque explica la acción por las normas de la ciudad."
+    ],
+    "a": 1,
+    "e": "Toda actividad persigue algún fin, y muchos fines se buscan para alcanzar otros; la ética debe identificar un fin último."
+  },
+  {
+    "q": "¿Por qué la felicidad es un fin perfecto y autosuficiente para Aristóteles?",
+    "o": [
+      "Se elige por sí misma y no necesita otro fin superior que la justifique.",
+      "Se obtiene sin esfuerzo y excluye cualquier relación con otras personas.",
+      "Produce placer inmediato y basta con poseer dinero suficiente.",
+      "Depende de los honores y no requiere virtud alguna."
+    ],
+    "a": 0,
+    "e": "Es perfecto porque se elige por sí mismo, y autosuficiente porque hace deseable una vida sin necesitar otro fin superior."
+  },
+  {
+    "q": "¿En qué consiste la felicidad humana para Aristóteles?",
+    "o": [
+      "En un estado de ánimo agradable que se siente en cada momento.",
+      "En poseer buenas capacidades aunque nunca se lleguen a ejercer.",
+      "En el conjunto de honores y placeres acumulados a lo largo de los años.",
+      "En la actividad del alma conforme a la virtud durante toda una vida."
+    ],
+    "a": 3,
+    "e": "No basta poseer buenas capacidades: hay que ejercerlas, y a lo largo de una vida completa."
+  },
+  {
+    "q": "¿En qué se diferencian Sócrates y Aristóteles respecto del conocimiento y la virtud?",
+    "o": [
+      "Sócrates exige formar hábitos; Aristóteles cree que basta conocer el bien.",
+      "Ambos creen que el conocimiento elimina cualquier conflicto interior.",
+      "Sócrates cree que basta conocer el bien; Aristóteles exige hábitos y deseos.",
+      "Ambos creen que el carácter depende solo del nacimiento de la persona."
+    ],
+    "a": 2,
+    "e": "Aristóteles considera insuficiente la identificación socrática entre conocimiento y virtud: comprender una norma no garantiza actuar conforme a ella."
+  },
+  {
+    "q": "¿Qué añade Platón al intelectualismo socrático?",
+    "o": [
+      "Explica los conflictos interiores con las partes del alma.",
+      "Niega que la razón pueda gobernar el alma entera y sus deseos.",
+      "Sostiene que el mal solo procede de la ignorancia del bien.",
+      "Elimina toda referencia a realidades universales."
+    ],
+    "a": 0,
+    "e": "La solución platónica explica por qué aparecen conflictos interiores y cómo deben ordenarse nuestras motivaciones."
+  },
+  {
+    "q": "¿Cómo tratan Platón y Aristóteles las pasiones y los deseos?",
+    "o": [
+      "Platón forma el carácter mediante hábitos; Aristóteles las ordena bajo la razón.",
+      "Platón las ordena bajo la razón; Aristóteles forma el carácter mediante hábitos.",
+      "Ambos piden eliminar por completo todo deseo y toda emoción.",
+      "Ambos consideran que las emociones carecen de relación con la virtud."
+    ],
+    "a": 1,
+    "e": "En Platón la razón gobierna, el ánimo la apoya y los apetitos se moderan; en Aristóteles las virtudes éticas son disposiciones del carácter adquiridas por práctica."
+  },
+  {
+    "q": "¿Qué es una virtud ética para Aristóteles?",
+    "o": [
+      "Una costumbre mecánica que se repite sin elección personal.",
+      "Un conocimiento innato que no requiere práctica alguna.",
+      "Un estado pasajero que depende del estado de ánimo de cada día.",
+      "Una disposición estable del carácter adquirida con la práctica."
+    ],
+    "a": 3,
+    "e": "La virtud no es una costumbre mecánica: implica elegir las acciones por su valor y actuar desde una disposición firme."
+  },
+  {
+    "q": "¿Cómo se adquieren los vicios según Aristóteles?",
+    "o": [
+      "Solo por ignorar las Ideas que fundamentan el bien.",
+      "Por nacimiento, sin posibilidad de modificarlos nunca.",
+      "También mediante hábitos, que predisponen a actuar mal.",
+      "Se evitan automáticamente con solo conocer el bien."
+    ],
+    "a": 2,
+    "e": "Los vicios también se adquieren mediante hábitos; por eso la educación y las leyes orientan esa formación desde la juventud."
+  },
+  {
+    "q": "¿Qué es el término medio aristotélico?",
+    "o": [
+      "Una posición relativa a nosotros, fijada por la razón entre dos vicios.",
+      "Un punto aritmético equidistante entre dos extremos opuestos de la acción.",
+      "Una norma fija que vale por igual para todas las personas y casos.",
+      "Una renuncia a actuar con excelencia en favor de la comodidad."
+    ],
+    "a": 0,
+    "e": "La valentía, por ejemplo, evita tanto la cobardía como la temeridad. No exige dividir matemáticamente las opciones."
+  },
+  {
+    "q": "¿Qué muestra el hecho de que el asesinato o el robo no admitan término medio?",
+    "o": [
+      "Que cualquier acción es correcta si se hace con moderación.",
+      "Que el término medio depende solo de la opinión de quien actúa.",
+      "Que el robo es admisible si la cantidad robada es pequeña.",
+      "Que hay acciones incorrectas por su propio carácter."
+    ],
+    "a": 3,
+    "e": "Que el término medio sea relativo no significa que cualquier elección sea correcta: hay acciones que no admiten una cantidad moderada que las convierta en buenas."
+  },
+  {
+    "q": "¿Cómo se complementan las virtudes éticas y la prudencia?",
+    "o": [
+      "La prudencia orienta los deseos; las virtudes éticas juzgan cómo actuar.",
+      "Las virtudes éticas orientan los deseos; la prudencia juzga cómo actuar.",
+      "Ambas son innecesarias para lograr una conducta excelente.",
+      "Ambas se identifican con la sabiduría teórica o sophía."
+    ],
+    "a": 1,
+    "e": "Ni los hábitos sin juicio ni el razonamiento sin deseos educados garantizan una acción excelente."
+  },
+  {
+    "q": "¿En qué se diferencian la prudencia y la sophía?",
+    "o": [
+      "La prudencia conoce realidades elevadas; la sophía delibera sobre lo práctico.",
+      "Ambas buscan una exactitud matemática en todos los casos.",
+      "La prudencia delibera sobre lo práctico; la sophía conoce realidades elevadas.",
+      "Ambas se dirigen a satisfacer los deseos del cuerpo."
+    ],
+    "a": 2,
+    "e": "La prudencia atiende a circunstancias variables y no puede tener exactitud matemática; la sophía es sabiduría teórica de las realidades más elevadas."
+  },
+  {
+    "q": "¿En qué se diferencian la vida activa y la vida contemplativa en Aristóteles?",
+    "o": [
+      "La activa ejerce la razón práctica en comunidad; la contemplativa, la teórica.",
+      "La activa ejerce la razón teórica; la contemplativa, la razón práctica.",
+      "Ambas excluyen los bienes exteriores y las relaciones sociales de la persona.",
+      "Ambas buscan sobre todo un placer corporal que sea moderado y estable."
+    ],
+    "a": 0,
+    "e": "La vida activa incluye actuar justamente y cultivar amistades; la contemplativa ocupa el nivel más alto de felicidad, aunque ambas pueden integrarse."
+  },
+  {
+    "q": "¿Cómo resume la ética de Sócrates, Platón y Aristóteles?",
+    "o": [
+      "Sócrates, virtud como hábito; Platón, hábitos; Aristóteles, conocimiento puro.",
+      "Sócrates, felicidad como placer; Platón, como riqueza; Aristóteles, como honores.",
+      "Sócrates, virtud-conocimiento; Platón, orden del alma; Aristóteles, actividad excelente.",
+      "Los tres rechazan que la razón deba orientar la vida buena de las personas y de la ciudad."
+    ],
+    "a": 2,
+    "e": "Sócrates identifica la virtud con el conocimiento del bien; Platón presenta la justicia como orden del alma bajo la razón; Aristóteles entiende la felicidad como una actividad excelente."
   }
 ]
