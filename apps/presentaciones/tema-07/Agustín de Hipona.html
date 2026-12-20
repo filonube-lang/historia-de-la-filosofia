@@ -34,7 +34,26 @@
  li,article.dense li{font-size:clamp(17px,1.65vw,22px);line-height:1.32;margin:.45em 0}
  .contents button{font-size:clamp(17px,1.65vw,22px);padding:7px 0}
 }
-article{overflow-wrap:anywhere} .contents b{width:auto; margin-right:6px} .contents span{min-width:0} </style>
+article{overflow-wrap:anywhere} .contents b{width:auto; margin-right:6px} .contents span{min-width:0} @media screen{
+body,header,footer,body:fullscreen,body::backdrop{background:#fffaf0;color:#20483f}
+header,footer{font-size:.92rem}
+header button,footer button{font-weight:600}
+footer button:disabled{font-weight:500}
+#next{color:#103b30;box-shadow:inset 0 0 0 1px #cbdccc;letter-spacing:.01em}
+header{border-bottom:1px solid #d5d8ca}
+footer{border-top:1px solid #d5d8ca}
+header span{font-size:1.04rem;color:#406058}
+header span i{color:#995230}
+header button:hover,footer button:not(:disabled):hover{background:#e5ece2}
+button:disabled{opacity:1;color:#777b72}
+article{border-radius:0}
+#meter span{height:3px;background:#dce1d7}
+#meter .on{background:#487766}
+.gold{background:#e2ece2;color:#144736;border-radius:6px}
+#num{color:#47685e}
+@media(max-width:680px){header,footer{font-size:14px}header span{font-size:.87rem}}
+}
+</style>
 <body><main><header><span><i>φ</i>Historia de la Filosofía</span><div class="tools"><button id="index">Índice</button><button id="detail" title="Índice detallado" aria-label="Índice detallado">☰</button><button id="full">Pantalla completa ⛶</button></div></header>
 <div id="pages" aria-live="polite"></div><footer><button id="back">← Anterior</button><div id="meter" aria-hidden="true"></div><span id="num"></span><button class="gold" id="next">Siguiente →</button></footer></main>
 <dialog id="menu"><div class="tools"><h2>Índice detallado</h2><button onclick="this.closest('dialog').close()">Cerrar ×</button></div><nav></nav><details><summary>Criterio del esquema</summary><p id="note"></p></details></dialog>
