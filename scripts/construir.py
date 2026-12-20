@@ -665,6 +665,35 @@ def generar_presentaciones(fuentes):
 
 
 
+def leer_esquemas_interactivos(temas):
+    mapas = {}
+    for ruta in sorted((CONTENIDO / "esquemas-interactivos").glob("*.md")):
+        m = re.fullmatch(r"tema-(\d{2})\.md", ruta.name)
+        if not m or not 1 <= int(m[1]) <= len(temas):
+            error(ruta, None, "Usa tema-NN.md con el número de un tema existente.")
+            continue
+        texto = leer(ruta)
+        if not re.search(r"^#[ \t]+\S", texto, re.M):
+            error(ruta, None, "Falta el título del esquema (# Título).")
+            continue
+        mapas[int(m[1])] = texto
+    return mapas
+
+
+def generar_esquemas_interactivos(mapas):
+    destino = RAIZ / "apps" / "esquemas-interactivos"
+    destino.mkdir(parents=True, exist_ok=True)
+    base = RAIZ / "plantillas"
+    plantilla = leer(base / "esquema.html")
+    plantilla = plantilla.replace("{{LECTOR}}", leer(base / "esquema.js"))
+    plantilla = plantilla.replace("{{NOTAS}}", leer(base / "notas-esquema.css"))
+    bibliotecas = leer(base / "markmap.json").replace("<", "\\u003c")
+    plantilla = plantilla.replace("{{ASSETS}}", bibliotecas)
+    for n, texto in mapas.items():
+        datos = json.dumps(texto, ensure_ascii=False).replace("<", "\\u003c")
+        guardar(destino / f"tema-{n:02d}.html", plantilla.replace("{{FUENTE}}", datos))
+
+
 def main():
     temas = leer_temas()
     titulos_multimedia, videos = leer_videos(temas)
@@ -683,6 +712,7 @@ def main():
     apuntes = reunir("apuntes", lambda r, t: leer_fichas(r, t, "apunte"), temas)
     enlaces = leer_enlaces(temas)
     tests = leer_tests(temas)
+    mapas = leer_esquemas_interactivos(temas)
     presentaciones = leer_presentaciones(temas)
     cronologia = leer_cronologia(temas)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
@@ -729,6 +759,7 @@ def main():
         "PLACEHOLDER": "Tema, autor o palabra clave",
     }) and ok
     generar_presentaciones(presentaciones)
+    generar_esquemas_interactivos(mapas)
     ok = escribir_app("linea-del-tiempo.html", "linea-del-tiempo.html", cronologia) and ok
     esquemas = {}
     for n in range(1, len(temas) + 1):
@@ -741,7 +772,7 @@ def main():
                       {"topics": titulos_multimedia, "videos": videos},
                       {"TITULO": "Materiales multimedia"}) and ok
     ok = escribir_app("videos.html", "esquemas.html",
-                      {"topics": titulos_multimedia, "esquemas": esquemas,
+                      {"topics": titulos_multimedia, "esquemas": esquemas, "mapas": sorted(mapas),
                        "presentaciones": {n: list(grupo) for n, grupo in presentaciones.items()}},
                       {"TITULO": "Esquemas"}) and ok
     ok = escribir_app("simulador.html", "simulador.html", {

@@ -223,3 +223,13 @@ Los vídeos aparecen en el orden de las líneas. Para compartir la página de un
 3. Para añadir un retrato, guarda un WebP en `linea-del-tiempo/retratos/` y escribe su nombre en `retrato`, por ejemplo `tales.webp`. Usa letras minúsculas sin tildes, números y guiones. Sin retrato, deja una cadena vacía.
 4. En `linea-del-tiempo/temas.json` hay una lista por tema en orden del 1 al 12. Añade la clave al grupo correspondiente. Puede aparecer en varios temas. Mantén los grupos existentes, que tienen sus títulos en la plantilla.
 5. Ejecuta `python scripts/construir.py` desde la raíz y abre `apps/linea-del-tiempo.html` para revisar las fichas y la comparación. El archivo publicado se reconstruye automáticamente.
+
+## Esquemas interactivos
+
+En `contenido/esquemas-interactivos/` hay un Markdown por tema. Para editar el tema 2, abre `tema-02.md` en el generador personal con **Abrir**, modifica el texto y pulsa **Guardar Markdown**. Sustituye el archivo del mismo nombre por la descarga. Si el navegador añade «(1)», quítalo. También puedes editar el texto en GitHub.
+
+Usa un título con `#`, ramas con `##` y listas con dos espacios por nivel. Para añadir una nota escribe `[[concepto|explicación]]`. El comentario final opcional conserva los ajustes de letra, color, ancho y profundidad. Las imágenes externas necesitan conexión.
+
+Al guardar en main se ejecuta la construcción habitual. En local ejecuta `python scripts/construir.py` y abre `apps/esquemas.html#tema-2-esquema`. El enlace aparece solo para temas con Markdown. Para retirar un esquema elimina la fuente y el HTML correspondiente en `apps/esquemas-interactivos/`.
+
+El visor autónomo se construye con `plantillas/esquema.html`, `esquema.js`, `notas-esquema.css` y las bibliotecas locales del generador en `markmap.json` (Markmap, D3, KaTeX, resaltado de código y DOMPurify). Mantén el editor personal fuera de la web.

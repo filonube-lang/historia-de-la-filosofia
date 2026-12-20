@@ -62,13 +62,14 @@ h2 a { color:var(--green); text-underline-offset:5px; text-decoration-color:#8ba
 h2 a:hover { text-decoration-color:currentColor; }
 @media (max-width:700px) { main { grid-template-columns:minmax(0,1fr); } }
 
-#recursos:not([hidden]){display:flex;flex-direction:column;gap:6px;margin:12px 0 20px}
-#recursos a{display:block;color:#245544;padding:10px 12px;border:1px solid var(--line);border-radius:6px;font-size:15px;font-weight:600;background:#fffefa;text-decoration:none}
-#recursos a[aria-current]{background:#215542;color:#fffefa}
-#recursos a:hover{text-decoration:underline}
+#recursos:not([hidden]) { display:flex; flex-direction:column; align-items:flex-start; margin:0 0 16px; }
+#recursos a { display:block; padding:4px 0; font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
+#recursos a::after { content:' →'; }
+#recursos a:hover, #recursos a[aria-current] { text-decoration:underline; text-underline-offset:4px; }
+
 #cronologia{display:block;width:100%;border:0;height:700px}
 #abrir{display:block;margin:10px 0}
-@media(max-width:740px){#recursos{flex-direction:row;flex-wrap:wrap;margin:2px 0;width:100%}#recursos a{font-size:14px;padding:8px}}
+@media(max-width:740px){#recursos:not([hidden]){flex-direction:row;flex-wrap:wrap;margin:2px 0;width:100%;gap:4px 16px}}
 </style>
 </head>
 <body>
@@ -84,13 +85,13 @@ h2 a:hover { text-decoration-color:currentColor; }
   <aside>
     <label for="topic">Tema</label>
     <select id="topic"></select>
-    <nav id="recursos" hidden aria-label="Recursos del tema"><a id="slideLink">Presentación</a><a id="timeLink">Línea del tiempo</a><a id="mapLink" hidden style="display:none">Mapa del arjé</a></nav><a id="back" class="action" href="apuntes.html">← Volver a los apuntes del tema</a>
+    <nav id="recursos" hidden aria-label="Recursos del tema"><a id="slideLink">Presentación</a><a id="mindLink">Esquema interactivo</a><a id="timeLink">Línea del tiempo</a><a id="mapLink" hidden style="display:none">Mapa del arjé</a></nav><a id="back" class="action" href="apuntes.html">← Volver a los apuntes del tema</a>
   </aside>
   <section aria-live="polite" aria-labelledby="title">
     <div id="videos"></div>
   </section>
 </main>
-<script id="data" type="application/json">{"topics":["Del mito al logos","Los presocráticos","La Ilustración griega","La antropología clásica","La ética clásica","La política clásica","Fe y razón en la Edad Media","Racionalismo y empirismo","Kant y la metafísica","El proyecto ilustrado","Filosofía de la sospecha","Simone de Beauvoir"],"esquemas":{"1":["Del mito al logos.html"],"2":["Los presocráticos.html","El mapa del arjé - Resumen presocrático.png"],"3":["La Ilustración griega.html"],"4":["La antropología clásica.html"],"5":["La ética clásica.html"],"6":["La política clásica.html"],"7":["Agustín de Hipona.html"],"8":["Racionalismo y empirismo.html"],"9":["Kant y la metafísica.html"],"10":["El proyecto ilustrado.html"],"11":["Filosofía de la sospecha.html"],"12":["Simone de Beauvoir.html"]},"presentaciones":{"1":["Del mito al logos.html"],"2":["Los presocráticos.html"],"3":["La Ilustración griega.html"],"4":["La antropología clásica.html"],"5":["La ética clásica.html"],"6":["La política clásica.html"],"7":["Agustín de Hipona.html"],"8":["Racionalismo y empirismo.html"],"9":["Kant y la metafísica.html"],"10":["El proyecto ilustrado.html"],"11":["Filosofía de la sospecha.html"],"12":["Simone de Beauvoir.html"]}}</script>
+<script id="data" type="application/json">{"topics":["Del mito al logos","Los presocráticos","La Ilustración griega","La antropología clásica","La ética clásica","La política clásica","Fe y razón en la Edad Media","Racionalismo y empirismo","Kant y la metafísica","El proyecto ilustrado","Filosofía de la sospecha","Simone de Beauvoir"],"esquemas":{"1":["Del mito al logos.html"],"2":["Los presocráticos.html","El mapa del arjé - Resumen presocrático.png"],"3":["La Ilustración griega.html"],"4":["La antropología clásica.html"],"5":["La ética clásica.html"],"6":["La política clásica.html"],"7":["Agustín de Hipona.html"],"8":["Racionalismo y empirismo.html"],"9":["Kant y la metafísica.html"],"10":["El proyecto ilustrado.html"],"11":["Filosofía de la sospecha.html"],"12":["Simone de Beauvoir.html"]},"mapas":[2],"presentaciones":{"1":["Del mito al logos.html"],"2":["Los presocráticos.html"],"3":["La Ilustración griega.html"],"4":["La antropología clásica.html"],"5":["La ética clásica.html"],"6":["La política clásica.html"],"7":["Agustín de Hipona.html"],"8":["Racionalismo y empirismo.html"],"9":["Kant y la metafísica.html"],"10":["El proyecto ilustrado.html"],"11":["Filosofía de la sospecha.html"],"12":["Simone de Beauvoir.html"]}}</script>
 <script>
 'use strict';
 // Se admite _cursiva_ dentro de **negrita** y a la inversa.
@@ -113,7 +114,7 @@ function unstyled(value) {
 }
 
 const byId = id => document.getElementById(id);
-const {topics, videos, esquemas, presentaciones} = JSON.parse(byId('data').textContent);
+const {topics, videos, esquemas, mapas, presentaciones} = JSON.parse(byId('data').textContent);
 const select = byId('topic');
 byId('recursos').hidden = !esquemas;
 window.addEventListener('message',e=>{const f=byId('cronologia');if(f&&e.source===f.contentWindow&&e.data?.kind==='ficha'&&Number.isFinite(e.data.y)){const y=f.getBoundingClientRect().top+e.data.y;if(y<0||y>innerHeight*.32)scrollBy(0,y-18)}if(f&&e.source===f.contentWindow&&e.data?.kind==='alto-cronologia'&&Number.isFinite(e.data.height))f.style.height=Math.min(4500,Math.max(400,e.data.height+5))+'px'});
@@ -130,16 +131,16 @@ function youtubeId(url) {
   }
   return /^[\w-]{11}$/.test(id || '') ? id : null;
 }
-function diagram(n, filename) {
+function diagram(n, filename, interactive = false) {
   const item = document.createElement('article');
   const slides = /[.]html$/i.test(filename);
   if (slides || /[.]pdf$/i.test(filename)) {
     const base = presentaciones?.[n]?.includes(filename) ? 'presentaciones/' : '../contenido/esquemas/';
-    const url = base + 'tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename);
+    const url = interactive ? 'esquemas-interactivos/' + filename : base + 'tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename);
     const frame = document.createElement('iframe');
     frame.className = slides ? 'slides' : 'pdf';
     if (slides) frame.allowFullscreen = true;
-    frame.title = filename.replace(/\.[^.]+$/, '');
+    frame.title = interactive ? 'Esquema interactivo · ' + topics[n-1] : filename.replace(/\.[^.]+$/, '');
     frame.loading = 'lazy';
     frame.src = slides ? url : url + '#navpanes=0&view=FitH';
     const open = document.createElement('a');
@@ -147,7 +148,7 @@ function diagram(n, filename) {
     open.href = url;
     open.target = '_blank';
     open.rel = 'noopener noreferrer';
-    open.textContent = slides ? 'Abrir la presentación en otra pestaña ↗' : 'Abrir el PDF en otra pestaña ↗';
+    open.textContent = interactive ? 'Abrir el esquema en otra pestaña ↗' : slides ? 'Abrir la presentación en otra pestaña ↗' : 'Abrir el PDF en otra pestaña ↗';
     item.append(frame, open);
     return item;
   }
@@ -168,7 +169,7 @@ function diagram(n, filename) {
   return item;
 }
 function render() {
-  const match = location.hash.match(/^#tema-([0-9]+)(?:-(linea|mapa))?$/);
+  const match = location.hash.match(/^#tema-([0-9]+)(?:-(linea|mapa|esquema))?$/);
   const n = match && topics[Number(match[1])-1] ? Number(match[1]) : 1;
   select.value = String(n);
   const back = 'apuntes.html#tema-' + n;
@@ -182,11 +183,18 @@ function render() {
   document.querySelector('main').classList.toggle('presentation',
     Boolean(esquemas && esquemas[n].some(file => /[.]html$/i.test(file))));
   list.replaceChildren();
+ let active;
  if (esquemas) {
- const active=match?.[2]==='linea'?'linea':match?.[2]==='mapa'&&n===2?'mapa':'presentacion';
+ const available = mapas.includes(n);
+ byId('mindLink').style.display = available ? 'block' : 'none';
+ active=match?.[2]==='esquema' && available ? 'esquema' : match?.[2]==='linea'?'linea':match?.[2]==='mapa'&&n===2?'mapa':'presentacion';
  byId('mapLink').hidden=n!==2;byId('mapLink').style.display=n===2?'block':'none';
- for(const [id,key] of [['slideLink','presentacion'],['timeLink','linea'],['mapLink','mapa']]){
+ for(const [id,key] of [['slideLink','presentacion'],['mindLink','esquema'],['timeLink','linea'],['mapLink','mapa']]){
  const link=byId(id);link.href='#tema-'+n+(key==='presentacion'?'':'-'+key);if(key===active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}
+ if (active === 'esquema') {
+   list.append(diagram(n, 'tema-' + String(n).padStart(2, '0') + '.html', true));
+   return;
+ }
  if(active==='linea'){
  const src='linea-del-tiempo.html#tema-'+n;
  const frame=document.createElement('iframe');frame.id='cronologia';frame.title='Línea del tiempo del tema '+n;frame.src=src;
@@ -201,7 +209,10 @@ function render() {
     return;
   }
   if (esquemas) {
-    for (const filename of esquemas[n]) if(n!==2||filename.endsWith('.html')===(match?.[2]!=='mapa')) list.append(diagram(n, filename));
+    for (const filename of esquemas[n]) {
+      if (n === 2 && filename.endsWith('.html') !== (active !== 'mapa')) continue;
+      list.append(diagram(n, filename));
+    }
     return;
   }
   for (const video of videos[n]) {
