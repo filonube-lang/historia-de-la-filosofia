@@ -47,10 +47,15 @@ HFIL 2BACH - 16 La Ciudad de Dios | https://youtu.be/XETE5s61oU0
 ## 8. Racionalismo y empirismo
 
 Galileo | https://www.youtube.com/watch?v=l59fx7p7VEo
+8 Necesidad del fundamento del conocimiento | https://youtu.be/u3lIwv6S2Ek
 
 ## 9. Kant y la metafísica
 
+9 Kant y la Metafísica | https://youtu.be/piXkZVEfylg
+
 ## 10. El proyecto ilustrado
+
+10 Proyecto ilustrado | https://youtu.be/VkyoBKHXaos
 
 ## 11. Marx y Nietzsche
 
