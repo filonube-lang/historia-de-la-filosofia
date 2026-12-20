@@ -14,9 +14,9 @@
   - La razón frente a los sentidos
   - Zenón: paradojas del movimiento
 ## Los pluralistas
-- Empédocles → cuatro raíces
+- Empédocles: cuatro raíces
   - Agua, aire, tierra y fuego
   - Amor y Discordia unen y separan
-- Anaxágoras → semillas
+- Anaxágoras: semillas
   - El *Nous* inicia el movimiento
 - Leucipo y Demócrito: átomos y vacío
