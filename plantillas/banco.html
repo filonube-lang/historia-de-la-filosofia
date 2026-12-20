@@ -95,6 +95,11 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 #questions .incorrect { border-color:#ad5939; }
 #questions h3 { font:1.2rem/1.35 Georgia,serif; margin:8px 0; }
 #questions section p { font:1rem/1.72 Georgia,serif; margin-top:.55em; }
+.quiz-size { border:0; padding:0; margin:0; }
+.quiz-size legend { padding:0; margin-bottom:4px; font-size:var(--small); font-weight:650; }
+.quiz-size div { display:flex; flex-wrap:wrap; gap:4px 18px; }
+.quiz-size label { display:inline-flex; align-items:center; gap:6px; margin:0; font-weight:400; font-size:.94rem; cursor:pointer; }
+.quiz-size input { accent-color:var(--green); margin:0; }
 .quiz-actions { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 6px; }
 #questions > p { margin:0 0 14px; line-height:1.6; }
 </style>
@@ -116,6 +121,13 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
       <label for="topic">Tema</label>
       <select id="topic"></select>
     </div>
+    <fieldset class="field quiz-size" id="quiz-size" hidden>
+      <legend>Preguntas del test</legend>
+      <div>
+        <label><input type="radio" name="quiz-size" value="20"> 20 preguntas</label>
+        <label><input type="radio" name="quiz-size" value="50"> 50 preguntas</label>
+      </div>
+    </fieldset>
     <div class="resources" id="resources" hidden></div>
     <details class="topic-index" id="topic-index" hidden>
       <summary>Índice del tema</summary>
@@ -241,6 +253,7 @@ function renderList(searching) {
       link.download = 'Filosofia-PAU-' + file;
       resources.prepend(link);
     }
+    byId('quiz-size').hidden = !tests[topic];
     if (tests[topic]) {
       const test = resourceLink('Test de autoevaluación', '#test-' + topic);
       test.onclick = event => {
@@ -252,6 +265,18 @@ function renderList(searching) {
       };
       test.id = 'test-link';
       resources.append(test);
+      const pending = readFails(topic).length;
+      if (pending) {
+        const fails = resourceLink('Repetir solo las falladas (' + pending + ')', '#test-' + topic);
+        fails.onclick = event => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          reading = { hash:location.hash, y:window.scrollY };
+          history.pushState(null, '', fails.hash);
+          openQuiz(topic, {fails:true});
+        };
+        resources.append(fails);
+      }
       const summary = quizSummary(topic);
       if (summary) resources.append(summary);
     }
@@ -431,6 +456,23 @@ function quizSummary(n) {
   return box;
 }
 
+const sizeKey = 'filosofia-pau/tests/v1/tamano';
+const sizeInputs = [...document.querySelectorAll('input[name="quiz-size"]')];
+function chosenSize() {
+  const checked = sizeInputs.find(input => input.checked);
+  return checked ? Number(checked.value) : 50;
+}
+function sizeMode() {
+  return {size:Math.min(chosenSize(), tests[topic].length)};
+}
+try {
+  const saved = localStorage.getItem(sizeKey);
+  (sizeInputs.find(input => input.value === saved) || sizeInputs[1]).checked = true;
+} catch { sizeInputs[1].checked = true; }
+sizeInputs.forEach(input => input.addEventListener('change', () => {
+  try { localStorage.setItem(sizeKey, input.value); } catch {}
+}));
+
 function openQuiz(n, mode) {
   const panel = byId('questions');
   const bank = tests[n];
@@ -445,26 +487,6 @@ function openQuiz(n, mode) {
     if (window.innerWidth <= 700) quiz.scrollIntoView();
     else window.scrollTo(0,0);
   }
-  function menu() {
-    const pending = readFails(n);
-    byId('counter').textContent = '';
-    byId('meter').value = 0;
-    const choices = element('div','','choices');
-    const option = (label, detail, chosen) => {
-      const button = element('button');
-      button.type = 'button';
-      button.append(element('span','▸'), element('span', label + ' · ' + detail));
-      button.onclick = () => run(chosen);
-      choices.append(button);
-    };
-    if (bank.length > 20) option('Test de 20 preguntas', 'rápido, elegidas al azar', {size:20});
-    option('Test completo', bank.length + ' preguntas, en orden aleatorio', {size:bank.length});
-    if (pending.length) option('Repetir solo las falladas', pending.length +
-      (pending.length === 1 ? ' pregunta pendiente' : ' preguntas pendientes') + ' de repasar', {fails:true});
-    show('Elige tu test',
-      element('p','Las preguntas que falles se guardan en este navegador para que puedas repasarlas más tarde.'),
-      ...[quizSummary(n)].filter(Boolean), choices);
-  }
   function run(chosen) {
     let items;
     if (chosen.fails) {
@@ -473,7 +495,7 @@ function openQuiz(n, mode) {
     } else {
       items = shuffle(bank).slice(0, chosen.size);
     }
-    if (!items.length) return menu();
+    if (!items.length) return run(sizeMode());
     const answers = [];
 
     function next() {
@@ -511,7 +533,7 @@ function openQuiz(n, mode) {
       const buttons = element('div','','quiz-actions');
       const again = element('button', chosen.fails ? 'Repetir las falladas' : 'Repetir test','action');
       again.type = 'button';
-      again.onclick = () => run(chosen);
+      again.onclick = () => run(chosen.fails ? chosen : sizeMode());
       if (!chosen.fails || left) buttons.append(again);
       if (left && !chosen.fails) {
         const fails = element('button','Repetir solo las falladas (' + left + ')','action');
@@ -519,10 +541,6 @@ function openQuiz(n, mode) {
         fails.onclick = () => run({fails:true});
         buttons.append(fails);
       }
-      const other = element('button','Elegir otro test','action');
-      other.type = 'button';
-      other.onclick = menu;
-      buttons.append(other);
 
       const review = items.map((item,i)=>{
         const ok = answers[i]===item.a;
@@ -557,8 +575,7 @@ function openQuiz(n, mode) {
     }
     next();
   }
-  if (mode) run(mode);
-  else menu();
+  run(mode || sizeMode());
 }
 
 function returnToNotes() {
