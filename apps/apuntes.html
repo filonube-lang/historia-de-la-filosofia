@@ -112,6 +112,8 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 #questions .incorrect { border-color:#ad5939; }
 #questions h3 { font:1.2rem/1.35 Georgia,serif; margin:8px 0; }
 #questions section p { font:1rem/1.72 Georgia,serif; margin-top:.55em; }
+.quiz-actions { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 6px; }
+#questions > p { margin:0 0 14px; line-height:1.6; }
 </style>
 </head>
 <body>
@@ -428,6 +430,23 @@ function readScore(n) {
   } catch {}
   return null;
 }
+const failKey = n => 'filosofia-pau/tests/v1/fallos/' + n;
+function readFails(n) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(failKey(n)));
+    if (Array.isArray(saved)) {
+      const known = new Set((tests[n] || []).map(item => item.q));
+      return [...new Set(saved.filter(q => typeof q === 'string' && known.has(q)))];
+    }
+  } catch {}
+  return [];
+}
+function saveFails(n, list) {
+  try {
+    if (list.length) localStorage.setItem(failKey(n), JSON.stringify(list));
+    else localStorage.removeItem(failKey(n));
+  } catch {}
+}
 function quizSummary(n) {
   const score = readScore(n);
   if (!score) return null;
@@ -440,6 +459,7 @@ function quizSummary(n) {
     if (!confirm('¿Borrar los resultados del test del tema ' + n + ' en este navegador?')) return;
     try {
       localStorage.removeItem(scoreKey(n));
+      localStorage.removeItem(failKey(n));
       box.remove();
       (quiz.hidden ? byId('test-link') : byId('questions').querySelector('h2')).focus();
     } catch { clear.textContent = 'No se han podido borrar los resultados'; }
@@ -450,10 +470,9 @@ function quizSummary(n) {
   return box;
 }
 
-function openQuiz(n) {
+function openQuiz(n, mode) {
   const panel = byId('questions');
-  const items = shuffle(tests[n]);
-  const answers = [];
+  const bank = tests[n];
   byId('quiz-title').textContent = 'Tema ' + n + ' · ' + unstyled(data.topics[n-1]);
   setQuizVisible(true);
 
@@ -465,55 +484,120 @@ function openQuiz(n) {
     if (window.innerWidth <= 700) quiz.scrollIntoView();
     else window.scrollTo(0,0);
   }
-  function next() {
-    const i = answers.length;
-    const item = items[i];
-    if (!item) return results();
-    byId('counter').textContent = 'Pregunta ' + (i+1) + ' de ' + items.length;
-    byId('meter').value = i/items.length;
+  function menu() {
+    const pending = readFails(n);
+    byId('counter').textContent = '';
+    byId('meter').value = 0;
     const choices = element('div','','choices');
-    shuffle(item.o.map((_,k)=>k)).forEach((key,j)=>{
-      const option = element('button');
-      option.type = 'button';
-      option.append(element('span','ABCD'[j]),element('span',item.o[key]));
-      option.onclick = () => {
-        if (answers.length !== i) return;
-        answers.push(key);
-        next();
-      };
-      choices.append(option);
-    });
-    show(item.q, choices);
+    const option = (label, detail, chosen) => {
+      const button = element('button');
+      button.type = 'button';
+      button.append(element('span','▸'), element('span', label + ' · ' + detail));
+      button.onclick = () => run(chosen);
+      choices.append(button);
+    };
+    if (bank.length > 20) option('Test de 20 preguntas', 'rápido, elegidas al azar', {size:20});
+    option('Test completo', bank.length + ' preguntas, en orden aleatorio', {size:bank.length});
+    if (pending.length) option('Repetir solo las falladas', pending.length +
+      (pending.length === 1 ? ' pregunta pendiente' : ' preguntas pendientes') + ' de repasar', {fails:true});
+    show('Elige tu test',
+      element('p','Las preguntas que falles se guardan en este navegador para que puedas repasarlas más tarde.'),
+      ...[quizSummary(n)].filter(Boolean), choices);
   }
-  function results() {
-    const hits = items.filter((item,i)=>answers[i]===item.a).length;
-    byId('meter').value = 1;
-    byId('counter').textContent = 'Resultados del test';
-    const again = element('button','Repetir test','action');
-    again.onclick = () => openQuiz(n);
-    const review = items.map((item,i)=>{
-      const ok = answers[i]===item.a;
-      const card = element('section','',ok?'correct':'incorrect');
-      card.append(element('strong',(i+1) + (ok?'. Acierto':'. Error')),
-        element('h3',item.q),element('p','Tu respuesta: '+item.o[answers[i]]));
-      if (!ok) card.append(element('p','Respuesta correcta: '+item.o[item.a]));
-      card.append(element('p',item.e));
-      return card;
-    });
-    const grade = (10*hits/items.length).toLocaleString('es-ES',{minimumFractionDigits:1});
-    const previous = readScore(n);
-    const last = 10*hits/items.length;
-    const score = {last, best:Math.max(last, previous?.best ?? 0),
-      count:(previous?.count ?? 0)+1, date:Date.now()};
-    let summary;
-    try {
-      localStorage.setItem(scoreKey(n), JSON.stringify(score));
-      summary = quizSummary(n);
-    } catch {}
-    show(hits+' de '+items.length+' aciertos · '+grade+' / 10',
-      summary || element('p','No se ha podido guardar la nota en este navegador.'),again,...review);
+  function run(chosen) {
+    let items;
+    if (chosen.fails) {
+      const pending = new Set(readFails(n));
+      items = shuffle(bank.filter(item => pending.has(item.q)));
+    } else {
+      items = shuffle(bank).slice(0, chosen.size);
+    }
+    if (!items.length) return menu();
+    const answers = [];
+
+    function next() {
+      const i = answers.length;
+      const item = items[i];
+      if (!item) return results();
+      byId('counter').textContent = 'Pregunta ' + (i+1) + ' de ' + items.length;
+      byId('meter').value = i/items.length;
+      const choices = element('div','','choices');
+      shuffle(item.o.map((_,k)=>k)).forEach((key,j)=>{
+        const option = element('button');
+        option.type = 'button';
+        option.append(element('span','ABCD'[j]),element('span',item.o[key]));
+        option.onclick = () => {
+          if (answers.length !== i) return;
+          answers.push(key);
+          next();
+        };
+        choices.append(option);
+      });
+      show(item.q, choices);
+    }
+    function results() {
+      const hits = items.filter((item,i)=>answers[i]===item.a).length;
+      byId('meter').value = 1;
+      byId('counter').textContent = chosen.fails ? 'Resultados del repaso' : 'Resultados del test';
+      const pending = new Set(readFails(n));
+      items.forEach((item,i) => {
+        if (answers[i]===item.a) pending.delete(item.q);
+        else pending.add(item.q);
+      });
+      saveFails(n, [...pending]);
+      const left = readFails(n).length;
+
+      const buttons = element('div','','quiz-actions');
+      const again = element('button', chosen.fails ? 'Repetir las falladas' : 'Repetir test','action');
+      again.type = 'button';
+      again.onclick = () => run(chosen);
+      if (!chosen.fails || left) buttons.append(again);
+      if (left && !chosen.fails) {
+        const fails = element('button','Repetir solo las falladas (' + left + ')','action');
+        fails.type = 'button';
+        fails.onclick = () => run({fails:true});
+        buttons.append(fails);
+      }
+      const other = element('button','Elegir otro test','action');
+      other.type = 'button';
+      other.onclick = menu;
+      buttons.append(other);
+
+      const review = items.map((item,i)=>{
+        const ok = answers[i]===item.a;
+        const card = element('section','',ok?'correct':'incorrect');
+        card.append(element('strong',(i+1) + (ok?'. Acierto':'. Error')),
+          element('h3',item.q),element('p','Tu respuesta: '+item.o[answers[i]]));
+        if (!ok) card.append(element('p','Respuesta correcta: '+item.o[item.a]));
+        card.append(element('p',item.e));
+        return card;
+      });
+      const last = 10*hits/items.length;
+      const grade = last.toLocaleString('es-ES',{minimumFractionDigits:1});
+      let summary;
+      if (chosen.fails) {
+        summary = element('p', left
+          ? 'Te quedan ' + left + (left === 1 ? ' pregunta' : ' preguntas') + ' por repasar. Este repaso no cambia tu nota guardada.'
+          : 'Ya no te queda ninguna pregunta fallada. Este repaso no cambia tu nota guardada.');
+      } else {
+        const previous = readScore(n);
+        const score = {last, best:Math.max(last, previous?.best ?? 0),
+          count:(previous?.count ?? 0)+1, date:Date.now()};
+        try {
+          localStorage.setItem(scoreKey(n), JSON.stringify(score));
+          summary = quizSummary(n);
+        } catch {}
+        summary = summary || element('p','No se ha podido guardar la nota en este navegador.');
+      }
+      show(chosen.fails
+        ? hits+' de '+items.length+' aciertos en el repaso'
+        : hits+' de '+items.length+' aciertos · '+grade+' / 10',
+        summary, buttons, ...review);
+    }
+    next();
   }
-  next();
+  if (mode) run(mode);
+  else menu();
 }
 
 function returnToNotes() {
