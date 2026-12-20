@@ -53,6 +53,17 @@ article{border-radius:0}
 #num{color:#47685e}
 @media(max-width:680px){header,footer{font-size:14px}header span{font-size:.87rem}}
 }
+@media screen {
+main:has(article:not(.cover)){justify-content:flex-start}
+#pages:has(article:not(.cover)){display:flex;flex-direction:column;flex:1 0 auto}
+#pages article:not(.cover){align-items:stretch;flex:1 0 auto;min-height:0}
+}
+@media screen and (min-width:681px){
+article:not(.cover):not(.overview) .copy{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto minmax(0,6fr)}
+article:not(.cover):not(.overview) .copy>ul{grid-row:4}
+}
+@media screen{.cover h1{font-size:clamp(35px,min(6.6vw,11vh),96px);overflow-wrap:normal}.cover .copy{min-width:0}}
+@media screen and (max-width:680px){.cover h1{font-size:clamp(28px,9vw,54px)}}
 </style>
 <body><main><header><span><i>φ</i>Historia de la Filosofía</span><div class="tools"><button id="index">Índice</button><button id="detail" title="Índice detallado" aria-label="Índice detallado">☰</button><button id="full">Pantalla completa ⛶</button></div></header>
 <div id="pages" aria-live="polite"></div><footer><button id="back">← Anterior</button><div id="meter" aria-hidden="true"></div><span id="num"></span><button class="gold" id="next">Siguiente →</button></footer></main>
