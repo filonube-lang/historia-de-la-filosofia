@@ -614,7 +614,7 @@ def main():
     for n in range(1, len(temas) + 1):
         carpeta = CONTENIDO / "esquemas" / f"tema-{n:02d}"
         esquemas[n] = [f.name for f in sorted(carpeta.glob("*"))
-                       if f.is_file() and f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".pdf"}]
+                       if f.is_file() and f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".pdf", ".html"}]
     ok = escribir_app("videos.html", "videos.html",
                       {"topics": titulos_multimedia, "videos": videos},
                       {"TITULO": "Materiales multimedia"}) and ok

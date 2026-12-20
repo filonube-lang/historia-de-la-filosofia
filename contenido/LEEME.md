@@ -171,7 +171,8 @@ Como el repositorio es público, sube solo enunciados oficiales o material propi
 
 Guarda cada imagen en la carpeta de su tema, por ejemplo `contenido/esquemas/tema-02/`. También puedes guardar un PDF: se muestra incrustado en la página, con un enlace para abrirlo en otra pestaña. En el móvil muchos navegadores solo enseñan la primera página dentro de la web, por eso conviene ese enlace.
 Usa dos cifras para el número del tema. Se admiten PNG, JPG, JPEG y WebP.
-Las imágenes aparecen en orden alfabético y el nombre del archivo sirve de texto alternativo.
+Las presentaciones HTML autónomas de elaboración propia se guardan en la misma carpeta, con extensión `.html`. Usa una versión para el alumnado sin editor y prueba la navegación y la pantalla completa antes de publicarla.
+Los recursos aparecen en orden alfabético y el nombre del archivo sirve de texto alternativo.
 
 ## Apuntes del libro y ampliación
 

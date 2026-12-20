@@ -43,6 +43,15 @@ select { width:100%; padding:10px; margin:6px 0 14px; border:1px solid #9faea2; 
 article { padding:20px 0; border-bottom:1px solid var(--line); }
 article iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:6px; background:#182c27; margin:0 0 12px; }
 article:first-child { padding-top:0; }
+main.presentation { grid-template-columns:minmax(0,1fr); gap:12px; padding-block:14px; }
+.presentation aside { display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; }
+.presentation select { width:min(100%,24rem); margin:0; flex:1 1 200px; max-width:24rem; }
+article iframe.slides { aspect-ratio:auto; height:clamp(560px,calc(100dvh - 200px),1100px); background:#103e36; margin-bottom:4px; }
+@media (max-width:740px) {
+  main.presentation { padding-inline:8px; }
+  .presentation aside { padding-inline:8px; }
+  article iframe.slides { height:92svh; min-height:560px; }
+}
 article iframe.pdf { aspect-ratio:14/9; min-height:420px; background:var(--white); border:1px solid var(--line); }
 .diagram { display:block; color:var(--green); text-decoration:none; }
 .diagram img { display:block; width:100%; height:auto; border-radius:6px; cursor:zoom-in; }
@@ -72,7 +81,7 @@ h2 a:hover { text-decoration-color:currentColor; }
     <div id="videos"></div>
   </section>
 </main>
-<script id="data" type="application/json">{"topics":["Del mito al logos","Los presocráticos","La Ilustración griega","La antropología clásica","La ética clásica","La política clásica","Fe y razón en la Edad Media","Racionalismo y empirismo","Kant y la metafísica","El proyecto ilustrado","Filosofía de la sospecha","Simone de Beauvoir"],"esquemas":{"1":["01. El mito y el orden del mundo.png","02. Del mito al logos.png"],"2":["El mapa del arjé - Resumen presocrático.png"],"3":["01. La palabra en la democracia ateniense.png","02. Sócrates, Aspasia y los límites de la polis.png"],"4":["01. Del cuidado del alma al mundo de las Ideas.png","02. Qué somos y cómo conocemos.png"],"5":["01. Basta con conocer el bien.png","02. Aristóteles y la formación del carácter.png"],"6":["01. Platón y la justicia en la ciudad.png","02. Aristóteles y el gobierno del bien común.png"],"7":["Agustín de Hipona. Esquema filosófico.pdf"],"8":["01. Descartes y la búsqueda de la certeza.png","02. Tres respuestas racionalistas.png","03. La experiencia y los límites de las ideas.png"],"9":["01. De dónde viene la necesidad causal.png","02. Cómo se construye el conocimiento.png","03. Kant y la autonomía moral.png"],"10":["01. Por qué aceptar un poder político.png","02. La promesa de igualdad de la Ilustración.png"],"11":["01. Marx y la alienación del trabajo.png","02. El materialismo histórico de Marx.png","03. Nietzsche y la genealogía de los valores.png","04. Marx y Nietzsche ante la resignación.png"],"12":["01. De la querella de las mujeres al sufragismo.png","02. Simone de Beauvoir y El segundo sexo.png","03. Los debates del feminismo contemporáneo.png"]}}</script>
+<script id="data" type="application/json">{"topics":["Del mito al logos","Los presocráticos","La Ilustración griega","La antropología clásica","La ética clásica","La política clásica","Fe y razón en la Edad Media","Racionalismo y empirismo","Kant y la metafísica","El proyecto ilustrado","Filosofía de la sospecha","Simone de Beauvoir"],"esquemas":{"1":["01. El mito y el orden del mundo.png","02. Del mito al logos.png"],"2":["El mapa del arjé - Resumen presocrático.png"],"3":["01. La palabra en la democracia ateniense.png","02. Sócrates, Aspasia y los límites de la polis.png"],"4":["01. Del cuidado del alma al mundo de las Ideas.png","02. Qué somos y cómo conocemos.png"],"5":["01. Basta con conocer el bien.png","02. Aristóteles y la formación del carácter.png"],"6":["01. Platón y la justicia en la ciudad.png","02. Aristóteles y el gobierno del bien común.png"],"7":["Agustín de Hipona.html"],"8":["01. Descartes y la búsqueda de la certeza.png","02. Tres respuestas racionalistas.png","03. La experiencia y los límites de las ideas.png"],"9":["01. De dónde viene la necesidad causal.png","02. Cómo se construye el conocimiento.png","03. Kant y la autonomía moral.png"],"10":["01. Por qué aceptar un poder político.png","02. La promesa de igualdad de la Ilustración.png"],"11":["01. Marx y la alienación del trabajo.png","02. El materialismo histórico de Marx.png","03. Nietzsche y la genealogía de los valores.png","04. Marx y Nietzsche ante la resignación.png"],"12":["01. De la querella de las mujeres al sufragismo.png","02. Simone de Beauvoir y El segundo sexo.png","03. Los debates del feminismo contemporáneo.png"]}}</script>
 <script>
 'use strict';
 // Se admite _cursiva_ dentro de **negrita** y a la inversa.
@@ -112,19 +121,21 @@ function youtubeId(url) {
 }
 function diagram(n, filename) {
   const item = document.createElement('article');
-  if (/[.]pdf$/i.test(filename)) {
+  const slides = /[.]html$/i.test(filename);
+  if (slides || /[.]pdf$/i.test(filename)) {
     const url = '../contenido/esquemas/tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename);
     const frame = document.createElement('iframe');
-    frame.className = 'pdf';
+    frame.className = slides ? 'slides' : 'pdf';
+    if (slides) frame.allowFullscreen = true;
     frame.title = filename.replace(/\.[^.]+$/, '');
     frame.loading = 'lazy';
-    frame.src = url + '#navpanes=0&view=FitH';
+    frame.src = slides ? url : url + '#navpanes=0&view=FitH';
     const open = document.createElement('a');
     open.className = 'action';
     open.href = url;
     open.target = '_blank';
     open.rel = 'noopener noreferrer';
-    open.textContent = 'Abrir el PDF en otra pestaña ↗';
+    open.textContent = slides ? 'Abrir la presentación en otra pestaña ↗' : 'Abrir el PDF en otra pestaña ↗';
     item.append(frame, open);
     return item;
   }
@@ -156,6 +167,8 @@ function render() {
   styled(byId('title'), topics[n-1].replace(/[.]$/, ''));
   document.title = byId('title').textContent + ' · ' + byId('number').textContent;
   const list = byId('videos');
+  document.querySelector('main').classList.toggle('presentation',
+    Boolean(esquemas && esquemas[n].some(file => /[.]html$/i.test(file))));
   list.replaceChildren();
   if (!(esquemas || videos)[n].length) {
     const empty = document.createElement('p');

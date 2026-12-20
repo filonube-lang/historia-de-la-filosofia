@@ -43,6 +43,15 @@ select { width:100%; padding:10px; margin:6px 0 14px; border:1px solid #9faea2; 
 article { padding:20px 0; border-bottom:1px solid var(--line); }
 article iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:6px; background:#182c27; margin:0 0 12px; }
 article:first-child { padding-top:0; }
+main.presentation { grid-template-columns:minmax(0,1fr); gap:12px; padding-block:14px; }
+.presentation aside { display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; }
+.presentation select { width:min(100%,24rem); margin:0; flex:1 1 200px; max-width:24rem; }
+article iframe.slides { aspect-ratio:auto; height:clamp(560px,calc(100dvh - 200px),1100px); background:#103e36; margin-bottom:4px; }
+@media (max-width:740px) {
+  main.presentation { padding-inline:8px; }
+  .presentation aside { padding-inline:8px; }
+  article iframe.slides { height:92svh; min-height:560px; }
+}
 article iframe.pdf { aspect-ratio:14/9; min-height:420px; background:var(--white); border:1px solid var(--line); }
 .diagram { display:block; color:var(--green); text-decoration:none; }
 .diagram img { display:block; width:100%; height:auto; border-radius:6px; cursor:zoom-in; }
@@ -112,19 +121,21 @@ function youtubeId(url) {
 }
 function diagram(n, filename) {
   const item = document.createElement('article');
-  if (/[.]pdf$/i.test(filename)) {
+  const slides = /[.]html$/i.test(filename);
+  if (slides || /[.]pdf$/i.test(filename)) {
     const url = '../contenido/esquemas/tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename);
     const frame = document.createElement('iframe');
-    frame.className = 'pdf';
+    frame.className = slides ? 'slides' : 'pdf';
+    if (slides) frame.allowFullscreen = true;
     frame.title = filename.replace(/\.[^.]+$/, '');
     frame.loading = 'lazy';
-    frame.src = url + '#navpanes=0&view=FitH';
+    frame.src = slides ? url : url + '#navpanes=0&view=FitH';
     const open = document.createElement('a');
     open.className = 'action';
     open.href = url;
     open.target = '_blank';
     open.rel = 'noopener noreferrer';
-    open.textContent = 'Abrir el PDF en otra pestaña ↗';
+    open.textContent = slides ? 'Abrir la presentación en otra pestaña ↗' : 'Abrir el PDF en otra pestaña ↗';
     item.append(frame, open);
     return item;
   }
@@ -156,6 +167,8 @@ function render() {
   styled(byId('title'), topics[n-1].replace(/[.]$/, ''));
   document.title = byId('title').textContent + ' · ' + byId('number').textContent;
   const list = byId('videos');
+  document.querySelector('main').classList.toggle('presentation',
+    Boolean(esquemas && esquemas[n].some(file => /[.]html$/i.test(file))));
   list.replaceChildren();
   if (!(esquemas || videos)[n].length) {
     const empty = document.createElement('p');
