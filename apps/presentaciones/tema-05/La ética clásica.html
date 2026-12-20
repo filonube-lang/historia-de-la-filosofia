@@ -191,8 +191,30 @@ function paint(n){
  }
 }
 
+// También se aplica a la portada, los índices y las palabras resaltadas.
+const cursivas=/(?<![\p{L}\p{N}])(?:Ilíada|Odisea|Teogonía|Elogio de Helena|Menéxeno|Fedón|Fedro|Confesiones|Timeo|Vindicación de los derechos de la mujer|El segundo sexo|La mística de la feminidad|logos|lógos|Kháos|areté|polis|arjé|ápeiron|physis|phýsis|nous|nómos|oikos|dóxa|epistéme|eudaimonía|akrasía|phrónesis|politeia|praxis|ex nihilo|si fallor, sum|caritas|res cogitans|res extensa|res infinita|a priori|a posteriori|amor fati|[\p{Script=Greek}]+)(?![\p{L}\p{N}])/giu;
+function aplicarCursivas(root){
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+ const nodes=[];
+ while(walker.nextNode())nodes.push(walker.currentNode);
+ for(const node of nodes){
+  if(node.parentElement.closest('em,i'))continue;
+  const text=node.data;
+  // Distinguir la obra de Agustín del concepto de ciudad de Dios.
+  const libro=text==='La ciudad de Dios' && node.parentElement.closest('li')?.textContent.startsWith('En La ciudad de Dios,');
+  const matches=libro?text.matchAll(/La ciudad de Dios/g):text.matchAll(cursivas);
+  const fragment=document.createDocumentFragment();
+  let end=0;
+  for(const match of matches){
+   fragment.append(text.slice(end,match.index));
+   add(fragment,'em',match[0]);
+   end=match.index+match[0].length;
+  }
+  if(end){fragment.append(text.slice(end));node.replaceWith(fragment)}
+ }
+}
 function show(n){
- i=Math.min(slides.length-1,Math.max(0,n));$('pages').replaceChildren();paint(i);
+ i=Math.min(slides.length-1,Math.max(0,n));$('pages').replaceChildren();paint(i);aplicarCursivas($('pages'));
  $('num').textContent=(i+1)+' / '+slides.length;$('back').disabled=!i;$('next').textContent=i===slides.length-1?'Inicio ↺':'Siguiente →';
  $('meter').replaceChildren();slides.forEach((s,k)=>add($('meter'),'span','',k<=i?'on':''));
  window.scrollTo(0,0);document.body.scrollTop=0;if(window===window.top) history.replaceState(null,'','#'+(i+1));
@@ -205,7 +227,7 @@ function index(){
   b.append(s?(s.title+(slides[k-1]?.title===s.title?' · continuación':'')):k?'Índice general':'Portada');
   b.onclick=()=>{menu.close();show(k)}
  });
- $('note').textContent=d.note;$('note').parentElement.hidden=!d.note;menu.showModal();menu.scrollTop=0
+ $('note').textContent=d.note;aplicarCursivas(menu);$('note').parentElement.hidden=!d.note;menu.showModal();menu.scrollTop=0
 }
 
 $('index').onclick=()=>show(1);$('detail').onclick=index;
