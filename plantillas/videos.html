@@ -65,7 +65,7 @@ h2 a:hover { text-decoration-color:currentColor; }
 'use strict';
 {{FORMATO}}
 const byId = id => document.getElementById(id);
-const {topics, videos, esquemas} = JSON.parse(byId('data').textContent);
+const {topics, videos, esquemas, presentaciones} = JSON.parse(byId('data').textContent);
 const select = byId('topic');
 topics.forEach((name, i) => select.add(new Option((i+1) + '. ' + name, i+1)));
 function youtubeId(url) {
@@ -84,7 +84,8 @@ function diagram(n, filename) {
   const item = document.createElement('article');
   const slides = /[.]html$/i.test(filename);
   if (slides || /[.]pdf$/i.test(filename)) {
-    const url = '../contenido/esquemas/tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename);
+    const base = presentaciones?.[n]?.includes(filename) ? 'presentaciones/' : '../contenido/esquemas/';
+    const url = base + 'tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename);
     const frame = document.createElement('iframe');
     frame.className = slides ? 'slides' : 'pdf';
     if (slides) frame.allowFullscreen = true;

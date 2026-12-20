@@ -7,6 +7,7 @@ Lee:
   contenido/vocabulario/tema-NN.md    conceptos del vocabulario
   contenido/redacciones/tema-NN.md    redacción (texto modelo) de cada tema
   contenido/actualidad/tema-NN.md     cuestiones de actualidad de cada tema
+  contenido/presentaciones/tema-NN/*.md  presentaciones para el alumnado
   contenido/apuntes/tema-NN.md        apuntes de cada tema
   contenido/examenes.md y examenes/   exámenes de la PAU de años anteriores (lista y PDF)
   plantillas/*.html                   diseño de cada app (con la marca {{DATOS}})
@@ -17,6 +18,7 @@ Escribe:
   apps/redacciones.html
   apps/apuntes.html
   apps/examenes.html
+  apps/presentaciones/tema-NN/*.html
   apps/word/*.docx                    apuntes individuales y temario completo
   index.html                          (la portada solo enlaza lo que ya tiene contenido)
 
@@ -549,6 +551,54 @@ def leer_tests(temas):
     return tests
 
 
+def leer_presentaciones(temas):
+    """Comprueba el Markdown antes de generar los HTML portátiles para el alumnado."""
+    fuentes = {}
+    for ruta in sorted((CONTENIDO / "presentaciones").glob("*/*.md")):
+        m = re.fullmatch(r"tema-([0-9]{2})", ruta.parent.name)
+        if not m or not 1 <= int(m[1]) <= len(temas):
+            error(ruta, None, "Usa una carpeta tema-NN con dos cifras y un número de tema válido")
+            continue
+        texto = leer(ruta)
+        titulo = apartado = ficha = hay_fichas = False
+        for i, original in enumerate(texto.splitlines(), 1):
+            linea = original.strip()
+            if not linea or linea == "---":
+                continue
+            if linea.startswith("# "):
+                titulo = True
+            elif linea.startswith("## "):
+                apartado, ficha = True, False
+            elif linea.startswith("### "):
+                if not apartado:
+                    error(ruta, i, "Falta el apartado ## antes de esta diapositiva")
+                ficha = hay_fichas = True
+            elif linea.startswith("- "):
+                if not ficha:
+                    error(ruta, i, "Añade un título ### antes de las viñetas")
+            elif linea.startswith("[portada]: "):
+                if not re.fullmatch(r"data:image/(?:jpeg|png|webp);base64,[A-Za-z0-9+/]+=*", linea[11:].strip()):
+                    error(ruta, i, "Usa el editor para cambiar la imagen de portada")
+            elif not re.match(r"^(Tema|Fechas|Resumen|Nota):", linea):
+                error(ruta, i, "Revisa el encabezado o comienza la viñeta con un guion y un espacio")
+        if not titulo or not hay_fichas:
+            error(ruta, None, "Falta el título # o una diapositiva ###")
+        fuentes.setdefault(int(m[1]), {})[ruta.with_suffix(".html").name] = texto
+    return fuentes
+
+
+def generar_presentaciones(fuentes):
+    plantilla = leer(RAIZ / "plantillas" / "presentacion.html")
+    for numero, grupo in fuentes.items():
+        carpeta = RAIZ / "apps" / "presentaciones" / f"tema-{numero:02d}"
+        carpeta.mkdir(parents=True, exist_ok=True)
+        for nombre, texto in grupo.items():
+            datos = json.dumps(texto, ensure_ascii=False).replace("<", "\\u003c")
+            guardar(carpeta / nombre, plantilla.replace("{{FUENTE}}", datos))
+
+
+
+
 def main():
     temas = leer_temas()
     titulos_multimedia, videos = leer_videos(temas)
@@ -567,6 +617,7 @@ def main():
     apuntes = reunir("apuntes", lambda r, t: leer_fichas(r, t, "apunte"), temas)
     enlaces = leer_enlaces(temas)
     tests = leer_tests(temas)
+    presentaciones = leer_presentaciones(temas)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
@@ -610,16 +661,19 @@ def main():
         "TITULO": "Apuntes de filosofía",
         "PLACEHOLDER": "Tema, autor o palabra clave",
     }) and ok
+    generar_presentaciones(presentaciones)
     esquemas = {}
     for n in range(1, len(temas) + 1):
         carpeta = CONTENIDO / "esquemas" / f"tema-{n:02d}"
         esquemas[n] = [f.name for f in sorted(carpeta.glob("*"))
                        if f.is_file() and f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".pdf", ".html"}]
+        esquemas[n] = sorted(set(esquemas[n]).union(presentaciones.get(n, {})))
     ok = escribir_app("videos.html", "videos.html",
                       {"topics": titulos_multimedia, "videos": videos},
                       {"TITULO": "Materiales multimedia"}) and ok
     ok = escribir_app("videos.html", "esquemas.html",
-                      {"topics": titulos_multimedia, "esquemas": esquemas},
+                      {"topics": titulos_multimedia, "esquemas": esquemas,
+                       "presentaciones": {n: list(grupo) for n, grupo in presentaciones.items()}},
                       {"TITULO": "Esquemas"}) and ok
     ok = escribir_app("simulador.html", "simulador.html", {
         "texts": [{k: e[k] for k in ("id", "original", "topics")} for e in comentarios],

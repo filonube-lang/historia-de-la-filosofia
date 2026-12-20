@@ -167,6 +167,26 @@ que corresponda, con el formato `Título | archivo.pdf | Descripción opcional`.
 Los años y los exámenes salen en el orden en que están escritos. Si el nombre del archivo no coincide, el aviso de error te lo dice.
 Como el repositorio es público, sube solo enunciados oficiales o material propio, nunca trabajos de alumnos.
 
+## Presentaciones editables
+
+Para cambiar una frase abre `presentaciones/tema-07/Agustín de Hipona.md`. En el editor personal puedes usar «Guardar texto editable» y sustituir ese archivo por el descargado. Para una presentación nueva, usa un nombre diferente en la carpeta de su tema. No publiques el editor ni datos privados.
+
+```markdown
+# Agustín de Hipona
+Tema: TEMA 7 / FILOSOFÍA MEDIEVAL
+Fechas: 354–430
+
+## 2.3. Metafísica
+### El problema del mal
+
+- El mal es **privación de bien**.
+  - El mal moral procede del uso desordenado de la voluntad.
+```
+
+Cada título con tres almohadillas abre una diapositiva. Los apartados con dos forman el índice. Escribe una viñeta por línea y usa dos espacios de sangría para el segundo nivel. El doble asterisco destaca un fragmento. La línea final `[portada]` guarda el retrato y se puede omitir. Para sustituirlo usa el editor.
+
+Al compilar con `python scripts/construir.py` desde la raíz, el archivo de texto y `plantillas/presentacion.html` generan una presentación independiente en `apps/presentaciones/tema-NN/`. Los cambios guardados en la rama principal también activan la compilación. Evita editar los archivos generados. Para retirar una presentación elimina explícitamente su fuente, la copia generada y cualquier enlace antiguo que la redirija.
+
 ## Esquemas por tema
 
 Guarda cada imagen en la carpeta de su tema, por ejemplo `contenido/esquemas/tema-02/`. También puedes guardar un PDF: se muestra incrustado en la página, con un enlace para abrirlo en otra pestaña. En el móvil muchos navegadores solo enseñan la primera página dentro de la web, por eso conviene ese enlace.
