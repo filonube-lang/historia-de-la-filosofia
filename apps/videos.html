@@ -43,12 +43,12 @@ select { width:100%; padding:10px; margin:6px 0 14px; border:1px solid #9faea2; 
 article { padding:20px 0; border-bottom:1px solid var(--line); }
 article iframe { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:6px; background:#182c27; margin:0 0 12px; }
 article:first-child { padding-top:0; }
-main.presentation { grid-template-columns:minmax(0,1fr); gap:12px; padding-block:14px; }
-.presentation aside { display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; }
-.presentation select { width:min(100%,24rem); margin:0; flex:1 1 200px; max-width:24rem; }
 article iframe.slides { aspect-ratio:auto; height:clamp(560px,calc(100dvh - 200px),1100px); background:#103e36; margin-bottom:4px; }
-@media (max-width:740px) {
-  main.presentation { padding-inline:8px; }
+@media (min-width:701px) and (max-width:1040px) { article iframe.slides { min-height:760px; } }
+@media (max-width:700px) {
+  main.presentation { padding:14px 8px; gap:12px; }
+  .presentation aside { display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; }
+  .presentation select { width:min(100%,24rem); margin:0; flex:1 1 200px; max-width:24rem; }
   .presentation aside { padding-inline:8px; }
   article iframe.slides { height:92svh; min-height:560px; }
 }
