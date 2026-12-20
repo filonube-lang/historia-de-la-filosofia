@@ -11,7 +11,7 @@
 
 Lee `contenido/LEEME.md` para conocer los formatos. Usa UTF-8 y conserva tildes, párrafos, citas, cursivas y numeración. Cuando la tarea sea de presentación, conserva el texto y su orden.
 
-- La portada se edita en `plantillas/index.html`. La navegación común se genera en `scripts/construir.py`.
+- La portada se edita en `plantillas/index.html`. La navegación común se genera en `scripts/construir.py`. Los estilos compartidos de las apps están en `plantillas/base.css` y el icono de las páginas generadas en `plantillas/favicon.html`. El generador los integra en el HTML mediante `{{ESTILOS_BASE}}` y `{{FAVICON}}`. La portada conserva su propio diseño.
 - `plantillas/banco.html` se comparte entre Apuntes y Redacción. Comprueba ambas páginas al modificarla. Los textos están en `contenido/apuntes/`, `contenido/redacciones/` y `contenido/actualidad/`. Admite varias redacciones del mismo tema.
 - Comentario y Vocabulario tienen plantillas propias y sus datos en `contenido/comentarios/` y `contenido/vocabulario/`. Conserva los identificadores, enlaces directos y progreso local de los estudiantes.
 - Edita directamente las cuatro guías de `apps/` llamadas `instrucciones-pau.html`, `ayuda-comentario.html`, `ayuda-vocabulario.html` y `ayuda-redaccion.html`. El resto de las páginas de estudio y la portada se generan desde las fuentes.
@@ -22,23 +22,23 @@ Lee `contenido/LEEME.md` para conocer los formatos. Usa UTF-8 y conserva tildes,
 
 - Conserva la cabecera verde oscuro, el fondo marfil y la tipografía de lectura de Comentario de texto. Usa Georgia a 1 rem con interlineado 1,72 en los párrafos y Segoe UI en la interfaz. Aprovecha el ancho disponible con márgenes reducidos y adapta el diseño al móvil.
 - Mantén la portada compacta, sin ilustración de templo. Conserva las cuatro tarjetas pastel y, debajo, dos enlaces discretos en este orden, «Instrucciones del examen PAU» y «Simulador de examen PAU».
-- Mantén el orden Apuntes, Comentario, Vocabulario, Redacción y ← Inicio. Las actividades incluyen un enlace a su guía. Usa enlaces de texto discretos para acciones auxiliares como elegir al azar o borrar el progreso. Conserva la confirmación de borrado.
+- Mantén el orden Apuntes, Comentario, Vocabulario, Redacción y ← Inicio. Las actividades incluyen un enlace a su guía. Usa enlaces de texto discretos para acciones auxiliares como elegir al azar o borrar el progreso. Conserva la confirmación de borrado. Comentario y Vocabulario tienen filtro de pendientes y contador global. Un concepto cuenta como estudiado cuando se han marcado todas sus variantes. Conserva las claves de almacenamiento y el borrado independiente de cada actividad.
 - Las guías tienen índice superior, desplegables verdes independientes y criterios de corrección destacados en verde pastel claro. Al imprimir se despliegan todos los apartados. Conserva el regreso al ejercicio de origen.
 
 ## Apuntes y recursos de los 12 temas
 
 - Mantén la lectura continua. El selector usa los nombres breves de `contenido/temas.md` y la cabecera de los apuntes muestra el título completo de `contenido/titulos-apuntes.md`.
 - Usa el tema 6 como referencia. Agrupa el texto en unos cuatro a seis bloques `##` por tema. El índice lateral enlaza solo esos títulos. Los subtítulos `###` quedan visibles y se pueden buscar dentro del texto. No inventes una conclusión si no existe.
-- Respeta el orden y el estilo uniforme de los enlaces laterales. Apuntes del libro → Ampliación → Materiales multimedia → Esquemas → Test de autoevaluación. Debajo va el índice del tema.
-- Los destinos del libro y de ampliación se configuran por número de tema en `bookLinks` y `extraLinks` de `plantillas/banco.html`. Si falta una URL, deja el enlace inactivo hasta que el usuario la facilite.
+- Respeta el orden y el estilo uniforme de los enlaces laterales. Descargar tema en Word → Apuntes del libro → Ampliación → Materiales multimedia → Esquemas → Test de autoevaluación. Debajo va el índice del tema.
+- Los destinos del libro y de ampliación se configuran por número de tema en `contenido/enlaces.md` con las etiquetas «Apuntes del libro» y «Ampliación» seguidas de una barra vertical y la URL HTTPS. Si falta una URL, deja el enlace inactivo hasta que el usuario la facilite.
 - Materiales multimedia y Esquemas comparten `plantillas/videos.html`. Los nombres de tema son los mismos breves de `contenido/temas.md` en todas las apps; el texto de los encabezados de `contenido/videos.md` es solo orientativo. El enlace de vuelta conserva el tema. Los vídeos de YouTube se reproducen dentro de la web. Añade una línea por vídeo con `Título | URL HTTPS | Descripción opcional`. Verifica el acceso sin iniciar sesión antes de dar por público un recurso externo.
 - Guarda las imágenes originales en `contenido/esquemas/tema-NN/`, con dos dígitos. Se admiten PNG, JPG, JPEG y WebP, y también PDF, que se incrusta en la página con un enlace para abrirlo aparte. Usa nombres descriptivos. Se muestran en orden alfabético y se pueden abrir a tamaño completo. Incluye la carpeta de esquemas al preparar una copia descargable.
-- El test se abre dentro de la página de apuntes. Basa las preguntas y explicaciones en los apuntes del tema. Mantén las rutas como `apps/apuntes.html#tema-2`, `#test-2`, `apps/videos.html#tema-2` y `apps/esquemas.html#tema-2`.
+- El test se abre dentro de la página de apuntes. Usa nombres `tema-NN.json` con dos cifras. Conserva por tema la última nota, la mejor, la fecha y el número de intentos finalizados. Basa las preguntas y explicaciones en los apuntes del tema. Mantén las rutas como `apps/apuntes.html#tema-2`, `#test-2`, `apps/videos.html#tema-2` y `apps/esquemas.html#tema-2`.
 
 ## Simulador y comprobaciones
 
 - Sigue la guía del examen aportada por el usuario en `apps/instrucciones-pau.html`. El simulador propone dos textos, cuatro conceptos y dos temas con su cuestión de actualidad. El alumno elige una opción de cada grupo. La puntuación es 4, 2 y 4. Conserva la separación entre examen y revisión, el temporizador opcional, el guardado local y la impresión.
-- La plantilla es `plantillas/simulador.html`. En `contenido/simulador.txt` hay una cuestión de actualidad por tema, en orden. Si se actualizan las instrucciones, revisa la coherencia de las guías y el simulador.
+- La plantilla es `plantillas/simulador.html`. Muestra los enlaces a modelos disponibles solo en la revisión. Mantén los avisos accesibles a los cinco minutos restantes y al agotarse el tiempo. En `contenido/simulador.txt` hay una cuestión de actualidad por tema, en orden. Si se actualizan las instrucciones, revisa la coherencia de las guías y el simulador.
 - Ejecuta `python scripts/construir.py` desde la raíz tras cambiar fuentes. Revisa los archivos generados, ejecuta `git diff --check` y comprueba que una segunda compilación no produzca diferencias adicionales.
 - Prueba las páginas afectadas en móvil y escritorio. Comprueba los enlaces, el cambio de tema, el regreso a los apuntes y los recursos que corresponda. Si solo se reorganizan títulos, compara los párrafos antes y después.
 - Cuando se publique, comprueba la compilación y el despliegue de GitHub Pages. Verifica la URL pública afectada y distingue entre una prueba local, un cambio en el repositorio y una publicación efectiva.

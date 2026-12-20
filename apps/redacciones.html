@@ -11,11 +11,7 @@
 :root { color-scheme: light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; --small:.875rem; --heading:1.55rem; }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
-button, input, select { font:inherit; color:inherit; }
 a { color:inherit; }
-button { cursor:pointer; }
-button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
-[hidden] { display:none !important; }
 header { background:#17372e; color:#f8faf2; }
 .masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
 .nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
@@ -28,6 +24,12 @@ header .nav-links .guia { color:#f1ce96; }
   header .nav-links .guia { flex-basis:100%; }
   header .nav-links a.action { min-height:36px; font-size:.82rem; }
 }
+header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
+header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+button, input, select { font:inherit; color:inherit; }
+button { cursor:pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
+[hidden] { display:none !important; }
 h1, h2, h3, p { margin:0; }
 h1, h2, .fragment { font-family:Georgia,serif; }
 h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
@@ -70,8 +72,6 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
   .controls { position:static; max-height:none; gap:8px; margin-bottom:13px; }
   .text-list { max-height:230px; }
 }
-header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
-header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
 .notes .reader { border:0; background:none; padding:12px clamp(4px,2vw,28px); }
 .notes .reader > h2 { overflow-wrap:anywhere; font-size:clamp(1.9rem,3.2vw,2.85rem); letter-spacing:-.03em; line-height:1.12; text-wrap:pretty; }
 .notes .fragment { margin-top:1.5em; }
@@ -238,37 +238,7 @@ function renderTopics() {
   topicSelect.value = String(topic);
 }
 
-// Enlaces por número de tema. Los recursos pendientes se muestran sin destino.
-// Deja una coma después de cada enlace, incluido el último.
-const bookLinks = {
-  1: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQDRIK5r8FY9S4jGE8cFwv2-AdJV435mrjYqAHQlFtMA9IY?e=i8sb3E',
-  2: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQASfAj44UePQKRzohsFt9x4AdenjTqtrBtckS27fw0KBUU?e=wupwmk',
-  3: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQB0lQ2JPi9iRKlrLDOPCgkQAZe8y7Upj81KJ98vqffRuaM?e=Y0oNoa',
-  4: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQDSeFsKXE-3R5O3jz_TbmdtAZSTP_pTloD2JI2Y7ddI2d4?e=wR7eFl',
-  5: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQBZiI8igiALQr26Cg0pHbv2AeXjwTcc_yBtkKysGxwjbUk?e=msrese',
-  6: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQA5bIb3dpTyQ7hDhwZAZTWhAdlu_gi5gXqjHZL0tiJyHG0?e=s00b96',
-  7: '',
-  8: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQCQ6T-gtwR_Q54MBMIr7azwAVAqU_GMFXSISB_26qAsnR0?e=LmWMh7',
-  9: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQAxWzElOD6HQbWDXnlUU_dFAYBzXFn3J2960b406X7pB1I?e=tKR3uK',
-  10: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQCB3_jTL0yETZX7OWIrLLdpATyePQzWciIaESfFktSOB9E?e=5zBCWM',
-  11: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQChc5DCi7n-RqXnSC8kHaKUAfNrCJ6pimzoMf1zxlkFm5c?e=EGeN7x',
-  12: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQCEjIqf12XPR7-mBb4Y5KqIARVDddpu2sVnTIx4ctdukOE?e=jDGuXH',
-};
-const extraLinks = {
-  1: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQC8Ik0UyE31SLfrlCdwqwW5AZw_m5wBSgsUXrXE91s23j4?e=IIIiqz',
-  2: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQBY0kXx1XPwQIP9CzhsGChbAbMXK_mRyPL1KIsAhaloQjI?e=g7Y8fk',
-  3: '',
-  4: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQBx1fxiFLUIRrdlsVXYRHJfAUmAFrLEvSWQiUxPehdk9Jw?e=eBDTtJ',
-  5: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQDjbhUore65Tp_JI6rd1LRVAfdvrv6Cdl2fAi2MBbf4grU?e=UEzxRZ',
-  6: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQC8eJ3fXnu6T4oocDYoO9Z9AWEd1Vm7DKZyq9xM4DdGhR4?e=qOuNoF',
-  7: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQDP-OWS9ookQ6aJakWTNsbLAcNZhUHnAtxSFApEHeDZLIw?e=R1ApWY',
-  8: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQBNgVkk49NuQIOOQBBIdDjAAYO2hAjGjbGNjuW_0IFQsgY?e=0dm0aW',
-  9: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQBlpbNPBpLrQ4_tCPu1GpRSAfHY0iSxFFYmJplZE-l2OwU?e=VcTZvV',
-  10: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQBC50NAr-HHQpUXhX_alUBAAduTCFa0PO9BlKXlE1PA1tw?e=mzY2u0',
-  11: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQA3Hyk9erGhRqgGMqcasYmDAWBeVSDwe3hnlVXNskDJWCE?e=dkV0HC',
-  12: 'https://gs-my.sharepoint.com/:w:/g/personal/gtudela_gruposorolla_es/IQC-ATgIa0U3TYZcw3zICbWsAU6eofEe2caCtze8F5eFOx8?e=fy5BqA',
-  
-};
+const {bookLinks, extraLinks} = data;
 
 function resourceLink(label, url) {
   const item = element('a', label + ' →', 'test-link');

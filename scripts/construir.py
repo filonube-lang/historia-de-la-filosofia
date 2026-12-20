@@ -23,7 +23,6 @@ Escribe:
 Si algo está mal escrito, explica dónde y no cambia ningún archivo.
 No necesita instalar nada: solo Python 3.
 """
-import hashlib
 import html
 import json
 import re
@@ -362,8 +361,15 @@ def navegacion(destino, prefijo=""):
     return "\n      ".join(enlaces)
 
 
+def leer_plantilla(nombre):
+    carpeta = RAIZ / "plantillas"
+    texto = leer(carpeta / nombre)
+    texto = texto.replace("{{FAVICON}}", leer(carpeta / "favicon.html").strip())
+    return texto.replace("{{ESTILOS_BASE}}", leer(carpeta / "base.css").strip())
+
+
 def escribir_app(plantilla, destino, datos, extra=None):
-    texto = leer(RAIZ / "plantillas" / plantilla)
+    texto = leer_plantilla(plantilla)
     if "{{DATOS}}" not in texto:
         error(RAIZ / "plantillas" / plantilla, None, "la plantilla no contiene la marca {{DATOS}}")
         return False
@@ -378,7 +384,7 @@ def escribir_app(plantilla, destino, datos, extra=None):
 
 def escribir_portada():
     """La portada enlaza una app solo si ya tiene contenido; si no, muestra «Próximamente»."""
-    portada = aplicar_condicionales(leer(RAIZ / "plantillas" / "index.html"))
+    portada = aplicar_condicionales(leer_plantilla("index.html"))
     guardar(RAIZ / "index.html", portada.replace("{{NAV}}", navegacion("index.html", "apps/")))
 
 
@@ -450,7 +456,7 @@ def leer_examenes():
 
 
 def escribir_examenes(anios):
-    texto = leer(RAIZ / "plantillas" / "examenes.html")
+    texto = leer_plantilla("examenes.html")
     bloques = []
     for anio in anios:
         filas = []
@@ -463,6 +469,84 @@ def escribir_examenes(anios):
         bloques.append(f'<section>\n<h2>{html.escape(anio["titulo"])}</h2>\n<ul>\n' + "\n".join(filas) + "\n</ul>\n</section>")
     texto = texto.replace("{{NAV}}", navegacion("examenes.html")).replace("{{LISTA}}", "\n".join(bloques))
     guardar(RAIZ / "apps" / "examenes.html", texto)
+
+
+def leer_enlaces(temas):
+    ruta = CONTENIDO / "enlaces.md"
+    tipos = {"Apuntes del libro": "bookLinks", "Ampliación": "extraLinks"}
+    enlaces = {clave: {} for clave in tipos.values()}
+    vistos = set()
+    tema = None
+    for i, linea in enumerate(leer(ruta).splitlines(), 1):
+        linea = linea.strip()
+        if not linea or linea.startswith("# "):
+            continue
+        if linea.startswith("##"):
+            m = re.match(r"## (\d{1,2})(?:\.|$)", linea)
+            tema = int(m[1]) if m else None
+            if tema not in range(1, len(temas) + 1):
+                error(ruta, i, "Número de tema no válido")
+                tema = None
+            continue
+        nombre, barra, url = linea.partition("|")
+        clave = tipos.get(nombre.strip())
+        if not tema or not barra or not clave:
+            error(ruta, i, "Escribe «Apuntes del libro | URL» o «Ampliación | URL» bajo su tema")
+            continue
+        if (tema, clave) in vistos:
+            error(ruta, i, f"Recurso repetido en el tema {tema}: {nombre.strip()}")
+            continue
+        vistos.add((tema, clave))
+        url = url.strip()
+        if not url:
+            continue
+        try:
+            partes = urlsplit(url)
+            if not url.startswith("https://") or not partes.hostname or re.search(r"[\s|\\]", url):
+                raise ValueError
+            if partes.username is not None or partes.port == 0:
+                raise ValueError
+        except ValueError:
+            error(ruta, i, "Utiliza una URL HTTPS válida o deja el enlace vacío")
+            continue
+        enlaces[clave][tema] = url
+    return enlaces
+
+
+def leer_tests(temas):
+    tests = {}
+    for ruta in sorted((CONTENIDO / "tests").glob("*.json")):
+        m = re.fullmatch(r"tema-([0-9]{2})\.json", ruta.name)
+        if not m or not 1 <= int(m[1]) <= len(temas):
+            error(ruta, None, f"Usa un nombre entre tema-01.json y tema-{len(temas):02}.json")
+            continue
+        try:
+            banco = json.loads(leer(ruta))
+        except json.JSONDecodeError as exc:
+            error(ruta, exc.lineno, f"JSON incorrecto en la columna {exc.colno}. Revisa comas, comillas y cierres")
+            continue
+        except UnicodeDecodeError:
+            error(ruta, None, "Guarda el test con codificación UTF-8")
+            continue
+        if not isinstance(banco, list) or not banco:
+            error(ruta, None, "El test debe ser una lista de preguntas no vacía")
+            continue
+        for i, ficha in enumerate(banco, 1):
+            if not isinstance(ficha, dict):
+                error(ruta, None, f"Pregunta {i}: se esperaba un objeto JSON")
+                continue
+            for campo, nombre in (("q", "enunciado"), ("e", "explicación")):
+                if not isinstance(ficha.get(campo), str) or not ficha[campo].strip():
+                    error(ruta, None, f"Pregunta {i}: falta texto en {campo} ({nombre})")
+            opciones = ficha.get("o")
+            if not isinstance(opciones, list) or len(opciones) != 4 or not all(
+                isinstance(t, str) and t.strip() for t in opciones
+            ):
+                error(ruta, None, f"Pregunta {i}: incluye cuatro opciones con texto en o")
+            if type(ficha.get("a")) is not int or ficha["a"] not in range(4):
+                error(ruta, None, f"Pregunta {i}: indica en a la respuesta correcta con un entero de 0 a 3")
+        tests[int(m[1])] = banco
+    return tests
 
 
 def main():
@@ -481,18 +565,8 @@ def main():
     redacciones = reunir("redacciones", lambda r, t: leer_fichas(r, t, "redaccion"), temas)
     actualidad = reunir("actualidad", lambda r, t: leer_fichas(r, t, "actualidad"), temas)
     apuntes = reunir("apuntes", lambda r, t: leer_fichas(r, t, "apunte"), temas)
-    tests = {}
-    for ruta in sorted((CONTENIDO / "tests").glob("tema-*.json")):
-        numero = int(ruta.stem.split("-")[1])
-        banco = json.loads(leer(ruta))
-        if not (1 <= numero <= len(temas) and isinstance(banco, list) and banco and all(
-            isinstance(f, dict) and isinstance(f.get("o"), list) and len(f["o"]) == 4
-            and type(f.get("a")) is int and f["a"] in range(4)
-            and all(isinstance(t, str) and t.strip() for t in (f.get("q"), f.get("e"), *f["o"]))
-            for f in banco
-        )):
-            error(ruta, None, "Revisa el tema y las preguntas del test")
-        tests[numero] = banco
+    enlaces = leer_enlaces(temas)
+    tests = leer_tests(temas)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
@@ -503,20 +577,14 @@ def main():
         # El número que ve el alumno ("Texto 2.3") se calcula por la posición en su tema.
         pos = sum(1 for x in comentarios[:n] if x["topics"] == e["topics"]) + 1
         e["code"] = f"{e['topics'][0]}.{pos}"
-    pau_por_id = {e["id"]: e["pau"] for e in comentarios if "pau" in e}
-    comentarios = [{k: e[k] for k in ("id", "code", "topics", "original", "referenceIndex", "source", "answer")}
-                   for e in comentarios]
-    # La edición (que identifica el progreso guardado de los alumnos) no depende de las etiquetas «pau».
-    edicion = "base-" + hashlib.sha1(json.dumps(comentarios, ensure_ascii=False).encode()).hexdigest()[:8]
-    for e in comentarios:
-        if e["id"] in pau_por_id:
-            e["pau"] = pau_por_id[e["id"]]
+    campos = ("id", "code", "topics", "original", "referenceIndex", "source", "answer", "pau")
+    comentarios = [{k: e[k] for k in campos if k in e} for e in comentarios]
 
     CUANTOS.update({"redacciones": len(redacciones) + len(actualidad), "apuntes": len(apuntes)})
     print(f"{len(comentarios)} textos de comentario, {len(vocabulario)} entradas de vocabulario, "
           f"{len(redacciones)} redacciones, {len(actualidad)} cuestiones de actualidad, {len(apuntes)} apuntes")
     ok = escribir_app("comentario-texto-pau.html", "comentario-texto-pau.html",
-                      {"edition": edicion, "topics": temas, "entries": comentarios})
+                      {"topics": temas, "entries": comentarios})
     ok = escribir_app("vocabulario-filosofia-pau.html", "vocabulario-filosofia-pau.html",
                       {"topics": temas, "entries": vocabulario}) and ok
 
@@ -536,6 +604,7 @@ def main():
         "vacio": "Todavía no hay apuntes publicados.",
         "entries": apuntes,
         "tests": tests,
+        **enlaces,
         "noteTitles": titulos,
     }, {
         "TITULO": "Apuntes de filosofía",

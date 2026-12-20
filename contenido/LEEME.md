@@ -173,6 +173,22 @@ Guarda cada imagen en la carpeta de su tema, por ejemplo `contenido/esquemas/tem
 Usa dos cifras para el número del tema. Se admiten PNG, JPG, JPEG y WebP.
 Las imágenes aparecen en orden alfabético y el nombre del archivo sirve de texto alternativo.
 
+## Apuntes del libro y ampliación
+
+Abre [enlaces.md](enlaces.md), busca el número del tema y cambia solo lo que hay después de la barra vertical.
+Conserva el enlace HTTPS completo, incluidos los parámetros que siguen a `?`. Por ejemplo, si aún falta la ampliación, deja esa línea así:
+
+```markdown
+## 3. La Ilustración griega
+
+Apuntes del libro | https://ejemplo.org/tema-3
+Ampliación |
+```
+
+El enlace vacío se muestra como «Próximamente». Usa una sola línea por recurso y tema.
+Comprueba que el alumnado puede abrir el documento. Cambiar la dirección aquí no modifica los permisos de SharePoint.
+Al guardar los cambios en `main`, GitHub reconstruye la web.
+
 ## Vídeos por tema
 
 En `contenido/videos.md`, escribe una línea por vídeo bajo el encabezado del tema. Lo que importa del encabezado es el número; el nombre del tema se cambia en `temas.md`.
