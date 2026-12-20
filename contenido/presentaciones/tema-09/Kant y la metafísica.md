@@ -1,0 +1,170 @@
+# Kant y la metafísica
+
+Tema: TEMA 9   /   FILOSOFÍA MODERNA
+Fechas: Siglo XVIII
+Resumen: El conocimiento científico, los límites de la razón y la autonomía moral.
+Nota: Immanuel Kant.
+
+## Introducción
+
+### ¿Es posible la metafísica como ciencia?
+
+- Las matemáticas y la física progresan mediante conocimientos que aspiran a ser universales y necesarios.
+- La **metafísica** discute desde hace siglos acerca del alma, el mundo y Dios sin alcanzar el mismo acuerdo.
+- Kant propone investigar las capacidades y los límites de la propia **razón**.
+
+## 1. El debate metafísico y Hume
+
+### La razón ilustrada
+
+- La revolución científica mostró la capacidad de la razón para descubrir leyes de la naturaleza.
+- La **Ilustración** extendió el examen crítico a la religión, la moral y la organización política.
+- Kant aplicó esa exigencia a la razón misma para averiguar hasta dónde son legítimas sus pretensiones.
+
+### Racionalismo y empirismo
+
+- Descartes intentó demostrar la existencia del yo, de Dios y del mundo a partir de principios racionales.
+- Locke situó el origen de las ideas en la **experiencia**. Berkeley cuestionó la existencia de una materia independiente de la percepción.
+- Hume llevó esta crítica al análisis de los conceptos fundamentales de la **metafísica**.
+
+### La crítica de Hume a la sustancia
+
+- Para aclarar una idea debemos investigar las **impresiones** de las que procede.
+- Percibimos colores, formas y texturas, pero ninguna impresión distinta que corresponda a la sustancia que supuestamente los sostiene.
+- Tampoco encontramos una impresión permanente del **yo** entre nuestros estados mentales cambiantes.
+
+### La conexión necesaria
+
+- La experiencia enseña que ciertos acontecimientos aparecen regularmente unidos.
+- Según Hume, la expectativa de que uno siga al otro procede del **hábito**. Ninguna impresión muestra una necesidad objetiva.
+- ¿Con qué derecho afirmamos entonces que todo acontecimiento debe tener una **causa**?
+
+### El despertar del sueño dogmático
+
+- Kant reconoce que la crítica de Hume lo despertó de su **sueño dogmático**.
+- Acepta que observar una sucesión de casos particulares no basta para justificar una ley universal y necesaria.
+- Su investigación se dirige a las condiciones que hacen posible una **experiencia objetiva**.
+
+## 2. Kant y las condiciones del conocimiento
+
+### El giro copernicano
+
+- En lugar de suponer que el sujeto se limita a reproducir los objetos, Kant examina qué aporta el sujeto al conocerlos.
+- Los objetos de experiencia se ajustan a las **formas de nuestra sensibilidad** y a los conceptos del entendimiento.
+- Todo conocimiento comienza con la experiencia, aunque parte de sus condiciones procede del sujeto.
+
+### El sentido de lo trascendental
+
+- La investigación **trascendental** estudia las condiciones a priori que hacen posible conocer objetos.
+- La **sensibilidad** recibe lo que se nos da y el **entendimiento** lo piensa mediante conceptos.
+- La razón busca reunir nuestros conocimientos en una unidad cada vez más amplia.
+
+### Juicios analíticos y sintéticos
+
+- En un juicio **analítico**, el predicado está contenido en el concepto del sujeto. «Todo cuerpo es extenso» aclara ese concepto.
+- En un juicio **sintético**, el predicado aporta información nueva. «Este cuerpo es pesado» amplía lo que sabemos.
+- Esta distinción atiende a la relación entre el sujeto y el predicado.
+
+### Juicios a priori y a posteriori
+
+- Un juicio **a priori** se justifica independientemente de una experiencia particular y posee necesidad y universalidad estrictas.
+- Un juicio **a posteriori** depende de la experiencia. Saber que esta mesa es de madera exige comprobarlo.
+- Esta segunda distinción considera el fundamento que permite justificar el juicio.
+
+### Los juicios sintéticos a priori
+
+- Los juicios **sintéticos a priori** amplían nuestro conocimiento y, al mismo tiempo, son universales y necesarios.
+- Kant propone como ejemplos «7 + 5 = 12» y el principio de que todo acontecimiento tiene una causa.
+- Explicar cómo son posibles permite comprender el fundamento de las matemáticas y de la física.
+
+### La sensibilidad y el espacio
+
+- La materia de la sensación procede de aquello que nos afecta.
+- El **espacio** es la forma a priori del sentido externo. Para percibir dos objetos uno junto a otro ya necesitamos ordenarlos espacialmente.
+- Kant explica desde esta forma de la sensibilidad la posibilidad del conocimiento geométrico.
+
+### El tiempo y el sentido interno
+
+- El **tiempo** permite ordenar nuestras representaciones según relaciones de sucesión y simultaneidad.
+- Es la forma del sentido interno y afecta también a nuestra experiencia de los objetos externos.
+- Al contar añadimos sucesivamente unidades. Kant vincula esta operación con la posibilidad de la **aritmética**.
+
+### El entendimiento y las categorías
+
+- Recibir una diversidad de sensaciones resulta insuficiente para reconocer un objeto.
+- El **entendimiento** unifica lo dado mediante conceptos y forma juicios.
+- Las **categorías** son conceptos puros, como sustancia y causalidad, que ordenan necesariamente la experiencia.
+
+### Kant responde a Hume
+
+- Hume explicó la expectativa causal mediante la repetición y el hábito.
+- Para Kant, la **causalidad** es una condición a priori que permite distinguir una sucesión objetiva de acontecimientos de una mera sucesión de percepciones.
+- La experiencia determina qué causa concreta produce un efecto. La categoría exige buscar una conexión conforme a una regla.
+
+### La colaboración entre las facultades
+
+- Sin intuiciones sensibles, los conceptos carecerían de contenido al que aplicarse.
+- Sin conceptos, las intuiciones quedarían sin organizar en un **conocimiento objetivo**.
+- Esta colaboración explica la validez de las categorías y también limita su aplicación a la **experiencia posible**.
+
+## 3. Los límites de la razón
+
+### La búsqueda de lo incondicionado
+
+- Ante cada explicación, la **razón** puede preguntar por una condición anterior.
+- Esa búsqueda conduce a pensar una unidad última de la experiencia interior, la totalidad de los fenómenos y el fundamento de todo lo real.
+- De ahí surgen las ideas de **alma, mundo y Dios**.
+
+### El uso regulativo de las ideas
+
+- Las ideas de la razón orientan la investigación hacia una mayor unidad y sistematicidad.
+- El error aparece cuando las tratamos como si nos proporcionaran **objetos de experiencia**.
+- Al intentar demostrar cómo es el mundo como totalidad, la razón puede defender tesis opuestas. Kant llama **antinomias** a estos conflictos.
+
+### Fenómeno y noúmeno
+
+- El **fenómeno** es el objeto tal como podemos conocerlo bajo nuestras condiciones de sensibilidad y entendimiento.
+- La cosa en sí, pensada al margen de esas condiciones, señala el límite de nuestro conocimiento.
+- El concepto de **noúmeno** recuerda que conocer lo que aparece no equivale a conocer las cosas tal como son en sí mismas.
+
+### El alcance de la metafísica
+
+- Las categorías solo proporcionan conocimiento cuando se aplican a lo dado en la sensibilidad.
+- La metafísica tradicional sobrepasa ese límite al pretender demostrar el alma, el mundo como totalidad o Dios.
+- La **crítica de la razón** permite investigar los fundamentos y límites del conocimiento.
+
+## 4. La razón práctica y la dimensión moral
+
+### ¿Qué debo hacer?
+
+- La **razón teórica** pregunta qué puedo conocer. La **razón práctica** se ocupa de cómo debo actuar.
+- Una acción puede ajustarse al deber por interés, por ejemplo, cuando alguien actúa honradamente para conservar clientes.
+- El valor propiamente moral reside en actuar **por deber**, por respeto a la ley moral.
+
+### Autonomía e imperativo categórico
+
+- Un imperativo **hipotético** ordena una acción como medio para conseguir un fin que deseamos.
+- El **imperativo categórico** exige actuar según máximas que podamos querer como leyes universales.
+- La **autonomía** consiste en que la voluntad racional se da a sí misma la ley que reconoce como válida para todos.
+
+### La promesa falsa
+
+- Imaginemos que alguien pide dinero y promete devolverlo aun sabiendo que incumplirá la promesa.
+- Si todos adoptaran esa **máxima**, dejaría de existir la confianza que hace posible prometer.
+- Además, quien engaña impide al otro decidir con conocimiento y lo utiliza como **mero medio**.
+
+### Los postulados de la razón práctica
+
+- La responsabilidad moral presupone que podemos actuar libremente.
+- Kant vincula la **inmortalidad del alma** con el progreso moral y la existencia de **Dios** con la posibilidad del bien supremo.
+- Estos postulados tienen una función práctica y quedan fuera de las demostraciones de la ciencia teórica.
+
+## Conclusión
+
+### El nuevo lugar de la metafísica
+
+- La crítica explica la posibilidad de un conocimiento científico de los **fenómenos**.
+- Al mismo tiempo, delimita las pretensiones de la razón cuando intenta conocer lo que excede toda experiencia.
+- La **libertad** adquiere un papel decisivo al pasar de la pregunta por el conocimiento a la pregunta por el deber.
+
+[portada]: data:image/webp;base64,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

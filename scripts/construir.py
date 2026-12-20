@@ -667,7 +667,8 @@ def main():
         carpeta = CONTENIDO / "esquemas" / f"tema-{n:02d}"
         esquemas[n] = [f.name for f in sorted(carpeta.glob("*"))
                        if f.is_file() and f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".pdf", ".html"}]
-        esquemas[n] = sorted(set(esquemas[n]).union(presentaciones.get(n, {})))
+        primero = sorted(presentaciones.get(n, {}))
+        esquemas[n] = primero + [f for f in esquemas[n] if f not in primero]
     ok = escribir_app("videos.html", "videos.html",
                       {"topics": titulos_multimedia, "videos": videos},
                       {"TITULO": "Materiales multimedia"}) and ok
