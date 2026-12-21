@@ -148,7 +148,7 @@ function render() {
  if (esquemas) {
  const available = mapas.includes(n);
  byId('mindLink').style.display = available ? 'block' : 'none';
- const geografia = n === 1 || n === 2;
+ const geografia = [1, 2, 3].includes(n);
  const vista = match?.[2];
  active = vista === 'esquema' && available ? 'esquema'
    : vista === 'linea' ? 'linea'
@@ -179,9 +179,9 @@ function render() {
   }
   if (esquemas) {
     for (const filename of esquemas[n]) {
-      if (n === 1 || n === 2) {
+      if ([1, 2, 3].includes(n)) {
         const recurso = filename.endsWith('.html') ? 'presentacion'
-          : n === 1 || filename === 'Mapa de los filósofos presocráticos.jpeg' ? 'geografia' : 'mapa';
+          : n !== 2 || filename === 'Mapa de los filósofos presocráticos.jpeg' ? 'geografia' : 'mapa';
         if (recurso !== active) continue;
       }
       list.append(diagram(n, filename));
