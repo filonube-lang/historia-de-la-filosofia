@@ -33,9 +33,9 @@ h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
 .hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
-aside a,button{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
-aside a:hover,aside [aria-current],button{background:var(--soft)}
-button{cursor:pointer;border:0;color:var(--green);font:inherit;margin-top:12px}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
 article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
@@ -45,7 +45,7 @@ li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
 details{background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a,button{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
+@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
 @media print{header,aside,footer,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
 </style></head>
 <body><div id="progreso"></div>
@@ -62,7 +62,7 @@ details{background:#f4ecd9;margin:16px 0}
 <a href="apuntes.html#tema-4">04 · La antropología clásica</a>
 <a href="apuntes.html#tema-5">05 · La ética clásica</a>
 <a href="apuntes.html#tema-6">06 · La política clásica</a>
-<button onclick="window.print()">Imprimir o guardar en PDF</button></aside>
+<a class="word" href="word/platon.docx" download>Descargar en Word ↓</a></aside>
 <article id="lectura"></article></div><footer><a class="back" href="https://plato.stanford.edu/entries/plato-ethics-politics/">Para profundizar · Stanford Encyclopedia of Philosophy (en inglés) ↗</a></footer></main>
 <script>
 // Se admite _cursiva_ dentro de **negrita** y a la inversa.

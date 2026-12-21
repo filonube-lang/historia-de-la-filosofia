@@ -33,7 +33,7 @@ import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from apuntes_word import exportar
+from apuntes_word import exportar, exportar_autor
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONTENIDO = RAIZ / "contenido"
@@ -726,7 +726,9 @@ def construir_autores(cronologia, temas):
         a, b = autor["nacimiento"], autor["muerte"]
         fechas = ("c. " if autor["aproximada"] else "") + f"{abs(a)}–{abs(b)}" + (" a. C." if b < 0 else "")
         datos = {"texto": "\n".join(textos), "ids": ids, "resumenes": resumenes}
-        marcas = {"NOMBRE": escape(nombre), "PREGUNTA": escape(pregunta), "FECHAS": fechas,
+        archivo = clave + ".docx"
+        exportar_autor(RAIZ / "apps" / "word" / archivo, nombre, pregunta, textos)
+        marcas = {"WORD": archivo, "NOMBRE": escape(nombre), "PREGUNTA": escape(pregunta), "FECHAS": fechas,
                   "RETRATO": autor["retrato"], "RELACIONADOS": "\n".join(relacionados),
                   "TEMA": str(autor["temas"][0]), "REF": escape(ref.strip())}
         if not escribir_app("autor.html", destino, datos, marcas):

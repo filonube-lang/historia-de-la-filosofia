@@ -152,3 +152,19 @@ def exportar(carpeta, temas, titulos, apuntes):
         guardar(carpeta / f"tema-{n:02d}.docx", parrafo(encabezado, "Heading1") + cuerpo)
         capitulos.append(parrafo(encabezado, "Heading1", salto=True, destino=n) + cuerpo)
     guardar(carpeta / "temario-completo.docx", "".join(indice + capitulos))
+
+
+def exportar_autor(ruta, nombre, pregunta, apartados):
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    cuerpo = [parrafo(nombre, "Heading1"), parrafo(pregunta, unir=True)]
+    for apartado in apartados:
+        for linea in apartado.splitlines():
+            if linea.startswith("## "):
+                cuerpo.append(parrafo(linea[3:], "Heading2"))
+            elif linea.startswith("### "):
+                cuerpo.append(parrafo(linea[4:], "Heading3"))
+            elif linea.startswith("- "):
+                cuerpo.append(parrafo("• " + linea[2:]))
+            elif linea.strip():
+                cuerpo.append(parrafo(linea))
+    guardar(ruta, "".join(cuerpo))
