@@ -10,7 +10,7 @@
 - Pitagóricos: números y proporciones
 - Heráclito: devenir
   - El *logos* ordena los contrarios
-- Parménides:ser único e inmóvil
+- Parménides: ser único e inmóvil
   - La razón frente a los sentidos
   - Zenón: paradojas del movimiento
 ## Los pluralistas
