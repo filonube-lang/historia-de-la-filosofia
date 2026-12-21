@@ -64,7 +64,7 @@ h2 a:hover { text-decoration-color:currentColor; }
   <aside>
     <label for="topic">Tema</label>
     <select id="topic"></select>
-    <nav id="recursos" hidden aria-label="Recursos del tema"><a id="slideLink">Presentación</a><a id="mindLink">Esquema interactivo</a><a id="timeLink">Línea del tiempo</a><a id="mapLink" hidden style="display:none">Mapa del arjé</a></nav><a id="back" class="action" href="apuntes.html">← Volver a los apuntes del tema</a>
+    <nav id="recursos" hidden aria-label="Recursos del tema"><a id="slideLink">Presentación</a><a id="mindLink">Esquema interactivo</a><a id="timeLink">Línea del tiempo</a><a id="mapLink" hidden style="display:none">Mapa del arjé</a><a id="geoLink" hidden style="display:none">Mapa geográfico</a></nav><a id="back" class="action" href="apuntes.html">← Volver a los apuntes del tema</a>
   </aside>
   <section aria-live="polite" aria-labelledby="title">
     <div id="videos"></div>
@@ -130,7 +130,7 @@ function diagram(n, filename, interactive = false) {
   return item;
 }
 function render() {
-  const match = location.hash.match(/^#tema-([0-9]+)(?:-(linea|mapa|esquema))?$/);
+  const match = location.hash.match(/^#tema-([0-9]+)(?:-(linea|mapa|geografia|esquema))?$/);
   const n = match && topics[Number(match[1])-1] ? Number(match[1]) : 1;
   select.value = String(n);
   const back = 'apuntes.html#tema-' + n;
@@ -148,9 +148,9 @@ function render() {
  if (esquemas) {
  const available = mapas.includes(n);
  byId('mindLink').style.display = available ? 'block' : 'none';
- active=match?.[2]==='esquema' && available ? 'esquema' : match?.[2]==='linea'?'linea':match?.[2]==='mapa'&&n===2?'mapa':'presentacion';
- byId('mapLink').hidden=n!==2;byId('mapLink').style.display=n===2?'block':'none';
- for(const [id,key] of [['slideLink','presentacion'],['mindLink','esquema'],['timeLink','linea'],['mapLink','mapa']]){
+ active=match?.[2]==='esquema' && available ? 'esquema' : match?.[2]==='linea'?'linea':n===2 && ['mapa','geografia'].includes(match?.[2])?match[2]:'presentacion';
+ for (const id of ['mapLink','geoLink']) { byId(id).hidden=n!==2; byId(id).style.display=n===2?'block':'none'; }
+ for(const [id,key] of [['slideLink','presentacion'],['mindLink','esquema'],['timeLink','linea'],['mapLink','mapa'],['geoLink','geografia']]){
  const link=byId(id);link.href='#tema-'+n+(key==='presentacion'?'':'-'+key);if(key===active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}
  if (active === 'esquema') {
    list.append(diagram(n, 'tema-' + String(n).padStart(2, '0') + '.html', true));
@@ -171,7 +171,11 @@ function render() {
   }
   if (esquemas) {
     for (const filename of esquemas[n]) {
-      if (n === 2 && filename.endsWith('.html') !== (active !== 'mapa')) continue;
+      if (n === 2) {
+        const recurso = filename.endsWith('.html') ? 'presentacion'
+          : filename === 'Mapa de los filósofos presocráticos.jpeg' ? 'geografia' : 'mapa';
+        if (recurso !== active) continue;
+      }
       list.append(diagram(n, filename));
     }
     return;
