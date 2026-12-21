@@ -46,14 +46,14 @@ details{background:#f4ecd9;margin:16px 0}
 <script>
 const texto={{DATOS}};
 const ids=['socrates','politica','antropologia','epistemologia','metafisica','pedagogia','etica'];
-const notas=[
- ['¿Qué orden desobedeció Sócrates?', 'En la Apología (32c–e), Sócrates cuenta que los Treinta enviaron a cinco hombres a detener a León. Los otros cuatro fueron a buscarlo. Sócrates se marchó a casa.'],
- ['¿Quién debería gobernar?', 'En la República (473c–e), Platón propone que los filósofos gobiernen o que quienes gobiernan lleguen a filosofar de verdad. La educación y la experiencia deben prepararles para distinguir el bien común de su ventaja particular.'],
- ['¿Por qué distinguir tres partes?', 'La sed y la decisión de no beber distinguen el deseo de la razón. El caso de Leoncio, que se enfada consigo mismo por ceder a su curiosidad, ayuda a distinguir también el ánimo del apetito (República, 439b–440a).'],
- ['Opinión y saber', 'En el Menón (97a–98a), las opiniones verdaderas se comparan con estatuas de Dédalo capaces de escapar si nadie las ata. Dar razón de lo que sabemos es una manera de sujetarlas.'],
- ['¿Dónde están las Ideas?', 'Decir «mundo inteligible» puede llevarnos a imaginar un lugar lejano. Pero la Justicia no está en ningún sitio del espacio. La distinción se refiere a lo que podemos captar con los sentidos y a lo que comprendemos mediante la inteligencia.'],
- ['¿Por qué volver a la caverna?', 'En la República (519c–521b), Sócrates recuerda que la ley busca la felicidad de la ciudad entera. Precisamente quienes menos ambicionan el poder pueden estar mejor preparados para ejercerlo.'],
- ['Para debatir en clase', 'Si alguien devuelve una cartera únicamente porque ha visto una cámara, ¿ha realizado una acción justa? ¿Podemos afirmar que es una persona justa? Compara tu respuesta con el desafío de Glaucón (República, 359b–362c).']
+const resumenes=[
+ 'La experiencia de la tiranía y la condena de Sócrates bajo la democracia llevan a Platón a preguntarse qué hace justa a una ciudad.',
+ 'La ciudad necesita productores, defensores y gobernantes. La justicia consiste en que cada grupo cumpla su función al servicio del bien común. La educación permite descubrir y desarrollar las aptitudes de cada persona.',
+ 'Platón distingue en el alma la razón, el ánimo y los apetitos. La razón debe orientar la vida entera con la ayuda del ánimo. La armonía del alma se corresponde con la de la ciudad.',
+ 'La opinión se ocupa de imágenes y cosas sensibles. El saber inteligible comprende el razonamiento matemático y la dialéctica. Una opinión puede ser verdadera aunque quien la sostenga no sepa justificarla.',
+ 'Las cosas sensibles cambian y participan de Ideas universales e inmutables. La Idea de Bien hace posible comprender las demás. En el Timeo, el demiurgo ordena el cosmos tomando las Ideas como modelo.',
+ 'La reminiscencia explica el aprendizaje como recuerdo. La caverna representa la educación como una reorientación del alma hacia el Bien. Quien lo conoce debe volver a la ciudad y poner su saber al servicio de los demás.',
+ 'La justicia es la salud del alma y una condición de la felicidad. Para obrar bien necesitamos conocer el bien y educar nuestros deseos. Cometer una injusticia daña a quien la comete incluso si queda impune.'
 ];
 function add(parent,tag,value){
  const e=document.createElement(tag);e.textContent=value;parent.append(e);return e;
@@ -73,7 +73,7 @@ texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
   }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
   else if(l.trim())add(s,'p',l);
  }
- const d=add(s,'details','');add(d,'summary',notas[i][0]);add(d,'p',notas[i][1]);
+ const d=add(s,'details','');add(d,'summary','Resumen · '+titulo);add(d,'p',resumenes[i]);
 });
 function actualizar(){
  let i=0;
