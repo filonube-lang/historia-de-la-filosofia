@@ -101,7 +101,7 @@ texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
   }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
   else if(l.trim())add(s,'p',l);
  }
- const d=add(s,'details','');add(d,'summary','Resumen · '+titulo);add(d,'p',resumenes[i]);
+ const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
 });
 function actualizar(){
  let i=0;
