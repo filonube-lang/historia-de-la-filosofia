@@ -148,8 +148,16 @@ function render() {
  if (esquemas) {
  const available = mapas.includes(n);
  byId('mindLink').style.display = available ? 'block' : 'none';
- active=match?.[2]==='esquema' && available ? 'esquema' : match?.[2]==='linea'?'linea':n===2 && ['mapa','geografia'].includes(match?.[2])?match[2]:'presentacion';
- for (const id of ['mapLink','geoLink']) { byId(id).hidden=n!==2; byId(id).style.display=n===2?'block':'none'; }
+ const geografia = n === 1 || n === 2;
+ const vista = match?.[2];
+ active = vista === 'esquema' && available ? 'esquema'
+   : vista === 'linea' ? 'linea'
+   : vista === 'geografia' && geografia ? 'geografia'
+   : vista === 'mapa' && n === 2 ? 'mapa' : 'presentacion';
+ for (const [id,visible] of [['mapLink',n === 2],['geoLink',geografia]]) {
+   byId(id).hidden = !visible;
+   byId(id).style.display = visible ? 'block' : 'none';
+ }
  for(const [id,key] of [['slideLink','presentacion'],['mindLink','esquema'],['timeLink','linea'],['mapLink','mapa'],['geoLink','geografia']]){
  const link=byId(id);link.href='#tema-'+n+(key==='presentacion'?'':'-'+key);if(key===active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}
  if (active === 'esquema') {
@@ -171,9 +179,9 @@ function render() {
   }
   if (esquemas) {
     for (const filename of esquemas[n]) {
-      if (n === 2) {
+      if (n === 1 || n === 2) {
         const recurso = filename.endsWith('.html') ? 'presentacion'
-          : filename === 'Mapa de los filósofos presocráticos.jpeg' ? 'geografia' : 'mapa';
+          : n === 1 || filename === 'Mapa de los filósofos presocráticos.jpeg' ? 'geografia' : 'mapa';
         if (recurso !== active) continue;
       }
       list.append(diagram(n, filename));
