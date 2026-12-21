@@ -160,7 +160,7 @@ function dates(i){if(!comparable(i))return '<span class="date">'+autores[i].fech
 function bio(i){
 const [name,born,end,g,topic,title,body,more,img]=data[i],links=[...topic];
 if(routes[stage].some(r=>r.includes(i)))links.unshift(stage+1);
-$('bio').innerHTML='<div class="tools g'+col(i)+'">'+(img?'<span class="face"><img alt="" src="'+img+'"></span>':'')+'<div><div class="k">'+group(i)+'</div><h2 id="who">'+name+'</h2>'+dates(i)+'</div></div><h3>'+title+'</h3><p>'+body+'</p><p class="compare">'+more+'</p><div class="links">'+[...new Set(links)].map(t=>'<a target="_top" href="'+root+'apuntes.html#tema-'+t+'">Apuntes · T'+t+'</a>').join('')+(links[0]!==7||autores[i].id==='agustin'?'<a target="_top" href="'+'esquemas.html#tema-'+links[0]+'">Presentación ↗</a>':'')+'</div>';
+$('bio').innerHTML='<div class="tools g'+col(i)+'">'+(img?'<span class="face"><img alt="" src="'+img+'"></span>':'')+'<div><div class="k">'+group(i)+'</div><h2 id="who">'+name+'</h2>'+dates(i)+'</div></div><h3>'+title+'</h3><p>'+body+'</p><p class="compare">'+more+'</p><div class="links">'+(name==='Platón'?'<a target="_top" href="platon.html">Conocer su pensamiento →</a>':'')+[...new Set(links)].map(t=>'<a target="_top" href="'+root+'apuntes.html#tema-'+t+'">Apuntes · T'+t+'</a>').join('')+(links[0]!==7||autores[i].id==='agustin'?'<a target="_top" href="'+'esquemas.html#tema-'+links[0]+'">Presentación ↗</a>':'')+'</div>';
 $('modal').setAttribute('aria-labelledby','who');$('modal').showModal();if(integrated)parent.postMessage({kind:'ficha',y:$('modal').getBoundingClientRect().top},'*');$('modal').scrollTop=0}
 
 const events=[

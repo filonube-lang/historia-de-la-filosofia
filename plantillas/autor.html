@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Platón · Historia de la Filosofía</title>
+{{FAVICON}}
+<style>
+{{ESTILOS_BASE}}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+.hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
+img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
+small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+small{letter-spacing:.09em;text-transform:uppercase}
+h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
+h1{font-size:clamp(3rem,7vw,5.6rem);margin:6px 0}
+.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a,button{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],button{background:var(--soft)}
+button{cursor:pointer;border:0;color:var(--green);font:inherit;margin-top:12px}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
+summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
+@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:2.6rem}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a,button{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
+@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+</style></head>
+<body><div id="progreso"></div>
+<header><div class="masthead"><strong>Historia de la Filosofía</strong><nav class="nav-links">{{NAV}}</nav></div></header>
+<main><a class="back" href="linea-del-tiempo.html#tema-4">← Línea del tiempo</a>
+<div class="hero"><img src="{{RETRATO}}" alt="Retrato de Platón"><div><small>Atenas · c. 427–347 a. C.</small><h1>Platón</h1><p>¿Cómo construir una sociedad justa?</p></div></div>
+<div class="layout"><aside>
+<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
+<small>Apuntes relacionados</small>
+<a href="apuntes.html#tema-4">04 · Antropología clásica</a>
+<a href="apuntes.html#tema-5">05 · Ética clásica</a>
+<a href="apuntes.html#tema-6">06 · Política clásica</a>
+<button onclick="window.print()">Imprimir o guardar en PDF</button></aside>
+<article id="lectura"></article></div></main>
+<script>
+const texto={{DATOS}};
+const ids=['socrates','politica','antropologia','epistemologia','metafisica','pedagogia','etica'];
+const notas=[
+ ['¿Qué orden desobedeció Sócrates?', 'En la Apología (32c–e), Sócrates cuenta que los Treinta enviaron a cinco hombres a detener a León. Los otros cuatro fueron a buscarlo. Sócrates se marchó a casa.'],
+ ['¿Quién debería gobernar?', 'En la República (473c–e), Platón propone que los filósofos gobiernen o que quienes gobiernan lleguen a filosofar de verdad. La educación y la experiencia deben prepararles para distinguir el bien común de su ventaja particular.'],
+ ['¿Por qué distinguir tres partes?', 'La sed y la decisión de no beber distinguen el deseo de la razón. El caso de Leoncio, que se enfada consigo mismo por ceder a su curiosidad, ayuda a distinguir también el ánimo del apetito (República, 439b–440a).'],
+ ['Opinión y saber', 'En el Menón (97a–98a), las opiniones verdaderas se comparan con estatuas de Dédalo capaces de escapar si nadie las ata. Dar razón de lo que sabemos es una manera de sujetarlas.'],
+ ['¿Dónde están las Ideas?', 'Decir «mundo inteligible» puede llevarnos a imaginar un lugar lejano. Pero la Justicia no está en ningún sitio del espacio. La distinción se refiere a lo que podemos captar con los sentidos y a lo que comprendemos mediante la inteligencia.'],
+ ['¿Por qué volver a la caverna?', 'En la República (519c–521b), Sócrates recuerda que la ley busca la felicidad de la ciudad entera. Precisamente quienes menos ambicionan el poder pueden estar mejor preparados para ejercerlo.'],
+ ['Para debatir en clase', 'Si alguien devuelve una cartera únicamente porque ha visto una cámara, ¿ha realizado una acción justa? ¿Podemos afirmar que es una persona justa? Compara tu respuesta con el desafío de Glaucón (República, 359b–362c).']
+];
+function add(parent,tag,value){
+ const e=document.createElement(tag);e.textContent=value;parent.append(e);return e;
+}
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
+ const [titulo,...lineas]=bloque.trim().split('\n');
+ const s=add(lectura,'section','');s.id=ids[i];
+ const n=String(i).padStart(2,'0');
+ add(indice,'a',n+' · '+titulo).href='#'+s.id;
+ add(s,'small',i?'Capítulo '+n:'Introducción');
+ add(s,'h2',titulo);
+ for(const l of lineas){
+  if(l.startsWith('- ')){
+   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
+   add(ul,'li',l.slice(2));
+  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
+  else if(l.trim())add(s,'p',l);
+ }
+ const d=add(s,'details','');add(d,'summary',notas[i][0]);add(d,'p',notas[i][1]);
+});
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+</script></body></html>

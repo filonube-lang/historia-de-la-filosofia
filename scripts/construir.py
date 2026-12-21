@@ -761,6 +761,9 @@ def main():
     generar_presentaciones(presentaciones)
     generar_esquemas_interactivos(mapas)
     ok = escribir_app("linea-del-tiempo.html", "linea-del-tiempo.html", cronologia) and ok
+    platon = leer(CONTENIDO / "autores" / "platon.md")
+    foto = next(a["retrato"] for a in cronologia["autores"] if a["nombre"] == "Platón")
+    ok = escribir_app("autor.html", "platon.html", platon, {"RETRATO": foto}) and ok
     esquemas = {}
     for n in range(1, len(temas) + 1):
         carpeta = CONTENIDO / "esquemas" / f"tema-{n:02d}"
