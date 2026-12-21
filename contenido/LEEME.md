@@ -233,3 +233,11 @@ Usa un título con `#`, ramas con `##` y listas con dos espacios por nivel. Para
 Al guardar en main se ejecuta la construcción habitual. En local ejecuta `python scripts/construir.py` y abre `apps/esquemas.html#tema-2-esquema`. El enlace aparece solo para temas con Markdown. Para retirar un esquema elimina la fuente y el HTML correspondiente en `apps/esquemas-interactivos/`.
 
 El visor autónomo se construye con `plantillas/esquema.html`, `esquema.js`, `notas-esquema.css` y las bibliotecas locales del generador en `markmap.json` (Markmap, D3, KaTeX, resaltado de código y DOMPurify). Mantén el editor personal fuera de la web.
+
+## Páginas de autores
+
+Edita el archivo de cada autor en `contenido/autores/`. Su nombre coincide con el identificador de `contenido/linea-del-tiempo/autores.json`, donde se indican retrato, fechas y números de tema. Apuntes y la línea del tiempo enlazan al inicio de la página completa.
+
+La primera línea lleva `# Nombre` y la siguiente contiene la pregunta inicial. Cada `## Apartado` admite párrafos, subtítulos con `###` y un resumen final en una línea que empieza por `> `. El último renglón `Referencia | identificador` enlaza a la entrada correspondiente de la Stanford Encyclopedia of Philosophy.
+
+Los textos de autor se editan por separado de los apuntes temáticos. Para probarlos ejecuta `python scripts/construir.py` y abre el HTML de ese autor en `apps/`.

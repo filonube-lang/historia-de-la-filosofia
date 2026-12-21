@@ -231,8 +231,9 @@ function renderList(searching) {
       videos,
       resourceLink('Esquemas', 'esquemas.html#tema-' + topic)
     );
-    const platon = {4:'antropologia', 5:'etica', 6:'politica'}[topic];
-    if (platon) resources.append(resourceLink('Filosofía de Platón', 'platon.html#' + platon));
+    for (const [nombre, destino] of data.autores[topic] || []) {
+      resources.append(resourceLink('Filosofía de ' + nombre, destino));
+    }
     byId('topic-index').hidden = searching;
     if (entriesOfTopic(topic).length) {
       const file = 'tema-' + String(topic).padStart(2, '0') + '.docx';

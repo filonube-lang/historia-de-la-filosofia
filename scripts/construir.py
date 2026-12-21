@@ -694,6 +694,46 @@ def generar_esquemas_interactivos(mapas):
         guardar(destino / f"tema-{n:02d}.html", plantilla.replace("{{FUENTE}}", datos))
 
 
+def construir_autores(cronologia, temas):
+    from html import escape
+    enlaces = {}
+    for autor in cronologia["autores"]:
+        clave = autor["id"]
+        ruta = CONTENIDO / "autores" / (clave + ".md")
+        if not ruta.exists():
+            continue
+        cabecera, *bloques = re.split(r"^## ", leer(ruta), flags=re.M)
+        nombre, pregunta = [l.strip() for l in cabecera.splitlines() if l.strip()]
+        nombre = nombre.removeprefix("# ")
+        bloques[-1], ref = bloques[-1].rsplit("Referencia | ", 1)
+        ids, textos, resumenes = [], [], []
+        for i, bloque in enumerate(bloques):
+            cuerpo, resumen = bloque.strip().rsplit("\n> ", 1)
+            ids.append("apartado-" + str(i))
+            textos.append("## " + cuerpo.strip())
+            resumenes.append(resumen.strip())
+        if clave == "platon":
+            anclas = {"La condena de Sócrates": "socrates", "Política": "politica",
+                      "Antropología": "antropologia", "Epistemología": "epistemologia",
+                      "Metafísica y ontología": "metafisica", "Pedagogía": "pedagogia", "Ética": "etica"}
+            ids = [anclas.get(t.splitlines()[0][3:], k) for t, k in zip(textos, ids)]
+        destino = clave + ".html"
+        autor["pagina"] = destino
+        relacionados = []
+        for n in autor["temas"]:
+            enlaces.setdefault(n, []).append([nombre, destino])
+            relacionados.append(f'<a href="apuntes.html#tema-{n}">{n:02} · {escape(temas[n-1])}</a>')
+        a, b = autor["nacimiento"], autor["muerte"]
+        fechas = ("c. " if autor["aproximada"] else "") + f"{abs(a)}–{abs(b)}" + (" a. C." if b < 0 else "")
+        datos = {"texto": "\n".join(textos), "ids": ids, "resumenes": resumenes}
+        marcas = {"NOMBRE": escape(nombre), "PREGUNTA": escape(pregunta), "FECHAS": fechas,
+                  "RETRATO": autor["retrato"], "RELACIONADOS": "\n".join(relacionados),
+                  "TEMA": str(autor["temas"][0]), "REF": escape(ref.strip())}
+        if not escribir_app("autor.html", destino, datos, marcas):
+            raise ValueError(f"No se pudo generar {destino}")
+    return enlaces
+
+
 def main():
     temas = leer_temas()
     titulos_multimedia, videos = leer_videos(temas)
@@ -750,6 +790,7 @@ def main():
         "topics": temas,
         "kinds": [{"id": "apunte", "singular": "Apuntes", "plural": "Apuntes"}],
         "vacio": "Todavía no hay apuntes publicados.",
+        "autores": construir_autores(cronologia, temas),
         "entries": apuntes,
         "tests": tests,
         **enlaces,
@@ -761,9 +802,6 @@ def main():
     generar_presentaciones(presentaciones)
     generar_esquemas_interactivos(mapas)
     ok = escribir_app("linea-del-tiempo.html", "linea-del-tiempo.html", cronologia) and ok
-    platon = leer(CONTENIDO / "autores" / "platon.md")
-    foto = next(a["retrato"] for a in cronologia["autores"] if a["nombre"] == "Platón")
-    ok = escribir_app("autor.html", "platon.html", platon, {"RETRATO": foto}) and ok
     esquemas = {}
     for n in range(1, len(temas) + 1):
         carpeta = CONTENIDO / "esquemas" / f"tema-{n:02d}"

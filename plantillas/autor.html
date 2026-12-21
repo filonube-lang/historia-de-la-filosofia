@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Platón · Historia de la Filosofía</title>
+<title>{{NOMBRE}} · Historia de la Filosofía</title>
 {{FAVICON}}
 <style>
 {{ESTILOS_BASE}}
@@ -12,7 +12,7 @@ img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;
 small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 small{letter-spacing:.09em;text-transform:uppercase}
 h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,7vw,5.6rem);margin:6px 0}
+h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
 .hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
@@ -28,35 +28,24 @@ li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
 details{background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:2.6rem}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a,button{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a,button{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
+@media print{header,aside,footer,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
 </style></head>
 <body><div id="progreso"></div>
 <header><div class="masthead"><strong>Historia de la Filosofía</strong><nav class="nav-links">{{NAV}}</nav></div></header>
-<main><a class="back" href="linea-del-tiempo.html#tema-4">← Línea del tiempo</a>
-<div class="hero"><img src="{{RETRATO}}" alt="Retrato de Platón"><div><small>Atenas · c. 427–347 a. C.</small><h1>Platón</h1><p>¿Cómo construir una sociedad justa?</p></div></div>
+<main><a class="back" href="linea-del-tiempo.html#tema-{{TEMA}}">← Línea del tiempo</a>
+<div class="hero"><img src="{{RETRATO}}" alt="Retrato de {{NOMBRE}}"><div><small>{{FECHAS}}</small><h1>{{NOMBRE}}</h1><p>{{PREGUNTA}}</p></div></div>
 <div class="layout"><aside>
 <small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
 <small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-4">04 · Antropología clásica</a>
-<a href="apuntes.html#tema-5">05 · Ética clásica</a>
-<a href="apuntes.html#tema-6">06 · Política clásica</a>
+{{RELACIONADOS}}
 <button onclick="window.print()">Imprimir o guardar en PDF</button></aside>
-<article id="lectura"></article></div></main>
+<article id="lectura"></article></div><footer><a class="back" href="https://plato.stanford.edu/entries/{{REF}}/">Para profundizar · Stanford Encyclopedia of Philosophy (en inglés) ↗</a></footer></main>
 <script>
-const texto={{DATOS}};
-const ids=['socrates','politica','antropologia','epistemologia','metafisica','pedagogia','etica'];
-const resumenes=[
- 'La experiencia de la tiranía y la condena de Sócrates bajo la democracia llevan a Platón a preguntarse qué hace justa a una ciudad.',
- 'La ciudad necesita productores, defensores y gobernantes. La justicia consiste en que cada grupo cumpla su función al servicio del bien común. La educación permite descubrir y desarrollar las aptitudes de cada persona.',
- 'Platón distingue en el alma la razón, el ánimo y los apetitos. La razón debe orientar la vida entera con la ayuda del ánimo. La armonía del alma se corresponde con la de la ciudad.',
- 'La opinión se ocupa de imágenes y cosas sensibles. El saber inteligible comprende el razonamiento matemático y la dialéctica. Una opinión puede ser verdadera aunque quien la sostenga no sepa justificarla.',
- 'Las cosas sensibles cambian y participan de Ideas universales e inmutables. La Idea de Bien hace posible comprender las demás. En el Timeo, el demiurgo ordena el cosmos tomando las Ideas como modelo.',
- 'La reminiscencia explica el aprendizaje como recuerdo. La caverna representa la educación como una reorientación del alma hacia el Bien. Quien lo conoce debe volver a la ciudad y poner su saber al servicio de los demás.',
- 'La justicia es la salud del alma y una condición de la felicidad. Para obrar bien necesitamos conocer el bien y educar nuestros deseos. Cometer una injusticia daña a quien la comete incluso si queda impune.'
-];
+{{FORMATO}}
+const {texto,ids,resumenes}={{DATOS}};
 function add(parent,tag,value){
- const e=document.createElement(tag);e.textContent=value;parent.append(e);return e;
+ const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
 }
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
 texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
@@ -82,6 +71,7 @@ function actualizar(){
  if(!a.hasAttribute('aria-current')){
   indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
   a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
  }
  document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
 }
