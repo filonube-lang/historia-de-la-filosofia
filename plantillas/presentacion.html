@@ -68,15 +68,15 @@ article:not(.cover):not(.overview) .copy>ul{grid-row:4}
 @media screen and (min-width:681px){
  .cover figure img{max-height:62svh;object-fit:contain}
 }
-header span .buho{vertical-align:middle;margin-right:10px;object-fit:contain;mix-blend-mode:multiply}
-@media(max-width:680px){header span .buho{width:21px;height:21px;margin-right:4px}}
+header span .icono{vertical-align:middle;margin-right:10px;object-fit:contain;mix-blend-mode:multiply}
+@media(max-width:680px){header span .icono{width:21px;height:21px;margin-right:4px}}
 </style>
-<body><main><header><span><img class="buho" width="26" height="26" alt="">Historia de la Filosofía</span><div class="tools"><button id="index">Índice</button><button id="detail" title="Índice detallado" aria-label="Índice detallado">☰</button><button id="full">Pantalla completa ⛶</button></div></header>
+<body><main><header><span><img class="icono" width="26" height="26" alt="">Historia de la Filosofía</span><div class="tools"><button id="index">Índice</button><button id="detail" title="Índice detallado" aria-label="Índice detallado">☰</button><button id="full">Pantalla completa ⛶</button></div></header>
 <div id="pages" aria-live="polite"></div><footer><button id="back">← Anterior</button><div id="meter" aria-hidden="true"></div><span id="num"></span><button class="gold" id="next">Siguiente →</button></footer></main>
 <dialog id="menu"><div class="tools"><h2>Índice detallado</h2><button onclick="this.closest('dialog').close()">Cerrar ×</button></div><nav></nav><details><summary>Criterio del esquema</summary><p id="note"></p></details></dialog>
 
 <script id="data" type="application/json">{{FUENTE}}</script><script>
-document.querySelector('header .buho').src=document.querySelector('link[rel="icon"]').href;
+document.querySelector('header .icono').src=document.querySelector('link[rel="icon"]').href;
 {{FORMATO}}
 function parseDeck(source) {
  const d={title:'',era:'',dates:'',intro:'',note:'',image:'',slides:[]};
