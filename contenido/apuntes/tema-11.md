@@ -98,7 +98,7 @@ Cabe subrayar que la historia del siglo XX puso a prueba estas ideas con resulta
 
 Si Marx quería transformar el mundo, **Nietzsche** quería **destruir los fundamentos** sobre los que ese mundo se había construido. No para dejar el vacío, sino para que algo nuevo y más auténtico pudiera crecer en su lugar. Su filosofía apunta directamente a las convicciones más arraigadas de nuestra cultura y las declara falsas, cobardes o enfermas.
 
-**Nietzsche** nació en 1844 en Turingia, en el seno de una familia protestante, y murió en 1900 tras once años de demencia. Entre medias, desarrolló una obra que cuestionó la razón, la moral, la religión y la ciencia con una radicalidad que ningún filósofo anterior había alcanzado. Su influencia se extendió por la literatura, la música y el arte de finales del siglo XIX y principios del XX, y sigue siendo imposible ignorar hoy.
+**Nietzsche** nació en 1844 en Röcken, un pueblo cercano a Leipzig, en el seno de una familia protestante, y murió en 1900 tras once años de demencia. Entre medias, desarrolló una obra que cuestionó la razón, la moral, la religión y la ciencia con una radicalidad que ningún filósofo anterior había alcanzado. Su influencia se extendió por la literatura, la música y el arte de finales del siglo XIX y principios del XX, y sigue siendo imposible ignorar hoy.
 
 ### Contexto histórico y filosófico
 
@@ -146,7 +146,7 @@ Sin embargo, frente a esa minoría de señores existía la mayoría de los débi
 
 ### La muerte de Dios y el nihilismo
 
-Nietzsche constató que en su época esa inversión de valores estaba empezando a desmoronarse. Cada vez más europeos habían dejado de creer en Dios, aunque muchos no se daban cuenta todavía de las consecuencias de esa pérdida. Para expresarlo, Nietzsche acuñó una de las frases más célebres de la filosofía moderna: «**Dios ha muerto**». No es un enunciado teológico, sino un diagnóstico cultural. Lo que ha muerto no es solo la creencia en un ser sobrenatural, sino todo el sistema de valores que esa creencia sostenía: la **verdad** objetiva, el bien universal, el sentido de la historia, la promesa de una vida futura que compensaba los sufrimientos de esta.
+Nietzsche constató que en su época esa inversión de valores estaba empezando a desmoronarse. Cada vez más europeos habían dejado de creer en Dios, aunque muchos no se daban cuenta todavía de las consecuencias de esa pérdida. Para expresarlo, Nietzsche recurrió a una de las frases más célebres de la filosofía moderna: «**Dios ha muerto**». No es un enunciado teológico, sino un diagnóstico cultural. Lo que ha muerto no es solo la creencia en un ser sobrenatural, sino todo el sistema de valores que esa creencia sostenía: la **verdad** objetiva, el bien universal, el sentido de la historia, la promesa de una vida futura que compensaba los sufrimientos de esta.
 
 La **muerte de Dios** abre una crisis que **Nietzsche** llama **nihilismo**: la experiencia de que nada tiene sentido, de que los valores en los que se había apoyado toda una civilización eran ilusorios y han desaparecido sin dejar nada en su lugar. Es una etapa de desorientación y vértigo, y Nietzsche no la minimiza. Quien comprende de verdad lo que significa la muerte de Dios debería sentir terror, no alivio.
 
@@ -154,7 +154,7 @@ Sin embargo, el nihilismo tiene también una **dimensión positiva**. Es la cond
 
 ### La voluntad de poder y la transvaloración de los valores
 
-Una vez destruidos los viejos valores, ¿qué los reemplaza? La respuesta de **Nietzsche** es la **voluntad de poder**. Es importante no malinterpretar este concepto, que tiene poco que ver con el deseo de dominar a otros. El poder al que se refiere Nietzsche es poder sobre la propia vida: la capacidad de vivirla de manera más intensa, más plena, más auténtica. La voluntad de poder es el impulso que lleva a alguien a superarse a sí mismo, a asumir riesgos, a crear, a decir sí a la vida incluso cuando duele.
+Una vez destruidos los viejos valores, ¿qué los reemplaza? La respuesta de **Nietzsche** es la **voluntad de poder**. Es importante no malinterpretar este concepto, que no se reduce al deseo de dominar a otros, aunque tampoco excluye la dominación. El poder que Nietzsche más valora es el poder sobre la propia vida: la capacidad de vivirla de manera más intensa, más plena, más auténtica. La voluntad de poder es el impulso que lleva a alguien a superarse a sí mismo, a asumir riesgos, a crear, a decir sí a la vida incluso cuando duele.
 
 De este principio se deriva lo que Nietzsche llama **transvaloración de los valores**: una inversión radical de la moral cristiana que devuelve las cosas a su lugar correcto. **Bueno** es lo que aumenta y potencia la vida; **malo** es lo que la debilita, la frena o la niega. Esta nueva moral no es universal ni igualitaria: reconoce que los seres humanos no somos iguales, que hay quienes se atreven a vivir con plenitud y quienes prefieren la seguridad mediocre del rebaño. Por esta razón, Nietzsche criticó también la democracia y el socialismo, a los que veía como herencias del igualitarismo cristiano: sistemas que nivelan hacia abajo, que convierten la mediocridad en norma y persiguen a quien se atreve a destacar.
 
