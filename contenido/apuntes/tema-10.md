@@ -94,12 +94,12 @@ El único derecho que el gobierno revolucionario concedió finalmente a esta def
 
 **Mary Wollstonecraft** nació el 27 de abril de 1759 en Londres, en el seno de una familia con graves dificultades económicas. Su padre era violento y derrochador, lo que marcó profundamente su infancia. Debido a estas circunstancias, fue en gran medida autodidacta y desde joven tuvo que enfrentarse a las fuertes limitaciones sociales impuestas a las mujeres en el siglo XVIII.
 
-Para ganarse la vida trabajó como dama de compañía y como institutriz, y en 1784 fundó  una escuela en Newington Green, aunque el proyecto fracasó. Estas experiencias influyeron decisivamente en su reflexión sobre la **educación** femenina.
+Para ganarse la vida trabajó como dama de compañía y como institutriz, y en 1784 fundó una escuela en Newington Green, aunque el proyecto fracasó. Estas experiencias influyeron decisivamente en su reflexión sobre la **educación** femenina.
 
 En 1787 se trasladó a Londres para dedicarse profesionalmente a la escritura. Publicó **_Reflexiones sobre la educación de las hijas_** y comenzó a colaborar de forma estable con la revista _Analytical Review_. También escribió obras educativas, una novela y trabajó como traductora. En este entorno intelectual entró en contacto con figuras destacadas del pensamiento radical y de la **Ilustración**, como Thomas Paine y William Godwin.
 
 Su fama se consolidó con la publicación de **_Vindicación de los derechos del hombre_** (1790), una crítica a Edmund Burke, y sobre todo con **_Vindicación de los derechos de la mujer_** (1792), obra en la que defendió que hombres y mujeres debían recibir la misma educación y denunció que la subordinación femenina era fruto de una educación deliberadamente deficiente.
 
-En 1792 se trasladó a París para observar de cerca la **Revolución francesa**, cuyas reflexiones plasmó en una obra histórica publicada en 1794. Durante esta etapa mantuvo una relación con Gilbert Imlay, con quien tuvo una hija. Tras una ruptura dolorosa y un periodo de grave inestabilidad emocional, regresó a Londres.
+En 1792 se trasladó a París para observar de cerca la **Revolución francesa**, cuyas reflexiones plasmó en una obra histórica publicada en 1794. Durante esta etapa mantuvo una relación con Gilbert Imlay, con quien tuvo una hija en 1794. Regresó a Londres en 1795 y atravesó un periodo de grave inestabilidad emocional, hasta la ruptura definitiva en 1796.
 
-En 1796 inició una relación con el filósofo **William Godwin**, con quien se casó en 1797. Ese mismo año dio a luz a su segunda hija, **Mary Shelley**, futura autora de _Frankenstein_. Mary Wollstonecraft murió el 10 de septiembre de 1797, diez días después del parto, a causa de complicaciones posparto.
+En 1796 inició una relación con el filósofo **William Godwin**, con quien se casó en 1797. Ese mismo año dio a luz a su segunda hija, **Mary Shelley**, futura autora de _Frankenstein_. Mary Wollstonecraft murió el 10 de septiembre de 1797, once días después del parto, a causa de complicaciones posparto.
