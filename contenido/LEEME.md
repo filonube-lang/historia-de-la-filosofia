@@ -89,8 +89,8 @@ Segundo párrafo: la contextualización.
 
 ## Redacción: `redacciones/tema-NN.md`
 
-Una redacción modelo por tema. El título (`##`) es el título de la redacción y debajo va el texto, con una línea en
-blanco entre párrafos:
+Cada tema admite una o varias redacciones modelo en el mismo archivo. Empieza cada redacción con su propio
+encabezado `## Título` y separa los párrafos con una línea en blanco.
 
 ```
 ## La asimilación de la filosofía griega por el cristianismo
