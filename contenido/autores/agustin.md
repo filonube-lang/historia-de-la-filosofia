@@ -2,80 +2,138 @@
 
 ¿Dónde podemos encontrar la verdad y la felicidad?
 
-## Una búsqueda personal
+## Unas peras robadas
 
-Agustín de Hipona nació en el año 354 en Tagaste (en el norte de África romano) y murió en el 430 siendo obispo de Hipona. Su evolución intelectual, narrada en las **_Confesiones_**, permite entender los grandes problemas de su pensamiento. La lectura de Cicerón despertó su interés por la filosofía, y el asunto que más le preocupó fue el **problema del mal**. Durante años defendió el **maniqueísmo**, doctrina que explicaba el mal como la lucha entre dos principios opuestos (el bien y el mal). Con el tiempo, rechazó esta teoría y se acercó al **escepticismo académico**, que dudaba de que podamos alcanzar verdades seguras.
+Una noche, unos muchachos del norte de África entraron en un huerto y sacudieron un peral hasta dejarlo vacío. No tenían hambre. Las peras tampoco eran buenas, y uno de ellos tenía otras mejores en casa. Probaron alguna y echaron el resto a los cerdos.
 
-Sin embargo, ya en Milán, escuchó los sermones del obispo Ambrosio y leyó a los autores platónicos **Plotino y Porfirio**. Estas lecturas le ayudaron a concebir una realidad no material y a replantearse el problema del mal desde una nueva perspectiva: el **mal como ausencia del bien**. Se bautizó en Milán en el año 387 y después regresó a África, donde fue nombrado obispo de Hipona hacia el año 395, cargo que ejerció hasta su muerte en el 430.
+El que lo cuenta es **Agustín**, ya obispo, casi treinta años después. Podría haberlo olvidado. En cambio, le dedica buena parte de un libro de las _Confesiones_, porque hay algo que no entiende. ¿Por qué lo hizo? Quien roba por hambre busca comida. Él no buscaba nada, y sabía que estaba mal. Le gustó precisamente porque estaba prohibido.
 
-En las _Confesiones_, Agustín reconstruye esa búsqueda desde una dificultad que conoce bien. Podemos descubrir que nos equivocamos y, aun así, seguir apegados a la forma de vida que nos hizo infelices. ¿Qué distancia separa reconocer la verdad de querer vivir de acuerdo con ella?
+**Sócrates** habría dicho que nadie hace el mal a sabiendas. Quien obra mal se equivoca, cree que aquello le conviene. Agustín se mira y no se reconoce en esa explicación. Tuvo que buscar otra, y tardó media vida en encontrarla.
 
-> La trayectoria de Agustín reúne dos búsquedas. Quiere alcanzar una verdad segura y comprender cómo transformar su vida.
+> El robo de las peras plantea el problema de Agustín. Se puede conocer el bien y hacer el mal, y el intelectualismo moral de Sócrates no lo explica.
 
-## Creer y comprender
+## Buscar en todas partes
 
-Para Agustín, las verdades que orientan hacia la salvación se reciben por la fe. ¿Qué papel queda entonces para la razón? Dos fórmulas expresan la colaboración entre ambas. **Comprende para creer** invita a examinar por qué merece crédito una enseñanza. **Cree para comprender** indica que aceptar una enseñanza puede ser el comienzo de un esfuerzo por entenderla mejor.
+Nació en Tagaste, en la actual Argelia, en el año 354. Su padre era pagano y su madre, Mónica, cristiana. A los dieciocho años leyó un libro de **Cicerón** que animaba a la filosofía y decidió que quería ser sabio. No sabía por dónde empezar.
 
-La razón interviene primero al **examinar los motivos** para confiar en un testimonio o aceptar una enseñanza. Una vez que se cree, es la fe la que **orienta la búsqueda** y la razón la que se esfuerza por **aclarar el sentido de lo creído**, porque comprender exige analizar, distinguir y argumentar. Con la imagen de los caminos, la razón avanza hacia lo más alto, pero es la fe la que le señala la dirección. La postura de Agustín inaugura así el problema medieval de la relación entre fe y razón.
+Probó primero con los **maniqueos**. Enseñaban que en el universo luchan dos principios, uno bueno y otro malo, y que la misma batalla se libra dentro de nosotros. La idea tenía una ventaja. Cuando él pecaba, el culpable era el otro. Los siguió nueve años, hasta que se cansó de hacer preguntas que nadie le respondía.
 
-La confianza interviene incluso en nuestro conocimiento cotidiano. Aceptamos el testimonio de otros sobre nuestro nacimiento antes de poder examinarlo. Agustín se sirve de experiencias de este tipo para mostrar que confiar puede abrir una investigación. ¿Hay, sin embargo, algo de lo que podamos estar seguros por nosotros mismos?
+Pasó entonces por el **escepticismo**. Si los sabios se contradicen, quizá no podamos saber nada. Era ya profesor en Milán, con una carrera brillante por delante. Allí escuchó al obispo **Ambrosio** y leyó a los platónicos, sobre todo a **Plotino**. Descubrió que algo puede ser real sin ser un cuerpo. Hasta ese momento se había imaginado a Dios como una especie de luz extendida por el espacio.
 
-> La fe orienta la investigación y la razón ayuda a comprender lo que se cree.
+Se bautizó en el año 387 y volvió a África, donde fue obispo de Hipona hasta su muerte. Había buscado en los libros, en las sectas y en el éxito. «Nuestro corazón está inquieto», escribió, hasta que descansa en Dios.
 
-## Interioridad e iluminación
+> Agustín pasó por el maniqueísmo y el escepticismo antes de hacerse cristiano. El neoplatonismo le permitió pensar una realidad que no es material.
 
-La confianza de Agustín en la razón se pone de manifiesto en su respuesta al **escepticismo**. Quien se equivoca acerca de lo que ve o de lo que piensa existe necesariamente, pues solo alguien que existe puede equivocarse. Agustín lo expresa con la fórmula **_si fallor, sum_**, «**si me equivoco, existo**». Esta certeza abre el camino de la **interioridad**, pues la primera certeza no viene de mirar lo exterior, sino de volverse hacia la propia mente. Al dirigir la atención hacia sí misma, la mente descubre actos que conoce de manera inmediata, como dudar, pensar o querer. Agustín resume esta actitud con una invitación a no buscar fuera y a volver a uno mismo, porque en el interior del ser humano habita la verdad.
+## Si me equivoco, existo
 
-La **experiencia sensible** nos informa de realidades particulares y cambiantes. La razón, en cambio, puede reconocer principios válidos con independencia de lo que suceda en un caso particular. Agustín pone como ejemplo que «siete y tres son diez» es una verdad que conserva su validez aunque alguien se equivoque al hacer la suma o aunque nadie esté pensando en ella. La pregunta de Agustín es cómo podemos reconocer esa necesidad mediante una mente que aprende, olvida y corrige sus juicios. Si una verdad permite corregir lo que pensamos, **su validez no depende de nuestra opinión** ni de nuestro arbitrio. La búsqueda que comienza en el interior conduce así hacia **una verdad que la mente descubre y que la supera**.
+Los escépticos le habían dejado una pregunta pendiente. ¿Hay algo que podamos saber **con certeza**? Te equivocas a menudo, le dicen. ¿Cómo sabes que no te equivocas siempre?
 
-Agustín explica cómo es posible reconocer esa verdad mediante la **iluminación divina**. Así como la luz permite que la vista distinga los objetos, Dios hace posible que el entendimiento reconozca las **verdades inteligibles**. La imagen de la luz recuerda a la del Sol en Platón y expresa la dependencia de nuestra capacidad de juzgar respecto a una verdad superior. Con esta explicación, Agustín reelabora la **teoría de la reminiscencia platónica**. En Platón, la posibilidad de conocer verdades eternas se explicaba por el recuerdo de lo que el alma había conocido antes de su vida corporal. Agustín no acepta que el alma haya existido antes que el cuerpo y fundamenta esta posibilidad en la iluminación que Dios concede a la mente.
+Agustín acepta el reto. Supongamos que me equivoco en todo. Para equivocarse hay que existir. **Si me equivoco, existo**. La duda no puede destruir esa verdad, porque la necesita. Y con ella vienen otras. Sé que vivo, que pienso y que quiero.
 
-Esta **iluminación no es lo mismo que la fe**: es la ayuda que Dios da a la razón para conocer lo eterno. Ahora bien, la relación entre la razón y la fe en Agustín no se reduce a este auxilio inteligible, sino que plantea cómo se apoyan mutuamente ambas vías. Para él no hay oposición radical entre creer y pensar, sino una colaboración constante que suele resumirse en la idea de **creer para entender y entender para creer**: la fe abre el horizonte a verdades que superan la capacidad de la razón por sí sola, y la razón examina, aclara y da sentido a lo creído sin renunciar a su propia actividad.
+El argumento recuerda al «pienso, luego existo» de **Descartes**, que llegó doce siglos más tarde. Pero cada uno le da un uso. Descartes quiere un cimiento para la ciencia. A Agustín le interesa el lugar donde ha encontrado la certeza. La había buscado fuera y estaba dentro. «No vayas fuera, vuelve a ti mismo», aconseja, porque **en el interior del ser humano habita la verdad**.
 
-Precisamente porque la iluminación permite acceder a lo eterno, Agustín distingue dos niveles en la propia razón, según el tipo de objeto al que se dirige. La **razón inferior** se ocupa de lo temporal: ordena la experiencia de las cosas cambiantes, saca conclusiones y nos sirve para vivir en este mundo. Agustín la llama **ciencia**, aunque no hay que confundirla con la ciencia moderna. La **razón superior**, en cambio, se dirige a lo eterno y necesario, como la verdad de que siete y tres son diez, y a Dios mismo. A este conocimiento lo llama **sabiduría**. No se trata de dos mentes distintas, sino de dos usos de la misma mente. De esta forma, se distinguen **tres grados de conocimiento**: la **percepción sensible**, que nos llega a través de los sentidos; la ciencia, y la sabiduría. Mientras que la ciencia basta para orientarnos en lo cotidiano, la sabiduría es el grado más alto, al que accede la mente iluminada.
+> La propia existencia resiste la duda, porque para equivocarse hay que existir. La búsqueda de la verdad empieza en la interioridad.
 
-> La propia existencia resiste la duda. La iluminación divina permite al entendimiento reconocer verdades que lo superan.
+## Una luz que no es nuestra
 
-## Dios, creación y tiempo
+Una vez dentro, nos espera una sorpresa. Siete y tres son diez. Lo eran antes de que yo naciera y lo serán cuando me muera. Mi mente cambia, olvida y se confunde, y sin embargo encuentra en sí misma algo que **no cambia**. Yo no he podido fabricarlo.
 
-Para Agustín, la realidad suprema es Dios, un ser eterno e inmutable. Sin embargo, a diferencia del Bien platónico, este **Dios es personal y creador**. Y tampoco actúa como el demiurgo griego, que ordena una materia ya existente: Dios crea todo lo que existe (incluida la materia) de forma **libre y _ex nihilo_ (a partir de la nada)**.
+**Platón** ya había visto el problema. Su respuesta fue que el alma recuerda lo que contempló antes de nacer. Agustín no puede aceptar que las almas pasen de un cuerpo a otro, y propone una explicación distinta. Para ver los objetos hacen falta ojos, pero también luz. Para comprender las verdades eternas hace falta entendimiento, y también una luz que viene de Dios. Es la **iluminación**.
 
-Las **ideas divinas** son los modelos eternos de las cosas y existen en el **entendimiento de Dios**; no forman un mundo propio e independiente. Al crear el mundo a partir de la nada, Dios toma esos modelos como referencia o ejemplo para dar forma y ser a cada criatura. Las cosas existen y son lo que son en la medida en que participan de esos modelos, lo que mantiene la idea platónica de **participación**. De este modo, la distinción platónica entre las cosas cambiantes y sus modelos eternos queda integrada en la doctrina cristiana de la creación: como Dios crea tomando sus ideas como modelo o ejemplo, esta doctrina recibe el nombre de **ejemplarismo**.
+¿Y dónde están esas verdades? Platón hablaba de un mundo de Ideas. Agustín las traslada a la **mente de Dios**, que creó cada cosa siguiendo su modelo. A esta doctrina se la llama **ejemplarismo**. El Dios de los cristianos ocupa así el lugar del Bien platónico, con una diferencia que lo cambia todo. Al Bien se lo contempla. A este Dios se le puede hablar, y las _Confesiones_ enteras están escritas de esa manera.
 
-Como toda criatura procede de un Dios bueno, cada entidad posee algún bien por el simple hecho de existir, aunque sea limitada, cambiante y susceptible de deteriorarse. Esta es la base de su respuesta al **problema del mal**, que surge al preguntar cómo pueden existir el daño y la injusticia en un mundo creado por un Dios bueno. Frente al **maniqueísmo**, que concebía el mal como un principio opuesto al bien, Agustín, siguiendo una idea ya presente en Plotino, sostiene que el mal no es una realidad creada, sino una **privación de bien**: la pérdida o carencia de una perfección que corresponde a un ser. La ceguera, por ejemplo, es un mal porque priva de la vista a un ser al que le corresponde ver. Si todo lo que Dios crea es bueno, el mal no puede ser una cosa más entre las creadas, sino una carencia dentro de realidades que, en sí mismas, tienen algo de bien. En esta línea, suele distinguirse entre el **mal físico** (carencias o limitaciones naturales) y el **mal moral**, ligado a la **elección libre y errónea de la voluntad humana**.
+**Tomás de Aquino** dirá después que no necesitamos una luz especial, que nos basta con los sentidos y con nuestro entendimiento. El problema de Agustín sigue en pie. ¿De dónde sacamos verdades que valen siempre, si toda nuestra experiencia es de cosas que pasan?
 
-La dependencia del mundo respecto de Dios incluye al propio tiempo. En las _Confesiones_, Agustín se pregunta qué significa hablar de un «antes» de la creación si **el tiempo comienza con el mundo**. La **eternidad divina** pertenece a un orden distinto del tiempo, que es la forma en que experimentamos la sucesión y el cambio. Para Agustín, **el tiempo se mide en el alma**, que recuerda el pasado, atiende al presente y espera el futuro.
+> Agustín sustituye la reminiscencia de Platón por la iluminación divina y sitúa las Ideas en la mente de Dios, como modelos de la creación.
 
-Preguntar qué hacía Dios antes de crear el mundo supone que ya transcurría el tiempo. En el libro XI de las _Confesiones_, Agustín sostiene que el tiempo pertenece a la creación. Para entender cómo lo vivimos, observa lo que ocurre al recitar un poema. Conservamos en la memoria lo ya dicho, atendemos al verso presente y anticipamos lo que falta.
+## Creer para entender
 
-> Las criaturas dependen de Dios y el tiempo forma parte de la creación. El mal es privación de un bien.
+Un niño aprende a hablar porque se fía de quien le habla. Yo sé quiénes son mis padres porque me lo dijeron. Si solo aceptáramos lo que hemos comprobado, no podríamos ni empezar a vivir. Los maniqueos le habían prometido que no tendría que creer nada sin pruebas, y luego le pidieron que creyera cosas absurdas.
 
-## La voluntad y el amor
+Agustín concluye que **creer** es a menudo el primer paso para saber. Lo dice con dos frases que van juntas. **Comprende para creer**, porque antes de fiarme tengo que ver si quien habla merece confianza. **Cree para comprender**, porque hay cosas que solo se entienden desde dentro, como una amistad.
 
-Agustín distingue entre el cuerpo y el alma del ser humano y concede al alma la primacía en el conocimiento y en la orientación de la vida. Por ello, concibe al ser humano como un **alma racional que utiliza un cuerpo**. Sin embargo, no considera que el cuerpo sea una cárcel ni algo malo en sí mismo, ya que forma parte de la creación (que es buena) y posee un bien propio. De acuerdo con la fe cristiana, afirma además que **los cuerpos resucitarán**, algo ajeno al platonismo. En cuanto al alma, sostiene que es obra de Dios, pero **rechaza la preexistencia platónica**: el alma no existe antes que el cuerpo ni pasa de unos cuerpos a otros (rechaza la **_metempsicosis_** o transmigración de las almas).
+En lo que se refiere a Dios, la fe marca la dirección y la razón hace el camino. No traza una frontera clara entre filosofía y teología. Para él son una sola búsqueda de la sabiduría. Tertuliano había desconfiado de la filosofía, y Tomás distinguirá con cuidado los dos terrenos.
 
-Agustín encuentra en el alma una **imagen de Dios**. La unidad de las tres personas en Dios se refleja, por analogía, en tres facultades estrechamente unidas: **la memoria, el entendimiento y la voluntad**. El ser humano puede conservar lo que conoce, hacerlo presente en su pensamiento y dirigir su amor hacia ello. Estas tres operaciones son distintas, pero forman una sola mente, del mismo modo que las tres personas divinas, aunque distintas, forman un solo Dios.
+Le podemos hacer una pregunta incómoda. Si hay que creer para comprender, ¿cómo sabremos que hemos creído lo que no debíamos? Él mismo se había fiado de los maniqueos durante nueve años.
 
-Esta concepción del alma difiere del **intelectualismo platónico**. En la visión platónica, lo más importante es que la razón controle los deseos. Para Agustín, en cambio, lo más importante es la voluntad, es decir, la facultad mediante la cual el alma orienta su amor hacia unos bienes u otros. Esta **primacía de la voluntad y del amor** constituye la base de su ética.
+> Fe y razón colaboran. La razón examina a quién creer, la fe orienta la búsqueda y la razón aclara lo que se cree.
 
-La vida humana se orienta hacia aquello que amamos y de lo que esperamos obtener la felicidad. Una vida buena requiere un **orden del amor**, es decir, amar cada bien según su valor. Por eso distingue entre **gozar** de algo, que es amarlo por sí mismo, y **usar** algo, que es amarlo como medio para otra cosa. Solo Dios merece ser gozado, mientras que los demás bienes deben usarse en relación con él. Los bienes corporales, las posesiones y el reconocimiento tienen un valor limitado y la voluntad se desordena cuando convierte alguno de ellos en el fin último de la vida. La **_caritas_**, el **amor a Dios y al prójimo**, ordena los demás afectos y dirige la voluntad hacia el bien que puede dar plenitud a la vida.
+## Un agujero en el bien
 
-Aquí se aprecia con claridad la diferencia con el intelectualismo moral griego. Para Agustín, **conocer el bien no garantiza practicarlo**, porque la voluntad puede querer algo distinto de lo que la razón le muestra. Él mismo describió en las _Confesiones_ la experiencia de una **voluntad dividida**, que quiere y no quiere a la vez. El **mal moral** no es una sustancia, sino que se produce cuando la voluntad **prefiere un bien inferior a uno superior** y actúa de manera desordenada. Así, una acción injusta se explica por el mal uso que una persona hace de su voluntad y es moralmente imputable a quien la realiza, no a Dios ni a una materia mala.
+Vuelve entonces el viejo problema. Si Dios es bueno y lo ha creado todo, ¿de dónde sale el **mal**? Los maniqueos respondían con un segundo dios. Agustín encuentra otra salida en Plotino.
 
-Precisamente porque la voluntad puede orientarse de forma desordenada, Agustín distingue entre el **libre albedrío** (la **capacidad básica de elegir** entre distintas opciones, por la que somos responsables de nuestros actos) y la **libertad**, que se alcanza cuando la voluntad está sana, no se deja esclavizar por deseos desordenados y se orienta hacia el bien. Por ejemplo, una persona adicta tiene libre albedrío, pero no es libre, ya que su voluntad no le permite hacer lo que le conviene. La libertad no consiste en actuar por mero impulso o capricho, sino en **querer el verdadero bien**. Según Agustín, el **pecado original**, que es el pecado de Adán, dejó en toda persona una debilidad heredada que la orienta hacia bienes inferiores (dinero, poder o placer por encima de Dios y del prójimo). Esa debilidad no anula nuestra capacidad para elegir ni la responsabilidad que tenemos. En su controversia con **Pelagio**, quien sostenía que el ser humano puede evitar el pecado y obrar bien solo con sus propias fuerzas, Agustín afirma que la voluntad necesita la **gracia** (la **ayuda gratuita e inmerecida de Dios**) para sanar y alcanzar la salvación. De este modo, la persona sigue actuando voluntariamente con su libre albedrío, sin verse forzada como un autómata, mientras la gracia cura, atrae y fortalece su voluntad para que pueda querer y realizar el bien.
+Preguntamos de qué está hecho el mal como si fuera una cosa. ¿De qué está hecho un agujero? La ceguera no es algo que el ojo tenga. Es la vista que le falta. El mal es una **privación**, la ausencia de un bien que debería estar ahí. Todo lo que existe, por el hecho de existir, es bueno. Dios ha creado el mundo **de la nada** y no ha creado el mal.
 
-> La felicidad depende del orden de nuestros amores. La voluntad puede apartarse del bien y necesita la gracia para sanar.
+La explicación resuelve de dónde viene. Consuela menos. Al que sufre un dolor de muelas no le parece que le falte algo, sino que le sobra. Y queda por explicar por qué un Dios que todo lo puede permite tantas ausencias. Agustín confía en que, visto en conjunto, todo tiene su lugar. Muchos filósofos, creyentes o no, siguen discutiendo si eso basta.
 
-## Las dos ciudades
+> El mal no es una sustancia, sino la privación de un bien. Agustín rechaza así el maniqueísmo y mantiene que todo lo creado es bueno.
 
-En **_La ciudad de Dios_**, escrita tras el saqueo de Roma del año 410, Agustín responde a quienes culpaban al cristianismo de la decadencia del Imperio. Distingue dos comunidades según el bien que sus miembros toman como fin último: la **ciudad terrena**, que se forma en torno al **amor de sí mismo** llevado hasta el desprecio de Dios, y la **ciudad de Dios**, que se forma en torno al **amor a Dios** llevado hasta el desprecio de sí mismo. Esta distinción no separa a la Iglesia institucional de los Estados políticos, porque en ambos ámbitos conviven personas movidas por uno u otro amor a lo largo de la historia. La frontera pasa por la **orientación de la voluntad** de cada persona y solo quedará claramente establecida en el juicio final.
+## Querer y no querer
 
-El Estado es necesario para mantener el **orden y la paz terrenales**, pero **no puede otorgar la salvación ni hacer justicia perfecta**, algo que corresponde a la ciudad de Dios. A diferencia de lo que opinaba Platón, que confiaba en que el gobierno de los sabios podía acercar la ciudad a la justicia, en este mundo no es posible alcanzar una armonía plena; esa plenitud solo se conseguirá al final de la historia.
+Queda el mal que hacemos nosotros. Las peras. Si el mal no es una cosa, tampoco podemos elegirlo como quien elige un plato. Lo que hacemos, responde, es querer mal. Preferimos un bien pequeño a otro más grande, la risa de los amigos a la justicia. La causa está en la **voluntad**.
 
-De este modo, la historia adquiere un sentido cristiano que abarca desde la creación hasta el juicio final. Agustín rechaza la idea de que el tiempo se repita en ciclos, frecuente en el pensamiento griego, y concibe la historia como un **proceso lineal** con un principio, una dirección y un final. A lo largo de este proceso, **ambas ciudades conviven mezcladas** mientras la humanidad avanza hacia el desenlace en el que será juzgada y la ciudad de Dios alcanzará su plenitud.
+Y la voluntad es extraña. Le digo a mi mano que se mueva y se mueve. Me ordeno a mí mismo querer algo, y no obedezco. Agustín lo vivió durante años. De joven rezaba pidiendo la castidad, «pero todavía no». Sabía lo que quería ser y no conseguía quererlo del todo. Cualquiera que haya intentado dejar el móvil entenderá de qué habla.
 
-La pregunta por la felicidad adquiere así una dimensión colectiva. Si queremos saber qué une a una comunidad, Agustín nos invita a examinar qué aman en común sus miembros. La misma pregunta que abrió la investigación de la propia vida permite ahora interpretar la historia.
+De ahí saca una distinción importante. El **libre albedrío** es la capacidad de elegir. La tenemos siempre, y por eso somos responsables. La **libertad** es algo más, poder querer el bien sin que nada nos arrastre. Una persona adicta elige cada día, y no es libre.
 
-> Dos orientaciones del amor distinguen las ciudades terrena y celestial. Ambas se entremezclan en la historia.
+> El mal moral nace de la voluntad, que prefiere un bien inferior. El libre albedrío es la capacidad de elegir, y la libertad consiste en querer el bien.
+
+## Con ayuda o sin ella
+
+¿Podemos curar la voluntad nosotros solos? Un monje llamado **Pelagio** pensaba que sí. Dios nos ha hecho capaces de obrar bien, y quien se esfuerza lo consigue. Decir lo contrario le parecía una excusa para perezosos.
+
+Agustín había comprobado que el esfuerzo no bastaba. El **pecado original** ha dejado enferma la voluntad de todos, y un enfermo no se cura a base de ganas. Necesita la **gracia**, una ayuda que Dios da sin que la merezcamos. No nos obliga, dice. Nos cambia los deseos, y entonces hacemos con gusto lo que antes nos costaba.
+
+La doctrina se fue endureciendo con los años. Si la gracia es un regalo, Dios elige a quién se la da. Los demás quedan condenados, y también los niños que mueren sin bautizar, aunque con la pena más suave. Ya en su época hubo cristianos que protestaron. ¿Es justo castigar a alguien por una falta que no cometió? ¿Qué mérito tenemos si todo es regalo?
+
+A Pelagio lo condenaron, pero su pregunta no ha desaparecido. Cuando alguien sale adelante, ¿cuánto ha puesto él y cuánto ha recibido? Es probable que los dos vieran algo cierto.
+
+> Frente a Pelagio, Agustín sostiene que la voluntad, dañada por el pecado original, necesita la gracia. Su doctrina plantea un problema de justicia y otro de libertad.
+
+## Dime qué amas
+
+La **felicidad**, en la que todos los filósofos antiguos ponían el fin de la vida, depende para Agustín de lo que amamos. «Mi amor es mi peso», escribe. Como la piedra cae y el fuego sube, cada uno va hacia donde su amor lo lleva.
+
+El problema está en el orden. Hay cosas que se **usan**, como el dinero, y algo de lo que se **goza** por sí mismo, que para él es solo Dios. Somos desgraciados cuando lo confundimos y le pedimos a la fama o al dinero una plenitud que no pueden dar. La virtud es el **orden del amor**. Quien ama bien no necesita una lista de normas. «Ama y haz lo que quieras».
+
+¿Se puede entonces usar a las personas? Agustín se dio cuenta de la dificultad. Al prójimo hay que amarlo de verdad, contesta, pero en Dios. La filósofa **Hannah Arendt**, que dedicó su tesis a este asunto, le reprochó que el otro quedara reducido a un medio para mi propia felicidad.
+
+Su vida ofrece un ejemplo doloroso. Convivió unos catorce años con una mujer, con la que tuvo un hijo. La mandó de vuelta a África para poder casarse con otra de mejor familia. Cuenta que el corazón le sangraba. De ella no nos dice **ni el nombre**.
+
+> La vida depende de lo que amamos. La virtud es el orden del amor, que distingue entre usar los bienes limitados y gozar solo de Dios.
+
+## ¿Qué es el tiempo?
+
+Todo lo que amamos aquí se acaba. Agustín quiso entender por qué, y se encontró con una pregunta que parecía fácil. ¿Qué es el tiempo? «Si nadie me lo pregunta, lo sé. Si quiero explicarlo, no lo sé».
+
+El pasado ya no existe. El futuro todavía no. Y el presente, en cuanto lo señalo, se ha ido. ¿Cómo puede ser largo algo que no está? Propone fijarse en lo que ocurre al recitar un poema que sabemos de memoria. Recuerdo los versos que ya he dicho, atiendo al que digo y espero los que faltan. El tiempo lo **mide el alma**, con la memoria, la atención y la espera.
+
+Algunos preguntaban con malicia qué hacía Dios antes de crear el mundo. Corría un chiste, que Agustín cuenta sin aprobarlo. Preparaba el infierno para los que hacen esas preguntas. Su respuesta es más seria. No hubo ningún «antes», porque el tiempo **empezó con el mundo**. Dios es eterno, y eso no quiere decir que dure mucho. Está fuera de la sucesión.
+
+> El tiempo comienza con la creación y se mide en el alma, que recuerda, atiende y espera. La eternidad de Dios no es un tiempo muy largo.
+
+## Dos ciudades
+
+En el año 410 los godos saquearon **Roma**. Muchos culparon a los cristianos de haber abandonado a los dioses que protegían la ciudad. Agustín les contestó con una obra enorme, _La ciudad de Dios_.
+
+Dos amores, dice, han hecho dos ciudades. El amor a uno mismo hasta despreciar a Dios hizo la **ciudad terrena**. El amor a Dios hasta despreciarse a uno mismo, la **ciudad de Dios**. No se pueden señalar en un mapa. Tampoco son el Estado y la Iglesia, porque en los dos hay gente de ambas. Conviven mezcladas, y solo se separarán al final. La **historia**, que muchos griegos veían como un ciclo, se convierte en un camino con principio y meta.
+
+¿Qué se puede esperar, mientras tanto, de los gobernantes? Paz y orden, y ya es bastante. La justicia perfecta de la _República_ de Platón no es de este mundo. Pero un Estado que renuncia a ser justo se queda en muy poco. **Sin justicia**, pregunta, ¿qué son los reinos sino grandes bandas de ladrones? Y recuerda lo que un pirata le dijo a Alejandro Magno. A mí me llaman ladrón porque tengo un barco. A ti, que tienes una flota, te llaman emperador.
+
+Le habría venido bien escuchar al pirata en otras ocasiones. Aceptó que el Imperio usara la fuerza contra los cristianos disidentes de África, los **donatistas**, convencido de que se les hacía un favor. Consideró la **esclavitud** un castigo por el pecado y no pidió abolirla. Y tuvo por natural que la mujer estuviera sometida al marido, aunque defendió que su alma es imagen de Dios igual que la del hombre.
+
+> Dos amores forman dos ciudades, mezcladas en la historia hasta el juicio final. El Estado puede dar paz y orden, pero no justicia perfecta ni salvación.
+
+## Otra vez las peras
+
+Murió en el año 430, con los vándalos a las puertas de Hipona. Quince años antes habían asesinado en Alejandría a la filósofa **Hipatia**. Los dos bebían de Plotino. Con ella solemos despedir la filosofía antigua, y con él empieza la medieval.
+
+**Nietzsche** le reprocharía haber enseñado a los europeos a sospechar de sus propios deseos, y algo hay de eso. Quien ve pecado en todas partes acaba viviendo con miedo. Pero también enseñó a mirar por dentro con una sinceridad nueva. Antes de él casi nadie había contado así su vida. Siglos después, **Rousseau** eligió el mismo título para la suya.
+
+¿Encontró lo que buscaba en aquel huerto? Recordando la escena, se fija en un detalle. Él solo no lo habría hecho. Le hacían falta los otros, las risas, la vergüenza de no atreverse. Lo que buscaba en las peras era no quedarse fuera.
+
+Quería ser amado, y lo buscó donde no estaba. Para Agustín, detrás de todos nuestros errores hay un deseo de felicidad que ha equivocado el camino, y solo Dios puede llenarlo. Quien no comparta su fe puede dudar de que exista algo capaz de llenarlo del todo. Aun así, le quedará una buena pregunta para empezar a conocerse. ¿Qué amo, y qué le estoy pidiendo?
+
+> Agustín une la búsqueda de la verdad con la de la felicidad. Las dos empiezan en el interior y dependen de lo que amamos.
 
 Referencia | augustine
