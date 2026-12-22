@@ -28,7 +28,7 @@ El **empirismo**, en cambio, representado sobre todo por Locke, **Berkeley** y H
 
 ### Crítica de Hume a la metafísica
 
-Kant reconoció que Hume lo había despertado de su «**sueño dogmático**», es decir, de la confianza acrítica en la **metafísica** racionalista. Hume lleva el empirismo hasta sus últimas consecuencias y aplica un criterio muy exigente: toda idea legítima debe derivarse de una impresión sensible.
+Kant reconoció que Hume lo había despertado de su «**sueño dogmático**», es decir, de la confianza acrítica en la **metafísica** racionalista. Hume lleva el empirismo hasta sus últimas consecuencias y aplica un criterio muy exigente: toda idea legítima debe derivarse de una impresión, ya proceda de los sentidos o de nuestro interior, como un deseo o una emoción.
 
 Según Hume, el conocimiento humano se compone de **impresiones** e **ideas**. Las impresiones son los datos inmediatos y vivos de la experiencia, mientras que las ideas son copias más débiles de esas impresiones. Si no existe una impresión de la que derive una idea, esta carece de fundamento.
 
@@ -40,7 +40,7 @@ También critica la idea de **Dios**. Hume examina los argumentos racionales que
 
 Por último, Hume pone en tela de juicio el concepto de **causalidad**. Este punto es crucial, ya que afecta tanto a la **metafísica** como a la ciencia. Según Hume, cuando observamos dos fenómenos, no percibimos una **conexión necesaria** entre ellos, sino solo una sucesión constante. La idea de que una causa produce necesariamente un efecto no se basa en la experiencia, sino en el hábito de haber visto repetirse esa sucesión muchas veces. La causalidad no es una relación objetiva que vemos en las cosas, sino una expectativa de la mente.
 
-Solo podemos tener certeza de los **fenómenos**, es decir, de aquello que se nos da en la experiencia sensible. Todo conocimiento se limita a las **impresiones** y a las ideas que se derivan de ellas. Por tanto, no podemos afirmar con fundamento la existencia de realidades metafísicas que supuestamente estarían más allá de la experiencia, como Dios, el alma o la causalidad entendida como **conexión necesaria**.
+Fuera de las relaciones de ideas, como las matemáticas, que son necesarias, solo conocemos los **fenómenos**, es decir, aquello que se nos da en la experiencia. Nuestro conocimiento de los hechos se limita a las **impresiones** y a las ideas que se derivan de ellas. Por tanto, no podemos afirmar con fundamento la existencia de realidades metafísicas que supuestamente estarían más allá de la experiencia, como Dios, el alma o la causalidad entendida como **conexión necesaria**.
 
 Sin embargo, esto no significa que **Hume** rechace el conocimiento científico. Todo lo contrario, es un filósofo ilustrado que valora la ciencia y la investigación. Aunque, al reducir el conocimiento a la **experiencia**, pone en cuestión no solo la metafísica, sino también la validez universal y necesaria de la ciencia. Si la causalidad no es más que un hábito, entonces las leyes científicas no expresan una **necesidad** objetiva, sino una regularidad observada. La razón pierde así su capacidad de fundamentar conocimientos necesarios.
 
