@@ -97,7 +97,7 @@ function diagram(n, filename, interactive = false) {
   const slides = /[.]html$/i.test(filename);
   if (slides || /[.]pdf$/i.test(filename)) {
     const base = presentaciones?.[n]?.includes(filename) ? 'presentaciones/' : '../contenido/esquemas/';
-    const version = n === 7 && filename === 'El viaje de la filosofía griega.html' ? '?v=ae927266' : '';
+    const version = n === 7 && filename === 'El viaje de la filosofía griega.html' ? '?v=7a703a53' : '';
     const url = interactive ? 'esquemas-interactivos/' + filename : base + 'tema-' + String(n).padStart(2, '0') + '/' + encodeURIComponent(filename) + version;
     const frame = document.createElement('iframe');
     frame.className = slides ? 'slides' : 'pdf';
