@@ -48,7 +48,7 @@ Agustín, al igual que Platón, sostenía que el verdadero conocimiento radica e
 
 Además, aunque admite la existencia de las esencias trascendentes, de las cuales el mundo material es una copia, no acepta que estas existan en un mundo independiente de ideas. Para él, las esencias pertenecen al pensamiento de Dios. Según Agustín, la realidad sensible es la materialización de estos arquetipos por parte de Dios en el acto libre de la creación, un concepto completamente ajeno a la filosofía griega clásica.
 
-El alma humana también es creada por Dios, por lo que, aunque Agustín adopta el dualismo antropológico platónico, rechaza la teoría de la reencarnación y sostiene que el alma ha sido creada individualmente a imagen y semejanza de Dios. Existe una correspondencia entre las tres personas de la Trinidad y las tres facultades del alma humana: memoria, entendimiento y voluntad.
+El alma humana también es creada por Dios, por lo que, aunque Agustín adopta el dualismo antropológico platónico, rechaza la teoría de la reencarnación y sostiene que el alma ha sido creada a imagen de Dios, aunque dejó sin resolver cómo recibe cada persona la suya. Existe una correspondencia entre las tres personas de la Trinidad y las tres facultades del alma humana: memoria, entendimiento y voluntad.
 
 Para Agustín, la voluntad humana busca a Dios mediante el amor verdadero (caritas), fundamento de una ética teleológica orientada a la unión con lo divino. Sin embargo, este fin se ve obstaculizado por el pecado original, transmitido ex traduce (por propagación hereditaria) desde Adán y Eva, que corrompe la naturaleza humana. Solo la gracia divina, otorgada mediante la redención de Cristo, permite reorientar la libertad hacia su plenitud en Dios.
 
