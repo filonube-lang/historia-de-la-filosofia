@@ -109,7 +109,7 @@ function diagram(n, filename, interactive = false) {
     open.href = url;
     open.target = '_blank';
     open.rel = 'noopener noreferrer';
-    open.textContent = interactive ? 'Abrir el esquema en otra pestaña ↗' : slides ? 'Abrir la presentación en otra pestaña ↗' : 'Abrir el PDF en otra pestaña ↗';
+    open.textContent = filename === 'El viaje de la filosofía griega.html' ? 'Abrir el mapa en otra pestaña ↗' : interactive ? 'Abrir el esquema en otra pestaña ↗' : slides ? 'Abrir la presentación en otra pestaña ↗' : 'Abrir el PDF en otra pestaña ↗';
     item.append(frame, open);
     return item;
   }
@@ -148,7 +148,8 @@ function render() {
  if (esquemas) {
  const available = mapas.includes(n);
  byId('mindLink').style.display = available ? 'block' : 'none';
- const geografia = [1, 2, 3].includes(n);
+ const geografia = [1, 2, 3, 7].includes(n);
+ byId('geoLink').textContent = n === 7 ? 'Mapa interactivo' : 'Mapa geográfico';
  const vista = match?.[2];
  active = vista === 'esquema' && available ? 'esquema'
    : vista === 'linea' ? 'linea'
@@ -179,6 +180,7 @@ function render() {
   }
   if (esquemas) {
     for (const filename of esquemas[n]) {
+      if (n === 7 && (filename === 'El viaje de la filosofía griega.html') !== (active === 'geografia')) continue;
       if ([1, 2, 3].includes(n)) {
         const recurso = filename.endsWith('.html') ? 'presentacion'
           : n !== 2 || filename === 'Mapa de los filósofos presocráticos.jpeg' ? 'geografia' : 'mapa';
