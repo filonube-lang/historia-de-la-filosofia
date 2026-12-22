@@ -220,7 +220,7 @@ function referenceNode(source, tag = 'p') {
     citation.append(author(edition[1]), edition[2], element('em', edition[3]), edition[4], element('em', edition[5]), edition[6]);
   } else if (plain) {
     const [, name, separator, work] = plain;
-    const [, title, details = ''] = work.match(/^(.+?)(, ed\..+|\.)?$/u);
+    const [, title, details = ''] = work.match(/^(.+?)(, (?:ed\.|trad\.|libro |cap\.|parte |meditación |prólogo |introducción|sección |primer manuscrito|§ |«Disciplina |[0-9]+[a-d]).*|\.)?$/u);
     citation.append(author(name), separator, element('em', title), details);
   } else {
     citation.textContent = source;
@@ -444,18 +444,7 @@ function renderCard(entry) {
   status.setAttribute('aria-live', 'polite');
   head.append(title, buildCardTools(entry, passage, status));
   card.append(head, status, passage);
-  if (entry.source) {
-    const citation = referenceNode(entry.source);
-    if (entry.sourceUrl) {
-      const link = element('a', 'Consultar fuente (PDF)');
-      link.href = entry.sourceUrl;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.setAttribute('aria-label', 'Consultar fuente del texto ' + entry.code + ' (PDF, nueva pestaña)');
-      citation.append(' · ', link);
-    }
-    card.append(citation);
-  }
+  if (entry.source) card.append(referenceNode(entry.source));
   if (entry.pau && entry.pau.length) {
     const pau = element('p', 'Salió en la PAU: ', 'pau-note');
     entry.pau.forEach((exam, index) => {

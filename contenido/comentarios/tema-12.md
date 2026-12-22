@@ -1,6 +1,6 @@
 # Tema 12. El desarrollo del feminismo
 
-## Simone de Beauvoir: El segundo sexo.
+## Simone de Beauvoir: El segundo sexo, introducción, trad. de Alicia Martorell, Cátedra, 2009.
 id: 12.1
 pau: 2025-junio-reserva B
 
@@ -16,7 +16,7 @@ Beauvoir sostiene que la mujer, libre como todo ser humano, vive un drama porque
 
 Beauvoir adopta la moral existencialista y define al sujeto como trascendencia que se afirma mediante proyectos. Recaer en la inmanencia degrada la existencia: es falta moral si el sujeto lo consiente y opresión si se le impone, pero siempre un mal absoluto. Lo propio de la mujer es que, aunque libre como cualquiera, el mundo masculino le exige asumirse como lo Otro y pretende convertirla en objeto. Su trascendencia queda así superada por otra conciencia que se presenta como esencial. Ese conflicto entre su reivindicación de sujeto esencial y una situación que la hace inesencial constituye su drama.
 
-## Simone de Beauvoir: El segundo sexo.
+## Simone de Beauvoir: El segundo sexo, introducción.
 id: 12.3
 
 ### Texto

@@ -24,8 +24,6 @@ Están en `temas.md`, uno por línea y con su número. Los usan todas las apps.
 
 ## Comentario de texto: `comentarios/tema-NN.md`
 
-Puedes añadir una línea opcional `fuente: URL` debajo del identificador para enlazar el PDF de la edición cotejada. Usa una dirección HTTPS pública y comprueba la página del visor. El enlace aparece junto a la referencia en Comentario y requiere conexión. El texto sigue disponible sin conexión.
-
 Cada texto es un bloque así:
 
 ```

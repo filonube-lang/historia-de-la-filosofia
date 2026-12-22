@@ -33,7 +33,7 @@ Kant sostiene que la minoría de edad se ha vuelto casi connatural, que por falt
 
 Kant constata que es difícil escapar de una minoría de edad casi connatural, a la que el individuo se ha encariñado. La raíz de su incapacidad está en que nunca se le dejó probar a pensar por sí mismo. Los reglamentos y fórmulas, usos mecánicos de la razón, son grilletes de esa dependencia. La imagen del salto inseguro sobre una zanja ilustra el temor de quien, libre ya, no sabe moverse sin ataduras. Por eso son muy pocos quienes, cultivando su ingenio, caminan con paso seguro.
 
-## Immanuel Kant: ¿Qué es la Ilustración?
+## Immanuel Kant: ¿Qué es la Ilustración?, trad. de J. B. Llinares, Universitat de València, 1990.
 id: 10.29
 pau: 2026-extraordinaria B
 
@@ -230,7 +230,7 @@ De Gouges sostiene que la mujer nace libre e igual al hombre en derechos y debe 
 
 El preámbulo atribuye los males públicos a la ignorancia y el menosprecio de los derechos de la mujer. El artículo 1 enuncia el principio de partida: la mujer nace libre e igual al hombre. El artículo 6 lo aplica a la ley, expresión de la voluntad general, en cuya elaboración deben intervenir ellas. Además, todos deben acceder a los empleos públicos según su talento y su virtud. El artículo 10 añade un argumento de reciprocidad: si la mujer puede subir al patíbulo, puede subir a la tribuna, pues sus opiniones no perturban el orden legal.
 
-## OLYMPE DE GOUGES, Declaración de los Derechos de la Mujer y la Ciudadana (1791).
+## Olympe de Gouges: Declaración de los Derechos de la Mujer y la Ciudadana (1791), trad. de J. Seoane, en A. Puleo (ed.), La Ilustración olvidada, Anthropos, Barcelona, 1993.
 id: 10.27
 pau: 2025-junio B
 
@@ -410,7 +410,7 @@ Wollstonecraft sostiene que la dependencia y las aficiones atribuidas a las niñ
 
 El texto empieza describiendo cómo se educa a las niñas: no se les deja un momento de dirección propia, y a esa dependencia se la llama natural. Para conservar su belleza se oprimen sus facultades y se las condena a una vida sedentaria, mientras los niños juegan al aire libre. Después descarta por pueril la tesis de Rousseau sobre una inclinación innata a las muñecas. Ofrece una explicación alternativa: la niña obligada a permanecer sentada entre charlas ajenas imita lo que ve. Cierra recordando que ni los hombres de talento escapan de los prejuicios de su época.
 
-## Mary Wollstonecraft. Vindicación de los derechos de la mujer.
+## Mary Wollstonecraft: Vindicación de los derechos de la mujer, cap. III.
 id: 10.23
 
 ### Texto
@@ -425,7 +425,7 @@ Wollstonecraft sostiene, contra Rousseau, que el carácter distinto de niñas y 
 
 Wollstonecraft opone su experiencia a la de Rousseau: ha observado a más niñas y recuerda sus propios sentimientos. Por eso rechaza su idea del carácter femenino originario. La niña cuyo espíritu no ha sido apagado por la inactividad será traviesa y solo atenderá a las muñecas si el encierro no le deja otra alternativa. De ello deriva que niños y niñas podrían jugar juntos sin peligro si no se inculcara tan pronto la distinción de sexos. Por último, aporta un hecho indiscutible: las mujeres racionales y vigorosas que ha conocido corrieron libres en su infancia.
 
-## Mary Wollstonecraft. Vindicación de los derechos de la mujer.
+## Mary Wollstonecraft: Vindicación de los derechos de la mujer, cap. III.
 id: 10.24
 
 ### Texto

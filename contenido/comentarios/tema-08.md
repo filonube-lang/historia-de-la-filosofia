@@ -15,7 +15,7 @@ Descartes sostiene que el conocimiento seguro se alcanza aplicando cuatro reglas
 
 La primera regla fija el criterio de verdad: solo es aceptable lo que se presenta con claridad y distinción, de modo que la evidencia protege contra la precipitación y la prevención. La segunda propone el análisis, pues dividir cada dificultad en partes facilita su resolución. La tercera indica cómo recomponer el saber, avanzando desde lo más simple hasta lo complejo, incluso donde los objetos no guardan un orden natural. La cuarta actúa como control, ya que los recuentos completos aseguran que nada se omite. Las cuatro se complementan: la primera establece qué admitir y las demás ordenan cómo investigar.
 
-## Descartes: Discurso del método
+## René Descartes: Discurso del método, parte IV, trad. de Manuel García Morente.
 id: 8.1
 pau: 2025-julio A
 
@@ -31,7 +31,7 @@ Descartes sostiene que, al suponer falso todo lo dudoso, descubre una verdad inq
 
 El texto contrapone primero la vida práctica, donde conviene seguir opiniones inciertas, y la búsqueda teórica de la verdad, que obliga a rechazar lo dudoso. Tres motivos justifican esa duda: los sentidos engañan a veces, los hombres se equivocan al razonar incluso en geometría y los pensamientos de la vigilia pueden darse en sueños. Con ellos Descartes decide tratar como falso cuanto admitía. Un giro marcado por «pero» invierte el rumbo, porque quien piensa que todo es falso tiene que ser algo. Esa verdad resiste las suposiciones de los escépticos y la adopta como punto de partida.
 
-## René Descartes: Discurso del método
+## René Descartes: Discurso del método, parte IV, trad. de Manuel García Morente.
 id: 8.21
 
 ### Texto
@@ -48,7 +48,7 @@ Descartes defiende que el yo es una sustancia cuya esencia es pensar, distinta d
 
 El fragmento arranca de la certeza «yo pienso, luego soy», que ninguna suposición escéptica conmueve y que se acepta como primer principio. Descartes examina después qué es ese yo: puede fingir que no tiene cuerpo ni mundo, pero no que no existe. La asimetría es la razón central, pues su existencia se sigue de pensar en dudar, mientras que, si dejara de pensar, perdería todo motivo para creerla. Esa diferencia le permite afirmar que su naturaleza es pensar y que no depende de lugar ni de cosa material. Por eso el alma resulta distinta del cuerpo y se conoce mejor.
 
-## René Descartes: Meditaciones metafísicas
+## René Descartes: Meditaciones metafísicas, meditación segunda, ed. y trad. de Vidal Peña, KRK Ediciones, Oviedo, 2005.
 id: 8.19
 
 ### Texto
@@ -63,7 +63,7 @@ Descartes afirma que él es una cosa que piensa y que pensar abarca dudar, enten
 
 El texto plantea la pregunta por lo que es el yo y responde de inmediato: una cosa que piensa. Define después el pensar mediante una lista de operaciones, desde dudar y entender hasta imaginar y sentir. La lista se presenta con preguntas retóricas que invitan a reconocer que él mismo realiza todas esas acciones, incluso sentir, aunque sea por mediación del cuerpo. La pregunta final extrae la conclusión: ninguna de esas operaciones es menos verdadera que su existencia. Así seguiría siendo aunque estuviera siempre dormido o un ser poderoso se empeñara en burlarlo.
 
-## René Descartes: Meditaciones metafísicas.
+## René Descartes: Meditaciones metafísicas, meditación tercera.
 id: 8.11
 
 ### Texto
@@ -78,7 +78,7 @@ Descartes concluye que Dios existe necesariamente, porque un ser finito no podr�
 
 El pasaje empieza definiendo lo que Descartes entiende por Dios: una sustancia infinita, eterna, inmutable, independiente, omnisciente y omnipotente, creadora de todo lo que existe. Esa definición funciona como premisa, pues la grandeza de tal idea le hace dudar de que pueda proceder solo de él. La conclusión de que Dios existe se presenta como necesaria y se apoya en un contraste. Él posee la idea de sustancia porque es una sustancia, pero eso no explica la idea de una sustancia infinita, ya que es finito. Solo una causa verdaderamente infinita pudo depositarla en su mente.
 
-## René Descartes: Meditaciones metafísicas.
+## René Descartes: Meditaciones metafísicas, meditación quinta, ed. y trad. de Vidal Peña, KRK Ediciones, Oviedo, 2005.
 id: 8.12
 
 ### Texto
@@ -93,7 +93,7 @@ Descartes sostiene que solo el conocimiento de un Dios veraz garantiza como cien
 
 El ejemplo del triángulo abre el texto: mientras atiende a la demostración, Descartes no puede dejar de creer que sus ángulos valen dos rectos. Cuando la atención se desvía, la duda reaparece si no se sabe que hay Dios, pues la naturaleza podría haberlo hecho propenso al error. El recuerdo de haber tenido por ciertas cosas luego juzgadas falsas refuerza esa sospecha. Después el texto cambia de signo. Una vez conocido un Dios no falaz, lo concebido con claridad y distinción tiene que ser verdadero. Recordar haberlo comprendido así basta para que ninguna razón lo ponga en duda.
 
-## René Descartes: Meditaciones metafísicas.
+## René Descartes: Meditaciones metafísicas, meditación sexta, ed. y trad. de Vidal Peña, KRK Ediciones, Oviedo, 2005.
 id: 8.20
 
 ### Texto

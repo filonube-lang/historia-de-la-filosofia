@@ -1,6 +1,6 @@
 # Tema 9. El debate metafísico moderno
 
-## Immanuel Kant: Crítica de la razón pura.
+## Immanuel Kant: Crítica de la razón pura, prólogo a la segunda edición.
 id: 9.1
 
 ### Texto
@@ -15,7 +15,7 @@ Kant sostiene que la razón solo conoce lo que produce según su propio plan, po
 
 Kant parte de Galileo, Torricelli y Stahl, que experimentaron con algo pensado de antemano. Esos casos le permiten concluir que la razón solo comprende lo que produce según su bosquejo. Por eso no debe dejarse conducir por la naturaleza, pues observaciones sin plan nunca forman una ley necesaria, que es lo que la razón busca. La solución es unir principios y experimento, de modo que solo valgan como leyes los fenómenos concordantes con aquellos. La imagen del juez que interroga a los testigos, frente a la del discípulo que escucha al maestro, resume esa actitud activa.
 
-## Immanuel Kant: Crítica de la razón pura.
+## Immanuel Kant: Crítica de la razón pura, introducción, VI, trad. de Manuel García Morente.
 id: 9.2
 
 ### Texto
@@ -30,7 +30,7 @@ Kant sostiene que las contradicciones de la metafísica obligan a examinar la ra
 
 El texto parte de un hecho: todos los intentos de responder a preguntas como el comienzo del mundo han acabado en contradicciones inevitables. Por ello no basta con la inclinación natural a la metafísica, que brota siempre de la razón pura. Kant exige entonces certeza sobre si la razón puede juzgar esos objetos. La alternativa es doble, pues la razón puede extenderse con confianza o someterse a límites precisos. Esa disyuntiva se condensa en la pregunta final, «¿cómo es posible la metafísica como ciencia?», que fija el problema de la investigación crítica.
 
-## Immanuel Kant: Crítica de la razón pura.
+## Immanuel Kant: Crítica de la razón pura, introducción, I, trad. de P. Ribas, Alfaguara, Madrid, 1978, pp. 41–42.
 id: 9.3
 
 ### Texto
@@ -76,7 +76,7 @@ Deleuze sostiene que Kant rompe con Hume al ver los principios subjetivos del co
 
 Deleuze sitúa la ruptura en la interpretación de los principios subjetivos que nos hacen sobrepasar lo dado. Hume los veía como asociaciones psicológicas. Kant sostiene, en cambio, que lo dado como naturaleza obedece a los mismos principios que rigen nuestras representaciones, así que la subjetividad es trascendental y no empírica. Esto obliga a pasar de la cuestión de hecho a otra superior: por qué y cómo las representaciones a priori se aplican necesariamente a la experiencia. El cierre precisa que a priori designa lo no derivado de la apariencia y trascendental, el principio que somete la experiencia a ellas.
 
-## Immanuel Kant: Crítica de la razón pura.
+## Immanuel Kant: Crítica de la razón pura, introducción, III.
 id: 9.5
 
 ### Texto
@@ -108,7 +108,7 @@ Según Copleston, Kant considera la metafísica imposible como ciencia porque su
 
 Copleston comienza afirmando que la metafísica es imposible como ciencia, porque no hay objetos correspondientes a las ideas trascendentales. Precisa después que «objeto», como correlato del conocimiento, solo designa lo que puede darse en la experiencia. Al faltar la intuición intelectual, esas realidades no se nos dan y no hay ciencia de ellas. El segundo párrafo limita esa conclusión: podemos pensar realidades referidas al alma y a Dios, pues sus ideas tienen contenido y no son contradictorias. El conocimiento metafísico es, pues, ilusión, pero sus proposiciones tienen sentido.
 
-## Kant: Crítica de la razón pura
+## Immanuel Kant: Crítica de la razón pura, «Disciplina de la razón pura».
 id: 9.10
 
 ### Texto
@@ -123,7 +123,7 @@ Kant sostiene que la razón pura no puede demostrar la inexistencia de Dios, la 
 
 Kant empieza con ironía: ante quien pretende haber demostrado que no hay libertad, vida futura ni Dios, siente curiosidad por leerlo, pero sabe que no demuestra nada de eso. Su certeza no nace de pruebas propias, sino de la crítica trascendental. Esta le ha mostrado que la razón pura no basta para afirmar en esos asuntos y menos aún para negar. La pregunta retórica sobre de dónde sacaría el librepensador que no existe un ser supremo reta a esa negación. La respuesta está en el texto: tal proposición cae fuera de la experiencia posible y del conocimiento humano.
 
-## Immanuel Kant: Fundamentación de la metafísica de las costumbres.
+## Immanuel Kant: Fundamentación de la metafísica de las costumbres, sección primera, trad. de Manuel Sánchez-Rodríguez, Akal, Madrid, 2024.
 id: 9.6
 
 ### Texto
@@ -140,7 +140,6 @@ Kant formula primero una pregunta: qué ley puede determinar la voluntad con ind
 
 ## García Morente, Manuel: La filosofía de Kant (Una introducción a la filosofía), ed. Espasa-Calpe, colección Austral, Madrid, 1975, pp. 169–170.
 id: 9.7
-fuente: https://www.cristoraul.org/ebookland/spanish/La-filosofia-de-Kant.pdf#page=166
 
 ### Texto
 En suma, si las ciencias físico-matemáticas fueron el punto de partida de la lógica, en cambio las disciplinas morales han de ser el punto de llegada de la ética. Habrá que mostrar que el ideal de la voluntad pura no es una ficción, sino que es realmente el ideal humano; habrá que mostrar, por tanto, que en la vida humana existen disciplinas objetivas cuya misión es representar ese ideal y procurar su realización indefinida.

@@ -33,7 +33,7 @@ El texto presenta la cosmología jonia como una reelaboración abstracta de las 
 
 Vernant parte de la interpretación de Cornford, que sitúa la novedad jonia en una transformación conceptual y distingue su actividad del trabajo experimental moderno. Después muestra la continuidad en la pregunta que guía ambas explicaciones. Mitos y filósofos intentan aclarar cómo pudo surgir un orden a partir del caos. La continuidad alcanza también a ciertos elementos explicativos, pues detrás de los principios jonios se reconocen figuras divinas anteriores. El paso decisivo está en el cambio de estatuto de esas fuerzas. Pierden los rasgos de dioses individuales, aunque conservan el carácter activo e imperecedero que permitía experimentarlas como divinas.
 
-## Aristóteles: Metafísica
+## Aristóteles: Metafísica, libro I, cap. 3, 983b.
 id: 2.5
 
 ### Texto

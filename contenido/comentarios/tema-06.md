@@ -32,7 +32,7 @@ Sócrates defiende que la ciudad se ordena a la felicidad común y que cada grup
 
 El pasaje fija primero el fin del gobierno que se intenta fundar. La felicidad ha de ser común, y eso permite juzgar una posible objeción sobre la vida de los guerreros. La imagen de la estatua muestra que una parte puede parecer más bella aisladamente y, sin embargo, perjudicar el resultado si pierde los rasgos que le corresponden. El mismo criterio se traslada a la ciudad. Dar a los guerreros privilegios que les impidan cumplir su tarea alteraría el orden del que depende el bienestar de todos. La función de cada parte se comprende por su contribución al conjunto.
 
-## Platón: La República.
+## Platón: La República, libro VI, trad. de Conrado Eggers Lan, Gredos, Madrid, 1988.
 id: 6.3
 
 ### Texto
@@ -51,7 +51,7 @@ Sócrates sostiene que el guardián necesita saber en qué sentido son buenas la
 
 El texto empieza describiendo el Bien como algo que toda alma persigue, aunque le resulte difícil precisar en qué consiste. Si su importancia es tan grande, quienes tienen a su cargo la ciudad no pueden permanecer en esa misma incertidumbre. Sócrates concreta el argumento al señalar que reconocer una conducta justa o bella resulta insuficiente para juzgarla si se ignora en qué reside su bondad. De ahí deriva la condición que pone al buen orden político. El guardián debe comprender el criterio que da valor a lo que administra y protege, porque de ese juicio dependen sus decisiones.
 
-## Platón: La República.
+## Platón: La República, 473d–474a, trad. de Conrado Eggers, Gredos, Madrid, 1986.
 id: 6.4
 pau: 2025-extra-julio A
 
@@ -69,7 +69,7 @@ Sócrates sostiene que la ciudad justa solo puede realizarse cuando el poder pol
 
 El pasaje presenta dos posibilidades equivalentes. Los filósofos pueden llegar al gobierno o quienes ya mandan pueden dedicarse de verdad a la filosofía. En ambos casos se reúne lo que suele andar separado. Después se enuncia la consecuencia de mantener esa separación. Los males de las ciudades persistirían y la organización descrita seguiría siendo un proyecto formulado en palabras. La confesión de que la propuesta parece paradójica explica por qué Sócrates ha dudado en exponerla. El cierre refuerza su alcance al vincular esa unión con la posibilidad de vivir bien en el ámbito público y en el privado.
 
-## Platón: República
+## Platón: La República, libro VII.
 id: 6.10
 
 ### Texto
@@ -86,7 +86,7 @@ Sócrates sostiene que la ciudad puede exigir que los filósofos formados por el
 
 El fragmento empieza fijando el fin de la ley. Busca la felicidad del conjunto y promueve una cooperación en la que cada persona aporta lo que puede. De ese principio se deriva la obligación de los filósofos de proteger y cuidar a los demás. Sócrates distingue después dos situaciones. Quienes se han formado por sí mismos en otras ciudades pueden alegar que su educación no depende de la comunidad. La ciudad del diálogo, en cambio, ha formado deliberadamente a sus filósofos. El contraste fundamenta la exigencia de reciprocidad con la que se justifica su participación en el gobierno.
 
-## Platón: Carta Séptima.
+## Platón: Carta séptima, 324d–325a, trad. de J. Zaragoza, Gredos.
 id: 6.11
 pau: 2025-junio-reserva A
 

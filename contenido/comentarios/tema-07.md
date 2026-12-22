@@ -128,7 +128,7 @@ San Agustín sostiene que el tiempo fue creado junto con el mundo, por lo que no
 
 El texto comienza afirmando la postura cristiana ortodoxa: el mundo fue creado de la nada, no a partir de materia previa. A continuación, contrasta esta idea con la tradición griega, que consideraba imposible la creación ex nihilo, lo que derivó en el panteísmo y en la dificultad de los místicos para mantener la ortodoxia. Después, explica que Agustín no comparte estas dudas porque se apoya en la autoridad del Génesis. Finalmente, desarrolla la consecuencia más importante: si Dios es eterno y está fuera del tiempo, entonces el tiempo comienza con la creación del mundo, lo que lleva a una concepción relativa del tiempo.
 
-## Agustín de Hipona: De las costumbres de la Iglesia católica y de los maniqueos.
+## Agustín de Hipona: De las costumbres de la Iglesia católica y de las costumbres de los maniqueos, libro II, cap. V, § 7, trad. de Teófilo Prieto.
 id: 7.3
 
 ### Texto

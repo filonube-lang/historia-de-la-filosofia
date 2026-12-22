@@ -1,6 +1,6 @@
 # Tema 4. La antropología en la filosofía clásica.
 
-## Platón: La República.
+## Platón: La República, libro VI.
 id: 4.1
 
 ### Texto
@@ -195,7 +195,7 @@ Sócrates sostiene que el alma purificada puede separarse sin destruirse y que f
 
 El texto parte de la afinidad del alma con lo invisible y presenta la creencia común de que se disipa al abandonar el cuerpo. Sócrates la rechaza al examinar el destino del alma que se separa en estado de pureza. Esta puede dirigirse a un lugar acorde con su índole porque durante la vida se ha acostumbrado a recogerse en sí misma y a apartarse de la dependencia de lo corporal. El ejercicio de la filosofía da unidad a esos hábitos. La expresión «práctica de la muerte» designa el aprendizaje de la separación que el filósofo lleva a cabo en vida.
 
-## Platón: La República.
+## Platón: La República, libro VII.
 id: 4.13
 
 ### Texto
@@ -215,7 +215,7 @@ Sócrates presenta el Bien como principio de verdad y rectitud y como condición
 
 El fragmento interpreta la caverna identificando la prisión con el mundo visible y el ascenso con el acceso a lo inteligible. El Bien es lo último que se alcanza, y su función explicativa se aclara mediante la analogía con la luz. Hace posible la verdad y el conocimiento del mismo modo que la luz permite ver. De ahí se pasa a la consecuencia práctica. Quien quiera actuar sabiamente necesita contemplarlo. La vuelta a las tinieblas explica por qué ese conocimiento puede coexistir con la torpeza inicial del filósofo cuando debe discutir con quienes solo conocen las sombras de lo justo.
 
-## Platón: República.
+## Platón: La República, libro VII.
 id: 4.12
 
 ### Texto

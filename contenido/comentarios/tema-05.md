@@ -43,7 +43,7 @@ Copleston interpreta que Platón vincula las distintas virtudes mediante el cono
 
 El texto comienza remitiendo a la dificultad de separar por completo justicia y piedad. Después analiza la templanza. Quien se deja llevar por lo dañino se equivoca sobre lo que le conviene, mientras la persona templada reconoce el bien real y se orienta hacia él. Algo semejante ocurre con el valor. Quien afronta el peligro con conocimiento actúa de modo diferente del temerario. Ambos ejemplos permiten conservar la diversidad de las virtudes según sus objetos y, al mismo tiempo, explicar su unidad. Todas expresan un saber práctico sobre el bien, el mal y los medios para actuar acertadamente.
 
-## Aristóteles: Ética a Nicómaco
+## Aristóteles: Ética a Nicómaco, libro I, cap. 4, trad. de Julio Pallí Bonet, Gredos, Madrid, pp. 132–133.
 id: 5.2
 
 ### Texto
@@ -58,7 +58,7 @@ Aristóteles plantea que se llama felicidad al fin más alto de la vida práctic
 
 La reflexión arranca de que toda elección busca algún bien y conduce a preguntar por el bien al que se dirige la política. Hay acuerdo en el nombre y en asociar la felicidad con vivir y obrar bien. A continuación, el fragmento muestra el desacuerdo real mediante ejemplos como el placer, la riqueza y los honores. Incluso la misma persona cambia de respuesta cuando le falta salud o dinero. La referencia final a un bien en sí añade otra posición al debate. El texto establece así el problema que deberá resolver la investigación.
 
-## Aristóteles: Ética a Nicómaco.
+## Aristóteles: Ética a Nicómaco, 1097b22–1098a6, trad. de Julio Pallí, Gredos.
 id: 5.12
 pau: 2026-ordinaria A
 

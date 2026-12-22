@@ -1,6 +1,6 @@
 # Tema 11. Filosofía de la sospecha
 
-## Paul Ricoeur: Freud: una interpretación de la cultura.
+## Paul Ricoeur: Freud: una interpretación de la cultura, trad. de Armando Suárez, Siglo XXI Editores, 1970.
 id: 11.23
 pau: 2026-ordinaria B
 
@@ -46,7 +46,7 @@ Marx sostiene que las luchas políticas del Estado encubren la lucha real entre 
 
 El pasaje enumera las pugnas entre democracia, aristocracia y monarquía y la reivindicación del sufragio, y las presenta como consecuencia de lo expuesto antes. Todas ellas son formas ilusorias bajo las que se ventilan los conflictos efectivos entre las clases. Una segunda consecuencia se refiere a la clase que quiere imponer su dominación. Aunque, como el proletariado, aspire a abolir toda dominación, tiene que empezar conquistando el poder político. La razón es que solo así puede hacer pasar su interés particular por el interés general, algo a lo que al principio se ve obligada.
 
-## Karl Marx y Friedrich Engels: Manifiesto del Partido Comunista
+## Karl Marx y Friedrich Engels: Manifiesto del Partido Comunista, cap. I, trad. de Wenceslao Roces, Fundación de Investigaciones Marxistas, Madrid, pp. 51–52.
 id: 11.3
 
 ### Texto
@@ -96,7 +96,7 @@ Marx y Engels sostienen que la revolución comunista, al romper de forma radical
 
 El pasaje parte de que la historia ha sido una sucesión de antagonismos de clase y de que en todas las épocas unos han explotado a otros. Ese hecho común explica que la conciencia social comparta ciertas formas hasta que el antagonismo desaparezca. Sobre esa base se establece una correspondencia: si la revolución rompe con la propiedad tradicional, es natural que rompa con las ideas tradicionales. Luego el texto pasa a las medidas políticas. El proletariado, llevado al poder, despojará gradualmente a la burguesía del capital y centralizará los instrumentos de producción en el Estado para impulsar las fuerzas productivas.
 
-## Karl Marx y Friedrich Engels: Manifiesto del Partido Comunista, II.
+## Karl Marx y Friedrich Engels: Manifiesto del Partido Comunista, cap. II, trad. de Wenceslao Roces, Fundación de Investigaciones Marxistas, Madrid, pp. 74–75.
 id: 11.17
 
 ### Texto
@@ -112,7 +112,7 @@ Marx sostiene que las ideas cambian con las condiciones históricas y reflejan e
 
 El texto empieza con ejemplos históricos: el cristianismo suplantó a las religiones antiguas. En el siglo XVIII el racionalismo desplazó a las ideas cristianas mientras la burguesía combatía a la sociedad feudal. Estos casos prueban que las ideas varían con la sociedad, y la libertad de conciencia aparece como reflejo del triunfo de la libre concurrencia. Luego se recoge la objeción de los adversarios, que admiten alteraciones pero defienden un fondo perenne en religión, moral, política y derecho. Añaden que existen verdades eternas, como la libertad o la justicia, y que el comunismo las destruiría.
 
-## K. Marx: Manuscritos de Economía y Filosofía.
+## Karl Marx: Manuscritos económico-filosóficos de 1844, primer manuscrito, XXIII, «El trabajo enajenado», trad. de F. Rubio Llorente, Alianza Editorial, Madrid, 1968, pp. 108–109.
 id: 11.19
 
 ### Texto
@@ -206,7 +206,7 @@ Nietzsche sostiene que el arte nace de dos impulsos opuestos en esencia, el apol
 
 Nietzsche rechaza a quienes derivan todas las artes de una fuente única y propone a Apolo y Dioniso como símbolos de dos mundos artísticos distintos. Apolo transfigura el principio de individuación y permite redimirse en la apariencia. El grito de Dioniso rompe ese hechizo y abre el camino al núcleo íntimo de las cosas. Esa antítesis es la que separa el arte plástico de la música. Como apoyo, recuerda que un gran pensador ya distinguió la música de las demás artes, porque no refleja la apariencia, sino la voluntad misma.
 
-## Friedrich Nietzsche: El nacimiento de la tragedia.
+## Friedrich Nietzsche: El nacimiento de la tragedia, trad. de Joan B. Llinares, en Obras completas, vol. I, Tecnos, Madrid, 2011, p. 333.
 id: 11.24
 pau: 2025-extra-julio B
 
@@ -237,7 +237,7 @@ Nietzsche sostiene que las verdades son metáforas humanas embellecidas que, tra
 
 Nietzsche responde a su pregunta con una enumeración. La verdad es un conjunto de figuras retóricas y de relaciones humanas realzadas poéticamente. Con el tiempo, esas construcciones adquieren apariencia de solidez hasta que un pueblo las considera canónicas y vinculantes. La clave está en el olvido: las verdades son ilusiones cuyo carácter ilusorio se ha perdido de vista, no copias de las cosas. La imagen de las monedas con el troquelado borrado ilustra ese desgaste: lo que era signo se toma ya por simple metal.
 
-## Friedrich Nietzsche: Aurora.
+## Friedrich Nietzsche: Aurora. Pensamientos sobre los prejuicios morales, § 424, trad. de Germán Cano, Biblioteca Nueva, Madrid, 2022.
 id: 11.9
 
 ### Texto
@@ -268,7 +268,7 @@ Nietzsche sostiene que la fe moderna en la ciencia descansa en la vieja creencia
 
 El fragmento parte de una sospecha: la voluntad de verdad podría ocultar una voluntad de muerte. De ahí Nietzsche pasa del sentido de la ciencia al de la moral, pues la vida, la naturaleza y la historia son amorales. Quien cree en la ciencia afirma otro mundo y debería negar este. En el segundo párrafo aclara que incluso los sin dios alimentan su fuego con la creencia milenaria de Platón, que identifica verdad y divinidad. La pregunta final plantea qué ocurre si Dios resulta ser la mentira más duradera.
 
-## Friedrich Nietzsche. La Gaya ciencia.
+## Friedrich Nietzsche: La gaya ciencia, § 125.
 id: 11.21
 
 ### Texto
@@ -283,7 +283,7 @@ Nietzsche sostiene que la muerte de Dios, obra de los propios hombres, es el may
 
 El texto se abre con una doble exclamación que anuncia el hecho y atribuye su autoría a quienes hablan. Las imágenes de sangre y cuchillos subrayan su gravedad, y el desconsuelo de los asesinos se expresa en preguntas retóricas sobre quién los limpiará y qué ritos de expiación inventar. Una de ellas sugiere la consecuencia: la grandeza del hecho obligaría a los humanos a convertirse en dioses para ser dignos de él. La última frase fundamenta esa grandeza. Nunca hubo hecho mayor, y por él las generaciones futuras pertenecerán a una historia superior.
 
-## Friedrich Nietzsche: La gaya ciencia.
+## Friedrich Nietzsche: La gaya ciencia, § 343, trad. de Charo Crego y Ger Groot, Akal, 1988.
 id: 11.8
 
 ### Texto
@@ -345,7 +345,7 @@ Nietzsche sostiene que el espíritu pasa de camello a león y de león a niño, 
 
 Zaratustra anuncia el esquema de las tres transformaciones y luego las describe. El camello es el espíritu fuerte y paciente que venera y se arrodilla para recibir las cargas más pesadas. En el desierto se vuelve león, que conquista su libertad como una presa. Entonces plantea una pregunta que da peso al tramo final: qué puede hacer el niño que ni el león ha logrado. La respuesta lo describe como inocencia, olvido, nuevo comienzo y juego. El juego de crear, concluye, exige un santo decir sí con el que el espíritu quiere su voluntad.
 
-## Friedrich Nietzsche. Así habló Zaratustra.
+## Friedrich Nietzsche: Así habló Zaratustra, prólogo de Zaratustra.
 id: 11.18
 
 ### Texto
