@@ -94,7 +94,7 @@ id: 4-funciones-del-alma-aristoteles
 autor: Aristóteles
 concepto: Funciones del alma
 
-Las funciones del alma son las capacidades mediante las que los seres vivos realizan sus actividades vitales. Aristóteles distingue tres niveles fundamentales: nutritivo, sensitivo y racional.
+Las funciones del alma son las capacidades mediante las que los seres vivos realizan sus actividades vitales. Aristóteles distingue tres niveles fundamentales: vegetativo o nutritivo, sensitivo y racional.
 
 La función nutritiva comprende la nutrición, el crecimiento y la reproducción, y pertenece a todos los seres vivos. La sensitiva permite percibir y se relaciona con el deseo; caracteriza a los animales, muchos de los cuales también se desplazan. La racional, propia del ser humano, permite pensar y comprender lo universal. Estas capacidades se organizan de modo que los seres con funciones superiores también poseen las inferiores: una persona piensa, pero además siente y se nutre. En Acerca del alma, esta clasificación explica los distintos niveles de vida. Cada organismo posee un único principio vital con las capacidades que le corresponden.
 
