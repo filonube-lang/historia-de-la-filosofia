@@ -1,133 +1,165 @@
 # Aristóteles
 
-¿En qué consiste una vida plenamente humana?
+¿Hace falta otro mundo para explicar este?
 
-## Una vida lograda
+## Un mundo de más
 
-¿Podemos decir que alguien es un buen músico si posee un instrumento excelente, conoce la partitura y nunca toca? La distancia entre disponer de una capacidad y ejercerla permite entender la pregunta de Aristóteles por la felicidad. Antes de decidir qué bienes hacen falta para vivir bien tendremos que averiguar qué actividades dan sentido a una vida humana.
+Mi perro me ladra. ¿Qué hace que sea un perro? **Platón** respondería que participa de la Idea de Perro, perfecta y eterna, que está en otra parte. Los perros nacen y mueren. La Idea permanece, y es más real que todos ellos.
 
-Nacido en Estagira, Aristóteles pasó cerca de veinte años en la Academia de Platón y más tarde fundó en Atenas su propia escuela, el Liceo. Compartió con su maestro la búsqueda de un saber universal. Su estudio de los seres vivos lo llevó a buscar en cada uno de ellos el principio que explica su desarrollo. ¿Cómo llega una semilla a ser un árbol?
+**Aristóteles** oyó esa respuesta durante veinte años. Había llegado a la Academia a los diecisiete y no se marchó hasta la muerte de Platón. Lo admiraba, y no le convencía. Se cuenta su actitud con una frase que resume lo que escribió en la _Ética_. Soy amigo de Platón, pero más amigo de la verdad.
 
-> Vivir bien exige desarrollar y ejercer nuestras capacidades. La investigación ética comienza preguntándose qué somos.
+¿Qué fallaba? Queríamos explicar las cosas de este mundo y hemos añadido otro. Es como si alguien no supiera contar unos objetos y pensara que le será más fácil si hay el doble. Ahora hay que explicar los dos, y además **cómo se relacionan**. Platón decía que las cosas participan de las Ideas o que las imitan. Eso, replica Aristóteles, son palabras vacías y metáforas de poeta.
 
-## La sustancia y el cambio
+Y hay algo peor. Las Ideas no cambian ni hacen nada. ¿Cómo van a explicar que un cachorro crezca? Si la Idea de Perro es lo que hace que mi perro sea un perro, ¿cómo puede estar **separada** de él?
 
-Para comprender qué es una persona, hay que estudiar al individuo concreto y sus capacidades. **Aristóteles** denomina **sustancia** a aquello que existe por sí mismo, como un árbol o un ser humano. Sus propiedades, como el color, el tamaño o la posición, son accidentes, porque existen en una sustancia y dependen de ella.
+> Aristóteles rechaza el dualismo de Platón. Las Ideas separadas duplican la realidad, no aclaran cómo se relacionan con las cosas y no explican el cambio.
 
-Esta distinción permite explicar que una persona cambie de aspecto o de lugar sin dejar de ser el mismo individuo. La pregunta por lo que es exige comprender **aquello que constituye su naturaleza**, más allá de las características que puede modificar.
+## Esta mesa, este perro
 
-Para explicar esa constitución, Aristóteles propone el **hilemorfismo**: las sustancias naturales corpóreas están compuestas de **materia y forma**. La materia es aquello de lo que están hechas; la forma es el principio que determina qué son y cómo se organizan.
+Si quitamos el otro mundo, nos queda este. Para Aristóteles lo real es lo **concreto**, esta mesa que puedo tocar, este papel que estoy leyendo, el perro que sigue ladrando. No son copias de nada.
 
-La forma es inmanente, pues se encuentra en el propio ser. Comprende algo más que la apariencia exterior: en un organismo, designa la organización que permite realizar sus actividades. **Materia y forma** son principios inseparables de una misma **sustancia**.
+Fijémonos mejor en él. Es pequeño y blanco. Lo pequeño y lo blanco son reales, pero nadie se ha encontrado nunca un blanco suelto por la calle. Siempre es blanco algo. El perro, en cambio, no es de otro. A lo que existe en sí mismo Aristóteles lo llama **sustancia**, y a lo que existe en ella, **accidente**. Si lo baño en barro deja de ser blanco y sigue siendo él.
 
-Comprender al individuo exige también explicar su desarrollo. Para ello, Aristóteles distingue **potencia** y **acto**. La potencia es una capacidad real de llegar a ser o de realizar algo; el acto es su realización. Una semilla puede convertirse en árbol, aunque todavía no sea un árbol desarrollado.
+De ahí una de sus frases más famosas. **El ser se dice de muchas maneras**. Existe el perro, existe su color y existe el lugar donde duerme, pero no existen del mismo modo. Aristóteles distinguió diez maneras, las **categorías**. La primera es la sustancia. Las otras nueve son accidentes: cualidad, cantidad, relación, lugar, tiempo, situación, condición, acción y pasión. Dicen de ella cómo es, cuánto mide, dónde está, qué hace o qué le pasa.
 
-Las posibilidades dependen de la **naturaleza del ser**. Una persona puede aprender a resolver problemas porque posee determinadas capacidades, pero desarrollarlas requiere condiciones y ejercicio. Esta distinción permite comprender por qué la educación puede perfeccionar capacidades que todavía no están plenamente realizadas.
+Platón había puesto en lo más alto lo universal, la Belleza, el Perro. Aristóteles le da la vuelta. Si no hubiera perros, no habría nada que fuera «ser perro».
 
-Ese desarrollo también tiene una orientación. El **finalismo** aristotélico sostiene que los procesos naturales se comprenden atendiendo a sus fines. Un ser vivo tiende a desarrollar las capacidades propias de su naturaleza: la semilla se desarrolla hacia el árbol y los órganos cumplen funciones determinadas.
+> Lo real son los individuos concretos. La sustancia existe en sí misma y los accidentes existen en ella. El ser se dice de muchas maneras, y la principal es la sustancia.
 
-La **causa final** es aquello para lo que se realiza una actividad o se desarrolla una estructura. Por ejemplo, la función del ojo es ver. Esta orientación no exige una intención consciente del organismo: expresa que sus partes y procesos contribuyen a realizar su vida.
+## Materia y forma
 
-Para explicar una estatua podemos preguntar de qué está hecha, qué figura tiene, quién la ha esculpido y con qué finalidad. El bronce, la figura, el escultor y el homenaje que se quiere rendir responden a las preguntas por las causas material, formal, eficiente y final. En los seres naturales, el principio de desarrollo se encuentra en el propio ser vivo.
+Pero Platón había visto un problema verdadero. Mi perro y el del vecino son distintos y los dos son perros. **Algo comparten**. Si no es una Idea, ¿qué es?
 
-> La sustancia sensible reúne materia y forma. El paso de la potencia al acto explica el cambio. Las cuatro causas permiten comprenderlo desde perspectivas complementarias.
+Aristóteles contesta que las formas existen, y que están aquí, dentro de las cosas. Con la madera se puede hacer una mesa o una puerta. La madera es la **materia**, aquello de lo que algo está hecho. La **forma** es la organización que hace que sea una mesa. No hay que confundirla con el aspecto. Una mano de piedra tiene figura de mano, pero no puede agarrar nada, y solo de nombre es una mano.
 
-## El alma y la vida
+A esta teoría se la llama **hilemorfismo**. Toda sustancia de este mundo está compuesta de materia y forma, y ninguna de las dos se encuentra sola. Podemos separarlas al pensar, y ese fue, a su juicio, el error de Platón. Tomó por separado en la realidad lo que solo lo está en nuestra cabeza.
 
-Aplicado al ser humano, el **finalismo** permite preguntar qué actividades realizan mejor su naturaleza y cómo debe orientarse su educación. Para responder, **Aristóteles** necesita explicar la relación entre el cuerpo, las capacidades vitales y la razón.
+La forma de Platón era **trascendente**. La de Aristóteles es **inmanente**. En esas dos palabras cabe buena parte de la discusión entre ambos.
 
-Según el **hilemorfismo**, el cuerpo es la **materia** del ser humano y el alma su forma. Ambos constituyen una unión sustancial. La persona es el organismo completo, cuya organización hace posibles actividades como nutrirse, percibir y pensar.
+> Las sustancias están compuestas de materia y forma. La forma es la esencia de cada cosa y se encuentra en ella, es inmanente y no trascendente como las Ideas.
 
-El alma es, por tanto, el **principio vital**. Explica que un **cuerpo** sea un ser vivo con determinadas capacidades. Se entiende como su principio de organización y actividad, no como una entidad alojada en él que lo dirige desde fuera.
+## Cuatro maneras de preguntar por qué
 
-Aristóteles la define como el **acto primero** de un cuerpo natural organizado que tiene **vida en potencia**. El acto primero significa que el organismo posee efectivamente sus capacidades vitales, aunque no las ejerza todas continuamente. Una persona dormida conserva la capacidad de percibir y razonar.
+Entendemos algo cuando sabemos por qué es como es. Aristóteles observa que esa pregunta admite cuatro respuestas, y que las necesitamos todas. Son las **cuatro causas**. Volvamos a la mesa.
 
-La muerte supone la **pérdida de esa organización vital**. Pueden permanecer componentes materiales, pero estos ya no forman el mismo organismo vivo. Las funciones vitales ordinarias cesan, por lo que esta concepción dificulta defender una supervivencia personal separada del cuerpo.
+- **Material**. De qué está hecha. De madera.
 
-Algunos pasajes atribuyen un carácter especial al **intelecto**, o **_nous_**, y plantean una posible dimensión separable e imperecedera. Su interpretación es discutida. En cualquier caso, la explicación general del ser humano se apoya en la unidad de cuerpo y alma.
+- **Formal**. Qué es. La estructura que hace de esa madera una mesa.
 
-Ahora bien, comprender el alma como **principio vital** todavía no explica qué distingue al ser humano. Plantas y animales también poseen alma, porque realizan actividades vitales. La diferencia depende de las funciones que pueden desarrollar, y **Aristóteles** distingue los niveles vegetativo, sensitivo y racional.
+- **Eficiente**. Quién o qué la ha producido. El carpintero.
 
-La **función vegetativa** permite nutrirse, crecer y reproducirse. Está presente en plantas, animales y seres humanos. La **función sensitiva**, propia de animales y seres humanos, permite percibir el entorno y se relaciona con el placer, el dolor y los deseos.
+- **Final**. Para qué. Para apoyar cosas en ella.
 
-La **función racional** caracteriza al ser humano. Permite comprender, formular conceptos y deliberar. El **alma** humana reúne las funciones vegetativas, sensitivas y racionales: existe una sola alma con capacidades diversas. La razón se integra así en una vida que también incluye necesidades, percepciones y deseos.
+En la mesa, la finalidad la pone el carpintero. ¿Y en la naturaleza? Aristóteles cree que también la hay, y que está dentro de los propios seres. Las aves tienen alas para volar y los peces, agallas para respirar. Nadie lo ha decidido, y la planta no sabe para qué echa raíces. A esta manera de mirar se la llama **teleología**, de _télos_, fin.
 
-> El alma es la forma de un cuerpo vivo. Nutrición, sensibilidad y razón permiten distinguir las funciones de los seres vivos.
+No todo tiene finalidad. Hay casualidades, y no llueve para que se me estropee la excursión. Pero lo que ocurre siempre o casi siempre del mismo modo, piensa, no puede ser casual.
 
-## De la experiencia al saber
+Durante siglos fue la forma normal de estudiar la naturaleza. La ciencia moderna prescindió de los fines y se quedó con las causas que se pueden medir. Darwin mostró después cómo puede haber alas que sirven para volar sin que nada las dirigiera a ello. Aun así, cuando el médico explica para qué sirve el riñón, sigue hablando un poco como Aristóteles.
 
-Para educar esa capacidad racional hay que comprender cómo conoce. **Aristóteles** sostiene que el conocimiento comienza con los sentidos, que proporcionan información sobre individuos concretos. La **imaginación** permite conservar o reproducir representaciones, y la memoria hace posible retener experiencias.
+> Explicar algo exige conocer su causa material, formal, eficiente y final. La naturaleza es teleológica, porque los seres vivos tienden a desarrollar su propia forma.
 
-A partir de ellas, el entendimiento capta los aspectos esenciales y distingue lo común de lo particular. La **abstracción** consiste en considerar la **esencia** prescindiendo de rasgos accidentales. La inducción permite avanzar desde casos particulares hacia conocimientos generales.
+## La nuez y el nogal
 
-Por ejemplo, conocemos personas de distintas edades, alturas y apariencias. Al comparar esas diferencias, comprendemos que ninguna determina por sí sola la naturaleza humana. El entendimiento capta lo esencial compartido y permite formar un **concepto universal**.
+Quedaba pendiente el **cambio**. Parménides lo había declarado imposible. Lo que es ya es, y de lo que no es no sale nada. Platón había dejado el cambio para el mundo sensible y había puesto el verdadero ser a salvo de él. Si solo hay un mundo, y en él todo se mueve, hay que explicarlo de frente.
 
-Ese **universal** expresa una naturaleza presente en los individuos. La educación debe partir de la **experiencia** y favorecer su comprensión mediante la actividad intelectual. Las capacidades sensibles y racionales cooperan en el aprendizaje.
+Tengo una nuez en la mano. ¿Es un nogal? No. Pero tampoco es lo mismo que una piedra, porque de la piedra no saldrá nunca un árbol. Entre ser y no ser hay algo que Parménides no vio. La nuez es un nogal **en potencia**. Cuando crezca, lo será **en acto**. Cambiar es pasar de lo uno a lo otro, y no hace falta que nada salga de la nada.
 
-La característica específicamente humana es el **_logos_**, término que significa razón y lenguaje. Permite conocer la realidad, comunicar juicios sobre lo bueno y lo justo y deliberar. La razón tiene una dimensión teórica, orientada al conocimiento, y otra práctica, dirigida a decidir cómo actuar.
+Unas veces cambia un accidente. El perro engorda o se va a otra habitación. Es un **cambio accidental**. Otras veces aparece o desaparece la sustancia misma, como al nacer y al morir. Ese es el **cambio sustancial**.
 
-Desde el **finalismo**, desarrollar estas capacidades permite realizar la naturaleza humana. La educación debe cultivar la **inteligencia** y formar los deseos mediante hábitos, porque conocer lo correcto necesita acompañarse de la práctica para actuar bien. La felicidad consiste en ejercer adecuadamente las capacidades humanas de acuerdo con la **virtud**, dentro de las condiciones corporales y sociales de nuestra existencia.
+Nada pasa al acto por sí solo. Hace falta algo que ya esté en acto, y Aristóteles concluye que el movimiento del universo depende de un primer motor que mueve sin moverse, el **motor inmóvil**. Es acto puro y no tiene materia. Lo llama dios, pero no ha creado el mundo ni se ocupa de nosotros. **Tomás de Aquino** partirá de ahí para llegar a un Dios muy diferente.
 
-> El conocimiento parte de los sentidos. El entendimiento capta lo universal en los individuos y permite razonar acerca de ellos.
+> El cambio es el paso de la potencia al acto. Puede ser accidental o sustancial. El movimiento del mundo exige un motor inmóvil, que es acto puro.
 
-## Felicidad y virtud
+## De los perros al perro
 
-**Aristóteles** comparte la pregunta por la **vida buena**, pero rechaza que la ética deba fundamentarse en una **Idea de Bien** separada. Su objeto es el bien que los seres humanos pueden realizar mediante sus acciones. Su ética es teleológica porque explica la acción atendiendo a sus fines. Toda actividad persigue algún fin, y muchos fines se buscan para alcanzar otros. La riqueza, por ejemplo, sirve para obtener bienes distintos de ella. La investigación ética debe identificar un fin último que dé sentido al conjunto de nuestras elecciones.
+Si lo universal no está en otro mundo, tampoco podemos haberlo visto antes de nacer. Conocer no es recordar. Empezamos **por los sentidos**, que nos muestran siempre cosas particulares.
 
-Ese fin es la felicidad o **_eudaimonía_**; por ello, su ética se denomina eudemonista. Se considera perfecto porque se elige por sí mismo, y autosuficiente porque hace deseable una vida sin necesitar otro fin superior que la justifique. **Autosuficiencia** no significa aislamiento: la vida humana incluye familia, amigos y comunidad. Tampoco convierte los demás bienes en simples instrumentos. La **virtud** y el conocimiento pueden elegirse por sí mismos y, a la vez, por su relación con la felicidad.
+Con eso no basta para saber. Al médico no le sirve solo conocer a este paciente. Necesita comprender cómo funciona el cuerpo humano, o no podrá curar al siguiente. El conocimiento que buscamos es **universal**. ¿Cómo lo conseguimos, si solo hay individuos?
 
-Para determinar su contenido, **Aristóteles** atiende a la **función característica del ser humano**. Nutrirse y crecer son actividades compartidas con las plantas; sentir, con otros animales. La capacidad específicamente humana es la **razón**. Si realizar bien una función supone ejercerla conforme a su excelencia, la **felicidad** humana consistirá en la actividad del alma conforme a la virtud. No basta poseer buenas capacidades: hay que ejercerlas. Además, esa actividad debe desplegarse a lo largo de una vida completa, pues un momento favorable no basta para juzgar toda una existencia.
+Un niño ve un perro grande, luego uno pequeño, luego uno negro. La **memoria** los guarda y la **imaginación** se los vuelve a presentar. Un día señala uno que no había visto nunca y dice «perro». Ha dejado a un lado lo que cambia y se ha quedado con lo que comparten. Es la **abstracción**. El **entendimiento** encuentra la forma en las propias cosas, que es donde estaba.
 
-La felicidad tampoco se identifica con el **placer corporal** o con recibir **honores**. El placer no proporciona por sí solo un criterio suficiente para orientar la vida, y los honores dependen de quienes los conceden. Esto no significa que una **vida buena** deba carecer de satisfacciones: las actividades excelentes pueden ser placenteras. La diferencia está en que su valor no depende únicamente del agrado inmediato que producen, sino de cómo realizan las capacidades humanas.
+Platón quería que apartáramos la vista de este mundo para conocer el verdadero. Aristóteles abría peces y seguía el desarrollo del pollo dentro del huevo. Decía que en todos los seres vivos, hasta en los más humildes, hay algo maravilloso.
 
-**Aristóteles** considera insuficiente la identificación socrática entre conocimiento y **virtud**. Comprender una norma no garantiza actuar conforme a ella, porque los deseos pueden interferir en la conducta. Analiza este conflicto mediante la _akrasía_, traducida como incontinencia o falta de dominio de sí. Su explicación distingue entre poseer un saber y ejercerlo efectivamente cuando se actúa: bajo una pasión, el conocimiento puede quedar sin eficacia práctica. Por eso la educación moral necesita formar también el **carácter** y los deseos.
+> El conocimiento parte de los sentidos y llega a lo universal por abstracción. Las esencias se captan en las cosas y no se recuerdan, como creía Platón.
 
-Las **virtudes éticas** son disposiciones estables del carácter que se adquieren mediante la práctica. Nos hacemos justos realizando acciones justas y valientes afrontando adecuadamente los peligros. La repetición educa nuestras inclinaciones y facilita elecciones futuras. No obstante, la virtud no es una costumbre mecánica: implica elegir las acciones por su valor y actuar desde una disposición firme. La formación moral busca que hacer lo correcto llegue a concordar con nuestros deseos, de modo que la conducta buena no dependa siempre de una lucha interior.
+## Un cuerpo vivo
 
-Los **vicios** también se adquieren mediante **hábitos**, pero predisponen a actuar mal. Por ello, nuestras acciones contribuyen a formar el tipo de persona que llegamos a ser. La educación y las leyes tienen una función decisiva al orientar esa formación desde la juventud. **Aristóteles** mantiene así el vínculo griego entre ética y política: la comunidad puede facilitar o dificultar el desarrollo de buenos hábitos. Una vida excelente requiere esfuerzo personal y condiciones educativas que ayuden a ordenar razonablemente las pasiones.
+¿Y nosotros? Platón nos había partido también en dos, un alma inmortal y un cuerpo que le estorba. Aristóteles aplica lo que ya sabe. El ser humano es **una sola sustancia**. El cuerpo es la materia y el **alma** es la forma.
 
-La virtud ética consiste en un **término medio** relativo a nosotros, determinado por la razón, entre dos vicios: uno por **exceso** y otro por **defecto**. La valentía, por ejemplo, evita tanto la cobardía como la temeridad. No exige eliminar todo miedo, sino responder al peligro de manera adecuada. Esta doctrina no recomienda una mediocridad permanente: acertar con lo que corresponde es una excelencia. Tampoco exige dividir matemáticamente las opciones, porque las situaciones humanas necesitan una valoración concreta de sus circunstancias.
+Pone un ejemplo. Si el ojo fuera un animal, la vista sería su alma. A nadie se le ocurre preguntar dónde se va la vista cuando el ojo se destruye. El alma es lo que hace que un cuerpo esté vivo, y por eso la tiene todo lo que vive.
 
-Lo adecuado depende de quién actúa, de sus recursos, del momento y de los motivos. Una misma cantidad de dinero puede ser una aportación generosa para alguien y resultar insignificante para otra persona con muchos más medios. Que el **término medio** sea relativo a las circunstancias no significa que cualquier elección sea correcta: debe estar racionalmente justificada. Además, hay acciones, como el asesinato o el robo, que no admiten una cantidad moderada que las convierta en buenas. Son incorrectas por su propio **carácter**.
+- **Vegetativa**. Permite alimentarse, crecer y reproducirse. Está en las plantas, los animales y las personas.
 
-Determinar cómo actuar exige **prudencia** o **_phrónesis_**, una virtud intelectual que permite deliberar bien sobre lo conveniente para la vida humana. Su ámbito es práctico: las acciones que pueden realizarse de distintas maneras. La prudencia requiere experiencia y atención a los casos particulares. Se complementa con las **virtudes éticas**: estas orientan correctamente nuestros deseos, mientras aquella permite juzgar cómo actuar adecuadamente en cada situación. La buena conducta necesita ambas dimensiones, pues ni los **hábitos** sin juicio ni el razonamiento sin deseos educados garantizan una acción excelente.
+- **Sensitiva**. Permite percibir, desear y, casi siempre, moverse. Está en los animales y las personas.
 
-Las **virtudes intelectuales** reciben también el nombre de dianoéticas y perfeccionan el ejercicio de la **razón**. Incluyen tanto la **prudencia** práctica como la **sabiduría** teórica o _sophía_, dirigida al conocimiento de las realidades más elevadas. Sus ámbitos se distinguen: la deliberación práctica atiende a circunstancias variables y no puede tener la exactitud de una demostración matemática. La razón teórica, en cambio, busca comprender la verdad mediante el conocimiento de sus principios y causas. Esta distinción permite entender los dos ideales aristotélicos de vida feliz.
+- **Racional**. Permite pensar y hablar. Es propia del ser humano.
 
-La **virtud** es fundamental, pero la **felicidad** también necesita ciertos **bienes exteriores** y condiciones corporales. La salud, recursos suficientes, amistades y una comunidad bien organizada permiten ejercer muchas actividades valiosas. La pobreza extrema o las grandes desgracias pueden limitar seriamente una vida feliz. **Aristóteles** reconoce así que no todo depende del carácter individual. Sin embargo, acumular riqueza tampoco garantiza felicidad: esos bienes deben integrarse en una vida cuya orientación principal sea el ejercicio excelente de las capacidades humanas.
+No tenemos tres almas. La nuestra hace las tres cosas.
 
-El ejercicio de la razón práctica sostiene el ideal de **vida activa**: actuar justamente, cultivar amistades y participar adecuadamente en la comunidad. Los deseos y las emociones no deben desaparecer, sino educarse para concordar con la razón. La **felicidad** incluye relaciones en las que se ejercen las virtudes y se desarrolla la condición social del ser humano. Por eso sería insuficiente entenderla como bienestar privado: **vivir bien** implica también tratar bien a los demás y compartir con ellos actividades valiosas.
+Lo lógico es que el alma **muera con el cuerpo**, y así se ha entendido casi siempre. Pero Aristóteles escribió unas líneas muy oscuras donde dice que una parte del entendimiento es separable e inmortal. No parece que se refiera a la persona, con sus recuerdos. Los filósofos llevan más de dos mil años discutiéndolas, y **Averroes** y Tomás llegaron a conclusiones opuestas.
 
-**Aristóteles** sitúa, además, la **vida contemplativa** en el nivel más alto de **felicidad**. Consiste en ejercer la razón teórica mediante la investigación y el conocimiento de la verdad. Esta actividad se busca por sí misma y realiza de manera excelente la capacidad intelectual. La vida conforme a las virtudes prácticas también es feliz, aunque en un grado secundario. Ambas pueden integrarse en una existencia humana, pues quien contempla sigue necesitando bienes básicos y relaciones justas.
+> El ser humano es una unidad de cuerpo y alma. El alma es el principio de la vida, vegetativa, sensitiva y racional, y no sobrevive a la persona, aunque hay un texto discutido sobre el entendimiento.
 
-> La felicidad es una actividad conforme a la virtud a lo largo de una vida. El hábito forma el carácter y la prudencia permite elegir en situaciones concretas.
+## Un bien a nuestro alcance
 
-## El bien común
+La crítica a las Ideas llega ahora a la ética. Platón fundaba la vida buena en la **Idea de Bien**. Aristóteles pregunta de qué le sirve al carpintero conocerla. ¿Hará mejores mesas? Decimos que son buenos un cuchillo, un amigo y un momento, y no lo decimos por la misma razón. También el bien se dice de muchas maneras.
 
-**Aristóteles** también vincula ética y política, pero desarrolla expresamente la idea de que el ser humano es un **animal político** por naturaleza. La convivencia comienza en la familia, continúa en la aldea y alcanza su forma más completa en la **_polis_**. Esta llega a ser autosuficiente porque puede proporcionar las condiciones necesarias para una vida plenamente humana. Surge para atender necesidades vitales, pero su finalidad es vivir bien: realizar las capacidades humanas mediante la razón y la virtud.
+El que nos interesa es el que podemos **alcanzar** con lo que hacemos. Estudio para tener un trabajo, y quiero el trabajo para vivir bien. ¿Para qué quiero vivir bien? La cadena se detiene. A ese fin último todos lo llaman **felicidad**, _eudaimonía_. No es un rato de alegría, sino una vida lograda.
 
-El **_logos_**, entendido como razón y **lenguaje**, explica esta forma de sociabilidad. Los seres humanos pueden comunicar lo conveniente y lo perjudicial, lo justo y lo injusto, y deliberar sobre ello. La **comunidad política** se apoya en esa capacidad compartida. Afirmar que la _polis_ es natural no significa que cada una de sus leyes venga dada por la naturaleza. Significa que la vida política responde al modo de ser humano y permite alcanzar un desarrollo que el individuo aislado no puede conseguir.
+¿En qué consiste? Los seres vivos están bien cuando desarrollan su propia forma, como la nuez que llega a nogal. Lo propio del ser humano es la **razón**. Vivir bien será ejercerla bien, durante toda una vida. Saber tocar la flauta y no tocarla nunca no sirve de mucho.
 
-La finalidad de esa vida es la _eudemonía_, la **felicidad** entendida como una vida lograda mediante la actividad racional y virtuosa. Las virtudes morales se adquieren con la **educación** y la práctica, hasta formar disposiciones estables para elegir bien. Por eso las leyes y las instituciones tienen una función educativa. La ciudad debe proporcionar condiciones que favorezcan la virtud, además de seguridad y recursos. Como en **Platón**, el orden político se juzga por la vida que permite desarrollar.
+Aristóteles no pide heroísmos. Nadie es feliz en la miseria, ni solo. Hacen falta salud, algo de dinero y sobre todo **amigos**. Nadie querría vivir sin ellos, dice, aunque tuviera todos los demás bienes.
 
-La coincidencia en esa finalidad no elimina sus diferencias. Frente a la intensa **unidad del modelo platónico**, **Aristóteles** considera que la ciudad es una comunidad compuesta por elementos diversos. Una unidad excesiva puede destruir su carácter político. Su crítica a la comunidad de bienes y familias entre los **guardianes** cuestiona que eliminar las diferencias particulares asegure una convivencia mejor. La organización política debe construir una comunidad compartida sin suprimir la pluralidad que la constituye.
+> La ética busca un bien realizable, y no la Idea de Bien. El fin último es la eudaimonía, la actividad racional excelente a lo largo de una vida, que necesita también bienes exteriores.
 
-El criterio principal para juzgar los regímenes es el **bien común**. Un gobierno es recto cuando busca el beneficio de la **comunidad política**; se desvía cuando favorece exclusivamente a quienes ejercen el poder. La cuestión decisiva no es solo cuántos gobiernan, sino para qué gobiernan. Este criterio permite reconocer varias formas legítimas de organización. Ninguna resulta justa simplemente por concentrar el mando en una persona, confiarlo a una minoría o abrirlo a muchos ciudadanos.
+## Aprender a ser valiente
 
-Al combinar finalidad y número de gobernantes, Aristóteles distingue seis regímenes. La **monarquía** es el gobierno de uno orientado al bien común; la **aristocracia**, el de unos pocos virtuosos; y la **república o _politeia_**, el de muchos para beneficio de la comunidad. Sus desviaciones son, respectivamente, la **tiranía**, que sirve al gobernante; la **oligarquía**, que favorece a los ricos; y la **democracia**, entendida en esta clasificación como el gobierno de los pobres en su propio interés.
+La excelencia se llama **virtud**. **Sócrates** pensaba que basta con conocer el bien para hacerlo. Aristóteles ve que mucha gente sabe lo que debería hacer y no lo hace. Falta algo, la **costumbre**. Nos hacemos justos practicando la justicia, igual que se aprende a tocar un instrumento tocando. A estas virtudes del carácter las llama **éticas**.
 
-Esta terminología requiere cautela. La **democracia** aristotélica no equivale sin más a las democracias actuales. Además, la diferencia entre **oligarquía** y democracia depende principalmente de la **posición económica** de quienes gobiernan, aunque habitualmente los ricos sean pocos y los pobres muchos. Aristóteles reconoce diversas modalidades democráticas y admite que una multitud puede deliberar acertadamente bajo determinadas condiciones. Su crítica se dirige al uso del poder en beneficio de una parte, sin atender al conjunto de la comunidad.
+¿Cómo reconocer la acción buena? Suele estar en un **término medio** entre dos vicios. El cobarde huye de todo y el temerario no teme nada. El valiente siente miedo y hace lo que debe. El punto justo no se calcula con una regla. Lo que es mucha comida para mí es poca para un atleta. Y no vale para todo, porque no existe una cantidad razonable de asesinatos.
 
-Para estudiar los gobiernos, **Aristóteles** combina la reflexión sobre sus fines con el **examen de constituciones y experiencias políticas**. La política es un saber práctico: trata sobre acciones humanas y necesita prudencia, la capacidad de deliberar sobre lo conveniente en circunstancias concretas. Por eso distingue entre el mejor régimen en condiciones ideales, el más adecuado para una ciudad determinada y el que puede funcionar en muchas comunidades. La diversidad de situaciones exige respuestas diferentes, orientadas por el mismo fin.
+Entonces, ¿quién decide? Aquí entran las virtudes de la inteligencia, las **dianoéticas**. Aristóteles nombra cinco: la ciencia (_epistéme_), la técnica (_téchne_), la intuición de los principios (_noûs_), la sabiduría (_sophía_) y la **prudencia** (_phrónesis_). Para la vida práctica cuenta sobre todo la última, que consiste en saber qué conviene hacer en cada caso. No viene en los libros y necesita años.
 
-Para muchas ciudades, la solución más adecuada es la **_politeia_**, entendida como un régimen que combina **elementos democráticos y oligárquicos**. La mezcla afecta a las instituciones y a las condiciones de participación, de manera que los distintos grupos encuentren un lugar en la comunidad. Su objetivo es impedir que ricos o pobres utilicen el poder exclusivamente en su beneficio. Así, el equilibrio político busca resolver el enfrentamiento social sin confiar toda la autoridad a un grupo separado por su conocimiento.
+Al final de la _Ética_ nos sorprende. La vida más feliz es la **contemplativa**, dedicada a comprender por el gusto de comprender. ¿No habíamos quedado en que hacían falta los amigos y la acción? Aristóteles dice que la vida activa también es feliz, aunque en segundo lugar. Algo del alumno de Platón seguía en él.
 
-Una **clase media** amplia favorece ese equilibrio. Los extremos de riqueza y pobreza pueden alimentar relaciones de dominación y conflictos por el poder. Quienes poseen bienes suficientes, sin encontrarse en ninguno de esos extremos, suelen estar en mejores condiciones para aceptar tanto el mando como la obediencia. Aristóteles no reduce la **justicia** a una distribución económica concreta, pero entiende que la estructura social influye en la **estabilidad** de los regímenes y en la posibilidad de mantener instituciones compartidas.
+> Las virtudes éticas se adquieren con el hábito y buscan el término medio. Las dianoéticas perfeccionan la razón, y entre ellas la prudencia permite decidir en cada situación.
 
-La primacía de la **ley** refuerza ese orden. Las decisiones personales pueden quedar sometidas a la ira, la ambición o el favoritismo, mientras que una norma general proporciona criterios más estables. El gobierno necesita leyes adecuadas y personas capaces de aplicarlas prudentemente, sobre todo cuando los casos particulares no quedan resueltos por una regla general. Las leyes también deben juzgarse por su orientación al **bien común**: su mera existencia no convierte en justo un régimen.
+## Hechos para vivir juntos
 
-Volvamos al músico. Para aprender a tocar necesita tiempo, maestros e instrumentos. Algo semejante ocurre con las virtudes. Las leyes y la educación hacen más fácil o más difícil adquirir buenos hábitos. Por eso la pregunta por una vida plenamente humana termina siendo también una pregunta por la ciudad que la hace posible.
+Nadie desarrolla sus capacidades a solas. El ser humano es un **animal político**, que solo se realiza en la _polis_. Quien puede vivir sin ella, dice, es una bestia o un dios. Las abejas también viven juntas, pero nosotros tenemos **_logos_**, palabra y razón, y con él podemos discutir qué es justo.
 
-> El criterio de un buen gobierno es el bien común. Las leyes y la educación crean condiciones para que los ciudadanos puedan vivir bien.
+Platón había imaginado la ciudad perfecta. Aristóteles, además de pensar en la mejor, quiso saber cómo eran las que había, y reunió con sus discípulos las constituciones de más de cien. Tampoco le gustaba que los guardianes de la _República_ lo tuvieran todo en común. Lo que es de todos, observa, no lo cuida nadie. Y una ciudad no tiene que ser una sola cosa. Está hecha de gente distinta.
+
+Clasificó los regímenes con dos preguntas, cuántos mandan y **en beneficio de quién**.
+
+- **Rectos**, si buscan el bien común. La monarquía, la aristocracia y la _politeia_ o república, según gobierne uno, unos pocos o muchos.
+
+- **Desviados**, si buscan el provecho de quien manda. La tiranía, la oligarquía de los ricos y la democracia, que para él era el gobierno de los pobres en su propio interés.
+
+Hoy llamamos democracia a algo más cercano a su _politeia_. ¿Cuál es el mejor? **Depende** de cada ciudad. Para la mayoría recomienda una mezcla, con buenas leyes y una **clase media** numerosa. Donde unos tienen demasiado y otros nada, hay amos y siervos, y no ciudadanos.
+
+> El ser humano es social por naturaleza. Un régimen es justo si busca el bien común. Aristóteles prefiere, para la mayoría de las ciudades, una politeia apoyada en la clase media.
+
+## A quién no vio
+
+Aristóteles sabía mirar. Por eso duele más lo que no vio. Sostuvo que algunas personas son **esclavas por naturaleza**, porque les falta la capacidad de decidir por sí mismas, y que les conviene tener amo. Él mismo cuenta que otros en su época pensaban que la esclavitud era pura fuerza. Conocía la objeción y la rechazó.
+
+De las **mujeres** escribió que pueden deliberar, pero que su razón no tiene autoridad, y que debe mandar el varón. Las describió como una especie de macho incompleto. **Platón**, tan alejado de la experiencia, había admitido que las mujeres gobernasen.
+
+¿Qué había fallado? Vio esclavos que obedecían y mujeres que callaban, y tomó por naturaleza lo que era **costumbre**. Partir de lo que hay tiene ese peligro. Más de dos mil años después, **Mary Wollstonecraft** denunciará ese mismo error, y **Simone de Beauvoir** lo convertirá en el centro de su libro.
+
+> Aristóteles justificó la esclavitud y la subordinación de las mujeres. Confundió con la naturaleza lo que era resultado de la costumbre y del poder.
+
+## La mano que señala al suelo
+
+En un fresco famoso de **Rafael**, Platón y Aristóteles caminan juntos. Platón señala al cielo. Aristóteles extiende la mano hacia delante, con la palma hacia la tierra. La imagen resume bien por dónde empezamos.
+
+Tiene también algo de engañosa. Aristóteles bajó las Ideas a las cosas, pero no renunció a ellas. Sigue creyendo que hay esencias, que son las mismas para todos y que la razón puede conocerlas. Y en la cumbre de su universo puso un motor sin materia, que no se puede tocar. ¿Había vuelto a entrar por la ventana el otro mundo?
+
+Con todo, el gesto cambió la historia. Si la verdad está en las cosas, merece la pena mirarlas. Abrir un pez, comparar constituciones y observar a la gente que nos parece sensata son maneras de hacer filosofía.
+
+¿Hace falta otro mundo para explicar este? Platón temía que, sin él, no quedara nada firme a lo que agarrarse. Aristóteles confiaba en encontrarlo aquí. La discusión no ha terminado. Un matemático que se pregunta dónde están los números sigue teniendo que elegir entre los dos.
+
+> Frente a Platón, Aristóteles busca en este mundo la explicación de este mundo. Conserva las esencias, pero las sitúa en las cosas, y de ahí nacen su teoría del conocimiento, su ética y su política.
 
 Referencia | aristotle
