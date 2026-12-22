@@ -143,7 +143,7 @@
     "e": "Es lo que querría cualquier ciudadano racional si pensara como ciudadano y no como individuo."
   },
   {
-    "q": "¿Por qué desconfía Rousseau de delegar permanentemente la soberanía?",
+    "q": "¿Por qué rechaza Rousseau que la soberanía se delegue en representantes?",
     "o": [
       "Porque los representantes siempre están más informados que el pueblo.",
       "Porque la soberanía pertenece a un soberano que está fuera del pacto.",
@@ -323,11 +323,11 @@
     "o": [
       "Que el pueblo puede ser forzado a obedecer a un soberano absoluto y externo.",
       "Que los individuos siempre tienen derecho a no obedecer ninguna ley.",
-      "Que quien se opone al bien común actúa por egoísmo y no sabe lo que le conviene.",
+      "Que a quien se niega a obedecer la ley común se le obliga a cumplirla.",
       "Que la libertad consiste en seguir siempre los intereses particulares."
     ],
     "a": 2,
-    "e": "La idea fundamenta la soberanía popular, pero abre la puerta a justificar el autoritarismo."
+    "e": "Según Rousseau, la ley común nos protege de depender de otra persona. Sus críticos ven en la frase una puerta abierta al autoritarismo."
   },
   {
     "q": "¿Qué diferencia hay entre el pacto de Rousseau y el de Hobbes?",
@@ -366,12 +366,12 @@
     "q": "¿Quién sostiene que la soberanía es indelegable?",
     "o": [
       "Hobbes, que cree que el soberano debe actuar por el pueblo.",
-      "Rousseau, que desconfía de los sistemas representativos.",
+      "Rousseau, que rechaza los sistemas representativos.",
       "Locke, que prefiere un gobierno de representantes con propiedades.",
       "Wollstonecraft, que pide un parlamento solo de mujeres."
     ],
     "a": 1,
-    "e": "Cuando un pueblo elige representantes y se desentiende, deja de ser libre."
+    "e": "Cuando un pueblo se da representantes que legislan en su lugar, deja de ser libre."
   },
   {
     "q": "¿Qué tienen en común Locke y la Declaración de Independencia de 1776?",
