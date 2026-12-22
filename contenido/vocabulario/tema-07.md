@@ -116,9 +116,9 @@ Agustín lo estudia al plantear el problema del mal. Si Dios es bueno y todopode
 id: 7-mal
 autor: Agustín de Hipona y Tomás de Aquino
 
-El mal metafísico es la privación de ser o de perfección en una criatura, y no una realidad positiva que exista por sí misma.
+El mal es la privación de un bien que corresponde a una criatura, y no una realidad positiva que exista por sí misma.
 
-Agustín elabora esta tesis para responder al maniqueísmo, que concebía el mal como un principio eterno opuesto al bien. Si todo lo creado por Dios es bueno, el mal no puede ser una sustancia: es una privación del bien, como la ceguera lo es de la vista. Distingue así el mal metafísico, la limitación propia de toda criatura frente a Dios, del mal moral, que resulta del mal uso de la libertad. Tomás de Aquino acepta esta explicación y la integra en su metafísica del ser. Con ella se salvaguarda la bondad y omnipotencia divinas ante la existencia del mal.
+Agustín elabora esta tesis para responder al maniqueísmo, que concebía el mal como un principio eterno opuesto al bien. Si todo lo creado por Dios es bueno, el mal no puede ser una sustancia: es una privación del bien, como la ceguera lo es de la vista. Suele distinguirse entre el mal físico, que consiste en carencias naturales como la enfermedad, y el mal moral, que resulta del mal uso de la libertad. Tomás de Aquino acepta esta explicación y la integra en su metafísica del ser. Con ella se salvaguarda la bondad y omnipotencia divinas ante la existencia del mal.
 
 ## Maniqueísmo
 id: 7-maniqueismo
