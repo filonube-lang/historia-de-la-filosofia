@@ -31,7 +31,7 @@ Marx y Engels sostienen que la producción de la vida material es el primer hech
 
 El texto establece primero que, para hacer historia, los hombres han de estar en condiciones de vivir. Esa premisa se concreta en las necesidades de comer, beber, alojarse y vestirse. Por eso el primer hecho histórico es producir los medios que las satisfacen. Los autores refuerzan su importancia señalando que esa producción debe repetirse a diario, hoy igual que hace miles de años, y que incluso la vida sensible más elemental la presupone. La consecuencia es metodológica: toda concepción histórica tiene que observar este hecho en todo su alcance y darle el lugar que le corresponde.
 
-## Karl Marx: La ideología alemana.
+## Karl Marx y Friedrich Engels: La ideología alemana.
 id: 11.2
 
 ### Texto
@@ -61,7 +61,7 @@ Marx y Engels sostienen que toda la historia es lucha de clases y que la época 
 
 El texto abre con la afirmación general y la ilustra con parejas de opresores y oprimidos, cuya lucha termina en una transformación revolucionaria o en la ruina común. Después describe una sociedad dividida en estamentos jerarquizados. Los ejemplos de Roma y la Edad Media muestran la variedad de esa desigualdad. A continuación aparece la sociedad burguesa, que sustituye las clases antiguas por otras sin abolir el antagonismo. La última parte contrasta esa complejidad con la época actual, en la que la sociedad se separa en dos campos enemigos.
 
-## C. Marx. El manifiesto comunista, I.
+## Karl Marx y Friedrich Engels: Manifiesto del Partido Comunista, I.
 id: 11.14
 
 ### Texto
@@ -78,7 +78,7 @@ Marx sostiene que la sociedad burguesa no ha abolido los antagonismos de clase, 
 
 El fragmento describe primero la sociedad histórica como un conjunto de estamentos con jerarquías internas. Los ejemplos de la Roma antigua y la Edad Media muestran que esa división, con sus matices y gradaciones, fue la norma. Después aparece la sociedad burguesa nacida de la feudal. Aunque parezca una ruptura, solo crea nuevas clases, condiciones de opresión y formas de lucha. Con un «sin embargo» se introduce el contraste final: la época burguesa simplifica el panorama y la sociedad se separa cada vez más abiertamente en dos grandes clases.
 
-## K. Marx. El manifiesto comunista. II.
+## Karl Marx y Friedrich Engels: Manifiesto del Partido Comunista, II.
 id: 11.15
 
 ### Texto
@@ -96,7 +96,7 @@ Marx y Engels sostienen que la revolución comunista, al romper de forma radical
 
 El pasaje parte de que la historia ha sido una sucesión de antagonismos de clase y de que en todas las épocas unos han explotado a otros. Ese hecho común explica que la conciencia social comparta ciertas formas hasta que el antagonismo desaparezca. Sobre esa base se establece una correspondencia: si la revolución rompe con la propiedad tradicional, es natural que rompa con las ideas tradicionales. Luego el texto pasa a las medidas políticas. El proletariado, llevado al poder, despojará gradualmente a la burguesía del capital y centralizará los instrumentos de producción en el Estado para impulsar las fuerzas productivas.
 
-## K. Marx. El manifiesto comunista. II.
+## Karl Marx y Friedrich Engels: Manifiesto del Partido Comunista, II.
 id: 11.17
 
 ### Texto
@@ -143,7 +143,7 @@ Leopold sostiene que, para el joven Marx, ser genérico exige actualizar las cap
 
 Leopold define primero el ser genérico como el individuo que ha desarrollado las capacidades propias de la especie, no las que distinguen a unas personas o culturas de otras. Solo quien las actualiza se desarrolla de forma sana y se realiza. Después introduce una dificultad: esas capacidades, aunque universales, necesitan condiciones históricas determinadas, y estas no se dan hoy. Lo justifica contraponiendo el Estado político, donde la naturaleza humana se expresa de modo imperfecto, y la sociedad civil, hostil a la realización humana. El individualismo desenfrenado produce así al hombre solo y corrompido, que aún no es ser genérico.
 
-## Marx. Introducción a la crítica de la filosofía del derecho.
+## Karl Marx: Introducción a la crítica de la filosofía del derecho de Hegel.
 id: 11.20
 
 ### Texto
@@ -272,7 +272,7 @@ El fragmento parte de una sospecha: la voluntad de verdad podría ocultar una vo
 id: 11.21
 
 ### Texto
-¿Dios ha muerto! ¡Dios está muerto!, y ¡nosotros lo hemos matado! ¿Cómo podemos consolarnos los más asesinos de los asesinos? Lo más santo y lo más poderoso que el mundo poseía hasta ahora se ha desangrado bajo nuestros cuchillos. ¿Quién puede limpiarnos esta sangre? ¿Qué fiestas expiatorias o qué juegos sagrados deberíamos inventar? ¿No es demasiado grande para nosotros la grandeza de este hecho? ¿No deberíamos convertirnos en dioses nosotros mismos, sólo para aparecer dignos de ello? No hubo nunca hecho más grande, y cuantos nazcan después de nosotros pertenecerán a una historia superior a toda la historia precedente, a causa de este hecho.
+¡Dios ha muerto! ¡Dios está muerto!, y ¡nosotros lo hemos matado! ¿Cómo podemos consolarnos los más asesinos de los asesinos? Lo más santo y lo más poderoso que el mundo poseía hasta ahora se ha desangrado bajo nuestros cuchillos. ¿Quién puede limpiarnos esta sangre? ¿Qué fiestas expiatorias o qué juegos sagrados deberíamos inventar? ¿No es demasiado grande para nosotros la grandeza de este hecho? ¿No deberíamos convertirnos en dioses nosotros mismos, sólo para aparecer dignos de ello? No hubo nunca hecho más grande, y cuantos nazcan después de nosotros pertenecerán a una historia superior a toda la historia precedente, a causa de este hecho.
 
 ### 1.1 Tema y problema
 El anuncio de la muerte de Dios y la responsabilidad y el alcance histórico de ese acontecimiento.
@@ -349,7 +349,7 @@ Zaratustra anuncia el esquema de las tres transformaciones y luego las describe.
 id: 11.18
 
 ### Texto
-Escuchad y os diré lo que es el superhombre. El superhombre es el sentido de la tierra. Que vuestra voluntad diga: sea el superhombre el sentido de la tierra. ¡Yo os conjuro, hermanos míos, a que permanezcáis fieles al sentido de la tierra y no prestéis fe a los que os hablan de esperanzas ultraterrenas! Son destiladores de veneno, conscientes o inconscientes. Son despreciadores de la vida; llevan dentro de sí el germen de la muerte y están ellos mismos envenenados. La Tierra, está cansada de ellos: ¡muéranse pues de una vez! "Yo os enseño el superhombre. El hombre es algo que debe ser superado. ¿Qué habéis hecho para superarlo? […] El superhombre es el sentido de la tierra". "El hombre es una cuerda tendida entre el animal y el superhombre, -una cuerda sobre un abismo […] La grandeza del hombre está en ser un puente y no una meta". "Voy a hablarles de lo más despreciable: el último hombre […] que todo lo empequeñece.
+Escuchad y os diré lo que es el superhombre. El superhombre es el sentido de la tierra. Que vuestra voluntad diga: sea el superhombre el sentido de la tierra. ¡Yo os conjuro, hermanos míos, a que permanezcáis fieles al sentido de la tierra y no prestéis fe a los que os hablan de esperanzas ultraterrenas! Son destiladores de veneno, conscientes o inconscientes. Son despreciadores de la vida; llevan dentro de sí el germen de la muerte y están ellos mismos envenenados. La Tierra está cansada de ellos: ¡muéranse pues de una vez! "Yo os enseño el superhombre. El hombre es algo que debe ser superado. ¿Qué habéis hecho para superarlo? […] El superhombre es el sentido de la tierra". "El hombre es una cuerda tendida entre el animal y el superhombre, -una cuerda sobre un abismo […] La grandeza del hombre está en ser un puente y no una meta". "Voy a hablarles de lo más despreciable: el último hombre […] que todo lo empequeñece.
 
 ### 1.1 Tema y problema
 El superhombre como sentido de la tierra frente a las esperanzas ultraterrenas y al último hombre.
@@ -364,7 +364,7 @@ Zaratustra identifica de inmediato al superhombre con el sentido de la tierra. E
 id: 11.13
 
 ### Texto
-Sin duda, Nietzsche entendió el pensamiento del eterno retorno como una verdad proposicional, pero lo utilizó también como un pragmático, autosugestivo medio auxiliar para la configuración de la vida. De esta manera, logra calentar existencialmente un conocimiento "frío". El hecho de que cada momento retorna tiene que conferir al aquí y ahora la dignidad de lo eterno. Hemos de preguntarnos en todo lo que hacemos: "¿Es cierto que lo haré innumerables veces?". Nietzsche, que quiere superar el "tú debes", enseña aquí, sin embargo, un nuevo "tú debes", a saber: has devivir el instante de manera que pueda volver a ti sin horror. […] Todos los éxtasis, todas las beatitudes, las ascensiones del sentimiento al cielo, el hambre de intensidad, que antes proyectaban sus fantasías en un más allá, tienen que atenerse ahora a lo inmediato, a la vida de aquí. La doctrina del eterno retorno tiene que obrar así: las fuerzas de la trascendencia han de conservarse para la inmanencia o, como anunciará Zaratustra: "Hay que permanecer fiel a la tierra".
+Sin duda, Nietzsche entendió el pensamiento del eterno retorno como una verdad proposicional, pero lo utilizó también como un pragmático, autosugestivo medio auxiliar para la configuración de la vida. De esta manera, logra calentar existencialmente un conocimiento "frío". El hecho de que cada momento retorna tiene que conferir al aquí y ahora la dignidad de lo eterno. Hemos de preguntarnos en todo lo que hacemos: "¿Es cierto que lo haré innumerables veces?". Nietzsche, que quiere superar el "tú debes", enseña aquí, sin embargo, un nuevo "tú debes", a saber: has de vivir el instante de manera que pueda volver a ti sin horror. […] Todos los éxtasis, todas las beatitudes, las ascensiones del sentimiento al cielo, el hambre de intensidad, que antes proyectaban sus fantasías en un más allá, tienen que atenerse ahora a lo inmediato, a la vida de aquí. La doctrina del eterno retorno tiene que obrar así: las fuerzas de la trascendencia han de conservarse para la inmanencia o, como anunciará Zaratustra: "Hay que permanecer fiel a la tierra".
 
 ### 1.1 Tema y problema
 El eterno retorno como medio práctico para dar valor eterno al instante y mantener la fidelidad a la tierra.

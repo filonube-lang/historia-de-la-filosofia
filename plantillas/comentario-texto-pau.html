@@ -444,7 +444,18 @@ function renderCard(entry) {
   status.setAttribute('aria-live', 'polite');
   head.append(title, buildCardTools(entry, passage, status));
   card.append(head, status, passage);
-  if (entry.source) card.append(referenceNode(entry.source));
+  if (entry.source) {
+    const citation = referenceNode(entry.source);
+    if (entry.sourceUrl) {
+      const link = element('a', 'Consultar fuente (PDF)');
+      link.href = entry.sourceUrl;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.setAttribute('aria-label', 'Consultar fuente del texto ' + entry.code + ' (PDF, nueva pestaña)');
+      citation.append(' · ', link);
+    }
+    card.append(citation);
+  }
   if (entry.pau && entry.pau.length) {
     const pau = element('p', 'Salió en la PAU: ', 'pau-note');
     entry.pau.forEach((exam, index) => {

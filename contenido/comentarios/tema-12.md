@@ -61,7 +61,7 @@ Pérez Garzón sostiene que Beauvoir negó la esencia de lo femenino y presentó
 
 El autor presenta primero la aportación de Beauvoir: negar una esencia de lo femenino y afirmar que ser mujer es una existencia construida social y culturalmente. Esa construcción se atribuye al poder de los varones, que recurrió a la biología, la psicología o la sociología para justificar la segregación. El texto explica la repercusión de la obra: fue referente teórico del feminismo de los años setenta y ochenta. El motivo es que dejaba al descubierto un desfase en las democracias occidentales. Las mujeres ya accedían al voto, la educación y el trabajo, pero la desigualdad persistía.
 
-## Daniela Suárez Tomé: Simone de Beauvoir, filósofo de la libertad.
+## Danila Suárez Tomé: Simone de Beauvoir. Filósofa de la libertad, ed. Galerna, 2022.
 id: 12.5
 
 ### Texto

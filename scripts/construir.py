@@ -143,7 +143,7 @@ def leer_comentarios(ruta, tema):
             if l.startswith("### "):
                 break
             sueltas.append((i, l))
-        meta = metadatos(sueltas, ruta, ("id", "pau"))
+        meta = metadatos(sueltas, ruta, ("id", "pau", "fuente"))
         if not meta.get("id"):
             error(ruta, linea_inicio, f"«{fuente[:40]}»: falta la línea «id: …» justo debajo del título")
             continue
@@ -186,6 +186,12 @@ def leer_comentarios(ruta, tema):
             "source": fuente,
             "answer": respuestas,
         }
+        if meta.get("fuente"):
+            enlace = meta["fuente"]
+            if not re.fullmatch(r"https://[a-zA-Z0-9.-]+/[^\s]+", enlace):
+                error(ruta, linea_inicio, "La fuente debe ser una URL HTTPS con dominio y ruta")
+            else:
+                entrada["sourceUrl"] = enlace
         if pau:
             entrada["pau"] = pau
         entradas.append(entrada)
@@ -767,7 +773,7 @@ def main():
         # El número que ve el alumno ("Texto 2.3") se calcula por la posición en su tema.
         pos = sum(1 for x in comentarios[:n] if x["topics"] == e["topics"]) + 1
         e["code"] = f"{e['topics'][0]}.{pos}"
-    campos = ("id", "code", "topics", "original", "referenceIndex", "source", "answer", "pau")
+    campos = ("id", "code", "topics", "original", "referenceIndex", "source", "answer", "pau", "sourceUrl")
     comentarios = [{k: e[k] for k in campos if k in e} for e in comentarios]
 
     CUANTOS.update({"redacciones": len(redacciones) + len(actualidad), "apuntes": len(apuntes)})

@@ -1,6 +1,6 @@
 # Tema 10. El proyecto ilustrado. Lucha por los derechos
 
-## Immanuel Kant: Contestación a la pregunta: ¿qué es Ilustración
+## Immanuel Kant: Contestación a la pregunta: ¿qué es Ilustración?
 id: 10.1
 pau: 2025-julio B
 
@@ -88,7 +88,7 @@ El texto parte de la igualdad natural en cuerpo y espíritu, que impide a nadie 
 id: 10.4
 
 ### Texto
-El primer hombre a quien, cercando un terreno, se lo ocurrió decir "esto es mío" y halló gentes bastante simples para creerle fue el verdadero fundador de la sociedad civil. Cuántos crímenes, guerras, asesinatos; cuántas miserias y horrores habría evitado al género humano aquel que hubiese gritado a sus semejantes, arrancando las estacas de la cerca o cubriendo el foso: "¡Guardaos de escuchar a este impostor; estáis perdidos si olvidáis que los frutos son de todos, y la tierra, de nadie!". Pero parece que ya entonces las cosas habían llegado al punto de no poder seguir más como estaban, pues la idea de propiedad, dependiendo de muchas otras ideas anteriores que solo pudieron nacer sucesivamente, no se formó de un golpe en el espíritu humano; fueron necesarios ciertos progresos, adquirir ciertos conocimientos y cierta industria, transmitirlos y aumentarlos de época en época, antes de llegar a ese último límite del estado natural.
+El primer hombre a quien, cercando un terreno, se le ocurrió decir "esto es mío" y halló gentes bastante simples para creerle fue el verdadero fundador de la sociedad civil. Cuántos crímenes, guerras, asesinatos; cuántas miserias y horrores habría evitado al género humano aquel que hubiese gritado a sus semejantes, arrancando las estacas de la cerca o cubriendo el foso: "¡Guardaos de escuchar a este impostor; estáis perdidos si olvidáis que los frutos son de todos, y la tierra, de nadie!". Pero parece que ya entonces las cosas habían llegado al punto de no poder seguir más como estaban, pues la idea de propiedad, dependiendo de muchas otras ideas anteriores que solo pudieron nacer sucesivamente, no se formó de un golpe en el espíritu humano; fueron necesarios ciertos progresos, adquirir ciertos conocimientos y cierta industria, transmitirlos y aumentarlos de época en época, antes de llegar a ese último límite del estado natural.
 
 ### 1.1 Tema y problema
 El origen de la sociedad civil en la propiedad privada y los males que de ella se derivan.
@@ -165,7 +165,7 @@ Rousseau sostiene que el pacto social consiste en poner en común persona y pode
 
 Rousseau reduce el pacto a su esencia: cada contratante pone en común su persona y su poder bajo la dirección de la voluntad general y recibe a cada miembro como parte indivisible del todo. Ese acto sustituye a las personas particulares por un cuerpo moral y colectivo, con tantos miembros como votos tiene la asamblea. El cuerpo recibe de él su unidad, su vida y su voluntad. El texto termina con una precisión terminológica. Ese cuerpo es estado si es pasivo, soberano si es activo y potencia frente a otros, y sus miembros son pueblo, ciudadanos o súbditos.
 
-## Immanuel Kant: Ideas para una historia universal en clave cosmopolita.
+## Immanuel Kant: Idea para una historia universal en clave cosmopolita.
 id: 10.2
 
 ### Texto
@@ -216,7 +216,10 @@ El texto se abre con una interpelación al hombre: ¿es capaz de ser justo y qu�
 id: 10.21
 
 ### Texto
-Las madres, las hijas, las hermanas, representantes de la nación, piden constituirse en Asamblea Nacional. Consideran que la ignorancia, el olvido y el menosprecio de los derechos de la mujer son las únicas causas de los desastres públicos y de la corrupción de los Gobiernos, y han decidido exponer en una declaración solemne los derechos naturales, inalienables y sagrados de la mujer. […] Artículo 1. La mujer nace libre e igual al hombre en derechos. Las distinciones sociales no pueden estar fundamentadas sobre el bien común. […] Artículo 6. […] La ley es la expresión de la voluntad general y todos los ciudadanos y ciudadanas deben participar personalmente, o mediante sus representantes, en su elaboración. Todas las ciudadanas y todos los ciudadanos deben ser igualmente admisibles en todas las dignidades, lugares y empleos públicos, según sus capacidades y sin otras distinciones que su talento y su virtud. […] Artículo 10. Nadie debe inquietarse de las opiniones de las mujeres: si la mujer tiene el derecho a montar sobre el patíbulo, también debe tener el derecho a subir a la tribuna, porque sus manifestaciones no perturban el orden público establecido por la ley.
+Las madres, las hijas, las hermanas, representantes de la nación, piden constituirse en Asamblea Nacional. Consideran que la ignorancia, el olvido y el menosprecio de los derechos de la mujer son las únicas causas de los desastres públicos y de la corrupción de los Gobiernos, y han decidido exponer en una declaración solemne los derechos naturales, inalienables y sagrados de la mujer. […] Artículo 1. La mujer nace libre y permanece igual al hombre en derechos. Las distinciones sociales sólo pueden estar fundadas en la utilidad común. […] Artículo 6. […] La ley es la expresión de la voluntad general y todos los ciudadanos y ciudadanas deben participar personalmente, o mediante sus representantes, en su elaboración. Todas las ciudadanas y todos los ciudadanos deben ser igualmente admisibles en todas las dignidades, lugares y empleos públicos, según sus capacidades y sin otras distinciones que su talento y su virtud. […] Artículo 10. Nadie debe inquietarse de las opiniones de las mujeres: si la mujer tiene el derecho a montar sobre el patíbulo, también debe tener el derecho a subir a la tribuna, porque sus manifestaciones no perturban el orden público establecido por la ley.
+
+### Notas
+Artículo 1 transcrito de la PAU de junio de 2025, opción B (texto 10.15).
 
 ### 1.1 Tema y problema
 La reivindicación de la igualdad de derechos de la mujer y de su participación en la vida pública.
@@ -247,11 +250,14 @@ De Gouges defiende que la mujer nace libre e igual al hombre en derechos, y que 
 
 El preámbulo recoge la petición de las mujeres de constituirse en asamblea y atribuye los males públicos a la ignorancia y el desprecio de sus derechos. La declaración busca que esos derechos y deberes estén siempre presentes, para comparar los actos de ambos poderes con el fin de toda institución política. Así, las reclamaciones de las ciudadanas se apoyarían en principios simples e indiscutibles. En consecuencia, el «sexo superior», expresión que invierte la jerarquía tradicional, proclama esos derechos. El artículo primero concreta el principio: la mujer nace libre y solo la utilidad común justifica las distinciones sociales.
 
-## Olympe de Gouges: Declaración de los Derechos de la Mujer y de la Ciudadana.
+## Olympe de Gouges: Declaración de los Derechos de la Mujer y de la Ciudadana (1791), postámbulo.
 id: 10.18
 
 ### Texto
 Mujer, despierta, el arrebato de la razón se hace escuchar en todo el universo; reconoce tus derechos. El poderoso imperio de la naturaleza ya no está más rodeado de prejuicios, de fanatismo, de superstición y de mentiras. La antorcha de la verdad ha disipado todas las nubes de la tontería y de la usurpación. El hombre esclavo ha multiplicado sus fuerzas, ha tenido necesidad de recurrir a las tuyas para romper sus hierros. Volviéndose libre, él se volvió injusto hacia su compañera. ¡Oh, mujeres! Mujeres, ¿cuándo abriréis vuestros ojos? ¿Qué ventajas habéis ganado de la Revolución? Un desprecio con más fuerza, un desdén más visible. Se dice que la corrupción dura siglos. Vosotras habéis reinado debido a la debilidad de los hombres. Vuestro imperio está destruido; así que ¿qué os queda? La condena de la injusticia de los hombres; la reclamación de su derecho de nacimiento se fundó en los sabios secretos de la naturaleza. ¿Qué se puede temer ante tan noble propósito? ¿Las buenas palabras del legislador en el matrimonio de Canaán? ¿Tenéis miedo de que nuestros legisladores franceses, correctores de este principio que tanto ha dependido de los brazos de la política, pero que ya no se estila más, os repitan: "Mujeres, ¿qué tenéis en común entre vosotras y nosotros?". "Todo", es la respuesta que tenéis que dar. Si ellos persisten en su debilidad, con una absurda contradicción en sus principios, con valentía oponen la fuerza a la razón con vanas pretensiones de superioridad, reuníos bajo las banderas de la filosofía; desplegad toda la energía de vuestro carácter, y pronto veréis que estas personas vanas, no los adoradores serviles orgullosos que se arrastran a vuestros pies, comparten con orgullo con vosotras los tesoros del Ser Supremo. Cualesquiera que sean los obstáculos que se os opongan, tenéis el poder para superarlos; solo tenéis que querer.
+
+### Notas
+Nota de cotejo. El original francés dice «sages décrets», no «secretos». También dice «noces de Cana» y «opposez courageusement la force de la raison aux vaines prétentions de supériorité».
 
 ### 1.1 Tema y problema
 La injusticia de la Revolución hacia las mujeres y la llamada a reclamar sus derechos naturales.
@@ -262,11 +268,14 @@ De Gouges sostiene que la Revolución liberó al hombre pero perjudicó a la muj
 
 La exhortación inicial pide a la mujer que despierte y reconozca sus derechos, pues la razón ha disipado prejuicios y mentiras. Sigue la paradoja central: el hombre esclavo necesitó la fuerza de ella para romper sus hierros y, ya libre, fue injusto con su compañera. La pregunta por lo ganado con la Revolución se responde con más desprecio y desdén. Tras recordar que su imperio dependía de la debilidad masculina, De Gouges rechaza el miedo a unos legisladores contradictorios en sus principios. Les opone la filosofía y la voluntad de las mujeres, que tienen poder para superar cualquier obstáculo.
 
-## Olympe de Gouges. Declaración de los Derechos de la Mujer y la ciudadana.
+## Olympe de Gouges: Declaración de los Derechos de la Mujer y de la Ciudadana (1791), postámbulo.
 id: 10.25
 
 ### Texto
 Mujer, despierta, el arrebato de la razón se hace escuchar en todo el universo; reconoce tus derechos. El poderoso imperio de la naturaleza ya no está más rodeado de prejuicios, de fanatismo, de superstición y de mentiras. La antorcha de la verdad ha disipado todas las nubes de la tontería y de la usurpación. El hombre esclavo ha multiplicado sus fuerzas, ha tenido necesidad de recurrir a las tuyas para romper sus hierros. Volviéndose libre, él se volvió injusto hacia su compañera. ¡Oh mujeres! Mujeres, ¿cuándo abriréis vuestros ojos? ¿Qué ventajas habéis ganado de la Revolución? Un desprecio con más fuerza, un desdén más visible. Se dice que la corrupción dura siglos. Vosotras habéis reinado debido a la debilidad de los hombres. Vuestro imperio está destruido; así que, ¿qué os queda? La condena de la injusticia de los hombres; la reclamación de su derecho de nacimiento, se fundó en los sabios secretos de la naturaleza. ¿Qué se puede temer ante tan noble propósito?
+
+### Notas
+Nota de cotejo. El original francés dice «sages décrets», no «secretos».
 
 ### 1.1 Tema y problema
 La injusticia de la Revolución hacia las mujeres y el fundamento natural de sus derechos.
@@ -277,7 +286,7 @@ De Gouges sostiene que la Revolución liberó al hombre pero perjudicó a la muj
 
 El fragmento arranca con una llamada a la mujer para que reconozca sus derechos, pues la razón y la verdad han vencido prejuicios y mentiras. Después denuncia la paradoja de la Revolución: el hombre recurrió a las fuerzas de la mujer para liberarse y, una vez libre, fue injusto con ella. La pregunta por las ventajas obtenidas se responde con desprecio y desdén. Tras recordar que el reinado femenino dependía de la debilidad masculina, propone reclamar el derecho de nacimiento, fundado en los secretos de la naturaleza. Una última pregunta retórica descarta cualquier motivo de temor.
 
-## Olympe de Gouges: Proyecto de Decreto para la Asamblea Nacional.
+## Autoría no identificada: Petición de las damas a la Asamblea Nacional (1789), proyecto de decreto, arts. 1–8.
 id: 10.19
 
 ### Texto
@@ -296,7 +305,7 @@ La abolición de los privilegios masculinos y la igualdad de derechos y honores 
 ¿Qué medidas hacen falta para reparar una injusticia de seis mil años entre hombres y mujeres?
 
 ### 1.2 Tesis y estructura
-De Gouges sostiene que los privilegios masculinos deben abolirse y que ambos sexos han de gozar de los mismos derechos y honores en todos los ámbitos.
+El texto sostiene que los privilegios masculinos deben abolirse y que ambos sexos han de gozar de los mismos derechos y honores en todos los ámbitos.
 
 El decreto se presenta como reparación de una injusticia de seis mil años, el más universal de los abusos. El primer artículo anula los privilegios masculinos y el segundo reconoce a las mujeres la misma libertad, ventajas, derechos y honores. Los siguientes aplican ese principio a ámbitos concretos: la gramática, la autorización del marido, los pantalones y el castigo de los militares cobardes. En todos ellos se expresaba la supuesta superioridad del hombre. Los dos últimos añaden la dimensión política: las mujeres podrán ser diputadas y acceder a la magistratura.
 
@@ -411,7 +420,7 @@ El texto empieza describiendo cómo se educa a las niñas: no se les deja un mom
 id: 10.23
 
 ### Texto
-Probablemente yo he tenido la oportunidad de observar más niñas en su infancia que J. J. Rousseau. Puedo recordar mis propios sentimientos y he observado a mi alrededor con detenimiento. Sin embargo, lejos de coincidir con su opinión respecto a los primeros albores del carácter femenino, me aventuraré a afirmar que una niña a quien no se le haya apagado el espíritu por la inactividad o se le haya teñido la inocencia con la falsa vergüenza, siempre será traviesa y que no le atraerán la atención las muñecas, a menos que el encierro no le permita otra alternativa. En pocas palabras, los niños y las niñas jugarían juntos sin peligro, sino se inculcara la distinción de sexos mucho antes de que la naturaleza haga alguna diferencia. Iré todavía más lejos y afirmaré como hecho indiscutible que a la mayoría de las mujeres del círculo que he observado que han actuado como criaturas racionales o han mostrado algún vigor intelectual, se les ha permitido de forma accidental correr salvajes, como insinuarían algunos de los elegantes educadores del bello sexo.
+Probablemente yo he tenido la oportunidad de observar más niñas en su infancia que J. J. Rousseau. Puedo recordar mis propios sentimientos y he observado a mi alrededor con detenimiento. Sin embargo, lejos de coincidir con su opinión respecto a los primeros albores del carácter femenino, me aventuraré a afirmar que una niña a quien no se le haya apagado el espíritu por la inactividad o se le haya teñido la inocencia con la falsa vergüenza, siempre será traviesa y que no le atraerán la atención las muñecas, a menos que el encierro no le permita otra alternativa. En pocas palabras, los niños y las niñas jugarían juntos sin peligro, si no se inculcara la distinción de sexos mucho antes de que la naturaleza haga alguna diferencia. Iré todavía más lejos y afirmaré como hecho indiscutible que a la mayoría de las mujeres del círculo que he observado que han actuado como criaturas racionales o han mostrado algún vigor intelectual, se les ha permitido de forma accidental correr salvajes, como insinuarían algunos de los elegantes educadores del bello sexo.
 
 ### 1.1 Tema y problema
 La crítica a Rousseau sobre el carácter natural de las niñas y la distinción de sexos.

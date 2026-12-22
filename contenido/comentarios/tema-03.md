@@ -169,7 +169,7 @@ SÓCRATES: Por consiguiente, querido mío, no hay ninguna ocupación entre las c
 	GLAUCÓN: De tal índole, en efecto.
 	SÓCRATES: ¿Hay, por lo tanto, una misma naturaleza en la mujer y en el hombre en relación con el cuidado del Estado, excepto en que en ella es más débil y en él más fuerte?
 	GLAUCÓN: Parece que sí.
-	SÓCRATES: Elegiremos, entonces, mujeres de esa índole para convivir y cuidar el Estado en común con los hombres de esa índole, puesto que son capaces de ello y afín es en naturaleza a los hombres.
+	SÓCRATES: Elegiremos, entonces, mujeres de esa índole para convivir y cuidar el Estado en común con los hombres de esa índole, puesto que son capaces de ello y afines en naturaleza a los hombres.
 
 ### 1.1 Tema y problema
 La aptitud de las mujeres para ejercer funciones de gobierno y defensa en la ciudad.
@@ -184,7 +184,7 @@ El diálogo toma como criterio de selección las dotes naturales que exige cada 
 id: 3.7
 
 ### Texto
-Unos dicen que Aspasia fue tenida en gran estima por Pericles por ser mujer sabia y experta en política en efecto, Sócrates solía visitarla con sus discípulos, y sus amigos íntimos le llevaban a sus esposas para que la escuchasen, a pesar de haber estado al frente de una ocupación ni honrada ni venerable, sino educando a muchachas para ser heteras. En el Menéxeno de Platón (235e), aun cuando la introducción está escrita en broma, hay al menos algo de historia, a saber, que esta mujer tenía fama de instruir en retórica a muchos atenienses. Parece, sin embargo, que la inclinación de Pericles por Aspasia era sobre todo erótica. En efecto, este tenía una esposa apropiada a su linaje, […] Después, dado que la convivencia no les era grata, la entregó a otro con el consentimiento de ella y él, tomando a Aspasia, la amó de manera especial. En efecto, al salir como al volver del ágora, como dicen, la saludaba diariamente con un beso”
+Unos dicen que Aspasia fue tenida en gran estima por Pericles por ser mujer sabia y experta en política; en efecto, Sócrates solía visitarla con sus discípulos, y sus amigos íntimos le llevaban a sus esposas para que la escuchasen, a pesar de haber estado al frente de una ocupación ni honrada ni venerable, sino educando a muchachas para ser heteras. En el Menéxeno de Platón (235e), aun cuando la introducción está escrita en broma, hay al menos algo de historia, a saber, que esta mujer tenía fama de instruir en retórica a muchos atenienses. Parece, sin embargo, que la inclinación de Pericles por Aspasia era sobre todo erótica. En efecto, este tenía una esposa apropiada a su linaje, […] Después, dado que la convivencia no les era grata, la entregó a otro con el consentimiento de ella y él, tomando a Aspasia, la amó de manera especial. En efecto, al salir como al volver del ágora, como dicen, la saludaba diariamente con un beso
 
 ### 1.1 Tema y problema
 La reputación intelectual de Aspasia y el vínculo personal que la unió a Pericles.
