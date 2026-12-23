@@ -2,156 +2,168 @@
 
 ¿Cuáles son las posibilidades y los límites de la razón?
 
-## El despertar de un sueño
+## La razón ante el tribunal de la razón
 
-Immanuel Kant nació en 1724 en Königsberg, la capital de Prusia Oriental, que hoy se llama Kaliningrado y pertenece a Rusia. Era hijo de un guarnicionero y creció en una familia pietista, una corriente del luteranismo que daba mucha importancia a la conducta y a la vida interior. En aquella ciudad estudió, enseñó y murió, en 1804.
+Immanuel Kant nació en 1724 en Königsberg, en Prusia Oriental, la actual Kaliningrado. Creció en una familia modesta de religión pietista, una corriente del luteranismo que daba mucha importancia a la conducta. Estudió y enseñó en la universidad de su ciudad, de la que apenas salió, y murió en 1804. Sus obras principales son la _Crítica de la razón pura_ (1781), la _Fundamentación de la metafísica de las costumbres_ (1785), la _Crítica de la razón práctica_ (1788) y la _Crítica del juicio_ (1790).
 
-Como profesor conocía bien la física de Newton, que había reunido en unas pocas leyes el movimiento de los planetas y la caída de los cuerpos. Conocía también la metafísica, que llevaba siglos discutiendo sobre el alma, el mundo y Dios. En la ciencia, los investigadores construían sobre lo que otros habían demostrado. En la metafísica, cada filósofo parecía empezar de nuevo. ¿Por qué la misma razón tiene tanto éxito en un caso y fracasa en el otro?
+Kant es la figura más importante de la Ilustración alemana y se propuso superar el enfrentamiento entre dos corrientes.
 
-Los racionalistas confiaban en la razón sin haber examinado antes su alcance. Kant llama **dogmatismo** a esa confianza, y reconoce que él mismo la compartió hasta que la lectura de Hume interrumpió su «sueño dogmático». Hume había observado que nunca percibimos la necesidad que une una causa con su efecto. Vemos que una cosa sucede a otra y, por costumbre, esperamos que vuelva a ocurrir. El problema es que, si tiene razón, también las leyes de Newton descansan sobre un hábito.
+- El racionalismo confiaba en que la razón puede conocer la realidad por sí sola, incluidos el alma y Dios. Kant llama dogmatismo a esta confianza, porque no examina antes el alcance de la razón.
 
-Kant admite la dificultad, pero no la conclusión. Propone que la razón se juzgue a sí misma para averiguar qué puede conocer y qué queda fuera de su alcance. A ese examen lo llama **crítica**. De él surgen tres preguntas que ordenan su filosofía. ¿Qué puedo saber? ¿Qué debo hacer? ¿Qué me cabe esperar?
+- El empirismo sostenía que todo conocimiento procede de la experiencia. Llevado hasta el final por Hume, conducía al escepticismo, pues ni siquiera las leyes de la ciencia serían necesarias.
 
-> La ciencia progresa y la metafísica sigue en disputa. Tras leer a Hume, Kant somete la razón a crítica para determinar qué puede conocer y cuáles son sus límites.
+Kant se había formado en el racionalismo. La lectura de Hume lo despertó, según sus palabras, del «sueño dogmático». Pero no podía aceptar que la física de Newton se basara solo en la costumbre. Era necesario que la razón se examinara a sí misma para determinar qué puede conocer y qué no. A este examen lo llama crítica.
 
-## El giro copernicano
+Todos los intereses de la razón pueden resumirse en tres preguntas: ¿qué puedo saber?, ¿qué debo hacer? y ¿qué me cabe esperar? Las tres desembocan en una cuarta: ¿qué es el ser humano? Comencemos por la primera.
 
-Empecemos por la primera pregunta. Hasta entonces, piensa Kant, se había supuesto que al conocer nos adaptamos a los objetos. Si fuera así, tendríamos que esperar a que la experiencia nos los mostrara, y la experiencia solo nos dice cómo han sido las cosas hasta ahora. ¿De dónde sacaríamos entonces una ley que valga siempre?
+> Kant quiere superar el dogmatismo racionalista y el escepticismo empirista. Para ello somete la razón a una crítica que determine sus posibilidades y sus límites.
 
-Copérnico no lograba explicar los movimientos del cielo mientras suponía que los astros giraban alrededor del espectador. Probó a poner en movimiento al espectador. Kant propone un cambio parecido. Quizá sean los objetos los que, para poder ser conocidos, tienen que ajustarse a nuestra manera de conocer. Esta propuesta recibe el nombre de **giro copernicano**.
+## Epistemología
 
-Imaginemos a alguien que hubiera nacido con unas gafas de cristales verdes y no pudiera quitárselas. Sabría, antes de abrir una puerta, que verá verde lo que haya al otro lado. No sabría, en cambio, si va a encontrar una mesa o un gato. La comparación tiene un defecto, porque unas gafas se pueden quitar y las condiciones de las que habla Kant son las mismas para todos los seres humanos. Pero nos ayuda a separar dos cosas, lo que recibimos y lo que ponemos nosotros.
+La _Crítica de la razón pura_ parte de un hecho. Las matemáticas y la física avanzan con seguridad, mientras que la metafísica sigue discutiendo los mismos problemas. ¿Puede la metafísica ser una ciencia? Para responder hay que averiguar antes qué hace posible el conocimiento científico.
 
-Por eso afirma que todo nuestro conocimiento **comienza con la experiencia**, pero no todo él **procede de la experiencia**. Los empiristas aciertan en lo primero y los racionalistas en lo segundo. Lo que aporta el sujeto con independencia de la experiencia es **a priori**. Y la investigación que estudia esas condiciones se llama **trascendental**. ¿Cómo podemos reconocerlas?
+### Los juicios de la ciencia
 
-> Los objetos de la experiencia se ajustan a las condiciones del sujeto que los conoce. El conocimiento comienza con la experiencia, pero incluye elementos a priori.
+El conocimiento se expresa en juicios. Según la relación entre el sujeto y el predicado, pueden ser de dos tipos.
 
-## Los juicios de la ciencia
+- Analíticos. El predicado está contenido en el concepto del sujeto. «Todo cuerpo es extenso» aclara lo que ya sabíamos, pero no amplía el conocimiento.
 
-El saber se expresa en juicios, así que Kant los clasifica atendiendo a dos cuestiones distintas. La primera es si el predicado añade algo al sujeto.
+- Sintéticos. El predicado añade algo que no estaba en el sujeto. «Esta mesa es blanca» amplía nuestro conocimiento.
 
-- **Analíticos**. El predicado ya está contenido en el concepto del sujeto. Cuando digo que todo cuerpo es extenso, aclaro lo que entiendo por cuerpo, pero no aprendo nada nuevo.
+Según su relación con la experiencia, pueden ser también de dos tipos.
 
-- **Sintéticos**. El predicado añade algo que no estaba en el sujeto. Si digo que esta mesa es blanca, amplío lo que sabía de ella.
+- _A posteriori_. Dependen de la experiencia y son particulares y contingentes.
 
-La segunda cuestión es cómo se justifica el juicio.
+- _A priori_. No dependen de la experiencia y son universales y necesarios.
 
-- **A posteriori**. Necesito la experiencia. Tengo que mirar la mesa para saber que es blanca, y podría haber sido de otro color.
+La ciencia necesita juicios que amplíen el conocimiento y que sean, a la vez, universales y necesarios. Han de ser, por tanto, juicios sintéticos _a priori_. Kant pone como ejemplos «7 + 5 = 12» y «todo lo que sucede tiene una causa». La cuestión principal de la obra es cómo son posibles.
 
-- **A priori**. No depende de ninguna experiencia particular. Lo reconocemos porque es universal y necesario.
+### El giro copernicano
 
-Hume había aceptado dos clases de conocimiento, las relaciones entre ideas, que son necesarias, y las cuestiones de hecho, que nos informan sobre el mundo. ¿Puede haber un juicio que haga ambas cosas? Kant responde que la ciencia está llena de ellos. En «7 + 5 = 12», por mucho que analice la idea de reunir siete y cinco, no encuentro el doce hasta que cuento. Aun así, el resultado no puede ser otro. Tampoco la idea de suceso contiene la de causa, pero la física da por seguro que todo lo que sucede tiene una causa.
+Hasta entonces se había supuesto que el sujeto se adapta a los objetos al conocerlos. Si fuera así, dependeríamos siempre de la experiencia, y esta no proporciona universalidad ni necesidad. Kant propone un cambio semejante al de Copérnico, que explicó el movimiento de los astros haciendo girar al observador. Son los objetos los que deben adaptarse a las condiciones de nuestro conocimiento.
 
-Son **juicios sintéticos a priori**, que amplían el conocimiento y son universales y necesarios. La pregunta por los límites de la razón se vuelve así más precisa. ¿Cómo son posibles estos juicios en las matemáticas y en la física? ¿Lo son también en la metafísica?
+El conocimiento es, por tanto, el resultado de dos elementos. La materia, que son los datos de la experiencia, y la forma, que son las estructuras _a priori_ que aporta el sujeto. «Todo nuestro conocimiento comienza con la experiencia, pero no todo él procede de la experiencia». Kant llama trascendental al estudio de esas condiciones que hacen posible conocer.
 
-> Los juicios sintéticos a priori amplían lo que sabemos y son, a la vez, universales y necesarios. Explicar cómo son posibles equivale a explicar cómo es posible la ciencia.
+### La sensibilidad
 
-## Espacio y tiempo
+La sensibilidad es la capacidad de recibir impresiones. Todo lo que percibimos lo situamos en el espacio y en el tiempo. No los hemos obtenido de la experiencia, porque para tener cualquier experiencia ya los necesitamos. Podemos imaginar un espacio sin objetos, pero no un objeto exterior que no ocupe un espacio. Espacio y tiempo son, pues, las formas _a priori_ de la sensibilidad.
 
-Para conocer un objeto, lo primero es que se nos dé. La facultad de recibirlo es la **sensibilidad**, y a las representaciones que nos proporciona Kant las llama intuiciones.
+Esto explica que las matemáticas sean una ciencia. La geometría se apoya en el espacio y la aritmética, en el tiempo. Sus leyes se cumplen en todo lo que podemos percibir, porque solo podemos percibirlo en esas formas.
 
-Hagamos una prueba. Pensemos en una habitación y vayamos quitando la mesa, las sillas y las paredes. Podemos imaginar el espacio sin cosas, pero no una cosa exterior que no ocupe espacio. No hemos obtenido el **espacio** comparando objetos, porque para percibir uno al lado de otro ya necesitamos situarlos en él. Con el **tiempo** ocurre lo mismo. Todo lo que percibimos, incluidos nuestros propios pensamientos, aparece antes, después o a la vez que otra cosa.
+### El entendimiento
 
-Kant concluye que el espacio y el tiempo son **formas a priori de la sensibilidad**, la manera humana de recibir lo que nos afecta. No podemos atribuirlos a las cosas tal como serían al margen de nosotros. Eso no los convierte en una ilusión, pues valen para todo lo que cualquiera de nosotros pueda percibir.
+Percibir no es todavía comprender. El entendimiento piensa los objetos mediante conceptos. Algunos son empíricos, como el de perro. Otros son conceptos puros o categorías, que el entendimiento posee _a priori_. Kant enumera doce, entre las que destacan la sustancia y la causalidad.
 
-Se entiende ahora por qué las matemáticas se aplican al mundo con tanta seguridad. La geometría estudia el espacio y la aritmética se apoya en el tiempo, ya que contar es añadir una unidad después de otra. Lo que el geómetra demuestra en su cuaderno se cumplirá en cualquier objeto que veamos, porque solo podemos verlo en ese espacio. Pero ver algo no basta para saber qué es.
+Esta es su respuesta a Hume. Es cierto que no percibimos la conexión necesaria entre la causa y el efecto. Sin embargo, no procede de la costumbre. La causalidad es una categoría que el entendimiento aplica a los fenómenos para poder comprenderlos. Por eso la física es posible como ciencia, y sabemos _a priori_ que todo lo que sucede tiene una causa, aunque cada causa concreta haya que descubrirla mediante la investigación.
 
-> El espacio y el tiempo son formas a priori de la sensibilidad. Todo lo que percibimos aparece en ellas, y por eso las matemáticas son universales y necesarias.
+La sensibilidad y el entendimiento se necesitan mutuamente. «Los pensamientos sin contenido son vacíos; las intuiciones sin conceptos son ciegas». Si las categorías solo pueden aplicarse a lo que recibimos por los sentidos, ¿qué ocurre con aquello que está más allá de toda experiencia?
 
-## Las categorías
+> La ciencia está formada por juicios sintéticos a priori. Son posibles porque el sujeto aporta las formas de la sensibilidad, espacio y tiempo, y las categorías del entendimiento.
 
-Observo un color rojo, una forma redonda, un olor dulce. Para decir que ahí hay una manzana tengo que reunir esas sensaciones y pensarlas como un solo objeto. Esa es la tarea del **entendimiento**, la facultad de pensar mediante conceptos.
+## Crítica de la metafísica
 
-Algunos conceptos, como el de manzana, los hemos formado a partir de la experiencia. Otros la hacen posible. Son los conceptos puros o **categorías**, entre las que se encuentran la sustancia y la causalidad. Sin la primera no distinguiríamos una cosa de sus cambios. ¿Qué ocurriría sin la segunda?
+Del análisis anterior se sigue una distinción fundamental.
 
-Kant propone comparar dos situaciones. Si contemplo una casa, puedo empezar por el tejado o por la puerta, y el orden depende de mí. Si veo un barco que baja por el río, no puedo percibirlo primero abajo y luego arriba. El orden me viene impuesto, y por eso sé que ha sucedido algo fuera de mí. Para distinguir un acontecimiento de una simple serie de percepciones necesito pensar que ocurre según una regla. Esa regla es la **causalidad**.
+- Fenómeno. Es la cosa tal como aparece ante nosotros, en el espacio y el tiempo y ordenada por las categorías. Es lo único que podemos conocer.
 
-Esta es la respuesta a Hume. Tenía razón en que la necesidad no se ve. Se equivocó al buscar su origen en la costumbre, porque la causalidad es una condición para que haya experiencia de objetos. Qué causa concreta ha producido un incendio tendrá que averiguarlo la investigación. Que ha tenido alguna lo sabemos a priori.
+- Noúmeno o cosa en sí. Es la cosa considerada con independencia de nuestra manera de conocer. Podemos pensarla, pero no conocerla.
 
-Ninguna de las dos facultades se basta sola. «Los pensamientos sin contenido son vacíos; las intuiciones sin conceptos son ciegas». La fórmula explica cómo es posible la ciencia, pero también anuncia un límite. ¿Qué pasa cuando pensamos en algo que nadie puede percibir?
+El fenómeno no es una apariencia engañosa, puesto que las condiciones del conocimiento son las mismas para todos los seres humanos. El noúmeno señala el límite de nuestro saber. Esta posición recibe el nombre de idealismo trascendental.
 
-> El entendimiento unifica lo que recibe la sensibilidad mediante categorías como la sustancia y la causalidad. La causalidad no es un hábito, sino una condición de la experiencia.
+### Las Ideas de la razón
 
-## La paloma y el aire
+La razón, en sentido estricto, es la facultad de razonar. Busca explicaciones cada vez más generales y aspira a llegar a algo que ya no dependa de nada, lo incondicionado. Forma así tres Ideas.
 
-Una paloma que siente la resistencia del aire podría imaginar que volaría mejor en el vacío. Kant compara con ella a Platón, que abandonó el mundo de los sentidos para volar más lejos con las ideas. La paloma no sabe que el aire que la frena es también el que la sostiene. A la razón le ocurre algo parecido con la experiencia.
+- Alma. Es la unidad de todos los fenómenos de la experiencia interna.
 
-Si solo conocemos lo que se nos da en el espacio y en el tiempo y pensamos mediante categorías, conocemos las cosas tal como aparecen ante nosotros. Kant llama a esto **fenómeno**. La cosa considerada al margen de esas condiciones es la **cosa en sí** o **noúmeno**. Podemos pensarla sin contradicción, pero no conocerla. El noúmeno es un concepto límite, algo así como la línea de costa en un mapa, que indica dónde termina el territorio que podemos recorrer.
+- Mundo. Es la totalidad de los fenómenos de la experiencia externa.
 
-Conviene evitar dos malentendidos. El fenómeno no es una apariencia engañosa, puesto que de él tenemos conocimiento objetivo y común a todos. Tampoco hemos de imaginar un segundo mundo escondido, como el de las Ideas de Platón, que alguien pudiera llegar a contemplar. Los intérpretes de Kant siguen discutiendo si se trata de dos clases de objetos o de dos maneras de considerar los mismos.
+- Dios. Es el fundamento último de todo lo que existe.
 
-> Conocemos los fenómenos, las cosas tal como aparecen bajo nuestras condiciones. El noúmeno puede pensarse, pero no conocerse, y señala el límite de nuestro saber.
+No tenemos experiencia de ninguna de ellas. Cuando la razón les aplica las categorías como si fueran objetos, cae en la ilusión trascendental. Del «yo pienso» no se deduce que el alma sea una sustancia inmortal, como creía Descartes. Al pensar el mundo como un todo aparecen antinomias, es decir, pares de tesis opuestas que parecen igualmente demostrables, por ejemplo que tiene un comienzo y que no lo tiene. Tampoco son válidas las pruebas de la existencia de Dios. El argumento ontológico supone que la existencia es una propiedad más. Pero cien monedas reales no contienen más que cien monedas pensadas. Al afirmar que existen, no añadimos nada a su concepto.
 
-## Alma, mundo y Dios
+La metafísica no puede ser, por tanto, una ciencia. Las Ideas tienen, no obstante, un uso regulativo. Orientan la investigación hacia una unidad cada vez mayor, aunque nunca la alcancemos por completo.
 
-Ningún niño se conforma con el primer porqué. Tampoco la **razón**, que ante cada explicación pide otra más general y aspira a una que ya no necesite explicación, lo **incondicionado**. Así llega a tres Ideas.
+Este límite tiene también una consecuencia positiva. No podemos demostrar que Dios exista o que seamos libres, pero tampoco lo contrario. Kant afirma que tuvo que limitar el saber para dejar sitio a la fe. ¿Podrá la razón ocuparse de estas cuestiones por otro camino, el de la acción?
 
-- **El alma**. La unidad última de todo lo que ocurre en mí. Descartes creyó conocerla como sustancia. Kant objeta que el «yo pienso» acompaña a mis representaciones, pero de ahí no se sigue que sea una sustancia simple e inmortal.
+> Solo conocemos fenómenos. Las Ideas de alma, mundo y Dios orientan la investigación, pero no proporcionan conocimiento, por lo que la metafísica no es posible como ciencia.
 
-- **El mundo**. La totalidad de los fenómenos. ¿Tuvo un comienzo en el tiempo o ha existido siempre? La razón encuentra argumentos para ambas tesis. A estos conflictos Kant los llama **antinomias**.
+## Ética
 
-- **Dios**. El fundamento de todo lo real. El argumento ontológico de Anselmo y Descartes deducía su existencia de su perfección. Kant responde que existir no es una cualidad más. Cien monedas reales no contienen ni una más que cien monedas pensadas, aunque solo con las primeras se pueda pagar.
+La razón tiene también un uso práctico, que no trata de lo que es, sino de lo que debe ser. A él corresponde la segunda pregunta: ¿qué debo hacer?
 
-El error está en tratar estas Ideas como si fueran objetos que podemos conocer. Es la **ilusión trascendental**, que no desaparece al descubrirla, igual que el palo sigue pareciendo doblado en el agua cuando ya sabemos que está recto. Por eso la metafísica no puede ser una ciencia del alma, del mundo y de Dios.
+Las éticas anteriores eran materiales, pues establecían un bien, como la felicidad o el placer, y nos indicaban cómo alcanzarlo. Kant les dirige tres críticas.
 
-Las Ideas conservan, sin embargo, una utilidad. Nos animan a buscar explicaciones cada vez más unificadas, como el horizonte orienta a un caminante que nunca lo alcanza. Y el límite funciona en los dos sentidos. Si no se puede demostrar que Dios existe o que somos libres, tampoco se puede demostrar lo contrario. Kant escribe que tuvo que suprimir el saber para dejar sitio a la **fe**. ¿Qué puede ocupar legítimamente ese sitio?
+- Son _a posteriori_. Su contenido procede de la experiencia y no puede ser universal.
 
-> La razón busca lo incondicionado y forma las Ideas de alma, mundo y Dios. Orientan la investigación, pero no proporcionan conocimiento. La metafísica no puede ser una ciencia de lo suprasensible.
+- Sus normas son hipotéticas. Solo obligan a quien desea el fin propuesto.
 
-## Obrar por deber
+- Son heterónomas. La voluntad recibe la ley de algo exterior a la razón, como el deseo o un mandato ajeno.
 
-La razón no solo quiere conocer, también tiene que decidir. Llegamos a la segunda pregunta, ¿qué debo hacer?, que corresponde a la **razón práctica**.
+Frente a ellas propone una ética formal. No nos dice qué debemos hacer en cada caso, sino cómo ha de ser nuestra voluntad para que la acción sea moral.
 
-Para Aristóteles, la ética buscaba la felicidad. Kant ve en ello una dificultad. Cada uno pone la felicidad en cosas distintas, de modo que de ella saldrán consejos, pero no una ley para todos. Tampoco sirven como fundamento la inteligencia, el valor o la riqueza, porque pueden emplearse para hacer daño. Lo único bueno sin restricción es una **buena voluntad**.
+### La buena voluntad y el deber
 
-¿Cuándo es buena la voluntad? Kant pone el ejemplo de un comerciante que cobra a un niño el mismo precio que a los demás. Ha hecho lo correcto, pero todavía no sabemos por qué. Podemos distinguir tres casos.
+Lo único bueno sin restricción es una buena voluntad. La inteligencia, el valor o la riqueza pueden utilizarse para hacer daño. La voluntad es buena cuando actúa por deber. Consideremos a un comerciante que atiende a un niño.
 
-- **Contra el deber**. Engaña al niño porque no va a darse cuenta.
+- Actúa contra el deber si lo engaña en el precio.
 
-- **Conforme al deber**. Cobra el precio justo porque le conviene conservar la clientela.
+- Actúa conforme al deber si le cobra lo justo para no perder clientes.
 
-- **Por deber**. Cobra el precio justo porque es lo que debe hacer, aunque nadie llegara a enterarse.
+- Actúa por deber si le cobra lo justo porque considera que es su obligación.
 
-Desde fuera, las dos últimas acciones son idénticas. Solo la tercera tiene **valor moral**, que depende del principio por el que se actúa y no del resultado. ¿Significa esto que quien ayuda a un amigo porque lo quiere hace algo malo? No. Kant considera amable esa conducta y digna de elogio. Lo que añade es que la obligación de ayudar sigue en pie el día en que no nos apetece.
+Solo en el último caso la acción tiene valor moral. Lo que importa no son las consecuencias, sino la intención con la que se actúa.
 
-> Lo único bueno sin restricción es la buena voluntad. Una acción tiene valor moral cuando se realiza por deber, y no solo conforme al deber.
+### El imperativo categórico
 
-## El imperativo categórico
+Los mandatos que se da la voluntad pueden ser de dos clases. Los imperativos hipotéticos ordenan algo como medio para un fin: «si quieres aprobar, estudia». El imperativo categórico manda de manera incondicionada y es el propio de la moral. Kant lo expresa en varias formulaciones, entre las que destacan dos.
 
-Si la moral no puede apoyarse en nuestros deseos, sus mandatos tendrán una forma especial. «Si quieres aprobar, estudia» es un **imperativo hipotético**, que obliga solo a quien quiere aprobar. La moral manda sin condiciones, mediante un **imperativo categórico**. Kant lo formula de varias maneras.
+- Fórmula de la ley universal. «Obra solo según aquella máxima por la cual puedas querer que al mismo tiempo se convierta en ley universal».
 
-- **Ley universal**. Obra solo según una máxima que puedas querer al mismo tiempo que se convierta en ley universal.
+- Fórmula de la humanidad. Obra de tal modo que trates a la humanidad, tanto en tu persona como en la de cualquier otro, siempre como un fin y nunca solamente como un medio.
 
-- **Humanidad**. Trata a la humanidad, en tu persona y en la de cualquier otro, siempre al mismo tiempo como un fin y nunca solamente como un medio.
+Supongamos que pido dinero y prometo devolverlo, aunque sé que no lo haré. ¿Podría querer que todos hicieran lo mismo? Si todos mintieran al prometer, nadie creería en las promesas. Mi máxima no puede ser universal. Además, trato a la otra persona como un simple medio para conseguir el dinero. Las cosas tienen precio y pueden sustituirse. Las personas tienen dignidad.
 
-Supongamos que necesito dinero y prometo devolverlo sabiendo que no lo haré. ¿Podría querer que todos hicieran lo mismo cuando están en un apuro? Nadie creería ya en las promesas y la mía no serviría de nada. Quiero que los demás cumplan la regla y hacer una excepción conmigo. La segunda fórmula muestra otro aspecto del mismo engaño. Al ocultar mis intenciones, impido que la otra persona decida y me sirvo de ella como de una herramienta. Podemos pedir un servicio al panadero, porque él ha aceptado el intercambio. Lo que no podemos es tratarlo **solo** como un medio. Las cosas tienen precio, las personas tienen **dignidad**.
+La ley moral procede de la propia razón. La voluntad es, por tanto, autónoma, porque se da a sí misma la ley que obedece. Ser libre no consiste en seguir los deseos, sino en actuar según la razón.
 
-¿Y quién dicta esta ley? Si la recibiéramos de la costumbre, del miedo al castigo o de nuestros impulsos, estaríamos en la **heteronomía**. Kant sostiene que la razón se la da a sí misma. En eso consiste la **autonomía**. Ser libre no es hacer lo que nos apetece, sino poder actuar según una ley que reconocemos como propia y válida para todos.
+> La ética de Kant es formal y autónoma. Una acción tiene valor moral cuando se realiza por deber. El imperativo categórico exige máximas universalizables y prohíbe tratar a las personas solo como medios.
 
-La propuesta tiene sus dificultades. Kant llegó a defender que no debemos mentir ni siquiera al asesino que nos pregunta dónde se esconde su víctima. Muchos lectores han pensado que ahí las consecuencias importan, y otros, que sus propios principios permitían una respuesta mejor.
+## La libertad, la inmortalidad y Dios
 
-> El imperativo categórico manda sin condiciones. Exige máximas universalizables y prohíbe tratar a las personas solo como medios. Al darse a sí misma la ley, la voluntad es autónoma.
+La moral conduce a las cuestiones que el conocimiento no podía resolver. Kant llama postulados de la razón práctica a aquellas afirmaciones que no pueden demostrarse, pero que hemos de suponer para que la moral tenga pleno sentido.
 
-## Qué me cabe esperar
+- La libertad. Si no fuéramos libres, no tendría sentido exigirnos el cumplimiento del deber. Como fenómenos estamos sometidos a las leyes de la naturaleza. Como seres racionales, hemos de pensarnos libres.
 
-El deber supone que podemos cumplirlo. No tendría sentido reprochar una mentira a quien no pudo evitarla. Pero, si en la naturaleza todo tiene una causa, ¿cómo vamos a ser libres? La distinción anterior ofrece una salida. Como fenómenos, nuestros actos forman parte de la cadena de causas que estudia la ciencia. Como seres que se saben obligados, hemos de pensarnos libres. La **libertad** no se puede demostrar, pero tampoco la ciencia puede refutarla.
+- La inmortalidad del alma. La razón nos exige alcanzar la perfección moral, que no es posible en una vida limitada.
 
-Queda la tercera pregunta. Todos conocemos a personas honradas a las que les va mal. Actuar por deber no garantiza la felicidad, aunque nos hace dignos de ella. La razón aspira a que ambas coincidan algún día, y a esa unión de virtud y felicidad la llama **bien supremo**. Para poder esperarla, Kant añade otros dos supuestos. La **inmortalidad del alma** permite pensar un progreso moral sin fin, y la existencia de **Dios**, que la virtud reciba la felicidad que merece.
+- La existencia de Dios. La virtud nos hace dignos de ser felices, pero en este mundo muchas personas justas son desgraciadas. Solo Dios puede garantizar la unión de virtud y felicidad, que Kant llama bien supremo.
 
-Libertad, inmortalidad y Dios son los **postulados de la razón práctica**. No son conocimientos ni sirven de fundamento al deber, que obliga también a quien no cree. Tomás de Aquino había buscado en el orden del mundo un camino hacia Dios. En Kant, es la moral la que conduce a la religión. Las viejas cuestiones de la metafísica reaparecen como una esperanza razonable.
+Con ello responde a la tercera pregunta, ¿qué me cabe esperar? La moral no se fundamenta en la religión, pues el deber obliga también a quien no cree. Es la moral la que conduce a una fe racional.
 
-> Los postulados de la razón práctica son la libertad, la inmortalidad del alma y Dios. No pueden demostrarse, pero dan sentido al deber y a la esperanza de unir virtud y felicidad.
+Nuestra esperanza no se refiere solo a otra vida. ¿Podemos esperar también que la humanidad progrese en la historia?
 
-## Atrévete a saber
+> La libertad, la inmortalidad y la existencia de Dios son postulados de la razón práctica. No se pueden demostrar, pero la acción moral lleva a suponerlos.
 
-Una razón que examina sus límites y se da su propia ley no puede quedarse encerrada en los libros. En 1784 Kant responde en una revista a la pregunta de qué es la **Ilustración**. La define como la salida del ser humano de una minoría de edad de la que él mismo es culpable. Es menor de edad quien no se sirve de su entendimiento sin la guía de otro, y es culpable cuando lo que le falta es valor. Resulta cómodo que un libro piense por mí o que un médico decida mi dieta. Frente a ello, Kant propone un lema, _sapere aude_, «**atrévete a saber**».
+## Historia y política
 
-Para lograrlo hace falta libertad de hacer un **uso público de la razón**. Un oficial tiene que cumplir las órdenes mientras está de servicio, pero debe poder escribir, como ciudadano que se dirige a los lectores, sobre los errores del ejército. Años después, en _La paz perpetua_, llevó esta confianza a la política internacional y propuso una federación de Estados libres que pusiera fin a las guerras.
+En 1784 Kant define la Ilustración como la salida del ser humano de su culpable minoría de edad. Es menor de edad quien no se atreve a servirse de su propio entendimiento sin la guía de otro. El lema de la Ilustración es _sapere aude_, «atrévete a saber». Para lograrlo hace falta libertad para hacer un uso público de la razón, es decir, para expresarse como ciudadano ante el conjunto de los lectores.
 
-Kant no siempre estuvo a la altura de sus principios. Excluyó de la ciudadanía activa a las mujeres y a los sirvientes, por considerar que dependían de otros. Mary Wollstonecraft reclamaba en aquellos mismos años que la razón y los derechos valieran también para ellas. Podemos criticar a Kant con su propia regla, pues un principio que exceptúa a la mitad de la humanidad difícilmente será universal.
+El progreso no se produce sin conflictos. El ser humano se caracteriza por una «insociable sociabilidad». Necesita vivir con los demás y, a la vez, quiere imponerse a ellos. Esta tensión da lugar a luchas, pero también desarrolla nuestras capacidades y nos obliga a crear leyes.
 
-En la _Crítica de la razón práctica_ dejó escrito que dos cosas le llenaban el ánimo de admiración, «el cielo estrellado sobre mí y la ley moral en mí». El cielo le recordaba lo pequeños que somos en el universo que estudia la ciencia. La ley moral, que tenemos un valor que no depende de nuestro tamaño. Entre ambos caben las posibilidades y los límites de la razón. ¿Nos atrevemos nosotros a usarla sin que otro nos la dirija?
+El Estado justo es una república, en la que los ciudadanos son libres e iguales ante la ley y los poderes están separados. En _La paz perpetua_ (1795) extiende esta idea a las relaciones entre los pueblos. Del mismo modo que los individuos han salido del estado de naturaleza, los Estados deben unirse en una federación que resuelva sus conflictos mediante el derecho. La paz no es un sueño irrealizable, sino una tarea que la razón nos impone.
 
-> La Ilustración es la salida de la minoría de edad. Kant pide valor para pensar por uno mismo y libertad para hacerlo en público, aunque no extendió esa autonomía a todas las personas.
+> La Ilustración consiste en pensar por uno mismo. El progreso exige leyes justas, un Estado republicano y una federación de Estados que asegure la paz.
+
+## Valoración e influencia
+
+Kant une los dos movimientos anteriores. Acepta del empirismo que el conocimiento comienza con la experiencia y del racionalismo que contiene elementos _a priori_. Los filósofos del idealismo alemán, como Hegel, rechazaron la cosa en sí, porque consideraban contradictorio hablar de algo que no podemos conocer. Nietzsche vio en ella un resto del mundo verdadero de Platón.
+
+Su ética ha recibido otras críticas. Algunos consideran que es demasiado formal y que no ofrece orientación suficiente cuando dos deberes entran en conflicto. Los utilitaristas, como John Stuart Mill, sostienen que las consecuencias de nuestras acciones también tienen importancia moral. Kant defendió incluso que no debemos mentir a un asesino que busca a su víctima.
+
+Tampoco fue siempre coherente con la universalidad que defendía. Excluyó de la ciudadanía activa a las mujeres y a quienes dependían económicamente de otros. Mary Wollstonecraft reclamaba en esos mismos años que los derechos se extendieran a las mujeres.
+
+Su influencia llega hasta la actualidad. La idea de que las personas poseen dignidad está presente en la Declaración Universal de los Derechos Humanos. Sus propuestas sobre la paz anticiparon las organizaciones internacionales, y Habermas ha desarrollado una ética basada en el diálogo que parte de la exigencia kantiana de universalidad.
+
+> Kant realiza la síntesis de racionalismo y empirismo. Se le ha criticado el formalismo de su ética, pero su idea de la dignidad y su proyecto de paz siguen vigentes.
 
 Referencia | kant

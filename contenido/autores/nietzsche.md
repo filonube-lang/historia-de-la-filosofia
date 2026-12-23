@@ -2,134 +2,132 @@
 
 ¿Qué ocurre cuando los valores que sustentan nuestra cultura pierden su fundamento?
 
-## Una linterna a plena luz
+## Una filosofía de la vida
 
-Una mañana luminosa, un loco enciende una linterna y corre al mercado gritando que busca a Dios. En la plaza hay muchos que no creen en él y se echan a reír. ¿Se ha perdido? ¿Se ha embarcado? El loco los mira y les responde que lo hemos matado entre todos. Nadie parece entenderlo. Entonces tira la linterna al suelo y dice que ha llegado demasiado pronto.
+Friedrich Nietzsche nació en 1844 en Röcken, un pueblo de Prusia, y era hijo de un pastor luterano. Estudió filología clásica y a los veinticuatro años ya era catedrático en la Universidad de Basilea. La mala salud le obligó a abandonar la enseñanza. Vivió después entre Suiza, Italia y Francia, y escribió la mayor parte de sus obras casi en soledad. En enero de 1889 perdió la razón, y murió en 1900 en Weimar.
 
-Friedrich Nietzsche cuenta esta historia en _La gaya ciencia_. Había nacido en 1844 en Röcken, un pueblo alemán cercano a Leipzig, y era hijo de un pastor luterano. Estudió filología clásica con tanto éxito que a los veinticuatro años ya era profesor en la Universidad de Basilea. La mala salud lo obligó a dejar las clases. Vivió después de un sitio a otro, escribiendo casi en soledad, hasta que en 1889 perdió la razón. Murió en 1900.
+Entre sus libros destacan _El nacimiento de la tragedia_ (1872), _La gaya ciencia_ (1882), _Así habló Zaratustra_ (1883-1885), _Más allá del bien y del mal_ (1886) y _La genealogía de la moral_ (1887). Escribe a menudo en aforismos y con un lenguaje poético, pues desconfía de los sistemas filosóficos.
 
-A su alrededor reinaba el optimismo. El **positivismo** confiaba en que la ciencia resolvería los problemas de la humanidad y las creencias religiosas perdían fuerza. ¿Por qué el loco no se alegra? Porque los que se ríen creen que todo puede seguir igual. Ya no creen en Dios, pero siguen hablando del bien, de la verdad y del sentido de la historia como si nada hubiera pasado. ¿En qué se apoyan ahora esos valores? Para saberlo tendremos que averiguar de dónde salieron.
+En su juventud influyeron en él dos figuras. Schopenhauer consideraba que la realidad es una voluntad ciega que nos condena a desear y a sufrir, y proponía renunciar al deseo. Wagner parecía capaz de devolver al arte la fuerza de la tragedia griega. Nietzsche se alejó de ambos, porque terminó viendo en ellos signos de cansancio ante la vida.
 
-> Nietzsche escribe en una época que confía en la ciencia y abandona la fe. Advierte que los valores europeos se apoyaban en Dios y se pregunta qué queda de ellos sin ese fundamento.
+Su filosofía es vitalista. La vida es la realidad fundamental y el criterio para juzgar cualquier idea o valor. Desde este punto de vista, la cultura occidental le parece enferma, porque ha despreciado los instintos, el cuerpo y los sentidos en nombre de la razón y de otro mundo. ¿Cuándo comenzó esa enfermedad?
 
-## Apolo y Dioniso
+> Nietzsche defiende una filosofía vitalista. La vida es el criterio para valorar la cultura occidental, que considera decadente porque ha despreciado los instintos y el cuerpo.
 
-La búsqueda empieza en Grecia. Solemos imaginar a los griegos como un pueblo sereno, amante de la proporción y del mármol blanco. Nietzsche, que los conocía bien, se fijó en sus tragedias. ¿Por qué un pueblo tan feliz disfrutaba viendo sufrir a Edipo?
+## Lo apolíneo y lo dionisíaco
 
-En _El nacimiento de la tragedia_ responde que en la cultura griega había dos impulsos, a los que da el nombre de dos dioses.
+Nietzsche encuentra la respuesta en Grecia. En _El nacimiento de la tragedia_ sostiene que en la cultura griega actuaban dos impulsos opuestos.
 
-- **Apolo**. Es la medida, la forma, la claridad. Gracias a él distinguimos unas cosas de otras y a cada uno de los demás.
+- Lo apolíneo. Toma su nombre de Apolo, dios de la luz. Representa la medida, el orden, la forma, la razón y la individualidad.
 
-- **Dioniso**. Es la embriaguez, la música y el exceso. En él se borran los límites y nos sentimos parte de una vida que crea y destruye sin descanso.
+- Lo dionisíaco. Toma su nombre de Dioniso, dios del vino. Representa la embriaguez, la música, el exceso, el instinto y la unión con el conjunto de la vida.
 
-La tragedia los reunía. El coro cantaba la fuerza oscura de la vida y la escena le daba una figura hermosa. Los griegos conocían el dolor y no lo negaban. Encontraron en el arte la manera de decir que sí a la vida a pesar de todo.
+La tragedia de Esquilo y Sófocles unía ambos elementos. Los griegos conocían el dolor de la existencia y, mediante el arte, eran capaces de afirmarla.
 
-Quien rompió este equilibrio fue Sócrates. Con él se extendió la idea de que todo puede entenderse y corregirse mediante la razón, y de que el sabio es también virtuoso y feliz. Lo que no se dejaba explicar pasó a ser sospechoso.
+Este equilibrio se rompió con Sócrates. Para él, la razón puede comprenderlo todo, y basta con conocer el bien para ser virtuoso y feliz. Lo apolíneo se impuso sobre lo dionisíaco, y lo instintivo pasó a considerarse un peligro. Comienza entonces la decadencia de Occidente. Platón convirtió esta actitud en una teoría sobre la realidad.
 
-Nietzsche era entonces lector de **Schopenhauer**, para quien la realidad es una voluntad ciega que nos hace desear y sufrir sin término. Compartía el diagnóstico, pero acabó rechazando el remedio. Schopenhauer aconsejaba apagar el deseo. ¿Y si se pudiera aceptar la vida entera, con su dolor incluido?
+> La tragedia griega unía lo apolíneo, orden y medida, y lo dionisíaco, instinto y exceso. Con Sócrates se impone la razón y comienza la decadencia de la cultura occidental.
 
-> La tragedia griega unía lo apolíneo, que da forma y medida, y lo dionisíaco, que es exceso y fuerza vital. Con Sócrates la razón se impone y Occidente empieza a desconfiar de la vida.
+## Crítica de la metafísica
 
-## Palabras gastadas
+Platón dividió la realidad en dos mundos y consideró que el verdadero es el de las Ideas, inmutable y eterno. El mundo que percibimos, donde todo nace, cambia y muere, sería una copia imperfecta.
 
-Sócrates buscaba definiciones. Sus discípulos creyeron que tras ellas había realidades eternas. Nietzsche les pide que se detengan un momento en cómo se forma un concepto.
+Para Nietzsche, este dualismo es el error fundamental de la filosofía. No existe otro mundo. El llamado «mundo verdadero» es una invención, y el «mundo aparente» es el único real. ¿Por qué lo inventamos? Porque nos asustan el cambio, el sufrimiento y la muerte. En lugar de aceptar la vida tal como es, imaginamos una realidad en la que todo eso desaparece. Los filósofos han confundido, además, el orden de las cosas. Tomaron los conceptos más generales y vacíos, como el ser o la unidad, y los situaron en el origen de la realidad.
 
-No hay dos hojas iguales. Para llamar «hoja» a todas ellas hemos tenido que pasar por alto sus diferencias. El resultado es muy útil, porque sin él no podríamos hablar. Lo malo viene después, cuando olvidamos lo que hemos hecho e imaginamos que existe una hoja perfecta de la que las demás son copias. Los conceptos, escribe Nietzsche, son **metáforas** que se han desgastado con el uso, como esas monedas que han perdido el dibujo y ya solo parecen metal.
+Frente a Platón, Nietzsche elogia a Heráclito, que comprendió que la realidad es devenir. El dualismo reaparece, según él, en el cristianismo, al que llama «platonismo para el pueblo», y también en Kant, cuando distingue entre el fenómeno y la cosa en sí.
 
-Tampoco conocemos desde ninguna parte. Un botánico, un pintor y un leñador miran el mismo árbol y cada uno ve lo que su interés le permite ver. A esta tesis la llamamos **perspectivismo**. No existe un ojo que mire sin estar en algún lugar.
+Si no existe una realidad inmutable, ¿qué sucede con la verdad?
 
-¿Significa eso que todas las opiniones valen lo mismo? Nietzsche no dice tal cosa. Cuantos más ojos sepamos emplear para mirar algo, afirma, más completa será nuestra idea de ello. Una interpretación puede ser más rica, más honrada o más favorable a la vida que otra. Lo que no puede es presentarse como la única. Hay quien le ha objetado que, si todo es interpretación, también lo será el perspectivismo. Él lo sabía, y escribió que, si alguien se lo reprochaba, tanto mejor.
+> El dualismo platónico inventa un mundo verdadero por miedo al devenir. Para Nietzsche solo existe este mundo cambiante, que perciben los sentidos.
 
-> Los conceptos son metáforas útiles que hemos tomado por verdades eternas. Según el perspectivismo, todo conocimiento parte de un punto de vista, pero unas perspectivas son mejores que otras.
+## Epistemología
 
-## El mundo inventado
+La filosofía tradicional entendía la verdad como la correspondencia entre nuestros conceptos y la realidad. Nietzsche considera que los conceptos no pueden captar una realidad que cambia sin cesar.
 
-La hoja perfecta nos resulta conocida. **Platón** había sostenido que las cosas que vemos cambian y perecen, mientras que las Ideas permanecen siempre idénticas. Esa era para él la verdadera realidad. Nietzsche considera este **dualismo** el gran error de la filosofía.
+Un concepto se forma cuando pasamos por alto las diferencias. No existen dos hojas iguales, pero utilizamos la misma palabra para todas. Después olvidamos cómo hemos llegado a ella y creemos que existe una hoja ideal de la que las demás son copias. El lenguaje es, en su origen, metafórico. Las verdades son «ilusiones de las que se ha olvidado que lo son», metáforas que se han gastado con el uso.
 
-¿Por qué preferimos lo que no cambia? No hay ninguna demostración de que lo eterno sea mejor que lo pasajero. Una flor no es menos hermosa porque se marchite. Detrás de esa preferencia Nietzsche descubre el miedo. Nos asustan el cambio, la enfermedad y la muerte, e inventamos un mundo en el que no existan. Después lo comparamos con el nuestro, y es el nuestro el que sale perdiendo.
+¿Por qué las necesitamos? Porque son útiles para vivir. Necesitamos ordenar y simplificar la realidad para orientarnos y convivir. El error consiste en tomar esa utilidad por una verdad absoluta. La crítica alcanza también a la ciencia positivista, que cree limitarse a describir hechos, cuando siempre los interpreta.
 
-El **cristianismo** habría llevado esta idea a todo el mundo. Es, en sus palabras, «platonismo para el pueblo». El cielo ocupa el lugar de las Ideas, y la vida presente se convierte en una sala de espera. También Kant, al hablar de una cosa en sí que no podemos conocer, conservaría una sombra de ese otro mundo.
+No hay, por tanto, un conocimiento desde ningún lugar. Todo conocimiento se realiza desde una perspectiva, que depende de nuestras necesidades y de nuestra forma de vida. Esta teoría se conoce como perspectivismo. No significa que todas las interpretaciones tengan el mismo valor. Cuantas más perspectivas consideremos, más completa será nuestra comprensión, y algunas favorecen la vida mientras que otras la debilitan.
 
-Frente a todos ellos, Nietzsche da la razón a **Heráclito**. Solo existe este mundo, el que nace y muere, el del cuerpo y los sentidos. Pero si el otro es una invención, ¿qué pasa con las normas que se dictaban en su nombre?
+Si las verdades absolutas tienen un origen humano, quizá suceda lo mismo con los valores morales.
 
-> Platón y el cristianismo oponen un mundo verdadero y eterno al mundo sensible. Para Nietzsche ese otro mundo es una invención nacida del miedo al devenir, y sirve para despreciar la vida.
+> Los conceptos son metáforas útiles que se han tomado por verdades absolutas. Según el perspectivismo, todo conocimiento es una interpretación desde una determinada perspectiva.
 
-## La genealogía de la moral
+## Crítica de la moral
 
-Los filósofos habían discutido cómo fundamentar la moral. Daban por supuesto que la compasión o la humildad eran buenas. Nietzsche pregunta otra cosa. ¿Cuál es el valor de esos valores? Para responder investiga su origen, igual que un filólogo rastrea la historia de una palabra. A ese método lo llama **genealogía**.
+Los filósofos habían intentado fundamentar la moral, pero no habían puesto en duda el valor de sus normas. Nietzsche propone investigar cuándo y por qué surgieron nuestros valores. Este método, que rastrea su origen histórico y psicológico, se llama genealogía. Con él descubre dos tipos de moral.
 
-Encuentra dos formas distintas de valorar.
+- Moral de señores. Es la de quienes se sienten fuertes y afirman la vida. Llaman bueno a lo noble, lo poderoso y lo creador, y malo a lo vulgar y lo débil. Nietzsche la encuentra en los héroes de Homero.
 
-- **Moral de señores**. El noble empieza por sí mismo. Se siente fuerte, orgulloso, capaz, y a eso lo llama «bueno». Lo «malo» es solo lo vulgar, lo que no está a su altura. Así valoraban los héroes de Homero.
+- Moral de esclavos. Es la de quienes no pueden actuar y reaccionan contra los fuertes. Llaman malvado al poderoso y bueno al humilde, al obediente y al que sufre.
 
-- **Moral de esclavos**. El débil empieza por el otro. Sufre un poder al que no puede hacer frente y lo llama «malvado». Bueno será, por oposición, quien no se le parezca, el humilde, el paciente, el que perdona.
+El origen de la segunda es el resentimiento, el odio de quien no puede vengarse y lo hace mediante los valores. En _La genealogía de la moral_, Nietzsche lo ilustra con los corderos que consideran malvadas a las aves de presa y se tienen por buenos porque no son como ellas. Presentan como mérito lo que solo es incapacidad.
 
-Lo ilustra con una fábula. Los corderos dicen que las aves de rapiña son malvadas y que, por tanto, un cordero es bueno. Es natural que piensen así. Pero convierten en mérito lo que no pueden evitar, como si el cordero hubiera elegido no tener garras. A ese rencor de quien no puede actuar y se venga con los valores Nietzsche lo llama **resentimiento**. La rebelión, sostiene, comenzó con los sacerdotes del antiguo Israel y triunfó con el cristianismo.
+La inversión de los valores comenzó, según él, con el judaísmo y triunfó con el cristianismo. Este ha convertido en virtudes la compasión, la humildad y la obediencia, y en pecado los instintos. Los impulsos que no pueden expresarse hacia fuera se vuelven contra uno mismo y producen la mala conciencia o sentimiento de culpa.
 
-¿Quiere decir que toda persona humilde es una resentida? La genealogía pregunta por la fuerza que hay detrás de una conducta. Dos personas renuncian a vengarse. Una lo hace porque está por encima de la ofensa. La otra, porque no se atreve, y llama perdón a su miedo. Desde fuera no las distinguiríamos.
+Nietzsche considera que la democracia y el socialismo son herederos de esta moral, porque defienden la igualdad y rechazan lo excepcional. Los llama por ello moral del rebaño.
 
-Marx había buscado el origen de la moral en los intereses de clase. Nietzsche lo busca en los impulsos y en la forma de vida. Por eso Paul Ricoeur los reunió, junto a Freud, entre los **maestros de la sospecha**.
+Ahora bien, estos valores se apoyaban en la creencia en Dios. ¿Qué ocurre si esa creencia desaparece?
 
-> La genealogía investiga el origen de los valores. La moral de señores nace de la afirmación de uno mismo y la de esclavos, del resentimiento, que llama malvado al fuerte y virtud a la debilidad.
+> La genealogía investiga el origen de los valores. La moral de señores afirma la vida. La moral de esclavos nace del resentimiento y ha triunfado con el cristianismo.
 
-## La muerte de Dios
+## La muerte de Dios y el nihilismo
 
-Podemos volver ya con el loco. «**Dios ha muerto**» no es un argumento contra la existencia de Dios. Es un diagnóstico. La creencia que sostenía la verdad, la moral y la esperanza de Europa ha dejado de ser creíble, y la hemos hecho caer nosotros. La propia moral cristiana, que exigía ser veraces, nos enseñó a no aceptar mentiras y terminó por volverse contra ella.
+En _La gaya ciencia_, un loco llega a una plaza con una linterna encendida en pleno día y anuncia: «Dios ha muerto. Y nosotros lo hemos matado». Quienes lo escuchan no creen en Dios y se ríen de él. No comprenden la importancia del acontecimiento.
 
-Es como quitar la piedra que sujeta un arco. Durante un instante todo sigue en su sitio. A lo que viene después Nietzsche lo llama **nihilismo**, la situación en la que los valores más altos pierden su valor y falta respuesta a la pregunta «¿para qué?». Hay varias maneras de vivirla.
+La expresión no es un argumento contra la existencia de Dios. Es un diagnóstico de la cultura europea. Dios representaba el fundamento de la verdad, de la moral y del sentido de la vida. La ciencia y la crítica ilustrada lo han hecho increíble, pero los europeos pretenden conservar los valores que dependían de él.
 
-- **Nihilismo pasivo**. Es el cansancio de quien concluye que nada merece la pena y busca solo que no le duela.
+La consecuencia es el nihilismo, la situación en la que los valores supremos pierden su valor y la vida parece carecer de sentido. Puede vivirse de dos maneras.
 
-- **Nihilismo activo**. Es la fuerza de quien derriba lo que ya no se sostiene para dejar sitio a algo nuevo.
+- Nihilismo pasivo. Es el de quien se resigna, pierde la voluntad y busca solo evitar el dolor. Su figura es el «último hombre», que se conforma con la comodidad.
 
-Cabe además no enterarse. Zaratustra describe al **último hombre**, que ha cambiado las preguntas por la comodidad. No quiere mandar ni obedecer, porque ambas cosas son molestas. Tiene su pequeño placer para el día y otro para la noche, cuida mucho su salud y dice que ha inventado la felicidad. La gente de la plaza, al oírlo, pide que la conviertan en ese último hombre.
+- Nihilismo activo. Es el de quien destruye los valores caducos para poder crear otros nuevos.
 
-> La muerte de Dios es la pérdida del fundamento de los valores de Occidente. El nihilismo puede ser pasivo, si lleva a la resignación, o activo, si destruye lo viejo para poder crear.
+En cierto sentido, el nihilismo es anterior a la muerte de Dios. Platón y el cristianismo ya habían negado el valor de este mundo al situar la verdad en otro. El nihilismo activo ofrece, en cambio, una oportunidad. ¿Sobre qué base podrían crearse nuevos valores?
 
-## Voluntad de poder
+> La muerte de Dios es la pérdida del fundamento de los valores occidentales. Conduce al nihilismo, que puede ser pasivo, si se resigna, o activo, si prepara nuevos valores.
 
-Si no hay un mundo superior que nos dicte lo que vale, los valores tendrán que salir de la propia vida. ¿Y qué es la vida? No es, dice Nietzsche, el simple deseo de conservarse. Una planta que atraviesa el asfalto, un músico que repite mil veces un pasaje, un pueblo que impone sus costumbres. En todos ellos hay una fuerza que quiere crecer, vencer resistencias y dar forma. La llama **voluntad de poder**.
+## Una nueva afirmación de la vida
 
-No debemos reducirla a la ambición de mandar. La forma que más admira es la de quien se domina a sí mismo y crea algo. Tampoco debemos endulzarla. Nietzsche escribe que vivir es, en lo esencial, apropiarse de lo ajeno y someter lo más débil, y no se escandaliza por ello.
+La propuesta de Nietzsche se articula en torno a varios conceptos relacionados entre sí.
 
-Con este criterio propone una **transvaloración de los valores**. Será bueno lo que aumente la fuerza de la vida y malo lo que la empobrezca. No se trata de cambiar las etiquetas y llamar virtud a la crueldad. Hay que volver a preguntar, ante cada valor, si nace de la abundancia o del miedo.
+### La voluntad de poder
 
-La consecuencia es incómoda. Nietzsche no cree que todos los seres humanos valgan lo mismo, y ve en la democracia y el socialismo una herencia del cristianismo que pone a todos al nivel del rebaño. Kant pedía que nuestras máximas pudieran valer para cualquiera. A Nietzsche le parece sospechoso todo lo que vale para cualquiera.
+La vida no busca solo conservarse. Quiere crecer, superar resistencias y crear formas nuevas. A este impulso lo llama voluntad de poder. No equivale sin más al deseo de dominar a otros. Su expresión más elevada es el dominio de uno mismo y la creación, como la del artista. Sin embargo, Nietzsche no oculta que la vida incluye también la lucha y la jerarquía. Los intérpretes discuten si se trata de una teoría sobre toda la realidad o solo sobre la vida y la psicología humana.
 
-> La voluntad de poder es el impulso de la vida a crecer, superarse y dar forma, y no solo a dominar. La transvaloración juzga los valores según fortalezcan o debiliten la vida.
+A partir de ella propone una transvaloración de los valores. Hay que considerar bueno lo que aumenta la vida y malo lo que la debilita.
 
-## Camello, león y niño
+### El superhombre
 
-¿Cómo se llega a crear valores? En _Así habló Zaratustra_, el espíritu pasa por tres transformaciones.
+En _Así habló Zaratustra_, el espíritu pasa por tres transformaciones.
 
-- **El camello** se arrodilla para que lo carguen. Lleva sobre sí los deberes que ha recibido y está orgulloso de poder con ellos.
+- El camello carga con los deberes que otros le han impuesto.
 
-- **El león** se enfrenta a un dragón en cuyas escamas brilla «tú debes». Le responde «yo quiero» y conquista la libertad. Pero sabe decir que no y todavía no sabe para qué.
+- El león se rebela y dice «yo quiero», pero todavía no es capaz de crear valores nuevos.
 
-- **El niño** juega, olvida y empieza de nuevo. Es capaz de decir que sí y de inventar las reglas de su juego.
+- El niño juega, olvida y vuelve a empezar. Es capaz de afirmar y de crear.
 
-El niño anuncia al **superhombre**. La palabra se presta a confusión. No es un héroe con poderes, ni una raza, ni un tirano. Es quien ha superado la moral recibida y da a la tierra el sentido que antes se buscaba en el cielo. El ser humano, dice Zaratustra, es una cuerda tendida entre el animal y el superhombre, un puente y no una meta. Nietzsche no afirma que haya existido ninguno.
+El niño anuncia al superhombre, el ser humano que ha aceptado la muerte de Dios, crea sus propios valores y permanece «fiel a la tierra». No se trata de una raza superior ni de un ser con poderes extraordinarios. Es un ideal hacia el que dirigirse, pues el ser humano es «un puente y no una meta».
 
-> El espíritu pasa de cargar con los valores (camello) a rechazarlos (león) y a crearlos (niño). El superhombre es quien crea sus valores y permanece fiel a la tierra.
+### El eterno retorno
 
-## ¿Volverías a vivirlo?
+Imaginemos que un demonio nos anuncia que tendremos que vivir nuestra vida infinitas veces, exactamente igual, con cada dolor y cada alegría. ¿Nos desesperaríamos o lo celebraríamos? Esta es la idea del eterno retorno. Se opone al tiempo lineal del cristianismo, que espera la salvación al final de la historia.
 
-Queda la prueba más difícil. Supongamos que un demonio se te acerca una noche y te anuncia que tendrás que vivir esta vida otra vez, e innumerables veces más. No habrá nada nuevo. Volverán cada alegría y cada dolor, en el mismo orden, y también esta noche y este demonio. ¿Maldecirías al que te habla o le dirías que nunca has oído nada más divino?
+En algunas notas Nietzsche la presentó como una teoría sobre el universo. En sus obras funciona sobre todo como una prueba. Solo quien ama su vida puede querer que se repita. Esta aceptación completa se llama _amor fati_, amor al destino. No consiste en resignarse, sino en afirmar la existencia sin desear que nada hubiera sido distinto.
 
-Es la idea del **eterno retorno**. En algunas notas Nietzsche intentó presentarla como una teoría sobre el universo, y se ha discutido mucho si lo es. En sus libros funciona sobre todo como una prueba. El cristianismo entiende el tiempo como un camino que lleva a un final donde todo será compensado. Aquí no hay compensación. Cada instante carga con todo su peso, porque es para siempre.
+> La voluntad de poder es el impulso de la vida a crecer y crear. El superhombre crea sus propios valores y es capaz de querer el eterno retorno de su vida.
 
-A quien puede contestar que sí le pertenece el **_amor fati_**, el amor al destino. No consiste en resignarse a lo que pasa, como quien soporta la lluvia. Consiste en no querer que nada hubiera sido de otro modo. Ahí reencontramos a los griegos de la tragedia, que conocían el dolor y aun así decían que sí.
+## Valoración e influencia
 
-> El eterno retorno plantea si querríamos repetir nuestra vida idéntica infinitas veces. Es una prueba de la afirmación de la vida, y quien la supera alcanza el amor fati, el amor al propio destino.
+Cuando Nietzsche enfermó, su hermana Elisabeth, que compartía ideas nacionalistas y antisemitas, controló sus manuscritos. Con ellos se publicó _La voluntad de poder_, una selección de notas que él no había preparado para la imprenta. Más tarde los nazis se apropiaron de su figura. Nietzsche había criticado con dureza el nacionalismo alemán y a los antisemitas de su tiempo, aunque algunas de sus expresiones sobre el judaísmo resultan ofensivas.
 
-## Leer a Nietzsche con cuidado
+Esto no elimina los aspectos problemáticos de su pensamiento. Rechazó la igualdad y la democracia, y escribió sobre las mujeres con desprecio. Podemos preguntarle también si la compasión procede siempre del resentimiento. Y, si cada uno crea sus valores, ¿desde dónde criticar a quien elige hacer daño?
 
-Cuando Nietzsche enfermó, su hermana Elisabeth, casada con un conocido antisemita, se hizo cargo de sus papeles. Con ellos preparó una obra que él no había terminado, _La voluntad de poder_, y retocó algunas cartas. Años después, los nazis lo presentaron como un precursor. Sus libros dicen algo distinto. Nietzsche se burló del nacionalismo alemán y despreció el antisemitismo, que fue una de las razones de su ruptura con Wagner.
+La comparación con otros autores muestra su originalidad. Frente a Platón, afirma que solo existe el mundo sensible. Frente a Kant, rechaza una ley moral universal. Coincide con Marx en sospechar de las ideas dominantes, pero Marx busca su origen en los intereses económicos de clase, mientras que Nietzsche lo busca en los instintos y en la fuerza o debilidad de quienes las crean.
 
-Eso no lo vuelve inofensivo. Su rechazo de la igualdad y su elogio de la jerarquía están en los textos que él mismo publicó, y también lo que escribió sobre las mujeres. Podemos preguntarle si la compasión nace siempre de la debilidad o si a veces es la forma más alta de la fuerza. Y, si cada uno crea sus valores, ¿con qué derecho criticaríamos los de quien decide hacer daño?
+Su influencia se extiende al existencialismo, a Foucault, que recogió el método genealógico, y al pensamiento posmoderno, que comparte su desconfianza hacia las verdades absolutas.
 
-Quizá la mejor manera de leerlo sea aplicarle su propio método. Dejar que sospeche de nosotros y sospechar también de él. El loco del mercado llegó demasiado pronto. Nosotros, que llevamos más de un siglo oyendo su grito, todavía tenemos que decidir en qué apoyamos lo que nos importa.
-
-> Nietzsche fue manipulado por su hermana y por el nazismo, aunque rechazó el nacionalismo y el antisemitismo. Su crítica de la igualdad y de la compasión sigue siendo discutible y exige una lectura crítica.
+> Nietzsche fue manipulado por su hermana y por el nazismo, aunque su crítica de la igualdad sigue siendo discutible. Influyó en el existencialismo, en Foucault y en la posmodernidad.
 
 Referencia | nietzsche

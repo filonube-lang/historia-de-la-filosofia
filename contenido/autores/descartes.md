@@ -2,138 +2,156 @@
 
 ¿Podemos encontrar una verdad absolutamente indudable?
 
-## Un edificio sin cimientos
+## La búsqueda de un fundamento
 
-René Descartes nació en 1596 en La Haye, una pequeña localidad francesa que hoy lleva su nombre. Estudió con los jesuitas en La Flèche, uno de los mejores colegios de Europa. Al terminar, según cuenta en el _Discurso del método_, se encontró lleno de dudas. Había leído a los grandes autores y no hallaba en la filosofía una sola cuestión que no se siguiera discutiendo. ¿Cómo era posible que los hombres más inteligentes llevaran siglos sin ponerse de acuerdo?
+René Descartes nació en 1596 en La Haye, una localidad francesa que hoy lleva su nombre. Estudió con los jesuitas en el colegio de La Flèche, sirvió en varios ejércitos y viajó por Europa. Después se estableció en Holanda, donde encontró la tranquilidad y la tolerancia que necesitaba para escribir. Sus obras principales son el _Discurso del método_ (1637), las _Meditaciones metafísicas_ (1641), los _Principios de la filosofía_ (1644) y _Las pasiones del alma_ (1649). Murió en Estocolmo en 1650, adonde había acudido invitado por la reina Cristina de Suecia.
 
-Las matemáticas, en cambio, le gustaban por la certeza y la evidencia de sus razonamientos. Quien demuestra que los ángulos de un triángulo suman dos rectos no necesita convencer a nadie con su autoridad. Basta con que los demás sigan los pasos de la demostración.
+Vivió en una época de crisis. La Reforma protestante había dividido a los cristianos y la nueva astronomía había puesto en duda la imagen del universo que se enseñaba desde Aristóteles. Muchos concluían, como los escépticos, que no podemos estar seguros de nada.
 
-Era, además, una época en la que se tambaleaban creencias muy antiguas. La Tierra había dejado de ser el centro del universo y la Reforma había dividido a los cristianos. Si durante tanto tiempo nos habíamos equivocado en asuntos tan importantes, ¿de qué podíamos estar seguros? Descartes compara sus conocimientos con un edificio levantado sobre malos cimientos. De poco serviría arreglar una pared. Hay que llegar hasta la roca y volver a construir. Pero ¿cómo se construye con seguridad?
+Descartes había admirado en el colegio la certeza de las matemáticas. La filosofía, en cambio, llevaba siglos discutiendo las mismas cuestiones sin llegar a un acuerdo. Comparó sus conocimientos con un edificio levantado sobre malos cimientos. De nada serviría reparar una pared. Había que derribarlo y construirlo de nuevo sobre una base firme.
 
-> Descartes admira la certeza de las matemáticas y lamenta que en la filosofía todo se siga discutiendo. Se propone reconstruir el saber desde un fundamento seguro.
+Es el iniciador del racionalismo, corriente que considera que la razón es la fuente principal del conocimiento verdadero y toma las matemáticas como modelo del saber. Pero, para reconstruir el edificio del saber, necesitamos saber cómo proceder. ¿Qué método debemos seguir?
+
+> Ante la crisis del saber de su época, Descartes busca un fundamento seguro. Es el iniciador del racionalismo y toma como modelo la certeza de las matemáticas.
 
 ## El método
 
-Todos tenemos la capacidad de distinguir lo verdadero de lo falso. Si llegamos a conclusiones tan distintas es porque no conducimos nuestros pensamientos por el mismo camino. Necesitamos, por tanto, un **método**. Descartes lo resume en cuatro reglas inspiradas en la manera de razonar de los matemáticos.
+Todos los seres humanos poseen la razón, a la que Descartes llama también buen sentido. Si llegamos a conclusiones distintas es porque no la utilizamos de la misma manera. Un método es un conjunto de reglas ciertas y fáciles que nos impiden tomar lo falso por verdadero.
 
-- **Evidencia**. Aceptar como verdadero solo lo que se presente a la mente con claridad y distinción. Debemos evitar la precipitación, que es juzgar antes de tiempo, y la prevención, que es juzgar desde nuestros prejuicios.
+La razón actúa mediante dos operaciones. La intuición es la captación inmediata de una verdad simple, sin ninguna duda. La deducción es el paso ordenado de unas verdades a otras que se siguen necesariamente de ellas. A partir de ellas Descartes propone cuatro reglas.
 
-- **Análisis**. Dividir cada problema en partes más sencillas.
+- Evidencia. Aceptar como verdadero solo lo que se presente a la mente con claridad y distinción. Hay que evitar la precipitación y los prejuicios.
 
-- **Síntesis**. Avanzar en orden desde lo más simple hasta lo más complejo.
+- Análisis. Dividir cada problema en partes tan simples como sea posible.
 
-- **Enumeración**. Revisar todos los pasos para asegurarnos de no haber olvidado nada.
+- Síntesis. Avanzar en orden desde lo más simple hasta lo más complejo.
 
-Pensemos en un problema de geometría. Lo descomponemos, resolvemos primero lo más fácil, enlazamos los resultados y repasamos la solución. En ese recorrido intervienen dos operaciones de la razón. Mediante la **intuición** captamos de una vez una verdad sencilla. Mediante la **deducción** pasamos de unas verdades a otras. La cadena entera será firme si lo es su primer eslabón. ¿Existe una verdad tan evidente que pueda ocupar ese lugar?
+- Enumeración. Revisar todos los pasos para asegurarse de no haber omitido nada.
 
-> El método consta de cuatro reglas: evidencia, análisis, síntesis y enumeración. La intuición capta verdades simples y la deducción las enlaza. Falta encontrar la primera.
+Una idea es clara cuando está presente y manifiesta a la mente. Es distinta cuando no la confundimos con ninguna otra. La claridad y la distinción serán el criterio de verdad.
 
-## La duda
+Puesto que la razón es una, el método ha de ser válido para todas las ciencias. Descartes compara el saber con un árbol. Las raíces son la metafísica, el tronco es la física y las ramas que salen de él son las demás ciencias, sobre todo la mecánica, la medicina y la moral.
 
-Para averiguarlo, Descartes decide poner a prueba todo lo que creía saber. No necesita demostrar que sus creencias son falsas. Le basta con encontrar en ellas un motivo de duda para dejarlas, de momento, en suspenso. Tampoco tiene que revisarlas una a una, pues si caen los cimientos caerá lo que se apoya en ellos. En la primera de las _Meditaciones metafísicas_ lo hace en tres pasos.
+Si queremos que el árbol sea firme, debemos comenzar por las raíces. Hemos de encontrar una primera verdad evidente de la que puedan deducirse las demás. ¿Existe alguna?
 
-- **Los sentidos**. Un palo recto parece doblado dentro del agua. Si los sentidos nos han engañado alguna vez, no sería prudente confiar en ellos por completo.
+> El método consta de cuatro reglas: evidencia, análisis, síntesis y enumeración. El criterio de verdad es la claridad y la distinción. El saber es único, como un árbol cuyas raíces son la metafísica.
 
-- **El sueño**. Quizá me engañe una torre lejana, pero ¿cómo voy a dudar de que estoy aquí, sentado junto al fuego? Sin embargo, otras veces he soñado que lo estaba mientras dormía en mi cama. ¿Y si ahora también estuviera soñando?
+## Epistemología
 
-- **El genio maligno**. Dormido o despierto, dos y tres suman cinco. ¿Y si un ser poderoso y astuto me hiciera equivocarme cada vez que hago esa suma? Descartes no afirma que exista. Mientras no pueda descartarlo, ni siquiera las matemáticas quedan a salvo.
+Para encontrar la primera verdad, Descartes decide poner en duda todo lo que creía saber. No tiene que demostrar que sus creencias sean falsas. Le basta con hallar un motivo de duda para no apoyarse en ellas. La duda alcanza tres niveles.
 
-Los escépticos se habían servido de argumentos parecidos para suspender el juicio. Descartes persigue lo contrario. Su duda es **metódica**, es decir, un instrumento provisional para alcanzar la certeza. Quien vacía un cesto de manzanas para separar las podridas no pretende quedarse sin fruta. Pero, una vez vaciado el cesto, ¿queda algo?
+- Los sentidos. Nos engañan algunas veces, como cuando vemos doblado un palo recto dentro del agua. No es prudente confiar por completo en quien nos ha engañado alguna vez.
 
-> La duda metódica alcanza a los sentidos, al mundo que percibimos y a las matemáticas. Es universal, pero provisional: su finalidad es encontrar algo indudable.
+- La distinción entre la vigilia y el sueño. En los sueños creemos vivir situaciones que no son reales. ¿Cómo podemos estar seguros de que el mundo que percibimos no es un sueño?
 
-## La primera certeza
+- La hipótesis del genio maligno. Las verdades matemáticas parecen ciertas incluso en sueños. Pero podría existir un ser muy poderoso que nos hiciera equivocarnos siempre, incluso al sumar dos y tres.
 
-Supongamos que el genio maligno emplea todo su poder en engañarme. Para que pueda hacerlo, yo tengo que existir. Puedo equivocarme en todo lo que pienso, pero no en que existo mientras lo pienso. En el _Discurso del método_ Descartes lo expresa con una frase célebre, «**pienso, luego existo**» (_cogito, ergo sum_). En las _Meditaciones_ dirá que la proposición «yo soy, yo existo» es verdadera siempre que la pronuncio o la concibo.
+Esta duda no es la de los escépticos. Es universal, porque alcanza a todos los conocimientos, pero es metódica, porque se utiliza como instrumento para llegar a la certeza. Es también teórica, y no debe aplicarse a la conducta.
 
-Agustín de Hipona había respondido a los escépticos de una forma muy parecida, «si me equivoco, existo». Agustín buscaba en su interior una verdad que lo condujera hasta Dios. Descartes busca el primer principio sobre el que reconstruir todo el saber. El punto de partida de la filosofía pasa a ser el **sujeto** que piensa.
+### La primera verdad
 
-¿Qué sé de mí en este momento? Todavía no puedo asegurar que tenga manos u ojos. Sé que soy **una cosa que piensa**. Y pensar significa aquí dudar, entender, afirmar, negar, querer, imaginar y sentir. Puede que el fuego que creo ver no exista, pero es cierto que me parece verlo.
+Aunque un genio maligno me engañe en todo, tengo que existir para que pueda engañarme. Mientras dudo, pienso, y mientras pienso, existo. «Pienso, luego existo» (_cogito, ergo sum_) es la primera verdad. No se obtiene mediante un razonamiento, sino por intuición. Resiste cualquier duda y muestra en qué consiste la certeza. La percibimos de forma clara y distinta, y servirá de modelo para reconocer las demás.
 
-Alguien podría objetar que conocemos mejor las cosas que tocamos. Descartes nos invita a observar un trozo de cera recién sacado de la colmena. Huele a flores, está duro y frío, tiene un color y una forma. Al acercarlo al fuego pierde el olor, se ablanda, se calienta y cambia de forma. Nada de lo que percibían los sentidos permanece y, sin embargo, decimos que es la misma cera. La reconocemos, por tanto, con el entendimiento. Y cada vez que juzgo que la cera existe, con más razón tengo que existir yo, que la juzgo.
+Agustín había empleado un argumento parecido contra los escépticos. En Descartes se convierte en el primer principio de la filosofía. Con ello el punto de partida deja de ser la realidad exterior y pasa a ser el sujeto. Por eso se le considera el padre de la filosofía moderna.
 
-> Mientras pienso, existo. Esta es la primera verdad, captada por intuición. De mí solo sé, por ahora, que soy una cosa que piensa.
+¿Qué soy yo, que existo? De momento solo puedo afirmar que soy una cosa que piensa. Pensar incluye dudar, entender, afirmar, negar, querer, imaginar y sentir. Puede que el árbol que veo no exista, pero es indudable que me parece verlo.
 
-## Las ideas
+### Las ideas
 
-Ya tenemos la roca que buscábamos. El problema es que en ella solo cabe uno. Sé que existo y que tengo ideas, pero ¿hay algo fuera de mi mente? Quien no lograra salir de aquí quedaría encerrado en el **solipsismo**. No podemos recurrir a los sentidos, porque siguen bajo sospecha. Solo nos queda examinar lo que encontramos en nuestro interior, las ideas.
+El pensamiento contiene ideas. Descartes distingue tres clases según su origen.
 
-- **Adventicias**. Parecen venir de fuera, como la idea de un árbol.
+- Adventicias. Parecen proceder del exterior, como la idea de árbol.
 
-- **Facticias**. Las fabrica la imaginación combinando otras, como la idea de una sirena.
+- Facticias. Las construye la imaginación a partir de otras, como la idea de sirena.
 
-- **Innatas**. La mente las encuentra en sí misma, como la de Dios. El recién nacido no piensa ya en ellas. Tiene la capacidad de descubrirlas usando su razón.
+- Innatas. No proceden de los sentidos ni de la imaginación. La razón las encuentra en sí misma, como las ideas de perfección o de triángulo.
 
-Tener la idea de una sirena no hace que haya sirenas. Y la del árbol podría proceder de un sueño. ¿Habrá alguna idea que yo no haya podido producir por mí mismo?
+El sujeto está seguro de tener ideas, pero no de que les corresponda algo fuera de su mente. Si no pudiéramos ir más allá, quedaríamos encerrados en el solipsismo, es decir, en la afirmación de que solo existe el propio yo. ¿Hay alguna idea que nos permita salir de nosotros mismos? Para responder tenemos que pasar a la metafísica.
 
-> El yo que piensa corre el riesgo de quedar encerrado en sus ideas. Descartes las clasifica en adventicias, facticias e innatas y busca una que remita a algo exterior.
+> La duda metódica conduce a la primera verdad: «pienso, luego existo». El sujeto se descubre como una cosa que piensa y encuentra en sí ideas adventicias, facticias e innatas.
 
-## La existencia de Dios
+## Metafísica
 
-Entre las ideas innatas hay una que destaca, la de un ser infinito y perfecto. ¿De dónde puede proceder? Descartes ofrece tres argumentos.
+Entre las ideas innatas se encuentra la de un ser infinito y perfecto. A partir de ella, Descartes demuestra la existencia de Dios mediante tres argumentos.
 
-- **La causa de la idea de infinito**. En una causa debe haber, al menos, tanta realidad como en su efecto. Yo dudo y me equivoco, soy un ser finito. Difícilmente podría ser el origen de la idea de lo infinito. Tiene que haberla puesto en mí un ser que lo sea, como el artesano que deja su marca en la obra.
+- Argumento de la causa de la idea de infinito. La causa de una idea ha de tener al menos tanta realidad como lo que la idea representa. Yo soy finito, luego no puedo ser la causa de la idea de infinito. Tiene que haberla puesto en mí un ser infinito.
 
-- **La causa de mi existencia**. Si me hubiera creado a mí mismo, me habría dado todas las perfecciones que conozco y me faltan. Tampoco tengo el poder de mantenerme en la existencia de un instante a otro. Dependo, pues, de otro ser.
+- Argumento de la causa de mi existencia. Si yo me hubiera creado a mí mismo, me habría dado todas las perfecciones que me faltan. Mi existencia depende, por tanto, de un ser perfecto.
 
-- **El argumento ontológico**. No podemos concebir un triángulo cuyos ángulos no sumen dos rectos. Del mismo modo, no podemos concebir a un ser sumamente perfecto al que le falte la existencia. Descartes recupera así, a su manera, un argumento de Anselmo de Canterbury.
+- Argumento ontológico. La existencia es una perfección. Un ser sumamente perfecto tiene que existir, del mismo modo que un triángulo ha de tener tres ángulos. Descartes recupera así, con cambios, el argumento de Anselmo.
 
-Estos argumentos fueron discutidos desde el principio. ¿Tenemos realmente una idea positiva de lo infinito, o solo negamos los límites de lo que conocemos? Hume dirá que formamos la idea de Dios aumentando sin límite cualidades que encontramos en nosotros. Kant objetará que la existencia no es una propiedad más, que pueda añadirse a un concepto. Para Descartes, sin embargo, aquí se decide todo. Si Dios existe, el genio maligno pierde su lugar.
+La existencia de Dios tiene una función decisiva en el sistema. Un ser perfecto no puede engañarnos, porque el engaño es una imperfección. Queda descartado el genio maligno, y Dios se convierte en garantía de que lo que concebimos con claridad y distinción es verdadero.
 
-> La idea de un ser infinito no puede proceder de un ser finito, que tampoco se ha dado a sí mismo la existencia. El argumento ontológico deduce la existencia de Dios de su perfección.
+Si Dios no nos engaña, ¿por qué nos equivocamos? El error nace de la relación entre dos facultades. El entendimiento es limitado, mientras que la voluntad puede afirmar o negar cualquier cosa. Nos equivocamos cuando juzgamos sobre algo que todavía no comprendemos con claridad. El error es, por tanto, responsabilidad nuestra.
 
-## La verdad y el error
+### Las tres sustancias
 
-Engañar es una imperfección. Un Dios perfecto no puede haberme dado una razón que se equivoque incluso cuando la uso bien. Puedo confiar, por tanto, en lo que concibo con claridad y distinción. Las matemáticas quedan recuperadas.
+Descartes define la sustancia como aquello que existe de tal modo que no necesita de ninguna otra cosa para existir. En sentido estricto, solo Dios cumple esta definición. En un sentido más amplio, son también sustancias las que únicamente necesitan de Dios. Cada una posee un atributo que constituye su esencia.
 
-Surge entonces la dificultad contraria. Si Dios no me engaña, ¿por qué me equivoco tantas veces? Descartes responde comparando dos facultades. Mi **entendimiento** es limitado, mientras que mi **voluntad** puede afirmar o negar cualquier cosa. Veo a lo lejos una silueta y aseguro que es mi amigo. He juzgado más de lo que veía. El error procede de ese mal uso de la libertad, y está en mi mano evitarlo si suspendo el juicio hasta ver con claridad.
+- Sustancia infinita (_res infinita_). Es Dios, y su atributo es la infinitud o perfección.
 
-¿Es sólida esta construcción? Un lector de las _Meditaciones_, el teólogo Antoine Arnauld, señaló una dificultad que hoy llamamos **círculo cartesiano**. Para demostrar que Dios existe, Descartes confía en lo que concibe con claridad y distinción. Pero ¿no era Dios quien garantizaba esa confianza? Descartes contestó que no podemos dudar de una evidencia mientras la tenemos presente. Dios garantiza que sigamos confiando en ella cuando solo recordamos haberla demostrado. Todavía hoy se discute si esta respuesta es suficiente.
+- Sustancia pensante (_res cogitans_). Es el alma, y su atributo es el pensamiento.
 
-> Un Dios perfecto no engaña, y por eso podemos confiar en lo claro y distinto. Nos equivocamos cuando la voluntad afirma más de lo que el entendimiento comprende.
+- Sustancia extensa (_res extensa_). Son los cuerpos, y su atributo es la extensión.
 
-## El mundo como máquina
+¿Cómo sabemos que existen los cuerpos? Tenemos una fuerte inclinación a creer que nuestras sensaciones proceden de ellos. Dios, que no nos engaña, no permitiría que esa inclinación fuera falsa sin darnos un medio para corregirla. Recuperamos así el mundo exterior. ¿Es tal como lo percibimos?
 
-Queda por recuperar el mundo. Tengo sensaciones que no dependen de mi voluntad, pues siento el calor del fuego aunque no quiera. Y tengo una fuerte inclinación a creer que proceden de cuerpos exteriores. Si no hubiera tales cuerpos, Dios me habría dado una inclinación engañosa y ningún medio para corregirla. Luego los cuerpos existen.
+> La idea de infinito permite demostrar la existencia de Dios, que garantiza la verdad de lo claro y distinto. Existen tres sustancias: la infinita, la pensante y la extensa.
 
-Ahora bien, eso no significa que sean tal como los percibo. ¿Está el dolor en la aguja que me pincha? Nadie diría algo así. Entonces, ¿por qué decimos que el calor está en el fuego o el rojo en la manzana? De los cuerpos conocemos con claridad lo que puede medirse, es decir, la extensión, la figura y el movimiento. Más tarde se llamará a estas propiedades **cualidades primarias**, y al color, el olor o el sabor, que dependen de quien percibe, **cualidades secundarias**.
+## Física
 
-Una naturaleza hecha de extensión y movimiento puede explicarse como un reloj, por el empuje de unas piezas sobre otras. Este **mecanicismo** prescinde de los fines que Aristóteles veía en los seres naturales. También el cuerpo humano y los animales funcionan como máquinas. ¿Podría entonces una máquina muy perfecta hacerse pasar por una persona? Descartes cree que la descubriríamos al conversar con ella, porque no sabría responder con sentido a todo lo que le dijéramos. ¿Seguiría pensando hoy lo mismo?
+La veracidad de Dios garantiza solamente lo que conocemos con claridad y distinción. En los cuerpos hay que distinguir dos tipos de cualidades.
 
-> La veracidad de Dios garantiza que existen los cuerpos. Su esencia es la extensión, y la naturaleza funciona como un mecanismo que puede estudiarse matemáticamente.
+- Cualidades primarias. Son la extensión, la figura y el movimiento. Pueden medirse y pertenecen realmente a los cuerpos.
 
-## El alma y el cuerpo
+- Cualidades secundarias. Son el color, el olor, el sabor o el sonido. Dependen de nuestra manera de percibir.
 
-Podemos completar ahora la respuesta que dejamos a medias. Al principio solo sabía que era una cosa que piensa. Puedo concebir con claridad mi pensamiento sin extensión y mi cuerpo sin pensamiento. Lo que puede concebirse por separado, razona Descartes, Dios puede hacerlo existir por separado. Alma y cuerpo son, por tanto, realidades distintas. Esta posición se conoce como **dualismo**.
+Descartes lo muestra con el ejemplo de un trozo de cera. Al acercarlo al fuego cambian su olor, su color, su forma y su dureza. Sin embargo, juzgamos que es la misma cera. No la conocemos, por tanto, con los sentidos, sino con el entendimiento, que la concibe como algo extenso.
 
-Descartes llama **sustancia** a lo que no necesita de otra cosa para existir. En sentido estricto solo Dios lo cumple. En un sentido más amplio también son sustancias las cosas que únicamente necesitan de Dios.
+Como los cuerpos son solo extensión en movimiento, la naturaleza puede explicarse mediante las matemáticas. Es una gran máquina, comparable a un reloj, en la que todo sucede por el contacto y el empuje de unas partes sobre otras. Esta concepción se denomina mecanicismo y abandona las causas finales de Aristóteles. En este mundo material todo está determinado por leyes. También los animales y el cuerpo humano funcionan como máquinas.
 
-- La **_res infinita_** es Dios.
+¿Significa esto que tampoco nosotros somos libres? La respuesta depende de qué seamos.
 
-- La **_res cogitans_** es el alma, cuyo atributo es el pensamiento.
+> El mundo material es extensión y movimiento, y funciona como una máquina sometida a leyes. Solo las cualidades primarias pertenecen realmente a los cuerpos.
 
-- La **_res extensa_** son los cuerpos, cuyo atributo es la extensión.
+## Antropología
 
-Gracias a esta distinción el alma escapa a las leyes de la máquina y podemos ser libres. Pero la separación no encaja del todo con lo que vivimos. Un piloto ve que su barco se ha dañado. Yo no me limito a ver que mi cuerpo está herido, me duele. Alma y cuerpo están tan unidos que forman un solo todo.
+El ser humano está compuesto de dos sustancias distintas, alma y cuerpo. Podemos concebir con claridad el alma sin el cuerpo y el cuerpo sin el alma. Por tanto, cada uno puede existir sin el otro. Esta posición se conoce como dualismo antropológico y recuerda a la de Platón. Se aparta, en cambio, del hilemorfismo de Aristóteles y de Tomás de Aquino, para quienes alma y cuerpo forman una única sustancia.
 
-En 1643 la princesa Isabel de Bohemia le escribió para plantearle la pregunta más difícil. Si para mover un cuerpo hay que empujarlo, ¿cómo puede moverlo un alma que no tiene extensión ni puede tocarlo? Descartes acabó reconociendo que la unión se comprende mejor en la vida diaria que en la meditación. En _Las pasiones del alma_ situó en la glándula pineal el lugar donde el alma actúa principalmente sobre el cuerpo. Señalar dónde ocurre no explica, sin embargo, cómo ocurre. El problema pasó a sus sucesores. Spinoza defenderá que hay una sola sustancia y que pensamiento y extensión son atributos suyos.
+La distinción permite a Descartes defender la libertad y la inmortalidad del alma. El cuerpo está sometido a las leyes de la mecánica. El alma, que no es material, escapa a ellas y puede ser libre.
 
-> Alma y cuerpo son sustancias distintas, pero en nosotros están estrechamente unidas. Isabel de Bohemia planteó la dificultad de explicar cómo se influyen.
+Pero el dualismo crea también un problema. Si quiero levantar el brazo, el brazo se levanta. Si me hiero, siento dolor. El alma no está en el cuerpo solo como un piloto en su barco, sino estrechamente unida a él. ¿Cómo pueden influirse dos sustancias que no tienen nada en común? Esta dificultad, que le planteó en sus cartas la princesa Isabel de Bohemia, se conoce como problema de la comunicación de las sustancias.
 
-## Vivir mientras se busca
+Descartes respondió que el alma actúa sobre el cuerpo principalmente en la glándula pineal, situada en el cerebro. Sin embargo, indicar dónde se relacionan no explica cómo lo hacen. Spinoza intentará resolverlo al afirmar que existe una única sustancia, de la que el pensamiento y la extensión son atributos.
 
-Volvamos al edificio. Quien derriba su casa para reconstruirla necesita otra donde alojarse mientras duran las obras. Podemos suspender el juicio sobre la existencia del mundo, pero no podemos dejar de actuar hasta tener la respuesta. ¿Cómo vivir entretanto? En el _Discurso del método_ Descartes propone una **moral provisional**.
+Si el alma es libre, tendrá que decidir cómo actuar. ¿Qué debemos hacer mientras no hayamos completado el edificio del saber?
 
-- Obedecer las leyes y costumbres del país y seguir las opiniones más moderadas.
+> El ser humano está formado por un alma libre e inmaterial y un cuerpo que funciona como una máquina. El dualismo plantea el problema de cómo se relacionan ambas sustancias.
 
-- Ser firme en las decisiones una vez tomadas. Un viajero perdido en el bosque saldrá antes si camina siempre en la misma dirección que si cambia de rumbo a cada paso.
+## Ética
+
+Podemos suspender el juicio en la teoría, pero no podemos dejar de actuar. Quien derriba su casa necesita otra en la que alojarse mientras construye la nueva. Por ello Descartes propone una moral provisional, cuyas reglas principales son las siguientes.
+
+- Obedecer las leyes y costumbres del propio país y seguir las opiniones más moderadas.
+
+- Ser firme en las decisiones que se hayan tomado, aunque sean dudosas. Un viajero perdido en un bosque debe caminar siempre en la misma dirección.
 
 - Intentar vencerse a sí mismo antes que a la fortuna, y cambiar los propios deseos antes que el orden del mundo.
 
-Descartes esperaba algo más. Imaginó el saber como un árbol cuyas raíces son la metafísica y cuyo tronco es la física. De sus ramas, la mecánica, la medicina y la moral, recogemos los frutos. No llegó a escribir esa moral definitiva. En _Las pasiones del alma_ dejó, con todo, una indicación. La virtud principal es la **generosidad**, que consiste en saber que lo único que nos pertenece de verdad es el buen uso de nuestra libertad y en tener la firme decisión de usarla bien.
+A estas reglas añade el propósito de dedicar la vida a cultivar la razón y avanzar en el conocimiento de la verdad.
 
-¿Encontró Descartes una verdad absolutamente indudable? El «pienso, luego existo» parece resistir. Más discutido es que desde él se pueda recuperar todo lo demás. Pero tras Descartes ya no bastará con que algo se haya creído siempre. Cada uno tendrá que preguntarse si lo ve con claridad y, mientras no sea así, tener la prudencia de no afirmarlo.
+Descartes no llegó a escribir la moral definitiva que debía coronar el árbol del saber. En _Las pasiones del alma_ explica que las pasiones no son malas en sí mismas, pero la voluntad, guiada por la razón, debe aprender a dirigirlas. La virtud más importante es la generosidad, que consiste en saber que lo único que verdaderamente nos pertenece es nuestra libertad y en tener la firme decisión de usarla bien.
 
-> Mientras se busca la certeza hay que actuar, y para ello sirve la moral provisional. La generosidad consiste en la firme decisión de usar bien la propia libertad.
+> La moral provisional permite actuar mientras se busca la certeza. La razón debe dirigir las pasiones, y la generosidad consiste en la decisión de usar bien la libertad.
+
+## Valoración e influencia
+
+El sistema de Descartes recibió objeciones desde el principio. Antoine Arnauld señaló la que hoy llamamos círculo cartesiano. Para demostrar que Dios existe, Descartes se apoya en ideas claras y distintas, pero después afirma que es Dios quien garantiza la verdad de esas ideas. Descartes contestó que no podemos dudar de una evidencia mientras la tenemos presente, y que Dios garantiza las que recordamos haber demostrado. Todavía se discute si la respuesta es suficiente.
+
+Los empiristas criticaron otros aspectos de su filosofía. Locke negó que existan ideas innatas. Hume sostuvo que, al examinar nuestro interior, encontramos percepciones que se suceden, pero no un yo permanente. Kant rechazó el argumento ontológico, porque la existencia no es una perfección que pueda añadirse a un concepto.
+
+Su influencia ha sido, a pesar de ello, enorme. Situó al sujeto en el centro de la filosofía y abrió la discusión moderna sobre el conocimiento. Spinoza y Leibniz desarrollaron el racionalismo, y Kant intentó más tarde unirlo con el empirismo. La relación entre la mente y el cuerpo, que él planteó en términos tan claros, sigue siendo un problema para la filosofía y para la ciencia.
+
+> Se le han criticado el círculo cartesiano, las ideas innatas y el dualismo. Con él, el sujeto se convierte en el punto de partida de la filosofía moderna.
 
 Referencia | descartes
