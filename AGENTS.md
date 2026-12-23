@@ -7,6 +7,14 @@
 - Antes de editar, comprueba el estado actual de GitHub y las modificaciones locales. El propietario también edita en GitHub. Si hay cambios simultáneos, consérvalos. No publiques una copia antigua ni fuerces la rama.
 - Estas pautas recogen las decisiones de diseño y edición actuales. Atiende las nuevas preferencias del usuario cuando cambien.
 
+## Segundo cerebro y búsqueda en internet
+
+- Al investigar, crear, revisar o ampliar contenido filosófico, consulta tanto la biblioteca privada como internet, incluso si encuentras una respuesta suficiente en la primera fuente. Para cambios exclusivamente técnicos o de presentación no hace falta investigar.
+- Busca `09 SEGUNDO CEREBRO` en la raíz de OneDrive de trabajo (`%OneDriveCommercial%` o la carpeta `OneDrive - *` del perfil de Windows). Lee `INSTRUCCIONES.md` y `CATALOGO.md`, revisa las notas de `Investigaciones/` y consulta los pasajes pertinentes de `Fuentes/`. Localízalos por autor y asunto, pues la numeración de los libros y la web puede diferir.
+- Busca en internet textos originales en ediciones fiables y estudios académicos. Prioriza recursos como Stanford Encyclopedia of Philosophy e Internet Encyclopedia of Philosophy. Para la PAU verifica el curso y la convocatoria en fuentes oficiales valencianas. Para cuestiones de actualidad comprueba las fechas de los hechos y de publicación.
+- Contrasta lo encontrado con el material del proyecto. Distingue las palabras del autor, las interpretaciones y las conclusiones propias. Explica las discrepancias y documenta las referencias en la propuesta al profesor (edición y página o sección, enlaces y fecha de consulta). Si alguna fuente resulta inaccesible, indícalo y continúa con las disponibles.
+- Mantén la biblioteca fuera de GitHub. No envíes documentos, notas ni datos privados a servicios externos. Formula las búsquedas con términos públicos y evita incluir rutas personales en los materiales publicados.
+
 ## Qué archivo editar
 
 Lee `contenido/LEEME.md` para conocer los formatos. Usa UTF-8 y conserva tildes, párrafos, citas, cursivas y numeración. Cuando la tarea sea de presentación, conserva el texto y su orden.
