@@ -684,7 +684,7 @@ def generar_esquemas_interactivos(mapas):
     destino = RAIZ / "apps" / "esquemas-interactivos"
     destino.mkdir(parents=True, exist_ok=True)
     base = RAIZ / "plantillas"
-    plantilla = leer(base / "esquema.html")
+    plantilla = leer_plantilla("esquema.html")
     plantilla = plantilla.replace("{{LECTOR}}", leer(base / "esquema.js"))
     plantilla = plantilla.replace("{{NOTAS}}", leer(base / "notas-esquema.css"))
     bibliotecas = leer(base / "markmap.json").replace("<", "\\u003c")
