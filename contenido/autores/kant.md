@@ -148,7 +148,7 @@ Nuestra esperanza no se refiere solo a otra vida. ¿Podemos esperar también que
 
 En 1784 Kant define la Ilustración como la salida del ser humano de su culpable minoría de edad. Es menor de edad quien no se atreve a servirse de su propio entendimiento sin la guía de otro. El lema de la Ilustración es _sapere aude_, «atrévete a saber». Para lograrlo hace falta libertad para hacer un uso público de la razón, es decir, para expresarse como ciudadano ante el conjunto de los lectores.
 
-El progreso no se produce sin conflictos. El ser humano se caracteriza por una «insociable sociabilidad». Necesita vivir con los demás y, a la vez, quiere imponerse a ellos. Esta tensión da lugar a luchas, pero también desarrolla nuestras capacidades y nos obliga a crear leyes.
+El progreso no se produce sin conflictos. El ser humano se caracteriza por una «insociable sociabilidad» (_Idea para una historia universal en sentido cosmopolita_, cuarto principio). Necesita vivir con los demás y, a la vez, quiere imponerse a ellos. Esta tensión da lugar a luchas, pero también desarrolla nuestras capacidades y nos obliga a crear leyes.
 
 El Estado justo es una república, en la que los ciudadanos son libres e iguales ante la ley y los poderes están separados. En _La paz perpetua_ (1795) extiende esta idea a las relaciones entre los pueblos. Del mismo modo que los individuos han salido del estado de naturaleza, los Estados deben unirse en una federación que resuelva sus conflictos mediante el derecho. La paz no es un sueño irrealizable, sino una tarea que la razón nos impone.
 
