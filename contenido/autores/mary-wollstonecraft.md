@@ -76,7 +76,7 @@ Esta exigencia moral se extiende a la familia. Wollstonecraft no rechaza el matr
 
 Si la educación ha causado el problema, también ha de formar parte de la solución. Wollstonecraft propone un sistema nacional de enseñanza con las siguientes características.
 
-- Pública y gratuita. Debe establecerla el Estado, y en los primeros años han de asistir juntos ricos y pobres.
+- Pública. Debe establecerla el Estado. De los cinco a los nueve años ha de ser gratuita, y a ella han de asistir juntos ricos y pobres.
 
 - Mixta. Niños y niñas deben estudiar y jugar juntos, para que aprendan a tratarse como iguales.
 
@@ -84,7 +84,7 @@ Si la educación ha causado el problema, también ha de formar parte de la soluc
 
 - Diurna. Los niños asisten a la escuela y vuelven a casa, de modo que se combinan la educación familiar y la convivencia con los compañeros.
 
-A partir de los nueve años, quienes vayan a ejercer un oficio recibirían una formación distinta de la de los más capacitados o con más recursos, aunque en ambos casos continuaría siendo en buena parte mixta. En este punto su propuesta conserva las diferencias de clase.
+A partir de los nueve años, quienes vayan a ejercer un oficio recibirían una formación distinta de la de los más capacitados o con más recursos, aunque en ambos casos continuaría siendo en buena parte mixta. En este punto su propuesta conserva las diferencias de clase. Además, las niñas destinadas a un oficio pasarían la tarde aparte, aprendiendo costura y otras labores.
 
 La finalidad de la educación no es adquirir adornos para agradar en sociedad. Consiste en fortalecer el cuerpo, formar el corazón y conseguir la independencia. Pero, aunque una mujer tenga instrucción, ¿podrá ser independiente si las leyes y la economía se lo impiden?
 

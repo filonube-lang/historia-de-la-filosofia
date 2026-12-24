@@ -22,7 +22,7 @@ La razón actúa mediante dos operaciones. La intuición es la captación inmedi
 
 - Evidencia. Aceptar como verdadero solo lo que se presente a la mente con claridad y distinción. Hay que evitar la precipitación y los prejuicios.
 
-- Análisis. Dividir cada problema en partes tan simples como sea posible.
+- Análisis. Dividir cada dificultad en tantas partes como sea posible y necesario para resolverla mejor.
 
 - Síntesis. Avanzar en orden desde lo más simple hasta lo más complejo.
 
