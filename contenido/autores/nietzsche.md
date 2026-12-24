@@ -18,15 +18,15 @@ Su filosofía es vitalista. La vida es la realidad fundamental y el criterio par
 
 Nietzsche encuentra la respuesta en Grecia. En _El nacimiento de la tragedia_ sostiene que en la cultura griega actuaban dos impulsos opuestos.
 
-- Lo apolíneo. Toma su nombre de Apolo, dios de la luz. Representa la medida, el orden, la forma, la razón y la individualidad.
+- Lo apolíneo. Toma su nombre de Apolo, dios de la luz. Representa la medida, el orden, la forma y la individualidad.
 
 - Lo dionisíaco. Toma su nombre de Dioniso, dios del vino. Representa la embriaguez, la música, el exceso, el instinto y la unión con el conjunto de la vida.
 
-La tragedia de Esquilo y Sófocles unía ambos elementos. Los griegos conocían el dolor de la existencia y, mediante el arte, eran capaces de afirmarla.
+La tragedia de Esquilo y Sófocles unía ambos elementos. El sufrimiento que expresaba la música del coro adquiría una forma visible en los personajes y en la acción que se desarrollaba en escena. Los griegos conocían el dolor de la existencia y, mediante el arte, eran capaces de afirmarla.
 
-Este equilibrio se rompió con Sócrates. Para él, la razón puede comprenderlo todo, y basta con conocer el bien para ser virtuoso y feliz. Lo apolíneo se impuso sobre lo dionisíaco, y lo instintivo pasó a considerarse un peligro. Comienza entonces la decadencia de Occidente. Platón convirtió esta actitud en una teoría sobre la realidad.
+¿Qué ocurre cuando se exige que el espectador pueda comprender y justificar racionalmente cuanto sucede en escena? En _El nacimiento de la tragedia_, Nietzsche ve en el teatro de Eurípides la influencia de Sócrates, para quien la razón puede comprenderlo todo y basta con conocer el bien para ser virtuoso y feliz. Al imponerse esa exigencia se rompe la unión de lo apolíneo y lo dionisíaco que daba fuerza a la tragedia. Nietzsche sitúa aquí el comienzo de la decadencia de Occidente. Platón convirtió aquella confianza en la razón en una teoría sobre la realidad.
 
-> La tragedia griega unía lo apolíneo, orden y medida, y lo dionisíaco, instinto y exceso. Con Sócrates se impone la razón y comienza la decadencia de la cultura occidental.
+> La tragedia griega unía lo apolíneo, orden y medida, y lo dionisíaco, instinto y exceso. Según Nietzsche, la exigencia socrática de que todo resulte comprensible para la razón rompe esa unión y da inicio a la decadencia de la cultura occidental.
 
 ## Crítica de la metafísica
 
@@ -64,7 +64,9 @@ Los filósofos habían intentado fundamentar la moral, pero no habían puesto en
 
 El origen de la segunda es el resentimiento, el odio de quien no puede vengarse y lo hace mediante los valores. En _La genealogía de la moral_, Nietzsche lo ilustra con los corderos que consideran malvadas a las aves de presa y se tienen por buenos porque no son como ellas. Presentan como mérito lo que solo es incapacidad.
 
-La inversión de los valores comenzó, según él, con el judaísmo y triunfó con el cristianismo. Este ha convertido en virtudes la compasión, la humildad y la obediencia, y en pecado los instintos. Los impulsos que no pueden expresarse hacia fuera se vuelven contra uno mismo y producen la mala conciencia o sentimiento de culpa.
+La inversión de los valores comenzó, según él, con el judaísmo y triunfó con el cristianismo. Este ha convertido en virtudes la compasión, la humildad y la obediencia, y en pecado los instintos.
+
+Ahora bien, ¿cuándo empieza el ser humano a atormentarse a sí mismo? Nietzsche sitúa el origen de la mala conciencia mucho antes del cristianismo. Al vivir en una sociedad que les impide descargar hacia fuera ciertos impulsos, los seres humanos los vuelven contra sí mismos. Más tarde, la interpretación cristiana de la deuda como culpa ante Dios intensifica ese tormento.
 
 Nietzsche considera que la democracia y el socialismo son herederos de esta moral, porque defienden la igualdad y rechazan lo excepcional. Los llama por ello moral del rebaño.
 

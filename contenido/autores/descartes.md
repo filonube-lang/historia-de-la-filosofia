@@ -44,13 +44,13 @@ Para encontrar la primera verdad, Descartes decide poner en duda todo lo que cre
 
 - La distinción entre la vigilia y el sueño. En los sueños creemos vivir situaciones que no son reales. ¿Cómo podemos estar seguros de que el mundo que percibimos no es un sueño?
 
-- La hipótesis del genio maligno. Las verdades matemáticas parecen ciertas incluso en sueños. Pero podría existir un ser muy poderoso que nos hiciera equivocarnos siempre, incluso al sumar dos y tres.
+- La hipótesis del genio maligno. Las verdades matemáticas parecen ciertas incluso en sueños. Pero ¿y si estuviera hecho de tal modo que me equivocara hasta al sumar dos y tres? Para mantener viva esta duda y evitar que la costumbre me lleve a aceptar lo de siempre, imaginaré que un genio muy poderoso emplea toda su habilidad en engañarme.
 
 Esta duda no es la de los escépticos. Es universal, porque alcanza a todos los conocimientos, pero es metódica, porque se utiliza como instrumento para llegar a la certeza. Es también teórica, y no debe aplicarse a la conducta.
 
 ### La primera verdad
 
-Aunque un genio maligno me engañe en todo, tengo que existir para que pueda engañarme. Mientras dudo, pienso, y mientras pienso, existo. «Pienso, luego existo» (_cogito, ergo sum_), que leemos en la cuarta parte del _Discurso del método_, es la primera verdad. No se obtiene mediante un razonamiento, sino por intuición. Resiste cualquier duda y muestra en qué consiste la certeza. La percibimos de forma clara y distinta, y servirá de modelo para reconocer las demás.
+Aunque un genio maligno me engañe en todo, tengo que existir para que pueda engañarme. Mientras dudo, pienso, y mientras pienso, existo. En la cuarta parte del _Discurso del método_, Descartes expresa en francés esta primera verdad, que traducimos como «pienso, luego existo» y que suele citarse en latín como _cogito, ergo sum_. No se obtiene mediante un razonamiento, sino por intuición. Resiste cualquier duda y muestra en qué consiste la certeza. La percibimos de forma clara y distinta, y servirá de modelo para reconocer las demás.
 
 Agustín había empleado un argumento parecido contra los escépticos. En Descartes se convierte en el primer principio de la filosofía. Con ello el punto de partida deja de ser la realidad exterior y pasa a ser el sujeto. Por eso se le considera el padre de la filosofía moderna.
 
@@ -66,7 +66,7 @@ El pensamiento contiene ideas. Descartes distingue tres clases según su origen.
 
 - Innatas. No proceden de los sentidos ni de la imaginación. La razón las encuentra en sí misma, como las ideas de perfección o de triángulo.
 
-El sujeto está seguro de tener ideas, pero no de que les corresponda algo fuera de su mente. Si no pudiéramos ir más allá, quedaríamos encerrados en el solipsismo, es decir, en la afirmación de que solo existe el propio yo. ¿Hay alguna idea que nos permita salir de nosotros mismos? Para responder tenemos que pasar a la metafísica.
+El sujeto está seguro de tener ideas, pero todavía ignora si les corresponde algo fuera de su mente. Una cosa es que, de momento, solo tenga certeza de mi existencia y otra muy distinta afirmar que solo existo yo. Esta última posición se llama solipsismo. ¿Hay alguna idea que nos permita salir de la duda sobre lo que existe fuera de nosotros? Para responder tenemos que pasar a la metafísica.
 
 > La duda metódica conduce a la primera verdad: «pienso, luego existo». El sujeto se descubre como una cosa que piensa y encuentra en sí ideas adventicias, facticias e innatas.
 
@@ -76,7 +76,7 @@ Entre las ideas innatas se encuentra la de un ser infinito y perfecto. A partir 
 
 - Argumento de la causa de la idea de infinito. La causa de una idea ha de tener al menos tanta realidad como lo que la idea representa. Yo soy finito, luego no puedo ser la causa de la idea de infinito. Tiene que haberla puesto en mí un ser infinito.
 
-- Argumento de la causa de mi existencia. Si yo me hubiera creado a mí mismo, me habría dado todas las perfecciones que me faltan. Mi existencia depende, por tanto, de un ser perfecto.
+- Argumento de la causa de mi existencia. ¿Qué hace que siga existiendo ahora? Haber existido hace un instante no basta para explicarlo. Si tuviera el poder de darme el ser y conservarme por mí mismo, me habría dado también las perfecciones que me faltan. La causa de la que dependo ha de explicar, además, que yo posea la idea de un ser infinito. Descartes concluye que esa causa es Dios.
 
 - Argumento ontológico. La existencia es una perfección. Un ser sumamente perfecto tiene que existir, del mismo modo que un triángulo ha de tener tres ángulos. Descartes recupera así, con cambios, el argumento de Anselmo.
 
@@ -96,7 +96,7 @@ Descartes define la sustancia como aquello que existe de tal modo que no necesit
 
 ¿Cómo sabemos que existen los cuerpos? Tenemos una fuerte inclinación a creer que nuestras sensaciones proceden de ellos. Dios, que no nos engaña, no permitiría que esa inclinación fuera falsa sin darnos un medio para corregirla. Recuperamos así el mundo exterior. ¿Es tal como lo percibimos?
 
-> La idea de infinito permite demostrar la existencia de Dios, que garantiza la verdad de lo claro y distinto. Existen tres sustancias: la infinita, la pensante y la extensa.
+> La idea de infinito permite demostrar la existencia de Dios, que garantiza la verdad de lo claro y distinto. Solo la sustancia infinita existe con absoluta independencia. Las sustancias creadas, pensantes o extensas, dependen de Dios.
 
 ## Física
 

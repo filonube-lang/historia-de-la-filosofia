@@ -62,7 +62,7 @@ Ahora bien, todo esto supone que Dios existe. ¿Puede demostrarse?
 
 Anselmo de Canterbury había propuesto el argumento que más tarde se llamará ontológico. Dios es aquello mayor que lo cual nada puede pensarse. Si existiera solo en el pensamiento, podríamos pensar algo mayor, que existiera también en la realidad. Luego Dios existe. Tomás rechaza este argumento, porque de una idea no puede deducirse la existencia real.
 
-La demostración ha de ser _a posteriori_, es decir, partir de los efectos que conocemos por los sentidos y remontarse hasta su causa. Tomás propone cinco vías. Todas siguen una estructura parecida. Parten de un hecho de la experiencia, aplican el principio de causalidad, afirman que la serie de causas no puede ser infinita y concluyen que existe un primer principio al que llamamos Dios.
+La demostración ha de ser _a posteriori_, es decir, partir de los efectos que conocemos por los sentidos y remontarse hasta su causa. Tomás propone cinco vías para demostrar la existencia de Dios. En las tres primeras explica por qué, en cada caso, la serie de dependencias que examina no puede prolongarse hasta el infinito. Las dos últimas parten de los grados de perfección y del orden que observamos en la naturaleza.
 
 - Vía del movimiento. Todo lo que se mueve es movido por otro. Debe existir un primer motor inmóvil.
 
@@ -138,13 +138,13 @@ La ley natural contiene, sin embargo, principios muy generales. Para organizar l
 
 Para Agustín, el Estado era sobre todo un remedio para las consecuencias del pecado. Tomás sigue a Aristóteles. El ser humano es social por naturaleza y habría vivido en sociedad aunque no hubiera pecado. El Estado tiene, por tanto, un valor propio, y su finalidad es el bien común.
 
-La ley positiva o humana concreta la ley natural. Esta nos manda, por ejemplo, proteger la vida, pero no establece a qué velocidad pueden circular los vehículos. La ley humana es justa cuando busca el bien común, procede de una autoridad legítima y reparte las cargas de forma equitativa. Si contradice la ley natural, no es propiamente una ley, sino una corrupción de la ley, y no obliga en conciencia. A veces, sin embargo, puede ser prudente cumplirla para evitar males mayores.
+La ley positiva o humana concreta la ley natural. Esta nos manda, por ejemplo, proteger la vida, pero no establece a qué velocidad pueden circular los vehículos. La ley humana es justa cuando busca el bien común, procede de una autoridad legítima y reparte las cargas de forma equitativa. Si contradice la ley natural, no es propiamente una ley, sino una corrupción de la ley, y no obliga en conciencia. A veces, sin embargo, puede ser prudente cumplirla para evitar males mayores. Hay, sin embargo, un límite. Si manda hacer algo contrario a la ley divina, nunca debe obedecerse.
 
 En cuanto a las formas de gobierno, Tomás recoge la clasificación aristotélica y considera que la monarquía es la que mejor asegura la unidad y la paz. Para evitar que se convierta en tiranía, recomienda moderarla con elementos de aristocracia y de participación popular.
 
 El Estado es autónomo en los asuntos temporales. No obstante, puesto que el fin último del ser humano es sobrenatural, debe subordinarse a la Iglesia en lo que afecta a la salvación.
 
-> El Estado es una institución natural que busca el bien común. La ley humana debe derivar de la ley natural, y la que la contradice no obliga en conciencia.
+> El Estado es una institución natural que busca el bien común. Una ley humana injusta no obliga en conciencia, aunque a veces convenga cumplirla para evitar un mal mayor. Si contradice la ley divina, debe desobedecerse.
 
 ## Valoración e influencia
 

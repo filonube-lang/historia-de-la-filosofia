@@ -32,7 +32,7 @@ El conocimiento se expresa en juicios. Según la relación entre el sujeto y el 
 
 Según su relación con la experiencia, pueden ser también de dos tipos.
 
-- _A posteriori_. Dependen de la experiencia y son particulares y contingentes.
+- _A posteriori_. Dependen de la experiencia. Podemos generalizar a partir de lo observado, pero la experiencia por sí sola no garantiza que algo suceda necesariamente y sin excepción.
 
 - _A priori_. No dependen de la experiencia y son universales y necesarios.
 
@@ -46,7 +46,7 @@ El conocimiento es, por tanto, el resultado de dos elementos. La materia, que so
 
 ### La sensibilidad
 
-La sensibilidad es la capacidad de recibir impresiones. Todo lo que percibimos lo situamos en el espacio y en el tiempo. No los hemos obtenido de la experiencia, porque para tener cualquier experiencia ya los necesitamos. Podemos imaginar un espacio sin objetos, pero no un objeto exterior que no ocupe un espacio. Espacio y tiempo son, pues, las formas _a priori_ de la sensibilidad.
+La sensibilidad es la capacidad de recibir impresiones. Los objetos exteriores se nos presentan en el espacio y en el tiempo. En cambio, nuestros pensamientos se suceden en el tiempo sin que tenga sentido situar uno a la izquierda de otro. El espacio es la forma del sentido externo y el tiempo, la del sentido interno. Como las representaciones de las cosas exteriores son también estados de nuestra mente, el tiempo se aplica a todos los fenómenos. Podemos imaginar un espacio sin objetos, pero no un objeto exterior que no ocupe un espacio. Espacio y tiempo son, pues, las formas _a priori_ de la sensibilidad.
 
 Esto explica que las matemáticas sean una ciencia. La geometría se apoya en el espacio y la aritmética, en el tiempo. Sus leyes se cumplen en todo lo que podemos percibir, porque solo podemos percibirlo en esas formas.
 
@@ -54,17 +54,17 @@ Esto explica que las matemáticas sean una ciencia. La geometría se apoya en el
 
 Percibir no es todavía comprender. El entendimiento piensa los objetos mediante conceptos. Algunos son empíricos, como el de perro. Otros son conceptos puros o categorías, que el entendimiento posee _a priori_. Kant enumera doce, entre las que destacan la sustancia y la causalidad.
 
-Esta es su respuesta a Hume. Es cierto que no percibimos la conexión necesaria entre la causa y el efecto. Sin embargo, no procede de la costumbre. La causalidad es una categoría que el entendimiento aplica a los fenómenos para poder comprenderlos. Por eso la física es posible como ciencia, y sabemos _a priori_ que todo lo que sucede tiene una causa, aunque cada causa concreta haya que descubrirla mediante la investigación.
+Esta es su respuesta a Hume. Es cierto que no percibimos la conexión necesaria entre la causa y el efecto. Sin embargo, no procede de la costumbre. La causalidad es una categoría que el entendimiento aplica a los fenómenos para poder comprenderlos. Por eso la física es posible como ciencia, y sabemos _a priori_ que todo lo que sucede tiene una causa, aunque cada causa concreta haya que descubrirla mediante la investigación. Así, al estudiar la caída de una piedra damos por supuesto que obedece a una regla causal. Para saber cuánto tarda en llegar al suelo desde nuestra ventana tendremos que medirlo o disponer de datos empíricos que permitan calcularlo.
 
 La sensibilidad y el entendimiento se necesitan mutuamente. «Los pensamientos sin contenido son vacíos; las intuiciones sin conceptos son ciegas» (_Crítica de la razón pura_, A 51 / B 75). Si las categorías solo pueden aplicarse a lo que recibimos por los sentidos, ¿qué ocurre con aquello que está más allá de toda experiencia?
 
-> La ciencia está formada por juicios sintéticos a priori. Son posibles porque el sujeto aporta las formas de la sensibilidad, espacio y tiempo, y las categorías del entendimiento.
+> Entre los principios de la ciencia hay juicios sintéticos _a priori_. Son posibles porque el sujeto aporta las formas de la sensibilidad, espacio y tiempo, y las categorías del entendimiento.
 
 ## Crítica de la metafísica
 
 Del análisis anterior se sigue una distinción fundamental.
 
-- Fenómeno. Es la cosa tal como aparece ante nosotros, en el espacio y el tiempo y ordenada por las categorías. Es lo único que podemos conocer.
+- Fenómeno. Es lo que se nos presenta bajo las formas de la sensibilidad y conocemos mediante las categorías del entendimiento. Es lo único que podemos conocer.
 
 - Noúmeno o cosa en sí. Es la cosa considerada con independencia de nuestra manera de conocer. Podemos pensarla, pero no conocerla.
 
@@ -82,11 +82,11 @@ La razón, en sentido estricto, es la facultad de razonar. Busca explicaciones c
 
 No tenemos experiencia de ninguna de ellas. Cuando la razón les aplica las categorías como si fueran objetos, cae en la ilusión trascendental. Del «yo pienso» no se deduce que el alma sea una sustancia inmortal, como creía Descartes. Al pensar el mundo como un todo aparecen antinomias, es decir, pares de tesis opuestas que parecen igualmente demostrables, por ejemplo que tiene un comienzo y que no lo tiene. Tampoco son válidas las pruebas de la existencia de Dios. El argumento ontológico supone que la existencia es una propiedad más. Pero cien monedas reales no contienen más que cien monedas pensadas. Al afirmar que existen, no añadimos nada a su concepto.
 
-La metafísica no puede ser, por tanto, una ciencia. Las Ideas tienen, no obstante, un uso regulativo. Orientan la investigación hacia una unidad cada vez mayor, aunque nunca la alcancemos por completo.
+La metafísica que pretende conocer realidades más allá de toda experiencia posible no puede ser, por tanto, una ciencia. Las Ideas tienen, no obstante, un uso regulativo. Orientan la investigación hacia una unidad cada vez mayor, aunque nunca la alcancemos por completo.
 
 Este límite tiene también una consecuencia positiva. No podemos demostrar que Dios exista o que seamos libres, pero tampoco lo contrario. Kant afirma que tuvo que limitar el saber para dejar sitio a la fe. ¿Podrá la razón ocuparse de estas cuestiones por otro camino, el de la acción?
 
-> Solo conocemos fenómenos. Las Ideas de alma, mundo y Dios orientan la investigación, pero no proporcionan conocimiento, por lo que la metafísica no es posible como ciencia.
+> Solo conocemos fenómenos. Las Ideas de alma, mundo y Dios orientan la investigación. La razón teórica no puede convertirlas en objetos de conocimiento científico más allá de la experiencia posible.
 
 ## Ética
 

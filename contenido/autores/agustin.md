@@ -74,13 +74,9 @@ Si Dios ha creado el mundo, ¿qué hacía antes de crearlo? La pregunta no tiene
 
 Si Dios es bueno y ha creado todo lo que existe, ¿de dónde procede el mal? Los maniqueos lo atribuían a un principio opuesto a Dios. Agustín rechaza esa solución apoyándose en el neoplatonismo. El mal no es una sustancia, sino la privación de un bien. La ceguera no es una cosa que esté en el ojo, sino la falta de la visión que debería tener. Todo lo que existe es bueno en la medida en que existe, y Dios no es autor del mal.
 
-Podemos distinguir tres sentidos del mal.
+Tampoco una piedra ve. ¿Diremos por eso que es ciega? A diferencia del ojo, a la piedra no le corresponde ver. Toda criatura es limitada, pero solo hay privación cuando le falta un bien que le corresponde por naturaleza.
 
-- Mal metafísico. Es la limitación propia de toda criatura, que no puede ser perfecta como Dios.
-
-- Mal físico. Es el dolor, la enfermedad y la muerte.
-
-- Mal moral. Es el pecado, que procede de la voluntad humana.
+Conviene distinguir, además, el mal que padecemos del que cometemos. Quien sufre una enfermedad pierde la salud. Quien engaña a un amigo para ganar dinero antepone un bien, el dinero, a otro que debería preferir, la justicia. En este segundo caso, el mal está en el desorden de la voluntad.
 
 El mal moral es el que más preocupa a Agustín. Para comprenderlo debemos estudiar al ser humano.
 

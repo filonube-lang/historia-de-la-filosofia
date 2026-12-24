@@ -42,7 +42,7 @@ Cuando afirmamos o negamos algo, nuestros juicios pueden ser de dos tipos.
 
 Que el sol no salga mañana no encierra ninguna contradicción. Sin embargo, estamos convencidos de que saldrá. ¿Cómo pasamos de lo que hemos observado a lo que todavía no hemos observado? Según Hume, todos los razonamientos de este tipo se apoyan en la relación de causa y efecto. Tenemos, pues, que analizarla.
 
-> Las ideas son copias de las impresiones, y una idea sin impresión carece de fundamento. Las relaciones de ideas son necesarias. Las cuestiones de hecho son contingentes y dependen de la experiencia.
+> Las ideas simples proceden, por regla general, de impresiones. La imaginación puede combinarlas para formar ideas complejas. Las relaciones de ideas son necesarias. Las cuestiones de hecho son contingentes y dependen de la experiencia.
 
 ## La crítica de la causalidad
 
@@ -82,7 +82,7 @@ Creemos que las cosas siguen existiendo cuando no las percibimos. Pero solo cono
 
 ### El yo
 
-Para Descartes, la existencia del yo era la primera certeza. Hume busca en su interior la impresión de la que procede esa idea y solo encuentra percepciones particulares: calor o frío, amor u odio, dolor o placer. Ninguna permanece constante a lo largo de toda la vida. El yo no es más que «un haz o colección de percepciones diferentes» que se suceden con gran rapidez (_Tratado_, I, 4, 6). Creemos en nuestra identidad personal gracias a la memoria, que conecta unas percepciones con otras.
+Para Descartes, la existencia del yo era la primera certeza. Hume busca en su interior la impresión de la que procede esa idea y solo encuentra percepciones particulares: calor o frío, amor u odio, dolor o placer. Ninguna permanece constante a lo largo de toda la vida. El yo no es más que «un haz o colección de percepciones diferentes» que se suceden con gran rapidez (_Tratado_, I, 4, 6). La memoria nos permite descubrir relaciones entre nuestras percepciones. Guiada por la semejanza y la causalidad, la imaginación enlaza unas con otras y nos lleva a atribuirnos una identidad que se extiende incluso a momentos que ya no recordamos.
 
 El propio Hume reconoció más tarde que esta explicación no le satisfacía por completo, pues no conseguía aclarar qué une nuestras percepciones en una sola conciencia.
 
@@ -96,7 +96,7 @@ Tampoco tenemos ninguna impresión de Dios. Formamos su idea aumentando sin lím
 
 - El argumento del orden compara el mundo con una máquina y a Dios con su constructor. La semejanza es muy débil. Además, la existencia del mal impide deducir que el autor del mundo sea infinitamente bueno.
 
-Hume critica también los milagros. Un milagro es una violación de las leyes de la naturaleza, que se apoyan en una experiencia constante. Siempre será más probable que el testigo se equivoque o nos engañe.
+Hume critica también los milagros. Un milagro es una violación de las leyes de la naturaleza, que se apoyan en una experiencia constante. ¿Qué sería más extraordinario, que hubiera ocurrido el milagro o que el testigo se equivocara o nos engañara? Solo si la falsedad del testimonio fuese todavía más increíble que el propio milagro tendríamos razones para admitirlo. Hume considera que los testimonios que examina no cumplen esa condición.
 
 No afirma con ello que Dios no exista. Su posición suele considerarse agnóstica, porque sostiene que la razón no puede demostrarlo. ¿Significa todo esto que debemos dudar de todo?
 
@@ -124,7 +124,7 @@ Desde Sócrates, muchos filósofos habían considerado que la razón es el funda
 
 El fundamento de la moral es, por tanto, el sentimiento. Llamamos buenas a las acciones que nos producen aprobación, y malas a las que nos producen rechazo. Esta teoría se conoce como emotivismo moral.
 
-Relacionada con ella se encuentra su crítica a quienes pasan del ser al deber ser. Muchos autores describen cómo son las cosas y concluyen, sin explicarlo, cómo deberían ser. Más tarde se ha llamado falacia naturalista a este paso injustificado, aunque el término procede del filósofo G. E. Moore.
+Relacionada con ella se encuentra su crítica a quienes pasan del ser al deber ser. Muchos autores describen cómo son las cosas y concluyen, sin explicarlo, cómo deberían ser. Supongamos que la mayoría de los clientes devuelve el dinero que recibe de más en una tienda. ¿Se sigue de ahí que deba devolverlo? Para justificar ese deber habría que explicar, por ejemplo, qué obligación tenemos respecto de lo que pertenece a los demás. Saber cuántas personas lo hacen deja abierta la cuestión.
 
 ¿Depende entonces la moral del gusto de cada uno? Hume cree que no. Los seres humanos compartimos una misma naturaleza y tenemos en común la simpatía, la capacidad de participar en los sentimientos de los demás. Gracias a ella aprobamos lo que resulta útil o agradable para otros, aunque no nos beneficie. Podemos, además, corregir nuestra parcialidad adoptando un punto de vista general.
 

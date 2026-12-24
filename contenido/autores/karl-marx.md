@@ -52,11 +52,13 @@ En la sociedad capitalista sucede lo contrario. El trabajo se convierte en una a
 
 - Respecto a los demás. El propietario se le enfrenta como alguien que dispone de su vida, y sus compañeros, como competidores.
 
-La alienación no es un sentimiento, por lo que puede afectar también a quien está satisfecho con su empleo. Tampoco se resuelve solo con un salario mayor. Su causa es la propiedad privada de los medios de producción, es decir, de las fábricas, las máquinas y las tierras. Quien no los posee tiene que vender su capacidad de trabajar.
+La alienación puede afectar también a quien está satisfecho con su empleo. Tampoco se resuelve solo con un salario mayor. Pensemos en el obrero que fabrica máquinas de las que dispone el dueño de la fábrica. Con su trabajo aumenta el poder de quien decide qué se produce y en qué condiciones.
+
+En los _Manuscritos_ de 1844, Marx explica así cómo la propiedad privada resulta del trabajo alienado. Una vez establecida, contribuye a reproducir la alienación, porque quien carece de medios de producción tiene que vender su capacidad de trabajar a quien dispone de ellos.
 
 ¿Ha sido siempre así? Para saberlo debemos estudiar cómo se han organizado las sociedades a lo largo de la historia.
 
-> El ser humano se realiza mediante el trabajo. En el capitalismo el trabajo está alienado respecto al producto, la actividad, la esencia humana y los demás, a causa de la propiedad privada de los medios de producción.
+> El ser humano se realiza mediante el trabajo. En el capitalismo el trabajo está alienado respecto al producto, la actividad, la esencia humana y los demás. El trabajo alienado y la propiedad privada de los medios de producción se refuerzan mutuamente.
 
 ## El materialismo histórico
 
@@ -108,15 +110,15 @@ En _El capital_, Marx analiza la economía capitalista. En ella los bienes se pr
 
 - Valor de uso. Es su utilidad para satisfacer una necesidad.
 
-- Valor de cambio. Es la proporción en la que se intercambia por otras. Depende del tiempo de trabajo socialmente necesario para producirla.
+- Valor de cambio. Es la proporción en la que una mercancía se intercambia por otras. En esa proporción se manifiesta su valor, cuya magnitud depende del tiempo de trabajo socialmente necesario para producirla.
 
-También la fuerza de trabajo se compra y se vende como una mercancía. Su precio es el salario, que equivale a lo que el obrero necesita para mantenerse a sí mismo y a su familia. Pero esta mercancía tiene una propiedad única, porque produce más valor del que cuesta.
+También la fuerza de trabajo se compra y se vende como una mercancía. Su valor depende del valor de los medios de vida necesarios para mantener al trabajador y a su familia. Lo que se considera necesario varía según la sociedad y la época. El salario es el precio de la fuerza de trabajo y puede estar por encima o por debajo de su valor. ¿Qué ocurre si se paga exactamente lo que vale?
 
-Supongamos que en cuatro horas un obrero produce el valor de su salario, pero ha sido contratado para trabajar ocho. El valor que crea en las cuatro horas restantes no se le paga y se lo queda el capitalista. Es la plusvalía, origen del beneficio y fundamento de la explotación. Esta no se debe a la maldad de los empresarios, sino al funcionamiento del sistema.
+Supongamos que en cuatro horas un obrero crea un valor nuevo equivalente a su salario diario, pero su jornada dura ocho. Durante las cuatro horas restantes sigue creando valor. De ese excedente, que Marx llama plusvalía, se apropia el capitalista. Así se explica que pueda haber explotación incluso cuando el empresario paga la fuerza de trabajo por su valor y cumple lo pactado.
 
-El capitalismo genera, según Marx, sus propias contradicciones. La competencia obliga a invertir en máquinas y a reducir los salarios. La riqueza se concentra en pocas manos, se producen más bienes de los que pueden venderse y aparecen crisis periódicas. A la vez, la industria reúne en las fábricas a muchos obreros que pueden reconocer sus intereses comunes y adquirir conciencia de clase. ¿Adónde conduce este proceso?
+El capitalismo genera, según Marx, sus propias contradicciones. La competencia empuja a las empresas a invertir en máquinas y a reducir sus costes. La riqueza se concentra en pocas manos, se producen más bienes de los que pueden venderse y aparecen crisis periódicas. A la vez, la industria reúne en las fábricas a muchos obreros que pueden reconocer sus intereses comunes y adquirir conciencia de clase. ¿Adónde conduce este proceso?
 
-> La plusvalía es el valor producido por el trabajador que no se le paga y que se apropia el capitalista. El capitalismo genera crisis y crea la clase que puede ponerle fin.
+> La plusvalía es la parte del valor nuevo que crea el trabajador por encima del valor de su fuerza de trabajo y que se apropia el capitalista. El capitalismo genera crisis y crea la clase que puede ponerle fin.
 
 ## Política
 
@@ -126,7 +128,7 @@ El proletariado debe organizarse, tomar el poder y convertir los medios de produ
 
 - Revolución y dictadura del proletariado. La clase trabajadora utiliza el poder del Estado para abolir la propiedad privada de los medios de producción.
 
-- Primera fase de la sociedad comunista, que más tarde se llamó socialismo. Cada uno recibe según el trabajo que aporta.
+- Primera fase de la sociedad comunista, que más tarde se llamó socialismo. Una vez descontado lo necesario para reponer los medios de producción, crear reservas y atender necesidades comunes, cada uno recibe según el trabajo que aporta.
 
 - Fase superior del comunismo. Desaparecen las clases y, con ellas, el Estado como instrumento de dominio. Se aplica el principio «de cada cual según su capacidad, a cada cual según sus necesidades» (_Crítica del programa de Gotha_).
 

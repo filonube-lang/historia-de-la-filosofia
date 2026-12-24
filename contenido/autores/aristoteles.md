@@ -56,7 +56,7 @@ En los objetos artificiales la finalidad la pone quien los fabrica. En los seres
 
 Ahora bien, si cada ser natural tiende a desarrollar su forma, es que todavía no la ha realizado plenamente. La naturaleza está en continuo cambio. La pregunta por el ser nos conduce así a la física: ¿cómo es posible que algo cambie?
 
-> La realidad está formada por sustancias individuales, compuestas de materia y forma. La forma es la esencia y es inmanente a las cosas. Para conocer algo hay que explicar sus causas material, formal, eficiente y final.
+> Las sustancias individuales del mundo sensible están compuestas de materia y forma. La forma es la esencia y es inmanente a las cosas. Para conocer algo hay que explicar sus causas material, formal, eficiente y final.
 
 ## Física
 
@@ -90,7 +90,7 @@ Entre todos los seres naturales nos interesa especialmente uno. Si toda sustanci
 
 ## Antropología
 
-Para Platón, el ser humano era un alma encerrada en un cuerpo. Aristóteles aplica el hilemorfismo y rechaza este dualismo. El cuerpo es la materia y el alma es la forma. Ambos constituyen una única sustancia, por lo que no tiene sentido considerar que el cuerpo es la cárcel del alma.
+En el _Fedón_, Platón defiende que el alma puede existir separada del cuerpo. Aristóteles aplica el hilemorfismo y rechaza este dualismo. El cuerpo es la materia y el alma es la forma. Ambos constituyen una única sustancia, por lo que no tiene sentido considerar que el cuerpo es la cárcel del alma.
 
 ¿Qué es entonces el alma? Es el principio de la vida, aquello que hace que un cuerpo esté vivo y pueda realizar sus funciones. Aristóteles lo explica con un ejemplo. Si el ojo fuera un animal, la vista sería su alma. De ahí que todos los seres vivos tengan alma, aunque no todos realicen las mismas funciones.
 
@@ -110,7 +110,7 @@ Lo que distingue al ser humano es, por tanto, la razón. ¿Cómo la utilizamos p
 
 ## Epistemología
 
-Aristóteles está de acuerdo con Platón en que la ciencia (_epistéme_) trata de lo universal y necesario. Al médico no le basta con saber que un remedio curó a un enfermo. Debe comprender por qué cura a todos los que padecen esa enfermedad. Pero, si solo existen individuos concretos y las esencias están en ellos, el conocimiento no puede ser el recuerdo de unas Ideas contempladas antes de nacer. Tiene que comenzar por los sentidos.
+Aristóteles está de acuerdo con Platón en que la ciencia (_epistéme_) trata de lo universal y necesario. Al médico no le basta con saber que un remedio curó a un enfermo. Debe comprender por qué resulta eficaz en enfermos de cierto tipo. Pero, si solo existen individuos concretos y las esencias están en ellos, el conocimiento no puede ser el recuerdo de unas Ideas contempladas antes de nacer. Tiene que comenzar por los sentidos.
 
 ¿Cómo pasamos de lo particular a lo universal? Podemos distinguir varios momentos en el proceso.
 
@@ -182,7 +182,7 @@ Para clasificar los regímenes políticos utiliza dos criterios: cuántos gobier
 
 - Regímenes desviados. Buscan el interés de quienes gobiernan. Son la tiranía, desviación de la monarquía; la oligarquía, desviación de la aristocracia, en la que gobiernan los ricos; y la democracia, desviación de la república, en la que gobiernan los pobres en su propio provecho.
 
-El sentido que da aquí a la palabra «democracia» no coincide con el nuestro. A esta forma desviada se la llamará más tarde demagogia.
+El sentido que da aquí a la palabra «democracia» no coincide con el nuestro. En el libro IV de la _Política_, Aristóteles distingue varias democracias. En unas gobierna la ley. En otras, los demagogos consiguen que las decisiones de la asamblea prevalezcan sobre ella.
 
 ¿Cuál es el mejor régimen? No hay una respuesta válida para todas las ciudades, pues depende de las características de cada una. Para la mayoría, Aristóteles recomienda la _politeía_, que combina elementos de la oligarquía y de la democracia y se apoya en una clase media numerosa. Quienes no son ni muy ricos ni muy pobres están más dispuestos a obedecer a la razón, y la ciudad sufre menos enfrentamientos. Reaparece así en la política la idea del término medio.
 

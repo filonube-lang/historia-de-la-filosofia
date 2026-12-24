@@ -26,7 +26,9 @@ Dos conceptos permiten analizar la vida humana.
 
 - Inmanencia. Es la vida reducida a la repetición y a la conservación de lo que ya existe.
 
-Toda existencia incluye ambas dimensiones, porque también hay que comer, descansar y mantener la casa. Pero solo nos realizamos como seres libres mediante la trascendencia. Si alguien renuncia por sí mismo a su libertad, comete una falta moral. Si otros se la impiden, sufre una opresión. ¿Es esto lo que ocurre a las mujeres?
+Toda existencia incluye ambas dimensiones, porque también hay que comer, descansar y mantener la casa. Pero solo nos realizamos como seres libres mediante la trascendencia. Beauvoir distingue entre renunciar voluntariamente a los propios proyectos y sufrir una opresión que impide realizarlos.
+
+Pensemos en dos mujeres que quieren continuar sus estudios. Una cuenta con ingresos propios y comparte el cuidado de sus hijos. La otra depende económicamente de su familia y se ocupa sola de los cuidados. Las dos pueden imaginar un futuro distinto. ¿Tienen las mismas posibilidades de realizarlo? La libertad se ejerce siempre en una situación concreta. ¿Cómo se ha configurado la situación de las mujeres?
 
 > El ser humano no tiene una esencia fijada y se construye mediante sus proyectos. La libertad se ejerce siempre en una situación, que puede favorecer la trascendencia o encerrar en la inmanencia.
 
@@ -34,7 +36,7 @@ Toda existencia incluye ambas dimensiones, porque también hay que comer, descan
 
 Hegel había explicado que cada conciencia se afirma oponiéndose a otra. Los habitantes de un pueblo consideran extraños a los del pueblo vecino. Normalmente esta relación es recíproca, pues los vecinos piensan lo mismo de ellos.
 
-Entre hombres y mujeres falta esa reciprocidad. El varón se ha situado como el Sujeto, lo esencial y lo absoluto. La mujer se define en relación con él y es la Otra, lo inesencial. Por eso Beauvoir la llama «el segundo sexo». Esta idea se encuentra en la propia historia de la filosofía. Aristóteles describió a la mujer como un ser al que le falta algo, y Tomás de Aquino recogió esa tesis.
+Entre hombres y mujeres falta esa reciprocidad. El varón se ha situado como el Sujeto, lo esencial y lo absoluto. La mujer se define en relación con él y es la Otra, lo inesencial. Por eso Beauvoir la llama «el segundo sexo». En la introducción de _El segundo sexo_, Beauvoir rastrea esta forma de mirar a la mujer en la historia de la filosofía. Al leer a Aristóteles y a Tomás de Aquino, destaca cómo toman al varón como medida y describen a la mujer por lo que, en comparación con él, le faltaría.
 
 ¿Por qué las mujeres no han respondido afirmándose como sujetos? Beauvoir señala varias diferencias con otros grupos oprimidos.
 
@@ -52,7 +54,7 @@ Si la situación parece natural, habrá que examinar las razones que se han dado
 
 En el primer volumen, _Los hechos y los mitos_, Beauvoir analiza las teorías que han pretendido explicar la condición de la mujer.
 
-- La biología señala diferencias reales, como el embarazo o la fuerza física. Pero los hechos biológicos no determinan un destino. Su importancia depende del valor que les da cada sociedad y de los medios técnicos disponibles.
+- La biología señala diferencias reales, como el embarazo o la fuerza física. Pero los hechos biológicos no determinan un destino. Su importancia depende del valor que les da cada sociedad y de los medios técnicos disponibles. También cuenta cómo vive cada mujer su propio cuerpo. Un embarazo puede tener significados muy distintos según sus proyectos, sus recursos y el apoyo que reciba.
 
 - El psicoanálisis de Freud estudia cómo se vive el cuerpo. Sin embargo, toma al varón como modelo y no explica por qué lo masculino tiene mayor prestigio.
 

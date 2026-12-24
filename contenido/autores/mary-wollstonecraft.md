@@ -42,7 +42,7 @@ Wollstonecraft admite que muchas mujeres de las clases acomodadas son superficia
 
 Desde niñas se les enseña que su principal tarea es gustar. Aprenden a cuidar su aspecto, a mostrarse débiles y a obtener lo que desean mediante la astucia. No se les permite ejercitar el cuerpo ni la inteligencia. Su mente termina adaptándose a esa situación y da vueltas por una «jaula dorada», ocupada en adornar su prisión (_Vindicación de los derechos de la mujer_, cap. 3).
 
-Para probarlo compara a las mujeres con los militares de su época. Los oficiales recibían una formación superficial, vivían pendientes de su aspecto y de la galantería y obedecían sin preguntar. Mostraban, en consecuencia, los mismos defectos. Nadie los atribuía a su sexo. Si una educación semejante produce resultados semejantes en hombres y mujeres, la causa es la educación.
+Para cuestionar esa explicación, Wollstonecraft compara a las mujeres con los jóvenes oficiales de su época. Estos recibían una formación superficial, vivían pendientes de su aspecto y de la galantería y obedecían sin preguntar. Mostraban, en consecuencia, los mismos defectos. Nadie los atribuía a su sexo. Si esos rasgos aparecen también en hombres educados de forma semejante, ¿con qué derecho se presentan como prueba de una inferioridad natural de las mujeres?
 
 Quienes defienden la inferioridad de las mujeres razonan en círculo. Primero les impiden desarrollar la razón y después presentan la falta de desarrollo como prueba de que no la tienen. Para conocer su verdadera capacidad habría que darles las mismas oportunidades.
 
@@ -98,7 +98,7 @@ Una mujer que no puede ganarse la vida se ve obligada a casarse para sobrevivir.
 
 - Reconocimiento jurídico. En la Inglaterra de su tiempo, la mujer casada perdía su personalidad legal, que quedaba absorbida por la del marido. Wollstonecraft critica que no se la considere una persona ante la ley.
 
-- Participación política. Las mujeres deberían tener representantes propios, en lugar de ser gobernadas sin intervenir en las decisiones.
+- Participación política. En el capítulo IX de la _Vindicación_, Wollstonecraft sugiere que las mujeres tengan representantes propios, en lugar de ser gobernadas sin intervenir en las decisiones. Deja abierto el modo de organizar esa representación.
 
 La vida privada y la pública están relacionadas. Una familia basada en la autoridad de uno y la obediencia de otra no puede formar buenos ciudadanos. Wollstonecraft sostiene que las mujeres instruidas e independientes serán también mejores madres y ciudadanas. Con ello intentaba convencer a sus lectores, pero mostraba asimismo la importancia que concedía al cuidado de los hijos.
 

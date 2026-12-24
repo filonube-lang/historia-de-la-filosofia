@@ -86,7 +86,9 @@ Para que la votación exprese la voluntad general, los ciudadanos deben estar in
 
 La soberanía es el ejercicio de la voluntad general y pertenece al pueblo. Tiene dos características principales. Es inalienable, porque el pueblo no puede cederla ni ser representado en ella, y es indivisible, porque la voluntad es general o no lo es.
 
-El gobierno, en cambio, solo aplica las leyes. Es un encargado del pueblo, que puede limitarlo o sustituirlo. Puede ser democrático, aristocrático o monárquico según el tamaño y las características del Estado. En todos los casos es el pueblo quien hace las leyes. Rousseau prefiere, por tanto, una democracia directa y es consciente de que resulta más fácil en Estados pequeños.
+El gobierno, en cambio, se encarga de aplicar las leyes y el pueblo puede limitarlo o sustituirlo. Volvamos al ejemplo de la sequía. Los ciudadanos aprueban la regla general de reparto del agua. ¿Tienen que reunirse también para calcular cuánto corresponde a cada finca y comprobar que se respetan los turnos?
+
+El pueblo puede confiar esas tareas a un grupo reducido de magistrados elegidos. Rousseau llama aristocracia electiva a esta forma de gobierno. El gobierno también puede ser democrático o monárquico. En todos los casos, el pueblo conserva la soberanía y ha de aprobar por sí mismo las leyes.
 
 Pero, si he de cumplir las leyes de la comunidad, ¿sigo siendo libre?
 
