@@ -24,7 +24,7 @@ Agustín no separa con claridad la filosofía de la teología. Ambas forman part
 
 - La razón profundiza en la fe. Una vez que creemos, intentamos comprender aquello en lo que creemos.
 
-Esta relación suele resumirse en una doble fórmula: «comprende para creer, cree para comprender». Creer no es algo exclusivo de la religión. También en la vida cotidiana aceptamos muchas cosas por el testimonio de otros, como quiénes son nuestros padres o qué ocurrió en un lugar en el que no hemos estado.
+Esta relación suele resumirse en una doble fórmula: «comprende para creer, cree para comprender» (_Sermón_ 43). Creer no es algo exclusivo de la religión. También en la vida cotidiana aceptamos muchas cosas por el testimonio de otros, como quiénes son nuestros padres o qué ocurrió en un lugar en el que no hemos estado.
 
 Su posición es diferente de la de Tertuliano, que desconfiaba de la filosofía griega, y de la de Tomás de Aquino, que distinguirá con más precisión lo que conocemos por la razón y lo que conocemos por la fe.
 
@@ -34,9 +34,9 @@ Ahora bien, para buscar la verdad tenemos que estar seguros de que puede encontr
 
 ## Epistemología
 
-Los escépticos sostenían que, puesto que nos equivocamos con frecuencia, podríamos equivocarnos siempre. Agustín encuentra una verdad que resiste cualquier duda. «Si me equivoco, existo» (_si enim fallor, sum_). Quien no existe no puede equivocarse. Al dudar, por tanto, sé con certeza que existo, que vivo y que pienso.
+Los escépticos sostenían que, puesto que nos equivocamos con frecuencia, podríamos equivocarnos siempre. Agustín encuentra una verdad que resiste cualquier duda. «Si me equivoco, existo» (_si enim fallor, sum_, en _La ciudad de Dios_, XI, 26). Quien no existe no puede equivocarse. Al dudar, por tanto, sé con certeza que existo, que vivo y que pienso.
 
-El argumento anticipa el «pienso, luego existo» de Descartes, aunque su finalidad es distinta. Descartes busca el fundamento de un nuevo sistema del saber. Agustín quiere mostrar que la verdad se encuentra en nuestro interior y que desde ahí podemos ascender hasta Dios. Este camino se llama interioridad. «No vayas fuera, vuelve a ti mismo. En el interior del ser humano habita la verdad».
+El argumento anticipa el «pienso, luego existo» de Descartes, aunque su finalidad es distinta. Descartes busca el fundamento de un nuevo sistema del saber. Agustín quiere mostrar que la verdad se encuentra en nuestro interior y que desde ahí podemos ascender hasta Dios. Este camino se llama interioridad. «No vayas fuera, vuelve a ti mismo. En el interior del ser humano habita la verdad» (_La verdadera religión_, 39, 72).
 
 En nuestro interior podemos distinguir varios grados de conocimiento.
 
@@ -68,7 +68,7 @@ No todos los seres aparecieron completamente desarrollados desde el principio. A
 
 Si Dios ha creado el mundo, ¿qué hacía antes de crearlo? La pregunta no tiene sentido, porque el tiempo comenzó con las criaturas, que son las que cambian. Dios es eterno. Esto no significa que dure muchísimo, sino que está fuera del tiempo.
 
-¿Qué es, entonces, el tiempo? «Si nadie me lo pregunta, lo sé; si quiero explicárselo a quien me lo pregunta, no lo sé». El pasado ya no existe, el futuro no existe todavía y el presente deja de ser en cuanto lo nombramos. Agustín concluye que lo medimos en el alma, que conserva el pasado en la memoria, atiende al presente y espera el futuro.
+¿Qué es, entonces, el tiempo? «Si nadie me lo pregunta, lo sé; si quiero explicárselo a quien me lo pregunta, no lo sé» (_Confesiones_, XI, 14). El pasado ya no existe, el futuro no existe todavía y el presente deja de ser en cuanto lo nombramos. Agustín concluye que lo medimos en el alma, que conserva el pasado en la memoria, atiende al presente y espera el futuro.
 
 ### El problema del mal
 
@@ -104,7 +104,7 @@ La más importante para nuestra conducta es la voluntad. En las _Confesiones_ cu
 
 ## Ética
 
-La ética de Agustín es eudemonista, pues considera que todos buscamos la felicidad. Ningún bien limitado puede saciar por completo ese deseo. «Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti». La felicidad plena solo se alcanza en Dios y no es posible en esta vida.
+La ética de Agustín es eudemonista, pues considera que todos buscamos la felicidad. Ningún bien limitado puede saciar por completo ese deseo. «Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti» (_Confesiones_, I, 1). La felicidad plena solo se alcanza en Dios y no es posible en esta vida.
 
 Nuestra conducta depende de lo que amamos. Hay bienes que debemos usar (_uti_) como medios, por ejemplo el dinero, y hay un bien del que podemos gozar (_frui_) por sí mismo, que es Dios. El pecado consiste en invertir este orden y amar los bienes inferiores como si fueran el supremo. La virtud es, por ello, el orden del amor.
 
@@ -138,7 +138,7 @@ No debemos identificarlas sin más con el Estado y la Iglesia. Ambas están mezc
 
 Muchos pensadores griegos habían concebido el tiempo como un ciclo que se repite. Para Agustín la historia es lineal. Comienza con la creación, tiene su centro en la venida de Cristo y se dirige hacia un final. Es, además, universal, porque incluye a todos los pueblos.
 
-¿Qué función tiene el Estado? Desde el pecado original, la convivencia necesita una autoridad que garantice la paz y el orden. Se trata de un bien valioso, pero limitado. La justicia perfecta no puede alcanzarse en este mundo, a diferencia de lo que Platón había imaginado para su ciudad ideal. Aun así, el gobernante tiene que ser justo. «Sin la justicia, ¿qué son los reinos sino grandes bandas de ladrones?».
+¿Qué función tiene el Estado? Desde el pecado original, la convivencia necesita una autoridad que garantice la paz y el orden. Se trata de un bien valioso, pero limitado. La justicia perfecta no puede alcanzarse en este mundo, a diferencia de lo que Platón había imaginado para su ciudad ideal. Aun así, el gobernante tiene que ser justo. «Sin la justicia, ¿qué son los reinos sino grandes bandas de ladrones?» (_La ciudad de Dios_, IV, 4).
 
 > Dos amores forman dos ciudades, que permanecen mezcladas hasta el final de la historia. La historia es lineal y tiene un sentido. El Estado garantiza la paz, pero no la justicia perfecta.
 

@@ -40,7 +40,7 @@ Sus adversarios podían, sin embargo, señalar un hecho. Muchas mujeres de la é
 
 Wollstonecraft admite que muchas mujeres de las clases acomodadas son superficiales y dependientes. Lo que discute es la causa. Esos defectos no proceden de la naturaleza, sino de la educación.
 
-Desde niñas se les enseña que su principal tarea es gustar. Aprenden a cuidar su aspecto, a mostrarse débiles y a obtener lo que desean mediante la astucia. No se les permite ejercitar el cuerpo ni la inteligencia. Su mente termina adaptándose a esa situación y da vueltas por una «jaula dorada», ocupada en adornar su prisión.
+Desde niñas se les enseña que su principal tarea es gustar. Aprenden a cuidar su aspecto, a mostrarse débiles y a obtener lo que desean mediante la astucia. No se les permite ejercitar el cuerpo ni la inteligencia. Su mente termina adaptándose a esa situación y da vueltas por una «jaula dorada», ocupada en adornar su prisión (_Vindicación de los derechos de la mujer_, cap. 3).
 
 Para probarlo compara a las mujeres con los militares de su época. Los oficiales recibían una formación superficial, vivían pendientes de su aspecto y de la galantería y obedecían sin preguntar. Mostraban, en consecuencia, los mismos defectos. Nadie los atribuía a su sexo. Si una educación semejante produce resultados semejantes en hombres y mujeres, la causa es la educación.
 
@@ -52,7 +52,7 @@ Reconoce que los varones suelen poseer mayor fuerza física. Pero de esa diferen
 
 Rousseau había explicado que la desigualdad social no es natural, y había propuesto para Emilio una educación basada en la libertad y en el juicio propio. A Sofía, en cambio, la educaba para agradar a su marido y obedecerlo, como si en este caso la desigualdad fuera un hecho de la naturaleza.
 
-Wollstonecraft admiraba a Rousseau, y por ello le reprocha con más fuerza su incoherencia. Rousseau advertía que, si las mujeres se educaban como los varones, perderían el poder que tenían sobre ellos. Ella responde: «No quiero que tengan poder sobre los hombres, sino sobre sí mismas».
+Wollstonecraft admiraba a Rousseau, y por ello le reprocha con más fuerza su incoherencia. Rousseau advertía que, si las mujeres se educaban como los varones, perderían el poder que tenían sobre ellos. Ella responde: «No quiero que tengan poder sobre los hombres, sino sobre sí mismas» (cap. 4).
 
 Si hombres y mujeres comparten la misma naturaleza racional, ¿deben cultivar también las mismas virtudes?
 
@@ -92,7 +92,7 @@ La finalidad de la educación no es adquirir adornos para agradar en sociedad. C
 
 ## Política
 
-Una mujer que no puede ganarse la vida se ve obligada a casarse para sobrevivir. Wollstonecraft llega a llamar a estos matrimonios «prostitución legal». La igualdad exige, por ello, reformas sociales y políticas.
+Una mujer que no puede ganarse la vida se ve obligada a casarse para sobrevivir. Wollstonecraft llega a llamar a estos matrimonios «prostitución legal» (cap. 9). La igualdad exige, por ello, reformas sociales y políticas.
 
 - Independencia económica. Las mujeres deben poder ejercer profesiones como la medicina, dirigir una explotación agrícola o llevar un comercio.
 

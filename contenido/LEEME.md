@@ -240,4 +240,6 @@ Edita el archivo de cada autor en `contenido/autores/`. Su nombre coincide con e
 
 La primera línea lleva `# Nombre` y la siguiente contiene la pregunta inicial. Cada `## Apartado` admite párrafos, subtítulos con `###` y un resumen final en una línea que empieza por `> `. El último renglón `Referencia | identificador` enlaza a la entrada correspondiente de la Stanford Encyclopedia of Philosophy.
 
+Las citas entre comillas son breves y llevan la obra y el lugar entre paréntesis. Si reproducen una edición, se indica el traductor. Las demás son versiones en castellano preparadas para esta web.
+
 Los textos de autor se editan por separado de los apuntes temáticos. Para probarlos ejecuta `python scripts/construir.py` y abre el HTML de ese autor en `apps/`.

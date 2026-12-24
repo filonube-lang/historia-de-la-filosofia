@@ -50,7 +50,7 @@ Esta duda no es la de los escépticos. Es universal, porque alcanza a todos los 
 
 ### La primera verdad
 
-Aunque un genio maligno me engañe en todo, tengo que existir para que pueda engañarme. Mientras dudo, pienso, y mientras pienso, existo. «Pienso, luego existo» (_cogito, ergo sum_) es la primera verdad. No se obtiene mediante un razonamiento, sino por intuición. Resiste cualquier duda y muestra en qué consiste la certeza. La percibimos de forma clara y distinta, y servirá de modelo para reconocer las demás.
+Aunque un genio maligno me engañe en todo, tengo que existir para que pueda engañarme. Mientras dudo, pienso, y mientras pienso, existo. «Pienso, luego existo» (_cogito, ergo sum_), que leemos en la cuarta parte del _Discurso del método_, es la primera verdad. No se obtiene mediante un razonamiento, sino por intuición. Resiste cualquier duda y muestra en qué consiste la certeza. La percibimos de forma clara y distinta, y servirá de modelo para reconocer las demás.
 
 Agustín había empleado un argumento parecido contra los escépticos. En Descartes se convierte en el primer principio de la filosofía. Con ello el punto de partida deja de ser la realidad exterior y pasa a ser el sujeto. Por eso se le considera el padre de la filosofía moderna.
 

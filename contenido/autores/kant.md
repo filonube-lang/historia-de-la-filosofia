@@ -12,7 +12,7 @@ Kant es la figura más importante de la Ilustración alemana y se propuso supera
 
 - El empirismo sostenía que todo conocimiento procede de la experiencia. Llevado hasta el final por Hume, conducía al escepticismo, pues ni siquiera las leyes de la ciencia serían necesarias.
 
-Kant se había formado en el racionalismo. La lectura de Hume lo despertó, según sus palabras, del «sueño dogmático». Pero no podía aceptar que la física de Newton se basara solo en la costumbre. Era necesario que la razón se examinara a sí misma para determinar qué puede conocer y qué no. A este examen lo llama crítica.
+Kant se había formado en el racionalismo. La lectura de Hume lo despertó, según cuenta en los _Prolegómenos_, del «sueño dogmático». Pero no podía aceptar que la física de Newton se basara solo en la costumbre. Era necesario que la razón se examinara a sí misma para determinar qué puede conocer y qué no. A este examen lo llama crítica.
 
 Todos los intereses de la razón pueden resumirse en tres preguntas: ¿qué puedo saber?, ¿qué debo hacer? y ¿qué me cabe esperar? Las tres desembocan en una cuarta: ¿qué es el ser humano? Comencemos por la primera.
 
@@ -42,7 +42,7 @@ La ciencia necesita juicios que amplíen el conocimiento y que sean, a la vez, u
 
 Hasta entonces se había supuesto que el sujeto se adapta a los objetos al conocerlos. Si fuera así, dependeríamos siempre de la experiencia, y esta no proporciona universalidad ni necesidad. Kant propone un cambio semejante al de Copérnico, que explicó el movimiento de los astros haciendo girar al observador. Son los objetos los que deben adaptarse a las condiciones de nuestro conocimiento.
 
-El conocimiento es, por tanto, el resultado de dos elementos. La materia, que son los datos de la experiencia, y la forma, que son las estructuras _a priori_ que aporta el sujeto. «Todo nuestro conocimiento comienza con la experiencia, pero no todo él procede de la experiencia». Kant llama trascendental al estudio de esas condiciones que hacen posible conocer.
+El conocimiento es, por tanto, el resultado de dos elementos. La materia, que son los datos de la experiencia, y la forma, que son las estructuras _a priori_ que aporta el sujeto. «Aunque todo nuestro conocimiento empiece con la experiencia, no por eso procede todo él de la experiencia» (_Crítica de la razón pura_, B 1, trad. de P. Ribas). Kant llama trascendental al estudio de esas condiciones que hacen posible conocer.
 
 ### La sensibilidad
 
@@ -56,7 +56,7 @@ Percibir no es todavía comprender. El entendimiento piensa los objetos mediante
 
 Esta es su respuesta a Hume. Es cierto que no percibimos la conexión necesaria entre la causa y el efecto. Sin embargo, no procede de la costumbre. La causalidad es una categoría que el entendimiento aplica a los fenómenos para poder comprenderlos. Por eso la física es posible como ciencia, y sabemos _a priori_ que todo lo que sucede tiene una causa, aunque cada causa concreta haya que descubrirla mediante la investigación.
 
-La sensibilidad y el entendimiento se necesitan mutuamente. «Los pensamientos sin contenido son vacíos; las intuiciones sin conceptos son ciegas». Si las categorías solo pueden aplicarse a lo que recibimos por los sentidos, ¿qué ocurre con aquello que está más allá de toda experiencia?
+La sensibilidad y el entendimiento se necesitan mutuamente. «Los pensamientos sin contenido son vacíos; las intuiciones sin conceptos son ciegas» (_Crítica de la razón pura_, A 51 / B 75). Si las categorías solo pueden aplicarse a lo que recibimos por los sentidos, ¿qué ocurre con aquello que está más allá de toda experiencia?
 
 > La ciencia está formada por juicios sintéticos a priori. Son posibles porque el sujeto aporta las formas de la sensibilidad, espacio y tiempo, y las categorías del entendimiento.
 
@@ -116,7 +116,7 @@ Solo en el último caso la acción tiene valor moral. Lo que importa no son las 
 
 ### El imperativo categórico
 
-Los mandatos que se da la voluntad pueden ser de dos clases. Los imperativos hipotéticos ordenan algo como medio para un fin: «si quieres aprobar, estudia». El imperativo categórico manda de manera incondicionada y es el propio de la moral. Kant lo expresa en varias formulaciones, entre las que destacan dos.
+Los mandatos que se da la voluntad pueden ser de dos clases. Los imperativos hipotéticos ordenan algo como medio para un fin: «si quieres aprobar, estudia». El imperativo categórico manda de manera incondicionada y es el propio de la moral. En la _Fundamentación de la metafísica de las costumbres_, Kant lo expresa en varias formulaciones, entre las que destacan dos.
 
 - Fórmula de la ley universal. «Obra solo según aquella máxima por la cual puedas querer que al mismo tiempo se convierta en ley universal».
 

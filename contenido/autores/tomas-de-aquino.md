@@ -26,9 +26,9 @@ La razón y la fe son dos fuentes de conocimiento distintas. La filosofía parte
 
 Si los preámbulos pueden demostrarse, ¿por qué era necesario revelarlos? Porque la demostración es difícil, exige tiempo y no está al alcance de todos.
 
-La razón y la fe no pueden contradecirse, pues ambas proceden de Dios y la verdad es una sola. Averroes había defendido una idea semejante al afirmar que «la verdad no contradice a la verdad». Si aparece un conflicto, hay un error en el razonamiento o hemos interpretado mal lo revelado.
+La razón y la fe no pueden contradecirse, pues ambas proceden de Dios y la verdad es una sola. Averroes había defendido una idea semejante al afirmar en el _Tratado decisivo_ que «la verdad no contradice a la verdad». Si aparece un conflicto, hay un error en el razonamiento o hemos interpretado mal lo revelado.
 
-Ambas pueden, además, ayudarse. La fe advierte a la razón de que quizá se haya equivocado. La razón proporciona a la teología orden, argumentos y respuestas a las objeciones. Esta relación se resume en una fórmula: «la gracia no destruye la naturaleza, sino que la perfecciona».
+Ambas pueden, además, ayudarse. La fe advierte a la razón de que quizá se haya equivocado. La razón proporciona a la teología orden, argumentos y respuestas a las objeciones. Esta relación se resume en una fórmula: «la gracia no destruye la naturaleza, sino que la perfecciona» (_Suma de teología_, I, q. 1, a. 8).
 
 La posición de Tomás se distingue de la de Agustín, que no separaba los dos ámbitos. Si la filosofía tiene un campo propio, ¿qué puede decirnos acerca de la realidad?
 
@@ -120,7 +120,7 @@ Las virtudes son hábitos que nos disponen a obrar bien. A las virtudes intelect
 
 ¿Cómo sabemos qué debemos hacer? El universo está regido por la ley eterna, que es la sabiduría con la que Dios lo gobierna. Los demás seres la siguen de manera necesaria. El ser humano participa en ella de forma consciente y libre mediante su razón. Esta participación es la ley natural.
 
-Su primer precepto es «hay que hacer el bien y evitar el mal». Los demás se descubren atendiendo a nuestras inclinaciones naturales.
+Su primer precepto es que «el bien ha de hacerse y buscarse, y el mal ha de evitarse» (_Suma de teología_, I-II, q. 94, a. 2). Los demás se descubren atendiendo a nuestras inclinaciones naturales.
 
 - Como todos los seres, tendemos a conservar la existencia. De ahí el deber de respetar la vida.
 

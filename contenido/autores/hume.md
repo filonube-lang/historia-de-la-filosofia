@@ -64,7 +64,7 @@ La idea de conexión necesaria no procede, pues, de las cosas. Su origen está e
 
 Alguien podría responder que es razonable confiar en que el futuro se parecerá al pasado. ¿Cómo lo sabemos? Solo podemos decir que hasta ahora ha sido así. Pero con ello damos por supuesto lo que queríamos demostrar. Esta dificultad se conoce como problema de la inducción.
 
-La consecuencia es importante. Las leyes de la ciencia no son verdades necesarias, sino generalizaciones probables basadas en la costumbre. Esto no significa que debamos prescindir de ellas. La costumbre es «la gran guía de la vida humana», y sin ella no sabríamos cómo actuar. Lo que Hume muestra es que nuestra confianza en la naturaleza es una creencia razonable y no una demostración.
+La consecuencia es importante. Las leyes de la ciencia no son verdades necesarias, sino generalizaciones probables basadas en la costumbre. Esto no significa que debamos prescindir de ellas. La costumbre es «la gran guía de la vida humana» (_Investigación sobre el entendimiento humano_, V, 1), y sin ella no sabríamos cómo actuar. Lo que Hume muestra es que nuestra confianza en la naturaleza es una creencia razonable y no una demostración.
 
 Si la idea de causa va más allá de la experiencia, ¿qué sucederá con los grandes conceptos de la metafísica?
 
@@ -82,7 +82,7 @@ Creemos que las cosas siguen existiendo cuando no las percibimos. Pero solo cono
 
 ### El yo
 
-Para Descartes, la existencia del yo era la primera certeza. Hume busca en su interior la impresión de la que procede esa idea y solo encuentra percepciones particulares: calor o frío, amor u odio, dolor o placer. Ninguna permanece constante a lo largo de toda la vida. El yo no es más que «un haz o colección de percepciones diferentes» que se suceden con gran rapidez. Creemos en nuestra identidad personal gracias a la memoria, que conecta unas percepciones con otras.
+Para Descartes, la existencia del yo era la primera certeza. Hume busca en su interior la impresión de la que procede esa idea y solo encuentra percepciones particulares: calor o frío, amor u odio, dolor o placer. Ninguna permanece constante a lo largo de toda la vida. El yo no es más que «un haz o colección de percepciones diferentes» que se suceden con gran rapidez (_Tratado_, I, 4, 6). Creemos en nuestra identidad personal gracias a la memoria, que conecta unas percepciones con otras.
 
 El propio Hume reconoció más tarde que esta explicación no le satisfacía por completo, pues no conseguía aclarar qué une nuestras percepciones en una sola conciencia.
 
@@ -118,7 +118,7 @@ Si la razón tiene un alcance tan limitado en el conocimiento, ¿podrá al menos
 
 Desde Sócrates, muchos filósofos habían considerado que la razón es el fundamento de la moral. Hume lo niega mediante dos argumentos.
 
-- La razón no mueve a la acción. Nos informa de los hechos y de los medios para conseguir algo, pero son los sentimientos y los deseos los que nos impulsan. «La razón es, y solo debe ser, esclava de las pasiones».
+- La razón no mueve a la acción. Nos informa de los hechos y de los medios para conseguir algo, pero son los sentimientos y los deseos los que nos impulsan. «La razón es, y solo debe ser, esclava de las pasiones» (_Tratado_, II, 3, 3).
 
 - La razón no descubre en los hechos el bien ni el mal. Si examinamos un asesinato, encontraremos acciones, motivos y circunstancias, pero no una cualidad que sea la maldad. Esta aparece cuando atendemos al sentimiento de rechazo que el hecho nos provoca.
 

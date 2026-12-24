@@ -34,7 +34,7 @@ Platón dividió la realidad en dos mundos y consideró que el verdadero es el d
 
 Para Nietzsche, este dualismo es el error fundamental de la filosofía. No existe otro mundo. El llamado «mundo verdadero» es una invención, y el «mundo aparente» es el único real. ¿Por qué lo inventamos? Porque nos asustan el cambio, el sufrimiento y la muerte. En lugar de aceptar la vida tal como es, imaginamos una realidad en la que todo eso desaparece. Los filósofos han confundido, además, el orden de las cosas. Tomaron los conceptos más generales y vacíos, como el ser o la unidad, y los situaron en el origen de la realidad.
 
-Frente a Platón, Nietzsche elogia a Heráclito, que comprendió que la realidad es devenir. El dualismo reaparece, según él, en el cristianismo, al que llama «platonismo para el pueblo», y también en Kant, cuando distingue entre el fenómeno y la cosa en sí.
+Frente a Platón, Nietzsche elogia a Heráclito, que comprendió que la realidad es devenir. El dualismo reaparece, según él, en el cristianismo, al que llama «platonismo para el pueblo» (_Más allá del bien y del mal_, prólogo), y también en Kant, cuando distingue entre el fenómeno y la cosa en sí.
 
 Si no existe una realidad inmutable, ¿qué sucede con la verdad?
 
@@ -44,7 +44,7 @@ Si no existe una realidad inmutable, ¿qué sucede con la verdad?
 
 La filosofía tradicional entendía la verdad como la correspondencia entre nuestros conceptos y la realidad. Nietzsche considera que los conceptos no pueden captar una realidad que cambia sin cesar.
 
-Un concepto se forma cuando pasamos por alto las diferencias. No existen dos hojas iguales, pero utilizamos la misma palabra para todas. Después olvidamos cómo hemos llegado a ella y creemos que existe una hoja ideal de la que las demás son copias. El lenguaje es, en su origen, metafórico. Las verdades son «ilusiones de las que se ha olvidado que lo son», metáforas que se han gastado con el uso.
+Un concepto se forma cuando pasamos por alto las diferencias. No existen dos hojas iguales, pero utilizamos la misma palabra para todas. Después olvidamos cómo hemos llegado a ella y creemos que existe una hoja ideal de la que las demás son copias. El lenguaje es, en su origen, metafórico. Las verdades son «ilusiones de las que se ha olvidado que lo son», metáforas que se han gastado con el uso (_Sobre verdad y mentira en sentido extramoral_).
 
 ¿Por qué las necesitamos? Porque son útiles para vivir. Necesitamos ordenar y simplificar la realidad para orientarnos y convivir. El error consiste en tomar esa utilidad por una verdad absoluta. La crítica alcanza también a la ciencia positivista, que cree limitarse a describir hechos, cuando siempre los interpreta.
 
@@ -74,7 +74,7 @@ Ahora bien, estos valores se apoyaban en la creencia en Dios. ¿Qué ocurre si e
 
 ## La muerte de Dios y el nihilismo
 
-En _La gaya ciencia_, un loco llega a una plaza con una linterna encendida en pleno día y anuncia: «Dios ha muerto. Y nosotros lo hemos matado». Quienes lo escuchan no creen en Dios y se ríen de él. No comprenden la importancia del acontecimiento.
+En _La gaya ciencia_ (§ 125), un loco llega a una plaza con una linterna encendida en pleno día y anuncia: «¡Dios ha muerto! ¡Dios sigue muerto! ¡Y nosotros lo hemos matado!». Quienes lo escuchan no creen en Dios y se ríen de él. No comprenden la importancia del acontecimiento.
 
 La expresión no es un argumento contra la existencia de Dios. Es un diagnóstico de la cultura europea. Dios representaba el fundamento de la verdad, de la moral y del sentido de la vida. La ciencia y la crítica ilustrada lo han hecho increíble, pero los europeos pretenden conservar los valores que dependían de él.
 
@@ -108,7 +108,7 @@ En _Así habló Zaratustra_, el espíritu pasa por tres transformaciones.
 
 - El niño juega, olvida y vuelve a empezar. Es capaz de afirmar y de crear.
 
-El niño anuncia al superhombre, el ser humano que ha aceptado la muerte de Dios, crea sus propios valores y permanece «fiel a la tierra». No se trata de una raza superior ni de un ser con poderes extraordinarios. Es un ideal hacia el que dirigirse, pues el ser humano es «un puente y no una meta».
+El niño anuncia al superhombre, el ser humano que ha aceptado la muerte de Dios, crea sus propios valores y permanece «fiel a la tierra». No se trata de una raza superior ni de un ser con poderes extraordinarios. Es un ideal hacia el que dirigirse, pues el ser humano es «un puente y no una meta» (_Así habló Zaratustra_, prólogo, 4).
 
 ### El eterno retorno
 

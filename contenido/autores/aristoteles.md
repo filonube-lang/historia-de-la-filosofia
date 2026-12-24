@@ -8,7 +8,7 @@ Aristóteles nació en el 384 a. C. en Estagira, una ciudad del norte de Grecia.
 
 Después vivió en Aso y en la isla de Lesbos, donde estudió los animales y las plantas de la zona. En el 343 a. C. el rey Filipo de Macedonia le encargó la educación de su hijo, el futuro Alejandro Magno. Hacia el 335 a. C. regresó a Atenas y fundó su propia escuela, el Liceo. Cuando murió Alejandro, en el 323 a. C., los atenienses se volvieron contra todo lo relacionado con Macedonia. Aristóteles se retiró a Calcis, donde murió al año siguiente.
 
-La filosofía de Aristóteles nace de una larga discusión con Platón. Compartía con él la convicción de que existe un conocimiento universal y necesario, y de que la razón puede alcanzarlo. Sin embargo, no aceptaba que para explicar el mundo en el que vivimos hubiera que suponer otro distinto. La tradición resumió su actitud en una frase: «Soy amigo de Platón, pero más amigo de la verdad».
+La filosofía de Aristóteles nace de una larga discusión con Platón. Compartía con él la convicción de que existe un conocimiento universal y necesario, y de que la razón puede alcanzarlo. Sin embargo, no aceptaba que para explicar el mundo en el que vivimos hubiera que suponer otro distinto. La tradición resumió su actitud en una frase: «Soy amigo de Platón, pero más amigo de la verdad». No aparece así en sus obras, pero recoge una idea de la _Ética a Nicómaco_ (I, 1096a).
 
 Por ello, podemos acercarnos a su pensamiento partiendo de un problema metafísico. Si las Ideas no existen separadas de las cosas, ¿qué es lo verdaderamente real? De la respuesta que demos dependerá cómo entendamos el cambio, el ser humano, el conocimiento, la felicidad y la ciudad.
 
@@ -24,7 +24,7 @@ Por ello, podemos acercarnos a su pensamiento partiendo de un problema metafísi
 
 - No explica el cambio. Si las Ideas son inmutables y están separadas de las cosas, ¿cómo pueden ser la causa de que algo nazca, crezca o se mueva?
 
-La metafísica, que Aristóteles llama filosofía primera, estudia el ser en cuanto ser. Ahora bien, «el ser se dice de muchas maneras». Decimos que un perro es, que es blanco y que está en el jardín, pero el perro, su color y el lugar que ocupa no existen del mismo modo. Para ordenar estos sentidos debemos distinguir entre sustancia y accidentes.
+La metafísica, que Aristóteles llama filosofía primera, estudia el ser en cuanto ser. Ahora bien, «el ser se dice de muchas maneras» (_Metafísica_, IV, 2). Decimos que un perro es, que es blanco y que está en el jardín, pero el perro, su color y el lugar que ocupa no existen del mismo modo. Para ordenar estos sentidos debemos distinguir entre sustancia y accidentes.
 
 La sustancia es aquello que existe en sí mismo y no en otro. En sentido primario son sustancias los individuos concretos, como Sócrates o este perro. Los accidentes son las características que solo pueden existir en una sustancia. Nunca encontramos el color blanco por sí solo, sino algo que es blanco. Si el perro se ensucia deja de ser blanco y, sin embargo, sigue siendo el mismo perro.
 

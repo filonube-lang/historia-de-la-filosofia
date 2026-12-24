@@ -56,7 +56,7 @@ No podemos regresar al estado de naturaleza, porque no es posible olvidar lo que
 
 ## Política
 
-«El hombre ha nacido libre y por todas partes se encuentra encadenado». Con estas palabras comienza _El contrato social_. Rousseau se pregunta qué puede hacer legítima la autoridad. No basta con la fuerza, porque ceder ante ella es un acto de necesidad y no un deber. La autoridad legítima solo puede nacer de un acuerdo.
+«El hombre ha nacido libre y por todas partes se encuentra encadenado». Con estas palabras comienza el primer capítulo de _El contrato social_. Rousseau se pregunta qué puede hacer legítima la autoridad. No basta con la fuerza, porque ceder ante ella es un acto de necesidad y no un deber. La autoridad legítima solo puede nacer de un acuerdo.
 
 El problema consiste en encontrar una forma de asociación que proteja a cada uno con la fuerza de todos y en la que cada cual, al unirse a los demás, solo se obedezca a sí mismo y permanezca tan libre como antes.
 
@@ -100,11 +100,11 @@ Al participar en la voluntad general, cada persona es a la vez ciudadano, porque
 
 - Libertad civil. Está limitada por la voluntad general y protegida por la ley.
 
-- Libertad moral. Consiste en obedecer la ley que uno se ha dado a sí mismo. Nos hace dueños de nosotros, porque «el impulso del solo apetito es esclavitud».
+- Libertad moral. Consiste en obedecer la ley que uno se ha dado a sí mismo. Nos hace dueños de nosotros, porque «el impulso del solo apetito es esclavitud» (_El contrato social_, I, 8).
 
 El paso a la sociedad legítima transforma, pues, al ser humano. Sustituye el instinto por la justicia y da a sus acciones un carácter moral que antes no tenían.
 
-¿Qué ocurre con quien se niega a obedecer la voluntad general? Rousseau afirma que se le «obligará a ser libre». Quiere decir que la ley, igual para todos, protege a cada ciudadano de depender de otra persona. La expresión resulta, sin embargo, problemática, porque podría servir para justificar la imposición de la mayoría sobre quien discrepa.
+¿Qué ocurre con quien se niega a obedecer la voluntad general? Rousseau afirma que se le «obligará a ser libre» (_El contrato social_, I, 7). Quiere decir que la ley, igual para todos, protege a cada ciudadano de depender de otra persona. La expresión resulta, sin embargo, problemática, porque podría servir para justificar la imposición de la mayoría sobre quien discrepa.
 
 Una sociedad así solo es posible si sus miembros son capaces de juzgar por sí mismos y de querer el bien común. ¿Cómo formar a esos ciudadanos?
 

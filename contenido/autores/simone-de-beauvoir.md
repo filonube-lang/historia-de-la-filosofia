@@ -16,7 +16,7 @@ De ahí la pregunta que guía el libro: ¿qué es una mujer? Para responderla, B
 
 ## Antropología
 
-El existencialismo sostiene que «la existencia precede a la esencia». Un objeto, como un cuchillo, se fabrica según una idea previa y para una finalidad. El ser humano, en cambio, no tiene una naturaleza que determine lo que ha de ser. Primero existe y después se hace a sí mismo mediante sus decisiones. Es, por tanto, libertad y proyecto.
+El existencialismo sostiene que «la existencia precede a la esencia», según la fórmula de Sartre en _El existencialismo es un humanismo_. Un objeto, como un cuchillo, se fabrica según una idea previa y para una finalidad. El ser humano, en cambio, no tiene una naturaleza que determine lo que ha de ser. Primero existe y después se hace a sí mismo mediante sus decisiones. Es, por tanto, libertad y proyecto.
 
 Beauvoir comparte esta tesis con Sartre, pero insiste más en una idea. La libertad se ejerce siempre en una situación. Nuestro cuerpo, la época en la que vivimos, la educación recibida, los recursos económicos y las expectativas de los demás abren unas posibilidades y cierran otras. Todos somos libres, pero no todos disponemos de las mismas oportunidades para ejercer la libertad.
 
@@ -70,7 +70,7 @@ Si ni la biología ni una esencia eterna explican lo que es una mujer, ¿cómo s
 
 ## «No se nace mujer, se llega a serlo»
 
-Con esta frase comienza el segundo volumen, _La experiencia vivida_. Beauvoir no niega la existencia del cuerpo ni las diferencias biológicas. Sostiene que la feminidad, entendida como un conjunto de actitudes y comportamientos, es una construcción de la sociedad.
+Con esta frase comienza el primer capítulo del segundo volumen, _La experiencia vivida_. Beauvoir no niega la existencia del cuerpo ni las diferencias biológicas. Sostiene que la feminidad, entendida como un conjunto de actitudes y comportamientos, es una construcción de la sociedad.
 
 El aprendizaje comienza en la infancia. Al niño se lo anima a explorar, competir y valerse por sí mismo. A la niña se le enseña a ser dulce, a cuidar su aspecto y a gustar. Aprende así a verse como un objeto para la mirada de otros. Más tarde, el matrimonio y la maternidad se le presentan como su destino.
 

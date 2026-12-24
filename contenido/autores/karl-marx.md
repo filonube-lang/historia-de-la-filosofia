@@ -16,7 +16,7 @@ Para responder, Marx reunió elementos de tres tradiciones.
 
 - El socialismo francés, que había denunciado las injusticias del capitalismo. Marx lo llamó utópico, porque proponía sociedades mejores sin analizar las causas de la situación.
 
-Su propósito no era solo comprender la sociedad, sino cambiarla. «Los filósofos se han limitado a interpretar el mundo de distintos modos; de lo que se trata es de transformarlo». A esta unión de teoría y acción transformadora la llama praxis. ¿Qué tomó de los filósofos que lo precedieron y qué rechazó?
+Su propósito no era solo comprender la sociedad, sino cambiarla. «Los filósofos se han limitado a interpretar el mundo de distintos modos; de lo que se trata es de transformarlo» (_Tesis sobre Feuerbach_, 11). A esta unión de teoría y acción transformadora la llama praxis. ¿Qué tomó de los filósofos que lo precedieron y qué rechazó?
 
 > Marx quiere explicar y transformar la sociedad industrial, en la que la riqueza crece junto a la miseria. Une la filosofía alemana, la economía inglesa y el socialismo francés.
 
@@ -28,7 +28,7 @@ Marx conserva la dialéctica y rechaza el idealismo. El motor de la historia no 
 
 Feuerbach había dado un primer paso en esa dirección. Según él, no es Dios quien ha creado al ser humano, sino el ser humano quien ha creado a Dios. Proyectamos en un ser imaginario nuestras mejores cualidades y después nos sometemos a él. A esta situación, en la que algo que hemos producido se vuelve ajeno y nos domina, la llamamos alienación.
 
-Marx acepta esta explicación, pero la considera insuficiente. ¿Por qué necesitamos esa ilusión? La religión es «el suspiro de la criatura oprimida» y «el opio del pueblo». Alivia el dolor de quienes sufren, pero no elimina su causa. Por ello no basta con criticar la religión. Hay que transformar las condiciones de vida que la hacen necesaria.
+Marx acepta esta explicación, pero la considera insuficiente. ¿Por qué necesitamos esa ilusión? La religión es «el suspiro de la criatura oprimida» y «el opio del pueblo» (_Introducción a la crítica de la filosofía del derecho de Hegel_). Alivia el dolor de quienes sufren, pero no elimina su causa. Por ello no basta con criticar la religión. Hay que transformar las condiciones de vida que la hacen necesaria.
 
 La alienación religiosa remite, pues, a otra más profunda. Para encontrarla hemos de preguntarnos qué es el ser humano.
 
@@ -68,7 +68,7 @@ El materialismo histórico es la teoría que explica la historia a partir de las
 
 La infraestructura se compone, a su vez, de dos elementos. Las fuerzas productivas son los trabajadores, sus conocimientos, los recursos y las herramientas. Las relaciones de producción son las que se establecen entre quienes poseen los medios de producción y quienes trabajan. La unión de ambas constituye un modo de producción.
 
-La economía condiciona la vida social y las ideas. «No es la conciencia de los hombres la que determina su ser, sino, por el contrario, su ser social el que determina su conciencia». Esto no significa que las ideas carezcan de influencia. Una ley o una creencia pueden también actuar sobre la economía. Engels aclaró más tarde que esta es decisiva solo en última instancia.
+La economía condiciona la vida social y las ideas. «No es la conciencia de los hombres la que determina su ser, sino, por el contrario, su ser social el que determina su conciencia» (prólogo de la _Contribución a la crítica de la economía política_). Esto no significa que las ideas carezcan de influencia. Una ley o una creencia pueden también actuar sobre la economía. Engels aclaró más tarde que esta es decisiva solo en última instancia.
 
 ### La lucha de clases
 
@@ -92,7 +92,7 @@ Si la mayoría sufre esta dominación, ¿por qué la acepta?
 
 ## La ideología
 
-La ideología es el conjunto de ideas que ofrece una imagen deformada de la realidad y justifica el dominio de una clase. Presenta como natural, eterno y conveniente para todos lo que es histórico y beneficia a unos pocos. «Las ideas de la clase dominante son las ideas dominantes en cada época».
+La ideología es el conjunto de ideas que ofrece una imagen deformada de la realidad y justifica el dominio de una clase. Presenta como natural, eterno y conveniente para todos lo que es histórico y beneficia a unos pocos. «Las ideas de la clase dominante son las ideas dominantes en cada época» (_La ideología alemana_).
 
 Aristóteles, por ejemplo, creyó que algunas personas eran esclavas por naturaleza. No pretendía engañar a nadie. Consideraba natural lo que era propio de la sociedad en la que vivía. La ideología no es, por tanto, una mentira deliberada, y pueden compartirla incluso quienes salen perjudicados. A esta situación se la suele llamar falsa conciencia, una expresión que procede de Engels.
 
@@ -128,9 +128,9 @@ El proletariado debe organizarse, tomar el poder y convertir los medios de produ
 
 - Primera fase de la sociedad comunista, que más tarde se llamó socialismo. Cada uno recibe según el trabajo que aporta.
 
-- Fase superior del comunismo. Desaparecen las clases y, con ellas, el Estado como instrumento de dominio. Se aplica el principio «de cada cual según su capacidad, a cada cual según sus necesidades».
+- Fase superior del comunismo. Desaparecen las clases y, con ellas, el Estado como instrumento de dominio. Se aplica el principio «de cada cual según su capacidad, a cada cual según sus necesidades» (_Crítica del programa de Gotha_).
 
-Marx dio pocos detalles sobre esta sociedad futura. La concibió como una asociación en la que «el libre desarrollo de cada uno será la condición del libre desarrollo de todos». El trabajo dejaría de estar alienado y el ser humano podría realizarse plenamente.
+Marx dio pocos detalles sobre esta sociedad futura. La concibió como una asociación en la que «el libre desarrollo de cada uno será la condición del libre desarrollo de todos» (_Manifiesto comunista_, II). El trabajo dejaría de estar alienado y el ser humano podría realizarse plenamente.
 
 > El Estado defiende los intereses de la clase dominante. La revolución proletaria debe conducir a una sociedad comunista, sin clases ni alienación.
 
