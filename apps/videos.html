@@ -191,7 +191,7 @@ function render() {
  const available = mapas.includes(n);
  byId('mindLink').style.display = available ? 'block' : 'none';
  const geografia = [1, 2, 3, 7].includes(n);
- const lamina = {2: 'Mapa del arjé', 4: 'Grados del conocimiento', 6: 'Alma y ciudad', 9: 'Facultades del conocimiento'}[n];
+ const lamina = {2: 'Mapa del arjé', 4: 'Grados del conocimiento', 6: 'Alma y ciudad', 9: 'Facultades del conocimiento', 10: 'Contrato social'}[n];
  byId('mapLink').textContent = lamina || '';
  byId('geoLink').textContent = n === 7 ? 'Mapa interactivo' : 'Mapa geográfico';
  const vista = match?.[2];
@@ -225,9 +225,9 @@ function render() {
   if (esquemas) {
     for (const filename of esquemas[n]) {
       if (n === 7 && (filename === 'El viaje de la filosofía griega.html') !== (active === 'geografia')) continue;
-      if ([1, 2, 3, 4, 6, 9].includes(n)) {
+      if ([1, 2, 3, 4, 6, 9, 10].includes(n)) {
         const recurso = filename.endsWith('.html') ? 'presentacion'
-          : ![2, 4, 6, 9].includes(n) || filename === 'Mapa de los filósofos presocráticos.jpeg' ? 'geografia' : 'mapa';
+          : ![2, 4, 6, 9, 10].includes(n) || filename === 'Mapa de los filósofos presocráticos.jpeg' ? 'geografia' : 'mapa';
         if (recurso !== active) continue;
       }
       const item = diagram(n, filename);
