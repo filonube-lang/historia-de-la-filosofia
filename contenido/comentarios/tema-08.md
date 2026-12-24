@@ -97,7 +97,7 @@ El texto plantea la pregunta por lo que es el yo y responde de inmediato: una co
 id: 8.11
 
 ### Texto
-Por "Dios" entiendo una substancia infinita, eterna, inmutable, independiente, omnisciente, omnipotente, que me ha creado a mí mismo y a todas las demás cosas que existen (si es que existe alguna). Pues bien, eso que entiendo por Dios es tan grande y eminente, que cuanto más atentamente lo considero menos convencido estoy de que una idea así pueda proceder solo de mí. Y, por consiguiente, hay que concluir necesariamente, según lo antedicho, que Dios existe. pues, aunque yo tenga la idea de substancia en virtud de ser yo una substancia, no podría tener la idea de una substancia infinita, siendo yo finito, si no la hubiera puesto en mí una substancia que verdaderamente fuese infinita.
+Por "Dios" entiendo una substancia infinita, eterna, inmutable, independiente, omnisciente, omnipotente, que me ha creado a mí mismo y a todas las demás cosas que existen (si es que existe alguna). Pues bien, eso que entiendo por Dios es tan grande y eminente, que cuanto más atentamente lo considero menos convencido estoy de que una idea así pueda proceder solo de mí. Y, por consiguiente, hay que concluir necesariamente, según lo antedicho, que Dios existe. Pues, aunque yo tenga la idea de substancia en virtud de ser yo una substancia, no podría tener la idea de una substancia infinita, siendo yo finito, si no la hubiera puesto en mí una substancia que verdaderamente fuese infinita.
 
 ### 1.1 Tema y problema
 La existencia de Dios como causa de la idea de una sustancia infinita presente en un ser finito.

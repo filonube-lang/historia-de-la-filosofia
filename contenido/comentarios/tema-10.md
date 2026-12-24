@@ -105,7 +105,7 @@ id: 10.8
 ### Texto
 Hubiera querido nacer en un país en el que el soberano y el pueblo no pudiesen tener más que un mismo y único interés, para que todos los movimientos de la máquina no se dirigieran nunca a otro fin que el bien común; y como esto no podría hacerse a menos que el soberano y el pueblo fueran una misma persona, se desprende que habría querido nacer bajo un gobierno democrático prudentemente moderado.
 	Hubiera querido vivir y morir libre, es decir, sometido de tal modo a las leyes que ni yo ni nadie pudiera sacudirse su honroso yugo, es yugo saludable y grato que las más altivas cabezas llevan tanto más dócilmente cuanto que están hechas para no llevar otro alguno.
-	Hubiese, pues, querido que nadie en el Estado hubiera podido considerarse por encima de la ley, y que nadie pudiera imponer ninguna desde fuera del Estado que éste viera obligado a reconocer. Pues cualquiera que sea la constitución de un gobierno, si hay en ese país un solo hombre que no esté sometido a ley, todos los demás se encuentra necesariamente a merced de aquél; y si hay un jefe nacional y otro extranjero, cualquiera que fuera la partición de autoridad que ellos hagan, es imposible que sean ambos bien obedecidos.
+	Hubiese, pues, querido que nadie en el Estado hubiera podido considerarse por encima de la ley, y que nadie pudiera imponer ninguna desde fuera del Estado que éste se viera obligado a reconocer. Pues cualquiera que sea la constitución de un gobierno, si hay en ese país un solo hombre que no esté sometido a ley, todos los demás se encuentran necesariamente a merced de aquél; y si hay un jefe nacional y otro extranjero, cualquiera que fuera la partición de autoridad que ellos hagan, es imposible que sean ambos bien obedecidos.
 
 ### 1.1 Tema y problema
 El gobierno ideal como sometimiento de todos a la ley en una democracia moderada.
@@ -136,7 +136,7 @@ El texto comienza con una paradoja: el hombre nace libre y vive encadenado. Hast
 id: 10.6
 
 ### Texto
-Encontrar una forma de asociación capaz de defender y proteger con toda la fuerza común la persona y bienes de cada uno de los asociados, pero de modo que cada uno de estos, uniéndose a todos, solo obedezca a sí mismo, y quede tan libre como antes." Este es el problema básico, cuya solución se encuentra en el contrato social.
+"Encontrar una forma de asociación capaz de defender y proteger con toda la fuerza común la persona y bienes de cada uno de los asociados, pero de modo que cada uno de estos, uniéndose a todos, solo obedezca a sí mismo, y quede tan libre como antes." Este es el problema básico, cuya solución se encuentra en el contrato social.
 	Las cláusulas de este contrato están determinadas por la naturaleza del acto de tal suerte que la menor modificación las haría vanas y de ningún efecto; así, aunque quizás nunca hayan sido expresadas de manera formal, en todas partes son las mismas, en todas están tácitamente admitidas y reconocidas, hasta que, por la violación del pacto social, recobre cada cual sus primitivos derechos y su natural libertad, perdiendo la libertad convencional por la cual renunciara a aquella.
 	Todas estas cláusulas bien entendidas se reducen a una sola, a saber: la enajenación total de cada asociado con todos sus derechos hecha a favor del común; porque, en primer lugar, dándose cada uno en todas sus partes, la condición es la misma para todos; siendo la condición igual para todos, nadie tiene interés en hacerla onerosa a los demás.
 
