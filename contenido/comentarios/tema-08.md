@@ -48,6 +48,36 @@ Descartes defiende que el yo es una sustancia cuya esencia es pensar, distinta d
 
 El fragmento arranca de la certeza «yo pienso, luego soy», que ninguna suposición escéptica conmueve y que se acepta como primer principio. Descartes examina después qué es ese yo: puede fingir que no tiene cuerpo ni mundo, pero no que no existe. La asimetría es la razón central, pues su existencia se sigue de pensar en dudar, mientras que, si dejara de pensar, perdería todo motivo para creerla. Esa diferencia le permite afirmar que su naturaleza es pensar y que no depende de lugar ni de cosa material. Por eso el alma resulta distinta del cuerpo y se conoce mejor.
 
+## René Descartes: Meditaciones metafísicas, primera meditación, AT VII, 19-20. Adaptación didáctica.
+id: 8.22
+
+### Texto
+Supongamos que soñamos y que ni abrimos los ojos ni movemos la cabeza ni extendemos las manos. Habrá que admitir, al menos, que las imágenes del sueño son como cuadros que solo han podido pintarse a semejanza de algo real. Hasta los pintores que inventan sirenas y sátiros combinan miembros de distintos animales. Y aunque alguno imaginase algo tan nuevo que jamás hubiésemos visto nada semejante, al menos los colores con que lo pintase tendrían que ser verdaderos.
+Del mismo modo, aunque los ojos, la cabeza y las manos pudieran ser imaginarios, habría que admitir que son verdaderas al menos otras cosas aún más simples y universales, con las que formamos, como con colores verdaderos, todas nuestras imágenes, sean verdaderas o falsas. De este género parecen ser la naturaleza corpórea en general y su extensión, la figura de las cosas extensas, su cantidad o número, el lugar donde se encuentran y el tiempo que duran.
+
+### 1.1 Tema y problema
+El alcance de la duda basada en la posibilidad de estar soñando.
+Si en sueños podemos imaginar cuerpos inexistentes, ¿podemos dudar por la misma razón de todos los elementos que los componen?
+
+### 1.2 Tesis y estructura
+Descartes sostiene que la hipótesis del sueño permite dudar de los cuerpos que percibimos, pero deja a salvo, de momento, ciertos elementos simples y universales.
+Para mostrarlo, compara al soñador con un pintor. Quien pinta una sirena inventa la criatura combinando partes de animales conocidos. Descartes considera entonces una objeción. ¿Y si el pintor crease una figura completamente original? Incluso en ese caso necesitaría colores. La comparación permite dar un paso más en la duda. Aunque hasta las manos y los ojos fueran ficticios, sus imágenes seguirían teniendo figura, extensión y número. Estos elementos cumplen en el sueño la misma función que los colores en el cuadro.
+
+## René Descartes: Meditaciones metafísicas, primera meditación, AT VII, 22-23, según la versión francesa de 1647. Adaptación didáctica.
+id: 8.23
+
+### Texto
+Supondré, pues, que no un Dios óptimo, fuente suprema de la verdad, sino cierto genio maligno, tan poderoso como astuto, ha empleado toda su habilidad en engañarme. Pensaré que el cielo, el aire, la tierra, los colores, las figuras, los sonidos y todas las cosas exteriores son ilusiones de las que se sirve para tender trampas a mi credulidad. Me consideraré como si careciera de manos, de ojos, de carne, de sangre y de sentidos, aunque crea falsamente tener todo eso.
+Me mantendré con firmeza en este pensamiento. Y si por este medio no está en mi poder conocer verdad alguna, al menos sí podré suspender el juicio. Procuraré con el mayor cuidado no dar crédito a ninguna falsedad y evitar así que ese engañador, por poderoso y astuto que sea, pueda imponerme nada.
+
+### 1.1 Tema y problema
+La suspensión del juicio ante la hipótesis del genio maligno.
+¿Cómo puedo evitar el error si un engañador poderoso es capaz de hacerme creer incluso que tengo un cuerpo?
+
+### 1.2 Tesis y estructura
+Descartes sostiene que, aun bajo la hipótesis de un engaño generalizado, puede evitar el error si se abstiene de dar por verdadero lo dudoso.
+Primero imagina un ser capaz de producir en él todas las apariencias del mundo exterior. La duda alcanza incluso a su propio cuerpo, pues la convicción de tener manos y ojos podría formar parte del engaño. A continuación distingue dos cosas que dependen de él en distinta medida. Quizá no consiga descubrir ninguna verdad, pero todavía puede decidir si acepta lo que se le presenta. El genio podría hacerle experimentar una ilusión. Para equivocarse, tendría que darla por verdadera.
+
 ## René Descartes: Meditaciones metafísicas, meditación segunda, ed. y trad. de Vidal Peña, KRK Ediciones, Oviedo, 2005.
 id: 8.19
 

@@ -252,6 +252,21 @@ Nietzsche sugiere que la verdad como totalidad armónica solo existe para almas 
 
 Nietzsche formula una tesis tentativa. Solo las almas fuertes y pacíficas, como la de Aristóteles, pueden buscar la verdad, porque no esperan nada para sí mismas. Los demás, aunque se enorgullezcan de su inteligencia, buscan una cura. Eso explica que sientan poca alegría por la ciencia y la juzguen fría e inhumana, igual que los enfermos juzgan los juegos de los sanos. El caso de los dioses griegos, que no sabían consolar y declinaron cuando los griegos enfermaron, ofrece un ejemplo histórico del mismo contraste.
 
+## Friedrich Nietzsche: La gaya ciencia, § 110, «Origen del conocimiento». Adaptación didáctica.
+id: 11.25
+
+### Texto
+Durante inmensos períodos de tiempo el intelecto solo produjo errores. Algunos resultaron útiles para conservar la especie. Quienes dieron con ellos o los heredaron tuvieron más fortuna en la lucha por sí mismos y por su descendencia. Entre esos errores, que se transmitieron hasta convertirse casi en patrimonio de la especie humana, se cuentan las creencias de que hay cosas duraderas, de que hay cosas iguales, de que existen cosas, sustancias y cuerpos, de que una cosa es tal como aparece y de que nuestra voluntad es libre. […]
+Solo muy tarde apareció la verdad como la forma más débil del conocimiento. Parecía que no se podía vivir con ella, pues nuestro organismo estaba dispuesto para lo contrario. […] La fuerza de los conocimientos reside, por tanto, en su antigüedad, en el grado en que los hemos incorporado y en su carácter de condiciones de vida, con independencia de su grado de verdad.
+
+### 1.1 Tema y problema
+La relación entre la utilidad de las creencias para la vida y su verdad.
+¿De qué depende que algunas creencias lleguen a parecernos indiscutibles aunque sean erróneas?
+
+### 1.2 Tesis y estructura
+Nietzsche sostiene que la fuerza de una creencia depende de cuánto ha contribuido a conservar la vida y de lo profundamente que la hemos incorporado.
+Para explicarlo, parte de una ventaja que ciertos errores proporcionaron a quienes los compartían. Al favorecer su supervivencia y la de sus descendientes, esas creencias se transmitieron durante generaciones. Así se arraigaron convicciones tan básicas como la de que existen cosas iguales o duraderas. Esto explica la debilidad inicial de la verdad. Cuando apareció, tuvo que competir con errores a los que ya se había adaptado nuestro organismo. Por eso la firmeza de una convicción no garantiza su verdad.
+
 ## Friedrich Nietzsche: La gaya ciencia.
 id: 11.7
 
@@ -297,6 +312,51 @@ Las consecuencias de la muerte de Dios para Europa y para la moral europea.
 Nietzsche afirma que la muerte de Dios es el mayor acontecimiento reciente, apenas comprendido, y que arrastrará todo lo apoyado en esa fe, empezando por la moral europea.
 
 Nietzsche presenta el descrédito del Dios cristiano como el mayor acontecimiento reciente. Ya proyecta sus primeras sombras. Quienes tienen una mirada lo bastante aguda lo perciben como la puesta de un sol y como una vieja confianza convertida en duda, de modo que el mundo les parece más vespertino y receloso. La mayoría, en cambio, está lejos de comprenderlo, pues el hecho es demasiado grande y su noticia aún no ha llegado. Termina advirtiendo que, socavada esa fe, se desmoronará cuanto se apoyaba en ella, como la moral europea.
+
+## Friedrich Nietzsche: La gaya ciencia, § 355, «El origen de nuestro concepto de conocimiento». Adaptación didáctica.
+id: 11.26
+
+### Texto
+Oí en la calle a alguien del pueblo decir «me ha reconocido». Entonces me pregunté qué entiende en realidad el pueblo por conocimiento. ¿Qué quiere cuando quiere conocer? Nada más que esto, reducir algo extraño a algo conocido. Y nosotros, los filósofos, ¿hemos entendido por conocimiento mucho más que eso? Lo conocido es aquello a lo que estamos habituados, de modo que ya no nos asombra, nuestra vida cotidiana, alguna regla en la que nos movemos, todo aquello en lo que nos sentimos como en casa. […]
+¿No será el instinto del miedo el que nos manda conocer? ¿Y no será el júbilo de quien conoce precisamente la alegría de recobrar la seguridad? […] Lo habitual es lo más difícil de conocer, es decir, de ver como problema, como algo extraño, lejano, situado fuera de nosotros.
+
+### 1.1 Tema y problema
+La relación entre el deseo de conocer y la necesidad de sentirnos seguros.
+¿Hasta qué punto confundimos la comprensión de algo con la tranquilidad que nos produce encontrarlo familiar?
+
+### 1.2 Tesis y estructura
+Nietzsche sostiene que solemos dar por conocido lo que nos resulta familiar, aunque esa misma familiaridad dificulta que lo examinemos.
+Una expresión que oye en la calle le lleva a preguntarse qué buscamos al conocer. Su primera respuesta es que intentamos reconocer en lo extraño algo habitual. Después extiende la sospecha a los filósofos y propone una explicación de ese comportamiento. Si lo desconocido despierta miedo, la satisfacción del descubrimiento podría proceder del alivio de recuperar la seguridad. De ahí la paradoja final. Precisamente lo cotidiano, que creemos comprender mejor, es lo que más cuesta mirar con la distancia necesaria para convertirlo en problema.
+
+## Friedrich Nietzsche: Crepúsculo de los ídolos, «La “razón” en la filosofía», § 1. Adaptación didáctica.
+id: 11.27
+
+### Texto
+¿Me preguntáis qué rasgos distinguen a los filósofos? Por ejemplo, su falta de sentido histórico, su odio a la idea misma de devenir, su egipticismo. Creen honrar una cosa cuando la despojan de su historia, _sub specie aeterni_, cuando hacen de ella una momia. Todo lo que los filósofos han manejado desde hace milenios han sido momias de conceptos. Nada real ha salido vivo de sus manos. […] La muerte, el cambio, la vejez, lo mismo que la procreación y el crecimiento, son para ellos objeciones, incluso refutaciones. Lo que es no deviene. Lo que deviene no es.
+Ahora bien, todos ellos creen, incluso con desesperación, en lo que es. Pero, como no logran apoderarse de ello, buscan razones que expliquen por qué se les escapa. «Tiene que haber una apariencia, un engaño, que nos impide percibir lo que es. ¿Dónde está el engañador?». «¡Ya lo tenemos!», gritan felices. «¡Es la sensibilidad! Estos sentidos, tan inmorales también en otros aspectos, nos engañan acerca del mundo verdadero».
+
+### 1.1 Tema y problema
+La crítica de Nietzsche al rechazo del devenir en la tradición filosófica.
+¿Por qué la identificación de lo real con lo permanente lleva a los filósofos a desconfiar de los sentidos?
+
+### 1.2 Tesis y estructura
+Nietzsche sostiene que los filósofos desfiguran la realidad al eliminar de ella todo cambio para poder pensarla como algo eterno.
+La imagen de la momia explica en qué consiste su «egipticismo». Al conservar una cosa en un concepto fijo, la privan de su historia y de su vida. Por eso ven en el crecimiento y la vejez objeciones a la realidad de aquello que cambia. Esta manera de entender el ser les plantea una dificultad. Nunca perciben ese ser inmóvil en el que creen. Para mantener intacta su creencia, atribuyen el fracaso a los sentidos, que les muestran constantemente el devenir.
+
+## Friedrich Nietzsche: Crepúsculo de los ídolos, «La “razón” en la filosofía», § 2. Adaptación didáctica.
+id: 11.28
+
+### Texto
+Aparto con gran respeto el nombre de Heráclito. Mientras los demás filósofos rechazaban el testimonio de los sentidos porque mostraban multiplicidad y cambio, él lo rechazaba porque mostraban las cosas como si tuviesen duración y unidad. También Heráclito fue injusto con los sentidos. Estos no mienten ni como creían los eleatas ni como creía él. No mienten en absoluto. Lo que introduce la mentira es lo que nosotros hacemos con su testimonio, por ejemplo, la mentira de la unidad, de la condición de cosa, de la sustancia, de la duración… La «razón» es la causa de que falseemos el testimonio de los sentidos. En la medida en que muestran el devenir, el perecer, el cambio, los sentidos no mienten.
+Pero Heráclito tendrá eternamente razón al afirmar que el ser es una ficción vacía. El mundo «aparente» es el único que hay. El «mundo verdadero» es solo un añadido mentiroso.
+
+### 1.1 Tema y problema
+El papel de los sentidos y de la razón en el conocimiento del devenir.
+¿De dónde procede el error que nos lleva a ver cosas permanentes y unitarias en una realidad cambiante?
+
+### 1.2 Tesis y estructura
+Nietzsche sostiene que los sentidos muestran fielmente el devenir y que la razón falsea su testimonio al atribuir unidad y permanencia a lo que cambia.
+Según su interpretación, los eleatas y Heráclito desconfían de los sentidos por motivos opuestos. Los primeros les reprochan mostrar el cambio y el segundo, sugerir estabilidad. Nietzsche encuentra en ambos un mismo error. Atribuyen a los sentidos lo que procede de nuestra interpretación de lo percibido. Es la razón la que introduce la idea de sustancia. Así se entiende que Nietzsche pueda discrepar de Heráclito acerca de los sentidos y, a la vez, compartir su rechazo de un ser permanente más allá del devenir.
 
 ## Friedrich Nietzsche: El Anticristo.
 id: 11.10
