@@ -26,7 +26,7 @@ Dos conceptos permiten analizar la vida humana.
 
 - Inmanencia. Es la vida reducida a la repetición y a la conservación de lo que ya existe.
 
-Toda existencia incluye ambas dimensiones, porque también hay que comer, descansar y mantener la casa. Pero solo nos realizamos como seres libres mediante la trascendencia. Beauvoir distingue entre renunciar voluntariamente a los propios proyectos y sufrir una opresión que impide realizarlos.
+Toda existencia incluye ambas dimensiones, porque también hay que comer, descansar y mantener la casa. Pero solo nos realizamos como seres libres mediante la trascendencia. Si alguien renuncia por sí mismo a su libertad, comete una falta moral. Si otros se la impiden, sufre una opresión.
 
 Pensemos en dos mujeres que quieren continuar sus estudios. Una cuenta con ingresos propios y comparte el cuidado de sus hijos. La otra depende económicamente de su familia y se ocupa sola de los cuidados. Las dos pueden imaginar un futuro distinto. ¿Tienen las mismas posibilidades de realizarlo? La libertad se ejerce siempre en una situación concreta. ¿Cómo se ha configurado la situación de las mujeres?
 

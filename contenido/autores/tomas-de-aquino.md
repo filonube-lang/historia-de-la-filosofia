@@ -78,7 +78,7 @@ En estas vías reconocemos distintas influencias. La primera procede de Aristót
 
 Entre los seres creados hay uno que ocupa un lugar especial, porque pertenece a la vez al mundo material y al espiritual. ¿Qué es el ser humano?
 
-> Tomás rechaza el argumento de Anselmo y demuestra la existencia de Dios a partir de sus efectos. Las cinco vías parten del movimiento, la causalidad, la contingencia, los grados de perfección y el orden.
+> Tomás rechaza el argumento de Anselmo y propone demostrar la existencia de Dios a partir de sus efectos. Las cinco vías parten del movimiento, la causalidad, la contingencia, los grados de perfección y el orden.
 
 ## Antropología
 
@@ -138,7 +138,7 @@ La ley natural contiene, sin embargo, principios muy generales. Para organizar l
 
 Para Agustín, el Estado era sobre todo un remedio para las consecuencias del pecado. Tomás sigue a Aristóteles. El ser humano es social por naturaleza y habría vivido en sociedad aunque no hubiera pecado. El Estado tiene, por tanto, un valor propio, y su finalidad es el bien común.
 
-La ley positiva o humana concreta la ley natural. Esta nos manda, por ejemplo, proteger la vida, pero no establece a qué velocidad pueden circular los vehículos. La ley humana es justa cuando busca el bien común, procede de una autoridad legítima y reparte las cargas de forma equitativa. Si contradice la ley natural, no es propiamente una ley, sino una corrupción de la ley, y no obliga en conciencia. A veces, sin embargo, puede ser prudente cumplirla para evitar males mayores. Hay, sin embargo, un límite. Si manda hacer algo contrario a la ley divina, nunca debe obedecerse.
+La ley positiva o humana concreta la ley natural. Esta nos manda, por ejemplo, proteger la vida, pero no establece a qué velocidad pueden circular los vehículos. La ley humana es justa cuando busca el bien común, procede de una autoridad legítima y reparte las cargas de forma equitativa. Si contradice la ley natural, no es propiamente una ley, sino una corrupción de la ley, y no obliga en conciencia. A veces, sin embargo, puede ser prudente cumplirla para evitar males mayores. Pero hay un límite. Si manda hacer algo contrario a la ley divina, nunca debe obedecerse.
 
 En cuanto a las formas de gobierno, Tomás recoge la clasificación aristotélica y considera que la monarquía es la que mejor asegura la unidad y la paz. Para evitar que se convierta en tiranía, recomienda moderarla con elementos de aristocracia y de participación popular.
 

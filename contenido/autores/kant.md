@@ -36,7 +36,7 @@ Según su relación con la experiencia, pueden ser también de dos tipos.
 
 - _A priori_. No dependen de la experiencia y son universales y necesarios.
 
-La ciencia necesita juicios que amplíen el conocimiento y que sean, a la vez, universales y necesarios. Han de ser, por tanto, juicios sintéticos _a priori_. Kant pone como ejemplos «7 + 5 = 12» y «todo lo que sucede tiene una causa». La cuestión principal de la obra es cómo son posibles.
+Además de juicios basados en la experiencia, la ciencia necesita principios que amplíen el conocimiento y que sean, a la vez, universales y necesarios. Han de ser, por tanto, juicios sintéticos _a priori_. Kant pone como ejemplos «7 + 5 = 12» y «todo lo que sucede tiene una causa». La cuestión principal de la obra es cómo son posibles.
 
 ### El giro copernicano
 

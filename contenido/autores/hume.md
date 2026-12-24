@@ -22,7 +22,7 @@ Todos los contenidos de la mente son percepciones. Hume las divide en dos clases
 
 Tanto unas como otras pueden ser simples o complejas. El rojo de una manzana es una impresión simple. La manzana entera, con su color, su sabor y su olor, es compleja. La imaginación puede combinar ideas simples y formar otras que no correspondan a ninguna impresión compleja, como la de una montaña de oro. Pero los materiales que utiliza proceden siempre de la experiencia.
 
-De ahí el principio fundamental de su filosofía, conocido como principio de copia. Toda idea simple procede de una impresión. Este principio ofrece un criterio para examinar cualquier concepto. Si queremos saber si una idea tiene contenido, hemos de preguntarnos de qué impresión deriva. Si no la encontramos, la idea carece de fundamento.
+De ahí el principio fundamental de su filosofía, conocido como principio de copia. Como regla general, toda idea simple procede de una impresión. Este principio ofrece un criterio para examinar cualquier concepto. Si queremos saber si una idea tiene contenido, hemos de preguntarnos de qué impresión deriva. Si no la encontramos, la idea carece de fundamento.
 
 Las ideas se unen en la mente siguiendo tres leyes de asociación.
 

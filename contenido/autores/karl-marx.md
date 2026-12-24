@@ -54,7 +54,7 @@ En la sociedad capitalista sucede lo contrario. El trabajo se convierte en una a
 
 La alienación puede afectar también a quien está satisfecho con su empleo. Tampoco se resuelve solo con un salario mayor. Pensemos en el obrero que fabrica máquinas de las que dispone el dueño de la fábrica. Con su trabajo aumenta el poder de quien decide qué se produce y en qué condiciones.
 
-En los _Manuscritos_ de 1844, Marx explica así cómo la propiedad privada resulta del trabajo alienado. Una vez establecida, contribuye a reproducir la alienación, porque quien carece de medios de producción tiene que vender su capacidad de trabajar a quien dispone de ellos.
+En los _Manuscritos_ de 1844, Marx explica así cómo la propiedad privada resulta del trabajo alienado. Una vez establecida, contribuye a reproducir la alienación, porque quien carece de medios de producción, es decir, de fábricas, máquinas y tierras, tiene que vender su capacidad de trabajar a quien dispone de ellos.
 
 ¿Ha sido siempre así? Para saberlo debemos estudiar cómo se han organizado las sociedades a lo largo de la historia.
 
