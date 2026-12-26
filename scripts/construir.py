@@ -378,6 +378,10 @@ def leer_plantilla(nombre):
     return texto.replace("{{ESTILOS_BASE}}", leer(carpeta / "base.css").strip())
 
 
+def titulo_cabecera(titulo):
+    return re.sub(r" filosofía$", ' <em style="color:#f1ce96">filosofía</em>', html.escape(titulo))
+
+
 def escribir_app(plantilla, destino, datos, extra=None):
     texto = leer_plantilla(plantilla)
     if "{{DATOS}}" not in texto:
@@ -386,6 +390,8 @@ def escribir_app(plantilla, destino, datos, extra=None):
     texto = texto.replace("{{FORMATO}}", leer(RAIZ / "plantillas" / "formato.js"))
     cargado = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     texto = texto.replace("{{NAV}}", navegacion(destino))
+    if plantilla == "banco.html":
+        texto = texto.replace("{{CABECERA}}", titulo_cabecera(extra["TITULO"]))
     for marca, valor in (extra or {}).items():
         texto = texto.replace("{{" + marca + "}}", valor)
     guardar(RAIZ / "apps" / destino, aplicar_condicionales(texto).replace("{{DATOS}}", cargado))
@@ -532,8 +538,9 @@ def esquemas_de_unidad(n, mapas, presentaciones):
 
 
 def escribir_problemas(unidades, tests, mapas, presentaciones):
-    def pagina(destino, titulo, cuerpo, rotulo="", seccion="Problemas filosóficos"):
-        escribir_lectura(destino, f"{titulo} · Problemas filosóficos", rotulo, html.escape(seccion),
+    def pagina(destino, titulo, cuerpo, rotulo="", seccion="Problemas de filosofía"):
+        escribir_lectura(destino, f"{titulo} · Problemas de filosofía", rotulo,
+                         html.escape(seccion) if rotulo else titulo_cabecera(seccion),
                          [("problemas.html", "Unidades"), ("../index.html", "← Inicio")], cuerpo)
 
     filas = []
@@ -576,19 +583,23 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                    f'Esquemas · Unidad {u["n"]}', u["nombre"])
         # Los recursos sin contenido se ven en gris, como los enlaces pendientes de Apuntes.
         test = tests.get(u["n"])
+        ruta_resumen = CONTENIDO / "problemas" / f"unidad-{u['n']:02d}-resumen.md"
+        general = leer(ruta_resumen).strip() if ruta_resumen.exists() else ""
         recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">'
-            + ('<a href="#resumen">' if resumenes else '<a aria-disabled="true">') + 'Resumen →</a>'
+            + ('<a href="#resumen">' if general or resumenes else '<a aria-disabled="true">') + 'Resumen →</a>'
             + (f'<a href="{clave}-esquemas.html">' if vistas else '<a aria-disabled="true">') + "Esquemas →</a>"
             + ('<a id="test-link" href="#test">' if test else '<a aria-disabled="true">')
             + 'Test de autoevaluación →</a><div id="notas"></div>'
             f'<a href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
             f'Descargar unidad {u["n"]} en Word ↓</a></div>')
         resumen = ""
-        if resumenes:
-            resumen = '<div id="resumen">' + "".join(
+        if general or resumenes:
+            parrafos = "\n".join(f'<p>{con_formato(p.strip())}</p>' for p in general.splitlines() if p.strip()) if general else "".join(
                 f'<h2>{html.escape(t)}</h2><p>{con_formato(r)}</p>'
                 for (t, _), r in zip(u["apartados"], resumenes)
-            ) + '<a class="enlace" href="#apartado-1">← Volver a la unidad</a></div>'
+            )
+            resumen = (f'<div id="resumen">{parrafos}'
+                       '<a class="enlace" href="#apartado-1">← Volver a la unidad</a></div>')
         datos = json.dumps({"unidad": u["n"], "preguntas": test},
                            ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
         quiz = ('\n<section hidden id="quiz" aria-label="Test de autoevaluación"></section>\n'
