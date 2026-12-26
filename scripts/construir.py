@@ -35,9 +35,9 @@ import json
 import re
 import sys
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
-from apuntes_word import exportar, exportar_autor
+from apuntes_word import exportar, exportar_autor, exportar_unidad
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONTENIDO = RAIZ / "contenido"
@@ -498,7 +498,26 @@ def escribir_manual(epocas):
                      + "\n".join(secciones) + "\n</article></div>")
 
 
-def escribir_problemas(unidades, tests):
+def esquemas_de_unidad(n, mapas):
+    """Láminas de la unidad y su esquema interactivo, cada uno en una pestaña."""
+    carpeta = CONTENIDO / "problemas" / "esquemas" / f"unidad-{n:02d}"
+    vistas = []
+    for f in sorted(carpeta.glob("*")):
+        if f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}:
+            url = f"../contenido/problemas/esquemas/unidad-{n:02d}/{quote(f.name)}"
+            alt = html.escape(f.stem)
+            vistas.append((f.stem, f'<a class="lamina" href="{url}" target="_blank" rel="noopener noreferrer">'
+                                   f'<img src="{url}" alt="{alt}"><span>Ver a tamaño completo ↗</span></a>'))
+    if n in mapas:
+        url = f"esquemas-interactivos/unidad-{n:02d}.html"
+        vistas.append(("Esquema interactivo",
+                       f'<iframe title="Esquema interactivo" src="{url}" loading="lazy" allowfullscreen></iframe>'
+                       f'<a class="abrir" href="{url}" target="_blank" rel="noopener noreferrer">'
+                       "Abrir el esquema en otra pestaña ↗</a>"))
+    return vistas
+
+
+def escribir_problemas(unidades, tests, mapas):
     def pagina(destino, titulo, cuerpo):
         escribir_lectura(destino, f"{titulo} · Problemas filosóficos", "1.º de Bachillerato", "Problemas filosóficos",
                          [("problemas.html", "Unidades"), ("../index.html", "← Inicio")], cuerpo)
@@ -522,10 +541,24 @@ def escribir_problemas(unidades, tests):
             indice.append(f'<a href="#apartado-{k}">{html.escape(titulo)}</a>')
             contenido = "\n".join(f"<{e}>{con_formato(x)}</{e}>" for e, x in bloques)
             secciones.append(f'<section id="apartado-{k}">\n<h2>{html.escape(titulo)}</h2>\n{contenido}\n</section>')
-        # Sin destino hasta que haya materiales: se ven en gris, como los enlaces pendientes de Apuntes.
+        clave = f'problemas-{u["n"]:02d}'
+        exportar_unidad(RAIZ / "apps" / "word" / f"{clave}.docx", f'Unidad {u["n"]}. {u["nombre"]}', u["apartados"])
+        vistas = esquemas_de_unidad(u["n"], mapas)
+        if vistas:
+            pestanas = "".join(f'<a href="#esquema-{k}">{html.escape(t)}</a>' for k, (t, _) in enumerate(vistas, 1))
+            paneles = "\n".join(f'<figure id="esquema-{k}">{x}</figure>' for k, (_, x) in enumerate(vistas, 1))
+            pagina(f"{clave}-esquemas.html", f'Esquemas de la unidad {u["n"]}',
+                   f'<p class="unidad">Unidad {u["n"]} · Esquemas</p>\n<h1>{html.escape(u["nombre"])}</h1>\n'
+                   f'<div class="layout esquemas"><aside>\n<nav id="pestanas" aria-label="Esquemas">{pestanas}</nav>\n'
+                   f'<div class="recursos"><a href="{clave}.html">← Volver a la unidad</a></div>\n</aside>\n'
+                   f'<article>\n{paneles}\n</article></div>\n<script>\n'
+                   + leer(RAIZ / "plantillas" / "pestanas.js") + "</script>")
+        # Los recursos sin contenido se ven en gris, como los enlaces pendientes de Apuntes.
         test = tests.get(u["n"])
-        recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">' + "".join(
-            f'<a aria-disabled="true">{x} →</a>' for x in ("Materiales multimedia", "Esquemas"))
+        recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">'
+            f'<a href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
+            f'Descargar unidad {u["n"]} en Word ↓</a><a aria-disabled="true">Materiales multimedia →</a>'
+            + (f'<a href="{clave}-esquemas.html">' if vistas else '<a aria-disabled="true">') + "Esquemas →</a>"
             + ('<a id="test-link" href="#test">' if test else '<a aria-disabled="true">')
             + 'Test de autoevaluación →</a><div id="notas"></div></div>')
         datos = json.dumps({"unidad": u["n"], "preguntas": test},
@@ -813,12 +846,12 @@ def generar_presentaciones(fuentes):
 
 
 
-def leer_esquemas_interactivos(temas):
+def leer_esquemas_interactivos(temas, carpeta="esquemas-interactivos", prefijo="tema"):
     mapas = {}
-    for ruta in sorted((CONTENIDO / "esquemas-interactivos").glob("*.md")):
-        m = re.fullmatch(r"tema-(\d{2})\.md", ruta.name)
+    for ruta in sorted((CONTENIDO / carpeta).glob("*.md")):
+        m = re.fullmatch(prefijo + r"-(\d{2})\.md", ruta.name)
         if not m or not 1 <= int(m[1]) <= len(temas):
-            error(ruta, None, "Usa tema-NN.md con el número de un tema existente.")
+            error(ruta, None, f"Usa {prefijo}-NN.md con un número existente.")
             continue
         texto = leer(ruta)
         if not re.search(r"^#[ \t]+\S", texto, re.M):
@@ -828,7 +861,7 @@ def leer_esquemas_interactivos(temas):
     return mapas
 
 
-def generar_esquemas_interactivos(mapas):
+def generar_esquemas_interactivos(mapas, prefijo="tema"):
     destino = RAIZ / "apps" / "esquemas-interactivos"
     destino.mkdir(parents=True, exist_ok=True)
     base = RAIZ / "plantillas"
@@ -839,7 +872,7 @@ def generar_esquemas_interactivos(mapas):
     plantilla = plantilla.replace("{{ASSETS}}", bibliotecas)
     for n, texto in mapas.items():
         datos = json.dumps(texto, ensure_ascii=False).replace("<", "\\u003c")
-        guardar(destino / f"tema-{n:02d}.html", plantilla.replace("{{FUENTE}}", datos))
+        guardar(destino / f"{prefijo}-{n:02d}.html", plantilla.replace("{{FUENTE}}", datos))
 
 
 def construir_autores(cronologia, temas):
@@ -907,6 +940,7 @@ def main():
     cronologia = leer_cronologia(temas)
     problemas = leer_problemas()
     tests_problemas = leer_tests(problemas, "problemas/tests", "unidad")
+    mapas_problemas = leer_esquemas_interactivos(problemas, "problemas/esquemas", "unidad")
     manual = leer_manual()
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
@@ -954,6 +988,7 @@ def main():
     }) and ok
     generar_presentaciones(presentaciones)
     generar_esquemas_interactivos(mapas)
+    generar_esquemas_interactivos(mapas_problemas, "unidad")
     ok = escribir_app("linea-del-tiempo.html", "linea-del-tiempo.html", cronologia) and ok
     esquemas = {}
     for n in range(1, len(temas) + 1):
@@ -978,7 +1013,7 @@ def main():
                    for n, (titulo, pregunta) in enumerate(zip(titulos, cuestiones), 1)],
     }) and ok
     escribir_examenes(examenes)
-    escribir_problemas(problemas, tests_problemas)
+    escribir_problemas(problemas, tests_problemas, mapas_problemas)
     escribir_manual(manual)
     CUANTOS.update({"examenes": len(examenes)})
     escribir_portada()

@@ -49,8 +49,8 @@ Lee `contenido/LEEME.md` para conocer los formatos. Usa UTF-8 y conserva tildes,
 
 - La portada los enlaza con discreción, bajo las tarjetas y antes de «Línea del tiempo», con los nombres «Historia de la filosofía» (índice del manual) y «Problemas filosóficos». Las cuatro tarjetas siguen siendo las de 2.º.
 - Ambos usan `plantillas/lectura.html`. Las unidades de 1.º están en `contenido/problemas/` y el índice del manual, en `contenido/manual/indice.md`. El test de 1.º está en `plantillas/test.js`.
-- Son seis unidades, organizadas por problemas. No remiten a los temas de 2.º. Bajo el índice van Materiales multimedia, Esquemas y Test de autoevaluación, en gris hasta que haya contenido.
-- La redacción de la unidad 1 está terminada. No la reescribas ni la humanices.
+- Son seis unidades, organizadas por problemas. No remiten a los temas de 2.º. Bajo el índice van Descargar unidad en Word, Materiales multimedia, Esquemas y Test de autoevaluación, en gris hasta que haya contenido.
+- La redacción de la unidad 1 está terminada. No la reescribas ni la humanices. Las negritas señalan conceptos clave y autores; los términos griegos van en negrita y cursiva.
 
 ## Simulador y comprobaciones
 

@@ -154,6 +154,16 @@ def exportar(carpeta, temas, titulos, apuntes):
     guardar(carpeta / "temario-completo.docx", "".join(indice + capitulos))
 
 
+def exportar_unidad(ruta, titulo, apartados):
+    """Unidad de 1.º: apartados con sus párrafos («p») y subtítulos («h3»)."""
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    cuerpo = [parrafo(titulo, "Heading1")]
+    for nombre, bloques in apartados:
+        cuerpo.append(parrafo(nombre, "Heading2"))
+        cuerpo += [parrafo(x, "Heading3" if tipo == "h3" else "Normal") for tipo, x in bloques]
+    guardar(ruta, "".join(cuerpo))
+
+
 def exportar_autor(ruta, nombre, pregunta, apartados):
     ruta.parent.mkdir(parents=True, exist_ok=True)
     cuerpo = [parrafo(nombre, "Heading1"), parrafo(pregunta, unir=True)]
