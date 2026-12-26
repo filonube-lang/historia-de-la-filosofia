@@ -4,9 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Vocabulario de filosofía por temas, autores y corrientes para la PAU de la Comunitat Valenciana.">
-{{FAVICON}}
-<title>Vocabulario de filosofía PAU</title>
+<!--SI primero--><meta name="description" content="{{TITULO}} por unidades de Problemas de filosofía de 1.º de Bachillerato.">
+<!--SINO primero--><meta name="description" content="Vocabulario de filosofía por temas, autores y corrientes para la PAU de la Comunitat Valenciana.">
+<!--FIN primero-->{{FAVICON}}
+<title>{{TITULO}}</title>
 <style>
 {{ESTILOS_BASE}}
 button, input { font:inherit; }
@@ -92,7 +93,7 @@ summary { cursor:pointer; font-weight:650; }
 <body>
 <header>
   <div class="masthead">
-    <h1>Vocabulario de filosofía PAU</h1>
+    <h1>{{TITULO}}</h1>
     <nav class="nav-links" aria-label="Navegación">{{NAV}}</nav>
   </div>
 </header>
@@ -103,7 +104,7 @@ summary { cursor:pointer; font-weight:650; }
       <input id="query" type="search" placeholder="Concepto, autor o definición" autocomplete="off">
     </form>
     <div class="field topic-field">
-      <span class="field-label" id="topic-label">Tema</span>
+      <span class="field-label" id="topic-label">{{GRUPO}}</span>
       <details class="topic-picker" id="topic-picker">
         <summary id="topic-current" aria-labelledby="topic-label topic-current"></summary>
         <div class="topic-options" id="topic-options" role="group" aria-labelledby="topic-label"></div>
@@ -117,7 +118,7 @@ summary { cursor:pointer; font-weight:650; }
       <span id="result-count" aria-live="polite"></span>
       <button class="action" id="random" type="button">Concepto al azar</button>
     </div>
-    <div class="text-list" id="text-list" role="group" aria-label="Conceptos del tema"></div>
+    <div class="text-list" id="text-list" role="group" aria-label="Conceptos {{DEL_GRUPO}}"></div>
     <div class="progress-box">
       <span id="progress-text" aria-live="polite"></span>
       <button class="action" id="reset-progress" type="button">Borrar mi progreso</button>
@@ -133,7 +134,7 @@ summary { cursor:pointer; font-weight:650; }
 {{FORMATO}}
 const byId = id => document.getElementById(id);
 const data = JSON.parse(byId('data').textContent);
-const entries = groupConcepts(data.entries);
+{{NAVEGACION_UNIDAD}}const entries = groupConcepts(data.entries);
 let matches = [];
 let topic = 1;
 let selected = entries[0]?.id;
@@ -196,9 +197,10 @@ function groupConcepts(variants) {
   return [...groups.values()];
 }
 
-const topicLabels = ['Todos los temas', ...data.topics.map((title, index) => (index + 1) + '. ' + title)];
+const topicLabels = ['{{TODOS}}', ...data.topics.map((title, index) => (index + 1) + '. ' + title)];
 function renderTopics() {
-  const activeTopic = normalize(query.value) ? 0 : topic;
+<!--SI primero-->  const activeTopic = normalize(query.value) ? 0 : topic;
+  actualizarUnidad(activeTopic);<!--SINO primero-->  const activeTopic = normalize(query.value) ? 0 : topic;<!--FIN primero-->
   topicCurrent.textContent = topicLabels[activeTopic];
   topicOptions.replaceChildren(...topicLabels.map((label, index) => {
     const button = element('button', label, 'topic-option');
@@ -236,7 +238,12 @@ function renderResults() {
   }
   if (!matches.some(entry => entry.id === selected)) selected = matches[0]?.id;
   textList.replaceChildren();
-  textList.scrollTop = 0;
+<!--SI primero-->  textList.scrollTop = 0;
+  if (!matches.length && !search && !pendingOnly.checked) {
+    updateCount();
+    mostrarVacio('conceptos');
+    return;
+  }<!--SINO primero-->  textList.scrollTop = 0;<!--FIN primero-->
   for (const entry of matches) {
     const link = element('a', '', 'text-item');
     link.append(appendVocabularyText(element('span', '', 'term-name'), entry.term));
@@ -277,7 +284,7 @@ function applyAddress() {
   const hash = location.hash;
   const entry = entries.find(item => item.variants.some(variant => fragmentLink(variant.id) === hash));
   selected = entry?.id || entries[0]?.id;
-  topic = entry?.topics[0] || 1;
+  <!--SI primero-->topic = entry?.topics[0] ?? unidadActual();<!--SINO primero-->topic = entry?.topics[0] || 1;<!--FIN primero-->
   if (entry && isDone(entry)) pendingOnly.checked = false;
   query.value = '';
   renderTopics();
@@ -292,15 +299,15 @@ function applyFilters() {
   }
 }
 function practiceKey(entry) {
-  return 'vocabulario-pau/practica/v1/' + entry.id + (entry.legacyKey ? '/redaccion-pau' : '');
+  return '{{PROGRESO}}/practica/v1/' + entry.id<!--SI primero--><!--SINO primero--> + (entry.legacyKey ? '/redaccion-pau' : '')<!--FIN primero-->;
 }
 function practiceState(entry) {
   if (!practiceStates.has(entry.id)) {
     let saved;
     try {
       saved = JSON.parse(localStorage.getItem(practiceKey(entry)));
-      if (!saved && entry.legacyKey) saved = JSON.parse(localStorage.getItem('vocabulario-pau/practica/v1/' + entry.id));
-    } catch {}
+<!--SI primero--><!--SINO primero-->      if (!saved && entry.legacyKey) saved = JSON.parse(localStorage.getItem('{{PROGRESO}}/practica/v1/' + entry.id));
+<!--FIN primero-->    } catch {}
     practiceStates.set(entry.id, { done: saved?.done === true });
   }
   return practiceStates.get(entry.id);
@@ -394,7 +401,7 @@ byId('reset-progress').addEventListener('click', () => {
   if (!confirm('Se borrarán las marcas «Estudiado» de todo el vocabulario en este navegador. ¿Continuar?')) return;
   try {
     for (const key of Object.keys(localStorage)) {
-      if (key.startsWith('vocabulario-pau/practica/v1/')) localStorage.removeItem(key);
+      if (key.startsWith('{{PROGRESO}}/practica/v1/')) localStorage.removeItem(key);
     }
   } catch {
     byId('progress-text').textContent = 'No se ha podido borrar el progreso guardado.';

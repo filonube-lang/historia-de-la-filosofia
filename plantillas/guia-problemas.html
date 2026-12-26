@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITULO}} · Problemas de filosofía</title>
+{{FAVICON}}
+<style>
+{{ESTILOS_BASE}}
+h1{font:normal clamp(1.9rem,4vw,3rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:0;text-wrap:balance}
+main{max-width:980px;margin:auto;padding:24px clamp(16px,4vw,48px) 56px}
+p{font:1rem/1.72 Georgia,serif;margin:0 0 1em}
+a{color:var(--green);text-underline-offset:4px;text-decoration-color:#8ba89c}
+.indice{display:flex;flex-wrap:wrap;gap:8px 24px;margin:18px 0 26px;font-size:.94rem}
+details{margin:12px 0;border-radius:8px;background:var(--white);border:1px solid var(--line);scroll-margin-top:16px}
+summary{cursor:pointer;background:var(--green);color:var(--white);border-radius:7px;padding:13px 18px;font-weight:600}
+details[open] summary{border-radius:7px 7px 0 0}
+details p{margin:16px 20px}
+.criterio{background:var(--soft);border-left:3px solid var(--green);padding:12px 16px}
+.volver{display:inline-block;margin-top:14px;font-weight:600}
+@media print{nav,.volver{display:none!important}.masthead,main{padding:0}header,body,summary{background:white;color:black}
+details{border:none}details p,summary{margin:8px 0;padding:0}summary{break-after:avoid}.criterio{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="masthead">
+  <h1>{{TITULO}}</h1>
+  <nav class="nav-links" aria-label="Navegación">
+    <a class="action guia" href="{{DESTINO}}">← {{VOLVER}}</a>
+    {{NAV}}
+  </nav>
+</div></header>
+<main>
+{{INTRO}}
+<nav class="indice" aria-label="Apartados de la guía">{{INDICE}}</nav>
+{{PASOS}}
+<a class="volver" href="{{DESTINO}}">← {{VOLVER}}</a>
+</main>
+<script>
+const origen = new URLSearchParams(location.search).get('volver');
+if (origen?.startsWith('#')) {
+  for (const enlace of document.querySelectorAll('a[href="{{DESTINO}}"]')) enlace.hash = origen;
+}
+function abrir(hash) {
+  const panel = document.getElementById(hash.slice(1));
+  if (panel instanceof HTMLDetailsElement) panel.open = true;
+}
+for (const enlace of document.querySelectorAll('.indice a')) {
+  enlace.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    abrir(enlace.hash);
+    history.replaceState(null, '', enlace.hash);
+    document.querySelector(enlace.hash + ' summary').focus({preventScroll:true});
+    document.querySelector(enlace.hash).scrollIntoView();
+  });
+}
+abrir(location.hash);
+addEventListener('hashchange', () => abrir(location.hash));
+let cerrados = [];
+addEventListener('beforeprint', () => {
+  cerrados = [...document.querySelectorAll('details:not([open])')];
+  cerrados.forEach(panel => panel.open = true);
+});
+addEventListener('afterprint', () => cerrados.forEach(panel => panel.open = false));
+</script>
+</body>
+</html>

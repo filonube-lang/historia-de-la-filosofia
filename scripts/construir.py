@@ -84,14 +84,14 @@ def trocear(lineas, marca):
     return antes, bloques
 
 
-def numero_de_tema(ruta, n_temas):
-    m = re.fullmatch(r"tema-(\d+)\.md", ruta.name)
+def numero_de_tema(ruta, n_temas, prefijo="tema"):
+    m = re.fullmatch(rf"{prefijo}-(\d+)\.md", ruta.name)
     if not m:
-        error(ruta, None, "el nombre debe ser tema-01.md, tema-02.md, etc.")
+        error(ruta, None, f"el nombre debe ser {prefijo}-01.md, {prefijo}-02.md, etc.")
         return None
     n = int(m.group(1))
     if not 1 <= n <= n_temas:
-        error(ruta, None, f"el tema {n} no existe en contenido/temas.md (hay {n_temas} temas)")
+        error(ruta, None, f"{prefijo} {n} fuera del intervalo 1–{n_temas}")
         return None
     return n
 
@@ -248,12 +248,12 @@ def leer_vocabulario(ruta, tema):
 
 # --------------------------------------------------------------------- común
 
-def reunir(carpeta, lector, temas):
+def reunir(carpeta, lector, temas, prefijo="tema"):
     entradas = []
     for ruta in sorted((CONTENIDO / carpeta).glob("*.md")):
         if ruta.name.upper().startswith("LEEME") or ruta.name.startswith("_"):
             continue
-        n = numero_de_tema(ruta, len(temas))
+        n = numero_de_tema(ruta, len(temas), prefijo)
         if n:
             entradas.append((n, lector(ruta, n)))
     entradas.sort(key=lambda par: par[0])
@@ -322,10 +322,11 @@ def leer_fichas(ruta, tema, tipo):
 CUANTOS = {}  # cuántas entradas tiene cada sección; lo rellena main()
 
 
-def aplicar_condicionales(texto):
+def aplicar_condicionales(texto, primero=False):
     """<!--SI nombre-->…<!--SINO nombre-->…<!--FIN nombre--> deja un bloque u otro según haya contenido."""
     def elegir(m):
-        return m.group(2) if CUANTOS.get(m.group(1)) else m.group(3)
+        activo = primero if m.group(1) == "primero" else CUANTOS.get(m.group(1))
+        return m.group(2) if activo else m.group(3)
     return re.sub(r"<!--SI (\w+)-->(.*?)<!--SINO \1-->(.*?)<!--FIN \1-->", elegir, texto, flags=re.S)
 
 
@@ -344,7 +345,14 @@ SECCIONES = (
     ("vocabulario-filosofia-pau.html", "Vocabulario"),
     ("redacciones.html", "Redacción"),
 )
+SECCIONES_PRIMERO = (
+    ("problemas.html", "Apuntes"),
+    ("problemas-comentario.html", "Comentario"),
+    ("problemas-vocabulario.html", "Vocabulario"),
+)
 GUIAS = {
+    "problemas-comentario.html": ("problemas-ayuda-comentario.html", "Cómo se hace un comentario"),
+    "problemas-vocabulario.html": ("problemas-ayuda-vocabulario.html", "Cómo se define un concepto"),
     "simulador.html": ("instrucciones-pau.html", "Instrucciones del examen"),
     "instrucciones-pau.html": ("simulador.html", "Simulador de examen PAU"),
     "comentario-texto-pau.html": ("ayuda-comentario.html", "Cómo se hace un comentario"),
@@ -358,7 +366,7 @@ def navegacion(destino, prefijo=""):
     if destino in GUIAS:
         guia, titulo = GUIAS[destino]
         enlaces.append(f'<a class="action guia" href="{guia}">{titulo}</a>')
-    secciones = SECCIONES
+    secciones = SECCIONES_PRIMERO if destino.startswith("problemas-") else SECCIONES
     if destino == "linea-del-tiempo.html":
         secciones = (("esquemas.html#tema-2", "Esquemas"),)
     for ruta, nombre in secciones:
@@ -392,9 +400,23 @@ def escribir_app(plantilla, destino, datos, extra=None):
     texto = texto.replace("{{NAV}}", navegacion(destino))
     if plantilla == "banco.html":
         texto = texto.replace("{{CABECERA}}", titulo_cabecera(extra["TITULO"]))
+    if plantilla in ("comentario-texto-pau.html", "vocabulario-filosofia-pau.html"):
+        primero = destino.startswith("problemas-")
+        comentario = plantilla.startswith("comentario")
+        titulo = "Comentario de texto" if comentario else "Vocabulario de filosofía"
+        prefijo = "banco-filosofico" if comentario else "vocabulario-pau"
+        extra = {
+            **(extra or {}),
+            "TITULO": titulo if primero else titulo + " PAU",
+            "GRUPO": "Unidad" if primero else "Tema",
+            "DEL_GRUPO": "de la unidad" if primero else "del tema",
+            "TODOS": "Todas las unidades" if primero else "Todos los temas",
+            "PROGRESO": destino[:-5] if primero else prefijo,
+            "NAVEGACION_UNIDAD": leer(RAIZ / "plantillas" / "actividad-unidad.js") + "\n" if primero else "",
+        }
     for marca, valor in (extra or {}).items():
         texto = texto.replace("{{" + marca + "}}", valor)
-    guardar(RAIZ / "apps" / destino, aplicar_condicionales(texto).replace("{{DATOS}}", cargado))
+    guardar(RAIZ / "apps" / destino, aplicar_condicionales(texto, destino.startswith("problemas-")).replace("{{DATOS}}", cargado))
     return True
 
 
@@ -537,11 +559,40 @@ def esquemas_de_unidad(n, mapas, presentaciones):
     return vistas
 
 
+def escribir_guia_primero(actividad, destino):
+    archivo, nombre = GUIAS[destino]
+    ruta = CONTENIDO / "problemas" / f"ayuda-{actividad}.md"
+    inicio, bloques = trocear(leer(ruta).splitlines(), "## ")
+    indice, paneles = [], []
+    for n, (_, titulo, lineas) in enumerate(bloques, 1):
+        etiqueta = f"{n}. {html.escape(titulo)}"
+        indice.append(f'<a href="#paso-{n}">{etiqueta}</a>')
+        parrafos = []
+        for linea in filter(None, lineas):
+            clase = ' class="criterio"' if linea.startswith("> ") else ""
+            parrafos.append(f'<p{clase}>{con_formato(linea.removeprefix("> "))}</p>')
+        paneles.append(f'<details id="paso-{n}"><summary>{etiqueta}</summary>'
+                       + "\n".join(parrafos) + '</details>')
+    texto = leer_plantilla("guia-problemas.html")
+    for marca, valor in {
+        "TITULO": nombre, "DESTINO": destino,
+        "VOLVER": "Volver al comentario" if actividad == "comentario" else "Volver al vocabulario",
+        "NAV": navegacion(archivo),
+        "INTRO": "".join(f"<p>{con_formato(l)}</p>" for _, l in inicio if l),
+        "INDICE": "\n".join(indice), "PASOS": "\n".join(paneles),
+    }.items():
+        texto = texto.replace("{{" + marca + "}}", valor)
+    guardar(RAIZ / "apps" / archivo, texto)
+
+
 def escribir_problemas(unidades, tests, mapas, presentaciones):
     def pagina(destino, titulo, cuerpo, rotulo="", seccion="Problemas de filosofía"):
+        unidad = re.match(r"problemas-(\d+)", destino)
+        enlaces = [(ruta + (f"#unidad-{int(unidad[1])}" if unidad and ruta != "problemas.html" else ""), nombre)
+                   for ruta, nombre in SECCIONES_PRIMERO]
         escribir_lectura(destino, f"{titulo} · Problemas de filosofía", rotulo,
                          html.escape(seccion) if rotulo else titulo_cabecera(seccion),
-                         [("problemas.html", "Unidades"), ("../index.html", "← Inicio")], cuerpo)
+                         [*enlaces, ("../index.html", "← Inicio")], cuerpo)
 
     filas = []
     for u in unidades:
@@ -978,6 +1029,8 @@ def main():
     presentaciones = leer_presentaciones(temas)
     cronologia = leer_cronologia(temas)
     problemas = leer_problemas()
+    textos_primero = reunir("problemas/comentarios", leer_comentarios, problemas, "unidad")
+    conceptos_primero = reunir("problemas/vocabulario", leer_vocabulario, problemas, "unidad")
     tests_problemas = leer_tests(problemas, "problemas/tests", "unidad")
     presentaciones_problemas = leer_presentaciones(problemas, "problemas/presentaciones", "unidad")
     mapas_problemas = leer_esquemas_interactivos(problemas, "problemas/esquemas", "unidad")
@@ -988,10 +1041,12 @@ def main():
         print("\n".join(errores), file=sys.stderr)
         sys.exit(1)
 
-    for n, e in enumerate(comentarios):
-        # El número que ve el alumno ("Texto 2.3") se calcula por la posición en su tema.
-        pos = sum(1 for x in comentarios[:n] if x["topics"] == e["topics"]) + 1
-        e["code"] = f"{e['topics'][0]}.{pos}"
+    for banco in (comentarios, textos_primero):
+        posiciones = {}
+        for e in banco:
+            n = e["topics"][0]
+            posiciones[n] = posiciones.get(n, 0) + 1
+            e["code"] = f"{n}.{posiciones[n]}"
     campos = ("id", "code", "topics", "original", "referenceIndex", "source", "answer", "pau")
     comentarios = [{k: e[k] for k in campos if k in e} for e in comentarios]
 
@@ -1055,6 +1110,15 @@ def main():
     }) and ok
     escribir_examenes(examenes)
     escribir_problemas(problemas, tests_problemas, mapas_problemas, presentaciones_problemas)
+    for actividad, plantilla, entradas in (
+        ("comentario", "comentario-texto-pau.html", textos_primero),
+        ("vocabulario", "vocabulario-filosofia-pau.html", conceptos_primero),
+    ):
+        destino = f"problemas-{actividad}.html"
+        ok = escribir_app(plantilla, destino, {
+            "topics": [u["nombre"] for u in problemas], "entries": entradas,
+        }) and ok
+        escribir_guia_primero(actividad, destino)
     escribir_manual(manual)
     CUANTOS.update({"examenes": len(examenes)})
     escribir_portada()
