@@ -498,26 +498,37 @@ def escribir_manual(epocas):
                      + "\n".join(secciones) + "\n</article></div>")
 
 
-def esquemas_de_unidad(n, mapas):
-    """Láminas de la unidad y su esquema interactivo, cada uno en una pestaña."""
+def esquemas_de_unidad(n, mapas, presentaciones):
+    """Presentaciones, láminas y esquema interactivo de la unidad, cada uno en una pestaña: (id, título, HTML)."""
     carpeta = CONTENIDO / "problemas" / "esquemas" / f"unidad-{n:02d}"
     vistas = []
+
+    def marco(titulo, url, enlace):
+        return (f'<iframe title="{html.escape(titulo)}" src="{url}" loading="lazy" allowfullscreen></iframe>'
+                f'<a class="abrir" href="{url}" target="_blank" rel="noopener noreferrer">{enlace} ↗</a>')
+
+    fuentes = sorted(presentaciones.get(n, {}))
+    for k, nombre in enumerate(fuentes, 1):
+        titulo = nombre.removesuffix(".html")
+        vistas.append(("presentacion" + (f"-{k}" if k > 1 else ""), "Presentación" if len(fuentes) == 1 else titulo,
+                       marco("Presentación · " + titulo, f"presentaciones/unidad-{n:02d}/{quote(nombre)}",
+                             "Abrir la presentación en otra pestaña")))
+    k = 0
     for f in sorted(carpeta.glob("*")):
         if f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}:
             url = f"../contenido/problemas/esquemas/unidad-{n:02d}/{quote(f.name)}"
             alt = html.escape(f.stem)
-            vistas.append((f.stem, f'<a class="lamina" href="{url}" target="_blank" rel="noopener noreferrer">'
+            k += 1
+            vistas.append((f"esquema-{k}", f.stem, f'<a class="lamina" href="{url}" target="_blank" rel="noopener noreferrer">'
                                    f'<img src="{url}" alt="{alt}"><span>Ver a tamaño completo ↗</span></a>'))
     if n in mapas:
         url = f"esquemas-interactivos/unidad-{n:02d}.html"
-        vistas.append(("Esquema interactivo",
-                       f'<iframe title="Esquema interactivo" src="{url}" loading="lazy" allowfullscreen></iframe>'
-                       f'<a class="abrir" href="{url}" target="_blank" rel="noopener noreferrer">'
-                       "Abrir el esquema en otra pestaña ↗</a>"))
+        vistas.append((f"esquema-{k + 1}", "Esquema interactivo",
+                       marco("Esquema interactivo", url, "Abrir el esquema en otra pestaña")))
     return vistas
 
 
-def escribir_problemas(unidades, tests, mapas):
+def escribir_problemas(unidades, tests, mapas, presentaciones):
     def pagina(destino, titulo, cuerpo):
         escribir_lectura(destino, f"{titulo} · Problemas filosóficos", "1.º de Bachillerato", "Problemas filosóficos",
                          [("problemas.html", "Unidades"), ("../index.html", "← Inicio")], cuerpo)
@@ -543,10 +554,10 @@ def escribir_problemas(unidades, tests, mapas):
             secciones.append(f'<section id="apartado-{k}">\n<h2>{html.escape(titulo)}</h2>\n{contenido}\n</section>')
         clave = f'problemas-{u["n"]:02d}'
         exportar_unidad(RAIZ / "apps" / "word" / f"{clave}.docx", f'Unidad {u["n"]}. {u["nombre"]}', u["apartados"])
-        vistas = esquemas_de_unidad(u["n"], mapas)
+        vistas = esquemas_de_unidad(u["n"], mapas, presentaciones)
         if vistas:
-            pestanas = "".join(f'<a href="#esquema-{k}">{html.escape(t)}</a>' for k, (t, _) in enumerate(vistas, 1))
-            paneles = "\n".join(f'<figure id="esquema-{k}">{x}</figure>' for k, (_, x) in enumerate(vistas, 1))
+            pestanas = "".join(f'<a href="#{i}">{html.escape(t)}</a>' for i, t, _ in vistas)
+            paneles = "\n".join(f'<figure id="{i}">{x}</figure>' for i, _, x in vistas)
             pagina(f"{clave}-esquemas.html", f'Esquemas de la unidad {u["n"]}',
                    f'<p class="unidad">Unidad {u["n"]} · Esquemas</p>\n<h1>{html.escape(u["nombre"])}</h1>\n'
                    f'<div class="layout esquemas"><aside>\n<nav id="pestanas" aria-label="Esquemas">{pestanas}</nav>\n'
@@ -789,13 +800,13 @@ def leer_cronologia(temas):
         error(ruta, None, f"Revisa la línea del tiempo ({exc})")
 
 
-def leer_presentaciones(temas):
+def leer_presentaciones(temas, base="presentaciones", prefijo="tema"):
     """Comprueba el Markdown antes de generar los HTML portátiles para el alumnado."""
     fuentes = {}
-    for ruta in sorted((CONTENIDO / "presentaciones").glob("*/*.md")):
-        m = re.fullmatch(r"tema-([0-9]{2})", ruta.parent.name)
+    for ruta in sorted((CONTENIDO / base).glob("*/*.md")):
+        m = re.fullmatch(prefijo + r"-([0-9]{2})", ruta.parent.name)
         if not m or not 1 <= int(m[1]) <= len(temas):
-            error(ruta, None, "Usa una carpeta tema-NN con dos cifras y un número de tema válido")
+            error(ruta, None, f"Usa una carpeta {prefijo}-NN con dos cifras y un número válido")
             continue
         texto = leer(ruta)
         titulo = apartado = ficha = hay_fichas = False
@@ -833,11 +844,11 @@ def leer_presentaciones(temas):
     return fuentes
 
 
-def generar_presentaciones(fuentes):
-    plantilla = leer_plantilla("presentacion.html")
+def generar_presentaciones(fuentes, prefijo="tema", seccion="Historia de la Filosofía"):
+    plantilla = leer_plantilla("presentacion.html").replace("Historia de la Filosofía", seccion)
     plantilla = plantilla.replace("{{FORMATO}}", leer(RAIZ / "plantillas" / "formato.js"))
     for numero, grupo in fuentes.items():
-        carpeta = RAIZ / "apps" / "presentaciones" / f"tema-{numero:02d}"
+        carpeta = RAIZ / "apps" / "presentaciones" / f"{prefijo}-{numero:02d}"
         carpeta.mkdir(parents=True, exist_ok=True)
         for nombre, texto in grupo.items():
             datos = json.dumps(texto, ensure_ascii=False).replace("<", "\\u003c")
@@ -940,6 +951,7 @@ def main():
     cronologia = leer_cronologia(temas)
     problemas = leer_problemas()
     tests_problemas = leer_tests(problemas, "problemas/tests", "unidad")
+    presentaciones_problemas = leer_presentaciones(problemas, "problemas/presentaciones", "unidad")
     mapas_problemas = leer_esquemas_interactivos(problemas, "problemas/esquemas", "unidad")
     manual = leer_manual()
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
@@ -987,6 +999,7 @@ def main():
         "PLACEHOLDER": "Tema, autor o palabra clave",
     }) and ok
     generar_presentaciones(presentaciones)
+    generar_presentaciones(presentaciones_problemas, "unidad", "Problemas filosóficos")
     generar_esquemas_interactivos(mapas)
     generar_esquemas_interactivos(mapas_problemas, "unidad")
     ok = escribir_app("linea-del-tiempo.html", "linea-del-tiempo.html", cronologia) and ok
@@ -1013,7 +1026,7 @@ def main():
                    for n, (titulo, pregunta) in enumerate(zip(titulos, cuestiones), 1)],
     }) and ok
     escribir_examenes(examenes)
-    escribir_problemas(problemas, tests_problemas, mapas_problemas)
+    escribir_problemas(problemas, tests_problemas, mapas_problemas, presentaciones_problemas)
     escribir_manual(manual)
     CUANTOS.update({"examenes": len(examenes)})
     escribir_portada()
