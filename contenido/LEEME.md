@@ -159,6 +159,18 @@ Los tests se integran en Apuntes. Para añadir uno, crea `contenido/tests/tema-N
 Cada pregunta contiene `q` (enunciado), `o` (cuatro opciones), `a` (posición correcta de 0 a 3 antes de barajar) y `e` (explicación).
 El enlace aparece automáticamente en el tema. Para compartir el test directamente, usa por ejemplo `apps/apuntes.html#test-2`.
 
+## Problemas filosóficos (1.º de Bachillerato)
+
+- `problemas/unidades.md` tiene la lista de unidades: `1. Nombre | Descripción`. Las que no tienen archivo salen como «Próximamente».
+- `problemas/unidad-NN.md` es el texto de cada unidad. `##` abre un apartado del índice y `###`, un subtítulo. Cada línea es un párrafo.
+- `problemas/tests/unidad-NN.json` es su test, con el mismo formato que los de los temas. La explicación (`e`) es opcional.
+- Materiales multimedia y Esquemas se ven en gris hasta que haya contenido para 1.º.
+
+## Índice del manual: `manual/indice.md`
+
+Un capítulo por línea, con su número. Para enlazarlo, añade una barra y el nombre de su archivo de `autores/` sin `.md`: `5. Platón | platon`.
+Sin barra, el capítulo aparece sin enlace. `##` es una época y `###`, un bloque.
+
 ## Exámenes de años anteriores
 
 Los PDF se guardan en `contenido/examenes/` con un nombre sencillo, sin espacios ni tildes (por ejemplo `2026-ordinaria.pdf`).

@@ -9,6 +9,8 @@ Lee:
   contenido/actualidad/tema-NN.md     cuestiones de actualidad de cada tema
   contenido/presentaciones/tema-NN/*.md  presentaciones para el alumnado
   contenido/apuntes/tema-NN.md        apuntes de cada tema
+  contenido/manual/indice.md          capítulos del manual de Historia de la Filosofía
+  contenido/problemas/unidad-NN.md    unidades de Problemas filosóficos (1.º de Bachillerato)
   contenido/examenes.md y examenes/   exámenes de la PAU de años anteriores (lista y PDF)
   plantillas/*.html                   diseño de cada app (con la marca {{DATOS}})
 
@@ -18,6 +20,8 @@ Escribe:
   apps/redacciones.html
   apps/apuntes.html
   apps/examenes.html
+  apps/manual.html                    índice del manual
+  apps/problemas.html y problemas-NN.html  Problemas filosóficos (1.º de Bachillerato)
   apps/presentaciones/tema-NN/*.html
   apps/word/*.docx                    apuntes individuales y temario completo
   index.html                          (la portada solo enlaza lo que ya tiene contenido)
@@ -394,6 +398,148 @@ def escribir_portada():
     guardar(RAIZ / "index.html", portada.replace("{{NAV}}", navegacion("index.html", "apps/")))
 
 
+def leer_problemas():
+    """Unidades de 1.º. Las que aún no tienen archivo se anuncian como próximas."""
+    ruta = CONTENIDO / "problemas" / "unidades.md"
+    unidades = []
+    for i, linea in enumerate(leer(ruta).splitlines(), 1):
+        m = re.match(r"(\d+)\. ([^|]+?) \| (.+)$", linea.strip())
+        if not m:
+            if re.match(r"\d", linea):
+                error(ruta, i, "Escribe «1. Nombre | Descripción»")
+            continue
+        if int(m[1]) != len(unidades) + 1:
+            error(ruta, i, "los números de las unidades deben ir seguidos")
+        unidades.append({"n": int(m[1]), "nombre": m[2], "descripcion": m[3], "apartados": []})
+    for u in unidades:
+        ruta = CONTENIDO / "problemas" / f"unidad-{u['n']:02d}.md"
+        if not ruta.is_file():
+            continue
+        for i, linea in enumerate(leer(ruta).splitlines(), 1):
+            linea = linea.strip()
+            if not linea or linea.startswith("# "):
+                continue
+            if linea.startswith("## "):
+                u["apartados"].append((linea[3:], []))
+            elif not u["apartados"]:
+                error(ruta, i, "hay texto antes del primer apartado «##»")
+            elif linea.startswith("### "):
+                u["apartados"][-1][1].append(("h3", linea[4:]))
+            else:
+                u["apartados"][-1][1].append(("p", linea))
+        if not u["apartados"]:
+            error(ruta, None, "la unidad no tiene ningún apartado «##»")
+    return unidades
+
+
+def con_formato(texto):
+    """Escapa el texto y convierte **negrita**, *cursiva* y _cursiva_."""
+    texto = html.escape(texto, quote=False)
+    texto = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", texto)
+    return re.sub(r"\*([^*]+)\*|(?<!\w)_([^_]+)_(?!\w)", lambda m: f"<em>{m[1] or m[2]}</em>", texto)
+
+
+def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo):
+    """Página de lectura con índice lateral. La usan Problemas filosóficos y el manual."""
+    nav = "".join(f'<a class="action" href="{h}"' + (' aria-current="page"' if h == destino else "")
+                  + f">{t}</a>" for h, t in enlaces)
+    texto = leer_plantilla("lectura.html")
+    for marca, valor in {"TITULO": html.escape(titulo), "ROTULO": rotulo, "SECCION": seccion, "NAV": nav,
+                         "CUERPO": cuerpo}.items():
+        texto = texto.replace("{{" + marca + "}}", valor)
+    guardar(RAIZ / "apps" / destino, texto)
+
+
+def leer_manual():
+    """Índice del manual: épocas (##), bloques (###) y capítulos, con enlace si ya tienen página."""
+    ruta = CONTENIDO / "manual" / "indice.md"
+    epocas, siguiente = [], 1
+    for i, linea in enumerate(leer(ruta).splitlines(), 1):
+        linea = linea.strip()
+        m = re.match(r"(\d+)\. ([^|]+?)(?: \| ([\w-]+))?$", linea)
+        if linea.startswith("## "):
+            epocas.append((linea[3:], []))
+        elif linea.startswith("### ") and epocas:
+            epocas[-1][1].append((linea[4:], []))
+        elif m and epocas:
+            if int(m[1]) != siguiente:
+                error(ruta, i, f"se esperaba el capítulo {siguiente}")
+            siguiente = int(m[1]) + 1
+            if m[3] and not (CONTENIDO / "autores" / f"{m[3]}.md").is_file():
+                error(ruta, i, f"no existe contenido/autores/{m[3]}.md")
+            if not epocas[-1][1]:
+                epocas[-1][1].append(("", []))
+            epocas[-1][1][-1][1].append((int(m[1]), m[2], m[3]))
+        elif re.match(r"\d", linea):
+            error(ruta, i, "Escribe «5. Platón» o «5. Platón | platon» bajo una época «##»")
+    return epocas
+
+
+def escribir_manual(epocas):
+    indice, secciones = [], []
+    for k, (epoca, bloques) in enumerate(epocas, 1):
+        indice.append(f'<a href="#epoca-{k}">{html.escape(epoca)}</a>')
+        partes = [f'<section id="epoca-{k}">', f"<h2>{html.escape(epoca)}</h2>"]
+        for bloque, capitulos in bloques:
+            if bloque:
+                partes.append(f"<h3>{html.escape(bloque)}</h3>")
+            partes.append(f'<ol class="capitulos" start="{capitulos[0][0]}">' if capitulos else "<ol>")
+            for n, nombre, archivo in capitulos:
+                nombre = html.escape(nombre)
+                contenido = f'<a href="{archivo}.html">{nombre}</a>' if archivo else nombre
+                partes.append(f"<li><span>{n}</span><span>{contenido}</span></li>")
+            partes.append("</ol>")
+        secciones.append("\n".join(partes + ["</section>"]))
+    escribir_lectura("manual.html", "Manual · Historia de la Filosofía", "Manual", "Historia de la Filosofía",
+                     [("../index.html", "← Inicio")],
+                     '<h1>Índice</h1>\n<p class="nota">Los capítulos sin enlace están en preparación.</p>\n'
+                     '<div class="layout"><aside>\n<p>Épocas</p>\n'
+                     f'<nav id="indice" aria-label="Épocas">{"".join(indice)}</nav>\n</aside>\n<article>\n'
+                     + "\n".join(secciones) + "\n</article></div>")
+
+
+def escribir_problemas(unidades, tests):
+    def pagina(destino, titulo, cuerpo):
+        escribir_lectura(destino, f"{titulo} · Problemas filosóficos", "1.º de Bachillerato", "Problemas filosóficos",
+                         [("problemas.html", "Unidades"), ("../index.html", "← Inicio")], cuerpo)
+
+    filas = []
+    for u in unidades:
+        interior = (f'<span class="n">{u["n"]}</span><b>{html.escape(u["nombre"])}</b>'
+                    f'<span class="d">{html.escape(u["descripcion"])}</span>')
+        if u["apartados"]:
+            filas.append(f'<li><a href="problemas-{u["n"]:02d}.html">{interior}</a></li>')
+        else:
+            filas.append(f'<li><div>{interior}<span class="estado">Próximamente</span></div></li>')
+    pagina("problemas.html", "Unidades",
+           '<h1>Unidades</h1>\n<ol class="lista">\n' + "\n".join(filas) + "\n</ol>")
+
+    for u in unidades:
+        if not u["apartados"]:
+            continue
+        indice, secciones = [], []
+        for k, (titulo, bloques) in enumerate(u["apartados"], 1):
+            indice.append(f'<a href="#apartado-{k}">{html.escape(titulo)}</a>')
+            contenido = "\n".join(f"<{e}>{con_formato(x)}</{e}>" for e, x in bloques)
+            secciones.append(f'<section id="apartado-{k}">\n<h2>{html.escape(titulo)}</h2>\n{contenido}\n</section>')
+        # Sin destino hasta que haya materiales: se ven en gris, como los enlaces pendientes de Apuntes.
+        test = tests.get(u["n"])
+        recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">' + "".join(
+            f'<a aria-disabled="true">{x} →</a>' for x in ("Materiales multimedia", "Esquemas"))
+            + ('<a id="test-link" href="#test">' if test else '<a aria-disabled="true">')
+            + 'Test de autoevaluación →</a><div id="notas"></div></div>')
+        datos = json.dumps({"unidad": u["n"], "nombre": u["nombre"], "preguntas": test},
+                           ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        quiz = ('\n<section hidden id="quiz" aria-label="Test de autoevaluación"></section>\n'
+                f'<script id="test-datos" type="application/json">{datos}</script>\n<script>\n'
+                + leer(RAIZ / "plantillas" / "test.js") + "</script>") if test else ""
+        pagina(f'problemas-{u["n"]:02d}.html', u["nombre"],
+               f'<p class="unidad">Unidad {u["n"]}</p>\n<h1>{html.escape(u["nombre"])}</h1>\n'
+               '<div class="layout"><aside>\n<p>En esta unidad</p>\n'
+               f'<nav id="indice" aria-label="Contenido">{"".join(indice)}</nav>\n{recursos}\n</aside>\n<article>\n'
+               + "\n".join(secciones) + f"\n</article>{quiz}</div>")
+
+
 def leer_videos(temas):
     ruta = CONTENIDO / "videos.md"
     titulos = temas.copy()
@@ -519,12 +665,12 @@ def leer_enlaces(temas):
     return enlaces
 
 
-def leer_tests(temas):
+def leer_tests(temas, carpeta="tests", prefijo="tema"):
     tests = {}
-    for ruta in sorted((CONTENIDO / "tests").glob("*.json")):
-        m = re.fullmatch(r"tema-([0-9]{2})\.json", ruta.name)
+    for ruta in sorted((CONTENIDO / carpeta).glob("*.json")):
+        m = re.fullmatch(prefijo + r"-([0-9]{2})\.json", ruta.name)
         if not m or not 1 <= int(m[1]) <= len(temas):
-            error(ruta, None, f"Usa un nombre entre tema-01.json y tema-{len(temas):02}.json")
+            error(ruta, None, f"Usa un nombre entre {prefijo}-01.json y {prefijo}-{len(temas):02}.json")
             continue
         try:
             banco = json.loads(leer(ruta))
@@ -542,6 +688,8 @@ def leer_tests(temas):
                 error(ruta, None, f"Pregunta {i}: se esperaba un objeto JSON")
                 continue
             for campo, nombre in (("q", "enunciado"), ("e", "explicación")):
+                if campo == "e" and prefijo == "unidad" and "e" not in ficha:
+                    continue  # en 1.º la explicación es opcional
                 if not isinstance(ficha.get(campo), str) or not ficha[campo].strip():
                     error(ruta, None, f"Pregunta {i}: falta texto en {campo} ({nombre})")
             opciones = ficha.get("o")
@@ -757,6 +905,9 @@ def main():
     mapas = leer_esquemas_interactivos(temas)
     presentaciones = leer_presentaciones(temas)
     cronologia = leer_cronologia(temas)
+    problemas = leer_problemas()
+    tests_problemas = leer_tests(problemas, "problemas/tests", "unidad")
+    manual = leer_manual()
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
@@ -827,6 +978,8 @@ def main():
                    for n, (titulo, pregunta) in enumerate(zip(titulos, cuestiones), 1)],
     }) and ok
     escribir_examenes(examenes)
+    escribir_problemas(problemas, tests_problemas)
+    escribir_manual(manual)
     CUANTOS.update({"examenes": len(examenes)})
     escribir_portada()
     if errores or not ok:

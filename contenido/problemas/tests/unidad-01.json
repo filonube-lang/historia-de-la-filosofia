@@ -1,0 +1,332 @@
+[
+  {
+    "q": "¿Qué significa etimológicamente la palabra «filosofía»?",
+    "o": [
+      "Amor a la verdad",
+      "Amor a la sabiduría",
+      "Estudio del saber",
+      "Deseo de aprender"
+    ],
+    "a": 1,
+    "e": "El término procede del griego: philia significa «amor» y sophia, «sabiduría». El filósofo no posee el saber, lo busca."
+  },
+  {
+    "q": "¿En qué dos sentidos puede usarse la palabra «filosofía»?",
+    "o": [
+      "Como conjunto de teorías y como actividad de reflexión.",
+      "Como arte de convencer y como norma de conducta.",
+      "Como creencia personal y como tradición de un pueblo.",
+      "Como ciencia de la naturaleza y como relato literario antiguo."
+    ],
+    "a": 0,
+    "e": "Designa las teorías elaboradas por los filósofos y también la actividad de plantearse cuestiones fundamentales. El conocimiento filosófico es el resultado de esa actividad."
+  },
+  {
+    "q": "¿Qué dos características humanas explican el origen de la actividad filosófica?",
+    "o": [
+      "El miedo y la obediencia.",
+      "La curiosidad y la libertad.",
+      "La fe y la tradición.",
+      "La memoria y la imaginación."
+    ],
+    "a": 1,
+    "e": "La curiosidad nos lleva a buscar explicaciones. La libertad nos obliga a decidir y, por tanto, a preguntarnos cómo queremos vivir."
+  },
+  {
+    "q": "¿Qué es un mito?",
+    "o": [
+      "Una hipótesis sobre la naturaleza que se contrasta con la observación.",
+      "Una teoría sobre el mundo que se justifica mediante argumentos.",
+      "Una historia que un autor conocido inventa para entretener al público.",
+      "Una explicación en forma de relato, protagonizado por dioses o héroes."
+    ],
+    "a": 3,
+    "e": "El mito es una explicación narrativa: cuenta una historia y explica los acontecimientos por las acciones, intenciones y deseos de sus personajes."
+  },
+  {
+    "q": "Un pueblo explica la sequía diciendo que el dios de la lluvia está enfadado. ¿Cómo se llama esta atribución de rasgos humanos a los dioses?",
+    "o": [
+      "Antropomorfismo.",
+      "Teocentrismo.",
+      "Antropocentrismo.",
+      "Giro antropológico."
+    ],
+    "a": 0,
+    "e": "El antropomorfismo atribuye características humanas a los dioses. Así ocurre también en el mito de Deméter, que entristece cuando su hija desciende al inframundo."
+  },
+  {
+    "q": "¿Dónde se encuentra la verdad de un mito?",
+    "o": [
+      "En los experimentos que permiten comprobar lo que cuenta.",
+      "En el significado que transmite sobre el mundo y la existencia.",
+      "En la autoridad del autor que firma el relato.",
+      "En el testimonio de las personas que presenciaron los hechos."
+    ],
+    "a": 1,
+    "e": "Un mito no se valora comprobando si los hechos sucedieron realmente, sino por el significado del relato y la explicación que ofrece."
+  },
+  {
+    "q": "¿Qué diferencia al logos del mito?",
+    "o": [
+      "Sus explicaciones se transmiten sin discutirse.",
+      "Atribuye los hechos a la voluntad de los dioses.",
+      "Sus explicaciones deben justificarse con razones.",
+      "Su autoridad procede de la tradición."
+    ],
+    "a": 2,
+    "e": "La autoridad del mito procede de la tradición. El logos construye teorías que se pueden examinar y discutir, y que deben justificarse."
+  },
+  {
+    "q": "¿Por qué la ciencia alcanza más acuerdo que la filosofía?",
+    "o": [
+      "Porque los problemas que estudia tienen mayor importancia humana.",
+      "Porque sus respuestas se aceptan por la autoridad de los científicos.",
+      "Porque sus teorías no se revisan una vez que han sido aceptadas.",
+      "Porque contrasta sus afirmaciones mediante procedimientos compartidos."
+    ],
+    "a": 3,
+    "e": "Los procedimientos compartidos permiten aceptar unas explicaciones y rechazar otras. Aun así, cualquier teoría científica puede revisarse ante nuevas pruebas."
+  },
+  {
+    "q": "¿Cuál de estas preguntas no puede resolverse solo con la observación y la experimentación?",
+    "o": [
+      "¿Somos realmente libres?",
+      "¿Qué órganos intervienen en la digestión?",
+      "¿Cuánto tarda la Tierra en rodear el Sol?",
+      "¿A qué temperatura hierve el agua?"
+    ],
+    "a": 0,
+    "e": "La filosofía se ocupa de problemas que el método científico no puede resolver, como la libertad, el bien o el sentido de la existencia."
+  },
+  {
+    "q": "¿Cuál es la diferencia fundamental entre filosofía y religión?",
+    "o": [
+      "La religión solo plantea preguntas; la filosofía las resuelve del todo.",
+      "La religión admite la fe como fundamento; la filosofía exige razones.",
+      "La religión trata de la moral; la filosofía, solo de la naturaleza.",
+      "La religión habla siempre de dioses; la filosofía niega que existan."
+    ],
+    "a": 1,
+    "e": "Ambas pueden responder a preguntas semejantes, pero justifican sus respuestas de manera distinta. La religión puede recurrir a la fe, la revelación o la tradición."
+  },
+  {
+    "q": "Una novela muestra a un personaje que duda entre mentir y decir la verdad. ¿Qué haría, sobre todo, un texto filosófico con ese problema?",
+    "o": [
+      "Cuidar especialmente la belleza del lenguaje.",
+      "Describir las emociones que siente el personaje.",
+      "Analizarlo y defender una tesis con argumentos.",
+      "Contar con detalle un caso que haya ocurrido de verdad."
+    ],
+    "a": 2,
+    "e": "La literatura puede mostrar un conflicto y hacernos reflexionar sin demostrar una tesis. La filosofía trata de justificar sus respuestas, aunque la frontera no siempre sea nítida."
+  },
+  {
+    "q": "¿De qué se ocupan las disciplinas prácticas de la filosofía?",
+    "o": [
+      "De la realidad considerada siempre en su sentido más general.",
+      "De los oficios y las técnicas útiles para la vida.",
+      "De la estructura de los razonamientos correctos.",
+      "De la acción humana y de los valores que la orientan."
+    ],
+    "a": 3,
+    "e": "Las disciplinas prácticas son la ética, la filosofía política y la estética. Se preguntan cómo debemos actuar, cómo convivir y qué valor damos a ciertas experiencias."
+  },
+  {
+    "q": "«¿Todo lo que existe es material?». ¿Qué rama de la filosofía se hace esta pregunta?",
+    "o": [
+      "La metafísica.",
+      "La estética.",
+      "La filosofía política.",
+      "La lógica."
+    ],
+    "a": 0,
+    "e": "La metafísica estudia la realidad en su sentido más general. También se pregunta si existe el alma, si Dios existe o si somos realmente libres."
+  },
+  {
+    "q": "¿Qué estudia la antropología filosófica?",
+    "o": [
+      "La evolución biológica de la especie humana",
+      "El significado de ser humano",
+      "Las costumbres de las sociedades antiguas",
+      "La estructura de las instituciones políticas"
+    ],
+    "a": 1,
+    "e": "La antropología filosófica estudia al ser humano en su conjunto: la relación entre cuerpo y mente, la libertad, la identidad personal o lo que nos diferencia de otros animales."
+  },
+  {
+    "q": "¿Qué estudia la lógica?",
+    "o": [
+      "Si una sociedad reparte los derechos con justicia.",
+      "Si una conclusión se sigue correctamente de unas premisas.",
+      "Si la belleza depende de los gustos de cada uno.",
+      "Si una acción es buena y nos ayuda a alcanzar una vida feliz."
+    ],
+    "a": 1,
+    "e": "La lógica no estudia directamente la realidad, sino la estructura de los razonamientos: cuándo un argumento está bien construido."
+  },
+  {
+    "q": "«¿Por qué confiamos en los resultados de la ciencia?». ¿Qué rama se ocupa de esta pregunta?",
+    "o": [
+      "La filosofía política.",
+      "La ética.",
+      "La antropología filosófica.",
+      "La filosofía de la ciencia."
+    ],
+    "a": 3,
+    "e": "La filosofía de la ciencia se pregunta qué distingue a la ciencia de otros saberes, en qué consiste su método, por qué confiamos en sus resultados y cuáles son sus límites."
+  },
+  {
+    "q": "¿Qué cuestión pertenece a la ética?",
+    "o": [
+      "¿Qué justifica que una acción sea correcta?",
+      "¿Qué condiciones hacen válido un razonamiento?",
+      "¿Qué elementos constituyen la realidad física?",
+      "¿Qué criterios permiten conocer un hecho?"
+    ],
+    "a": 0,
+    "e": "La ética se pregunta qué hace que una acción sea buena, cómo debemos actuar y en qué consiste una vida feliz."
+  },
+  {
+    "q": "¿Qué relación hay entre la moral y la ética?",
+    "o": [
+      "La ética establece normas y la moral las examina racionalmente.",
+      "Son dos nombres distintos para las mismas normas de conducta.",
+      "La moral establece normas y la ética las examina racionalmente.",
+      "La moral trata del individuo y la ética, del poder del Estado."
+    ],
+    "a": 2,
+    "e": "La moral dice qué consideramos correcto o incorrecto. La ética reflexiona sobre esas normas y se pregunta si están justificadas."
+  },
+  {
+    "q": "¿Cuál es el objetivo principal de la filosofía política?",
+    "o": [
+      "Describir las estrategias de las campañas electorales",
+      "Reflexionar sobre una convivencia justa",
+      "Calcular los ingresos y gastos de la administración",
+      "Registrar los resultados de las elecciones recientes"
+    ],
+    "a": 1,
+    "e": "La filosofía política reflexiona sobre cómo debería organizarse una sociedad. Su concepto fundamental es la justicia."
+  },
+  {
+    "q": "En la tradición occidental, ¿por qué suele considerarse a Tales de Mileto el primer filósofo?",
+    "o": [
+      "Porque explicó la realidad a partir de la propia naturaleza.",
+      "Porque acertó al decir que todas las cosas son agua.",
+      "Porque defendió que los dioses gobiernan todos los fenómenos.",
+      "Porque centró su reflexión en la vida en la ciudad."
+    ],
+    "a": 0,
+    "e": "Tales afirmó que el agua era el principio de todas las cosas. Lo importante no fue tanto su respuesta como la nueva forma de plantear el problema, sin recurrir a los dioses."
+  },
+  {
+    "q": "¿En qué consistió el giro antropológico del siglo V a. C.?",
+    "o": [
+      "En que las ciencias se separaron poco a poco de la filosofía.",
+      "En que la filosofía se interesó sobre todo por el ser humano.",
+      "En que la filosofía situó a Dios en el centro de sus problemas.",
+      "En que los filósofos buscaron el principio de la naturaleza."
+    ],
+    "a": 1,
+    "e": "Con los sofistas y Sócrates, la filosofía se preguntó cómo debemos vivir, qué es la justicia o por qué debemos obedecer las leyes."
+  },
+  {
+    "q": "¿Cuál fue uno de los grandes problemas de la filosofía medieval?",
+    "o": [
+      "La desigualdad en la sociedad industrial.",
+      "La interpretación y el análisis del lenguaje.",
+      "La relación entre la fe y la razón.",
+      "El principio material de la naturaleza."
+    ],
+    "a": 2,
+    "e": "Agustín de Hipona, Tomás de Aquino y Guillermo de Ockham dieron respuestas distintas a la pregunta de qué puede demostrar la razón y qué solo se conoce por la fe."
+  },
+  {
+    "q": "¿Qué cambio suele asociarse al comienzo de la Modernidad?",
+    "o": [
+      "El paso de la ciencia moderna a la filosofía.",
+      "El paso del antropocentrismo al teocentrismo.",
+      "El paso de la reflexión política a la explicación mitológica.",
+      "El paso del teocentrismo al antropocentrismo."
+    ],
+    "a": 3,
+    "e": "Frente al teocentrismo medieval, la filosofía moderna valoró de una manera nueva al ser humano, su libertad y su capacidad racional."
+  },
+  {
+    "q": "¿Qué papel atribuyen a la razón los racionalistas como Descartes?",
+    "o": [
+      "Es una fuente principal del conocimiento",
+      "Depende de la revelación para alcanzar certezas",
+      "Se limita a ordenar datos de la experiencia sensible",
+      "Queda subordinada a las emociones del individuo"
+    ],
+    "a": 0,
+    "e": "Para los racionalistas, la razón es fundamental para obtener un conocimiento seguro. Los empiristas, como Locke o Hume, insistieron en que partimos de la experiencia."
+  },
+  {
+    "q": "¿Por qué el conocimiento se convirtió en un gran problema de la filosofía moderna?",
+    "o": [
+      "Porque el éxito de la ciencia llevó a preguntarse por sus límites.",
+      "Porque la fe pasó a ser la única fuente de conocimiento seguro.",
+      "Porque la filosofía dejó de confiar en cualquier uso de la razón.",
+      "Porque los filósofos perdieron el interés por el poder político."
+    ],
+    "a": 0,
+    "e": "Si la ciencia explicaba cada vez más fenómenos, había que preguntarse por el fundamento, el alcance y los límites del conocimiento."
+  },
+  {
+    "q": "¿Qué se le critica con frecuencia a la filosofía?",
+    "o": [
+      "Que solo estudia lo que puede medirse.",
+      "Que no ofrece soluciones definitivas.",
+      "Que acepta las ideas sin discutirlas.",
+      "Que alcanza demasiado consenso."
+    ],
+    "a": 1,
+    "e": "Según esta crítica, la filosofía no progresa: seguimos discutiendo las respuestas de Platón, Aristóteles o Kant."
+  },
+  {
+    "q": "¿Por qué puede ser útil que la filosofía no tenga respuestas definitivas?",
+    "o": [
+      "Porque nos permite conservar las ideas de la tradición sin cambios.",
+      "Porque demuestra que todas las opiniones valen exactamente igual.",
+      "Porque nos obliga a examinar y valorar distintas posibilidades.",
+      "Porque nos evita tener que tomar decisiones sobre nuestra vida."
+    ],
+    "a": 2,
+    "e": "La falta de respuestas definitivas nos obliga a pensar y a justificar las nuestras. Eso no significa que valga cualquier opinión: hay que defenderla con argumentos."
+  },
+  {
+    "q": "¿Qué significa que la filosofía tenga un carácter problematizador?",
+    "o": [
+      "Que complica con palabras difíciles las ideas sencillas.",
+      "Que deja todos los problemas en manos de la ciencia.",
+      "Que provoca conflictos entre quienes piensan distinto.",
+      "Que convierte en problema lo que damos por supuesto."
+    ],
+    "a": 3,
+    "e": "La filosofía cuestiona lo que normalmente damos por supuesto y nos obliga a justificar nuestras respuestas."
+  },
+  {
+    "q": "¿Por qué se dice que la filosofía tiene un carácter integrador?",
+    "o": [
+      "Porque reúne los saberes bajo una doctrina religiosa",
+      "Porque transforma las preguntas humanas en cálculos",
+      "Porque relaciona distintas dimensiones de la realidad humana y natural",
+      "Porque reduce los problemas sociales a causas biológicas"
+    ],
+    "a": 2,
+    "e": "La filosofía no se limita a un ámbito concreto. Puede relacionar conocimientos científicos con cuestiones políticas, religiosas o artísticas."
+  },
+  {
+    "q": "Alguien dice: «Es verdad, porque lo piensa todo el mundo». ¿Qué respuesta muestra una actitud crítica?",
+    "o": [
+      "Aceptarlo, porque lo cree la mayoría.",
+      "Buscar una autoridad que lo confirme.",
+      "Preguntar qué razones hay para creerlo.",
+      "Rechazarlo, porque lo cree la mayoría."
+    ],
+    "a": 2,
+    "e": "Filosofar implica no aceptar una idea solo porque proceda de la tradición, la mayoría o una autoridad. Tampoco se rechaza por eso: se examinan sus razones."
+  }
+]

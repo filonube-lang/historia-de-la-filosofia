@@ -45,6 +45,13 @@ Lee `contenido/LEEME.md` para conocer los formatos. Usa UTF-8 y conserva tildes,
 - El sitio debe seguir siendo portátil. Usa rutas relativas, HTML estático y un generador local con la biblioteca estándar de Python. Comprueba el funcionamiento sin GitHub y documenta las dependencias externas.
 - El test se abre dentro de la página de apuntes. Usa nombres `tema-NN.json` con dos cifras. Conserva por tema la última nota, la mejor, la fecha y el número de intentos finalizados. Basa las preguntas y explicaciones en los apuntes del tema. Mantén las rutas como `apps/apuntes.html#tema-2`, `#test-2`, `apps/videos.html#tema-2` y `apps/esquemas.html#tema-2`.
 
+## Problemas filosóficos (1.º) y manual
+
+- La portada los enlaza con discreción, bajo las tarjetas y antes de «Línea del tiempo», con los nombres «Historia de la filosofía» (índice del manual) y «Problemas filosóficos». Las cuatro tarjetas siguen siendo las de 2.º.
+- Ambos usan `plantillas/lectura.html`. Las unidades de 1.º están en `contenido/problemas/` y el índice del manual, en `contenido/manual/indice.md`. El test de 1.º está en `plantillas/test.js`.
+- Son seis unidades, organizadas por problemas. No remiten a los temas de 2.º. Bajo el índice van Materiales multimedia, Esquemas y Test de autoevaluación, en gris hasta que haya contenido.
+- La redacción de la unidad 1 está terminada. No la reescribas ni la humanices.
+
 ## Simulador y comprobaciones
 
 - Sigue la guía del examen aportada por el usuario en `apps/instrucciones-pau.html`. El simulador propone dos textos, cuatro conceptos y dos temas con su cuestión de actualidad. El alumno elige una opción de cada grupo. La puntuación es 4, 2 y 4. Conserva la separación entre examen y revisión, el temporizador opcional, el guardado local y la impresión.
