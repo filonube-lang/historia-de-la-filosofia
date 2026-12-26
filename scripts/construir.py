@@ -541,16 +541,23 @@ def esquemas_de_unidad(n, mapas, presentaciones):
         vistas.append(("presentacion" + (f"-{k}" if k > 1 else ""), "Presentación" if len(fuentes) == 1 else titulo,
                        marco("Presentación · " + titulo, f"presentaciones/unidad-{n:02d}/{quote(nombre)}",
                              "Abrir la presentación en otra pestaña")))
+    def lamina(f, titulo):
+        url = "../" + quote(f.relative_to(RAIZ).as_posix())
+        descarga = "data:image/svg+xml;base64," + base64.b64encode(f.read_bytes()).decode() if f.suffix == ".svg" else url
+        return (f'<a class="lamina" href="{url}" target="_blank" rel="noopener noreferrer">'
+                f'<img src="{url}" alt="{html.escape(titulo)}"><span>Ver a tamaño completo ↗</span></a>'
+                f'<a class="abrir" href="{descarga}" download="{html.escape(f.name)}">Descargar esquema ↓</a>')
+
     k = 0
     for f in sorted(carpeta.glob("*")):
         if f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".svg"}:
-            url = f"../contenido/problemas/esquemas/unidad-{n:02d}/{quote(f.name)}"
-            descarga = "data:image/svg+xml;base64," + base64.b64encode(f.read_bytes()).decode() if f.suffix == ".svg" else url
-            alt = html.escape(f.stem)
             k += 1
-            vistas.append((f"esquema-{k}", f.stem, f'<a class="lamina" href="{url}" target="_blank" rel="noopener noreferrer">'
-                                   f'<img src="{url}" alt="{alt}"><span>Ver a tamaño completo ↗</span></a>'
-                                   f'<a class="abrir" href="{descarga}" download="{html.escape(f.name)}">Descargar esquema ↓</a>'))
+            if n == 1 and k == 4:
+                k += 1  # Reservado para el enlace original del mapa.
+            titulo = f.stem
+            if f.suffix == ".svg" and (m := re.search(r"<title>([^<]+)</title>", leer(f))):
+                titulo = html.unescape(m[1])
+            vistas.append((f"esquema-{k}", titulo, lamina(f, titulo)))
     if n in mapas:
         url = f"esquemas-interactivos/unidad-{n:02d}.html"
         # La primera unidad tenía tres láminas antes del mapa. Conservamos su enlace.
@@ -956,6 +963,8 @@ def generar_esquemas_interactivos(mapas, prefijo="tema"):
     destino.mkdir(parents=True, exist_ok=True)
     base = RAIZ / "plantillas"
     plantilla = leer_plantilla("esquema.html")
+    vista = leer(base / "esquema-unidad.js") if prefijo == "unidad" else ""
+    plantilla = plantilla.replace("{{VISTA_UNIDAD}}", vista)
     plantilla = plantilla.replace("{{LECTOR}}", leer(base / "esquema.js"))
     plantilla = plantilla.replace("{{NOTAS}}", leer(base / "notas-esquema.css"))
     bibliotecas = leer(base / "markmap.json").replace("<", "\\u003c")
@@ -1030,6 +1039,9 @@ def main():
     cronologia = leer_cronologia(temas)
     problemas = leer_problemas()
     textos_primero = reunir("problemas/comentarios", leer_comentarios, problemas, "unidad")
+    for texto in textos_primero:
+        if len(texto["answer"]) > 2:
+            error(None, None, f'Comentario {texto["id"]} de 1.º: solo se admiten 1.1 y 1.2.')
     conceptos_primero = reunir("problemas/vocabulario", leer_vocabulario, problemas, "unidad")
     tests_problemas = leer_tests(problemas, "problemas/tests", "unidad")
     presentaciones_problemas = leer_presentaciones(problemas, "problemas/presentaciones", "unidad")

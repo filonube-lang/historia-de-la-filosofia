@@ -166,44 +166,27 @@ const hasSolution = entry => entry.answer.some(value => value.trim());
 const fragmentLink = entry => '#texto-' + entry.id;
 const entryByCode = code => entries.find(item => item.code === code);
 const PREFIX = '{{PROGRESO}}/practica/v1/';
-<!--SI primero-->const questions = [
-  {
-    number: '1.',
-    prompt: '¿De qué trata el fragmento? Formula la pregunta que intenta responder.',
-    solution: '1. Tema y problema',
-  },
-  {
-    number: '2.',
-    prompt: '¿Qué respuesta defiende el autor? Explica con tus palabras cómo enlaza las ideas para justificarla.',
-    solution: '2. Tesis y argumentos',
-  },
-  {
-    number: '3.',
-    prompt: 'Relaciona la tesis con una idea de la unidad. ¿Estás de acuerdo? Justifica tu respuesta con un ejemplo o una objeción.',
-    solution: '3. Relación y valoración razonada',
-  },
-];
-<!--SINO primero-->const questions = [
+const questions = [
   {
     number: '1.1.',
     prompt: 'Especifique el tema y/o problemática del texto',
-    guide: '(1 punto). (1 o 2 frases)',
-    solution: '1.1. Tema y problema',
+<!--SI primero--><!--SINO primero-->    guide: '(1 punto). (1 o 2 frases)',
+<!--FIN primero-->    solution: '1.1. Tema y problema',
   },
   {
     number: '1.2.',
     prompt: 'Indique la tesis defendida y explique las ideas en las que esta se apoya en el texto y la relación que guardan entre ellas.',
-    guide: '(1,5 puntos). (100 palabras, aprox.)',
-    solution: '1.2. Tesis y estructura',
+<!--SI primero--><!--SINO primero-->    guide: '(1,5 puntos). (100 palabras, aprox.)',
+<!--FIN primero-->    solution: '1.2. Tesis y estructura',
   },
-  {
+<!--SI primero--><!--SINO primero-->  {
     number: '1.3.',
     prompt: 'Sitúe el tema o problemática del texto en su contexto histórico-filosófico y relaciónela con otro autor, autora o corriente de ese periodo o de otro que se enfrente al mismo problema.',
     guide: '(1,5 puntos). (200 palabras, aprox.)',
     solution: '1.3. Contexto y comparación',
   },
-];
-<!--FIN primero-->const normalize = value => unstyled(value).toLocaleLowerCase('es').normalize('NFD')
+<!--FIN primero-->];
+const normalize = value => unstyled(value).toLocaleLowerCase('es').normalize('NFD')
   .replace(/(?!\u0303)\p{M}/gu, '').normalize('NFC').replace(/\s+/g, ' ').trim();
 
 function element(tag, value = '', className = '') {
@@ -506,15 +489,15 @@ function renderCard(entry) {
       section.append(...paragraphs.filter(Boolean).map(paragraph => appendStyledText(element('p'), paragraph)));
       details.append(section);
     });
-    if (!(entry.answer[2] || '').trim()) {
+<!--SI primero--><!--SINO primero-->    if (!(entry.answer[2] || '').trim()) {
       const pending = element('section', '', 'answer');
       pending.append(element('h3', questions[2].solution), element('p', 'Comentario pendiente', 'muted'));
       details.append(pending);
     }
-    practice.append(details);
-<!--SI primero-->  }<!--SINO primero-->  } else {
+<!--FIN primero-->    practice.append(details);
+  } else {
     practice.append(element('p', 'Comentario pendiente', 'muted'));
-  }<!--FIN primero-->
+  }
   card.append(practice);
   return card;
 }

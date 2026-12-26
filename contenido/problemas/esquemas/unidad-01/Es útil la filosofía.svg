@@ -1,45 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" font-family="Segoe UI,Arial,sans-serif">
-<title>¿Es útil la filosofía?</title>
-<rect width="960" height="590" rx="20" fill="#fffefa"/>
-<text x="480" y="69" fill="#245544" text-anchor="middle" font-family="Georgia,serif" font-size="49">¿Es útil la filosofía?</text>
-<g transform="translate(24,104)" fill="#753c53">
-<rect width="448" height="78" rx="14" fill="#edd8de"/>
-<text x="224" y="51" text-anchor="middle" font-family="Georgia,serif" font-size="34">Críticas a la filosofía</text>
-<g transform="translate(0,90)">
-<rect width="448" height="84" rx="12" fill="#f8edef"/>
-<path transform="translate(25,21) scale(1.3)" d="M4 23L2 29L11 25H20Q30 25 30 14T17 3Q2 3 2 14Q2 20 4 23ZM12 10L20 18M20 10L12 18" fill="none" stroke="#904e66" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-<text x="89" y="54" font-size="34" font-weight="600">Falta de acuerdo</text></g>
-<g transform="translate(0,186)">
-<rect width="448" height="84" rx="12" fill="#f8edef"/>
-<path transform="translate(25,21) scale(1.3)" d="M3 8H29M12 8V4H20V8M6 8L8 29H24L26 8M13 13V24M19 13V24" fill="none" stroke="#904e66" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-<text x="89" y="54" font-size="34" font-weight="600">Residual</text></g>
-<g transform="translate(0,282)">
-<rect width="448" height="84" rx="12" fill="#f8edef"/>
-<path transform="translate(25,21) scale(1.3)" d="M3 4L29 29M5 19L2 16Q5 11 9 10M15 7Q24 6 30 16L26 21M9 22Q14 26 21 24M12 13A5 5 0 0 0 19 20" fill="none" stroke="#904e66" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-<text x="89" y="54" font-size="34" font-weight="600">Sin interés</text></g>
-<g transform="translate(0,378)">
-<rect width="448" height="84" rx="12" fill="#f8edef"/>
-<path transform="translate(25,21) scale(1.3)" d="M8 14V10A8 8 0 0 1 24 10V14M5 14H27V29H5ZM16 20V24" fill="none" stroke="#904e66" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-<text x="89" y="54" font-size="34" font-weight="600">Hermética</text></g>
-</g>
-<g transform="translate(488,104)" fill="#245544">
-<rect width="448" height="78" rx="14" fill="#cee4d7"/>
-<text x="224" y="51" text-anchor="middle" font-family="Georgia,serif" font-size="34">Defensa de su utilidad</text>
-<g transform="translate(0,90)">
-<rect width="448" height="84" rx="12" fill="#e6f0e9"/>
-<path transform="translate(25,21) scale(1.3)" d="M12 23C12 18 6 18 6 11A10 10 0 0 1 26 11C26 18 20 18 20 23ZM12 26H20M14 30H18M16 23V15L13 12M16 15L19 12" fill="none" stroke="#326853" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-<text x="89" y="54" font-size="34" font-weight="600">Problematizadora</text></g>
-<g transform="translate(0,186)">
-<rect width="448" height="84" rx="12" fill="#e6f0e9"/>
-<path transform="translate(25,21) scale(1.3)" d="M10 16A6 6 0 1 0 22 16A6 6 0 1 0 10 16M16 10V5M10 16H5M22 16H27M12 21L7 27M20 21L25 27M14 3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M1 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M27 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M4 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M24 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" fill="none" stroke="#326853" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-<text x="89" y="54" font-size="34" font-weight="600">Interdisciplinar</text></g>
-<g transform="translate(0,282)">
-<rect width="448" height="84" rx="12" fill="#e6f0e9"/>
-<path transform="translate(25,21) scale(1.3)" d="M2 13A11 11 0 1 0 24 13A11 11 0 1 0 2 13M21 21L30 30" fill="none" stroke="#326853" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-<text x="89" y="54" font-size="34" font-weight="600">Crítica</text></g>
-<g transform="translate(0,378)">
-<rect width="448" height="84" rx="12" fill="#e6f0e9"/>
-<path transform="translate(25,21) scale(1.3)" d="M13 2H19L20 6L23 7L27 5L30 10L27 13V19L30 22L27 27L23 25L20 26L19 30H13L12 26L9 25L5 27L2 22L5 19V13L2 10L5 5L9 7L12 6ZM11 16A5 5 0 1 0 21 16A5 5 0 1 0 11 16" fill="none" stroke="#326853" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-<text x="89" y="54" font-size="34" font-weight="600">Necesaria</text></g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1100" viewBox="0 0 2200 1100"
+     font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#132f3d" font-weight="700">
+  <title>¿Es útil la filosofía?</title>
+  <rect width="2200" height="1100" fill="#f8f8f2"/>
+  <text x="1100" y="87" font-size="63">¿ES ÚTIL LA FILOSOFÍA?</text>
+  <text x="1100" y="147" font-size="38" font-weight="400">El valor del pensamiento filosófico</text>
+  <path d="M0 181H2200" stroke="#bccbc6" stroke-width="3"/>
+  <defs>
+    <g id="columna">
+      <rect width="1010" height="850" rx="22"/>
+      <g fill="#fffefa" stroke="currentColor" stroke-width="3">
+        <rect x="50" y="128" width="910" height="134" rx="20"/>
+        <rect x="50" y="308" width="910" height="134" rx="20"/>
+        <rect x="50" y="488" width="910" height="134" rx="20"/>
+        <rect x="50" y="668" width="910" height="134" rx="20"/>
+      </g>
+    </g>
+  </defs>
+  <g transform="translate(70 220)" color="#ae581d" font-size="46">
+    <use href="#columna" fill="#fae6ce"/>
+    <text x="505" y="77" fill="currentColor" font-size="55">Críticas a la filosofía</text>
+    <text x="505" y="211">Falta de acuerdo</text>
+    <text x="505" y="391">Residual</text>
+    <text x="505" y="571">Sin interés</text>
+    <text x="505" y="751">Hermética</text>
+  </g>
+  <g transform="translate(1120 220)" color="#225542" font-size="46">
+    <use href="#columna" fill="#e1ecdc"/>
+    <text x="505" y="77" fill="currentColor" font-size="55">Defensa de su utilidad</text>
+    <text x="505" y="211">Problematizadora</text>
+    <text x="505" y="391">Interdisciplinar</text>
+    <text x="505" y="571">Crítica</text>
+    <text x="505" y="751">Necesaria</text>
+  </g>
 </svg>

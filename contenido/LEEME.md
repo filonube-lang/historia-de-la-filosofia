@@ -164,13 +164,13 @@ El enlace aparece automáticamente en el tema. Para compartir el test directamen
 - `problemas/unidades.md` tiene la lista de unidades: `1. Nombre | Descripción`. Las que no tienen archivo salen como «Próximamente».
 - `problemas/unidad-NN.md` es el texto de cada unidad. `##` abre un apartado del índice y `###`, un subtítulo. Cada línea es un párrafo. `**concepto**` es negrita, `_obra_` es cursiva y `**_logos_**`, las dos. El Word de la unidad se genera con ese texto.
 - `problemas/tests/unidad-NN.json` es su test, con el mismo formato que los de los temas. La explicación (`e`) es opcional.
-- `problemas/esquemas/unidad-NN/` guarda las láminas (PNG, JPG, JPEG o WebP). Salen por orden alfabético y el nombre del archivo es el de la pestaña. `problemas/esquemas/unidad-NN.md` es el esquema interactivo, con el mismo formato que los de los temas.
+- `problemas/esquemas/unidad-NN/` guarda las láminas (PNG, JPG, JPEG, WebP o SVG propio revisado). Salen por orden alfabético. La pestaña usa el nombre del archivo o el título interno del SVG. `problemas/esquemas/unidad-NN.md` es el esquema interactivo, con el mismo formato que los de los temas. El visor de 1.º añade controles y vista de lista mediante `plantillas/esquema-unidad.js`.
 - `problemas/presentaciones/unidad-NN/` guarda las presentaciones, con el mismo formato que las de los temas.
 - Los recursos sin contenido se ven en gris.
 
 ### Comentario y Vocabulario de 1.º
 
-- En `problemas/comentarios/unidad-NN.md` escribe un bloque por fragmento. Usa `## Autor`, una línea `id:` con una clave única y estable y el apartado `### Texto`. Cada párrafo ocupa una línea. Las cursivas se marcan con asteriscos. No añadas `pau:`. Si hay un modelo de respuesta, usa `### 1.1 Tema y problema`, `### 1.2 Tesis y argumentos` y `### 1.3 Relación y valoración`. Los números internos permiten compartir el lector de Markdown. El alumno ve las preguntas 1, 2 y 3.
+- En `problemas/comentarios/unidad-NN.md` escribe un bloque por fragmento. Usa `## Autor`, una línea `id:` con una clave única y estable y el apartado `### Texto`. Cada párrafo ocupa una línea. Las cursivas se marcan con asteriscos. No añadas `pau:`. El comentario resuelto de 1.º tiene solo dos apartados, `### 1.1 Tema y problema` y `### 1.2 Tesis y estructura`. Deja una línea en blanco entre la tesis y la explicación de los argumentos.
 - En `problemas/vocabulario/unidad-NN.md` usa el formato de Vocabulario descrito arriba, con `## Término`, `id:`, `autor:` y, si hay variantes, `concepto:`. Separa los datos de la definición con una línea en blanco. La unidad puede quedar sin entradas hasta que haya material.
 - Las guías se editan en `problemas/ayuda-comentario.md` y `problemas/ayuda-vocabulario.md`. El primer párrafo sirve de introducción. Cada `##` abre un desplegable y `> ` destaca una recomendación.
 - Las dos actividades comparten plantillas con 2.º, pero tienen bancos y progreso independientes. Ejemplos de enlaces locales: `apps/problemas-comentario.html#texto-popper-prejuicios` y `apps/problemas-vocabulario.html#unidad-1`.
