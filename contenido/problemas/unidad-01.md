@@ -10,7 +10,7 @@ El filósofo no es alguien que posee la sabiduría, sino alguien que la desea y 
 
 ## 2. La filosofía y otros saberes
 
-### El mito
+### Filosofía y Mito
 
 Sin embargo, la filosofía no es la única forma mediante la que el ser humano ha intentado comprender la realidad y orientar su conducta. A lo largo de la historia han surgido diferentes formas de responder a estas necesidades. Una de las más antiguas es el **mito**, mediante el cual las primeras sociedades ofrecieron explicaciones sobre el mundo y sobre la propia existencia humana.
 
@@ -23,8 +23,6 @@ Estos relatos míticos son **tradicionales, colectivos y anónimos**. No suelen 
 No hay un autor que se presente como responsable de lo narrado, porque el mito no es algo que alguien afirme personalmente (nadie lo ha visto), sino un «se dice» transmitido por la tradición. Por esta razón, su verdad no reside en comprobar si los acontecimientos narrados sucedieron realmente, sino en el **significado** que transmite el relato y en la explicación que ofrece sobre el mundo y la existencia humana.
 
 Por ello, los mitos cumplen además una importante **función cultural y social**. Su carácter narrativo facilita su recuerdo y transmisión, algo especialmente útil en sociedades de tradición oral. A través de ellos, una comunidad conserva explicaciones sobre el mundo y transmite valores, normas y modelos de conducta. De este modo, refuerzan la **cohesión social** y permiten reflexionar sobre la sociedad, legitimando o cuestionando sus normas y valores.
-
-### Del mito al logos
 
 Frente a esta forma narrativa y tradicional de explicación, la filosofía y la ciencia desarrollan una explicación basada en el **_logos_**. Sus afirmaciones ya no se justifican porque hayan sido transmitidas por la tradición, sino mediante **razones** que pueden ser examinadas y discutidas. En lugar de atribuir los acontecimientos a la voluntad cambiante de los dioses, buscan **causas y principios** que permitan explicar la realidad. La diferencia fundamental se encuentra, por tanto, en que el mito construye narraciones cuya autoridad procede de la tradición, mientras que el logos construye teorías que deben ser **justificadas**.
 

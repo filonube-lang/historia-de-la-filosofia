@@ -22,6 +22,9 @@ header .nav-links .guia { color:#f1ce96; }
 }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+.masthead strong:has(span:empty){font-size:clamp(1.85rem,5vw,2.85rem)}
+.masthead strong span:empty,#resumen:not(:target),#resumen:target~section{display:none}
+#resumen h2:not(:first-child){margin-top:30px}
 .masthead strong{font:normal clamp(1.55rem,2.6vw,2.35rem)/1.15 Georgia,serif;letter-spacing:-.025em}
 .masthead strong span{display:block;font:600 .76rem/1.5 "Segoe UI",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#d5e4d9}
 #progreso{position:fixed;inset:0 auto auto 0;height:4px;width:0;background:#d89948;z-index:5}
@@ -60,6 +63,10 @@ button:focus-visible{outline:3px solid #337c65;outline-offset:3px}
 .revision p{font:1rem/1.72 Georgia,serif;margin:.55em 0 0}
 article{font:1rem/1.72 Georgia,serif;min-width:0}
 article p{margin:0 0 1.05em}
+details{background:#f4ecd9;margin:16px 0;padding:16px 22px;border-radius:12px}
+summary{cursor:pointer;color:var(--green);font:600 .88rem/1.5 "Segoe UI",sans-serif}
+details p{margin:12px 0 0}
+.lamina+.abrir{margin-top:2px}
 section{scroll-margin-top:20px;border-bottom:1px solid var(--line);margin-bottom:34px;padding-bottom:18px}
 section:last-child{border:0}
 h2{font-size:1.8rem;margin:0 0 18px}
@@ -91,19 +98,17 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
 </style></head>
 <body><div id="progreso"></div>
-<header><div class="masthead"><strong><span>1.º de Bachillerato</span>Problemas filosóficos</strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Unidades</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
+<header><div class="masthead"><strong><span></span>Problemas filosóficos</strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Unidades</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main>
 <p class="unidad">Unidad 1 · Esquemas</p>
 <h1>Qué es la filosofía</h1>
 <div class="layout esquemas"><aside>
-<nav id="pestanas" aria-label="Esquemas"><a href="#presentacion">Presentación</a><a href="#esquema-1">La filosofía y otros saberes</a><a href="#esquema-2">Las ramas de la filosofía</a><a href="#esquema-3">Los problemas de cada época</a><a href="#esquema-4">Esquema interactivo</a></nav>
+<nav id="pestanas" aria-label="Esquemas"><a href="#presentacion">Presentación</a><a href="#esquema-1">Es útil la filosofía</a><a href="#esquema-4">Esquema interactivo</a></nav>
 <div class="recursos"><a href="problemas-01.html">← Volver a la unidad</a></div>
 </aside>
 <article>
 <figure id="presentacion"><iframe title="Presentación · Qué es la filosofía" src="presentaciones/unidad-01/Qu%C3%A9%20es%20la%20filosof%C3%ADa.html" loading="lazy" allowfullscreen></iframe><a class="abrir" href="presentaciones/unidad-01/Qu%C3%A9%20es%20la%20filosof%C3%ADa.html" target="_blank" rel="noopener noreferrer">Abrir la presentación en otra pestaña ↗</a></figure>
-<figure id="esquema-1"><a class="lamina" href="../contenido/problemas/esquemas/unidad-01/La%20filosof%C3%ADa%20y%20otros%20saberes.png" target="_blank" rel="noopener noreferrer"><img src="../contenido/problemas/esquemas/unidad-01/La%20filosof%C3%ADa%20y%20otros%20saberes.png" alt="La filosofía y otros saberes"><span>Ver a tamaño completo ↗</span></a></figure>
-<figure id="esquema-2"><a class="lamina" href="../contenido/problemas/esquemas/unidad-01/Las%20ramas%20de%20la%20filosof%C3%ADa.png" target="_blank" rel="noopener noreferrer"><img src="../contenido/problemas/esquemas/unidad-01/Las%20ramas%20de%20la%20filosof%C3%ADa.png" alt="Las ramas de la filosofía"><span>Ver a tamaño completo ↗</span></a></figure>
-<figure id="esquema-3"><a class="lamina" href="../contenido/problemas/esquemas/unidad-01/Los%20problemas%20de%20cada%20%C3%A9poca.png" target="_blank" rel="noopener noreferrer"><img src="../contenido/problemas/esquemas/unidad-01/Los%20problemas%20de%20cada%20%C3%A9poca.png" alt="Los problemas de cada época"><span>Ver a tamaño completo ↗</span></a></figure>
+<figure id="esquema-1"><a class="lamina" href="../contenido/problemas/esquemas/unidad-01/Es%20%C3%BAtil%20la%20filosof%C3%ADa.svg" target="_blank" rel="noopener noreferrer"><img src="../contenido/problemas/esquemas/unidad-01/Es%20%C3%BAtil%20la%20filosof%C3%ADa.svg" alt="Es útil la filosofía"><span>Ver a tamaño completo ↗</span></a><a class="abrir" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NjAgNTkwIiB3aWR0aD0iOTYwIiBoZWlnaHQ9IjU5MCIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLEFyaWFsLHNhbnMtc2VyaWYiPgo8dGl0bGU+wr9FcyDDunRpbCBsYSBmaWxvc29mw61hPzwvdGl0bGU+CjxyZWN0IHdpZHRoPSI5NjAiIGhlaWdodD0iNTkwIiByeD0iMjAiIGZpbGw9IiNmZmZlZmEiLz4KPHRleHQgeD0iNDgwIiB5PSI2OSIgZmlsbD0iIzI0NTU0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iNDkiPsK/RXMgw7p0aWwgbGEgZmlsb3NvZsOtYT88L3RleHQ+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0LDEwNCkiIGZpbGw9IiM3NTNjNTMiPgo8cmVjdCB3aWR0aD0iNDQ4IiBoZWlnaHQ9Ijc4IiByeD0iMTQiIGZpbGw9IiNlZGQ4ZGUiLz4KPHRleHQgeD0iMjI0IiB5PSI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMzQiPkNyw610aWNhcyBhIGxhIGZpbG9zb2bDrWE8L3RleHQ+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsOTApIj4KPHJlY3Qgd2lkdGg9IjQ0OCIgaGVpZ2h0PSI4NCIgcng9IjEyIiBmaWxsPSIjZjhlZGVmIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LDIxKSBzY2FsZSgxLjMpIiBkPSJNNCAyM0wyIDI5TDExIDI1SDIwUTMwIDI1IDMwIDE0VDE3IDNRMiAzIDIgMTRRMiAyMCA0IDIzWk0xMiAxMEwyMCAxOE0yMCAxMEwxMiAxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTA0ZTY2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSI4OSIgeT0iNTQiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSI2MDAiPkZhbHRhIGRlIGFjdWVyZG88L3RleHQ+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDE4NikiPgo8cmVjdCB3aWR0aD0iNDQ4IiBoZWlnaHQ9Ijg0IiByeD0iMTIiIGZpbGw9IiNmOGVkZWYiLz4KPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjUsMjEpIHNjYWxlKDEuMykiIGQ9Ik0zIDhIMjlNMTIgOFY0SDIwVjhNNiA4TDggMjlIMjRMMjYgOE0xMyAxM1YyNE0xOSAxM1YyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTA0ZTY2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSI4OSIgeT0iNTQiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSI2MDAiPlJlc2lkdWFsPC90ZXh0PjwvZz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwyODIpIj4KPHJlY3Qgd2lkdGg9IjQ0OCIgaGVpZ2h0PSI4NCIgcng9IjEyIiBmaWxsPSIjZjhlZGVmIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LDIxKSBzY2FsZSgxLjMpIiBkPSJNMyA0TDI5IDI5TTUgMTlMMiAxNlE1IDExIDkgMTBNMTUgN1EyNCA2IDMwIDE2TDI2IDIxTTkgMjJRMTQgMjYgMjEgMjRNMTIgMTNBNSA1IDAgMCAwIDE5IDIwIiBmaWxsPSJub25lIiBzdHJva2U9IiM5MDRlNjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9Ijg5IiB5PSI1NCIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9IjYwMCI+U2luIGludGVyw6lzPC90ZXh0PjwvZz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwzNzgpIj4KPHJlY3Qgd2lkdGg9IjQ0OCIgaGVpZ2h0PSI4NCIgcng9IjEyIiBmaWxsPSIjZjhlZGVmIi8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LDIxKSBzY2FsZSgxLjMpIiBkPSJNOCAxNFYxMEE4IDggMCAwIDEgMjQgMTBWMTRNNSAxNEgyN1YyOUg1Wk0xNiAyMFYyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTA0ZTY2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSI4OSIgeT0iNTQiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSI2MDAiPkhlcm3DqXRpY2E8L3RleHQ+PC9nPgo8L2c+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4OCwxMDQpIiBmaWxsPSIjMjQ1NTQ0Ij4KPHJlY3Qgd2lkdGg9IjQ0OCIgaGVpZ2h0PSI3OCIgcng9IjE0IiBmaWxsPSIjY2VlNGQ3Ii8+Cjx0ZXh0IHg9IjIyNCIgeT0iNTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjM0Ij5EZWZlbnNhIGRlIHN1IHV0aWxpZGFkPC90ZXh0Pgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDkwKSI+CjxyZWN0IHdpZHRoPSI0NDgiIGhlaWdodD0iODQiIHJ4PSIxMiIgZmlsbD0iI2U2ZjBlOSIvPgo8cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNSwyMSkgc2NhbGUoMS4zKSIgZD0iTTEyIDIzQzEyIDE4IDYgMTggNiAxMUExMCAxMCAwIDAgMSAyNiAxMUMyNiAxOCAyMCAxOCAyMCAyM1pNMTIgMjZIMjBNMTQgMzBIMThNMTYgMjNWMTVMMTMgMTJNMTYgMTVMMTkgMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMyNjg1MyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iODkiIHk9IjU0IiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iNjAwIj5Qcm9ibGVtYXRpemFkb3JhPC90ZXh0PjwvZz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwxODYpIj4KPHJlY3Qgd2lkdGg9IjQ0OCIgaGVpZ2h0PSI4NCIgcng9IjEyIiBmaWxsPSIjZTZmMGU5Ii8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LDIxKSBzY2FsZSgxLjMpIiBkPSJNMTAgMTZBNiA2IDAgMSAwIDIyIDE2QTYgNiAwIDEgMCAxMCAxNk0xNiAxMFY1TTEwIDE2SDVNMjIgMTZIMjdNMTIgMjFMNyAyN00yMCAyMUwyNSAyN00xNCAzYTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDBNMSAxNmEyIDIgMCAxIDAgNCAwYTIgMiAwIDEgMCAtNCAwTTI3IDE2YTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDBNNCAyOGEyIDIgMCAxIDAgNCAwYTIgMiAwIDEgMCAtNCAwTTI0IDI4YTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMyNjg1MyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iODkiIHk9IjU0IiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iNjAwIj5JbnRlcmRpc2NpcGxpbmFyPC90ZXh0PjwvZz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwyODIpIj4KPHJlY3Qgd2lkdGg9IjQ0OCIgaGVpZ2h0PSI4NCIgcng9IjEyIiBmaWxsPSIjZTZmMGU5Ii8+CjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1LDIxKSBzY2FsZSgxLjMpIiBkPSJNMiAxM0ExMSAxMSAwIDEgMCAyNCAxM0ExMSAxMSAwIDEgMCAyIDEzTTIxIDIxTDMwIDMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMjY4NTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9Ijg5IiB5PSI1NCIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9IjYwMCI+Q3LDrXRpY2E8L3RleHQ+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDM3OCkiPgo8cmVjdCB3aWR0aD0iNDQ4IiBoZWlnaHQ9Ijg0IiByeD0iMTIiIGZpbGw9IiNlNmYwZTkiLz4KPHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjUsMjEpIHNjYWxlKDEuMykiIGQ9Ik0xMyAySDE5TDIwIDZMMjMgN0wyNyA1TDMwIDEwTDI3IDEzVjE5TDMwIDIyTDI3IDI3TDIzIDI1TDIwIDI2TDE5IDMwSDEzTDEyIDI2TDkgMjVMNSAyN0wyIDIyTDUgMTlWMTNMMiAxMEw1IDVMOSA3TDEyIDZaTTExIDE2QTUgNSAwIDEgMCAyMSAxNkE1IDUgMCAxIDAgMTEgMTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMyNjg1MyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iODkiIHk9IjU0IiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iNjAwIj5OZWNlc2FyaWE8L3RleHQ+PC9nPgo8L2c+Cjwvc3ZnPgo=" download="Es útil la filosofía.svg">Descargar esquema ↓</a></figure>
 <figure id="esquema-4"><iframe title="Esquema interactivo" src="esquemas-interactivos/unidad-01.html" loading="lazy" allowfullscreen></iframe><a class="abrir" href="esquemas-interactivos/unidad-01.html" target="_blank" rel="noopener noreferrer">Abrir el esquema en otra pestaña ↗</a></figure>
 </article></div>
 <script>
@@ -132,10 +137,17 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 const enlaces=[...document.querySelectorAll('#indice a')],apartados=[...document.querySelectorAll('article>section')];
 function actualizar(){
  if(!apartados.length)return;
+ const enlaceResumen=document.querySelector('a[href="#resumen"]');
+ const resumenActivo=location.hash==='#resumen';
+ if(enlaceResumen)resumenActivo?enlaceResumen.setAttribute('aria-current','location'):enlaceResumen.removeAttribute('aria-current');
  let i=0;
  apartados.forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
- enlaces.forEach((a,j)=>j===i?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+ enlaces.forEach((a,j)=>!resumenActivo&&j===i?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
  document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
 }
+addEventListener('hashchange',actualizar);
 addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
 </script></body></html>

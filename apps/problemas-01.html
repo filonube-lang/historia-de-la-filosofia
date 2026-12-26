@@ -22,6 +22,9 @@ header .nav-links .guia { color:#f1ce96; }
 }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+.masthead strong:has(span:empty){font-size:clamp(1.85rem,5vw,2.85rem)}
+.masthead strong span:empty,#resumen:not(:target),#resumen:target~section{display:none}
+#resumen h2:not(:first-child){margin-top:30px}
 .masthead strong{font:normal clamp(1.55rem,2.6vw,2.35rem)/1.15 Georgia,serif;letter-spacing:-.025em}
 .masthead strong span{display:block;font:600 .76rem/1.5 "Segoe UI",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#d5e4d9}
 #progreso{position:fixed;inset:0 auto auto 0;height:4px;width:0;background:#d89948;z-index:5}
@@ -60,6 +63,10 @@ button:focus-visible{outline:3px solid #337c65;outline-offset:3px}
 .revision p{font:1rem/1.72 Georgia,serif;margin:.55em 0 0}
 article{font:1rem/1.72 Georgia,serif;min-width:0}
 article p{margin:0 0 1.05em}
+details{background:#f4ecd9;margin:16px 0;padding:16px 22px;border-radius:12px}
+summary{cursor:pointer;color:var(--green);font:600 .88rem/1.5 "Segoe UI",sans-serif}
+details p{margin:12px 0 0}
+.lamina+.abrir{margin-top:2px}
 section{scroll-margin-top:20px;border-bottom:1px solid var(--line);margin-bottom:34px;padding-bottom:18px}
 section:last-child{border:0}
 h2{font-size:1.8rem;margin:0 0 18px}
@@ -91,32 +98,32 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
 </style></head>
 <body><div id="progreso"></div>
-<header><div class="masthead"><strong><span>1.º de Bachillerato</span>Problemas filosóficos</strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Unidades</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
+<header><div class="masthead"><strong><span></span>Problemas filosóficos</strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Unidades</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main>
 <p class="unidad">Unidad 1</p>
 <h1>Qué es la filosofía</h1>
 <div class="layout"><aside>
 <p>En esta unidad</p>
 <nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Qué es la filosofía?</a><a href="#apartado-2">2. La filosofía y otros saberes</a><a href="#apartado-3">3. Las ramas de la filosofía</a><a href="#apartado-4">4. Breve historia de la filosofía</a><a href="#apartado-5">5. ¿Para qué sirve la filosofía?</a></nav>
-<div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="word/problemas-01.docx" download="Problemas-filosoficos-unidad-01.docx">Descargar unidad 1 en Word ↓</a><a aria-disabled="true">Materiales multimedia →</a><a href="problemas-01-esquemas.html">Esquemas →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div></div>
+<div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="#resumen">Resumen →</a><a href="problemas-01-esquemas.html">Esquemas →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div><a href="word/problemas-01.docx" download="Problemas-filosoficos-unidad-01.docx">Descargar unidad 1 en Word ↓</a></div>
 </aside>
 <article>
-<section id="apartado-1">
+<div id="resumen"><h2>1. ¿Qué es la filosofía?</h2><p>La filosofía es una actividad y también el conocimiento que resulta de ella. El asombro nos lleva a preguntar y la libertad nos obliga a decidir cómo vivir. Para filosofar hay que reconocer lo que ignoramos y dar razones de lo que pensamos.</p><h2>2. La filosofía y otros saberes</h2><p>El mito explica mediante relatos. La filosofía y la ciencia buscan razones, aunque la filosofía carece de un método único. Ante cuestiones que también abordan la religión y la literatura, la filosofía exige argumentos que cualquiera pueda discutir.</p><h2>3. Las ramas de la filosofía</h2><p>Las disciplinas teóricas estudian la realidad, el ser humano, el conocimiento, la ciencia y el razonamiento. Las prácticas se preguntan cómo actuar, cómo convivir y qué valor damos a experiencias como la belleza. Una misma pregunta puede reunir varias ramas.</p><h2>4. Breve historia de la filosofía</h2><p>En la Antigüedad destacaron la naturaleza y el ser humano. En la Edad Media cobró importancia la relación entre fe y razón, y en la Modernidad, los límites del conocimiento. La filosofía contemporánea amplió el debate sobre la sociedad, la existencia y el lenguaje. En todas las épocas se han examinado críticamente las respuestas recibidas.</p><h2>5. ¿Para qué sirve la filosofía?</h2><p>Se critica a la filosofía por la falta de acuerdo, por dejar a las ciencias los problemas que tienen solución, por su aparente falta de interés y por su lenguaje oscuro. Su valor está en cuestionar lo que damos por supuesto, relacionar saberes y examinar nuestras razones. Filosofar responde también a la necesidad de comprender y decidir cómo vivir.</p><a class="enlace" href="#apartado-1">← Volver a la unidad</a></div><section id="apartado-1">
 <h2>1. ¿Qué es la filosofía?</h2>
 <p>La palabra «filosofía» puede utilizarse en dos sentidos diferentes. Por un lado, designa un <strong>conocimiento</strong>, es decir, el conjunto de teorías elaboradas por los filósofos a lo largo de la historia. Por otro lado, la filosofía es también una <strong>actividad</strong>, que consiste en plantearse cuestiones fundamentales sobre la realidad, el conocimiento, la verdad, la justicia o el sentido de la vida y tratar de responderlas mediante la <strong>reflexión</strong> y la <strong>argumentación</strong>. El conocimiento filosófico es el resultado de esta actividad.</p>
 <p>El origen de la actividad filosófica se encuentra en el <strong>asombro</strong> ante lo que no comprendemos y en la necesidad de decidir cómo queremos vivir. Esta actitud es consecuencia de dos características propias del ser humano: la <strong>curiosidad</strong> y la <strong>libertad</strong>. La curiosidad se manifiesta en el asombro o la sorpresa ante aquello que no comprendemos y nos impulsa a buscar explicaciones. La libertad, por su parte, nos obliga a tomar decisiones y, por tanto, a preguntarnos qué debemos hacer y cómo queremos vivir.</p>
 <p>El filósofo no es alguien que posee la sabiduría, sino alguien que la desea y la busca. Por eso, filosofar implica <strong>reconocer la propia ignorancia</strong> y estar dispuesto a cuestionar aquello que creemos saber. El término «filosofía» procede del griego y significa «<strong>amor a la sabiduría</strong>»: <strong><em>philia</em></strong> significa «amor» y <strong><em>sophia</em></strong>, «sabiduría», porque el filósofo no sabe, sino que quiere saber.</p>
+<details><summary>1. ¿Qué es la filosofía?</summary><p>La filosofía es una actividad y también el conocimiento que resulta de ella. El asombro nos lleva a preguntar y la libertad nos obliga a decidir cómo vivir. Para filosofar hay que reconocer lo que ignoramos y dar razones de lo que pensamos.</p></details>
 </section>
 <section id="apartado-2">
 <h2>2. La filosofía y otros saberes</h2>
-<h3>El mito</h3>
+<h3>Filosofía y Mito</h3>
 <p>Sin embargo, la filosofía no es la única forma mediante la que el ser humano ha intentado comprender la realidad y orientar su conducta. A lo largo de la historia han surgido diferentes formas de responder a estas necesidades. Una de las más antiguas es el <strong>mito</strong>, mediante el cual las primeras sociedades ofrecieron explicaciones sobre el mundo y sobre la propia existencia humana.</p>
 <p>Un mito es una <strong>explicación narrativa</strong>. En lugar de formular una teoría, cuenta una historia protagonizada generalmente por <strong>dioses, héroes o seres sobrenaturales</strong>. Los acontecimientos se explican mediante las acciones, intenciones y deseos de estos personajes. De este modo, la realidad se comprende por analogía con la conducta humana: detrás de lo que sucede se supone la existencia de seres dotados de voluntad propia.</p>
 <p>Por ejemplo, en la mitología griega, el cambio de las estaciones se explicaba mediante el mito de <strong>Deméter y Perséfone</strong>. Cuando Perséfone descendía al inframundo, Deméter, diosa de la agricultura, entristecía y la tierra dejaba de producir; cuando su hija regresaba, recuperaba su alegría y la naturaleza volvía a florecer. El fenómeno natural se explicaba así mediante los sentimientos y las acciones de seres semejantes a los humanos. Esta atribución de características humanas a los dioses recibe el nombre de <strong>antropomorfismo</strong>.</p>
 <p>Estos relatos míticos son <strong>tradicionales, colectivos y anónimos</strong>. No suelen atribuirse a un autor concreto, sino que se transmiten de generación en generación y forman parte del patrimonio cultural de una comunidad.</p>
 <p>No hay un autor que se presente como responsable de lo narrado, porque el mito no es algo que alguien afirme personalmente (nadie lo ha visto), sino un «se dice» transmitido por la tradición. Por esta razón, su verdad no reside en comprobar si los acontecimientos narrados sucedieron realmente, sino en el <strong>significado</strong> que transmite el relato y en la explicación que ofrece sobre el mundo y la existencia humana.</p>
 <p>Por ello, los mitos cumplen además una importante <strong>función cultural y social</strong>. Su carácter narrativo facilita su recuerdo y transmisión, algo especialmente útil en sociedades de tradición oral. A través de ellos, una comunidad conserva explicaciones sobre el mundo y transmite valores, normas y modelos de conducta. De este modo, refuerzan la <strong>cohesión social</strong> y permiten reflexionar sobre la sociedad, legitimando o cuestionando sus normas y valores.</p>
-<h3>Del mito al logos</h3>
 <p>Frente a esta forma narrativa y tradicional de explicación, la filosofía y la ciencia desarrollan una explicación basada en el <strong><em>logos</em></strong>. Sus afirmaciones ya no se justifican porque hayan sido transmitidas por la tradición, sino mediante <strong>razones</strong> que pueden ser examinadas y discutidas. En lugar de atribuir los acontecimientos a la voluntad cambiante de los dioses, buscan <strong>causas y principios</strong> que permitan explicar la realidad. La diferencia fundamental se encuentra, por tanto, en que el mito construye narraciones cuya autoridad procede de la tradición, mientras que el logos construye teorías que deben ser <strong>justificadas</strong>.</p>
 <h3>Filosofía y ciencia</h3>
 <p>Sin embargo, aunque filosofía y ciencia comparten este modo de explicar, también deben distinguirse. Durante mucho tiempo, los filósofos se ocuparon tanto del estudio de la naturaleza como de cuestiones relacionadas con el conocimiento, la moral, la política o la existencia humana. La separación actual entre ambas disciplinas todavía no estaba establecida y muchas investigaciones que hoy consideraríamos científicas formaban parte de la filosofía.</p>
@@ -131,6 +138,7 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 <h3>Filosofía y literatura</h3>
 <p>También la literatura trata temas como el amor, la libertad, la muerte, la justicia o el sentido de la vida. La diferencia con la filosofía se encuentra en la manera de abordar esos problemas. Una novela, una obra de teatro o un poema pueden <strong>representar un conflicto</strong>, mostrarnos distintas perspectivas y provocar una reflexión en el lector, pero no necesitan demostrar una tesis. La filosofía, en cambio, analiza los problemas y trata de <strong>justificar sus respuestas</strong> mediante razones y argumentos que puedan ser examinados, discutidos y criticados.</p>
 <p>Esto no significa que exista una separación absoluta entre filosofía y literatura. De hecho, la frontera entre ambas no siempre es nítida y existen obras que pueden considerarse tanto filosóficas como literarias. La diferencia se encuentra principalmente en su finalidad: mientras que en la literatura predomina la <strong>finalidad estética</strong>, en la filosofía predomina la <strong>búsqueda de la verdad</strong> mediante la argumentación racional.</p>
+<details><summary>2. La filosofía y otros saberes</summary><p>El mito explica mediante relatos. La filosofía y la ciencia buscan razones, aunque la filosofía carece de un método único. Ante cuestiones que también abordan la religión y la literatura, la filosofía exige argumentos que cualquiera pueda discutir.</p></details>
 </section>
 <section id="apartado-3">
 <h2>3. Las ramas de la filosofía</h2>
@@ -150,6 +158,7 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 <p>La <strong>ética</strong> es la rama de la filosofía que reflexiona sobre la <strong>moral</strong>, es decir, sobre las normas y valores que orientan nuestra conducta. Mientras que la moral establece qué consideramos correcto o incorrecto, la ética examina racionalmente esas normas y se pregunta si están justificadas. Sus conceptos fundamentales son el <strong>bien y la felicidad</strong>, por lo que se plantea cuestiones como qué hace que una acción sea buena, cómo debemos actuar o en qué consiste una vida feliz.</p>
 <p>La <strong>filosofía política</strong> se ocupa de la organización de la vida en común y reflexiona sobre cómo debería organizarse una sociedad. Su concepto fundamental es la <strong>justicia</strong>, por lo que se pregunta qué hace justa una sociedad, qué derechos deben tener las personas, cuándo es legítimo el poder político o cuáles deben ser los límites de la autoridad del Estado.</p>
 <p>La <strong>estética</strong> es la rama de la filosofía que reflexiona sobre el arte y la experiencia estética. Su concepto fundamental es la <strong>belleza</strong>, aunque también se ocupa de otros problemas relacionados con el arte. Se pregunta qué hace que algo sea bello, si la belleza depende de nuestros gustos o posee algún carácter objetivo, qué convierte un objeto en una obra de arte o por qué determinadas obras nos emocionan.</p>
+<details><summary>3. Las ramas de la filosofía</summary><p>Las disciplinas teóricas estudian la realidad, el ser humano, el conocimiento, la ciencia y el razonamiento. Las prácticas se preguntan cómo actuar, cómo convivir y qué valor damos a experiencias como la belleza. Una misma pregunta puede reunir varias ramas.</p></details>
 </section>
 <section id="apartado-4">
 <h2>4. Breve historia de la filosofía</h2>
@@ -176,6 +185,7 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 <p>En el siglo XX adquirieron también gran importancia el <strong>lenguaje y la interpretación</strong>. La <strong>filosofía analítica</strong> insistió en la necesidad de aclarar conceptos y argumentos para evitar confusiones, mientras que la <strong>hermenéutica</strong> estudió los procesos de interpretación y destacó la influencia de la historia, la cultura y el contexto sobre nuestra comprensión. Además, el <strong>pensamiento feminista</strong> amplió y revisó numerosos problemas filosóficos al analizar conceptos como sujeto, poder, cuerpo, identidad, igualdad o justicia.</p>
 <h3>Qué cambia y qué permanece</h3>
 <p>Este recorrido muestra que la filosofía no es una doctrina cerrada ni una colección de respuestas definitivas. En cada época ha cambiado el centro de sus preocupaciones: la <strong>naturaleza</strong> entre los primeros filósofos, el <strong>ser humano</strong> con los sofistas y Sócrates, <strong>Dios</strong> y la relación entre fe y razón durante la Edad Media, el <strong>conocimiento</strong> en la Modernidad y una gran diversidad de problemas sociales, lingüísticos y existenciales durante la época contemporánea. Sin embargo, permanece <strong>una misma actitud</strong>: plantear problemas fundamentales, examinar las respuestas recibidas y buscar argumentos que puedan ser discutidos críticamente.</p>
+<details><summary>4. Breve historia de la filosofía</summary><p>En la Antigüedad destacaron la naturaleza y el ser humano. En la Edad Media cobró importancia la relación entre fe y razón, y en la Modernidad, los límites del conocimiento. La filosofía contemporánea amplió el debate sobre la sociedad, la existencia y el lenguaje. En todas las épocas se han examinado críticamente las respuestas recibidas.</p></details>
 </section>
 <section id="apartado-5">
 <h2>5. ¿Para qué sirve la filosofía?</h2>
@@ -189,6 +199,7 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 <p>Además, como no posee un único método ni se limita a un ámbito concreto de la realidad, la filosofía tiene un carácter <strong>integrador e interdisciplinar</strong>. Puede relacionar conocimientos científicos con cuestiones políticas, religiosas, artísticas o incluso con explicaciones míticas. De este modo, permite contemplar los problemas desde diferentes perspectivas y establecer relaciones entre distintos ámbitos del conocimiento.</p>
 <p>Esta capacidad de plantear problemas y examinar diferentes respuestas proporciona a la filosofía una importante <strong>función crítica</strong>. Filosofar implica analizar nuestros razonamientos, descubrir contradicciones, reconocer errores y no aceptar una idea simplemente porque proceda de la tradición, la mayoría o una autoridad. No solo nos permite aprender a pensar mejor, sino también orientar nuestra propia vida, porque nos ayuda a decidir qué queremos creer, defender o hacer. En este sentido, la filosofía contribuye a hacernos <strong>más libres</strong>.</p>
 <p>Pero la filosofía no tiene que justificarse únicamente por su utilidad. Filosofar responde a una <strong>necesidad humana</strong>. Como vimos al comienzo, somos <strong>seres curiosos</strong> que necesitamos comprender el mundo y <strong>seres libres</strong> que debemos decidir cómo queremos vivir. Mientras sigamos preguntándonos qué es la verdad, qué podemos conocer, cómo debemos actuar o qué sentido tiene nuestra existencia, seguirá existiendo la necesidad de filosofar. No filosofamos para conseguir algo, sino porque somos humanos.</p>
+<details><summary>5. ¿Para qué sirve la filosofía?</summary><p>Se critica a la filosofía por la falta de acuerdo, por dejar a las ciencias los problemas que tienen solución, por su aparente falta de interés y por su lenguaje oscuro. Su valor está en cuestionar lo que damos por supuesto, relacionar saberes y examinar nuestras razones. Filosofar responde también a la necesidad de comprender y decidir cómo vivir.</p></details>
 </section>
 </article>
 <section hidden id="quiz" aria-label="Test de autoevaluación"></section>
@@ -320,10 +331,17 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 const enlaces=[...document.querySelectorAll('#indice a')],apartados=[...document.querySelectorAll('article>section')];
 function actualizar(){
  if(!apartados.length)return;
+ const enlaceResumen=document.querySelector('a[href="#resumen"]');
+ const resumenActivo=location.hash==='#resumen';
+ if(enlaceResumen)resumenActivo?enlaceResumen.setAttribute('aria-current','location'):enlaceResumen.removeAttribute('aria-current');
  let i=0;
  apartados.forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
- enlaces.forEach((a,j)=>j===i?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+ enlaces.forEach((a,j)=>!resumenActivo&&j===i?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
  document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
 }
+addEventListener('hashchange',actualizar);
 addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
 </script></body></html>

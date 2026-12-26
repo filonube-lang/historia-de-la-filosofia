@@ -515,22 +515,25 @@ def esquemas_de_unidad(n, mapas, presentaciones):
                              "Abrir la presentación en otra pestaña")))
     k = 0
     for f in sorted(carpeta.glob("*")):
-        if f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}:
+        if f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".svg"}:
             url = f"../contenido/problemas/esquemas/unidad-{n:02d}/{quote(f.name)}"
+            descarga = "data:image/svg+xml;base64," + base64.b64encode(f.read_bytes()).decode() if f.suffix == ".svg" else url
             alt = html.escape(f.stem)
             k += 1
             vistas.append((f"esquema-{k}", f.stem, f'<a class="lamina" href="{url}" target="_blank" rel="noopener noreferrer">'
-                                   f'<img src="{url}" alt="{alt}"><span>Ver a tamaño completo ↗</span></a>'))
+                                   f'<img src="{url}" alt="{alt}"><span>Ver a tamaño completo ↗</span></a>'
+                                   f'<a class="abrir" href="{descarga}" download="{html.escape(f.name)}">Descargar esquema ↓</a>'))
     if n in mapas:
         url = f"esquemas-interactivos/unidad-{n:02d}.html"
-        vistas.append((f"esquema-{k + 1}", "Esquema interactivo",
+        # La primera unidad tenía tres láminas antes del mapa. Conservamos su enlace.
+        vistas.append(("esquema-4" if n == 1 else f"esquema-{k + 1}", "Esquema interactivo",
                        marco("Esquema interactivo", url, "Abrir el esquema en otra pestaña")))
     return vistas
 
 
 def escribir_problemas(unidades, tests, mapas, presentaciones):
     def pagina(destino, titulo, cuerpo):
-        escribir_lectura(destino, f"{titulo} · Problemas filosóficos", "1.º de Bachillerato", "Problemas filosóficos",
+        escribir_lectura(destino, f"{titulo} · Problemas filosóficos", "", "Problemas filosóficos",
                          [("problemas.html", "Unidades"), ("../index.html", "← Inicio")], cuerpo)
 
     filas = []
@@ -548,9 +551,16 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
         if not u["apartados"]:
             continue
         indice, secciones = [], []
+        ruta = CONTENIDO / "problemas" / f"unidad-{u['n']:02d}-resumenes.md"
+        resumenes = [l.strip() for l in leer(ruta).splitlines() if l.strip()] if ruta.exists() else []
+        if resumenes and len(resumenes) != len(u["apartados"]):
+            error(ruta, None, "Se necesita un resumen por apartado")
         for k, (titulo, bloques) in enumerate(u["apartados"], 1):
             indice.append(f'<a href="#apartado-{k}">{html.escape(titulo)}</a>')
             contenido = "\n".join(f"<{e}>{con_formato(x)}</{e}>" for e, x in bloques)
+            if resumenes:
+                contenido += (f'\n<details><summary>{html.escape(titulo)}</summary>'
+                              f'<p>{con_formato(resumenes[k-1])}</p></details>')
             secciones.append(f'<section id="apartado-{k}">\n<h2>{html.escape(titulo)}</h2>\n{contenido}\n</section>')
         clave = f'problemas-{u["n"]:02d}'
         exportar_unidad(RAIZ / "apps" / "word" / f"{clave}.docx", f'Unidad {u["n"]}. {u["nombre"]}', u["apartados"])
@@ -567,11 +577,18 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
         # Los recursos sin contenido se ven en gris, como los enlaces pendientes de Apuntes.
         test = tests.get(u["n"])
         recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">'
-            f'<a href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
-            f'Descargar unidad {u["n"]} en Word ↓</a><a aria-disabled="true">Materiales multimedia →</a>'
+            + ('<a href="#resumen">' if resumenes else '<a aria-disabled="true">') + 'Resumen →</a>'
             + (f'<a href="{clave}-esquemas.html">' if vistas else '<a aria-disabled="true">') + "Esquemas →</a>"
             + ('<a id="test-link" href="#test">' if test else '<a aria-disabled="true">')
-            + 'Test de autoevaluación →</a><div id="notas"></div></div>')
+            + 'Test de autoevaluación →</a><div id="notas"></div>'
+            f'<a href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
+            f'Descargar unidad {u["n"]} en Word ↓</a></div>')
+        resumen = ""
+        if resumenes:
+            resumen = '<div id="resumen">' + "".join(
+                f'<h2>{html.escape(t)}</h2><p>{con_formato(r)}</p>'
+                for (t, _), r in zip(u["apartados"], resumenes)
+            ) + '<a class="enlace" href="#apartado-1">← Volver a la unidad</a></div>'
         datos = json.dumps({"unidad": u["n"], "preguntas": test},
                            ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
         quiz = ('\n<section hidden id="quiz" aria-label="Test de autoevaluación"></section>\n'
@@ -581,7 +598,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                f'<p class="unidad">Unidad {u["n"]}</p>\n<h1>{html.escape(u["nombre"])}</h1>\n'
                '<div class="layout"><aside>\n<p>En esta unidad</p>\n'
                f'<nav id="indice" aria-label="Contenido">{"".join(indice)}</nav>\n{recursos}\n</aside>\n<article>\n'
-               + "\n".join(secciones) + f"\n</article>{quiz}</div>")
+               + resumen + "\n".join(secciones) + f"\n</article>{quiz}</div>")
 
 
 def leer_videos(temas):
