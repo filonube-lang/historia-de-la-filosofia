@@ -528,7 +528,7 @@ def escribir_problemas(unidades, tests):
             f'<a aria-disabled="true">{x} →</a>' for x in ("Materiales multimedia", "Esquemas"))
             + ('<a id="test-link" href="#test">' if test else '<a aria-disabled="true">')
             + 'Test de autoevaluación →</a><div id="notas"></div></div>')
-        datos = json.dumps({"unidad": u["n"], "nombre": u["nombre"], "preguntas": test},
+        datos = json.dumps({"unidad": u["n"], "preguntas": test},
                            ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
         quiz = ('\n<section hidden id="quiz" aria-label="Test de autoevaluación"></section>\n'
                 f'<script id="test-datos" type="application/json">{datos}</script>\n<script>\n'

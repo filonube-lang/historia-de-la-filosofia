@@ -1,6 +1,6 @@
 // Test de autoevaluación de las unidades de 1.º. Se abre con #test dentro de la misma página.
 (() => {
-  const {unidad, nombre, preguntas} = JSON.parse(document.getElementById('test-datos').textContent);
+  const {unidad, preguntas} = JSON.parse(document.getElementById('test-datos').textContent);
   const quiz = document.getElementById('quiz'), articulo = document.querySelector('article');
   const notas = document.getElementById('notas'), enlace = document.getElementById('test-link');
   const clave = 'problemas-filosoficos/tests/v1/' + unidad;
@@ -50,7 +50,7 @@
     const cuenta = nodo('p', '', 'cuenta'), avance = nodo('progress'), panel = nodo('div');
     avance.max = 1;
     avance.setAttribute('aria-label', 'Preguntas respondidas');
-    quiz.replaceChildren(barra, nodo('p', 'Unidad ' + unidad + ' · ' + nombre), cuenta, avance, panel);
+    quiz.replaceChildren(barra, cuenta, avance, panel);
     function mostrar(titulo, ...hijos) {
       const h = nodo('h2', titulo);
       h.tabIndex = -1;
