@@ -532,8 +532,8 @@ def esquemas_de_unidad(n, mapas, presentaciones):
 
 
 def escribir_problemas(unidades, tests, mapas, presentaciones):
-    def pagina(destino, titulo, cuerpo):
-        escribir_lectura(destino, f"{titulo} · Problemas filosóficos", "", "Problemas filosóficos",
+    def pagina(destino, titulo, cuerpo, rotulo="", seccion="Problemas filosóficos"):
+        escribir_lectura(destino, f"{titulo} · Problemas filosóficos", rotulo, html.escape(seccion),
                          [("problemas.html", "Unidades"), ("../index.html", "← Inicio")], cuerpo)
 
     filas = []
@@ -569,11 +569,11 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
             pestanas = "".join(f'<a href="#{i}">{html.escape(t)}</a>' for i, t, _ in vistas)
             paneles = "\n".join(f'<figure id="{i}">{x}</figure>' for i, _, x in vistas)
             pagina(f"{clave}-esquemas.html", f'Esquemas de la unidad {u["n"]}',
-                   f'<p class="unidad">Unidad {u["n"]} · Esquemas</p>\n<h1>{html.escape(u["nombre"])}</h1>\n'
                    f'<div class="layout esquemas"><aside>\n<nav id="pestanas" aria-label="Esquemas">{pestanas}</nav>\n'
                    f'<div class="recursos"><a href="{clave}.html">← Volver a la unidad</a></div>\n</aside>\n'
                    f'<article>\n{paneles}\n</article></div>\n<script>\n'
-                   + leer(RAIZ / "plantillas" / "pestanas.js") + "</script>")
+                   + leer(RAIZ / "plantillas" / "pestanas.js") + "</script>",
+                   f'Esquemas · Unidad {u["n"]}', u["nombre"])
         # Los recursos sin contenido se ven en gris, como los enlaces pendientes de Apuntes.
         test = tests.get(u["n"])
         recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">'

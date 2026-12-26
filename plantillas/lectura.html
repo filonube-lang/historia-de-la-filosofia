@@ -55,6 +55,14 @@ section:last-child{border:0}
 h2{font-size:1.8rem;margin:0 0 18px}
 h3{font-size:1.32rem;color:var(--green);margin:30px 0 12px}
 figure{margin:0}
+body:has(.esquemas) .masthead strong span{color:#f1ce96;font-size:.78rem;letter-spacing:.12em;margin-bottom:6px}
+main:has(.esquemas){max-width:none;padding:clamp(20px,3vw,46px) clamp(18px,4vw,60px)}
+.layout.esquemas{grid-template-columns:clamp(215px,22vw,280px) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+#pestanas a{font-weight:600;padding:5px 0}
+#pestanas a::after{content:" →"}
+#pestanas a[aria-current]{background:none;text-decoration:underline;text-underline-offset:4px}
+.esquemas figure iframe{height:clamp(560px,calc(100dvh - 200px),1100px)}
+@media(max-width:760px){.esquemas figure iframe{height:max(560px,92svh)}}
 .lamina{display:block;width:fit-content;max-width:100%;color:var(--green)}
 .lamina img{display:block;max-width:100%;height:auto;border-radius:6px;cursor:zoom-in}
 .lamina span,.abrir{display:inline-block;padding:8px 0;font:500 .875rem/1.5 "Segoe UI",sans-serif;color:var(--green);text-underline-offset:4px;text-decoration-color:#8ba89c}
