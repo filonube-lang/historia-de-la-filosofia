@@ -113,6 +113,13 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 .capitulos li{display:grid;grid-template-columns:2.2rem 1fr;break-inside:avoid;padding:6px 0;line-height:1.45;color:var(--muted)}
 .capitulos a{color:var(--green);text-underline-offset:4px;text-decoration-color:#98a99e}
 .capitulos a:hover{text-decoration-color:currentColor}
+@media screen and (min-width:761px){
+ main:has(.capitulos){max-width:1440px;padding:16px clamp(18px,4vw,60px) 40px}
+ main:has(.capitulos) h1{margin:0 0 16px}
+ .layout:has(.capitulos){grid-template-columns:clamp(210px,19vw,260px) minmax(0,1fr);gap:3%}
+ section:has(.capitulos){margin-bottom:22px;padding-bottom:12px}
+ section:has(.capitulos) h2{margin-bottom:10px}
+}
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}

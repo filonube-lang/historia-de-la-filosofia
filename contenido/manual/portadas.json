@@ -381,7 +381,10 @@
     "fechas": "1889–1951"
   },
   "51": {
-    "retratos": []
+    "retratos": [
+      ["Karl Popper", "popper.png"],
+      ["Thomas Kuhn", "kuhn.png"]
+    ]
   },
   "52": {
     "retratos": []
