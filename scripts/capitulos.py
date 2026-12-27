@@ -58,7 +58,7 @@ def preparar(epocas, carpeta, plantilla, nav, formato, error):
                     elif linea.startswith("### "):
                         cuerpo.append(f"<h3>{formato(linea[4:])}</h3>")
                     elif linea.startswith("> "):
-                        cuerpo.append(f"<details><summary>Resumen</summary><p>{formato(linea[2:])}</p></details>")
+                        cuerpo.append(f"<details><summary>{titulo_bloque}</summary><p>{formato(linea[2:])}</p></details>")
                     else:
                         cuerpo.append(f"<p>{formato(linea)}</p>")
                 destino = clave + ".html"
