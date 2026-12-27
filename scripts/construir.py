@@ -415,6 +415,8 @@ def leer_plantilla(nombre):
     carpeta = RAIZ / "plantillas"
     texto = leer(carpeta / nombre)
     texto = texto.replace("{{FAVICON}}", leer(carpeta / "favicon.html").strip())
+    if "{{ESTILOS_MANUAL}}" in texto:
+        texto = texto.replace("{{ESTILOS_MANUAL}}", leer(carpeta / "pie-manual.css").strip())
     return texto.replace("{{ESTILOS_BASE}}", leer(carpeta / "base.css").strip())
 
 
@@ -1010,7 +1012,7 @@ def generar_esquemas_interactivos(mapas, prefijo="tema"):
         guardar(destino / f"{prefijo}-{n:02d}.html", plantilla.replace("{{FUENTE}}", datos))
 
 
-def construir_autores(cronologia, temas):
+def construir_autores(cronologia, temas, pies):
     from html import escape
     enlaces = {}
     for autor in cronologia["autores"]:
@@ -1045,7 +1047,7 @@ def construir_autores(cronologia, temas):
         datos = {"texto": "\n".join(textos), "ids": ids, "resumenes": resumenes}
         archivo = clave + ".docx"
         exportar_autor(RAIZ / "apps" / "word" / archivo, nombre, pregunta, textos)
-        marcas = {"WORD": archivo, "NOMBRE": escape(nombre), "PREGUNTA": f"<p>{escape(pregunta)}</p>" if pregunta else "",
+        marcas = {"PIE_MANUAL": pies.get(clave, ""), "WORD": archivo, "NOMBRE": escape(nombre), "PREGUNTA": f"<p>{escape(pregunta)}</p>" if pregunta else "",
                   "DESCRIPCION": (" " + escape(pregunta)) if pregunta else "", "FECHAS": fechas,
                   "RETRATO": autor["retrato"], "RELACIONADOS": "\n".join(relacionados),
                   "TEMA": str(autor["temas"][0]), "REF": escape(ref.strip())}
@@ -1085,8 +1087,9 @@ def main():
     presentaciones_problemas = leer_presentaciones(problemas, "problemas/presentaciones", "unidad")
     mapas_problemas = leer_esquemas_interactivos(problemas, "problemas/esquemas", "unidad")
     manual = leer_manual()
+    pies = manual_capitulos.pies_manual(manual)
     paginas_manual = manual_capitulos.preparar(
-        manual, CONTENIDO / "manual", leer_plantilla("capitulo.html"), navegacion, con_formato, error)
+        manual, pies, CONTENIDO / "manual", leer_plantilla("capitulo.html"), navegacion, con_formato, error)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
@@ -1124,7 +1127,7 @@ def main():
         "topics": temas,
         "kinds": [{"id": "apunte", "singular": "Apuntes", "plural": "Apuntes"}],
         "vacio": "Todavía no hay apuntes publicados.",
-        "autores": construir_autores(cronologia, temas),
+        "autores": construir_autores(cronologia, temas, pies),
         "entries": apuntes,
         "tests": tests,
         **enlaces,

@@ -34,6 +34,13 @@ header .nav-links .guia { color:#f1ce96; }
 }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+.pie-manual{display:flex;gap:24px;margin-top:28px;padding-top:12px;border-top:1px solid #cedbd3}
+.pie-manual a{max-width:48%;padding:8px 0;color:var(--green);font:600 .94rem/1.45 "Segoe UI",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.pie-manual span{display:block;font-size:.81rem;font-weight:400;margin-bottom:3px}
+.pie-manual a[rel=next]{margin-left:auto;text-align:right}
+.pie-manual a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
+@media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
 .back,small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
@@ -80,4 +87,5 @@ main#contenido-principal:focus { outline:none; }
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span><img src="../contenido/manual/retratos/lamina-1.png" alt="José Ortega y Gasset" style="width:300%;transform:translate(0.00000%,-33.33333%)"></span></div><div><small>1883–1955</small><h1>José Ortega y Gasset</h1></div></div>
 <p class="estado">Capítulo en preparación.</p>
+
 </main></body></html>

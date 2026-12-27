@@ -4,7 +4,23 @@ import json
 import re
 
 
-def preparar(epocas, carpeta, plantilla, nav, formato, error):
+def pies_manual(epocas):
+    publicados = [(n, titulo, archivo) for _, bloques in epocas
+                  for _, capitulos in bloques for n, titulo, archivo in capitulos if archivo]
+    pies = {}
+    for i, (_, _, archivo) in enumerate(publicados):
+        enlaces = []
+        for j, rel, etiqueta in ((i-1, "prev", "← Anterior"), (i+1, "next", "Siguiente →")):
+            if 0 <= j < len(publicados):
+                n, titulo, destino = publicados[j]
+                enlaces.append(f'<a rel="{rel}" href="{escape(destino)}.html">'
+                               f'<span>{etiqueta}</span>{n}. {escape(titulo)}</a>')
+        if enlaces:
+            pies[archivo] = '<nav class="pie-manual" aria-label="Capítulos del manual">' + "".join(enlaces) + "</nav>"
+    return pies
+
+
+def preparar(epocas, pies, carpeta, plantilla, nav, formato, error):
     portadas = json.loads((carpeta / "portadas.json").read_text(encoding="utf-8"))
     paginas = {}
     for epoca, bloques in epocas:
@@ -65,6 +81,7 @@ def preparar(epocas, carpeta, plantilla, nav, formato, error):
                 marcas = {
                     "TITULO": escape(titulo_indice if portada.get("titulo_del_indice") else titulo[2:].strip()),
                     "NAV": nav(destino),
+                    "PIE_MANUAL": pies.get(clave, ""),
                     "ROBOTS": "" if enlace else '<meta name="robots" content="noindex">',
                     "RETRATOS": "".join(imagenes) or f"<span>{n:02}</span>",
                     "ROTULO": escape(rotulo),

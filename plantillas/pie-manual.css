@@ -1,0 +1,7 @@
+.pie-manual{display:flex;gap:24px;margin-top:28px;padding-top:12px;border-top:1px solid #cedbd3}
+.pie-manual a{max-width:48%;padding:8px 0;color:var(--green);font:600 .94rem/1.45 "Segoe UI",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.pie-manual span{display:block;font-size:.81rem;font-weight:400;margin-bottom:3px}
+.pie-manual a[rel=next]{margin-left:auto;text-align:right}
+.pie-manual a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
+@media print{.pie-manual{display:none}}
