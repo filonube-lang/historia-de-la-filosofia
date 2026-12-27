@@ -1024,7 +1024,7 @@ def construir_autores(cronologia, temas, pies):
         nombre, _, pregunta = cabecera.strip().partition("\n")
         pregunta = pregunta.strip()
         nombre = nombre.removeprefix("# ")
-        bloques[-1], ref = bloques[-1].rsplit("Referencia | ", 1)
+        bloques[-1], _ = bloques[-1].rsplit("Referencia | ", 1)
         ids, textos, resumenes = [], [], []
         for i, bloque in enumerate(bloques):
             cuerpo, resumen = bloque.strip().rsplit("\n> ", 1)
@@ -1050,7 +1050,7 @@ def construir_autores(cronologia, temas, pies):
         marcas = {"PIE_MANUAL": pies.get(clave, ""), "WORD": archivo, "NOMBRE": escape(nombre), "PREGUNTA": f"<p>{escape(pregunta)}</p>" if pregunta else "",
                   "DESCRIPCION": (" " + escape(pregunta)) if pregunta else "", "FECHAS": fechas,
                   "RETRATO": autor["retrato"], "RELACIONADOS": "\n".join(relacionados),
-                  "TEMA": str(autor["temas"][0]), "REF": escape(ref.strip())}
+                  "TEMA": str(autor["temas"][0])}
         if not escribir_app("autor.html", destino, datos, marcas):
             raise ValueError(f"No se pudo generar {destino}")
     return enlaces
