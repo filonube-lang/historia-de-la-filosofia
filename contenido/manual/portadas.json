@@ -74,10 +74,42 @@
     ]
   },
   "9": {
-    "retratos": []
+    "retratos": [
+      [
+        "Justino",
+        "lamina-medieval.png",
+        0
+      ],
+      [
+        "Tertuliano",
+        "lamina-medieval.png",
+        1
+      ],
+      [
+        "Boecio",
+        "lamina-medieval.png",
+        2
+      ]
+    ]
   },
   "11": {
-    "retratos": []
+    "retratos": [
+      [
+        "Anselmo de Canterbury",
+        "lamina-medieval.png",
+        3
+      ],
+      [
+        "Pedro Abelardo",
+        "lamina-medieval.png",
+        4
+      ],
+      [
+        "Hildegarda de Bingen",
+        "lamina-medieval.png",
+        5
+      ]
+    ]
   },
   "12": {
     "retratos": [
