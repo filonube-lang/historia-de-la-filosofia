@@ -398,7 +398,9 @@ function renderReader() {
     reader.append(element('p', !entries.length ? data.vacio : topicEmpty ? 'Todavía no hay contenido en este tema.' : 'Elige una entrada de la lista.', 'empty-reader'));
     return;
   }
-  reader.append(element('p', kindOf(entry).singular + ' · Tema ' + topicOf(entry) + '. ' + data.topics[topicOf(entry) - 1], 'kicker'));
+  if (entry.kind !== 'redaccion') {
+    reader.append(element('p', kindOf(entry).singular + ' · Tema ' + topicOf(entry) + '. ' + data.topics[topicOf(entry) - 1], 'kicker'));
+  }
   reader.append(styled(element('h2'), entry.title));
   const body = element('div', '', 'fragment');
   for (const paragraph of entry.paragraphs) {
@@ -419,6 +421,9 @@ function renderReader() {
 function render() {
   const searching = computeVisible();
   if (!visible.some(entry => entry.id === selected)) selected = visible[0]?.id ?? null;
+  if (searching && !notes && selected) {
+    topic = topicOf(visible.find(entry => entry.id === selected));
+  }
   renderTopics();
   renderList(searching);
   renderReader();
