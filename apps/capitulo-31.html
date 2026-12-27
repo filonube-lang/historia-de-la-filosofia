@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -94,7 +104,7 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span>31</span></div><div><small>Capítulo 31 · IV. Siglo XIX</small><h1>El siglo XIX y el idealismo alemán</h1></div></div>
-<div class="layout"><aside><nav aria-label="Índice del capítulo"><a href="#apartado-0">Un siglo de revoluciones</a><a href="#apartado-1">El Romanticismo</a><a href="#apartado-2">El problema que dejó Kant</a><a href="#apartado-3">Fichte: el yo y la libertad</a><a href="#apartado-4">Schelling: la naturaleza y el arte</a></nav></aside><article><h2 id="apartado-0">Un siglo de revoluciones</h2>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · Un siglo de revoluciones</a><a href="#apartado-1">01 · El Romanticismo</a><a href="#apartado-2">02 · El problema que dejó Kant</a><a href="#apartado-3">03 · Fichte: el yo y la libertad</a><a href="#apartado-4">04 · Schelling: la naturaleza y el arte</a></nav><a class="word" href="word/capitulo-31.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>Un siglo de revoluciones</h2>
 <p>El siglo XIX europeo nace de dos grandes transformaciones, una política y otra económica. La <strong>Revolución francesa</strong> había mostrado que un pueblo podía cambiar por completo su forma de gobierno. Napoleón extendió después por Europa las leyes que suprimían los privilegios, pero lo hizo con sus ejércitos. Tras su derrota, en 1815, los reyes intentaron volver al orden anterior, y durante décadas se sucedieron las revoluciones, sobre todo en 1830 y en 1848.</p>
 <p>La <strong>Revolución Industrial</strong>, que había comenzado en Inglaterra en el siglo XVIII, sustituyó los talleres por fábricas movidas por máquinas de vapor. Multiplicó la riqueza y llenó las ciudades de campesinos en busca de trabajo. Apareció así una nueva clase, el <strong>proletariado</strong>, formada por quienes solo podían vivir de su salario.</p>
 <p>De estos cambios surgieron las grandes ideologías políticas de la época:</p>
@@ -109,7 +119,8 @@ main#contenido-principal:focus { outline:none; }
 </ul>
 <p>Los ilustrados habían buscado leyes válidas para cualquier época, y ahora todo parecía cambiar. La filosofía tuvo que preguntarse si esos cambios seguían algún orden, y por eso la <strong>historia</strong> se convirtió en uno de sus grandes temas.</p>
 <details><summary>Un siglo de revoluciones</summary><p>El siglo XIX estuvo marcado por las consecuencias de la Revolución francesa y por la industria, que creó el proletariado. Surgieron el liberalismo, el nacionalismo y el socialismo, y la filosofía empezó a ocuparse de la historia.</p></details>
-<h2 id="apartado-1">El Romanticismo</h2>
+</section>
+<section id="apartado-1"><small>Capítulo 01</small><h2>El Romanticismo</h2>
 <p>El <strong>Romanticismo</strong> es un movimiento artístico e intelectual que nació en Alemania y en Inglaterra a finales del siglo XVIII. Sus autores pensaban que la Ilustración había dado una imagen demasiado estrecha del ser humano y del mundo. No rechazaban la razón, pero creían que no basta para comprender lo más importante. Sus ideas principales son estas:</p>
 <ul>
 <li><strong>El sentimiento y la imaginación</strong> nos dan acceso a aspectos de la realidad que el análisis científico no alcanza. El arte deja de ser un adorno y se convierte en una forma de conocimiento.</li>
@@ -128,14 +139,16 @@ main#contenido-principal:focus { outline:none; }
 </ul>
 <p>En la ciudad alemana de Jena se reunió hacia 1800 un grupo de románticos, con los hermanos Schlegel y el poeta Novalis. Allí enseñaron también Fichte, Schelling y Hegel, de modo que el Romanticismo y la filosofía idealista crecieron juntos. Los dos querían superar las separaciones que había dejado la Ilustración, como las que oponen la razón y el sentimiento, el ser humano y la naturaleza, o lo finito y lo infinito.</p>
 <details><summary>El Romanticismo</summary><p>El Romanticismo reaccionó contra una visión demasiado estrecha de la razón. Dio valor al sentimiento, al arte, a la naturaleza viva y al carácter de cada pueblo, y compartió con los idealistas el deseo de unidad.</p></details>
-<h2 id="apartado-2">El problema que dejó Kant</h2>
+</section>
+<section id="apartado-2"><small>Capítulo 02</small><h2>El problema que dejó Kant</h2>
 <p>El <strong>idealismo alemán</strong> es la corriente filosófica que se desarrolló en Alemania entre las últimas décadas del siglo XVIII y la primera mitad del XIX. Sus principales representantes son Fichte, Schelling y Hegel, y los tres parten de la filosofía de Kant.</p>
 <p>Kant había enseñado que el sujeto da forma a lo que conoce, y que solo conocemos los fenómenos, es decir, las cosas tal como se nos aparecen. La <strong>cosa en sí</strong> queda fuera de nuestro alcance, aunque hay que suponerla. Sus lectores encontraron en esta doctrina dos dificultades.</p>
 <p>La primera la señaló Friedrich Heinrich Jacobi. Si la causalidad solo se aplica a los fenómenos, no podemos decir que la cosa en sí cause nuestras sensaciones. Sin ella, escribió, no se puede entrar en el sistema de Kant, pero con ella no es posible permanecer dentro.</p>
 <p>La segunda es que Kant deja la realidad dividida. Separa el fenómeno de la cosa en sí, la sensibilidad del entendimiento, y la naturaleza, donde todo está determinado, de la moral, que exige libertad. Los idealistas buscan un principio único del que se pueda derivar todo lo demás. Lo llaman <strong>lo Absoluto</strong>, porque no depende de ninguna otra cosa.</p>
 <p>La solución consiste en eliminar la cosa en sí. Si no hay nada ajeno al pensamiento, la realidad entera puede entenderse como la actividad de un sujeto o de un espíritu. Este idealismo no afirma que el mundo sea una fantasía de cada persona. El sujeto del que habla no es el de un individuo, y su actividad sigue un orden que la razón puede conocer.</p>
 <details><summary>El problema que dejó Kant</summary><p>Los idealistas alemanes parten de Kant, pero rechazan la cosa en sí y las separaciones de su filosofía. Buscan un principio único, lo Absoluto, y entienden la realidad como la actividad de un sujeto o de un espíritu.</p></details>
-<h2 id="apartado-3">Fichte: el yo y la libertad</h2>
+</section>
+<section id="apartado-3"><small>Capítulo 03</small><h2>Fichte: el yo y la libertad</h2>
 <p><strong>Johann Gottlieb Fichte</strong> (1762-1814) era hijo de un tejedor pobre y pudo estudiar gracias a la ayuda de un noble. Se hizo famoso con un libro sobre la religión que apareció sin su nombre y que muchos atribuyeron a Kant. Fue profesor en Jena, de donde tuvo que marcharse tras ser acusado de ateísmo, y más tarde en Berlín.</p>
 <p>Según Fichte, solo hay dos filosofías coherentes. El <strong>dogmatismo</strong> parte de las cosas y acaba explicando al ser humano como una cosa más, sometida a la necesidad. El idealismo parte del yo y salva la libertad. Ninguna de las dos puede refutar a la otra con la teoría sola, y la elección depende de la clase de persona que se es. Quien se sabe libre elegirá el idealismo.</p>
 <p>El principio de su sistema es, por tanto, el <strong>yo</strong>, que no es una sustancia, como en Descartes, sino una actividad. Su filosofía se puede resumir en tres pasos:</p>
@@ -151,12 +164,34 @@ main#contenido-principal:focus { outline:none; }
 <p>El mundo es, así, el obstáculo que necesitamos para ejercer la libertad. Nadie demuestra su valor sin dificultades, y del mismo modo el yo solo se realiza cuando se esfuerza por superar lo que lo limita. Esa tarea moral no termina nunca. Tampoco puede cumplirse en soledad, porque solo llegamos a sabernos libres cuando otros seres libres nos reconocen como tales.</p>
 <p>Con Berlín ocupado por las tropas de Napoleón, Fichte pronunció los <em>Discursos a la nación alemana</em> (1807-1808). En ellos pedía una educación nacional que devolviera la fuerza a su pueblo, al que atribuía una misión especial. El nacionalismo posterior los utilizó con frecuencia.</p>
 <details><summary>Fichte: el yo y la libertad</summary><p>Fichte convierte el yo, entendido como actividad libre, en el principio de la filosofía. El mundo es el no-yo, la resistencia que el yo necesita para conocer, actuar y cumplir una tarea moral que no termina.</p></details>
-<h2 id="apartado-4">Schelling: la naturaleza y el arte</h2>
+</section>
+<section id="apartado-4"><small>Capítulo 04</small><h2>Schelling: la naturaleza y el arte</h2>
 <p><strong>Friedrich Schelling</strong> (1775-1854) estudió en Tubinga con Hegel y con el poeta Hölderlin, y a los veintitrés años era ya profesor en Jena. Empezó siguiendo a Fichte, pero pronto le reprochó que redujera la naturaleza a un simple obstáculo.</p>
 <p>Para Schelling, la <strong>naturaleza</strong> tiene vida y valor propios. En ella actúa la misma fuerza creadora que en nosotros, aunque sin conciencia, y se eleva por grados desde la materia hasta los organismos y el ser humano. La naturaleza es el espíritu visible, y el espíritu es la naturaleza invisible. Por eso podemos conocerla, ya que no nos es extraña.</p>
 <p>Lo Absoluto no es entonces el yo, sino la <strong>identidad</strong> de espíritu y naturaleza, anterior a la división entre sujeto y objeto. La razón la comprende con dificultad, porque siempre separa lo que piensa. El <strong>arte</strong>, en cambio, nos la muestra. El artista trabaja con una intención consciente, pero en su obra hay más de lo que él se había propuesto, y en ella se unen la libertad y la naturaleza.</p>
 <p>En sus obras posteriores, Schelling se ocupó de la libertad humana y de la posibilidad del mal, y sostuvo que la razón no puede deducir la existencia de las cosas. Estas ideas influyeron en Kierkegaard y en el existencialismo.</p>
 <p>Quedaba un problema por resolver. Si lo Absoluto es una identidad en la que desaparecen todas las diferencias, no se explica cómo surgen de él las cosas concretas ni los cambios de la historia. Hegel, compañero de Schelling y después rival suyo, intentará responder con una idea distinta, la de un Absoluto que se desarrolla en el tiempo.</p>
-<details><summary>Schelling: la naturaleza y el arte</summary><p>Schelling ve en la naturaleza un espíritu inconsciente y entiende lo Absoluto como la identidad de naturaleza y espíritu, que se manifiesta en el arte. Hegel buscará explicar cómo surgen de esa unidad las diferencias y la historia.</p></details></article></div>
+<details><summary>Schelling: la naturaleza y el arte</summary><p>Schelling ve en la naturaleza un espíritu inconsciente y entiende lo Absoluto como la identidad de naturaleza y espíritu, que se manifiesta en el arte. Hegel buscará explicar cómo surgen de esa unidad las diferencias y la historia.</p></details>
+</section></article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="kant.html"><span>← Anterior</span>30. Kant</a><a rel="next" href="capitulo-32.html"><span>Siguiente →</span>32. Hegel</a></nav>
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>

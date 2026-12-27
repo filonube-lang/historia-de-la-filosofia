@@ -1,0 +1,14 @@
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
+summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}

@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -94,23 +104,26 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/hobbes.webp" alt="Hobbes"></span></div><div><small>1588–1679</small><h1>Thomas Hobbes</h1></div></div>
-<div class="layout"><aside><nav aria-label="Índice del capítulo"><a href="#apartado-0">Vida y obras</a><a href="#apartado-1">Una filosofía de los cuerpos</a><a href="#apartado-2">El ser humano</a><a href="#apartado-3">El estado de naturaleza</a><a href="#apartado-4">El contrato y el Leviatán</a><a href="#apartado-5">Valoración e influencia</a></nav></aside><article><h2 id="apartado-0">Vida y obras</h2>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · Vida y obras</a><a href="#apartado-1">01 · Una filosofía de los cuerpos</a><a href="#apartado-2">02 · El ser humano</a><a href="#apartado-3">03 · El estado de naturaleza</a><a href="#apartado-4">04 · El contrato y el Leviatán</a><a href="#apartado-5">05 · Valoración e influencia</a></nav><a class="word" href="word/capitulo-22.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>Vida y obras</h2>
 <p><strong>Thomas Hobbes</strong> nació en 1588 en Malmesbury, al suroeste de Inglaterra. Contaba que su madre había dado a luz antes de tiempo, asustada por la noticia de que se acercaba la Armada española, y que por eso el miedo y él eran hermanos gemelos. El miedo ocupará, en efecto, un lugar central en su filosofía.</p>
 <p>Estudió en Oxford y después trabajó casi toda su vida para los Cavendish, una familia noble, como profesor y secretario. Durante un tiempo fue también secretario de Francis Bacon. Con los Cavendish viajó por Europa y conoció a los científicos de su tiempo. La geometría de Euclides y la nueva física le ofrecieron un modelo de saber seguro, y se propuso aplicarlo también al estudio de la sociedad.</p>
 <p>En 1640, cuando se agravaba el enfrentamiento entre el rey Carlos I y el Parlamento, Hobbes se marchó a París. Allí pasó once años, mientras en Inglaterra estallaba una guerra civil que terminó con la ejecución del rey en 1649. Regresó poco después y murió en 1679, con noventa y un años, acusado por muchos de ateísmo.</p>
 <p>Su obra más importante es el <strong><em>Leviatán</em></strong> (1651), que escribió durante el exilio. Antes había publicado <strong><em>De cive</em></strong> (<em>Sobre el ciudadano</em>), y más tarde completó su sistema con <strong><em>De corpore</em></strong> (<em>Sobre el cuerpo</em>) y <strong><em>De homine</em></strong> (<em>Sobre el hombre</em>).</p>
 <details><summary>Vida y obras</summary><p>Hobbes vivió la guerra civil inglesa y conoció la nueva ciencia. De la primera aprendió el valor de la paz, y de la segunda tomó el método con el que quiso explicar la sociedad en el <em>Leviatán</em>.</p></details>
-<h2 id="apartado-1">Una filosofía de los cuerpos</h2>
+</section>
+<section id="apartado-1"><small>Capítulo 01</small><h2>Una filosofía de los cuerpos</h2>
 <p>Hobbes extrae de la nueva física una consecuencia que otros no se atrevieron a sacar. Si la naturaleza se explica por el movimiento de los cuerpos, no hace falta suponer que exista otra cosa. Su <strong>materialismo</strong> sostiene que todo lo real es corporal, incluida la mente. Descartes había separado el alma pensante del cuerpo, y Hobbes le responde que una sustancia sin cuerpo es una expresión sin sentido.</p>
 <p>El conocimiento comienza en los sentidos. Los objetos presionan nuestros órganos, el movimiento llega al cerebro y allí aparece la sensación. Cuando el objeto desaparece queda una huella cada vez más débil, que llamamos imaginación o memoria. Por esta manera de explicar el origen de las ideas se le considera un precursor del <strong>empirismo</strong>.</p>
 <p>La razón trabaja después con las palabras. Los nombres universales, como «hombre» o «árbol», solo son signos que reúnen muchas cosas particulares, tal como había defendido Ockham. <strong>Razonar</strong> consiste en calcular con esos nombres, sumándolos y restándolos. Si las definiciones son claras y el cálculo es correcto, la conclusión será segura, como en la geometría.</p>
 <details><summary>Una filosofía de los cuerpos</summary><p>Todo lo que existe es corporal, y también la mente se explica por el movimiento. El conocimiento nace de los sentidos, y la razón calcula con los nombres que damos a las cosas.</p></details>
-<h2 id="apartado-2">El ser humano</h2>
+</section>
+<section id="apartado-2"><small>Capítulo 02</small><h2>El ser humano</h2>
 <p>Como cualquier otro cuerpo, el ser humano se mueve. Lo que lo atrae produce en él un <strong>deseo</strong>, y lo que lo repele, una <strong>aversión</strong>. Llamamos bueno a lo que deseamos y malo a lo que rechazamos, de manera que las cosas no son buenas o malas por sí mismas, sino en relación con cada persona.</p>
 <p>Cuando dudamos entre varias opciones, los deseos y los temores se alternan en nosotros. La <strong>voluntad</strong> no es una facultad que decida desde fuera, pues consiste en el último deseo, el que lleva a la acción. Hobbes niega por eso el libre albedrío y entiende la <strong>libertad</strong> como la ausencia de obstáculos externos. El agua es libre de correr por su cauce si nada la detiene, y una persona es libre si nadie le impide hacer lo que quiere, aunque su querer tenga causas.</p>
 <p>La felicidad no puede ser un estado de reposo, porque mientras vivimos seguimos deseando. Consiste en ir logrando lo que se desea, una cosa tras otra. Para asegurarse de que podrá seguir haciéndolo, cada uno busca <strong>poder</strong>, es decir, los medios para conseguir sus fines, y ese afán solo termina con la muerte. Lo que más tememos, por la misma razón, es morir de forma violenta.</p>
 <details><summary>El ser humano</summary><p>El ser humano se mueve por deseos y temores, y llama bueno a lo que desea. Es libre cuando nada le impide actuar, busca siempre más poder y teme sobre todo la muerte violenta.</p></details>
-<h2 id="apartado-3">El estado de naturaleza</h2>
+</section>
+<section id="apartado-3"><small>Capítulo 03</small><h2>El estado de naturaleza</h2>
 <p>¿Cómo vivirían unos seres así si no existiera ninguna autoridad? Hobbes llama <strong>estado de naturaleza</strong> a esa situación sin leyes ni gobierno. No pretende contar cómo empezó la historia, pues él mismo cree que nunca se dio a la vez en todo el mundo. Quiere mostrar qué ocurre cuando falta un poder común, y le parece que una guerra civil se le acerca mucho.</p>
 <p>En ese estado todos somos iguales, porque hasta el más débil puede matar al más fuerte si emplea la astucia o se une a otros. La igualdad hace que todos esperen conseguir lo mismo, y, si dos desean algo que no pueden compartir, se convierten en enemigos. Hay tres causas de conflicto:</p>
 <ul>
@@ -125,7 +138,8 @@ main#contenido-principal:focus { outline:none; }
 <p>El resultado es una <strong>guerra de todos contra todos</strong>. Esto no significa que se luche sin descanso, sino que nadie puede estar tranquilo, igual que el mal tiempo no consiste en que llueva a todas horas. En una situación semejante no hay agricultura, comercio, ciencia ni arte, y la vida es, según la frase más conocida del <em>Leviatán</em>, «solitaria, pobre, desagradable, brutal y corta».</p>
 <p>Tampoco existen todavía la propiedad ni la justicia. Cada uno tiene un <strong>derecho natural</strong> a hacer todo lo que considere necesario para conservar la vida, y nadie puede ser acusado de injusto, porque no hay una ley común. A menudo se resume esta idea con un proverbio antiguo que Hobbes recoge en <em>De cive</em>, «el hombre es un lobo para el hombre». Él lo aplica a las relaciones entre los Estados, y añade que entre ciudadanos el hombre puede ser también un dios para el hombre.</p>
 <details><summary>El estado de naturaleza</summary><p>Sin un poder común, la igualdad, la competencia, la desconfianza y la gloria conducen a la guerra de todos contra todos. En ese estado no hay justicia ni propiedad, y cada uno puede hacer lo que crea necesario para sobrevivir.</p></details>
-<h2 id="apartado-4">El contrato y el Leviatán</h2>
+</section>
+<section id="apartado-4"><small>Capítulo 04</small><h2>El contrato y el Leviatán</h2>
 <h3>De las leyes naturales al pacto</h3>
 <p>El miedo a la muerte nos impulsa a salir de esa situación, y la razón nos enseña el camino. Hobbes llama <strong>leyes naturales</strong> a las reglas que la razón descubre para conservar la vida. La primera manda buscar la paz siempre que haya esperanza de lograrla. La segunda pide renunciar al derecho a todo, si los demás también renuncian, y la tercera, cumplir los pactos.</p>
 <p>Pero estas reglas no bastan. Quien las cumpla mientras los otros las incumplen se convierte en su víctima, y los pactos sin la espada, escribe Hobbes, son solo palabras. Hace falta un poder capaz de castigar a quien no respete lo acordado.</p>
@@ -135,11 +149,33 @@ main#contenido-principal:focus { outline:none; }
 <p>Este poder tiene, con todo, algunos límites. Nadie puede renunciar a defender su vida, porque la hizo un pacto precisamente para conservarla, de modo que un condenado puede resistirse a quien va a matarlo. La obediencia dura solo mientras el soberano sea capaz de proteger a sus súbditos. Y en todo lo que las leyes no regulan, como los negocios, el oficio o la educación de los hijos, cada uno puede hacer lo que quiera.</p>
 <p>Hobbes sabe que un poder así puede cometer abusos, pero cree que cualquier gobierno es mejor que la guerra civil.</p>
 <details><summary>El contrato y el Leviatán</summary><p>Los individuos pactan entre sí y autorizan a un soberano con poder absoluto e indivisible, a cambio de paz. Solo conservan el derecho a defender su vida, y deben obedecer mientras el Estado los proteja.</p></details>
-<h2 id="apartado-5">Valoración e influencia</h2>
+</section>
+<section id="apartado-5"><small>Capítulo 05</small><h2>Valoración e influencia</h2>
 <p>Hobbes explicó el poder político sin recurrir a la voluntad de Dios ni a la naturaleza social del ser humano. Aristóteles pensaba que vivimos en sociedad por naturaleza, mientras que para él el Estado es una construcción artificial. Esta idea resulta moderna, aunque sirva para defender un gobierno absoluto, porque hace depender la autoridad del acuerdo entre individuos iguales.</p>
 <p>Los autores posteriores aceptaron el contrato, pero cambiaron su contenido. Para Locke, existen derechos anteriores al Estado que ningún gobierno puede violar, y un poder absoluto es peor que el estado de naturaleza. Rousseau reprocha a Hobbes que atribuya al ser humano natural defectos que ha adquirido en la sociedad, como la vanidad, y propone que el soberano sea el propio pueblo. Con Maquiavelo comparte el realismo y la preocupación por la seguridad.</p>
 <p>Su teoría presenta varias dificultades. Si en el estado de naturaleza nadie confía en nadie, no es fácil entender cómo se llega a firmar el pacto. Tampoco queda claro quién protege a los ciudadanos cuando es el propio soberano el que los amenaza. Se le ha reprochado, por último, una imagen demasiado sombría del ser humano, que olvida la confianza y la ayuda mutua. En su defensa puede decirse que el conflicto no nace de la maldad, sino de la falta de seguridad.</p>
 <p>Su análisis sigue utilizándose para estudiar las relaciones entre los Estados, que no tienen un poder común por encima de ellos. También sigue abierta la pregunta que planteó, cuánta libertad estamos dispuestos a perder a cambio de seguridad.</p>
-<details><summary>Valoración e influencia</summary><p>Hobbes fundó el poder en un pacto entre iguales y no en Dios. Su defensa del poder absoluto fue rechazada por Locke y Rousseau, pero su análisis de la relación entre libertad y seguridad conserva su interés.</p></details></article></div>
+<details><summary>Valoración e influencia</summary><p>Hobbes fundó el poder en un pacto entre iguales y no en Dios. Su defensa del poder absoluto fue rechazada por Locke y Rousseau, pero su análisis de la relación entre libertad y seguridad conserva su interés.</p></details>
+</section></article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-21.html"><span>← Anterior</span>21. Leibniz</a><a rel="next" href="capitulo-23.html"><span>Siguiente →</span>23. Locke</a></nav>
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>

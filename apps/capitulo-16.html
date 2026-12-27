@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -94,7 +104,7 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span>16</span></div><div><small>Capítulo 16 · III. Filosofía moderna</small><h1>Renacimiento, humanismo y Reforma</h1></div></div>
-<div class="layout"><aside><nav aria-label="Índice del capítulo"><a href="#apartado-0">Una época de cambios</a><a href="#apartado-1">El humanismo</a><a href="#apartado-2">La Reforma</a><a href="#apartado-3">Montaigne y la duda</a></nav></aside><article><h2 id="apartado-0">Una época de cambios</h2>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · Una época de cambios</a><a href="#apartado-1">01 · El humanismo</a><a href="#apartado-2">02 · La Reforma</a><a href="#apartado-3">03 · Montaigne y la duda</a></nav><a class="word" href="word/capitulo-16.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>Una época de cambios</h2>
 <p>El <strong>Renacimiento</strong> es el movimiento cultural que nació en las ciudades italianas en el siglo XIV y se extendió por Europa durante los dos siguientes. Sus protagonistas creían que con ellos renacía la cultura de Grecia y de Roma, después de una larga época oscura a la que llamaron Edad Media. Esta idea era exagerada, pues los medievales nunca dejaron de leer a los antiguos, pero muestra que tenían conciencia de vivir en un tiempo nuevo.</p>
 <p>Varios hechos cambiaron la vida y el pensamiento de los europeos:</p>
 <ul>
@@ -111,7 +121,8 @@ main#contenido-principal:focus { outline:none; }
 </ul>
 <p>La Edad Media había puesto a Dios en el centro de la cultura, una actitud que se llama <strong>teocentrismo</strong>. En el Renacimiento gana importancia el <strong>antropocentrismo</strong>, que sitúa en primer plano al ser humano, su libertad y su vida en este mundo. La mayoría de los autores siguieron siendo cristianos, pero buscaron una manera distinta de vivir la fe.</p>
 <details><summary>Una época de cambios</summary><p>El Renacimiento recuperó la cultura antigua en una época transformada por la imprenta, el comercio y los descubrimientos. Sin abandonar la religión, puso en primer plano al ser humano y su vida en el mundo.</p></details>
-<h2 id="apartado-1">El humanismo</h2>
+</section>
+<section id="apartado-1"><small>Capítulo 01</small><h2>El humanismo</h2>
 <p>El <strong>humanismo</strong> fue el movimiento intelectual del Renacimiento. Los humanistas se dedicaban a las humanidades, es decir, la gramática, la retórica, la poesía, la historia y la moral. Reprochaban a la escolástica su latín descuidado y sus discusiones alejadas de la vida, y proponían una educación que formara personas capaces de hablar bien y de actuar bien.</p>
 <p>Petrarca, en el siglo XIV, fue uno de los primeros. Después, Marsilio Ficino tradujo al latín en Florencia todos los diálogos de Platón, que en su mayor parte no se conocían en la Europa occidental, y el platonismo volvió a ser una filosofía viva.</p>
 <h3>Pico della Mirandola</h3>
@@ -124,7 +135,8 @@ main#contenido-principal:focus { outline:none; }
 <p><strong>Tomás Moro</strong> (1478-1535), gran amigo de Erasmo, fue canciller de Inglaterra y murió ejecutado por no aceptar que el rey Enrique VIII fuera el jefe de la Iglesia. En 1516 publicó <em>Utopía</em>, una palabra que él inventó y que significa «ningún lugar».</p>
 <p>La obra critica la Inglaterra de su tiempo, donde se ahorcaba a los ladrones sin remediar la pobreza que los llevaba a robar, y describe después una isla imaginaria. En ella no existe la propiedad privada, todos trabajan seis horas al día y se toleran distintas religiones. No es, sin embargo, una sociedad perfecta para nosotros, porque admite la esclavitud y controla mucho la vida de las personas. Desde entonces se llama <strong>utopía</strong> a la descripción de una sociedad ideal que sirve para criticar la existente.</p>
 <details><summary>El humanismo</summary><p>Los humanistas recuperaron a los autores antiguos para formar mejores personas. Pico situó la dignidad humana en la libertad, Erasmo buscó un cristianismo más sencillo y Moro criticó su sociedad imaginando otra.</p></details>
-<h2 id="apartado-2">La Reforma</h2>
+</section>
+<section id="apartado-2"><small>Capítulo 02</small><h2>La Reforma</h2>
 <p>La crítica de los humanistas a la Iglesia preparó el terreno para una ruptura que Erasmo no deseaba. La <strong>Reforma</strong> es el movimiento religioso que dividió el cristianismo occidental en el siglo XVI y dio origen a las Iglesias protestantes.</p>
 <p>La inició <strong>Martín Lutero</strong> (1483-1546), un fraile agustino y profesor de la Universidad de Wittenberg. En 1517 hizo públicas noventa y cinco tesis contra la venta de indulgencias, con las que se prometía reducir, a cambio de dinero, el castigo por los pecados. El conflicto creció hasta su excomunión, en 1521. Sus ideas principales son tres:</p>
 <ul>
@@ -141,11 +153,33 @@ main#contenido-principal:focus { outline:none; }
 <h3>Consecuencias</h3>
 <p>La Iglesia católica respondió en el Concilio de Trento, que corrigió abusos y fijó su doctrina. Europa quedó dividida, y hubo más de un siglo de guerras de religión. Lutero no pretendía defender la libertad de pensamiento tal como la entendemos hoy, pero al apelar a la conciencia de cada creyente debilitó el valor de la autoridad. La convivencia entre distintas confesiones planteó, además, el problema de la <strong>tolerancia</strong>, que ocuparía a los filósofos del siglo XVII.</p>
 <details><summary>La Reforma</summary><p>Lutero defendió que la salvación depende de la fe y que la <em>Biblia</em> está por encima de la Iglesia. La Reforma dividió Europa, debilitó la autoridad tradicional y llevó a plantear el problema de la tolerancia.</p></details>
-<h2 id="apartado-3">Montaigne y la duda</h2>
+</section>
+<section id="apartado-3"><small>Capítulo 03</small><h2>Montaigne y la duda</h2>
 <p><strong>Michel de Montaigne</strong> (1533-1592) vivió en Francia durante las guerras entre católicos y protestantes. Fue magistrado y alcalde de Burdeos, y se retiró a su castillo para escribir los <em>Ensayos</em>, la obra que dio nombre a este género. En ella examina toda clase de asuntos a partir de su propia experiencia, sin intención de construir un sistema.</p>
 <p>Las novedades de su siglo le llevaron a desconfiar de las certezas. Los sabios se contradicen, las costumbres cambian de un país a otro y los sentidos nos engañan. Montaigne recuperó los argumentos de los escépticos griegos y tomó como lema una pregunta, «¿qué sé yo?». Su <strong>escepticismo</strong> no lleva a la desesperación, sino a la modestia y a la tolerancia, porque quien conoce sus límites no mata a otro por una opinión.</p>
 <p>En el ensayo «De los caníbales» habla de los pueblos de América y observa que llamamos barbarie a lo que no es costumbre nuestra. Los europeos, que torturaban a sus vecinos por motivos religiosos, no tenían derecho a creerse superiores.</p>
 <p>A finales del siglo XVI se habían puesto en duda la autoridad de la Iglesia, la de Aristóteles y hasta la imagen del universo. Hacía falta un fundamento nuevo, tanto para la política como para el conocimiento. Maquiavelo ya había cambiado la manera de estudiar el poder, la nueva ciencia cambiaría la de estudiar la naturaleza, y Descartes, buen lector de Montaigne, intentaría encontrar una verdad que resistiera todas las dudas.</p>
-<details><summary>Montaigne y la duda</summary><p>Montaigne recuperó el escepticismo antiguo en una Europa dividida por la religión. Reconocer los límites de nuestro conocimiento nos hace más tolerantes, pero dejaba pendiente la búsqueda de una nueva certeza.</p></details></article></div>
+<details><summary>Montaigne y la duda</summary><p>Montaigne recuperó el escepticismo antiguo en una Europa dividida por la religión. Reconocer los límites de nuestro conocimiento nos hace más tolerantes, pero dejaba pendiente la búsqueda de una nueva certeza.</p></details>
+</section></article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-15.html"><span>← Anterior</span>15. Guillermo de Ockham</a><a rel="next" href="capitulo-17.html"><span>Siguiente →</span>17. Maquiavelo</a></nav>
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>

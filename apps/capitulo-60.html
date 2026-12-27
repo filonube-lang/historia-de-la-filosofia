@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -96,4 +106,24 @@ main#contenido-principal:focus { outline:none; }
 <div class="hero"><div class="retratos"><span>60</span></div><div><small>Capítulo 60 · V. Siglos XX y XXI</small><h1>La posmodernidad</h1></div></div>
 <p class="estado">Capítulo en preparación.</p>
 
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>

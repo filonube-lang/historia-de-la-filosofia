@@ -415,6 +415,9 @@ def leer_plantilla(nombre):
     carpeta = RAIZ / "plantillas"
     texto = leer(carpeta / nombre)
     texto = texto.replace("{{FAVICON}}", leer(carpeta / "favicon.html").strip())
+    if "{{LECTURA_CSS}}" in texto:
+        texto = texto.replace("{{LECTURA_CSS}}", leer(carpeta / "lectura-manual.css").strip())
+        texto = texto.replace("{{LECTURA_JS}}", leer(carpeta / "lectura-manual.js").strip())
     if "{{ESTILOS_MANUAL}}" in texto:
         texto = texto.replace("{{ESTILOS_MANUAL}}", leer(carpeta / "pie-manual.css").strip())
     return texto.replace("{{ESTILOS_BASE}}", leer(carpeta / "base.css").strip())
@@ -1089,7 +1092,7 @@ def main():
     manual = leer_manual()
     pies = manual_capitulos.pies_manual(manual)
     paginas_manual = manual_capitulos.preparar(
-        manual, pies, CONTENIDO / "manual", leer_plantilla("capitulo.html"), navegacion, con_formato, error)
+        manual, pies, CONTENIDO / "manual", RAIZ / "apps" / "word", leer_plantilla("capitulo.html"), navegacion, con_formato, error)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)

@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -94,7 +104,7 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/epicuro.webp" alt="Epicuro"></span><span><img src="../contenido/linea-del-tiempo/retratos/seneca.webp" alt="Séneca"></span><span><img src="../contenido/manual/retratos/diogenes.png" alt="Diógenes de Sinope"></span></div><div><small>Capítulo 07 · I. Filosofía antigua</small><h1>Escuelas helenísticas</h1></div></div>
-<div class="layout"><aside><nav aria-label="Índice del capítulo"><a href="#apartado-0">El mundo helenístico</a><a href="#apartado-1">El cinismo</a><a href="#apartado-2">El epicureísmo</a><a href="#apartado-3">El estoicismo</a><a href="#apartado-4">El escepticismo</a><a href="#apartado-5">La filosofía en Roma</a><a href="#apartado-6">Comparación entre las escuelas</a><a href="#apartado-7">Valoración e influencia</a></nav></aside><article><h2 id="apartado-0">El mundo helenístico</h2>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · El mundo helenístico</a><a href="#apartado-1">01 · El cinismo</a><a href="#apartado-2">02 · El epicureísmo</a><a href="#apartado-3">03 · El estoicismo</a><a href="#apartado-4">04 · El escepticismo</a><a href="#apartado-5">05 · La filosofía en Roma</a><a href="#apartado-6">06 · Comparación entre las escuelas</a><a href="#apartado-7">07 · Valoración e influencia</a></nav><a class="word" href="word/capitulo-07.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>El mundo helenístico</h2>
 <p>El <strong>helenismo</strong> es el periodo que comienza con la muerte de Alejandro Magno, en el 323 a. C., y termina cuando Roma conquista Egipto, en el 30 a. C. Alejandro había creado un imperio que llegaba hasta la India, y sus generales se lo repartieron en grandes reinos. La lengua y la cultura griegas se extendieron por todos ellos, mezcladas con las de Oriente.</p>
 <p>Las ciudades griegas perdieron su independencia y los asuntos importantes pasaron a decidirse en la corte de un rey lejano, de modo que la vida política dejó de ser el camino principal para realizarse como persona. Platón y Aristóteles habían pensado al ser humano como ciudadano, mientras que los filósofos helenísticos se dirigen sobre todo al individuo, que debe aprender a vivir en un mundo inseguro.</p>
 <h3>Rasgos comunes</h3>
@@ -112,12 +122,14 @@ main#contenido-principal:focus { outline:none; }
 <li><strong>Proponen un modelo, el sabio.</strong> Es la persona que ha alcanzado esa paz y a la que los demás intentan parecerse.</li>
 </ul>
 <details><summary>El mundo helenístico</summary><p>Tras las conquistas de Alejandro, las ciudades griegas perdieron su independencia y la filosofía se centró en el individuo. Las nuevas escuelas buscaron una serenidad que no dependiera de las circunstancias.</p></details>
-<h2 id="apartado-1">El cinismo</h2>
+</section>
+<section id="apartado-1"><small>Capítulo 01</small><h2>El cinismo</h2>
 <p>La escuela cínica es la más antigua, pues su origen está en los discípulos de Sócrates. Suele considerarse iniciador a Antístenes, aunque su figura más célebre es <strong>Diógenes de Sinope</strong>, contemporáneo de Alejandro. El nombre procede de la palabra griega que significa «perro», y alude a una vida sin comodidades ni vergüenza.</p>
 <p>El <strong>cinismo</strong> sostiene que para ser feliz basta con vivir de acuerdo con la naturaleza. Las riquezas, la fama y las normas sociales crean necesidades falsas y nos hacen esclavos, mientras que quien se conforma con poco consigue la <strong>autarquía</strong>, la capacidad de bastarse a uno mismo.</p>
 <p>Los cínicos enseñaban con su forma de vivir más que con teorías. Se cuenta que Diógenes dormía en una gran tinaja y que, cuando Alejandro le ofreció lo que quisiera, le pidió que se apartara porque le tapaba el sol. Al preguntarle de dónde era, respondió que era ciudadano del mundo, con lo que rechazaba las fronteras entre las ciudades. Hiparquia, una de las pocas filósofas antiguas de las que tenemos noticia, renunció a la riqueza de su familia para llevar esta vida.</p>
 <details><summary>El cinismo</summary><p>Los cínicos buscan la felicidad en una vida natural y sencilla, sin riquezas ni convenciones. La autarquía los hace libres, y su ejemplo influyó en los estoicos.</p></details>
-<h2 id="apartado-2">El epicureísmo</h2>
+</section>
+<section id="apartado-2"><small>Capítulo 02</small><h2>El epicureísmo</h2>
 <p><strong>Epicuro</strong> nació en la isla de Samos en el 341 a. C., de familia ateniense. Hacia el 306 a. C. fundó en Atenas su escuela, el Jardín, donde vivía con sus discípulos, entre los que había mujeres y esclavos. Escribió mucho, pero solo se conservan tres cartas, unas colecciones de máximas y algunos fragmentos. Si los cínicos despreciaban las teorías, él pensaba que para vivir sin miedo es necesario conocer la naturaleza.</p>
 <h3>El conocimiento y la naturaleza</h3>
 <p>Todo conocimiento procede de las <strong>sensaciones</strong>, que son siempre fiables, y el error aparece cuando añadimos a lo que sentimos una opinión que no hemos comprobado.</p>
@@ -151,7 +163,8 @@ main#contenido-principal:focus { outline:none; }
 <h3>La amistad y la política</h3>
 <p>Epicuro aconseja vivir retirado y evitar la política, que trae preocupaciones. La justicia es un pacto para no hacerse daño unos a otros, y nos conviene respetarlo, pues quien lo rompe vive con miedo a ser descubierto. El verdadero apoyo de una vida tranquila no es el Estado, sino la amistad.</p>
 <details><summary>El epicureísmo</summary><p>Epicuro identifica la felicidad con un placer sereno, sin dolor ni preocupación. La física atomista elimina el miedo a los dioses y a la muerte, y la prudencia enseña a contentarse con los deseos naturales y necesarios.</p></details>
-<h2 id="apartado-3">El estoicismo</h2>
+</section>
+<section id="apartado-3"><small>Capítulo 03</small><h2>El estoicismo</h2>
 <p><strong>Zenón de Citio</strong> llegó a Atenas desde Chipre y se formó con los cínicos. Hacia el 300 a. C. comenzó a enseñar en un pórtico decorado con pinturas, la <em>stoa</em>, que dio nombre a la escuela. Crisipo, su tercer director, desarrolló y ordenó la doctrina.</p>
 <p>Los estoicos dividían la filosofía en tres partes unidas entre sí, y la comparaban con un campo. La lógica es la valla que lo protege, la física es la tierra con sus árboles, y la ética, el fruto.</p>
 <h3>La lógica y la física</h3>
@@ -173,13 +186,15 @@ main#contenido-principal:focus { outline:none; }
 <h3>La comunidad humana</h3>
 <p>Todos los seres humanos participan del mismo <em>logos</em>, sean griegos o extranjeros, libres o esclavos. Forman por ello una sola comunidad, una idea que los cínicos ya habían apuntado y que se conoce como <strong>cosmopolitismo</strong>. Por encima de las leyes de cada ciudad hay una <strong>ley natural</strong>, común a todos y conocida por la razón. A diferencia de los epicúreos, los estoicos consideraban un deber participar en la política.</p>
 <details><summary>El estoicismo</summary><p>Los estoicos afirman que una razón divina ordena el mundo y que la felicidad consiste en vivir según ella. El sabio cuida lo que depende de él, acepta lo demás y se siente parte de una única comunidad humana.</p></details>
-<h2 id="apartado-4">El escepticismo</h2>
+</section>
+<section id="apartado-4"><small>Capítulo 04</small><h2>El escepticismo</h2>
 <p>Epicúreos y estoicos confiaban en conocer la naturaleza, pero la describían de formas opuestas. Los escépticos concluyeron que era más prudente no defender ninguna de las dos.</p>
 <p><strong>Pirrón de Elis</strong>, que acompañó a Alejandro hasta la India, no escribió nada. El <strong>escepticismo</strong> que se inspira en él sostiene que solo conocemos cómo nos aparecen las cosas, y no cómo son. La miel nos parece dulce, pero no podemos asegurar que lo sea en sí misma. A cada argumento puede oponerse otro de igual fuerza, por lo que hay que practicar la <strong><em>epojé</em></strong> o suspensión del juicio. De ella nace la ataraxia, porque quien no se aferra a una opinión no sufre por defenderla.</p>
 <p>El escéptico no queda por ello paralizado, ya que en la vida diaria se guía por las apariencias, las costumbres y las leyes de su país, sin afirmar que sean las mejores.</p>
 <p>La Academia de Platón también adoptó una postura escéptica durante dos siglos. Arcesilao la dirigió contra los estoicos, y Carnéades añadió que, aunque no haya certeza, unas opiniones son más convincentes que otras y bastan para actuar. En el siglo II d. C., <strong>Sexto Empírico</strong> reunió los argumentos de la escuela, y gracias a él los conocemos.</p>
 <details><summary>El escepticismo</summary><p>Los escépticos creen que no podemos saber cómo son las cosas en realidad. Al suspender el juicio encuentran la tranquilidad, y en la práctica se guían por las apariencias y las costumbres.</p></details>
-<h2 id="apartado-5">La filosofía en Roma</h2>
+</section>
+<section id="apartado-5"><small>Capítulo 05</small><h2>La filosofía en Roma</h2>
 <p>Roma conquistó Grecia en el siglo II a. C. y adoptó gran parte de su cultura. Los romanos se interesaron sobre todo por las cuestiones prácticas, y las escuelas griegas encontraron entre ellos nuevos seguidores. <strong>Lucrecio</strong> expuso el epicureísmo en un gran poema, <em>Sobre la naturaleza de las cosas</em>, en el siglo I a. C.</p>
 <h3>Cicerón</h3>
 <p><strong>Cicerón</strong> (106-43 a. C.) fue abogado, político y el orador más admirado de Roma, y murió asesinado por orden de sus enemigos después de defender la República. Su postura se llama <strong>eclecticismo</strong>, porque toma de varias escuelas lo que le parece más convincente. Era escéptico en el conocimiento, pero en la moral se acercaba a los estoicos.</p>
@@ -196,7 +211,8 @@ main#contenido-principal:focus { outline:none; }
 <li><strong>Marco Aurelio</strong> fue emperador entre los años 161 y 180. En las <em>Meditaciones</em>, que escribió para sí mismo, se recuerda que todo pasa y que debe trabajar por el bien común.</li>
 </ul>
 <details><summary>La filosofía en Roma</summary><p>Los romanos adoptaron la filosofía griega con un sentido práctico. Cicerón la expresó en latín y defendió una ley natural, y Séneca, Epicteto y Marco Aurelio hicieron del estoicismo una guía para la vida.</p></details>
-<h2 id="apartado-6">Comparación entre las escuelas</h2>
+</section>
+<section id="apartado-6"><small>Capítulo 06</small><h2>Comparación entre las escuelas</h2>
 <ul>
 <li><strong>Cínicos.</strong> La felicidad está en la autarquía, y se consigue prescindiendo de lo innecesario.</li>
 </ul>
@@ -210,10 +226,32 @@ main#contenido-principal:focus { outline:none; }
 <li><strong>Escépticos.</strong> Está en la tranquilidad que nace de no afirmar nada sobre cómo son las cosas.</li>
 </ul>
 <details><summary>Comparación entre las escuelas</summary><p>Todas las escuelas buscan una vida serena, pero por caminos distintos. Los cínicos renuncian a lo superfluo, los epicúreos moderan el placer, los estoicos siguen la razón y los escépticos suspenden el juicio.</p></details>
-<h2 id="apartado-7">Valoración e influencia</h2>
+</section>
+<section id="apartado-7"><small>Capítulo 07</small><h2>Valoración e influencia</h2>
 <p>Estas escuelas hicieron de la filosofía una forma de vida al alcance de más personas. Se les reprocha, sin embargo, que busquen la felicidad cambiando los deseos y no las circunstancias. Aceptar lo que no depende de nosotros puede dar fuerza ante una enfermedad, pero también servir de excusa para no combatir una injusticia. Los estoicos defendieron la igualdad de todos los seres humanos y, aun así, no pidieron que se aboliera la esclavitud.</p>
 <p>Cada una tiene además sus propias dificultades. A Epicuro se le objeta que una vida retirada solo es posible si otros se ocupan de los asuntos comunes. Los estoicos deben explicar cómo somos libres si todo está determinado. A los escépticos se les pregunta si no afirman ya algo cuando dicen que nada puede saberse, y por eso Sexto evitaba presentarlo como una verdad segura.</p>
 <p>Su influencia fue muy amplia. El cristianismo tomó de los estoicos la ley natural y la igualdad de los seres humanos, Agustín discutió con los escépticos, y Descartes utilizó sus dudas para buscar una certeza. El hedonismo de Epicuro es un precedente del utilitarismo, y la ética de Kant comparte con los estoicos la importancia del deber, aunque no identifica la virtud con la felicidad.</p>
-<details><summary>Valoración e influencia</summary><p>Las escuelas helenísticas enseñaron a buscar la paz interior, con el riesgo de aceptar demasiado las circunstancias. Sus ideas sobre la ley natural, el placer y la duda influyeron en el cristianismo y en la filosofía moderna.</p></details></article></div>
+<details><summary>Valoración e influencia</summary><p>Las escuelas helenísticas enseñaron a buscar la paz interior, con el riesgo de aceptar demasiado las circunstancias. Sus ideas sobre la ley natural, el placer y la duda influyeron en el cristianismo y en la filosofía moderna.</p></details>
+</section></article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="aristoteles.html"><span>← Anterior</span>6. Aristóteles</a><a rel="next" href="capitulo-08.html"><span>Siguiente →</span>8. El neoplatonismo y la ciencia de Alejandría</a></nav>
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>

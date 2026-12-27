@@ -1,5 +1,6 @@
 """Capítulos adicionales del manual, independientes de los bancos de la PAU."""
 from html import escape
+from apuntes_word import exportar_autor
 import json
 import re
 
@@ -20,7 +21,7 @@ def pies_manual(epocas):
     return pies
 
 
-def preparar(epocas, pies, carpeta, plantilla, nav, formato, error):
+def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error):
     portadas = json.loads((carpeta / "portadas.json").read_text(encoding="utf-8"))
     paginas = {}
     for epoca, bloques in epocas:
@@ -67,26 +68,39 @@ def preparar(epocas, pies, carpeta, plantilla, nav, formato, error):
                     if not linea or linea.startswith("Referencia |"):
                         continue
                     if linea.startswith("## "):
-                        ancla = f"apartado-{len(indice)}"
+                        numero = len(indice)
+                        ancla = f"apartado-{numero}"
                         titulo_bloque = formato(linea[3:])
-                        indice.append(f'<a href="#{ancla}">{titulo_bloque}</a>')
-                        cuerpo.append(f'<h2 id="{ancla}">{titulo_bloque}</h2>')
+                        etiqueta = f"Capítulo {numero:02}" if numero else "Introducción"
+                        if numero:
+                            cuerpo.append("</section>")
+                        indice.append(f'<a href="#{ancla}">{numero:02} · {titulo_bloque}</a>')
+                        cuerpo.append(f'<section id="{ancla}"><small>{etiqueta}</small><h2>{titulo_bloque}</h2>')
                     elif linea.startswith("### "):
                         cuerpo.append(f"<h3>{formato(linea[4:])}</h3>")
                     elif linea.startswith("> "):
                         cuerpo.append(f"<details><summary>{titulo_bloque}</summary><p>{formato(linea[2:])}</p></details>")
                     else:
                         cuerpo.append(f"<p>{formato(linea)}</p>")
+                nombre = titulo_indice if portada.get("titulo_del_indice") else titulo[2:].strip()
+                if enlace and indice:
+                    cuerpo.append("</section>")
+                    # Como en las fichas de autor, el Word incluye la lectura sin los desplegables.
+                    lectura = "\n".join(l for l in texto.splitlines()
+                                        if not l.strip().startswith(("> ", "Referencia |")))
+                    exportar_autor(carpeta_word / f"{clave}.docx", nombre, "", [lectura])
                 destino = clave + ".html"
                 marcas = {
-                    "TITULO": escape(titulo_indice if portada.get("titulo_del_indice") else titulo[2:].strip()),
+                    "TITULO": escape(nombre),
                     "NAV": nav(destino),
                     "PIE_MANUAL": pies.get(clave, ""),
                     "ROBOTS": "" if enlace else '<meta name="robots" content="noindex">',
                     "RETRATOS": "".join(imagenes) or f"<span>{n:02}</span>",
                     "ROTULO": escape(rotulo),
-                    "LECTURA": ('<div class="layout"><aside><nav aria-label="Índice del capítulo">'
-                                + "".join(indice) + "</nav></aside><article>" + "\n".join(cuerpo)
+                    "LECTURA": ('<div class="layout"><aside><small>En esta página</small>'
+                                '<nav id="indice" aria-label="Índice del capítulo">'
+                                + "".join(indice) + f'</nav><a class="word" href="word/{clave}.docx" download>'
+                                'Descargar en Word ↓</a></aside><article id="lectura">'  + "\n".join(cuerpo)
                                 + "</article></div>") if enlace else '<p class="estado">Capítulo en preparación.</p>',
                 }
                 paginas[destino] = re.sub(r"\{\{(\w+)\}\}", lambda m: marcas[m[1]], plantilla)

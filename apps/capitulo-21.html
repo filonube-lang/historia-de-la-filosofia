@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -94,13 +104,14 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span><img src="../contenido/manual/retratos/leibniz.png" alt="Gottfried Wilhelm Leibniz"></span></div><div><small>1646–1716</small><h1>Gottfried Wilhelm Leibniz</h1></div></div>
-<div class="layout"><aside><nav aria-label="Índice del capítulo"><a href="#apartado-0">Vida y obras</a><a href="#apartado-1">Metafísica: las mónadas</a><a href="#apartado-2">Teoría del conocimiento</a><a href="#apartado-3">Dios y el mejor de los mundos posibles</a><a href="#apartado-4">Valoración e influencia</a></nav></aside><article><h2 id="apartado-0">Vida y obras</h2>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · Vida y obras</a><a href="#apartado-1">01 · Metafísica: las mónadas</a><a href="#apartado-2">02 · Teoría del conocimiento</a><a href="#apartado-3">03 · Dios y el mejor de los mundos posibles</a><a href="#apartado-4">04 · Valoración e influencia</a></nav><a class="word" href="word/capitulo-21.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>Vida y obras</h2>
 <p><strong>Gottfried Wilhelm Leibniz</strong> nació en Leipzig en 1646. Su padre, que era profesor de la universidad, murió cuando él tenía seis años y le dejó una gran biblioteca, en la que aprendió por su cuenta buena parte de lo que sabía. Estudió filosofía y derecho, y pronto entró al servicio de los príncipes alemanes como consejero y diplomático.</p>
 <p>Entre 1672 y 1676 vivió en París, donde se puso al día en matemáticas y descubrió el cálculo infinitesimal. Newton lo había hallado antes por su cuenta, aunque no lo había publicado, y los dos acabaron enfrentados por saber a quién correspondía el mérito. De camino a Hannover visitó a Spinoza en Holanda y conversó con él sobre la <em>Ética</em>, que todavía no se había publicado.</p>
 <p>En Hannover pasó el resto de su vida como bibliotecario, historiador y consejero de los duques. Se interesó por casi todo, desde la lógica, la geología y las lenguas hasta la construcción de una máquina de calcular, y trató de reconciliar a católicos y protestantes. Murió en 1716, cuando ya había perdido el favor de la corte.</p>
 <p>No dejó una obra que reúna todo su sistema. La mayor parte de sus ideas se encuentra en cartas y escritos breves, como el <strong><em>Discurso de metafísica</em></strong> (1686) y la <strong><em>Monadología</em></strong> (1714). En vida publicó un solo libro extenso de filosofía, la <strong><em>Teodicea</em></strong> (1710). Los <strong><em>Nuevos ensayos sobre el entendimiento humano</em></strong>, en los que discute a Locke, aparecieron muchos años después de su muerte.</p>
 <details><summary>Vida y obras</summary><p>Leibniz fue matemático, diplomático y filósofo, y sirvió durante cuarenta años a los duques de Hannover. Expuso su sistema en textos breves, entre los que destaca la <em>Monadología</em>.</p></details>
-<h2 id="apartado-1">Metafísica: las mónadas</h2>
+</section>
+<section id="apartado-1"><small>Capítulo 01</small><h2>Metafísica: las mónadas</h2>
 <h3>La sustancia es actividad</h3>
 <p>Descartes había dicho que la esencia de los cuerpos es la extensión, es decir, ocupar un espacio. A Leibniz no le convence, porque la extensión no explica por qué los cuerpos se mueven y ofrecen resistencia. Tampoco explica su unidad. Todo lo extenso puede dividirse en partes, y estas en otras, de modo que un cuerpo se parece a un montón de piedras o a un rebaño, que llamamos uno aunque se componga de muchos.</p>
 <p>Si hay cosas compuestas, tiene que haber elementos simples que las formen, y no pueden ser materiales, ya que entonces volverían a dividirse. Leibniz los llama <strong>mónadas</strong>, una palabra que viene del griego y significa «unidad». Son sustancias simples, sin partes ni extensión, cuya naturaleza consiste en actuar. Existe un número infinito de ellas, y por eso su doctrina recibe el nombre de <strong>pluralismo</strong>.</p>
@@ -119,7 +130,8 @@ main#contenido-principal:focus { outline:none; }
 <p>Las mónadas «no tienen ventanas». Nada entra en ellas ni sale de ellas, y todos sus cambios proceden de su interior. Queda entonces por explicar por qué el mundo está ordenado, y por qué mi brazo se levanta justo cuando quiero levantarlo.</p>
 <p>La respuesta es la <strong>armonía preestablecida</strong>. Al crear las mónadas, Dios las puso de acuerdo para siempre, de forma que los cambios de cada una se corresponden con los de todas las demás. Leibniz lo compara con dos relojes tan bien construidos que marcan siempre la misma hora sin influir el uno en el otro. Así ocurre con el alma y el cuerpo, que parecen actuar entre sí y en realidad solo coinciden.</p>
 <details><summary>Metafísica: las mónadas</summary><p>La realidad está formada por infinitas mónadas, sustancias simples y activas que representan el universo desde distintos puntos de vista. No se influyen unas a otras, y Dios las coordina mediante la armonía preestablecida.</p></details>
-<h2 id="apartado-2">Teoría del conocimiento</h2>
+</section>
+<section id="apartado-2"><small>Capítulo 02</small><h2>Teoría del conocimiento</h2>
 <h3>Las ideas innatas</h3>
 <p>Si la mónada no tiene ventanas, todo su conocimiento ha de surgir de ella misma. Leibniz defiende, por tanto, las ideas innatas, pero corrige la versión de Descartes. Locke había objetado que los niños no conocen los principios de la lógica, como deberían si hubieran nacido con ellos. Leibniz responde que las ideas no están en la mente ya terminadas, sino como disposiciones que la experiencia ayuda a despertar. Esta posición se llama <strong>innatismo virtual</strong>.</p>
 <p>La mente no es una hoja en blanco. Se parece más a un bloque de mármol cuyas vetas dibujan ya la figura de una estatua, aunque haga falta trabajo para sacarla a la luz. Los empiristas decían que no hay nada en el entendimiento que no haya estado antes en los sentidos, y Leibniz añade que hay una excepción, el entendimiento mismo.</p>
@@ -133,7 +145,8 @@ main#contenido-principal:focus { outline:none; }
 </ul>
 <p>Leibniz va, sin embargo, más lejos. En toda proposición verdadera, el predicado está contenido en el concepto del sujeto. Quien conociera por completo el concepto de César sabría que en él se incluye haber cruzado el Rubicón. Nosotros no podemos realizar ese análisis, que sería infinito, y solo Dios ve de una vez la razón de cada hecho.</p>
 <details><summary>Teoría del conocimiento</summary><p>Las ideas innatas son disposiciones que la experiencia despierta. Las verdades de razón se basan en el principio de contradicción y son necesarias; las de hecho se basan en el de razón suficiente y son contingentes.</p></details>
-<h2 id="apartado-3">Dios y el mejor de los mundos posibles</h2>
+</section>
+<section id="apartado-3"><small>Capítulo 03</small><h2>Dios y el mejor de los mundos posibles</h2>
 <p>El principio de razón suficiente conduce a Dios. Cada hecho se explica por otro anterior, y este por otro, pero la serie completa necesita también una razón, y no puede encontrarse dentro de ella. Tiene que haber un ser necesario que explique por qué existe algo en lugar de nada.</p>
 <p>Antes de crear, Dios conocía infinitos <strong>mundos posibles</strong>, es decir, todas las combinaciones de cosas que pueden existir juntas sin contradicción. Si eligió este, tuvo que haber una razón. Como es sabio, conocía el mejor, y como es bueno, lo quiso. Vivimos, por consiguiente, en el <strong>mejor de los mundos posibles</strong>, el que reúne la mayor variedad de cosas con el mayor orden. Esta tesis se conoce como <strong>optimismo</strong>.</p>
 <h3>El problema del mal</h3>
@@ -151,11 +164,33 @@ main#contenido-principal:focus { outline:none; }
 <h3>La libertad</h3>
 <p>Leibniz quería evitar el determinismo de Spinoza, para quien todo es necesario. Distingue por eso entre lo necesario y lo cierto. Dios sabía con certeza que César cruzaría el Rubicón, pero lo contrario era posible, y César actuó por sus propias razones. Los motivos, según su expresión, inclinan sin obligar. Una acción es <strong>libre</strong> cuando es contingente, nace de quien la realiza y se hace con conocimiento.</p>
 <details><summary>Dios y el mejor de los mundos posibles</summary><p>Dios es la razón suficiente del mundo y eligió crear el mejor de los posibles. El mal se explica por los límites de las criaturas y por la libertad, que Leibniz intenta salvar distinguiendo lo cierto de lo necesario.</p></details>
-<h2 id="apartado-4">Valoración e influencia</h2>
+</section>
+<section id="apartado-4"><small>Capítulo 04</small><h2>Valoración e influencia</h2>
 <p>Los tres grandes racionalistas parten de la misma pregunta, qué es una sustancia, y dan respuestas distintas. Para Descartes hay tres clases de sustancias, para Spinoza hay una sola, y para Leibniz existen infinitas. Los tres confían en que la razón puede conocer la estructura de la realidad, y los tres necesitan a Dios para garantizar su orden.</p>
 <p>Su discípulo Christian Wolff convirtió estas ideas en un sistema que dominó las universidades alemanas y en el que se formó Kant. La distinción entre verdades de razón y de hecho reaparece en Hume, que habla de relaciones de ideas y cuestiones de hecho, y en los juicios analíticos y sintéticos de Kant. Leibniz soñó además con un lenguaje de símbolos que permitiera resolver las discusiones mediante el cálculo, y por eso se le considera un antecesor de la lógica moderna y de la informática.</p>
 <p>La crítica más famosa es la de Voltaire. Tras el terremoto que destruyó Lisboa en 1755, se burló en <em>Cándido</em> de un filósofo que repite que todo va bien en medio de las mayores desgracias. La burla simplifica a Leibniz, pero señala una dificultad real, porque a quien sufre no le basta con saber que el conjunto es bueno.</p>
 <p>Hay otras dos objeciones importantes. Si el concepto de cada persona contiene desde siempre todo lo que hará, no es fácil ver en qué sentido podría haber actuado de otra manera. Y las mónadas, que no pueden observarse, son para los empiristas una construcción de la razón sin apoyo en la experiencia. Kant concluirá que la metafísica racionalista pretende conocer más de lo que nuestra razón puede alcanzar.</p>
-<details><summary>Valoración e influencia</summary><p>Leibniz explicó el mundo como un orden de sustancias activas elegido por Dios. Influyó en Kant y en la lógica moderna, aunque su optimismo y su defensa de la libertad fueron muy discutidos.</p></details></article></div>
+<details><summary>Valoración e influencia</summary><p>Leibniz explicó el mundo como un orden de sustancias activas elegido por Dios. Influyó en Kant y en la lógica moderna, aunque su optimismo y su defensa de la libertad fueron muy discutidos.</p></details>
+</section></article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-20.html"><span>← Anterior</span>20. Spinoza</a><a rel="next" href="capitulo-22.html"><span>Siguiente →</span>22. Hobbes</a></nav>
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>

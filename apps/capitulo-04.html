@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -94,13 +104,14 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/socrates.webp" alt="Sócrates"></span></div><div><small>470–399 a. C.</small><h1>Sócrates</h1></div></div>
-<div class="layout"><aside><nav aria-label="Índice del capítulo"><a href="#apartado-0">Vida</a><a href="#apartado-1">El problema de las fuentes</a><a href="#apartado-2">El conocimiento</a><a href="#apartado-3">El ser humano</a><a href="#apartado-4">La ética</a><a href="#apartado-5">La política</a><a href="#apartado-6">Valoración e influencia</a></nav></aside><article><h2 id="apartado-0">Vida</h2>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · Vida</a><a href="#apartado-1">01 · El problema de las fuentes</a><a href="#apartado-2">02 · El conocimiento</a><a href="#apartado-3">03 · El ser humano</a><a href="#apartado-4">04 · La ética</a><a href="#apartado-5">05 · La política</a><a href="#apartado-6">06 · Valoración e influencia</a></nav><a class="word" href="word/capitulo-04.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>Vida</h2>
 <p>Sócrates nació en Atenas hacia el 469 a. C. Su padre, Sofronisco, trabajaba la piedra, y su madre, Fenáreta, era comadrona. La familia no era rica ni noble, pero él era ciudadano y recibió la educación habitual. Combatió como soldado en la guerra del Peloponeso, que enfrentó a Atenas con Esparta, y se casó con Jantipa, con la que tuvo tres hijos.</p>
 <p>Dedicó su vida a conversar en las calles y las plazas con políticos, artesanos y jóvenes sobre la mejor manera de vivir. No fundó una escuela, no cobraba por sus enseñanzas y no escribió nada. Entre quienes lo seguían había jóvenes de familias ricas, como Platón, Jenofonte y Alcibíades.</p>
 <p>Aunque evitó la política, cumplió sus deberes de ciudadano incluso cuando era peligroso. En el año 406 a. C. se opuso a que la Asamblea juzgara en bloque a varios generales, porque la ley no lo permitía. Dos años después, los Treinta Tiranos, que habían acabado con la democracia, le ordenaron detener a un inocente, León de Salamina, y se negó a obedecer.</p>
 <p>Restaurada la democracia, en el año 399 a. C., Meleto, Ánito y Licón lo acusaron de impiedad, por no creer en los dioses de la ciudad e introducir otros nuevos, y de corromper a los jóvenes. El tribunal lo declaró culpable por poca diferencia de votos y lo condenó a muerte. Sus amigos le ofrecieron huir, pero se quedó en la cárcel y murió al beber un veneno, la cicuta.</p>
 <details><summary>Vida</summary><p>Sócrates dedicó su vida al diálogo y no escribió nada. Se negó a cometer injusticias bajo la democracia y bajo la tiranía, y murió en el 399 a. C., condenado por impiedad y por corromper a los jóvenes.</p></details>
-<h2 id="apartado-1">El problema de las fuentes</h2>
+</section>
+<section id="apartado-1"><small>Capítulo 01</small><h2>El problema de las fuentes</h2>
 <p>Como Sócrates no escribió, solo lo conocemos por lo que otros dijeron de él. Sus retratos no coinciden, y averiguar cuál se acerca más a la realidad es lo que se llama <strong>problema socrático</strong>. Estas son las fuentes principales:</p>
 <ul>
 <li><strong>Aristófanes.</strong> Lo ridiculizó en la comedia <em>Las nubes</em>, donde aparece como un sofista que estudia los astros y enseña a ganar discusiones injustas.</li>
@@ -116,7 +127,8 @@ main#contenido-principal:focus { outline:none; }
 </ul>
 <p>Suele admitirse que los primeros diálogos de Platón, como la <em>Apología</em>, el <em>Critón</em> o el <em>Eutifrón</em>, están más cerca del Sócrates histórico. En ellos se basa sobre todo la exposición que sigue, aunque no podamos estar seguros de cada detalle.</p>
 <details><summary>El problema de las fuentes</summary><p>Sócrates no escribió nada, y las fuentes que hablan de él no coinciden. Para reconstruir su pensamiento se utilizan sobre todo los primeros diálogos de Platón, con la ayuda de Jenofonte y de Aristóteles.</p></details>
-<h2 id="apartado-2">El conocimiento</h2>
+</section>
+<section id="apartado-2"><small>Capítulo 02</small><h2>El conocimiento</h2>
 <p>Los sofistas enseñaban a convencer, y algunos dudaban de que hubiera una verdad igual para todos. Sócrates pensaba que sobre lo bueno y lo justo sí puede buscarse la verdad, pero que para ello es necesario un método.</p>
 <h3>La ignorancia reconocida</h3>
 <p>Un amigo de Sócrates preguntó al oráculo de Delfos si había alguien más sabio que él, y la respuesta fue que no. Sorprendido, interrogó a políticos, poetas y artesanos con fama de sabios. Comprobó que creían saber cosas que en realidad ignoraban, mientras que él, al menos, era consciente de su ignorancia (<em>Apología</em>, 21a-23b).</p>
@@ -134,7 +146,8 @@ main#contenido-principal:focus { outline:none; }
 <p>El <em>Laques</em> muestra cómo se avanza hacia ella. Un general define la valentía como mantenerse en el puesto durante el combate, pero también es valiente quien se retira para atacar mejor o quien soporta una enfermedad. Propone después que sea la firmeza del alma, y Sócrates le hace notar que una firmeza insensata puede ser dañina.</p>
 <p>Para llegar a lo común hay que comparar casos particulares, un procedimiento que Aristóteles llamó <strong>inducción</strong>. Muchos de estos diálogos terminan sin una respuesta definitiva. No son por ello inútiles, ya que quienes participan han descartado errores y saben mejor qué buscan.</p>
 <details><summary>El conocimiento</summary><p>Para conocer hay que empezar por admitir la propia ignorancia. Mediante la ironía se examinan las opiniones falsas, y mediante la mayéutica se busca, a partir de casos particulares, una definición que valga para todos.</p></details>
-<h2 id="apartado-3">El ser humano</h2>
+</section>
+<section id="apartado-3"><small>Capítulo 03</small><h2>El ser humano</h2>
 <p>Sócrates dejó a un lado la investigación de la naturaleza y se centró en el ser humano. Hizo suya la máxima escrita en el templo de Delfos, «conócete a ti mismo», que para él significa examinar qué creemos y cómo vivimos.</p>
 <h3>El cuidado del alma</h3>
 <p>El <strong>alma</strong> es para Sócrates la parte de nosotros que piensa, decide y puede ser buena o mala. En ella está lo que verdaderamente somos, por lo que debe importarnos más que el cuerpo o las posesiones. En la <em>Apología</em> cuenta que recorría la ciudad reprochando a sus vecinos que se preocuparan del dinero y de la fama y descuidaran su alma (29d-30b).</p>
@@ -143,7 +156,8 @@ main#contenido-principal:focus { outline:none; }
 <p>De ahí procede una de sus afirmaciones más conocidas, la de que una vida sin examen no merece la pena vivirse (<em>Apología</em>, 38a). Quien nunca se pregunta por qué actúa como lo hace se deja guiar por la costumbre o por los demás. Examinarse es una tarea que dura siempre y que se realiza con otros, porque el diálogo nos descubre errores que solos no veríamos.</p>
 <p>Sócrates decía además que desde niño oía una voz interior, a la que se suele llamar <strong><em>daimon</em></strong>, que lo detenía cuando iba a hacer algo equivocado. Él la consideraba una señal divina, y sus acusadores la utilizaron como prueba de que introducía dioses nuevos.</p>
 <details><summary>El ser humano</summary><p>Lo más importante del ser humano es el alma, con la que piensa y decide. Cuidarla exige examinar la propia vida y buscar la virtud antes que la riqueza o la fama.</p></details>
-<h2 id="apartado-4">La ética</h2>
+</section>
+<section id="apartado-4"><small>Capítulo 04</small><h2>La ética</h2>
 <p>Si la tarea principal es mejorar el alma, hay que saber en qué consiste ser bueno. La respuesta de Sócrates une la moral con el conocimiento.</p>
 <h3>La virtud es conocimiento</h3>
 <p>El <strong>intelectualismo moral</strong> es la teoría que identifica la virtud con el conocimiento del bien. Quien sabe de verdad qué es lo justo actúa con justicia, del mismo modo que quien sabe de carpintería hace buenos muebles. De esta tesis se siguen varias consecuencias:</p>
@@ -165,7 +179,8 @@ main#contenido-principal:focus { outline:none; }
 <h3>La felicidad</h3>
 <p>La <strong>felicidad</strong> o <em>eudaimonía</em> es para los griegos la vida lograda, y no un estado de ánimo pasajero. Sócrates la hace depender de la virtud. El tirano que consigue todo lo que quiere no es feliz, porque ignora qué le conviene, mientras que a la persona buena nadie puede arrebatarle lo más valioso que tiene.</p>
 <details><summary>La ética</summary><p>La virtud es el conocimiento del bien, y el mal procede de la ignorancia. Como la injusticia daña el alma de quien la comete, es peor cometerla que sufrirla, y solo quien es bueno puede ser feliz.</p></details>
-<h2 id="apartado-5">La política</h2>
+</section>
+<section id="apartado-5"><small>Capítulo 05</small><h2>La política</h2>
 <p>Sócrates aplicó las mismas ideas a la ciudad. Aunque no propuso un modelo de gobierno, defendió que la política exige conocimiento y que un ciudadano debe pensar por sí mismo.</p>
 <h3>La crítica de la democracia</h3>
 <p>En los asuntos técnicos, los atenienses consultaban a los expertos, pero en la política aceptaban la opinión de cualquiera y elegían muchos cargos por sorteo. A Sócrates le parecía incoherente, pues gobernar bien es más difícil que construir un barco. Una decisión no es justa porque la apoye la mayoría.</p>
@@ -177,7 +192,8 @@ main#contenido-principal:focus { outline:none; }
 <p>En el <em>Critón</em> explica por qué no quiere escapar. Imagina que las leyes le hablan y le recuerdan que gracias a ellas nació, fue educado y vivió en Atenas, sin marcharse nunca aunque podía hacerlo. Al quedarse aceptó un acuerdo con la ciudad, que lo obliga a obedecer sus leyes o a convencerla de que son injustas (50a-54d).</p>
 <p>Esta postura parece chocar con su negativa a obedecer a los Treinta o a dejar de filosofar. Una forma de resolver la dificultad es distinguir entre sufrir una injusticia y cometerla. Sócrates acepta la condena, que solo lo perjudica a él, pero nunca una orden que lo obligue a hacer algo injusto.</p>
 <details><summary>La política</summary><p>Sócrates critica que la política se decida por la opinión de la mayoría y no por el conocimiento. Aun así, acepta su condena por respeto a las leyes, aunque nunca obedecería una orden de cometer una injusticia.</p></details>
-<h2 id="apartado-6">Valoración e influencia</h2>
+</section>
+<section id="apartado-6"><small>Capítulo 06</small><h2>Valoración e influencia</h2>
 <p>Con Sócrates, la ética se convirtió en una parte central de la filosofía. Sus discípulos desarrollaron aspectos distintos de su enseñanza. Platón buscó en las Ideas el fundamento de las definiciones universales, y los cínicos y los estoicos tomaron como modelo su independencia y su serenidad ante la muerte.</p>
 <h3>Límites y críticas</h3>
 <ul>
@@ -202,6 +218,27 @@ main#contenido-principal:focus { outline:none; }
 <ul>
 <li><strong>Kant.</strong> También rechaza que la moral dependa de las costumbres o del éxito. La diferencia está en que, para él, la bondad reside en la voluntad de cumplir el deber, y se puede conocer el deber y no cumplirlo.</li>
 </ul>
-<details><summary>Valoración e influencia</summary><p>Sócrates hizo de la ética un problema central y mostró el valor de examinar las propias ideas. Se le reprocha que olvide la fuerza de los deseos, una dificultad que Platón y Aristóteles intentaron resolver.</p></details></article></div>
+<details><summary>Valoración e influencia</summary><p>Sócrates hizo de la ética un problema central y mostró el valor de examinar las propias ideas. Se le reprocha que olvide la fuerza de los deseos, una dificultad que Platón y Aristóteles intentaron resolver.</p></details>
+</section></article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-03.html"><span>← Anterior</span>3. Los sofistas</a><a rel="next" href="platon.html"><span>Siguiente →</span>5. Platón</a></nav>
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>

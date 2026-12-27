@@ -17,20 +17,7 @@ small{letter-spacing:.09em;text-transform:uppercase}
 h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
 .hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
-.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
-aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
-aside a:hover,aside [aria-current],.word{background:var(--soft)}
-.word{margin-top:12px}.word:hover{text-decoration:underline}
-article{font:1rem/1.72 Georgia,serif;min-width:0}
-section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
-h2{font-size:1.9rem;margin:6px 0 18px}
-h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
-li{margin:6px 0 6px 16px}
-summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
-#indice{margin-bottom:20px}
+{{LECTURA_CSS}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -76,19 +63,5 @@ texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
  }
  const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
 });
-function actualizar(){
- let i=0;
- Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
- const a=indice.children[i];
- if(!a.hasAttribute('aria-current')){
-  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
-  a.setAttribute('aria-current','location');
-  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
- }
- document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
-}
-addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
-let cerrados=[];
-addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
-addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+{{LECTURA_JS}}
 </script></body></html>

@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -94,13 +104,14 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/copernico.webp" alt="Copérnico"></span><span><img src="../contenido/linea-del-tiempo/retratos/galileo.webp" alt="Galileo"></span><span><img src="../contenido/linea-del-tiempo/retratos/newton.webp" alt="Newton"></span></div><div><small>Capítulo 18 · III. Filosofía moderna</small><h1>La revolución científica</h1></div></div>
-<div class="layout"><aside><nav aria-label="Índice del capítulo"><a href="#apartado-0">La antigua imagen del mundo</a><a href="#apartado-1">La nueva astronomía</a><a href="#apartado-2">Galileo y el nuevo método</a><a href="#apartado-3">Francis Bacon y la inducción</a><a href="#apartado-4">Newton y la nueva imagen del mundo</a><a href="#apartado-5">Valoración e influencia</a></nav></aside><article><h2 id="apartado-0">La antigua imagen del mundo</h2>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · La antigua imagen del mundo</a><a href="#apartado-1">01 · La nueva astronomía</a><a href="#apartado-2">02 · Galileo y el nuevo método</a><a href="#apartado-3">03 · Francis Bacon y la inducción</a><a href="#apartado-4">04 · Newton y la nueva imagen del mundo</a><a href="#apartado-5">05 · Valoración e influencia</a></nav><a class="word" href="word/capitulo-18.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>La antigua imagen del mundo</h2>
 <p>Se llama <strong>revolución científica</strong> al conjunto de cambios que transformaron el conocimiento de la naturaleza entre 1543, cuando Copérnico publicó su gran obra, y 1687, cuando Newton publicó la suya. En ese siglo y medio cambiaron la imagen del universo y también la manera de investigarlo.</p>
 <p>Hasta entonces dominaba la visión de Aristóteles, completada por la astronomía de Ptolomeo. La Tierra estaba inmóvil en el centro de un universo finito y con forma de esfera, dividido en dos regiones distintas. En la nuestra, compuesta de tierra, agua, aire y fuego, las cosas nacen y se destruyen. En la de los astros, hechos de una materia perfecta llamada éter, nada cambia salvo la posición, y todo gira en círculos.</p>
 <p>Cada cosa se movía, además, según su naturaleza y hacia un fin. La piedra cae porque tiende a su lugar natural, que está abajo. Se trataba, por tanto, de una física de cualidades y de finalidades, en la que apenas intervenían las matemáticas. Los autores cristianos la habían unido a la teología, de manera que discutirla parecía poner en duda también la fe.</p>
 <p>Esta imagen recibió algunas críticas antes de Copérnico. En el siglo XV, el cardenal <strong>Nicolás de Cusa</strong> sostuvo que el universo no tiene límites ni un centro fijo, y que la Tierra no puede estar en reposo absoluto. No se apoyaba en observaciones, sino en su idea de Dios, el único ser que es infinito en sentido pleno.</p>
 <details><summary>La antigua imagen del mundo</summary><p>La física de Aristóteles y la astronomía de Ptolomeo describían un universo finito, con la Tierra en el centro y dos regiones distintas. La revolución científica sustituyó esa imagen y la forma de estudiar la naturaleza.</p></details>
-<h2 id="apartado-1">La nueva astronomía</h2>
+</section>
+<section id="apartado-1"><small>Capítulo 01</small><h2>La nueva astronomía</h2>
 <h3>Copérnico</h3>
 <p><strong>Nicolás Copérnico</strong> (1473-1543), canónigo y astrónomo polaco, propuso que la Tierra gira sobre sí misma y alrededor del Sol. Este <strong>heliocentrismo</strong>, que Aristarco ya había defendido en la Antigüedad, explicaba con más orden los movimientos aparentes de los planetas. Copérnico conservó, no obstante, los movimientos circulares y las esferas de la tradición.</p>
 <p>Su libro, <em>Sobre las revoluciones de los orbes celestes</em>, apareció el año de su muerte. El teólogo Andreas Osiander añadió un prólogo sin firma en el que presentaba la teoría como un simple instrumento para hacer cálculos. Copérnico, en cambio, creía que describía la realidad. Detrás había un problema filosófico que sigue vivo, el de si las teorías científicas nos dicen cómo es el mundo o solo sirven para predecir lo que observamos.</p>
@@ -110,7 +121,8 @@ main#contenido-principal:focus { outline:none; }
 <p><strong>Johannes Kepler</strong> (1571-1630) disponía de las observaciones de Tycho Brahe, las más precisas de su época. Al estudiar la órbita de Marte comprobó que los datos no encajaban con ningún círculo. Abandonó entonces una creencia de dos mil años y formuló tres leyes, la primera de las cuales dice que los planetas describen elipses, con el Sol en uno de sus focos.</p>
 <p>Kepler creía que Dios había creado el mundo según proporciones matemáticas, y esa convicción religiosa guio su búsqueda. Pero cuando su idea chocó con los datos, corrigió la idea. Esta disposición a someter la teoría a los hechos es uno de los rasgos de la nueva ciencia.</p>
 <details><summary>La nueva astronomía</summary><p>Copérnico puso el Sol en el centro, Bruno defendió un universo infinito y Kepler sustituyó los círculos por elipses. La astronomía dejó de apoyarse en la autoridad y buscó leyes matemáticas acordes con las observaciones.</p></details>
-<h2 id="apartado-2">Galileo y el nuevo método</h2>
+</section>
+<section id="apartado-2"><small>Capítulo 02</small><h2>Galileo y el nuevo método</h2>
 <p><strong>Galileo Galilei</strong> (1564-1642) nació en Pisa y fue profesor de matemáticas. En 1609 construyó un telescopio mejor que los existentes y lo dirigió hacia el cielo. Vio montañas en la Luna, manchas en el Sol, cuatro satélites alrededor de Júpiter y las fases de Venus. Los astros no eran perfectos ni giraban todos en torno a la Tierra, y la separación entre el cielo y nuestro mundo perdía su fundamento.</p>
 <h3>Las matemáticas y la experiencia</h3>
 <p>Galileo escribió que el universo es un libro abierto ante nuestros ojos, escrito en lengua matemática. Por eso no se pregunta para qué cae un cuerpo, sino cómo cae, y busca la relación entre la distancia recorrida y el tiempo empleado. La explicación por los fines deja paso a la medida.</p>
@@ -133,7 +145,8 @@ main#contenido-principal:focus { outline:none; }
 <p>En 1616 la Iglesia declaró contraria a la <em>Biblia</em> la doctrina del movimiento de la Tierra y advirtió a Galileo de que no la defendiera. Él sostenía que la <em>Biblia</em> enseña el camino de la salvación, no astronomía, y que no puede contradecir una verdad demostrada. En 1632 publicó el <em>Diálogo sobre los dos máximos sistemas del mundo</em>, favorable a Copérnico. Al año siguiente fue juzgado en Roma, tuvo que retractarse y pasó el resto de su vida bajo arresto en su casa.</p>
 <p>Galileo tenía buenos argumentos contra Ptolomeo, pero no una prueba definitiva de que la Tierra se mueve, que llegó mucho después. El fondo de la cuestión era quién tiene autoridad para decidir sobre la naturaleza, y su respuesta era que deben hacerlo la observación y la demostración.</p>
 <details><summary>Galileo y el nuevo método</summary><p>Galileo unió las matemáticas y el experimento, y explicó cómo ocurren los fenómenos sin buscar su finalidad. Su condena mostró el choque entre la nueva ciencia y una autoridad que pretendía decidir sobre la naturaleza.</p></details>
-<h2 id="apartado-3">Francis Bacon y la inducción</h2>
+</section>
+<section id="apartado-3"><small>Capítulo 03</small><h2>Francis Bacon y la inducción</h2>
 <p>El inglés <strong>Francis Bacon</strong> (1561-1626), jurista y político, no hizo grandes descubrimientos, pero reflexionó sobre el método y la finalidad de la ciencia. En el <em>Novum Organum</em>, cuyo título alude al <em>Organon</em>, el conjunto de los libros de lógica de Aristóteles, sostiene que el saber debe servir para mejorar la vida humana. Conocimiento y poder van unidos, porque solo dominamos la naturaleza si conocemos sus causas y nos sometemos a ellas.</p>
 <p>Antes de investigar hay que librarse de los prejuicios, a los que llama <strong>ídolos</strong>. Distingue cuatro clases:</p>
 <ul>
@@ -151,7 +164,8 @@ main#contenido-principal:focus { outline:none; }
 <p>El método que propone es la <strong>inducción</strong>, que va de los casos particulares a las leyes generales. No basta con reunir ejemplos favorables. Hay que comparar los casos en que un fenómeno aparece con aquellos en que falta, e ir descartando explicaciones. Bacon compara al buen investigador con la abeja, que recoge el material de las flores y lo transforma. La hormiga, en cambio, solo acumula, y la araña lo saca todo de sí misma.</p>
 <p>Su confianza en la experiencia anuncia el empirismo. Concedió, sin embargo, poca importancia a las matemáticas y a las hipótesis, que resultaron decisivas en el trabajo de Galileo y de Newton.</p>
 <details><summary>Francis Bacon y la inducción</summary><p>Bacon quiso que la ciencia mejorara la vida humana. Propuso eliminar los prejuicios, o ídolos, y avanzar por inducción desde los casos particulares, aunque no vio la importancia que tendrían las matemáticas.</p></details>
-<h2 id="apartado-4">Newton y la nueva imagen del mundo</h2>
+</section>
+<section id="apartado-4"><small>Capítulo 04</small><h2>Newton y la nueva imagen del mundo</h2>
 <p><strong>Isaac Newton</strong> (1642-1727) reunió los resultados anteriores en una sola teoría. En los <em>Principios matemáticos de la filosofía natural</em>, de 1687, formuló las leyes del movimiento y la <strong>ley de la gravitación universal</strong>. Según esta última, todos los cuerpos se atraen con una fuerza que depende de sus masas y de la distancia que los separa. La misma fuerza hace caer una manzana y mantiene a la Luna en su órbita. Desaparecía así la división entre el cielo y la Tierra, porque en todo el universo rigen las mismas leyes.</p>
 <p>Newton podía calcular los efectos de la gravedad, pero reconoció que no conocía su causa. Prefirió no inventarla y escribió que él no fingía hipótesis, es decir, que no daba por buena una explicación que no pudiera derivarse de los fenómenos. Su manera de entender el método puede compararse con las anteriores:</p>
 <ul>
@@ -165,12 +179,34 @@ main#contenido-principal:focus { outline:none; }
 </ul>
 <p>De su física surgió una imagen nueva, el <strong>mecanicismo</strong>, que entiende la naturaleza como una gran máquina formada por materia en movimiento. Si todo sucede según leyes, quien conociera por completo el estado actual del universo podría calcular su futuro. Esta idea, llamada <strong>determinismo</strong>, la formularon con claridad algunos seguidores de Newton. Él creía que Dios había creado el orden del mundo y que seguía actuando en él.</p>
 <details><summary>Newton y la nueva imagen del mundo</summary><p>Newton explicó con las mismas leyes la caída de los cuerpos y el movimiento de los astros. El universo pasó a entenderse como una máquina regida por leyes matemáticas, en la que todo parecía estar determinado.</p></details>
-<h2 id="apartado-5">Valoración e influencia</h2>
+</section>
+<section id="apartado-5"><small>Capítulo 05</small><h2>Valoración e influencia</h2>
 <p>La nueva ciencia dio a la filosofía un modelo de conocimiento seguro y, al mismo tiempo, varios problemas. El primero es el de la certeza. Si durante siglos se había creído algo tan evidente como que el Sol se mueve, los sentidos y la tradición podían engañar también en otras cosas. Descartes buscará por ello una verdad de la que no se pueda dudar.</p>
 <p>El segundo es el del método. Los racionalistas tomaron como modelo las matemáticas, y los empiristas, la experiencia. Galileo y Newton habían utilizado las dos, y Kant intentará explicar cómo es posible esa unión.</p>
 <p>El tercero afecta al ser humano. En un mundo que funciona como una máquina es difícil encontrar un lugar para la libertad, y tampoco se ve qué sentido tiene la vida si la naturaleza no persigue ningún fin. Para Aristóteles, conocer una cosa era conocer también su finalidad. La física moderna explica cómo ocurren los hechos, pero no dice para qué vivimos ni qué debemos hacer.</p>
 <p>La expresión «revolución científica» tiene también sus límites. Algunos historiadores recuerdan que el cambio fue lento y que se apoyó en trabajos medievales e islámicos. Sus protagonistas no separaban la ciencia de la religión como lo hacemos hoy, y Kepler practicó la astrología y Newton la alquimia.</p>
 <p>La confianza en el dominio de la naturaleza, que Bacon veía como una promesa, se ha discutido mucho después, sobre todo por sus consecuencias para el medio ambiente. En el siglo XX, la física de Einstein y la mecánica cuántica corrigieron además la de Newton, que sigue siendo válida en la mayoría de los casos.</p>
-<details><summary>Valoración e influencia</summary><p>La revolución científica ofreció a la filosofía un modelo de saber y le planteó tres problemas, la certeza, el método y la libertad. Descartes empezará por el primero, buscando un fundamento que resista cualquier duda.</p></details></article></div>
+<details><summary>Valoración e influencia</summary><p>La revolución científica ofreció a la filosofía un modelo de saber y le planteó tres problemas, la certeza, el método y la libertad. Descartes empezará por el primero, buscando un fundamento que resista cualquier duda.</p></details>
+</section></article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-17.html"><span>← Anterior</span>17. Maquiavelo</a><a rel="next" href="descartes.html"><span>Siguiente →</span>19. Descartes</a></nav>
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>

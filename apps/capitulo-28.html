@@ -55,12 +55,22 @@ small{letter-spacing:.09em;text-transform:uppercase}
 .hero>div:last-child{min-width:0}
 h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere;text-wrap:balance}
 .estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside a{display:block;padding:7px 0}
-article{font:1rem/1.72 Georgia,serif}
-h2,h3{font-weight:400;line-height:1.2;color:var(--green)}
-details{padding:16px;background:#f4ecd9;border-radius:12px}
+aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
+aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
+aside a:hover,aside [aria-current],.word{background:var(--soft)}
+.word{margin-top:12px}.word:hover{text-decoration:underline}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+h2{font-size:1.9rem;margin:6px 0 18px}
+h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
+details{background:#f4ecd9;margin:16px 0}
+#indice{margin-bottom:20px}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
@@ -69,8 +79,8 @@ summary{cursor:pointer}
  .retratos{flex-basis:min(22%,146px)}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}}
-@media print{header,.back,aside{display:none}.layout{display:block}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -85,7 +95,7 @@ summary{cursor:pointer}
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style></head>
-<body>
+<body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
@@ -94,13 +104,14 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
 <div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/olympe-de-gouges.webp" alt="Olympe de Gouges"></span></div><div><small>Capítulo 28 · III. Filosofía moderna</small><h1>Las filósofas modernas y los derechos de las mujeres</h1></div></div>
-<div class="layout"><aside><nav aria-label="Índice del capítulo"><a href="#apartado-0">La querella de las mujeres</a><a href="#apartado-1">Las filósofas del siglo XVII</a><a href="#apartado-2">Poulain de la Barre: la mente no tiene sexo</a><a href="#apartado-3">Olympe de Gouges: los derechos de la mujer</a><a href="#apartado-4">Comparación entre los autores</a><a href="#apartado-5">Valoración e influencia</a></nav></aside><article><h2 id="apartado-0">La querella de las mujeres</h2>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · La querella de las mujeres</a><a href="#apartado-1">01 · Las filósofas del siglo XVII</a><a href="#apartado-2">02 · Poulain de la Barre: la mente no tiene sexo</a><a href="#apartado-3">03 · Olympe de Gouges: los derechos de la mujer</a><a href="#apartado-4">04 · Comparación entre los autores</a><a href="#apartado-5">05 · Valoración e influencia</a></nav><a class="word" href="word/capitulo-28.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>La querella de las mujeres</h2>
 <p>Durante siglos se dio por supuesto que las mujeres eran inferiores a los hombres. Aristóteles había afirmado que por naturaleza deben obedecer, y muchos teólogos añadieron que Eva era la culpable del pecado. Las mujeres no podían estudiar en las universidades, y la mayoría de las leyes las sometían al padre o al marido.</p>
 <p>Desde finales de la Edad Media, algunas autoras y algunos autores discutieron esa creencia. El debate, que se extendió por Europa hasta el siglo XVIII, se conoce como la <strong>querella de las mujeres</strong>. En él se preguntaba si ellas tienen la misma capacidad que los hombres y qué educación debían recibir.</p>
 <p>Una de sus iniciadoras fue <strong>Christine de Pizan</strong> (1364-1430), que nació en Venecia y vivió en Francia. Cuando quedó viuda, mantuvo a su familia con lo que ganaba como escritora. En <strong><em>La ciudad de las damas</em></strong> (1405) imagina una ciudad construida para proteger a las mujeres de las calumnias, y la llena de reinas, sabias y santas. Estos ejemplos muestran que las mujeres han sido capaces de gobernar y de crear conocimiento. Si las niñas fueran a la escuela como los niños, añade, aprenderían tan bien como ellos.</p>
 <p>Pizan defiende a las mujeres con ejemplos de la historia, pero todavía no pide que cambien las leyes. En los siglos siguientes, la defensa se apoyará en la razón y, más tarde, en los derechos.</p>
 <details><summary>La querella de las mujeres</summary><p>La querella de las mujeres fue un largo debate europeo sobre su capacidad y su educación. Christine de Pizan respondió a las calumnias con ejemplos de mujeres valiosas, y atribuyó su ignorancia a la falta de enseñanza.</p></details>
-<h2 id="apartado-1">Las filósofas del siglo XVII</h2>
+</section>
+<section id="apartado-1"><small>Capítulo 01</small><h2>Las filósofas del siglo XVII</h2>
 <p>En el siglo XVII las universidades seguían cerradas, pero la nueva filosofía se discutía también en cartas, salones y libros escritos en lenguas modernas. Algunas mujeres, casi siempre nobles, pudieron participar así en los grandes debates de su época. No se ocuparon solo de la situación de su sexo, sino también de la materia, el alma y el conocimiento.</p>
 <h3>Isabel de Bohemia</h3>
 <p>La princesa <strong>Isabel de Bohemia</strong> (1618-1680) mantuvo durante años una correspondencia con Descartes. En ella planteó una de las mejores objeciones a su filosofía. Si el alma no tiene extensión, no puede tocar el cuerpo, y no se entiende cómo consigue moverlo. Descartes no llegó a darle una respuesta convincente, y el problema de la unión del alma y el cuerpo ocupó a los racionalistas posteriores.</p>
@@ -109,7 +120,8 @@ main#contenido-principal:focus { outline:none; }
 <p>Su filosofía es un <strong>materialismo</strong>, porque sostiene que todo lo que existe en la naturaleza es material, incluida la mente humana. Se opone por ello al dualismo de Descartes. Rechaza también el mecanicismo, según el cual los cuerpos son piezas inertes que se mueven cuando otras las empujan. Para Cavendish, la <strong>materia</strong> está viva, se mueve por sí misma y posee sensibilidad y razón en distintos grados. Solo así se explica el orden que vemos en los animales y en las plantas.</p>
 <p>De esta idea se sigue una crítica al orgullo humano. Si toda la naturaleza conoce a su manera, no somos dueños de un mundo de máquinas, sino una parte de él. Cavendish desconfiaba asimismo de quienes creían que los microscopios revelarían la verdad de las cosas, pues los instrumentos muestran la superficie de los cuerpos y pueden deformarla.</p>
 <details><summary>Las filósofas del siglo XVII</summary><p>Isabel de Bohemia mostró la dificultad de explicar la unión del alma y el cuerpo en Descartes. Margaret Cavendish rechazó el dualismo y el mecanicismo, y defendió una naturaleza material, viva y capaz de conocer.</p></details>
-<h2 id="apartado-2">Poulain de la Barre: la mente no tiene sexo</h2>
+</section>
+<section id="apartado-2"><small>Capítulo 02</small><h2>Poulain de la Barre: la mente no tiene sexo</h2>
 <p>El francés <strong>François Poulain de la Barre</strong> (1648-1723) no fue una filósofa, sino un sacerdote que acabó haciéndose protestante. Ocupa un lugar importante en esta historia porque aplicó el método de Descartes a la desigualdad entre los sexos. En <strong><em>De la igualdad de los dos sexos</em></strong> (1673) somete a examen la creencia en la inferioridad de las mujeres, y concluye que es un <strong>prejuicio</strong>. Está tan extendida que nadie se ha molestado en probarla.</p>
 <p>Sus razones principales son tres:</p>
 <ul>
@@ -124,7 +136,8 @@ main#contenido-principal:focus { outline:none; }
 <p>Poulain advierte que hay que desconfiar de lo que los hombres han escrito sobre las mujeres, porque son a la vez jueces y parte interesada. Simone de Beauvoir pondrá esta frase al comienzo de <em>El segundo sexo</em>.</p>
 <p>En Inglaterra, <strong>Mary Astell</strong> (1666-1731) utilizó también las ideas de Descartes para pedir una educación superior femenina. A los defensores de la libertad política les hizo una pregunta incómoda, por qué las mujeres nacen esclavas si todos los hombres nacen libres.</p>
 <details><summary>Poulain de la Barre: la mente no tiene sexo</summary><p>Poulain de la Barre aplicó la duda cartesiana a la inferioridad de las mujeres y concluyó que era un prejuicio. La mente no tiene sexo, y las diferencias proceden de la educación y de la costumbre.</p></details>
-<h2 id="apartado-3">Olympe de Gouges: los derechos de la mujer</h2>
+</section>
+<section id="apartado-3"><small>Capítulo 03</small><h2>Olympe de Gouges: los derechos de la mujer</h2>
 <p><strong>Olympe de Gouges</strong> (1748-1793), cuyo verdadero nombre era Marie Gouze, nació en Montauban, en el sur de Francia. La casaron muy joven y contra su voluntad, y enviudó pronto. Se trasladó a París, donde escribió obras de teatro y folletos políticos. En una de sus obras denunció la <strong>esclavitud</strong> de los negros en las colonias, y propuso también medidas en favor de los pobres y de los hijos nacidos fuera del matrimonio.</p>
 <p>La Declaración de 1789 había proclamado los derechos del hombre y del ciudadano, pero las mujeres no podían votar ni ocupar cargos públicos. De Gouges respondió en 1791 con la <strong><em>Declaración de los Derechos de la Mujer y de la Ciudadana</em></strong>. Sigue el texto de 1789 artículo por artículo y lo modifica para incluir a las mujeres, con lo que deja a la vista a quién se había excluido.</p>
 <p>Sus ideas principales son las siguientes:</p>
@@ -140,7 +153,8 @@ main#contenido-principal:focus { outline:none; }
 <p>El texto termina con un modelo de contrato entre el hombre y la mujer que sustituye al matrimonio tradicional. Los dos comparten los bienes y reconocen a sus hijos, sean o no legítimos.</p>
 <p>De Gouges era partidaria de una monarquía limitada por la ley, y criticó la violencia de Robespierre. En 1793 fue detenida por un cartel en el que pedía que los franceses eligieran su forma de gobierno, y murió en la guillotina. Aquel mismo año se prohibieron los clubes políticos de mujeres.</p>
 <details><summary>Olympe de Gouges: los derechos de la mujer</summary><p>Olympe de Gouges reescribió la Declaración de 1789 para mostrar que sus derechos no eran universales. Reclamó para las mujeres la igualdad ante la ley y la participación política, y murió guillotinada por sus opiniones.</p></details>
-<h2 id="apartado-4">Comparación entre los autores</h2>
+</section>
+<section id="apartado-4"><small>Capítulo 04</small><h2>Comparación entre los autores</h2>
 <ul>
 <li><strong>Christine de Pizan</strong> defiende el valor de las mujeres con ejemplos de la historia.</li>
 </ul>
@@ -154,10 +168,32 @@ main#contenido-principal:focus { outline:none; }
 <li><strong>Olympe de Gouges</strong> convierte la igualdad en una exigencia de derechos políticos.</li>
 </ul>
 <details><summary>Comparación entre los autores</summary><p>El debate pasó de defender el mérito de las mujeres a demostrar su igual capacidad, y de ahí a reclamar los mismos derechos. En cada paso se utilizó la filosofía de la época contra sus propios prejuicios.</p></details>
-<h2 id="apartado-5">Valoración e influencia</h2>
+</section>
+<section id="apartado-5"><small>Capítulo 05</small><h2>Valoración e influencia</h2>
 <p>La historia de la filosofía ha olvidado durante mucho tiempo a estas autoras, y sus obras apenas se leyeron hasta el siglo XX. Recuperarlas permite conocer mejor los debates de la Edad Moderna, porque las objeciones de Isabel de Bohemia o el materialismo de Cavendish forman parte de la discusión sobre Descartes.</p>
 <p>Sus propuestas tienen también límites. Casi todas pertenecían a grupos privilegiados, y el acceso al saber que consiguieron no cambió la vida de las demás mujeres. Pizan aceptaba la jerarquía social de su época, y Astell, que criticaba el poder de los maridos, defendía el de los reyes. A Poulain se le puede objetar que probar la igualdad de las mentes no basta para cambiar las leyes que mantienen la desigualdad.</p>
 <p>De Gouges dio ese paso, aunque su Declaración tuvo poca repercusión en su momento. Las francesas no pudieron votar hasta 1944. Su argumento, sin embargo, ha seguido utilizándose, porque unos derechos que excluyen a la mitad de la humanidad no pueden llamarse universales. Mary Wollstonecraft lo desarrolló en Inglaterra un año después, y puso el acento en la educación.</p>
-<details><summary>Valoración e influencia</summary><p>Estas autoras y Poulain mostraron que la desigualdad entre los sexos no tenía base en la razón ni en la naturaleza. Sus ideas tardaron en cambiar las leyes, pero prepararon el feminismo de los siglos siguientes.</p></details></article></div>
+<details><summary>Valoración e influencia</summary><p>Estas autoras y Poulain mostraron que la desigualdad entre los sexos no tenía base en la razón ni en la naturaleza. Sus ideas tardaron en cambiar las leyes, pero prepararon el feminismo de los siglos siguientes.</p></details>
+</section></article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="rousseau.html"><span>← Anterior</span>27. Rousseau</a><a rel="next" href="mary-wollstonecraft.html"><span>Siguiente →</span>29. Mary Wollstonecraft</a></nav>
-</main></body></html>
+</main>
+<script>
+const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
+if(lectura){
+function actualizar(){
+ let i=0;
+ Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const a=indice.children[i];
+ if(!a.hasAttribute('aria-current')){
+  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  a.setAttribute('aria-current','location');
+  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ }
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+</script></body></html>
