@@ -144,10 +144,6 @@ main#contenido-principal:focus { outline:none; }
 </header>
 <main id="contenido-principal" tabindex="-1">
   <aside class="controls" aria-label="Navegación por los conceptos">
-    <form class="field search" role="search">
-      <label for="query">Buscar en todo el banco</label>
-      <input id="query" type="search" placeholder="Concepto, autor o definición" autocomplete="off">
-    </form>
     <div class="field topic-field">
       <span class="field-label" id="topic-label">Tema</span>
       <details class="topic-picker" id="topic-picker">
@@ -159,6 +155,10 @@ main#contenido-principal:focus { outline:none; }
         Solo los pendientes de estudiar
       </label>
     </div>
+    <form class="field search" role="search">
+      <label for="query">Buscar en todo el banco</label>
+      <input id="query" type="search" placeholder="Concepto, autor o definición" autocomplete="off">
+    </form>
     <div class="practice-tools">
       <span id="result-count" aria-live="polite"></span>
       <button class="action" id="random" type="button">Concepto al azar</button>

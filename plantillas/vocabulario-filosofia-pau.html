@@ -99,10 +99,6 @@ summary { cursor:pointer; font-weight:650; }
 </header>
 <main>
   <aside class="controls" aria-label="Navegación por los conceptos">
-    <form class="field search" role="search">
-      <label for="query">Buscar en todo el banco</label>
-      <input id="query" type="search" placeholder="<!--SI primero-->Concepto o definición<!--SINO primero-->Concepto, autor o definición<!--FIN primero-->" autocomplete="off">
-    </form>
     <div class="field topic-field">
       <span class="field-label" id="topic-label">{{GRUPO}}</span>
       <details class="topic-picker" id="topic-picker">
@@ -114,6 +110,10 @@ summary { cursor:pointer; font-weight:650; }
         Solo los pendientes de estudiar
       </label>
     </div>
+    <form class="field search" role="search">
+      <label for="query">Buscar en todo el banco</label>
+      <input id="query" type="search" placeholder="<!--SI primero-->Concepto o definición<!--SINO primero-->Concepto, autor o definición<!--FIN primero-->" autocomplete="off">
+    </form>
     <div class="practice-tools">
       <span id="result-count" aria-live="polite"></span>
       <button class="action" id="random" type="button">Concepto al azar</button>

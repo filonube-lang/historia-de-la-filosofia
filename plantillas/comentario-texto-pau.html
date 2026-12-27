@@ -108,10 +108,6 @@ summary { cursor:pointer; font-weight:650; }
 </header>
 <main>
   <aside class="controls" aria-label="Navegación por los textos">
-    <form class="field search" role="search">
-      <label for="query">Buscar en todo el banco</label>
-      <input id="query" type="search" placeholder="Fragmento, autor, obra o número" autocomplete="off">
-    </form>
     <div class="field topic-field">
       <span class="field-label" id="topic-label">{{GRUPO}}</span>
       <details class="topic-picker" id="topic-picker">
@@ -127,6 +123,10 @@ summary { cursor:pointer; font-weight:650; }
         Solo los pendientes
       </label>
     </div>
+    <form class="field search" role="search">
+      <label for="query">Buscar en todo el banco</label>
+      <input id="query" type="search" placeholder="Fragmento, autor, obra o número" autocomplete="off">
+    </form>
     <div class="practice-tools">
       <span id="result-count" aria-live="polite"></span>
       <button class="action" id="random" type="button">Texto al azar</button>

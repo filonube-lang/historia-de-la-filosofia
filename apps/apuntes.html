@@ -151,19 +151,19 @@ main#contenido-principal:focus { outline:none; }
 </header>
 <main id="contenido-principal" tabindex="-1">
   <aside class="controls" aria-label="Navegación por el contenido">
-    <form class="field" role="search" id="search-form">
-      <label for="query">Buscar en todo el banco</label>
-      <input id="query" type="search" placeholder="Tema, autor o palabra clave" autocomplete="off">
-    </form>
     <div class="field">
       <label for="topic">Tema</label>
       <select id="topic"></select>
     </div>
-    <div class="resources" id="resources" hidden></div>
     <details class="topic-index" id="topic-index" hidden>
       <summary>Índice del tema</summary>
       <nav id="outline" aria-label="Índice del tema"></nav>
     </details>
+    <div class="resources" id="resources" hidden></div>
+    <form class="field" role="search" id="search-form">
+      <label for="query">Buscar en todo el banco</label>
+      <input id="query" type="search" placeholder="Tema, autor o palabra clave" autocomplete="off">
+    </form>
     <span id="result-count" aria-live="polite"></span>
     <div class="text-list" id="list" role="group" aria-label="Contenido del tema"></div>
   </aside>
