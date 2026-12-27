@@ -82,9 +82,23 @@ h2 a:hover { text-decoration-color:currentColor; }
 #cronologia{display:block;width:100%;border:0;height:700px}
 #abrir{display:block;margin:10px 0}
 @media(max-width:740px){#recursos:not([hidden]){flex-direction:row;flex-wrap:wrap;margin:2px 0;width:100%;gap:4px 16px}}
+
+.salto-contenido {
+  position:fixed; z-index:10000; left:1rem; top:1rem;
+  padding:.65rem 1rem; background:#fffefa; color:#17372e;
+  font:600 1rem/1.5 "Segoe UI",sans-serif;
+}
+.salto-contenido:not(:focus) { clip-path:inset(50%); pointer-events:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible:not(main) {
+  outline:3px solid #134f45 !important; outline-offset:2px;
+  box-shadow:0 0 0 6px #fffefa;
+}
+main#contenido-principal:focus { outline:none; }
+@media print { .salto-contenido { display:none; } }
 </style>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead">
   <h1><span class="topic" id="number">Materiales multimedia</span> <span id="title"></span></h1>
   <nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
@@ -93,7 +107,7 @@ h2 a:hover { text-decoration-color:currentColor; }
       <a class="action" href="redacciones.html">Redacción</a>
       <a class="action" href="../index.html">← Inicio</a></nav>
 </div></header>
-<main>
+<main id="contenido-principal" tabindex="-1">
   <aside>
     <label for="topic">Tema</label>
     <select id="topic"></select>

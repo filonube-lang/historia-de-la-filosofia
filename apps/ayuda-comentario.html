@@ -73,9 +73,23 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
   .help-content table { font-size:.875rem; }
   .help-content th, .help-content td { padding:.5em .3em; }
 }
+
+.salto-contenido {
+  position:fixed; z-index:10000; left:1rem; top:1rem;
+  padding:.65rem 1rem; background:#fffefa; color:#17372e;
+  font:600 1rem/1.5 "Segoe UI",sans-serif;
+}
+.salto-contenido:not(:focus) { clip-path:inset(50%); pointer-events:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible:not(main) {
+  outline:3px solid #134f45 !important; outline-offset:2px;
+  box-shadow:0 0 0 6px #fffefa;
+}
+main#contenido-principal:focus { outline:none; }
+@media print { .salto-contenido { display:none; } }
 </style>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header>
   <div class="masthead">
     <h1>Ayuda para el comentario</h1>
@@ -89,7 +103,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
     </nav>
   </div>
 </header>
-<main class="help-page">
+<main class="help-page" id="contenido-principal" tabindex="-1">
   <div class="help-content">
       <nav class="sumario" aria-label="Apartados de la guía">
         <a class="action" href="#tema">1.1. Asunto, tema o problema</a>

@@ -48,9 +48,23 @@ details p{margin:16px 20px}
 .volver{display:inline-block;margin-top:14px;font-weight:600}
 @media print{nav,.volver{display:none!important}.masthead,main{padding:0}header,body,summary{background:white;color:black}
 details{border:none}details p,summary{margin:8px 0;padding:0}summary{break-after:avoid}.criterio{break-inside:avoid}}
+
+.salto-contenido {
+  position:fixed; z-index:10000; left:1rem; top:1rem;
+  padding:.65rem 1rem; background:#fffefa; color:#17372e;
+  font:600 1rem/1.5 "Segoe UI",sans-serif;
+}
+.salto-contenido:not(:focus) { clip-path:inset(50%); pointer-events:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible:not(main) {
+  outline:3px solid #134f45 !important; outline-offset:2px;
+  box-shadow:0 0 0 6px #fffefa;
+}
+main#contenido-principal:focus { outline:none; }
+@media print { .salto-contenido { display:none; } }
 </style>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead">
   <h1>Cómo se define un concepto</h1>
   <nav class="nav-links" aria-label="Navegación">
@@ -61,7 +75,7 @@ details{border:none}details p,summary{margin:8px 0;padding:0}summary{break-after
       <a class="action" href="../index.html">← Inicio</a>
   </nav>
 </div></header>
-<main>
+<main id="contenido-principal" tabindex="-1">
 <p>Definir un concepto es explicar qué significa y qué lo distingue de otros conceptos cercanos. Empieza por una frase clara y después muestra cómo se utiliza. Vamos a probarlo con la palabra «mito».</p>
 <nav class="indice" aria-label="Apartados de la guía"><a href="#paso-1">1. Elegir la categoría</a>
 <a href="#paso-2">2. Buscar los rasgos distintivos</a>

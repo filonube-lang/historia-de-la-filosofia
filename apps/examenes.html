@@ -52,9 +52,23 @@ li:last-child { border-bottom:0; }
 .titulo a:hover { text-decoration-color:currentColor; }
 .descripcion { font:1rem/1.6 Georgia,serif; color:var(--muted); margin-top:4px; }
 .meta { font-size:var(--small); color:var(--muted); margin-top:4px; }
+
+.salto-contenido {
+  position:fixed; z-index:10000; left:1rem; top:1rem;
+  padding:.65rem 1rem; background:#fffefa; color:#17372e;
+  font:600 1rem/1.5 "Segoe UI",sans-serif;
+}
+.salto-contenido:not(:focus) { clip-path:inset(50%); pointer-events:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible:not(main) {
+  outline:3px solid #134f45 !important; outline-offset:2px;
+  box-shadow:0 0 0 6px #fffefa;
+}
+main#contenido-principal:focus { outline:none; }
+@media print { .salto-contenido { display:none; } }
 </style>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead">
   <h1><span class="topic">Prueba de Acceso a la Universidad</span>Exámenes de años anteriores</h1>
   <nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
@@ -63,7 +77,7 @@ li:last-child { border-bottom:0; }
       <a class="action" href="redacciones.html">Redacción</a>
       <a class="action" href="../index.html">← Inicio</a></nav>
 </div></header>
-<main>
+<main id="contenido-principal" tabindex="-1">
 <p class="intro">Enunciados oficiales de la PAU de Historia de la Filosofía en la Comunitat Valenciana. Cada PDF incluye el examen en valenciano y en castellano.</p>
 <section>
 <h2>2026</h2>

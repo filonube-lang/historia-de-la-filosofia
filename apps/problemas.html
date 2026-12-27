@@ -115,10 +115,24 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
+
+.salto-contenido {
+  position:fixed; z-index:10000; left:1rem; top:1rem;
+  padding:.65rem 1rem; background:#fffefa; color:#17372e;
+  font:600 1rem/1.5 "Segoe UI",sans-serif;
+}
+.salto-contenido:not(:focus) { clip-path:inset(50%); pointer-events:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible:not(main) {
+  outline:3px solid #134f45 !important; outline-offset:2px;
+  box-shadow:0 0 0 6px #fffefa;
+}
+main#contenido-principal:focus { outline:none; }
+@media print { .salto-contenido { display:none; } }
 </style></head>
 <body><div id="progreso"></div>
+<a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong><span></span>Problemas de <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html" aria-current="page">Apuntes</a><a class="action" href="problemas-comentario.html">Comentario</a><a class="action" href="problemas-vocabulario.html">Vocabulario</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main>
+<main id="contenido-principal" tabindex="-1">
 <h1>Unidades</h1>
 <ol class="lista">
 <li><a href="problemas-01.html"><span class="n">1</span><b>Qué es la filosofía</b><span class="d">Qué la distingue de otros saberes, sus ramas, su historia y su utilidad.</span></a></li>

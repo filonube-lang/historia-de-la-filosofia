@@ -122,9 +122,23 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 #questions .incorrect { border-color:#ad5939; }
 #questions h3 { font:1.2rem/1.35 Georgia,serif; margin:8px 0; }
 #questions section p { font:1rem/1.72 Georgia,serif; margin-top:.55em; }
+
+.salto-contenido {
+  position:fixed; z-index:10000; left:1rem; top:1rem;
+  padding:.65rem 1rem; background:#fffefa; color:#17372e;
+  font:600 1rem/1.5 "Segoe UI",sans-serif;
+}
+.salto-contenido:not(:focus) { clip-path:inset(50%); pointer-events:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible:not(main) {
+  outline:3px solid #134f45 !important; outline-offset:2px;
+  box-shadow:0 0 0 6px #fffefa;
+}
+main#contenido-principal:focus { outline:none; }
+@media print { .salto-contenido { display:none; } }
 </style>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header>
   <div class="masthead">
     <h1>Redacción y actualidad PAU</h1>
@@ -136,7 +150,7 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
       <a class="action" href="../index.html">← Inicio</a></nav>
   </div>
 </header>
-<main>
+<main id="contenido-principal" tabindex="-1">
   <aside class="controls" aria-label="Navegación por el contenido">
     <form class="field" role="search" id="search-form">
       <label for="query">Buscar en todo el banco</label>

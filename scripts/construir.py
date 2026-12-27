@@ -35,8 +35,9 @@ import json
 import re
 import sys
 from pathlib import Path
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import quote, urlsplit
 
+from validaciones import comprobar_enlaces, comprobar_recursos
 from apuntes_word import exportar, exportar_autor, exportar_unidad
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -346,10 +347,22 @@ def vista_previa(ruta, texto):
     return texto[:titulo.end()] + etiquetas + texto[titulo.end():]
 
 
+def accesibilidad(texto):
+    # Las actividades usan el fragmento de la URL para conservar la selección.
+    salto = ('<a class="salto-contenido" href="#contenido-principal" '
+             'onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">'
+             'Saltar al contenido</a>')
+    css = leer(RAIZ / "plantillas/accesibilidad.css")
+    texto = texto.replace("</style>", "\n" + css + "</style>", 1)
+    texto = texto.replace("<header>", salto + "\n<header>", 1)
+    return texto.replace("<main>", '<main id="contenido-principal" tabindex="-1">', 1)
+
+
 def guardar(ruta, nuevo):
     nombre = ruta.relative_to(RAIZ)
     if ruta.suffix == ".html" and ruta.parent in (RAIZ, RAIZ / "apps"):
         nuevo = vista_previa(ruta, nuevo)
+        nuevo = accesibilidad(nuevo)
     if not ruta.exists() or ruta.read_text(encoding="utf-8") != nuevo:
         ruta.write_text(nuevo, encoding="utf-8")
         print(f"  actualizado: {nombre}")
@@ -1036,33 +1049,6 @@ def construir_autores(cronologia, temas):
     return enlaces
 
 
-def comprobar_enlaces():
-    """Avisa si una página enlaza un archivo de la web que no existe. No comprueba las páginas externas."""
-    paginas = [RAIZ / "index.html", *sorted((RAIZ / "apps").rglob("*.html")),
-               *sorted((CONTENIDO / "esquemas").rglob("*.html"))]
-    comprobados = 0
-    for pagina in paginas:
-        original = pagina.read_text(encoding="utf-8")
-        con_programa = "<script" in original  # sus apartados pueden crearse al abrir la página
-        texto = re.sub(r"<(script|style)\b.*?</\1>", "", original, flags=re.S | re.I)
-        ids = set(re.findall(r'\bid="([^"]+)"', texto))
-        enlaces = {html.unescape(e) for e in re.findall(r'<[^>]*?\s(?:href|src)="([^"]*)"', texto)}
-        for enlace in sorted(enlaces):
-            partes = urlsplit(enlace)
-            if partes.scheme or partes.netloc:
-                continue
-            comprobados += 1
-            if partes.path:
-                # Se compara nombre a nombre: en la web importan las mayúsculas, aunque Windows no las distinga.
-                destino = (pagina.parent / unquote(partes.path)).resolve()
-                if not destino.exists() or (nombre := Path(unquote(partes.path)).name) not in ("", "..") and \
-                        nombre not in {f.name for f in destino.parent.iterdir()}:
-                    error(pagina, None, f"enlace roto a «{unquote(partes.path)}»")
-            elif partes.fragment and not con_programa and unquote(partes.fragment) not in ids:
-                error(pagina, None, f"no existe el apartado «#{partes.fragment}»")
-    print(f"{comprobados} enlaces internos comprobados en {len(paginas)} páginas")
-
-
 def main():
     temas = leer_temas()
     titulos_multimedia, videos = leer_videos(temas)
@@ -1186,9 +1172,10 @@ def main():
         sys.exit(1)
 
     exportar(RAIZ / "apps" / "word", temas, titulos, apuntes)
-    comprobar_enlaces()
+    comprobar_enlaces(RAIZ, error, temas, tests)
+    comprobar_recursos(RAIZ, error, temas, mapas, mapas_problemas, presentaciones, presentaciones_problemas)
     if errores:
-        print("Hay enlaces que no llevan a ningún sitio. Corrígelos antes de publicar:\n", file=sys.stderr)
+        print("Hay errores de navegación o de recursos. Corrígelos antes de publicar:\n", file=sys.stderr)
         print("\n".join(errores), file=sys.stderr)
         sys.exit(1)
 

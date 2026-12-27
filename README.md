@@ -63,6 +63,16 @@ Para probarlo en el ordenador: `python3 scripts/construir.py` (solo necesita Pyt
 Al terminar, el generador comprueba los enlaces entre páginas y archivos de la web. Si alguno está roto, lo indica y la
 automatización se detiene sin guardar las apps. No comprueba los enlaces a otras webs, como YouTube o SharePoint.
 
+## Accesibilidad y comprobaciones
+
+Pulsa Tab al abrir una página y después Intro para saltar al contenido sin cambiar el tema o ejercicio.
+Los estilos de foco están en `plantillas/accesibilidad.css`. Las cuatro guías manuales llevan una copia integrada.
+
+Al construir, `scripts/validaciones.py` revisa identificadores, enlaces HTML internos, rutas de tema y test,
+referencias a entradas y recursos generados (Word, mapas y presentaciones). No ejecuta JavaScript ni consulta
+servicios externos. Para comprobar los mapas, abre Esquemas, elige «Esquema interactivo» y vuelve al mismo
+tema de Apuntes. Prueba también el HTML suelto sin red. Los mapas incorporan las bibliotecas necesarias.
+
 ## Publicación
 
 Con GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root) la portada queda en

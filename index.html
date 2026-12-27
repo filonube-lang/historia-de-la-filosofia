@@ -65,9 +65,23 @@ small { position:static; display:block }
 .exam-links { display:flex; flex-wrap:wrap; gap:4px 24px; margin-top:18px }
 .exam-links a { color:#486058; font-size:.875rem; padding:6px 0; text-decoration-color:#98a99e; text-underline-offset:4px }
 .exam-links a:is(:hover,:focus-visible) { color:#17372e; text-decoration-color:currentColor }
+
+.salto-contenido {
+  position:fixed; z-index:10000; left:1rem; top:1rem;
+  padding:.65rem 1rem; background:#fffefa; color:#17372e;
+  font:600 1rem/1.5 "Segoe UI",sans-serif;
+}
+.salto-contenido:not(:focus) { clip-path:inset(50%); pointer-events:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible:not(main) {
+  outline:3px solid #134f45 !important; outline-offset:2px;
+  box-shadow:0 0 0 6px #fffefa;
+}
+main#contenido-principal:focus { outline:none; }
+@media print { .salto-contenido { display:none; } }
 </style>
 </head>
 <body>
+<a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="wrap"><div>
 <p class="label">PAU · Comunitat Valenciana</p>
 <h1>Historia de la <em>filosofía</em></h1></div>
@@ -77,7 +91,7 @@ small { position:static; display:block }
       <a class="action" href="apps/redacciones.html">Redacción</a>
       <a class="action" href="index.html" aria-current="page">← Inicio</a></nav>
 </div></header>
-<main>
+<main id="contenido-principal" tabindex="-1">
 <p class="label">Materiales de estudio</p>
 <nav aria-label="Materiales de estudio">
 <a href="apps/apuntes.html">
