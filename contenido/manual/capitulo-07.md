@@ -1,1 +1,1 @@
-# Las escuelas helenísticas y Roma
+# Escuelas helenísticas

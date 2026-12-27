@@ -7,11 +7,11 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 
 1. El nacimiento de la filosofía
 2. Los presocráticos
-3. Los sofistas y la Atenas democrática
+3. Los sofistas
 4. Sócrates
 5. Platón | platon
 6. Aristóteles | aristoteles
-7. Las escuelas helenísticas y Roma
+7. Escuelas helenísticas
 8. El neoplatonismo y la ciencia de Alejandría
 
 ## II. Filosofía medieval
