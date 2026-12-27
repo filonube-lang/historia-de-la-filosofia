@@ -380,7 +380,10 @@
     "fechas": "1904–1991"
   },
   "49": {
-    "retratos": []
+    "retratos": [
+      ["Gottlob Frege", "frege.png"],
+      ["Bertrand Russell", "russell.png"]
+    ]
   },
   "50": {
     "retratos": [
