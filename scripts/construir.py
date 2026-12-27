@@ -339,7 +339,9 @@ def vista_previa(ruta, texto):
         return texto
     datos = {"type": "website", "locale": "es_ES", "site_name": "Historia de la filosofía",
              "title": titulo[1].replace('"', "&quot;"), "description": descripcion[1],
-             "url": SITIO + quote(ruta.relative_to(RAIZ).as_posix()).removesuffix("index.html")}
+             "url": SITIO + quote(ruta.relative_to(RAIZ).as_posix()).removesuffix("index.html"),
+             "image": SITIO + "contenido/vista-previa.png", "image:width": "1200", "image:height": "630",
+             "image:alt": "Historia de la filosofía"}
     etiquetas = "".join(f'\n<meta property="og:{k}" content="{v}">' for k, v in datos.items())
     return texto[:titulo.end()] + etiquetas + texto[titulo.end():]
 

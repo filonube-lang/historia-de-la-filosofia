@@ -67,7 +67,8 @@ automatización se detiene sin guardar las apps. No comprueba los enlaces a otra
 
 Con GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root) la portada queda en
 `https://<usuario>.github.io/<repositorio>/`. Si cambia la dirección, actualiza `SITIO` en `scripts/construir.py` y las etiquetas
-`og:url` de las cuatro guías: es la dirección que se usa en la vista previa al compartir un enlace.
+`og:url` y `og:image` de las cuatro guías: es la dirección que se usa en la vista previa al compartir un enlace. La imagen
+de esa vista previa es `contenido/vista-previa.png`.
 
 ## Presentaciones, cronología y enlaces
 
