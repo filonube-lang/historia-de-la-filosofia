@@ -68,19 +68,15 @@ En política, Agustín escribió _La ciudad de Dios_ tras el saqueo de Roma del 
 
 En conjunto, Agustín no se limita a repetir a Platón: conserva la primacía de lo inteligible y la inmortalidad del alma, pero corrige el platonismo en la creación desde la nada, la iluminación, la voluntad, la gracia, el valor del cuerpo y el sentido lineal de la historia. La filosofía griega aporta los conceptos y la fe cristiana decide cómo se emplean.
 
-## 3. La filosofía medieval en un vistazo
-
-Con Agustín comienza la **filosofía medieval**, que abarca aproximadamente mil años hasta el Renacimiento. En los primeros siglos, tras la caída de Roma, el saber se conserva en monasterios y escuelas catedralicias. Boecio tradujo lógica aristotélica y comentó la _Isagoge_ de Porfirio, manteniendo vivo el problema de los universales. Más tarde, Anselmo de Canterbury resumió la confianza de la etapa agustiniana en su lema «creo para comprender».
-
-Entre los siglos XII y XIII el panorama cambió profundamente. En Toledo y otros enclaves se tradujeron al latín obras de Aristóteles y de comentaristas islámicos como Avicena y Averroes, mientras nacían las universidades y la **escolástica**, un método basado en plantear cuestiones, examinar objeciones y argumentar respuestas. La llegada de Aristóteles generó tensiones —por tesis como la eternidad del mundo— y llevó a prohibiciones en París en 1210 y condenas en 1270 y 1277. En ese contexto, **Tomás de Aquino** emprendió con Aristóteles una asimilación comparable a la de Agustín con Platón. Paralelamente, en el islam y el judaísmo, Averroes y Maimónides abordaban retos semejantes.
-
-En el siglo XIV, **Guillermo de Ockham** sometió a crítica rigurosa el alcance de las pruebas racionales sobre Dios. Al trazar límites más estrictos entre lo demostrable y lo creído, resquebrajó la síntesis escolástica y abrió paso a una filosofía cada vez más independiente de la teología.
-
-## 4. El problema de la fe y la razón
+## 3. El problema de la fe y la razón
 
 ### Planteamiento
 
-Los pensadores cristianos parten de que la verdad es una y Dios la ha revelado. La discusión gira en torno a qué puede lograr la razón humana frente a esa verdad. Como imagen orientativa, podemos imaginar la verdad como una cima y la fe y la razón como dos caminos: para Tertuliano la razón no lleva allí; para Agustín avanza guiada por la fe; para Tomás de Aquino ambos caminos llevan a la misma cima, aunque la fe llega más lejos; y para Ockham conducen a ámbitos distintos.
+Con Agustín se abre la **filosofía medieval**, un periodo de unos mil años en el que los pensadores cristianos parten de que la verdad es una y Dios la ha revelado. La discusión gira en torno a qué puede lograr la razón humana frente a esa verdad. Como imagen orientativa, podemos imaginar la verdad como una cima y la fe y la razón como dos caminos: para Tertuliano la razón no lleva allí; para Agustín avanza guiada por la fe; para Tomás de Aquino ambos caminos llevan a la misma cima, aunque la fe llega más lejos; y para Ockham conducen a ámbitos distintos.
+
+A lo largo de la Edad Media ese debate se fue transformando al ritmo de las instituciones y los textos disponibles. En los primeros siglos, tras la caída de Roma, el saber se conservó en monasterios y escuelas catedralicias: Boecio tradujo lógica aristotélica y comentó la _Isagoge_ de Porfirio, manteniendo vivo el problema de los universales, y Anselmo de Canterbury resumió la herencia agustiniana en su lema «creo para comprender».
+
+Entre los siglos XII y XIII, las traducciones de Aristóteles y de comentaristas islámicos como Avicena y Averroes —en Toledo y otros enclaves— coincidieron con el nacimiento de las universidades y de la **escolástica**, un método basado en plantear cuestiones, examinar objeciones y argumentar respuestas. La llegada de Aristóteles generó tensiones, como las prohibiciones de París en 1210 y las condenas de 1270 y 1277, pero también propició una gran síntesis en Tomás de Aquino, paralela a los retos que abordaron Averroes y Maimónides en el islam y el judaísmo. Ya en el siglo XIV, Guillermo de Ockham puso límites más estrictos a lo demostrable y abrió paso a una filosofía cada vez más independiente de la teología.
 
 ### Tertuliano
 
