@@ -52,7 +52,7 @@ Mill defiende por ello la **libertad de expresión** con argumentos utilitarista
 
 En él reclama para las mujeres el voto, el acceso a todas las profesiones y la igualdad ante la ley. No basta con que reciban una buena educación, ya que quien depende económicamente de otro no es libre. Pedía por ello que pudieran trabajar también después de casarse, un punto en el que fue más lejos que Mill.
 
-Mill recogió esta causa en _El sometimiento de las mujeres_ (1869). El dominio de un sexo sobre otro es injusto en sí mismo, y además impide el progreso, porque desaprovecha el talento de media humanidad. Lo que se llama **naturaleza femenina** es algo artificial, el resultado de una educación que reprime unas capacidades y estimula otras. No podemos saber cómo son las mujeres mientras no hayan sido libres. Como diputado, Mill presentó en el Parlamento la petición del voto femenino, que fue rechazada.
+Mill recogió esta causa en _El sometimiento de las mujeres_ (1869). El dominio de un sexo sobre otro es injusto en sí mismo, y además impide el progreso, porque desaprovecha el talento de media humanidad. Lo que se llama **naturaleza femenina** es algo artificial, el resultado de una educación que reprime unas capacidades y estimula otras. No podemos saber cómo son las mujeres mientras no hayan sido libres. Como diputado, Mill presentó en 1866 una petición a favor del voto femenino, y al año siguiente propuso incluirlo en la ley electoral, pero el Parlamento lo rechazó.
 
 > Harriet Taylor defendió el voto y el trabajo de las mujeres como condiciones de su libertad. Mill sostuvo después que su sometimiento es injusto y perjudica a todos, y que su supuesta naturaleza es un producto de la educación.
 

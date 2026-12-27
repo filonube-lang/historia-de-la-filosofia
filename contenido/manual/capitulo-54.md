@@ -4,7 +4,7 @@
 
 **Hannah Arendt** nació en 1906 cerca de Hannover, en Alemania, en una familia judía. Estudió Filosofía en Marburgo con Heidegger, con quien tuvo una relación amorosa, y se doctoró en Heidelberg con Jaspers, que fue su amigo durante toda la vida. Su tesis trataba del amor en Agustín de Hipona.
 
-En 1933 fue detenida unos días por la policía nazi y huyó a París, donde ayudó a otros refugiados judíos. Los franceses la internaron en 1940 en el campo de Gurs, del que logró escapar, y al año siguiente llegó a Nueva York. Vivió sin nacionalidad durante dieciocho años, hasta que en 1951 obtuvo la estadounidense. Enseñó en varias universidades y murió en 1975.
+En 1933 fue detenida unos días por la policía nazi y huyó a París, donde ayudó a otros refugiados judíos. Los franceses la internaron en 1940 en el campo de Gurs, del que logró escapar, y al año siguiente llegó a Nueva York. Vivió como apátrida desde que Alemania le retiró la nacionalidad, en 1937, hasta que en 1951 obtuvo la estadounidense. Enseñó en varias universidades y murió en 1975.
 
 No quería que la llamaran filósofa, porque pensaba que la filosofía había desconfiado siempre de la política. Se consideraba una teórica de la política, dedicada a comprender lo que había ocurrido. Sus obras más importantes son estas:
 

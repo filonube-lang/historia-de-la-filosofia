@@ -30,7 +30,7 @@ El prestigio de la ciencia creció todavía más con **Charles Darwin** (1809-18
 
 La teoría tuvo consecuencias filosóficas. Desde Aristóteles se consideraba que las especies eran fijas y que sus órganos existían para cumplir un fin. Darwin explicaba esa adaptación sin recurrir a un plan. El ser humano dejaba de ocupar un lugar aparte y se convertía en un resultado más de la evolución.
 
-Algunos autores, como Herbert Spencer, trasladaron estas ideas a la sociedad y justificaron con ellas la desigualdad entre ricos y pobres. Este uso, que se conoce como darwinismo social, confunde lo que ocurre en la naturaleza con lo que es justo.
+Algunos autores trasladaron estas ideas a la sociedad y justificaron con ellas la desigualdad entre ricos y pobres. Este uso, que se conoce como darwinismo social, confunde lo que ocurre en la naturaleza con lo que es justo. Suele atribuirse a Herbert Spencer, que habló de la «supervivencia de los más aptos», aunque hay especialistas que rechazan esa lectura.
 
 ## Importancia y límites
 

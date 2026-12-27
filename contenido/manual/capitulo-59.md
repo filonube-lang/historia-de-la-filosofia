@@ -28,7 +28,7 @@ Se le relacionó con el estructuralismo, aunque él rechazó la etiqueta. Más q
 
 - **El poder.** **_Vigilar y castigar_** (1975) y el primer volumen de la **_Historia de la sexualidad_** (1976).
 
-- **El sujeto.** Los volúmenes siguientes de esta última obra, publicados en 1984.
+- **El sujeto.** Los volúmenes segundo y tercero de esta última obra, publicados en 1984. El cuarto no apareció hasta 2018.
 
 > Foucault fue profesor en el Collège de France y participó en defensa de los presos y de los marginados. Rechazó que lo llamaran estructuralista, y su obra trata, por etapas, del saber, del poder y del sujeto.
 
