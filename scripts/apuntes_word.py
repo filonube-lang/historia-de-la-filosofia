@@ -166,7 +166,9 @@ def exportar_unidad(ruta, titulo, apartados):
 
 def exportar_autor(ruta, nombre, pregunta, apartados):
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    cuerpo = [parrafo(nombre, "Heading1"), parrafo(pregunta, unir=True)]
+    cuerpo = [parrafo(nombre, "Heading1")]
+    if pregunta:
+        cuerpo.append(parrafo(pregunta, unir=True))
     for apartado in apartados:
         for linea in apartado.splitlines():
             if linea.startswith("## "):

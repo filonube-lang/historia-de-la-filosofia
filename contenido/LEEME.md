@@ -259,7 +259,7 @@ El visor autónomo se construye con `plantillas/esquema.html`, `esquema.js`, `no
 
 Edita el archivo de cada autor en `contenido/autores/`. Su nombre coincide con el identificador de `contenido/linea-del-tiempo/autores.json`, donde se indican retrato, fechas y números de tema. Apuntes y la línea del tiempo enlazan al inicio de la página completa.
 
-La primera línea lleva `# Nombre` y la siguiente contiene la pregunta inicial. Cada `## Apartado` admite párrafos, subtítulos con `###` y un resumen final en una línea que empieza por `> `. El último renglón `Referencia | identificador` enlaza a la entrada correspondiente de la Stanford Encyclopedia of Philosophy.
+La primera línea lleva `# Nombre` y puede ir seguida de una pregunta inicial opcional. Cada `## Apartado` admite párrafos, subtítulos con `###` y un resumen final en una línea que empieza por `> `. El último renglón `Referencia | identificador` enlaza a la entrada correspondiente de la Stanford Encyclopedia of Philosophy.
 
 Las citas entre comillas son breves y llevan la obra y el lugar entre paréntesis. Si reproducen una edición, se indica el traductor. Las demás son versiones en castellano preparadas para esta web.
 

@@ -1,205 +1,337 @@
 # Aristóteles
 
-¿Cómo explicar este mundo sin recurrir a otro?
+## Vida y obras
 
-## El discípulo de Platón
+Aristóteles nació en el año 384 a. C. en Estagira, una ciudad griega situada al norte, cerca del reino de Macedonia, y por eso se le llama también «el Estagirita». Su padre, Nicómaco, era médico del rey macedonio Amintas. Es probable que en su familia naciera el interés por los seres vivos que conservó toda la vida.
 
-Aristóteles nació en el 384 a. C. en Estagira, una ciudad del norte de Grecia. Su padre era médico del rey de Macedonia, y es posible que de él procediera su interés por los seres vivos. A los diecisiete años se trasladó a Atenas para ingresar en la Academia de Platón, donde permaneció veinte años, hasta la muerte de su maestro en el 347 a. C.
+A los diecisiete años se trasladó a Atenas para estudiar en la Academia de Platón. Permaneció allí veinte años, primero como alumno y después también como investigador y profesor. Cuando Platón murió, hacia el 347 a. C., la dirección de la escuela pasó a su sobrino Espeusipo y Aristóteles dejó la ciudad.
 
-Después vivió en Aso y en la isla de Lesbos, donde estudió los animales y las plantas de la zona. En el 343 a. C. el rey Filipo de Macedonia le encargó la educación de su hijo, el futuro Alejandro Magno. Hacia el 335 a. C. regresó a Atenas y fundó su propia escuela, el Liceo. Cuando murió Alejandro, en el 323 a. C., los atenienses se volvieron contra todo lo relacionado con Macedonia. Aristóteles se retiró a Calcis, donde murió al año siguiente.
+Se instaló en Aso, en la costa de Asia Menor, donde gobernaba su amigo Hermias, y allí se casó con Pitias, pariente de este. Vivió después en la isla de Lesbos y dedicó buena parte de esos años a estudiar los animales. Hacia el 343 a. C. el rey Filipo de Macedonia lo llamó a su corte para que educara a su hijo Alejandro, que tenía trece años y sería conocido más tarde como Alejandro Magno.
 
-La filosofía de Aristóteles nace de una larga discusión con Platón. Compartía con él la convicción de que existe un conocimiento universal y necesario, y de que la razón puede alcanzarlo. Sin embargo, no aceptaba que para explicar el mundo en el que vivimos hubiera que suponer otro distinto. La tradición resumió su actitud en una frase: «Soy amigo de Platón, pero más amigo de la verdad». No aparece así en sus obras, pero recoge una idea de la _Ética a Nicómaco_ (I, 1096a).
+En el 335 a. C. regresó a Atenas y fundó su propia escuela, el **Liceo**, llamada así por estar junto a un recinto dedicado a Apolo Licio. A sus miembros se los conoció como **peripatéticos**, nombre relacionado con el paseo cubierto donde se reunían. En el Liceo se enseñaba y se investigaba sobre casi todas las materias, desde la lógica hasta la biología. Fue la etapa más productiva de su vida.
 
-Por ello, podemos acercarnos a su pensamiento partiendo de un problema metafísico. Si las Ideas no existen separadas de las cosas, ¿qué es lo verdaderamente real? De la respuesta que demos dependerá cómo entendamos el cambio, el ser humano, el conocimiento, la felicidad y la ciudad.
+Cuando Alejandro murió, en el 323 a. C., creció en Atenas la hostilidad hacia los macedonios. Aristóteles, que era extranjero y había estado muy unido a esa corte, fue acusado de impiedad y se marchó a Calcis, en la isla de Eubea. Se cuenta que lo hizo para que los atenienses no pecaran por segunda vez contra la filosofía, en alusión a la muerte de Sócrates. Murió en el 322 a. C., a los sesenta y dos años.
 
-> Aristóteles se formó durante veinte años en la Academia. Comparte con Platón la búsqueda de un saber universal, pero quiere explicar el mundo sensible sin recurrir a un mundo separado.
+Los diálogos que escribió para el público se han perdido, salvo algunos fragmentos. Las obras que conservamos proceden de sus cursos en la escuela y fueron ordenadas siglos después por Andrónico de Rodas, lo que explica que su estilo sea seco y a veces difícil. Las principales son estas:
 
-## Metafísica y ontología
+- **Lógica.** Los tratados reunidos con el nombre de _Órganon_, que significa «instrumento».
 
-¿Qué es lo real? Platón había respondido que las Ideas, realidades universales e inmutables de las que participan las cosas sensibles. Aristóteles considera que esta teoría crea más problemas de los que resuelve y le dirige varias críticas.
+- **Metafísica.** Los catorce libros de la _Metafísica_. El título, que no es suyo, significa «lo que va después de la física» y se debe al lugar que ocupaban en la colección.
 
-- Duplica la realidad. Queríamos explicar las cosas de este mundo y ahora tenemos que explicar también las de otro.
+- **Naturaleza.** La _Física_, _Acerca del cielo_, _Acerca del alma_ y varios tratados sobre los animales.
 
-- No aclara la relación entre los dos mundos. Decir que las cosas «participan» de las Ideas es, para Aristóteles, utilizar una metáfora poética.
+- **Ética y política.** La _Ética a Nicómaco_, la _Ética a Eudemo_ y la _Política_.
 
-- No explica el cambio. Si las Ideas son inmutables y están separadas de las cosas, ¿cómo pueden ser la causa de que algo nazca, crezca o se mueva?
+- **Arte y lenguaje.** La _Poética_ y la _Retórica_.
 
-La metafísica, que Aristóteles llama filosofía primera, estudia el ser en cuanto ser. Ahora bien, «el ser se dice de muchas maneras» (_Metafísica_, IV, 2). Decimos que un perro es, que es blanco y que está en el jardín, pero el perro, su color y el lugar que ocupa no existen del mismo modo. Para ordenar estos sentidos debemos distinguir entre sustancia y accidentes.
+> Aristóteles se formó durante veinte años en la Academia de Platón, fue preceptor de Alejandro Magno y fundó el Liceo en Atenas. Conservamos sobre todo los textos de sus cursos, que abarcan casi todos los saberes de su época.
 
-La sustancia es aquello que existe en sí mismo y no en otro. En sentido primario son sustancias los individuos concretos, como Sócrates o este perro. Los accidentes son las características que solo pueden existir en una sustancia. Nunca encontramos el color blanco por sí solo, sino algo que es blanco. Si el perro se ensucia deja de ser blanco y, sin embargo, sigue siendo el mismo perro.
+## La crítica a Platón
 
-Aristóteles llama categorías a los distintos modos de ser. La primera es la sustancia y las otras nueve son accidentes: cantidad, cualidad, relación, lugar, tiempo, situación, condición, acción y pasión.
+La filosofía de Aristóteles parte de la de su maestro. Los dos piensan que la ciencia busca lo universal, es decir, lo que tienen en común todas las cosas de una misma clase. También coinciden en que cada cosa tiene una esencia, aquello que la hace ser lo que es. El desacuerdo aparece al preguntar dónde está esa esencia.
 
-### ¿De qué está compuesta la sustancia?
+Platón la había situado en las Ideas, realidades eternas que existen separadas de las cosas sensibles. Aristóteles rechaza esa separación y reúne en la _Metafísica_ (I, 9) varias objeciones:
 
-Platón había planteado, no obstante, un problema verdadero. Dos perros son individuos diferentes y ambos son perros. Tiene que haber algo común que nos permita reconocerlos como tales. Aristóteles lo explica mediante el hilemorfismo, teoría según la cual las sustancias sensibles están compuestas de materia (_hýle_) y forma (_morphé_).
+- **Las Ideas duplican el problema.** Para explicar las cosas de este mundo, Platón añade otras tantas realidades que también habría que explicar. Aristóteles lo compara con alguien que no consigue contar unos objetos y, para hacerlo mejor, aumenta su número.
 
-- La materia es aquello de lo que está hecha una cosa. La madera, por ejemplo, es la materia de una mesa.
+- **La participación no explica nada.** Platón afirma que las cosas participan de las Ideas o las imitan, pero no aclara en qué consiste esa relación. Para Aristóteles son «palabras vacías y metáforas poéticas» (I, 9, 991a).
 
-- La forma es la esencia, aquello que hace que una cosa sea lo que es. No debe confundirse con su figura externa. Una mano de piedra tiene figura de mano, pero no puede realizar la función de una mano.
+- **No explican el cambio.** Las cosas sensibles nacen, se mueven y mueren, mientras que las Ideas son inmutables y no pueden ser la causa de esos cambios.
 
-En las cosas sensibles, materia y forma se dan siempre unidas, aunque nuestro entendimiento pueda considerarlas por separado. Así, la esencia que Platón había situado en otro mundo se encuentra en las propias cosas. La Idea platónica es trascendente. La forma aristotélica es inmanente.
+- **La esencia no puede estar separada.** Si la Idea de ser humano es lo que hace que Sócrates sea humano, debe encontrarse en Sócrates y no fuera de él.
+
+- **Llevan a una serie infinita.** Según Platón, los seres humanos se parecen entre sí porque participan de la Idea de ser humano. Como también se parecen a esa Idea, para explicar este segundo parecido haría falta otra, y después otra, sin fin. Es el argumento conocido como el **tercer hombre** (I, 9, 990b). El propio Platón había examinado una dificultad semejante en el _Parménides_ (132a).
+
+La tradición resumió su actitud en una frase, «Soy amigo de Platón, pero más amigo de la verdad», que no aparece así en sus obras, aunque recoge una idea de la _Ética a Nicómaco_ (I, 6, 1096a).
+
+Aristóteles conserva, por tanto, las esencias, pero las devuelve a las cosas. La esencia, que en Platón era **trascendente** porque estaba más allá de los individuos, pasa a ser **inmanente**, porque está en cada uno de ellos. De este modo, el mundo que percibimos deja de ser una copia de otro y se convierte en la realidad que la filosofía tiene que explicar.
+
+> Aristóteles comparte con Platón la búsqueda de lo universal, pero sitúa la esencia en cada individuo. Rechaza las Ideas separadas porque duplican la realidad y no explican ni el cambio ni su relación con el mundo sensible.
+
+## Metafísica
+
+Si las Ideas separadas no existen, hay que volver a preguntar qué es lo real. De ello se ocupa la **filosofía primera**, que hoy llamamos metafísica. Mientras que las demás ciencias estudian una parte de la realidad, como la biología los seres vivos, la filosofía primera estudia «el ser en cuanto ser» (_Metafísica_, IV, 1). Se pregunta por lo que corresponde a todas las cosas por el hecho de existir.
+
+### La sustancia y los accidentes
+
+Aristóteles observa que «el ser se dice de muchas maneras» (_Metafísica_, IV, 2). La palabra «ser» cambia de significado cuando decimos que Sócrates es un hombre, que es bajo o que está en la plaza. Todos esos sentidos tienen, sin embargo, algo en común, porque se refieren a una misma realidad: Sócrates.
+
+La **sustancia** (_ousía_) es aquello que existe por sí mismo y no en otra cosa. En sentido principal son sustancias los individuos concretos, como Sócrates, este caballo o aquel árbol, a los que Aristóteles llama sustancias primeras. En un sentido secundario lo son también la especie y el género a los que pertenecen, como «ser humano» o «animal», porque dicen qué es cada individuo. Son las sustancias segundas.
+
+Los **accidentes** son las características que solo pueden existir en una sustancia, ya que el color, la estatura o la posición son siempre el color, la estatura o la posición de algo. Pueden cambiar mientras la sustancia permanece. Sócrates envejece o se pone en pie y sigue siendo Sócrates.
+
+Los modos generales de ser reciben el nombre de **categorías**. La primera es la sustancia y las otras nueve son accidentes: cantidad, cualidad, relación, lugar, tiempo, posición, estado, acción y pasión, que consiste en recibir la acción de otro.
+
+### Materia y forma
+
+Las sustancias que percibimos plantean una cuestión que ya preocupaba a Platón. Sócrates y Calias son dos individuos distintos, pero los dos son seres humanos, de modo que hay que explicar en qué coinciden y en qué se diferencian.
+
+Aristóteles responde con el **hilemorfismo**, la teoría según la cual toda sustancia sensible está compuesta de materia y forma.
+
+- La **materia** (_hýle_) es aquello de lo que está hecha una cosa.
+
+- La **forma** (_morphé_) es la esencia, lo que hace que esa materia sea una cosa determinada.
+
+En una estatua, la materia es el bronce y la forma es la estructura que lo convierte en la imagen de un dios. En los seres vivos la forma es mucho más que la figura exterior, porque incluye la organización que les permite vivir. Aristóteles señala que la mano de una estatua solo se llama mano por su aspecto, ya que no puede realizar la función de una mano.
+
+La forma es común a todos los individuos de la misma especie, mientras que la materia es distinta en cada uno. Sócrates y Calias tienen la misma forma en «estas carnes y estos huesos» (_Metafísica_, VII, 8), que no son los mismos.
+
+Podemos separar materia y forma con el pensamiento, pero en las cosas sensibles se dan siempre unidas. Si quitáramos con la mente todas las formas, llegaríamos a lo que la tradición llama **materia prima**, una materia sin ninguna determinación, que nunca se encuentra sola en la naturaleza. Hoy se discute si Aristóteles llegó a admitirla.
 
 ### Las cuatro causas
 
-Conocer algo es saber por qué es como es. Para responder por completo a esta pregunta, Aristóteles distingue cuatro causas. Veámoslas en el caso de una estatua.
+Para Aristóteles, conocer una cosa es saber por qué es como es. Llama **causa** a todo lo que responde a esa pregunta, y por eso la palabra tiene un sentido más amplio que el nuestro. Distingue cuatro causas:
 
-- Causa material. Aquello de lo que está hecha: el bronce.
+- **Causa material.** Aquello de lo que está hecha la cosa. En una casa, los ladrillos y la madera.
 
-- Causa formal. Aquello que la hace ser lo que es: la estructura que el escultor da al bronce.
+- **Causa formal.** Lo que la cosa es, su esencia. En una casa, la estructura que sirve de refugio.
 
-- Causa eficiente. Aquello que la produce: el escultor y su técnica.
+- **Causa eficiente.** Lo que la produce o la pone en movimiento. En una casa, el constructor.
 
-- Causa final. Aquello para lo que se hace: honrar a un dios o recordar a un héroe.
+- **Causa final.** Aquello para lo que existe. En una casa, proteger a las personas y sus bienes.
 
-En los objetos artificiales la finalidad la pone quien los fabrica. En los seres naturales, en cambio, es interna. El ojo sirve para ver y la semilla se desarrolla hasta convertirse en planta sin que nadie se lo haya propuesto. Por eso decimos que la concepción aristotélica de la naturaleza es teleológica, palabra que procede de _télos_, fin. Esto no significa que todo lo que sucede tenga una finalidad, pues Aristóteles admite que existen el azar y las coincidencias.
+La causa final es la más característica de su filosofía. Aristóteles cree que en la naturaleza también hay fines, como el ojo, que sirve para ver, o las raíces, que alimentan a la planta, y por eso su concepción es **teleológica** (de _télos_, fin). Para que haya un fin natural no hace falta que alguien lo haya pensado, porque los seres vivos tienden por sí mismos a desarrollarse por completo. Aristóteles admite, no obstante, que existen el azar y las coincidencias.
 
-Ahora bien, si cada ser natural tiende a desarrollar su forma, es que todavía no la ha realizado plenamente. La naturaleza está en continuo cambio. La pregunta por el ser nos conduce así a la física: ¿cómo es posible que algo cambie?
-
-> Las sustancias individuales del mundo sensible están compuestas de materia y forma. La forma es la esencia y es inmanente a las cosas. Para conocer algo hay que explicar sus causas material, formal, eficiente y final.
+> Lo real son las sustancias individuales, en las que existen los accidentes. Como las sustancias sensibles están compuestas de materia y forma, conocerlas por completo exige explicar sus causas material, formal, eficiente y final.
 
 ## Física
 
-La física estudia los seres naturales, que se caracterizan por tener en sí mismos el principio de su movimiento y de su reposo. Una planta crece por sí misma. Una cama, en cambio, necesita un carpintero que la haga.
+La materia y la forma explican de qué se componen las cosas sensibles, pero no por qué cambian. Del cambio, que es su rasgo más visible, se ocupa la física, la ciencia que estudia la naturaleza.
 
-Explicar el cambio era uno de los grandes problemas de la filosofía griega. Parménides lo había considerado imposible, porque del no ser no puede surgir nada y lo que ya es no necesita llegar a ser. Platón lo admitía en el mundo sensible, pero situaba la verdadera realidad en las Ideas inmutables. Para Aristóteles el cambio es un hecho que percibimos constantemente y que hay que explicar.
+Los **seres naturales** tienen en sí mismos el principio de su movimiento y de su reposo. Un árbol crece por sí mismo, mientras que los objetos artificiales, como una cama, necesitan que alguien los fabrique.
 
-La solución consiste en distinguir dos modos de ser.
+### El cambio: potencia y acto
 
-- Ser en acto es lo que una cosa ya es.
+Parménides había considerado imposible el cambio. Según su razonamiento, lo que es ya es, y de lo que no es no puede surgir nada. Aristóteles piensa que ese razonamiento olvida una distinción, porque entre el no ser absoluto y el ser completo hay un modo intermedio de ser.
 
-- Ser en potencia es lo que una cosa todavía no es, pero puede llegar a ser por su propia naturaleza.
+- El **acto** (_enérgeia_) es lo que una cosa ya es.
 
-Una nuez es nuez en acto y nogal en potencia. Una piedra no es un nogal ni en acto ni en potencia. Entre el ser y la nada absoluta existe, por tanto, la capacidad real de llegar a ser algo. El cambio es el paso de la potencia al acto, y Parménides no podía explicarlo porque no había advertido esta distinción.
+- La **potencia** (_dýnamis_) es la capacidad real que tiene una cosa de llegar a ser algo que todavía no es.
 
-Podemos distinguir dos tipos de cambio.
+Un grano de trigo es grano en acto y espiga en potencia, y una piedra no tiene esa capacidad. La potencia depende, por tanto, de la naturaleza de cada cosa, y no todo puede convertirse en todo.
 
-- Cambio sustancial. Aparece o desaparece una sustancia, como sucede en el nacimiento y en la muerte.
+El **cambio** es el paso de la potencia al acto. No surge de la nada, porque parte de algo que ya tenía la capacidad de cambiar. Para que se produzca hace falta, además, la acción de algo que esté en acto, del mismo modo que el agua fría solo se calienta si hay algo caliente que la caliente.
 
-- Cambio accidental. La sustancia permanece y cambia alguno de sus accidentes. Puede ser cuantitativo (crecer), cualitativo (broncearse) o local (trasladarse).
+Hay dos clases de cambio:
 
-### El universo y el motor inmóvil
+- **Cambio sustancial.** Aparece o desaparece una sustancia, como ocurre en el nacimiento y en la muerte.
 
-Aristóteles concibe el universo como eterno, finito y con la Tierra en el centro. Distingue en él dos regiones. En el mundo sublunar, los cuerpos están compuestos de tierra, agua, aire y fuego, y nacen y se destruyen. En el mundo supralunar, los astros están hechos de éter y se mueven eternamente en círculos.
+- **Cambio accidental.** La sustancia permanece y cambian sus accidentes. Puede ser de cantidad (crecer), de cualidad (calentarse) o de lugar (desplazarse).
 
-Nada pasa de la potencia al acto si no es por la acción de algo que ya está en acto. Todo lo que se mueve es movido por otro, y no podemos retroceder indefinidamente en la serie de los motores. Debe existir un primer motor que mueva sin ser movido. Este motor inmóvil es acto puro, carece de materia y mueve el universo como lo amado mueve a quien lo ama. Aristóteles lo llama dios, aunque no ha creado el mundo, que es eterno, ni se ocupa de los asuntos humanos.
+Estos conceptos completan los anteriores. La materia es potencia, porque puede recibir distintas formas, y la forma es acto, porque hace que la cosa sea ya algo determinado. Cuando un ser vivo alcanza su pleno desarrollo, ha realizado su forma y también su fin.
 
-Entre todos los seres naturales nos interesa especialmente uno. Si toda sustancia sensible está compuesta de materia y forma, ¿cuáles son la materia y la forma del ser humano?
+### El universo
 
-> El cambio es el paso de la potencia al acto, y puede ser sustancial o accidental. El movimiento eterno del universo exige un primer motor inmóvil, que es acto puro.
+El universo de Aristóteles es eterno, finito y esférico, y tiene la Tierra inmóvil en el centro. Está dividido en dos regiones:
+
+- El **mundo sublunar**, desde la Tierra hasta la Luna. Todo está hecho de tierra, agua, aire y fuego, y por eso nace, cambia y se destruye. Cada elemento tiende a su lugar natural, la tierra hacia abajo y el fuego hacia arriba.
+
+- El **mundo supralunar**, a partir de la Luna. Los astros están hechos de éter, un quinto elemento que no se corrompe, y solo se mueven en círculos, de manera regular y eterna.
+
+### El motor inmóvil
+
+El movimiento eterno de los cielos necesita una causa. Todo lo que se mueve es movido por otro, y ese otro puede ser movido, a su vez, por un tercero. Como la serie no puede ser infinita, porque entonces no habría nada que explicara el movimiento, tiene que existir un primer motor que mueva sin ser movido, el **motor inmóvil**.
+
+Este motor es **acto puro**, ya que, si tuviera alguna potencia, podría cambiar y necesitaría otra causa. Tampoco tiene materia, porque la materia es potencia. Es, por tanto, una sustancia que no está compuesta de materia y forma.
+
+El motor inmóvil mueve el universo sin empujarlo, como causa final, del mismo modo que lo amado atrae a quien lo ama (_Metafísica_, XII, 7). Aristóteles lo llama Dios y dice que su actividad es pensar. Como no puede pensar en nada inferior a él, se piensa a sí mismo. Este Dios no ha creado el mundo, que ha existido siempre, ni interviene en la vida humana.
+
+> El cambio, sustancial o accidental, es el paso de la potencia al acto. Como el movimiento del universo es eterno y necesita una causa primera, Aristóteles admite un motor inmóvil, que es acto puro y mueve como causa final.
+
+## Teoría del conocimiento
+
+Platón pensaba que conocer es recordar las Ideas que el alma contempló antes de nacer. Aristóteles no puede aceptar esta reminiscencia, porque para él las esencias están en las cosas. Es de las cosas, por tanto, y a partir de los sentidos, de donde aprendemos.
+
+### De la sensación al concepto
+
+El conocimiento sensible capta lo particular, por ejemplo este caballo con su tamaño y su color, mientras que la ciencia trata de lo universal, de lo que es ser caballo. El paso de lo uno a lo otro se produce en varios momentos:
+
+- La **sensación** recibe las cualidades de las cosas concretas.
+
+- La **imaginación** y la **memoria** forman imágenes de lo percibido y las conservan.
+
+- La **experiencia** nace de muchos recuerdos de una misma cosa. Permite saber que algo ocurre, aunque no por qué ocurre.
+
+- El **entendimiento** capta en las imágenes la forma común y obtiene el concepto universal.
+
+La tradición aristotélica llama **abstracción** a esta última operación, que consiste en considerar la esencia y dejar aparte los rasgos particulares. El concepto existe en nuestro entendimiento, pero tiene su fundamento en la forma que comparten las cosas. Por eso Aristóteles puede defender a la vez que solo existen individuos y que hay conocimiento universal.
+
+El entendimiento cumple aquí dos funciones, que Aristóteles distingue en un capítulo muy breve de _Acerca del alma_ (III, 5). El **entendimiento paciente** puede recibir todas las formas, y el **entendimiento agente** hace que sean entendidas, igual que la luz hace visibles los colores.
+
+### La ciencia y sus clases
+
+La **ciencia** (_epistéme_) es un conocimiento demostrado, que explica las causas y por qué las cosas no pueden ser de otra manera. Quien tiene experiencia sabe que un remedio curó a varios enfermos, pero solo quien tiene ciencia sabe por qué los curó.
+
+Aristóteles divide los saberes según su finalidad:
+
+- **Saberes teóricos.** Buscan el conocimiento por sí mismo. Son la física, las matemáticas y la filosofía primera.
+
+- **Saberes prácticos.** Orientan la conducta. Son la ética y la política.
+
+- **Saberes productivos.** Enseñan a hacer algo, como la medicina, la arquitectura o la poesía.
+
+Los saberes prácticos no tienen la exactitud de las matemáticas, porque tratan de acciones que pueden ser de muchas maneras, y cada materia pide un grado de precisión distinto.
+
+### La lógica
+
+La **lógica** estudia cómo debemos razonar para llegar a conclusiones correctas. Aristóteles, que fue el primero en exponerla de forma sistemática, no la incluye entre las ciencias, porque es un instrumento que todas necesitan.
+
+Su aportación principal es la teoría del **silogismo**, un razonamiento en el que de unas premisas se sigue necesariamente una conclusión. Por ejemplo:
+
+- Todos los seres humanos son mortales.
+
+- Todos los griegos son seres humanos.
+
+- Por tanto, todos los griegos son mortales.
+
+El silogismo garantiza que la conclusión se sigue de las premisas, pero para que haya ciencia las premisas deben ser además verdaderas. Podríamos demostrarlas con otros silogismos, aunque no de forma indefinida, de modo que tiene que haber unos **primeros principios** que no se demuestran. Llegamos a ellos por **inducción**, que va de los casos particulares a lo universal, y los capta la inteligencia (_noûs_).
+
+El más seguro de todos es el **principio de no contradicción** (_Metafísica_, IV, 3), según el cual una misma cosa no puede tener y no tener la misma propiedad a la vez y en el mismo sentido. No se puede demostrar, porque toda demostración lo da por supuesto. Quien intenta negarlo ya lo utiliza, pues pretende decir una cosa y no la contraria.
+
+> El conocimiento empieza en los sentidos y llega a lo universal cuando el entendimiento capta la forma común de las cosas. La ciencia demuestra mediante silogismos, a partir de primeros principios que se alcanzan por inducción y no se demuestran.
 
 ## Antropología
 
-En el _Fedón_, Platón defiende que el alma puede existir separada del cuerpo. Aristóteles aplica el hilemorfismo y rechaza este dualismo. El cuerpo es la materia y el alma es la forma. Ambos constituyen una única sustancia, por lo que no tiene sentido considerar que el cuerpo es la cárcel del alma.
+Las plantas no perciben y los animales no razonan, pero el ser humano hace las dos cosas. Para explicar cómo se unen en él el cuerpo y el entendimiento, Aristóteles recurre de nuevo a la materia y la forma.
 
-¿Qué es entonces el alma? Es el principio de la vida, aquello que hace que un cuerpo esté vivo y pueda realizar sus funciones. Aristóteles lo explica con un ejemplo. Si el ojo fuera un animal, la vista sería su alma. De ahí que todos los seres vivos tengan alma, aunque no todos realicen las mismas funciones.
+### La unión de alma y cuerpo
 
-- La función vegetativa permite la nutrición, el crecimiento y la reproducción. Es propia de todos los seres vivos y la única que poseen las plantas.
+El **alma** (_psyché_) es el principio de la vida, lo que distingue a un ser vivo de uno que no lo es. Aristóteles la define como la forma de un cuerpo natural que tiene la vida en potencia (_Acerca del alma_, II, 1). Como el cuerpo es la materia y el alma es la forma, los dos constituyen una sola sustancia.
 
-- La función sensitiva permite percibir, desear y, en la mayoría de los casos, desplazarse. La poseen los animales y los seres humanos.
+Esta concepción se opone al dualismo que Platón defiende en el _Fedón_, donde el alma puede vivir separada y el cuerpo es un obstáculo para ella. Para Aristóteles, el alma es la organización y la actividad de un cuerpo vivo, de modo que no puede estar encerrada en él como en una cárcel. Lo aclara con una comparación: si el ojo fuera un animal, la vista sería su alma (II, 1, 412b).
 
-- La función racional permite pensar y razonar. Entre los seres vivos naturales, es exclusiva del ser humano.
+### Las funciones del alma
 
-No tenemos, pues, tres almas. El alma humana es una sola y realiza las tres funciones.
+Si el alma es el principio de la vida, la tienen todos los seres vivos y no solo los humanos. Lo que los distingue son las funciones que pueden realizar:
 
-Si el alma es la forma del cuerpo, lo coherente es que desaparezca con él. Sin embargo, en un pasaje muy breve del tratado _Acerca del alma_, Aristóteles afirma que hay un entendimiento activo separable e inmortal. ¿Pertenece a cada persona o es común a todos? El texto no lo aclara. En la Edad Media, Averroes defendió que el entendimiento es único para toda la humanidad, mientras que Tomás de Aquino sostuvo que cada persona tiene el suyo.
+- **Función vegetativa.** Permite alimentarse, crecer y reproducirse. Es la única que tienen las plantas.
 
-Lo que distingue al ser humano es, por tanto, la razón. ¿Cómo la utilizamos para conocer? La cuestión antropológica nos lleva así a la epistemología.
+- **Función sensitiva.** Permite percibir, desear y, en la mayoría de los casos, desplazarse. La tienen los animales, además de la anterior.
 
-> El ser humano es una sola sustancia compuesta de cuerpo y alma. El alma es el principio de la vida y realiza en nosotros las funciones vegetativa, sensitiva y racional.
+- **Función racional.** Permite pensar y deliberar. Es propia del ser humano, que posee también las otras dos.
 
-## Epistemología
+El ser humano tiene una sola alma, que realiza las tres funciones. Como la razón es lo que lo diferencia del resto de los animales, la tradición lo ha definido como **animal racional**.
 
-Aristóteles está de acuerdo con Platón en que la ciencia (_epistéme_) trata de lo universal y necesario. Al médico no le basta con saber que un remedio curó a un enfermo. Debe comprender por qué resulta eficaz en enfermos de cierto tipo. Pero, si solo existen individuos concretos y las esencias están en ellos, el conocimiento no puede ser el recuerdo de unas Ideas contempladas antes de nacer. Tiene que comenzar por los sentidos.
+### El problema de la inmortalidad
 
-¿Cómo pasamos de lo particular a lo universal? Podemos distinguir varios momentos en el proceso.
+Si el alma es la forma del cuerpo, lo lógico es que desaparezca con la muerte. No obstante, Aristóteles afirma que el entendimiento agente es separable del cuerpo, inmortal y eterno (_Acerca del alma_, III, 5). No aclara si pertenece a cada persona o si es algo divino y común a todos, y los especialistas siguen discutiéndolo. En cualquier caso, el texto dice que ese entendimiento no conserva recuerdos, de modo que resulta difícil encontrar en él la inmortalidad personal que defendía Platón.
 
-- La sensación nos pone en contacto con las cosas particulares. Vemos un perro determinado, con su tamaño y su color.
-
-- La imaginación y la memoria forman y conservan imágenes de lo percibido. Podemos así comparar ese perro con otros.
-
-- El entendimiento prescinde de las diferencias y capta la forma que tienen en común. Obtenemos el concepto universal de perro.
-
-Este proceso recibe el nombre de abstracción. El universal que pensamos no es una realidad separada, pero tampoco una invención nuestra, pues tiene su fundamento en la forma presente en las cosas.
-
-Una vez que disponemos de conceptos podemos formar juicios y enlazarlos en razonamientos. Aristóteles fue el primero en estudiar de forma sistemática cuándo es válido un razonamiento, y por ello se le considera el fundador de la lógica. Su principal aportación es la teoría del silogismo, razonamiento en el que, de dos premisas, se sigue necesariamente una conclusión. Por ejemplo, si todos los seres humanos son mortales y todos los griegos son seres humanos, todos los griegos son mortales.
-
-La demostración científica parte de principios verdaderos. ¿Podemos demostrar también esos principios? No todos, porque la cadena de demostraciones no tendría fin. Los primeros principios se alcanzan a partir de la experiencia y los capta la inteligencia o _noûs_.
-
-No todos los saberes persiguen el mismo fin ni admiten la misma exactitud. Aristóteles distingue tres clases.
-
-- Teóricos. Buscan conocer la verdad: metafísica, física y matemáticas.
-
-- Prácticos. Orientan nuestra acción: ética y política.
-
-- Productivos. Dirigen la fabricación de algo: las artes y las técnicas.
-
-Hasta aquí hemos visto cómo conocemos lo que las cosas son. Pero el ser humano, además de conocer, actúa. ¿Para qué hacemos lo que hacemos?
-
-> El conocimiento comienza en los sentidos y alcanza lo universal mediante la abstracción. La ciencia demuestra a partir de principios que no pueden ser todos demostrados.
+> El alma es el principio de la vida y la forma del cuerpo, con el que constituye una sola sustancia. En el ser humano realiza funciones vegetativas, sensitivas y racionales, y la razón es la que lo distingue de los demás seres vivos.
 
 ## Ética
 
-Si en la naturaleza cada ser vivo tiende a desarrollar su forma, también las acciones humanas se dirigen a un fin. Estudiamos para obtener un título y queremos el título para encontrar un trabajo. Esta cadena no puede ser infinita. Tiene que haber un fin que busquemos por sí mismo y no para conseguir otra cosa. Todos coinciden en llamarlo felicidad, _eudaimonía_, y por eso la ética aristotélica es eudemonista.
+Todo ser natural tiende a desarrollar lo que le es propio. También el ser humano, aunque en su caso el resultado depende de sus decisiones. La ética estudia cómo debe actuar para vivir bien, y su finalidad es práctica, porque no basta con saber qué es la virtud si no llegamos a ser buenos.
 
-El desacuerdo comienza al preguntarnos en qué consiste. Unos la identifican con el placer, otros con los honores y otros con la riqueza. Para resolver la cuestión, Aristóteles pregunta cuál es la función propia del ser humano. La nutrición la compartimos con las plantas y la sensación con los animales. Lo propio de nosotros es la actividad racional. La felicidad será, por tanto, una actividad del alma conforme a la virtud a lo largo de una vida completa. No se trata de un sentimiento pasajero, sino de una manera de vivir.
+### La felicidad
 
-Para ser felices necesitamos también ciertos bienes exteriores, como la salud, unos recursos suficientes y los amigos. Aristóteles se aleja aquí de Platón. El bien que interesa a la ética no es una Idea separada, sino el que podemos realizar con nuestras acciones.
+Todas nuestras acciones buscan un fin que consideramos bueno. Unos fines sirven para alcanzar otros, como el dinero, que queremos para conseguir otras cosas. Pero tiene que haber un bien último que se quiera por sí mismo, porque de lo contrario nuestros deseos no tendrían sentido. Ese bien es la **felicidad** (_eudaimonía_), y de ahí que su ética se llame **eudemonista**.
 
-### La virtud
+Casi todos están de acuerdo en el nombre, pero no en su contenido, y algunos la identifican con el placer, con la riqueza o con los honores. Aristóteles descarta que sean el bien último. La riqueza es solo un medio, y los honores dependen más de quien los concede que de quien los recibe. El placer acompaña a la vida buena, pero no la define.
 
-La virtud (_areté_) es la excelencia en el ejercicio de una función. Puesto que en el alma humana hay una parte racional y otra que, sin serlo, puede obedecer a la razón, existen dos clases de virtudes.
+Para averiguar en qué consiste, busca la **función propia** del ser humano. Igual que es un buen músico quien realiza bien la función del músico, vivirá bien quien realice bien la función humana. Esta función no puede ser alimentarse ni sentir, que compartimos con otros seres vivos, de modo que tiene que ser la actividad de la razón. La felicidad es, entonces, una actividad del alma conforme a la virtud durante una vida completa (_Ética a Nicómaco_, I, 7).
 
-- Virtudes éticas. Perfeccionan el carácter y se adquieren mediante el hábito. Son, entre otras, la valentía, la moderación, la generosidad y la justicia.
+Según esta definición, la felicidad es una forma de vivir, más estable que un estado de ánimo pasajero. También requiere algunos **bienes exteriores**, como la salud, unos recursos suficientes y los amigos. Aristóteles da mucha importancia a la amistad y afirma que nadie querría vivir sin amigos, aunque tuviera todos los demás bienes (VIII, 1).
 
-- Virtudes dianoéticas. Perfeccionan el entendimiento y se adquieren sobre todo mediante la enseñanza. Son la ciencia, la técnica, la inteligencia, la sabiduría y la prudencia.
+### Las clases de virtud
 
-Nadie nace justo o valiente. Nos hacemos justos practicando la justicia, del mismo modo que aprendemos a tocar un instrumento tocándolo. Conocer el bien no es suficiente. Muchas veces sabemos lo que deberíamos hacer y, vencidos por un deseo, hacemos lo contrario. Aristóteles corrige así el intelectualismo moral de Sócrates.
+La **virtud** (_areté_) es la excelencia con que se realiza una función. En el alma humana hay una parte que razona y otra, la de los deseos, que puede obedecer a la razón. A cada una le corresponde una clase de virtud:
 
-¿Cómo reconocer la acción virtuosa? La virtud ética consiste en un término medio entre dos extremos, uno por exceso y otro por defecto. La valentía se encuentra entre la cobardía y la temeridad. La generosidad, entre la tacañería y el derroche. El término medio no es el mismo para todos ni puede calcularse como en aritmética, pues depende de la persona y de las circunstancias. Tampoco se aplica a cualquier acción. No existe un término medio en el asesinato o en el robo, que son siempre malos.
+- Las **virtudes éticas** perfeccionan el carácter, ordenan los deseos y se adquieren por hábito. Son, por ejemplo, la valentía, la moderación, la generosidad y la justicia.
 
-Quien permite encontrarlo en cada situación es la prudencia (_phrónesis_), la virtud dianoética que delibera sobre lo que conviene hacer. Por eso no hay virtud ética sin prudencia ni prudencia sin virtud ética.
+- Las **virtudes dianoéticas** perfeccionan la razón y se adquieren sobre todo por la enseñanza. Son la ciencia, la técnica, la prudencia, la inteligencia y la sabiduría.
 
-La actividad más elevada de la razón es la contemplación o _theoría_, el conocimiento buscado por sí mismo. Aristóteles sitúa en ella la felicidad más perfecta y coloca en segundo lugar la vida conforme a las virtudes éticas. Como seres humanos, sin embargo, necesitamos convivir con los demás.
+Nadie nace con virtudes éticas, aunque sí con la capacidad de adquirirlas, que desarrollamos al actuar. Nos hacemos justos realizando acciones justas, igual que se aprende a tocar la lira tocándola (II, 1). Como el **hábito** forma un carácter estable, la educación desde la infancia es muy importante.
 
-¿Dónde adquirimos los buenos hábitos? En una comunidad que nos educa y que cuenta con buenas leyes. La ética nos conduce, por tanto, a la política.
+Aristóteles se aparta aquí del **intelectualismo moral** de Sócrates, para quien obra mal quien ignora el bien. La experiencia muestra que muchas veces sabemos lo que está bien y hacemos lo contrario, arrastrados por un deseo. A esta debilidad la llama _akrasía_ o incontinencia, y demuestra que, además de conocer el bien, hay que educar los deseos.
 
-> La felicidad es la actividad racional conforme a la virtud en una vida completa. Las virtudes éticas se adquieren con el hábito y consisten en un término medio que la prudencia determina en cada caso.
+### El término medio y la prudencia
+
+La virtud ética es un hábito de elegir el **término medio** entre dos extremos, uno por exceso y otro por defecto (II, 6). Algunos ejemplos son estos:
+
+- La valentía está entre la cobardía y la temeridad.
+
+- La generosidad está entre la tacañería y el derroche.
+
+- La moderación está entre el desenfreno y la insensibilidad ante los placeres.
+
+A diferencia de lo que ocurre en las matemáticas, el término medio no se calcula. Depende de cada persona y de cada situación, como la cantidad de alimento que necesita un atleta y la que necesita un principiante. Tampoco significa actuar con mediocridad, porque acertar con lo adecuado es lo mejor y también lo más difícil. Hay acciones, como el robo o el asesinato, que son malas en sí mismas y no admiten un término medio.
+
+La **prudencia** (_phrónesis_) es la virtud dianoética que permite encontrarlo, y consiste en deliberar bien sobre lo que conviene hacer en cada caso concreto. Las dos clases de virtud se necesitan, porque sin prudencia no acertamos con la acción buena y sin virtudes éticas la razón acaba al servicio de los malos deseos.
+
+### La justicia
+
+Aristóteles dedica a la **justicia** todo el libro V de la _Ética a Nicómaco_. En sentido general equivale a la virtud completa en nuestra relación con los demás. En sentido particular se refiere a lo que corresponde a cada uno, y tiene dos formas:
+
+- **Justicia distributiva.** Reparte los honores, los cargos o los bienes comunes en proporción al mérito, porque tratar por igual a quienes no son iguales sería injusto.
+
+- **Justicia correctiva.** Restablece la igualdad entre dos personas, tanto en los tratos que han aceptado, como una venta, como en los daños que una causa a otra, como un robo o una agresión. Quien ha causado un daño debe compensarlo, sea quien sea (V, 2-4).
+
+Como la ley es general y no puede prever todos los casos, la **equidad** la corrige cuando aplicarla al pie de la letra resultaría injusto.
+
+### La vida contemplativa
+
+La actividad más alta de la razón es la **contemplación** (_theoría_), el conocimiento de la verdad por sí misma. Aristóteles sitúa en ella la felicidad más perfecta (X, 7), porque es la que menos depende de otras cosas y la que más nos acerca a lo divino. En segundo lugar coloca la vida guiada por las virtudes éticas, que es la más propia de nuestra condición humana (X, 8). Se discute cómo se combinan las dos, aunque nadie puede dedicarse solo a contemplar, porque todos necesitamos bienes materiales y vivimos con otras personas.
+
+> La felicidad es la actividad racional conforme a la virtud a lo largo de la vida, y su forma más alta es la contemplación. Las virtudes éticas se adquieren por hábito y buscan un término medio que determina la prudencia.
 
 ## Política
 
-Algunos sofistas pensaban que la sociedad era fruto de una convención. Para Aristóteles, como para Platón, el ser humano es social por naturaleza. Es un animal político (_zôon politikón_), que solo puede desarrollar plenamente sus capacidades en la _polis_. Quien no necesita de los demás, afirma, es una bestia o un dios.
+Los hábitos que nos hacen virtuosos se forman en una comunidad, con una educación y unas leyes. Por eso Aristóteles considera que la ética y la política pertenecen a un mismo saber, el que se ocupa del bien humano.
 
-La prueba se encuentra en el lenguaje. Los animales tienen voz para expresar el dolor y el placer. El ser humano posee _lógos_, palabra y razón, que le permite deliberar con otros sobre lo justo y lo injusto.
+### El ser humano, animal político
 
-La familia satisface las necesidades cotidianas y la aldea reúne a varias familias. La ciudad es la comunidad que se basta a sí misma. Surge para hacer posible la vida, pero existe para vivir bien. Su finalidad es, pues, la misma que la de la ética.
+El ser humano es por naturaleza un **animal político** (_zôon politikón_), es decir, un ser que vive en una _polis_ (_Política_, I, 2). Algunos sofistas habían sostenido que la ciudad es un simple acuerdo para protegerse. Para Aristóteles es la comunidad en la que se desarrollan plenamente nuestras capacidades, y quien no necesita vivir en ella es una bestia o un dios.
 
-¿Cómo debe organizarse? Platón había diseñado en la _República_ una ciudad ideal. Aristóteles reflexiona también sobre la mejor ciudad, pero concede mucha más importancia a las que existen. Bajo su dirección, el Liceo reunió información sobre las constituciones de 158 ciudades. Critica además que los guardianes platónicos tengan en común las familias y los bienes, porque lo que es de todos recibe menos cuidado.
+La prueba está en el lenguaje. Otros animales tienen voz para expresar el dolor y el placer, pero solo el ser humano posee **_lógos_**, que significa a la vez palabra y razón. Con él puede hablar con otros de lo conveniente y lo perjudicial, de lo justo y lo injusto.
 
-Para clasificar los regímenes políticos utiliza dos criterios: cuántos gobiernan y en beneficio de quién lo hacen.
+La ciudad es el final de un proceso natural. Primero aparece la **familia**, que atiende las necesidades diarias, y de la unión de varias familias surge la **aldea**. La **ciudad** agrupa varias aldeas y es la primera comunidad que se basta a sí misma. Nace para hacer posible la vida, pero existe para vivir bien.
 
-- Regímenes rectos. Buscan el bien común. Son la monarquía, si gobierna uno; la aristocracia, si gobiernan unos pocos, los mejores; y la república o _politeía_, si gobiernan muchos.
+### La crítica a la ciudad de Platón
 
-- Regímenes desviados. Buscan el interés de quienes gobiernan. Son la tiranía, desviación de la monarquía; la oligarquía, desviación de la aristocracia, en la que gobiernan los ricos; y la democracia, desviación de la república, en la que gobiernan los pobres en su propio provecho.
+En la _República_, Platón había propuesto que los guardianes no tuvieran familia ni propiedades privadas, para que la ciudad estuviera unida. Aristóteles rechaza esa medida (_Política_, II), porque lo que es de todos recibe menos cuidado, ya que cada uno se preocupa sobre todo de lo suyo. Además, una ciudad está formada por personas diferentes que se complementan, y perdería su naturaleza si se intentara convertirla en una sola familia.
 
-El sentido que da aquí a la palabra «democracia» no coincide con el nuestro. En el libro IV de la _Política_, Aristóteles distingue varias democracias. En unas gobierna la ley. En otras, los demagogos consiguen que las decisiones de la asamblea prevalezcan sobre ella.
+Su método también es distinto. Platón diseñó una ciudad ideal, mientras que Aristóteles, aunque se pregunta por la mejor ciudad, estudia sobre todo las que existen. En el Liceo se reunió información sobre las constituciones de 158 ciudades.
 
-¿Cuál es el mejor régimen? No hay una respuesta válida para todas las ciudades, pues depende de las características de cada una. Para la mayoría, Aristóteles recomienda la _politeía_, que combina elementos de la oligarquía y de la democracia y se apoya en una clase media numerosa. Quienes no son ni muy ricos ni muy pobres están más dispuestos a obedecer a la razón, y la ciudad sufre menos enfrentamientos. Reaparece así en la política la idea del término medio.
+### Las formas de gobierno
 
-> El ser humano es un animal político y solo alcanza la vida buena en la ciudad. Los regímenes son rectos si buscan el bien común. Para la mayoría de las ciudades, el más conveniente es la politeía apoyada en la clase media.
+Aristóteles clasifica los regímenes con dos criterios (_Política_, III, 7): cuántos gobiernan y si buscan el bien común o su propio interés.
+
+- **Regímenes rectos.** Buscan el bien común. Son la monarquía, si gobierna uno; la aristocracia, si gobiernan unos pocos, los mejores; y la república o _politeía_, si gobiernan muchos.
+
+- **Regímenes desviados.** Buscan el interés de quienes gobiernan. Son la tiranía, en favor de uno; la oligarquía, en favor de los ricos; y la democracia, en favor de los pobres.
+
+La palabra «democracia» tiene aquí un sentido diferente del actual. Aristóteles distingue, además, varias clases, porque en algunas gobierna la ley y en otras los demagogos consiguen que las decisiones de la asamblea estén por encima de ella (IV, 4).
+
+No hay un régimen que convenga a todas las ciudades, porque depende de las características de cada una. Para la mayoría recomienda la **_politeía_**, que combina elementos de la oligarquía y de la democracia, con una **clase media** numerosa. Los que no son ni muy ricos ni muy pobres obedecen mejor a la razón, y donde son mayoría hay menos enfrentamientos (IV, 11). El término medio también es una guía en la política.
+
+### Los límites de la ciudadanía
+
+El **ciudadano** es quien puede participar en las decisiones públicas y en los tribunales (III, 1). En esta definición no caben todos los habitantes de la ciudad, ya que Aristóteles excluye a los esclavos y a las mujeres.
+
+Sostiene que algunas personas son esclavas por naturaleza, porque no tienen capacidad de deliberar. De las mujeres dice que tienen esa capacidad, pero sin autoridad (I, 13), y por eso deben estar bajo el mando del varón. Conocía la opinión de quienes consideraban la esclavitud contraria a la naturaleza y fruto de la fuerza (I, 3), pero la discutió y no la aceptó.
+
+> Como el ser humano es un animal político, solo alcanza la vida buena en la ciudad. Los regímenes son rectos cuando buscan el bien común, y para la mayoría de las ciudades Aristóteles recomienda la _politeía_, apoyada en la clase media.
 
 ## Valoración e influencia
 
-No todos los habitantes de la ciudad participaban para Aristóteles en esa vida buena. Sostuvo que algunas personas son esclavas por naturaleza, porque carecen de la capacidad de deliberar, y que el varón debe mandar sobre la mujer, cuya capacidad de deliberar carecería de autoridad. En su propia época había quienes consideraban la esclavitud una simple imposición de la fuerza. Aristóteles conoció esta objeción y no la aceptó.
+La filosofía de Aristóteles forma un conjunto en el que los mismos conceptos sirven para explicar la naturaleza, el ser humano y la ciudad. Su límite más claro está en lo que consideró natural. Defendió como un hecho de la naturaleza la esclavitud y la subordinación de las mujeres, que dependían de la organización de su sociedad, cuando Platón había admitido ya en la _República_ que las mujeres capacitadas pudieran gobernar.
 
-Podemos preguntarnos si en este punto tomó por natural lo que era resultado de la costumbre y de la educación. Platón había admitido en la _República_ que las mujeres con aptitudes para ello pudieran gobernar. Muchos siglos después, Mary Wollstonecraft atribuirá la supuesta inferioridad de las mujeres a la educación recibida, y Simone de Beauvoir negará que exista un destino femenino fijado por la naturaleza.
+Su física dominó durante siglos y fue abandonada en la época moderna, cuando se comprobó que la Tierra no ocupa el centro del universo y que un cuerpo puede seguir moviéndose sin que nada lo empuje. La ciencia moderna dejó también de explicar el movimiento de los cuerpos por sus fines.
 
-También su física fue abandonada. La ciencia moderna sustituyó el universo geocéntrico, mostró que un cuerpo puede seguir moviéndose sin que nada lo empuje y dejó de explicar los movimientos por su finalidad.
+En la Edad Media lo estudiaron filósofos musulmanes, como Avicena y Averroes, y judíos, como Maimónides. Tomás de Aquino utilizó sus conceptos para explicar racionalmente el cristianismo, aunque tuvo que modificar algunos, porque el Dios cristiano crea el mundo y se ocupa de él. En la actualidad su ética sigue presente en la **ética de las virtudes**, que además de preguntar qué normas debemos cumplir se pregunta qué clase de persona queremos ser.
 
-Su influencia ha sido, con todo, enorme. Tomás de Aquino utilizó la sustancia, las causas y el motor inmóvil para pensar el Dios cristiano, que sí es creador. Su lógica fue la referencia durante más de dos mil años. Su ética sigue viva entre quienes piensan que, además de preguntarnos qué normas debemos cumplir, hay que preguntarse qué clase de persona queremos ser.
+La comparación con Platón resume las diferencias principales:
 
-La comparación con Platón permite resumir su filosofía. Ambos buscan esencias universales y un conocimiento seguro. Platón las sitúa en un mundo separado, al que accedemos apartándonos de lo sensible. Aristóteles las encuentra en las propias cosas, y por eso invita a observarlas.
+- **Realidad.** Para Platón, las esencias están en un mundo separado. Para Aristóteles, en las propias cosas.
 
-> Aristóteles justificó la esclavitud y la subordinación de las mujeres, y su física fue superada. Su metafísica, su lógica y su ética han influido de forma decisiva en la filosofía posterior.
+- **Conocimiento.** Para Platón, conocer es recordar. Para Aristóteles, el conocimiento empieza en los sentidos.
+
+- **Ser humano.** En el _Fedón_, el alma puede vivir sin el cuerpo. Para Aristóteles, los dos forman una sola sustancia.
+
+- **Ética.** Platón busca la Idea del Bien. Aristóteles busca el bien que podemos realizar con nuestras acciones.
+
+- **Política.** Platón propone una ciudad gobernada por filósofos. Aristóteles busca el régimen más conveniente para cada ciudad.
+
+> Aristóteles consideró naturales desigualdades que dependían de su sociedad, y su física fue superada. Siguió influyendo, sin embargo, mucho después de su época por sus conceptos de sustancia, potencia y acto, su lógica y su ética de las virtudes.
 
 Referencia | aristotle

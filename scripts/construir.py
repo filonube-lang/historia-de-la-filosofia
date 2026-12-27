@@ -1019,7 +1019,8 @@ def construir_autores(cronologia, temas):
         if not ruta.exists():
             continue
         cabecera, *bloques = re.split(r"^## ", leer(ruta), flags=re.M)
-        nombre, pregunta = [l.strip() for l in cabecera.splitlines() if l.strip()]
+        nombre, _, pregunta = cabecera.strip().partition("\n")
+        pregunta = pregunta.strip()
         nombre = nombre.removeprefix("# ")
         bloques[-1], ref = bloques[-1].rsplit("Referencia | ", 1)
         ids, textos, resumenes = [], [], []
@@ -1044,7 +1045,8 @@ def construir_autores(cronologia, temas):
         datos = {"texto": "\n".join(textos), "ids": ids, "resumenes": resumenes}
         archivo = clave + ".docx"
         exportar_autor(RAIZ / "apps" / "word" / archivo, nombre, pregunta, textos)
-        marcas = {"WORD": archivo, "NOMBRE": escape(nombre), "PREGUNTA": escape(pregunta), "FECHAS": fechas,
+        marcas = {"WORD": archivo, "NOMBRE": escape(nombre), "PREGUNTA": f"<p>{escape(pregunta)}</p>" if pregunta else "",
+                  "DESCRIPCION": (" " + escape(pregunta)) if pregunta else "", "FECHAS": fechas,
                   "RETRATO": autor["retrato"], "RELACIONADOS": "\n".join(relacionados),
                   "TEMA": str(autor["temas"][0]), "REF": escape(ref.strip())}
         if not escribir_app("autor.html", destino, datos, marcas):

@@ -1,145 +1,203 @@
 # Jean-Jacques Rousseau
 
-¿Cómo podemos vivir juntos sin perder la libertad?
+## Vida y obras
 
-## Un ilustrado contra el optimismo ilustrado
+Jean-Jacques Rousseau nació en 1712 en Ginebra, que entonces era una república independiente y calvinista. Su madre murió a los nueve días del parto, y lo educó su padre, que era relojero, hasta los diez años. A los dieciséis abandonó la ciudad y encontró la protección de la baronesa de Warens, bajo cuya influencia se convirtió al catolicismo.
 
-Jean-Jacques Rousseau nació en Ginebra en 1712. Su madre murió a los pocos días del parto y su padre era relojero. Abandonó muy joven su ciudad, ejerció distintos oficios y se instaló en París, donde trató a Diderot y a otros ilustrados. Colaboró en la _Enciclopedia_ con artículos sobre música, pero acabó enfrentado con casi todos ellos. Murió en 1778.
+Vivió de oficios muy distintos, entre ellos los de criado, profesor de música y secretario de un embajador, y en la década de 1740 se estableció en París. Allí fue amigo de Diderot y escribió para la _Enciclopedia_ artículos sobre música. Con Thérèse Levasseur, una lavandera que más tarde fue su esposa, tuvo cinco hijos, y según su propio relato los entregó todos a un hospicio.
 
-Se dio a conocer en 1750 al ganar un concurso de la Academia de Dijon. Se preguntaba si el progreso de las ciencias y las artes había contribuido a mejorar las costumbres. La mayoría de los ilustrados habría respondido que sí. Rousseau sostuvo lo contrario. El progreso nos ha hecho más refinados, pero no mejores. Hemos aprendido a parecer virtuosos sin serlo.
+La fama le llegó en 1750, cuando ganó un concurso de la Academia de Dijon con un escrito contra el progreso de las ciencias y las artes. En 1762 publicó sus dos libros más importantes, _El contrato social_ y _Emilio_. Las autoridades de París condenaron el segundo, y las de Ginebra, los dos, sobre todo por sus ideas religiosas. Tuvo que huir para no ser detenido.
 
-Rousseau comparte con la Ilustración la defensa de la libertad y de la igualdad, así como el rechazo de la autoridad basada en la tradición. Se aparta de ella porque no cree que el desarrollo de la razón y de la técnica conduzca por sí solo a una vida más justa, y porque concede gran importancia a los sentimientos.
+Pasó un tiempo en Suiza y después en Inglaterra, invitado por Hume, con quien rompió porque creía que conspiraba contra él. Regresó a Francia y murió en 1778. Dieciséis años más tarde, los revolucionarios franceses trasladaron sus restos al Panteón.
 
-Expuso su pensamiento sobre todo en el _Discurso sobre el origen de la desigualdad_ (1755), _El contrato social_ y _Emilio_ (ambos de 1762). El primero contiene un diagnóstico. ¿Cómo hemos llegado a esta situación? Los otros dos proponen un remedio político y otro educativo. Para comprender el diagnóstico tenemos que preguntarnos cómo es el ser humano por naturaleza.
+Estas son sus obras principales:
 
-> Rousseau defiende la libertad y la igualdad, pero rechaza el optimismo de la Ilustración. El progreso de las ciencias y las artes no nos ha hecho moralmente mejores.
+- _Discurso sobre las ciencias y las artes_ (1750). Sostiene que el progreso no ha mejorado las costumbres.
+
+- _Discurso sobre el origen de la desigualdad_ (1755). Explica cómo la sociedad ha corrompido al ser humano.
+
+- _El contrato social_ (1762). Estudia qué hace legítimo el poder político.
+
+- _Emilio_ (1762). Expone su teoría de la educación.
+
+- _Confesiones_. Es su autobiografía, publicada después de su muerte.
+
+> Rousseau nació en Ginebra en 1712 y se dio a conocer con una crítica del progreso. _El contrato social_ y _Emilio_, publicados en 1762, fueron condenados y lo obligaron a huir. Murió en 1778, once años antes de la Revolución francesa.
+
+## Un ilustrado crítico con la Ilustración
+
+La mayoría de los ilustrados confiaba en que la razón y las ciencias harían a los seres humanos mejores y más felices. Rousseau comparte con ellos la defensa de la libertad y de la igualdad, así como el rechazo de los privilegios, pero no esa confianza en el progreso.
+
+En su primer _Discurso_ afirma que las ciencias y las artes nos han hecho más refinados, y no más virtuosos. La vida social premia la buena apariencia, de modo que aprendemos a **parecer** buenos sin serlo. El lujo aumenta la desigualdad, y el deseo de brillar sustituye al de cumplir con el deber.
+
+Rousseau no propone destruir los libros ni cerrar las academias. Lo que critica es que el saber y la técnica avancen sin que mejoren a la vez la moral y la política. Para explicar cómo hemos llegado a esta situación, compara al ser humano actual con el que habría existido antes de la sociedad.
+
+> Rousseau defiende la libertad y la igualdad, como los demás ilustrados, pero no cree que el progreso de las ciencias nos haga mejores. La sociedad nos ha enseñado a parecer virtuosos más que a serlo.
 
 ## Antropología
 
-Para saber qué debemos a la naturaleza y qué a la sociedad, Rousseau imagina al ser humano antes de toda vida social. Este estado de naturaleza es una hipótesis, y no la descripción de un periodo histórico.
+La idea central de su pensamiento es que el ser humano es bueno por naturaleza y que la sociedad lo corrompe. Para distinguir lo que debemos a la naturaleza de lo que debemos a la vida social, Rousseau recurre al **estado de naturaleza**. Se trata de una hipótesis, que sirve para comprender nuestra condición y no describe ningún periodo histórico.
 
-En él, los seres humanos viven aislados, son libres e iguales y tienen pocas necesidades, que pueden satisfacer sin ayuda de nadie. Actúan movidos por dos sentimientos anteriores a la razón.
+### El ser humano natural
 
-- Amor de sí. Es el instinto que nos lleva a conservar la propia vida.
+En ese estado viviríamos dispersos, con pocas necesidades y sin depender de nadie. Todos serían libres e iguales, y actuarían movidos por dos sentimientos anteriores a la razón:
 
-- Piedad. Es la repugnancia natural a ver sufrir a otro ser sensible. Modera el amor de sí y es el origen de las virtudes sociales.
+- **Amor de sí.** Es el impulso que nos lleva a conservar la vida.
 
-El ser humano natural no conoce todavía el bien ni el mal morales. Es bueno en el sentido de que no tiene motivos para dañar a los demás. Por eso se ha hablado del «buen salvaje», aunque Rousseau no utilizó esa expresión como nombre de su teoría.
+- **Piedad.** Es el rechazo natural a ver sufrir a otro ser. Modera el amor de sí y ocupa el lugar que después tendrán las leyes y las virtudes.
 
-Se opone así a Hobbes, para quien el estado de naturaleza era una guerra de todos contra todos. Según Rousseau, Hobbes atribuyó al ser humano natural pasiones como la codicia y el orgullo, que solo pueden nacer en la sociedad.
+Este ser humano no conoce aún el bien ni el mal morales. Es bueno en el sentido de que no tiene motivos para hacer daño. La tradición lo ha llamado **buen salvaje**, aunque Rousseau no dio ese nombre a su teoría.
 
-Dos características nos distinguen de los animales. La primera es la libertad, que nos permite no seguir el instinto. La segunda es la perfectibilidad, la capacidad de desarrollar nuevas facultades. Gracias a ella hemos progresado, pero también nos hemos corrompido. ¿Cómo sucedió?
+La diferencia con Hobbes es clara. Para este, el estado de naturaleza era una guerra de todos contra todos, causada por la competencia, la desconfianza y el deseo de gloria. Rousseau responde que esas pasiones nacen de la vida en sociedad, y que Hobbes las atribuyó por error a la naturaleza.
 
-> En el estado de naturaleza, que es una hipótesis, el ser humano es libre y se guía por el amor de sí y la piedad. La perfectibilidad le permite tanto progresar como corromperse.
+### Libertad y perfectibilidad
+
+Dos rasgos nos separan de los demás animales. Mientras que ellos siguen siempre su instinto, nosotros podemos resistirnos a él, y en eso consiste nuestra **libertad**. Además, tenemos la capacidad de aprender y de adquirir facultades nuevas, a la que llama **perfectibilidad**.
+
+Gracias a la perfectibilidad han nacido el lenguaje, la razón y la moral. De ella proceden también nuestros vicios, porque lo que nos permite mejorar nos permite igualmente corrompernos.
+
+> El ser humano es bueno por naturaleza y se guía por el amor de sí y la piedad. El estado de naturaleza es una hipótesis que permite distinguir lo natural de lo que ha añadido la sociedad, para bien o para mal.
 
 ## El origen de la desigualdad
 
-Rousseau distingue dos clases de desigualdad.
+Si por naturaleza somos libres e iguales, hay que explicar de dónde proceden las diferencias entre ricos y pobres o entre señores y siervos. Rousseau distingue dos clases:
 
-- Natural o física. Depende de la edad, la salud, la fuerza o la inteligencia.
+- **Desigualdad natural o física.** Depende de la edad, la salud, la fuerza o el talento.
 
-- Moral o política. Depende de una convención y consiste en privilegios, como ser más rico o más poderoso que otros.
+- **Desigualdad moral o política.** Depende de un acuerdo entre los seres humanos y consiste en privilegios, como ser más rico o más poderoso.
 
-La segunda no puede justificarse mediante la primera. Surgió a lo largo de un proceso en el que podemos señalar varios momentos.
+La primera no justifica la segunda, porque los que mandan no son siempre los más fuertes ni los más sabios. La desigualdad política tiene, por tanto, una historia, que Rousseau reconstruye en tres pasos.
 
-Cuando se formaron las primeras familias y aldeas, los seres humanos comenzaron a compararse. Apareció entonces el amor propio, el deseo de ser preferido y considerado superior. No debe confundirse con el amor de sí. Quien tiene sed queda satisfecho al beber, pero quien busca la admiración depende siempre de la opinión ajena. Ser y parecer se convirtieron en cosas distintas.
+### El amor propio
 
-Más tarde, la agricultura y la metalurgia trajeron la división del trabajo y, con ella, la propiedad privada. El primero que cercó un terreno, dijo «esto es mío» y encontró a gente que lo creyera fue, según Rousseau, el verdadero fundador de la sociedad civil. Crecieron las diferencias entre ricos y pobres, y también la dependencia, la ambición y los conflictos.
+Al formarse las familias y las primeras aldeas, los seres humanos empezaron a compararse. Nació así el **amor propio**, que es el deseo de ser considerado superior a los demás. No debe confundirse con el amor de sí. Quien solo busca conservarse queda satisfecho cuando cubre sus necesidades, mientras que quien busca la admiración depende siempre de la opinión ajena.
 
-Para proteger sus bienes, los ricos propusieron un pacto que garantizaba a todos la seguridad y la propiedad. Los pobres lo aceptaron creyendo que aseguraban su libertad. En realidad, aquel pacto convirtió la desigualdad en un derecho.
+### La propiedad privada
 
-Locke había considerado la propiedad un derecho natural. Para Rousseau es una institución humana. Su crítica influirá en Marx, aunque Rousseau no propone abolirla, sino evitar que las diferencias de riqueza sean excesivas.
+La agricultura y la metalurgia trajeron la división del trabajo, y con ella la **propiedad privada**. Según Rousseau, el verdadero fundador de la sociedad fue el primero que cercó un terreno, dijo que era suyo y encontró gente que lo creyera. Desde entonces crecieron la dependencia, la ambición y los conflictos.
 
-No podemos regresar al estado de naturaleza, porque no es posible olvidar lo que hemos aprendido. ¿Podemos organizar la sociedad de otra manera?
+Para Locke, la propiedad era un derecho natural, anterior a la sociedad. Rousseau la considera una institución humana. No pide que se suprima, pero cree que la ley debe impedir las grandes diferencias de riqueza.
 
-> La desigualdad política nació con el amor propio, la división del trabajo y la propiedad privada. Un primer pacto engañoso convirtió en derecho los privilegios de los ricos.
+### El pacto de los ricos
+
+Los ricos, que eran los que más podían perder, propusieron unirse bajo unas leyes que protegieran a todos. Los pobres aceptaron porque creían asegurar su libertad, pero aquel pacto convirtió la desigualdad en un derecho. La sociedad que conocemos se apoya, según esta reconstrucción, en un engaño.
+
+> La desigualdad política no procede de la naturaleza. Surge cuando el amor propio nos lleva a compararnos, la propiedad separa a ricos y pobres, y un pacto injusto convierte esa separación en ley.
 
 ## Política
 
-«El hombre ha nacido libre y por todas partes se encuentra encadenado». Con estas palabras comienza el primer capítulo de _El contrato social_. Rousseau se pregunta qué puede hacer legítima la autoridad. No basta con la fuerza, porque ceder ante ella es un acto de necesidad y no un deber. La autoridad legítima solo puede nacer de un acuerdo.
+No es posible volver al estado de naturaleza, porque no podemos olvidar lo que hemos aprendido. Queda, sin embargo, otra salida, que es organizar la sociedad de manera justa. De ello trata _El contrato social_, que comienza con una frase célebre: «El hombre ha nacido libre, y por todas partes se encuentra encadenado» (I, 1).
 
-El problema consiste en encontrar una forma de asociación que proteja a cada uno con la fuerza de todos y en la que cada cual, al unirse a los demás, solo se obedezca a sí mismo y permanezca tan libre como antes.
+### El contrato social
 
-La solución es un nuevo contrato, por el que cada uno se entrega con todos sus derechos a la comunidad entera. Como la condición es igual para todos, nadie tiene interés en hacerla más gravosa. Y como cada uno se entrega a todos, no se entrega a nadie en particular. Podemos compararlo con otros autores contractualistas.
+Rousseau no explica en esta obra cómo surgió el poder, sino qué puede hacerlo legítimo. La fuerza no basta, porque ceder ante ella es una necesidad y no un deber. Tampoco basta la naturaleza, ya que nadie nace con derecho a mandar sobre otro. Solo un acuerdo libre puede crear una autoridad legítima.
 
-- Hobbes. Los individuos ceden sus derechos a un soberano absoluto a cambio de seguridad.
-
-- Locke. Los individuos crean un gobierno limitado para proteger sus derechos naturales a la vida, la libertad y la propiedad.
-
-- Rousseau. Los individuos forman un cuerpo político en el que el soberano es el propio pueblo.
+El acuerdo tiene que resolver un problema difícil. Debe proteger a cada persona con la fuerza de todos y lograr, al mismo tiempo, que cada una siga siendo tan libre como antes. La solución es el **contrato social**, por el que cada individuo se entrega con todos sus derechos a la comunidad entera (I, 6). Como la condición es igual para todos, nadie tiene interés en hacerla dura, y quien se entrega a todos no se somete a ninguno en particular.
 
 ### La voluntad general
 
-El contrato crea una voluntad común. Hay que distinguir tres conceptos.
+Al unirse, los individuos forman un cuerpo político con una voluntad propia. Rousseau distingue tres conceptos:
 
-- Voluntad particular. Es la que cada uno tiene como individuo y busca su interés privado.
+- **Voluntad particular.** Es la de cada persona cuando busca su propio interés.
 
-- Voluntad de todos. Es la suma de las voluntades particulares.
+- **Voluntad de todos.** Es la suma de las voluntades particulares.
 
-- Voluntad general. Es la que busca el bien común.
+- **Voluntad general.** Es la que busca el bien común.
 
-Imaginemos que los agricultores de una comarca deben repartir el agua en una sequía. Si cada uno pide lo que le conviene, tendremos solo una suma de intereses, aunque todos estuvieran de acuerdo. La voluntad general aparece cuando se preguntan qué reparto es mejor para la comarca de la que forman parte.
+Si los vecinos de un pueblo votan un impuesto pensando cada uno en lo que va a pagar, el resultado será la voluntad de todos. La voluntad general aparece cuando se preguntan qué impuesto conviene al pueblo en su conjunto. Puede ocurrir, por tanto, que la mayoría se equivoque sobre el bien común.
 
-Para que la votación exprese la voluntad general, los ciudadanos deben estar informados, juzgar por sí mismos y no votar según el interés de un grupo. Tampoco deben existir grandes desigualdades. Nadie ha de ser tan rico que pueda comprar a otro, ni tan pobre que se vea obligado a venderse.
+Para que una votación exprese la voluntad general hacen falta ciertas condiciones. Los ciudadanos deben estar informados y juzgar por sí mismos, sin seguir los intereses de un grupo. También hay que evitar las grandes desigualdades, de manera que nadie sea tan rico como para comprar a otro ni tan pobre como para tener que venderse (II, 11).
 
-### La soberanía y el gobierno
+### La soberanía popular
 
-La soberanía es el ejercicio de la voluntad general y pertenece al pueblo. Tiene dos características principales. Es inalienable, porque el pueblo no puede cederla ni ser representado en ella, y es indivisible, porque la voluntad es general o no lo es.
+La **soberanía** es el poder supremo de hacer las leyes, y pertenece al pueblo. Tiene dos características:
 
-El gobierno, en cambio, se encarga de aplicar las leyes y el pueblo puede limitarlo o sustituirlo. Volvamos al ejemplo de la sequía. Los ciudadanos aprueban la regla general de reparto del agua. ¿Tienen que reunirse también para calcular cuánto corresponde a cada finca y comprobar que se respetan los turnos?
+- **Inalienable.** El pueblo no puede cederla ni ser representado en ella. Por eso Rousseau dice que los ingleses solo son libres mientras eligen a su Parlamento, y que dejan de serlo en cuanto lo han elegido (III, 15).
 
-El pueblo puede confiar esas tareas a un grupo reducido de magistrados elegidos. Rousseau llama aristocracia electiva a esta forma de gobierno. El gobierno también puede ser democrático o monárquico. En todos los casos, el pueblo conserva la soberanía y ha de aprobar por sí mismo las leyes.
+- **Indivisible.** La voluntad es general o no lo es, y no puede repartirse entre varios poderes.
 
-Pero, si he de cumplir las leyes de la comunidad, ¿sigo siendo libre?
+El **gobierno** es distinto del soberano, porque no hace las leyes, sino que las aplica. Puede ser democrático, aristocrático o monárquico, según el número de personas que lo formen. Una democracia en la que todos ejecutaran las leyes le parece propia de un pueblo de dioses, y prefiere en general la **aristocracia electiva**, el gobierno de unos pocos elegidos por los ciudadanos. En todos los casos el pueblo conserva la soberanía y puede cambiar a quienes gobiernan.
 
-> El contrato legítimo consiste en entregarse a la comunidad entera en condiciones de igualdad. La voluntad general busca el bien común. La soberanía pertenece al pueblo y es inalienable e indivisible.
+### Comparación con Hobbes y Locke
 
-## Ética y libertad
+Los tres autores justifican el poder mediante un pacto, pero lo entienden de manera distinta:
 
-Al participar en la voluntad general, cada persona es a la vez ciudadano, porque hace la ley, y súbdito, porque la obedece. Quien cumple una ley que él mismo se ha dado no obedece a otro. Rousseau distingue tres formas de libertad.
+- **Hobbes.** Los individuos se someten a un soberano absoluto para obtener seguridad.
 
-- Libertad natural. Es la de hacer todo lo que permiten las propias fuerzas. Se pierde con el contrato.
+- **Locke.** Crean un gobierno limitado que proteja sus derechos naturales a la vida, la libertad y la propiedad.
 
-- Libertad civil. Está limitada por la voluntad general y protegida por la ley.
+- **Rousseau.** Forman un cuerpo político en el que el soberano es el propio pueblo.
 
-- Libertad moral. Consiste en obedecer la ley que uno se ha dado a sí mismo. Nos hace dueños de nosotros, porque «el impulso del solo apetito es esclavitud» (_El contrato social_, I, 8).
+> El poder solo es legítimo si nace de un contrato en el que todos se entregan por igual a la comunidad. La voluntad general busca el bien común, y la soberanía pertenece al pueblo, que no puede cederla ni dividirla.
 
-El paso a la sociedad legítima transforma, pues, al ser humano. Sustituye el instinto por la justicia y da a sus acciones un carácter moral que antes no tenían.
+## Ética y religión
 
-¿Qué ocurre con quien se niega a obedecer la voluntad general? Rousseau afirma que se le «obligará a ser libre» (_El contrato social_, I, 7). Quiere decir que la ley, igual para todos, protege a cada ciudadano de depender de otra persona. La expresión resulta, sin embargo, problemática, porque podría servir para justificar la imposición de la mayoría sobre quien discrepa.
+El contrato no solo cambia la organización política, sino también a las personas. En la sociedad justa, la justicia ocupa el lugar del instinto, y nuestras acciones adquieren un valor moral que antes no tenían.
 
-Una sociedad así solo es posible si sus miembros son capaces de juzgar por sí mismos y de querer el bien común. ¿Cómo formar a esos ciudadanos?
+### Las formas de la libertad
 
-> Al obedecer la ley que él mismo se ha dado, el ciudadano sigue siendo libre. El contrato sustituye la libertad natural por la civil y la moral.
+Quien participa en la voluntad general es a la vez **ciudadano**, porque hace las leyes, y **súbdito**, porque las cumple. Al obedecerlas se obedece a sí mismo, y de esta manera Rousseau hace compatibles la autoridad y la libertad. Distingue tres formas (I, 8):
 
-## Pedagogía
+- **Natural.** Permite hacer todo aquello que alcanzan nuestras fuerzas, y se pierde con el contrato.
 
-En _Emilio_, Rousseau describe la educación de un niño imaginario. Parte de la idea de que el ser humano es bueno por naturaleza y la sociedad lo corrompe. La educación tradicional llena al niño de conocimientos que no comprende y le enseña a obedecer. Rousseau propone otros principios.
+- **Civil.** Está limitada por la voluntad general y protegida por la ley.
 
-- El niño no es un adulto en miniatura. Tiene su propia manera de ver, de pensar y de sentir, y hay que respetar las etapas de su desarrollo.
+- **Moral.** Consiste en obedecer la ley que uno se ha dado a sí mismo. Nos hace dueños de nosotros, mientras que seguir solo el deseo es una forma de esclavitud.
 
-- La primera educación debe ser negativa. No consiste en enseñar la virtud y la verdad, sino en proteger al niño del vicio y del error.
+A quien se niegue a cumplir la voluntad general se le «obligará a ser libre» (I, 7). Rousseau quiere decir que una ley igual para todos impide que unos dependan del capricho de otros. La expresión es, sin embargo, muy discutida, porque puede servir para imponer una decisión a quien no está de acuerdo.
 
-- Se aprende mediante la experiencia y el contacto con la naturaleza. Si el niño rompe una ventana, comprenderá mejor para qué servía cuando sienta el frío que con un sermón.
+### La conciencia
 
-- La razón, la moral y la religión llegan más tarde, cuando está preparado para comprenderlas.
+La razón no basta para obrar bien. En _Emilio_, un sacerdote saboyano explica que nos ayuda a conocer el bien, pero que es la **conciencia**, un sentimiento innato, la que nos lleva a amarlo. Con este valor concedido al sentimiento, Rousseau se aleja de otros ilustrados y anticipa el Romanticismo.
 
-El objetivo es formar una persona libre, que piense por sí misma y no dependa de la opinión de los demás.
+El mismo personaje defiende una **religión natural**, que se apoya en la conciencia y en el orden del mundo y no necesita milagros ni autoridades. Esta parte del libro fue la que más escandalizó. En _El contrato social_ añade una **religión civil**, con unas pocas creencias que favorecen la convivencia, como la existencia de Dios, la vida futura y el respeto a las leyes. Prohíbe la intolerancia, pero permite expulsar a quien no acepte esas creencias (IV, 8).
 
-Esta propuesta tiene un límite muy importante. Sofía, la futura esposa de Emilio, recibe una educación diferente, orientada a agradar y cuidar a su marido. Mary Wollstonecraft denunció esta contradicción. Si la razón y la libertad son propias del ser humano, deben cultivarse también en las mujeres.
+> La libertad moral consiste en obedecer la ley que uno mismo se da, y por eso el ciudadano sigue siendo libre al cumplir la voluntad general. La razón conoce el bien, pero es la conciencia la que nos mueve a amarlo.
 
-> La educación debe respetar el desarrollo natural del niño y enseñarle a pensar por sí mismo mediante la experiencia. Rousseau no extendió este ideal a las mujeres.
+## Educación
+
+Una sociedad justa necesita personas capaces de juzgar por sí mismas. En _Emilio_, Rousseau imagina la educación de un niño desde que nace hasta que se casa. Parte de la misma idea que guía el resto de su obra, la de que la naturaleza es buena y la sociedad la estropea.
+
+La enseñanza de su época llenaba al niño de conocimientos que no comprendía y lo acostumbraba a obedecer. Frente a ella propone estos principios:
+
+- **Respetar las etapas.** El niño no es un adulto pequeño, sino que tiene su propia manera de ver, de pensar y de sentir.
+
+- **Empezar por una educación negativa.** Al principio no hay que enseñar la virtud ni la verdad, sino proteger al niño del vicio y del error.
+
+- **Aprender por la experiencia.** Si rompe la ventana de su cuarto, sentir el frío le enseñará más que un sermón.
+
+- **Retrasar la razón y la moral.** Los libros, la moral y la religión llegan cuando está preparado para entenderlos.
+
+El objetivo es formar a una persona libre, que no dependa de la opinión de los demás. Este ideal, sin embargo, no alcanza a las mujeres. A Sofía, la futura esposa de Emilio, se la educa para agradar a su marido y cuidar de él. Mary Wollstonecraft denunciará la contradicción, porque, si la razón y la libertad son propias del ser humano, deben cultivarse en ambos sexos.
+
+> La educación debe respetar el desarrollo natural del niño y enseñarle a pensar por sí mismo mediante la experiencia. Rousseau reservó este ideal a los hombres y propuso para las mujeres una educación subordinada a ellos.
 
 ## Valoración e influencia
 
-_El contrato social_ y _Emilio_ fueron condenados, y Rousseau tuvo que huir. Pocos años después de su muerte, los revolucionarios franceses lo convirtieron en uno de sus maestros. La Declaración de los Derechos del Hombre y del Ciudadano de 1789 afirma que la ley es la expresión de la voluntad general.
+Rousseau planteó un problema que sigue abierto, el de cómo vivir en sociedad sin perder la libertad. Su respuesta, según la cual solo es legítima la ley que el pueblo se da a sí mismo, está en la base de la idea moderna de democracia.
 
-Kant reconoció la influencia que había ejercido sobre él. La idea de que la libertad consiste en obedecer la ley que uno mismo se da se encuentra en el origen de su concepto de autonomía. Marx continuó la crítica de la desigualdad y de la propiedad, y la pedagogía contemporánea conserva la idea de que el niño debe aprender de manera activa.
+Influyó en ámbitos muy distintos:
 
-Su pensamiento político ha recibido interpretaciones opuestas. Unos ven en él al defensor de la democracia participativa. Otros consideran que la voluntad general deja sin protección al individuo frente a la comunidad, a diferencia de los derechos naturales de Locke. También se le ha reprochado la distancia entre sus ideas y su vida, pues entregó a sus cinco hijos a un hospicio.
+- **En la Revolución francesa.** La Declaración de 1789 afirma que la ley es la expresión de la voluntad general.
 
-La comparación con Hobbes resume su posición. Para Hobbes, el ser humano es egoísta por naturaleza, y la sociedad pone límites al conflicto. Para Rousseau, el ser humano es bueno por naturaleza, y es una sociedad mal organizada la que lo corrompe. De ahí que confíe en que otra política y otra educación puedan mejorarlo.
+- **En Kant.** La idea de obedecer la ley que uno mismo se da prepara su concepto de autonomía.
 
-> Rousseau influyó en la Revolución francesa, en la autonomía de Kant y en la pedagogía. Se discute si la voluntad general fortalece la democracia o amenaza la libertad individual.
+- **En Marx.** Continúa la crítica de la propiedad y de la desigualdad, aunque propone abolir la propiedad privada de los medios de producción.
+
+- **En la pedagogía.** Muchos educadores posteriores han defendido, como él, que el niño aprenda de manera activa y según su edad.
+
+También ha recibido críticas importantes:
+
+- **Sobre la voluntad general.** No es fácil saber cuándo una decisión busca de verdad el bien común. Quien afirme conocerla puede imponerse en su nombre, y el individuo queda menos protegido que con los derechos naturales de Locke.
+
+- **Sobre la participación directa.** Exigir que el pueblo apruebe por sí mismo las leyes parece posible en una ciudad pequeña, pero difícil en un Estado grande.
+
+- **Sobre el estado de naturaleza.** Si es una hipótesis, no demuestra que la sociedad sea la causa de todos nuestros males.
+
+- **Sobre las mujeres.** Las dejó fuera de la ciudadanía y de la educación para la libertad que defendía para los hombres.
+
+La comparación con Hobbes resume su posición. Hobbes piensa que las pasiones humanas llevan al conflicto y que solo un poder fuerte puede contenerlas. Rousseau considera que el conflicto nace de una sociedad mal organizada, y por eso confía en que otra política y otra educación puedan mejorarnos.
+
+> Rousseau influyó en la Revolución francesa, en Kant y en la pedagogía. Se discute si la voluntad general fortalece la democracia o deja sin protección a quien discrepa, y es evidente la contradicción de excluir a las mujeres.
 
 Referencia | rousseau

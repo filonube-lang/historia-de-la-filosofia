@@ -1,135 +1,199 @@
 # Simone de Beauvoir
 
-¿Qué significa ser mujer en una sociedad que ha decidido de antemano lo que una mujer debe ser?
+## Vida y obras
 
-## Filosofía y experiencia
+Simone de Beauvoir nació en París en 1908, en una familia burguesa que perdió buena parte de su fortuna después de la Primera Guerra Mundial. Su madre era muy religiosa y la llevó a un colegio católico para niñas, donde conoció a su gran amiga Zaza. Siendo adolescente perdió la fe, y decidió dedicarse a estudiar y a escribir en lugar de prepararse para el matrimonio.
 
-Simone de Beauvoir nació en París en 1908, en una familia burguesa y católica que perdió buena parte de su fortuna. Estudió Filosofía en la Sorbona y en 1929 aprobó la oposición para ser profesora. Con veintiún años fue la persona más joven en conseguirlo y obtuvo el segundo puesto, detrás de Jean-Paul Sartre, que sería su compañero intelectual y sentimental durante toda la vida. Murió en 1986.
+Estudió Filosofía en la Sorbona. En 1929 aprobó la oposición para ser profesora con el segundo puesto, y a sus veintiún años fue la persona más joven que lo había logrado. El primero fue Jean-Paul Sartre, con quien mantuvo hasta la muerte de él una relación intelectual y amorosa, sin casarse ni vivir juntos y con libertad para tener otras parejas.
 
-Escribió ensayos, novelas y memorias. Entre sus obras filosóficas destacan _Para una moral de la ambigüedad_ (1947), _El segundo sexo_ (1949) y _La vejez_ (1970). En la década de 1970 participó de manera activa en el movimiento feminista.
+Dio clases en varios institutos hasta 1943, cuando fue apartada de la enseñanza por la denuncia de la madre de una alumna. Desde entonces vivió de la escritura. La guerra y la ocupación alemana la convencieron de que un intelectual debe comprometerse con su tiempo, y en 1945 fundó con Sartre y otros autores la revista _Les Temps Modernes_. Más tarde denunció las torturas del ejército francés en Argelia y, desde 1970, participó en el movimiento feminista. Murió en París en 1986.
 
-Cuando empezó a escribir _El segundo sexo_, las francesas acababan de conseguir el derecho al voto. La igualdad legal parecía cercana, pero en la vida cotidiana seguía esperándose de ellas que se dedicaran al hogar. Beauvoir advirtió algo más. Un hombre no necesita presentarse como tal, porque se le considera el modelo de ser humano. Una mujer, en cambio, tiene que comenzar por decir que es mujer.
+Estas son sus obras principales:
 
-De ahí la pregunta que guía el libro: ¿qué es una mujer? Para responderla, Beauvoir parte de la filosofía existencialista. Veamos primero qué entiende por ser humano.
+- _La invitada_ (1943). Es su primera novela y trata de la dificultad de aceptar la libertad de los demás.
 
-> Beauvoir estudia la situación de las mujeres desde la filosofía existencialista. Parte de que el varón se considera el modelo de ser humano y la mujer, un caso particular.
+- _Para una moral de la ambigüedad_ (1947). Expone su ética.
+
+- _El segundo sexo_ (1949). Analiza la situación de las mujeres. Es su obra más influyente.
+
+- _Los mandarines_ (1954). Es una novela sobre los intelectuales de la posguerra, con la que ganó el Premio Goncourt.
+
+- _Memorias de una joven formal_ (1958). Es el primer volumen de su autobiografía.
+
+- _La vejez_ (1970). Estudia cómo trata la sociedad a los ancianos.
+
+> Beauvoir nació en París en 1908 y fue profesora, novelista y filósofa. Formó parte del existencialismo junto a Sartre, y con _El segundo sexo_, de 1949, convirtió la situación de las mujeres en un problema filosófico.
 
 ## Antropología
 
-El existencialismo sostiene que «la existencia precede a la esencia», según la fórmula de Sartre en _El existencialismo es un humanismo_. Un objeto, como un cuchillo, se fabrica según una idea previa y para una finalidad. El ser humano, en cambio, no tiene una naturaleza que determine lo que ha de ser. Primero existe y después se hace a sí mismo mediante sus decisiones. Es, por tanto, libertad y proyecto.
+Beauvoir se pregunta qué es una mujer, pero antes necesita aclarar qué es un ser humano. Lo hace desde el **existencialismo**, la corriente que estudia la existencia concreta de cada persona y la entiende como libertad.
 
-Beauvoir comparte esta tesis con Sartre, pero insiste más en una idea. La libertad se ejerce siempre en una situación. Nuestro cuerpo, la época en la que vivimos, la educación recibida, los recursos económicos y las expectativas de los demás abren unas posibilidades y cierran otras. Todos somos libres, pero no todos disponemos de las mismas oportunidades para ejercer la libertad.
+### La existencia y la libertad
 
-Dos conceptos permiten analizar la vida humana.
+Sartre resume el punto de partida en una fórmula, «la existencia precede a la esencia» (_El existencialismo es un humanismo_). Un cuchillo se fabrica según una idea previa y para una finalidad. El ser humano, en cambio, no tiene una naturaleza que fije lo que ha de ser. Primero existe y después se va haciendo mediante sus decisiones, de modo que es siempre un **proyecto** sin terminar.
 
-- Trascendencia. Es la capacidad de superar lo dado y proyectarse hacia el futuro, por ejemplo al crear, investigar o participar en la vida pública.
+No podemos dejar de elegir, porque también quien se deja llevar por la costumbre ha decidido hacerlo. Esta libertad produce inquietud, y a menudo intentamos ocultárnosla. La **mala fe** es el engaño por el que una persona se convence a sí misma de que no podía actuar de otra manera.
 
-- Inmanencia. Es la vida reducida a la repetición y a la conservación de lo que ya existe.
+### La situación
 
-Toda existencia incluye ambas dimensiones, porque también hay que comer, descansar y mantener la casa. Pero solo nos realizamos como seres libres mediante la trascendencia. Si alguien renuncia por sí mismo a su libertad, comete una falta moral. Si otros se la impiden, sufre una opresión.
+Beauvoir comparte estas ideas, pero insiste en que la libertad nunca se ejerce en el vacío. La **situación** es el conjunto de condiciones en que vive cada persona, como su cuerpo, su época, su educación, sus recursos y lo que los demás esperan de ella. Estas condiciones abren unas posibilidades y cierran otras.
 
-Pensemos en dos mujeres que quieren continuar sus estudios. Una cuenta con ingresos propios y comparte el cuidado de sus hijos. La otra depende económicamente de su familia y se ocupa sola de los cuidados. Las dos pueden imaginar un futuro distinto. ¿Tienen las mismas posibilidades de realizarlo? La libertad se ejerce siempre en una situación concreta. ¿Cómo se ha configurado la situación de las mujeres?
+Dos mujeres pueden desear por igual continuar sus estudios. Si una dispone de ingresos y comparte el cuidado de sus hijos, mientras que la otra depende de su familia y se ocupa sola de ellos, no tienen las mismas posibilidades de conseguirlo. Ambas son libres, pero la libertad de la segunda encuentra obstáculos que no dependen solo de ella.
 
-> El ser humano no tiene una esencia fijada y se construye mediante sus proyectos. La libertad se ejerce siempre en una situación, que puede favorecer la trascendencia o encerrar en la inmanencia.
+### Trascendencia e inmanencia
 
-## La mujer como la Otra
+En toda vida humana se combinan dos dimensiones:
 
-Hegel había explicado que cada conciencia se afirma oponiéndose a otra. Los habitantes de un pueblo consideran extraños a los del pueblo vecino. Normalmente esta relación es recíproca, pues los vecinos piensan lo mismo de ellos.
+- **Trascendencia.** Es la capacidad de superar lo dado y dirigirse hacia el futuro mediante proyectos, como crear, investigar o participar en la vida pública.
 
-Entre hombres y mujeres falta esa reciprocidad. El varón se ha situado como el Sujeto, lo esencial y lo absoluto. La mujer se define en relación con él y es la Otra, lo inesencial. Por eso Beauvoir la llama «el segundo sexo». En la introducción de _El segundo sexo_, Beauvoir rastrea esta forma de mirar a la mujer en la historia de la filosofía. Al leer a Aristóteles y a Tomás de Aquino, destaca cómo toman al varón como medida y describen a la mujer por lo que, en comparación con él, le faltaría.
+- **Inmanencia.** Es la vida dedicada a repetir y conservar lo que ya existe, como ocurre al limpiar o preparar la comida.
 
-¿Por qué las mujeres no han respondido afirmándose como sujetos? Beauvoir señala varias diferencias con otros grupos oprimidos.
+La inmanencia es necesaria y no tiene nada de malo por sí misma, pero se convierte en un problema cuando una persona queda encerrada en ella. Si lo consiente pudiendo evitarlo, comete una falta moral. Si otros se lo imponen, sufre una **opresión**.
 
-- No forman una minoría ni constituyen un grupo separado. Viven dispersas entre los hombres, unidas a ellos por la familia, el trabajo y los afectos.
-
-- No recuerdan un acontecimiento histórico que diera origen a su sometimiento, por lo que este parece natural.
-
-- Algunas obtienen ventajas al aceptar su papel, como la protección económica y la posibilidad de evitar el riesgo de decidir. Beauvoir habla por ello de cierta complicidad, aunque la responsabilidad depende de las posibilidades reales que cada una haya tenido.
-
-Si la situación parece natural, habrá que examinar las razones que se han dado para justificarla.
-
-> El varón se ha definido como Sujeto y ha convertido a la mujer en la Otra. La relación es opresiva porque no hay reciprocidad.
-
-## Crítica de las explicaciones tradicionales
-
-En el primer volumen, _Los hechos y los mitos_, Beauvoir analiza las teorías que han pretendido explicar la condición de la mujer.
-
-- La biología señala diferencias reales, como el embarazo o la fuerza física. Pero los hechos biológicos no determinan un destino. Su importancia depende del valor que les da cada sociedad y de los medios técnicos disponibles. También cuenta cómo vive cada mujer su propio cuerpo. Un embarazo puede tener significados muy distintos según sus proyectos, sus recursos y el apoyo que reciba.
-
-- El psicoanálisis de Freud estudia cómo se vive el cuerpo. Sin embargo, toma al varón como modelo y no explica por qué lo masculino tiene mayor prestigio.
-
-- El materialismo histórico relaciona la opresión con la propiedad privada. Aporta una idea valiosa, la importancia de la economía, pero no basta para explicar por qué la división de tareas se convirtió en dominio.
-
-Estudia después la historia y observa que las mujeres han estado casi siempre sometidas a la autoridad del padre o del marido. A ello contribuyeron los embarazos continuos y su exclusión de las actividades a las que se concedía más valor.
-
-### Los mitos
-
-La desigualdad se ha apoyado también en los mitos creados por los varones. La mujer aparece como madre, musa, santa, tentadora o bruja, como misterio y como naturaleza. Son imágenes contradictorias. Todas ellas ocultan a las mujeres reales detrás de una supuesta esencia inmutable, el «eterno femenino». Cuando una mujer no se ajusta a esa imagen, no se concluye que el mito sea falso, sino que ella no es verdaderamente femenina.
-
-Si ni la biología ni una esencia eterna explican lo que es una mujer, ¿cómo se llega a serlo?
-
-> Ni la biología, ni el psicoanálisis, ni la economía explican por sí solos la situación de la mujer. El mito del eterno femenino presenta como naturaleza lo que es un producto histórico.
-
-## «No se nace mujer, se llega a serlo»
-
-Con esta frase comienza el primer capítulo del segundo volumen, _La experiencia vivida_. Beauvoir no niega la existencia del cuerpo ni las diferencias biológicas. Sostiene que la feminidad, entendida como un conjunto de actitudes y comportamientos, es una construcción de la sociedad.
-
-El aprendizaje comienza en la infancia. Al niño se lo anima a explorar, competir y valerse por sí mismo. A la niña se le enseña a ser dulce, a cuidar su aspecto y a gustar. Aprende así a verse como un objeto para la mirada de otros. Más tarde, el matrimonio y la maternidad se le presentan como su destino.
-
-La vida doméstica tradicional es un ejemplo de inmanencia. La limpieza y la cocina han de repetirse cada día y no dejan una obra duradera. Beauvoir compara estas tareas con el castigo de Sísifo, condenado a subir una y otra vez una piedra que siempre vuelve a caer. No desprecia a quien las realiza. Critica que se impongan solo a las mujeres y les impidan desarrollar otros proyectos.
-
-El feminismo posterior distinguirá entre sexo, conjunto de rasgos biológicos, y género, construcción cultural elaborada a partir de ellos. Beauvoir no utilizó esta terminología, pero su análisis contribuyó a prepararla.
-
-Si la feminidad se ha construido, también puede transformarse. ¿Qué cambios son necesarios?
-
-> La feminidad no es una esencia natural, sino una construcción social que se aprende desde la infancia. Este análisis prepara la distinción entre sexo y género.
+> El ser humano no tiene una esencia fija y se construye mediante sus proyectos. La libertad se ejerce siempre dentro de una situación, que puede abrir el camino a la trascendencia o encerrar a la persona en la inmanencia.
 
 ## Ética
 
-En _Para una moral de la ambigüedad_, Beauvoir expone los fundamentos de su ética. No existen valores eternos establecidos por Dios o por la naturaleza. Somos nosotros quienes damos sentido al mundo mediante nuestros proyectos. ¿Puede entonces hacer cada uno lo que quiera?
+Si no hay una naturaleza humana ni un Dios que fije lo que debemos hacer, podría pensarse que todo está permitido. En _Para una moral de la ambigüedad_, Beauvoir trata de demostrar que el existencialismo permite fundamentar una moral.
 
-No, porque la libertad es el fundamento de todos los valores, y no puedo afirmar la mía sin querer también la de los demás. Mis proyectos necesitan que otros los comprendan, los continúen o los discutan. Un reconocimiento obtenido por la fuerza carece de valor. La opresión es, por tanto, inmoral, y luchar contra ella es una obligación.
+### La ambigüedad
 
-Muchas personas intentan huir de su libertad. Se refugian en una causa, una costumbre o un papel social y afirman que no podían actuar de otro modo. El existencialismo llama mala fe a este autoengaño.
+La **ambigüedad** es el rasgo propio de la condición humana. Somos sujetos libres que dan sentido al mundo y, al mismo tiempo, cuerpos frágiles que los demás pueden ver como objetos. Cada uno se siente único, aunque depende de los otros. Muchos filósofos han intentado eliminar esta tensión, por ejemplo al reducir el ser humano a pura materia o a puro espíritu. Beauvoir propone aceptarla y actuar a partir de ella.
 
-La ética de Beauvoir tampoco acepta que se justifique la situación de las mujeres diciendo que son felices. No sabemos medir la felicidad ajena, y es fácil llamar feliz a la situación que nos interesa mantener. El criterio debe ser la libertad, es decir, las posibilidades reales que tiene cada persona de decidir su vida.
+### La huida de la libertad
 
-> La libertad es el fundamento de los valores. Querer la propia libertad exige querer la de los demás, por lo que la opresión es moralmente injustificable.
+Durante la infancia, los valores parecen tan firmes como el sol y la luna, porque los adultos los presentan ya hechos. En la adolescencia descubrimos que han sido creados por seres humanos y que nos corresponde elegir. No todos lo aceptan, y Beauvoir describe varias formas de evitarlo:
+
+- **El hombre serio** se somete a una causa, como una religión, un partido o una carrera, y la trata como si tuviera un valor absoluto. Puede llegar a sacrificar por ella a otras personas.
+
+- **El nihilista** descubre que no hay valores absolutos y concluye que nada tiene valor.
+
+- **El aventurero** disfruta de actuar, pero no le importa para qué actúa ni qué consecuencias tiene para los demás.
+
+### Querer la libertad de los otros
+
+Todo valor nace de la libertad de alguien. Quien quiere que su vida tenga valor debe querer, por tanto, la libertad que lo hace posible, y no puede limitarse a la suya. Nuestros proyectos necesitan que otras personas los comprendan, los continúen o los discutan, y un reconocimiento obtenido por la fuerza no sirve de nada. «Quererse libre es también querer libres a los demás».
+
+La opresión es, en consecuencia, inmoral, y quien la sufre tiene derecho a rebelarse. Para impedirlo, los opresores suelen presentarla como un hecho natural, ya que nadie puede rebelarse contra la naturaleza. Esta observación prepara el análisis de la situación de las mujeres.
+
+> La moral no necesita valores eternos, porque se funda en la libertad humana. Como nuestros proyectos dependen de los demás, querer la propia libertad obliga a querer también la de ellos y a combatir la opresión.
+
+## La mujer como la Otra
+
+En _El segundo sexo_, Beauvoir aplica estas ideas a la mitad de la humanidad. Observa que un hombre no necesita explicar que lo es, porque el varón se considera el modelo de ser humano. La mujer aparece, en cambio, como un caso particular que debe definirse.
+
+### El Sujeto y la Otra
+
+Hegel había mostrado que la conciencia se afirma al oponerse a otra. Los habitantes de un pueblo ven como extraños a los del pueblo vecino, pero al viajar descubren que también ellos lo son para los demás. La **alteridad**, la condición de ser otro, suele ser así recíproca.
+
+Entre hombres y mujeres falta esa reciprocidad. El varón se ha presentado como el Sujeto, lo esencial, y ha definido a la mujer en relación con él. Ella es **la Otra**, lo secundario, y a eso alude el título del libro. Beauvoir encuentra esta idea en filósofos como Aristóteles y Tomás de Aquino, que describían a la mujer por lo que le faltaba en comparación con el hombre.
+
+### Por qué se ha mantenido
+
+Otros grupos oprimidos se han rebelado. Beauvoir señala tres razones que lo han hecho más difícil en el caso de las mujeres:
+
+- **La dispersión.** Viven repartidas entre los hombres, unidas a ellos por la familia, el trabajo y los afectos, y a menudo se sienten más cercanas a su marido que a otras mujeres.
+
+- **La falta de un origen conocido.** No recuerdan un acontecimiento que iniciara su sometimiento, y por eso parece natural.
+
+- **Las ventajas de la dependencia.** Aceptar el papel de Otra puede ofrecer protección económica y evita el riesgo de decidir. Beauvoir habla por ello de una cierta complicidad, aunque la responsabilidad de cada mujer depende de las posibilidades que haya tenido.
+
+> El varón se ha definido como Sujeto y ha convertido a la mujer en la Otra. La falta de reciprocidad distingue esta relación de otras, y se ha mantenido porque las mujeres viven dispersas y su situación parece natural.
+
+## La crítica de las explicaciones tradicionales
+
+Beauvoir examina en el primer volumen, _Los hechos y los mitos_, las razones que se han dado para explicar la situación de las mujeres. Todas contienen algo de verdad, pero ninguna basta.
+
+### La biología, el psicoanálisis y la economía
+
+- **La biología** señala diferencias reales, como el embarazo o la fuerza física. Sin embargo, un hecho biológico no es un destino. Su importancia depende de los medios técnicos, de los valores de cada sociedad y de cómo vive cada mujer su propio cuerpo.
+
+- **El psicoanálisis** de Freud estudia la manera de vivir el cuerpo, y en esto acierta. Toma, no obstante, al varón como modelo, y no explica por qué lo masculino tiene más prestigio.
+
+- **El materialismo histórico** de Marx y Engels relaciona la opresión de las mujeres con la propiedad privada. Destaca con razón la importancia de la economía, pero no aclara por qué el reparto de tareas entre los sexos se convirtió en un dominio de uno sobre otro.
+
+La historia muestra que las mujeres han dependido casi siempre del padre o del marido. Los embarazos continuos las apartaron de las actividades que las sociedades más valoraban, como la guerra o la caza, y los varones convirtieron esa ventaja en leyes y costumbres.
+
+### El mito del eterno femenino
+
+La desigualdad se apoya también en los mitos. La literatura y la religión han presentado a la mujer como madre, musa, santa, tentadora o bruja. Estas imágenes se contradicen entre sí, pero coinciden en ocultar a las mujeres reales detrás de una esencia misteriosa e inmutable, el **eterno femenino**.
+
+El mito resiste incluso cuando la realidad lo desmiente. Si una mujer no se ajusta a él, no se piensa que la imagen sea falsa, sino que ella no es bastante femenina.
+
+> Ni la biología, ni el psicoanálisis, ni la economía explican por sí solos la situación de las mujeres. El mito del eterno femenino la justifica al presentar como una esencia lo que es resultado de la historia.
+
+## Llegar a ser mujer
+
+El segundo volumen, _La experiencia vivida_, estudia cómo viven las mujeres esa situación desde la infancia hasta la vejez. Comienza con la frase más conocida de Beauvoir, «No se nace mujer, se llega a serlo».
+
+### El aprendizaje de la feminidad
+
+La frase no niega que existan diferencias biológicas. Afirma que la **feminidad**, el conjunto de actitudes y comportamientos que se esperan de una mujer, es una construcción social que se aprende.
+
+El aprendizaje empieza muy pronto. Al niño se le anima a explorar, a competir y a valerse por sí mismo, mientras que a la niña se le enseña a ser dulce, a cuidar su aspecto y a gustar. Ella se acostumbra así a verse como un objeto para la mirada de los demás. Más tarde, el matrimonio y la maternidad se le presentan como su destino, y no como una elección entre otras.
+
+### El trabajo doméstico
+
+La vida del ama de casa tradicional es el mejor ejemplo de inmanencia impuesta. La limpieza y la cocina deben repetirse cada día y no dejan una obra duradera. Beauvoir las compara con el castigo de Sísifo, condenado a subir una y otra vez una piedra que siempre vuelve a caer.
+
+Su crítica no se dirige a quienes hacen estas tareas ni al cuidado en sí mismo. Una persona puede elegirlo, compartirlo y tener además otros proyectos. Lo que rechaza es que se imponga solo a las mujeres y les cierre los demás caminos.
+
+A menudo se responde que muchas mujeres son felices así. Beauvoir no acepta este argumento, porque nadie puede medir la felicidad ajena y resulta fácil llamar feliz a la situación que nos conviene mantener. Lo que debe juzgarse es la libertad, es decir, las posibilidades reales de decidir sobre la propia vida.
+
+### Sexo y género
+
+El feminismo posterior distinguirá entre el **sexo**, los rasgos biológicos, y el **género**, lo que cada sociedad construye a partir de ellos. Beauvoir no usó estos términos, pero su análisis preparó la distinción.
+
+> La feminidad se aprende desde la infancia y no procede de la naturaleza. La educación y el trabajo doméstico encierran a muchas mujeres en la inmanencia, y que parezcan felices no demuestra que sean libres.
 
 ## Política
 
-La liberación de las mujeres no puede depender solo del esfuerzo individual. Requiere cambios en toda la sociedad. Beauvoir señala varias condiciones.
+Lo que se ha construido puede cambiarse, aunque no basta para ello el esfuerzo de cada mujer. Si la situación limita la libertad, es la situación lo que hay que transformar.
 
-- Independencia económica. El trabajo remunerado es indispensable, aunque no suficiente. De poco sirve si la mujer sigue realizando sola todas las tareas del hogar.
+### Las condiciones de la emancipación
 
-- Educación igualitaria. Niñas y niños deben recibir la misma formación, las mismas exigencias y la misma libertad.
+- **Independencia económica.** El trabajo remunerado es indispensable, pero insuficiente si la mujer sigue haciendo sola todas las tareas del hogar.
 
-- Maternidad libre. Tener hijos ha de ser una elección, por lo que defiende el acceso a los anticonceptivos y al aborto. La sociedad debe colaborar en el cuidado de los hijos.
+- **Educación igualitaria.** Niñas y niños han de recibir la misma formación, con las mismas exigencias y la misma libertad.
 
-- Acción colectiva. Las mujeres han de actuar juntas para transformar las leyes, las costumbres y los mitos.
+- **Maternidad libre.** Tener hijos debe ser una elección. Beauvoir defiende por ello los anticonceptivos y el aborto legal, y pide que la sociedad colabore en el cuidado de los niños.
 
-En 1949 confiaba en que el socialismo traería consigo la igualdad. Más tarde comprendió que era necesaria una lucha propia de las mujeres, y en 1972 se declaró feminista. El año anterior había firmado el Manifiesto de las 343, en el que otras tantas mujeres afirmaban haber abortado, cuando hacerlo era un delito en Francia.
+- **Acción colectiva.** Las leyes y las costumbres solo cambian si las mujeres actúan juntas.
 
-El objetivo no es que las mujeres dominen a los varones ni que desaparezcan todas las diferencias. Se trata de que ambos puedan reconocerse mutuamente como sujetos libres.
+En 1949 confiaba en que el socialismo traería la igualdad. Con el tiempo comprobó que no era así, y en 1972 se declaró feminista y defendió una lucha propia de las mujeres. Un año antes había firmado el Manifiesto de las 343, en el que otras tantas mujeres declaraban haber abortado cuando hacerlo era un delito en Francia.
 
-> La emancipación exige independencia económica, educación igualitaria, maternidad libre y acción colectiva. Su meta es una relación recíproca entre personas libres.
+La meta no es que las mujeres dominen a los varones ni que desaparezcan todas las diferencias. Consiste en que unos y otras se reconozcan como sujetos libres, también en el amor, que solo es auténtico entre iguales.
+
+### La vejez
+
+En _La vejez_, Beauvoir aplica un análisis parecido a los ancianos. También a ellos se los convierte en otros, se los aparta de los proyectos comunes y se justifica su abandono como algo natural. El envejecimiento es un hecho biológico, pero la manera de vivirlo depende en gran parte de la sociedad.
+
+> La emancipación exige independencia económica, educación igualitaria, maternidad libre y acción colectiva. Su fin es que mujeres y hombres se reconozcan como libres, y el mismo criterio sirve para juzgar cómo trata una sociedad a sus ancianos.
 
 ## Valoración e influencia
 
-_El segundo sexo_ provocó un gran escándalo. El Vaticano lo incluyó en el índice de libros prohibidos y muchos intelectuales atacaron a su autora. Con el tiempo se convirtió en una de las obras fundamentales del feminismo e influyó en Betty Friedan y Kate Millett.
+_El segundo sexo_ causó un gran escándalo, y la Iglesia católica lo incluyó en el índice de libros prohibidos. Con los años se convirtió en una de las obras fundamentales del feminismo e influyó en autoras como Betty Friedan y Kate Millett. Durante mucho tiempo se consideró a Beauvoir una simple seguidora de Sartre. Hoy se reconoce que su análisis de la situación y de la dependencia de los demás es una aportación propia.
 
-Beauvoir continúa la tradición de Mary Wollstonecraft. Ambas rechazan que la inferioridad de las mujeres sea natural y destacan el papel de la educación. Wollstonecraft se apoya en la razón común a todos los seres humanos. Beauvoir parte de la libertad y analiza, además, los mitos, el cuerpo y la economía. Frente a Marx, sostiene que la opresión de las mujeres no se explica solo por la lucha de clases.
+### Las críticas
 
-Su obra también ha sido discutida.
+- **El modelo de vida.** El feminismo de la diferencia le reprocha que tome como ideal la vida de los varones y valore poco la maternidad y los cuidados.
 
-- El feminismo de la diferencia le reprocha que tome como modelo la vida de los varones y valore poco la maternidad y los cuidados.
+- **La generalización.** Otras autoras señalan que habla de las mujeres a partir de las blancas y burguesas, y que presta poca atención a las diferencias de raza y de clase.
 
-- Otras autoras señalan que generaliza la experiencia de las mujeres blancas y burguesas y presta poca atención a las diferencias de raza y clase.
+- **El sexo.** Judith Butler sostiene que también nuestra manera de entender el sexo está condicionada por la cultura, y no solo el género.
 
-- Judith Butler plantea que no solo el género, sino también nuestra manera de entender el sexo está condicionada por la cultura.
+- **La complicidad.** Puede discutirse hasta qué punto es justo hablar de ella cuando apenas existen alternativas.
 
-Estas críticas muestran la vigencia de su pregunta. Siempre que una sociedad presenta como natural el lugar que ocupa un grupo de personas, conviene averiguar cómo ha llegado a ocuparlo y quién lo ha decidido.
+### Comparación con otros autores
 
-> Beauvoir es una referencia fundamental del feminismo. Se le ha criticado que valore poco los cuidados y que generalice la experiencia de algunas mujeres.
+- **Wollstonecraft.** Ambas niegan que la inferioridad de las mujeres sea natural y dan gran importancia a la educación. Wollstonecraft se apoya en la razón común a todos, y Beauvoir, en la libertad. Esta estudia además los mitos, el cuerpo y el trabajo.
+
+- **Kant.** Los dos fundan la moral en la libertad y no en Dios ni en la felicidad. Kant busca una ley válida para cualquier ser racional, mientras que Beauvoir parte de personas situadas y no ofrece reglas generales.
+
+- **Marx.** Coinciden en que las ideas dominantes presentan como natural lo que es histórico. Para Beauvoir, sin embargo, la opresión de las mujeres no se reduce a la lucha de clases.
+
+- **Sartre.** Comparten la idea de libertad. Beauvoir destaca más que él, en sus primeras obras, los límites que impone la situación y la necesidad de los otros.
+
+> Beauvoir unió el existencialismo y el feminismo al mostrar que una situación injusta puede limitar la libertad. Se le critica que generalice la experiencia de algunas mujeres y valore poco los cuidados, pero su análisis sigue siendo una referencia.
 
 Referencia | beauvoir

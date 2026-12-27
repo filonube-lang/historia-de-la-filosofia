@@ -9,7 +9,7 @@ def preparar(epocas, carpeta, plantilla, nav, formato, error):
     paginas = {}
     for epoca, bloques in epocas:
         for _, capitulos in bloques:
-            for n, _, enlace in capitulos:
+            for n, titulo_indice, enlace in capitulos:
                 clave = f"capitulo-{n:02}"
                 if enlace and enlace != clave:
                     continue
@@ -36,8 +36,18 @@ def preparar(epocas, carpeta, plantilla, nav, formato, error):
                     imagenes.append(f'<span><img src="{escape(src)}" alt="{escape(nombre)}"{estilo}></span>')
                 rotulo = portada.get("fechas", f"Capítulo {n:02} · {epoca}")
                 cuerpo, indice = [], []
-                for linea in texto.splitlines():
+                en_lista = False
+                for linea in [*texto.splitlines(), ""]:
                     linea = linea.strip()
+                    if linea.startswith("- "):
+                        if not en_lista:
+                            cuerpo.append("<ul>")
+                            en_lista = True
+                        cuerpo.append(f"<li>{formato(linea[2:])}</li>")
+                        continue
+                    if en_lista:
+                        cuerpo.append("</ul>")
+                        en_lista = False
                     if not linea or linea.startswith("Referencia |"):
                         continue
                     if linea.startswith("## "):
@@ -53,7 +63,8 @@ def preparar(epocas, carpeta, plantilla, nav, formato, error):
                         cuerpo.append(f"<p>{formato(linea)}</p>")
                 destino = clave + ".html"
                 marcas = {
-                    "TITULO": escape(titulo[2:].strip()), "NAV": nav(destino),
+                    "TITULO": escape(titulo_indice if portada.get("titulo_del_indice") else titulo[2:].strip()),
+                    "NAV": nav(destino),
                     "ROBOTS": "" if enlace else '<meta name="robots" content="noindex">',
                     "RETRATOS": "".join(imagenes) or f"<span>{n:02}</span>",
                     "ROTULO": escape(rotulo),

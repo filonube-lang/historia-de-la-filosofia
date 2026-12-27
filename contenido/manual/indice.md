@@ -5,33 +5,33 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 
 ## I. Filosofía antigua
 
-1. El nacimiento de la filosofía
-2. Los presocráticos
-3. Los sofistas
-4. Sócrates
+1. El nacimiento de la filosofía | capitulo-01
+2. Los presocráticos | capitulo-02
+3. Los sofistas | capitulo-03
+4. Sócrates | capitulo-04
 5. Platón | platon
 6. Aristóteles | aristoteles
-7. Escuelas helenísticas
-8. El neoplatonismo y la ciencia de Alejandría
+7. Escuelas helenísticas | capitulo-07
+8. El neoplatonismo y la ciencia de Alejandría | capitulo-08
 
 ## II. Filosofía medieval
 
-9. El cristianismo y la filosofía griega
+9. El cristianismo y la filosofía griega | capitulo-09
 10. Agustín de Hipona | agustin
-11. De los monasterios a las universidades
-12. La filosofía islámica y judía
+11. De los monasterios a las universidades | capitulo-11
+12. La filosofía islámica y judía | capitulo-12
 13. Tomás de Aquino | tomas-de-aquino
-14. Buenaventura, Llull y Duns Escoto
-15. Guillermo de Ockham
+14. Buenaventura, Llull y Duns Escoto | capitulo-14
+15. Guillermo de Ockham | capitulo-15
 
 ## III. Filosofía moderna
 
-16. Renacimiento, humanismo y Reforma
-17. Maquiavelo
-18. La revolución científica
+16. Renacimiento, humanismo y Reforma | capitulo-16
+17. Maquiavelo | capitulo-17
+18. La revolución científica | capitulo-18
 19. Descartes | descartes
-20. Spinoza
-21. Leibniz
+20. Spinoza | capitulo-20
+21. Leibniz | capitulo-21
 22. Hobbes
 23. Locke
 24. Berkeley
@@ -80,7 +80,7 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 ### Lenguaje y ciencia
 
 49. El origen de la filosofía analítica
-50. Wittgenstein
+50. Wittgenstein | capitulo-50
 51. La filosofía de la ciencia
 52. El lenguaje y la mente
 

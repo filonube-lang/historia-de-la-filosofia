@@ -1,163 +1,259 @@
 # Tomás de Aquino
 
-¿Es posible armonizar la razón y la fe?
+## Vida y obras
 
-## Aristóteles llega a la universidad
+Tomás de Aquino nació hacia 1225 en el castillo de Roccasecca, entre Roma y Nápoles. Su familia era noble y tenía al menos nueve hijos, de los que él era el menor. A los cinco años lo llevaron al monasterio benedictino de Montecassino, donde sus padres esperaban que llegara a ser abad.
 
-Tomás de Aquino nació hacia 1225 en el castillo de Roccasecca, en el sur de Italia, en el seno de una familia noble. Contra la voluntad de sus parientes ingresó en la orden de los dominicos. Fue discípulo de Alberto Magno y enseñó teología en la Universidad de París. Murió en 1274 y dejó sin terminar su obra más importante, la _Suma de teología_.
+Continuó sus estudios en Nápoles, y allí conoció a los dominicos, una orden recién fundada que se dedicaba a la predicación y al estudio. Cuando decidió unirse a ellos, a los diecinueve años, su familia se opuso y lo retuvo alrededor de un año, hasta que cedió y Tomás pudo marcharse a París.
 
-En aquella época la filosofía se cultivaba sobre todo en las universidades y las escuelas, y por eso se conoce como escolástica. Su método consistía en plantear una cuestión, exponer las razones a favor y en contra, ofrecer una solución y responder a cada objeción.
+Estudió después en Colonia con **Alberto Magno**, uno de los primeros filósofos cristianos que utilizaron a fondo la obra de Aristóteles. En 1252 volvió a París, donde se doctoró y fue profesor de teología. Pasó casi toda la década siguiente en Italia, y en 1268 regresó a París en medio de un fuerte debate sobre Aristóteles.
 
-Durante siglos el pensamiento cristiano había seguido a Agustín y, a través de él, a Platón. En los siglos XII y XIII se tradujeron al latín las obras de Aristóteles que Occidente había perdido, junto con los comentarios de filósofos musulmanes como Avicena y Averroes. Aristóteles ofrecía una explicación completa del mundo basada solo en la razón, y algunas de sus tesis parecían contradecir la fe cristiana. Sostenía que el mundo es eterno, y su dios no era creador ni se ocupaba de los seres humanos.
+En 1273 dejó de escribir. Según el testimonio de sus compañeros, dijo que todo lo que había escrito le parecía paja en comparación con lo que se le había revelado. Murió el 7 de marzo de 1274, con unos cuarenta y nueve años, y la Iglesia lo canonizó en 1323.
 
-Unos pretendían prohibir sus libros. Otros, los llamados averroístas latinos, aceptaban sus conclusiones aunque chocaran con la fe. Tomás buscó un camino diferente. Quiso mostrar que lo que Aristóteles había descubierto con la razón era compatible con el cristianismo. Para ello, lo primero era aclarar la relación entre la razón y la fe.
+Sus obras más importantes son estas:
 
-> El redescubrimiento de Aristóteles obligó a replantear la relación entre filosofía y cristianismo. Tomás elabora una síntesis de ambos dentro de la escolástica.
+- _El ser y la esencia_. Es un tratado breve de juventud, en el que expone los conceptos principales de su metafísica.
+
+- _Suma contra los gentiles_. Defiende las verdades cristianas, en su mayor parte con argumentos que puede aceptar también quien no comparte la fe.
+
+- _Suma de teología_. Es su obra principal, que quedó sin terminar, y ordena toda la teología para quienes empiezan a estudiarla.
+
+- Comentarios a Aristóteles, entre ellos los de _Acerca del alma_, la _Metafísica_ y la _Ética a Nicómaco_.
+
+> Tomás de Aquino, dominico y discípulo de Alberto Magno, enseñó teología en París y en Italia durante el siglo XIII. Su obra principal, la _Suma de teología_, quedó sin terminar cuando murió, en 1274.
 
 ## Fe y razón
 
-La razón y la fe son dos fuentes de conocimiento distintas. La filosofía parte de lo que conocemos por los sentidos y avanza mediante demostraciones. La teología parte de lo que Dios ha revelado. Podemos distinguir tres clases de verdades.
+En los siglos XII y XIII se tradujeron al latín casi todas las obras de Aristóteles, que el Occidente cristiano había perdido, junto con los comentarios de Avicena y de Averroes. Ofrecían una explicación completa del mundo basada solo en la razón, y algunas de sus tesis chocaban con la fe. Aristóteles afirmaba que el mundo es eterno, y su Dios no lo había creado ni se ocupaba de él.
 
-- Verdades de razón. Se conocen solo mediante la razón, como las que estudian las ciencias de la naturaleza.
+Ante esta dificultad hubo dos posturas extremas. Algunos teólogos, fieles a la tradición de Agustín, desconfiaban de Aristóteles, y ya en 1210 se había prohibido en París enseñar su filosofía de la naturaleza. Los llamados **averroístas latinos**, en cambio, lo seguían también en los puntos que parecían contrarios a la fe. Tomás pensaba que se podía aceptar lo que Aristóteles había demostrado sin dejar de ser cristiano, pero para ello había que aclarar qué relación tienen la fe y la razón.
 
-- Artículos de fe. Superan la capacidad de la razón y solo se conocen por la revelación, como la Trinidad.
+### Dos fuentes de conocimiento
 
-- Preámbulos de la fe. Han sido revelados, pero también pueden demostrarse racionalmente, como la existencia de Dios.
+La **razón** parte de lo que conocemos por los sentidos y avanza mediante demostraciones, mientras que la **fe** acepta lo que Dios ha revelado, aunque no pueda demostrarse. La filosofía se sirve solo de la primera y la teología parte de la segunda, de modo que son saberes distintos. Aun así, tienen algunas verdades en común, y por eso Tomás distingue tres clases:
 
-Si los preámbulos pueden demostrarse, ¿por qué era necesario revelarlos? Porque la demostración es difícil, exige tiempo y no está al alcance de todos.
+- **Verdades de razón.** Se conocen solo con la razón, como las que estudian las ciencias de la naturaleza.
 
-La razón y la fe no pueden contradecirse, pues ambas proceden de Dios y la verdad es una sola. Averroes había defendido una idea semejante al afirmar en el _Tratado decisivo_ que «la verdad no contradice a la verdad». Si aparece un conflicto, hay un error en el razonamiento o hemos interpretado mal lo revelado.
+- **Artículos de la fe.** Superan nuestra razón y solo se conocen por la revelación, como que Dios es a la vez uno y trino.
 
-Ambas pueden, además, ayudarse. La fe advierte a la razón de que quizá se haya equivocado. La razón proporciona a la teología orden, argumentos y respuestas a las objeciones. Esta relación se resume en una fórmula: «la gracia no destruye la naturaleza, sino que la perfecciona» (_Suma de teología_, I, q. 1, a. 8).
+- **Preámbulos de la fe.** Forman parte de lo que cree un cristiano, pero también pueden demostrarse, como la existencia de Dios.
 
-La posición de Tomás se distingue de la de Agustín, que no separaba los dos ámbitos. Si la filosofía tiene un campo propio, ¿qué puede decirnos acerca de la realidad?
+Aunque los preámbulos estén al alcance de la razón, Tomás considera conveniente que se revelaran. De otro modo los habrían conocido muy pocos, después de mucho tiempo y con errores (_Suma de teología_, I, q. 1, a. 1).
 
-> Razón y fe son fuentes de conocimiento distintas que no pueden contradecirse. Comparten los preámbulos de la fe, verdades reveladas que también pueden demostrarse.
+### Una sola verdad
+
+La fe y la razón no pueden contradecirse, porque las dos proceden de Dios y la verdad es una sola. Cuando parece que se oponen, o bien hay un error en el razonamiento, o bien se ha interpretado mal lo revelado.
+
+Además, se ayudan. La fe advierte a la razón de que puede haberse equivocado, y la razón ofrece a la teología orden, argumentos y respuestas a las objeciones. Tomás expresa esta relación con una frase muy conocida: «la gracia no destruye la naturaleza, sino que la perfecciona» (I, q. 1, a. 8).
+
+El método con el que trabaja es el de la **escolástica**, la filosofía que se enseñaba en las escuelas y universidades medievales. Cada artículo de la _Suma_ plantea una pregunta, expone las razones contrarias, da una solución y contesta una por una a las objeciones.
+
+> La fe y la razón son dos fuentes de conocimiento distintas que no pueden contradecirse, porque ambas proceden de Dios. Comparten los preámbulos de la fe, verdades reveladas que la razón también puede demostrar.
 
 ## Metafísica
 
-Tomás acepta los principales conceptos de la metafísica aristotélica: sustancia y accidentes, materia y forma, potencia y acto, y las cuatro causas. Pero necesita explicar algo que Aristóteles no se había planteado, que el mundo ha sido creado y podría no haber existido.
+Si la razón tiene un campo propio, puede estudiar la realidad con sus propios medios. Tomás utiliza los conceptos de Aristóteles, como sustancia y accidentes, materia y forma, potencia y acto. Necesita, sin embargo, explicar algo que Aristóteles no se había planteado, que el mundo ha sido creado y podría no haber existido.
 
-Para ello distingue entre esencia y existencia. La esencia es aquello que una cosa es. La existencia o acto de ser es el hecho de que sea. Podemos comprender qué es un dinosaurio sin saber si queda alguno vivo. En las criaturas, por tanto, la esencia no incluye la existencia. Son seres contingentes, que existen pero podrían no existir, y que han recibido el ser de otro. Solo en Dios la esencia y la existencia coinciden. Dios no tiene el ser, sino que es el ser mismo y, por ello, existe necesariamente.
+### Esencia y existencia
 
-La creación consiste en dar el ser. Todas las criaturas dependen de Dios en cada momento, y no solo en su comienzo. De ahí una conclusión sorprendente. La razón puede demostrar que el mundo depende de Dios, pero no que haya tenido un principio en el tiempo. Esto último lo sabemos únicamente por la fe.
+La solución está en distinguir dos aspectos de cada cosa, una idea que ya había desarrollado Avicena:
 
-Los seres se ordenan según su grado de perfección.
+- La **esencia** es aquello que una cosa es y que expresamos al definirla.
 
-- Dios, ser necesario y acto puro.
+- La **existencia** o acto de ser es lo que hace que esa cosa sea real.
 
-- Los ángeles, formas sin materia, pero que han recibido la existencia.
+Podemos saber qué es el ave fénix sin saber si existe alguna, según un ejemplo de _El ser y la esencia_. En las criaturas, por tanto, la esencia no incluye la existencia. Aplicando los conceptos de Aristóteles, Tomás dice que la esencia es como una potencia y que la existencia es el acto que la hace real.
 
-- Los seres humanos, compuestos de cuerpo y alma espiritual.
+De esta distinción se siguen dos maneras de existir. Las criaturas son **contingentes**, porque han recibido el ser de otro y podrían no existir. Dios, en cambio, es **necesario**, ya que en él la esencia y la existencia son lo mismo: las criaturas tienen ser, y él es el ser.
 
-- Los animales, las plantas y los seres inertes, compuestos de materia y forma.
+### La creación
 
-¿Podemos hablar de Dios si supera todo lo que conocemos? Tomás responde que mediante la analogía. Cuando decimos que una persona es buena y que Dios es bueno, no utilizamos la palabra en el mismo sentido ni en dos sentidos sin relación. Hay una semejanza, porque la bondad de las criaturas procede de la de Dios, pero también una diferencia infinita.
+**Crear** es dar el ser sin partir de ninguna materia anterior. Se distingue así del cambio que había estudiado Aristóteles, en el que siempre hay algo que se transforma. Además, las criaturas no dependen de Dios solo en su comienzo, sino mientras existen, y desaparecerían si él dejara de darles el ser (I, q. 104, a. 1).
 
-Ahora bien, todo esto supone que Dios existe. ¿Puede demostrarse?
+Tomás deduce de aquí que la razón puede demostrar que el mundo depende de Dios, pero no que haya tenido un principio en el tiempo. Como un mundo eterno también podría haber recibido siempre su ser de Dios, solo por la fe sabemos que comenzó (I, q. 46, a. 2).
 
-> En las criaturas la esencia es distinta de la existencia, que reciben de Dios. Solo en Dios coinciden ambas. La razón puede demostrar que el mundo es creado, pero no que tuviera un comienzo.
+### Los grados del ser
+
+Las criaturas se parecen a Dios en distinta medida, y forman una escala según su perfección:
+
+- **Dios**, acto puro, en quien no hay ninguna composición.
+
+- **Los ángeles**, que son formas sin materia, pero reciben de Dios la existencia.
+
+- **Los seres humanos**, compuestos de cuerpo y de un alma espiritual.
+
+- **Los animales, las plantas y los seres inertes**, compuestos de materia y forma.
+
+### El lenguaje sobre Dios
+
+Como Dios supera todo lo que conocemos, cabe dudar de que nuestras palabras puedan referirse a él, y a esta dificultad responde Tomás con la teoría de la **analogía** (I, q. 13, a. 5). Al decir que una persona es buena y que Dios es bueno, no usamos la palabra con el mismo significado, pero tampoco con dos significados sin relación. Hay una semejanza, porque la bondad de las criaturas procede de la de Dios, aunque en él se da de un modo infinitamente superior.
+
+> En las criaturas la esencia es distinta de la existencia, que reciben de Dios en cada momento, mientras que en Dios las dos coinciden. La razón puede demostrar que el mundo depende de él, pero no que tuviera un comienzo.
 
 ## La existencia de Dios
 
-Anselmo de Canterbury había propuesto el argumento que más tarde se llamará ontológico. Dios es aquello mayor que lo cual nada puede pensarse. Si existiera solo en el pensamiento, podríamos pensar algo mayor, que existiera también en la realidad. Luego Dios existe. Tomás rechaza este argumento, porque de una idea no puede deducirse la existencia real.
+Toda esta metafísica supone que Dios existe, y Tomás considera que la razón puede demostrarlo. Lo primero es decidir qué clase de demostración sirve.
 
-La demostración ha de ser _a posteriori_, es decir, partir de los efectos que conocemos por los sentidos y remontarse hasta su causa. Tomás propone cinco vías para demostrar la existencia de Dios. En las tres primeras explica por qué, en cada caso, la serie de dependencias que examina no puede prolongarse hasta el infinito. Las dos últimas parten de los grados de perfección y del orden que observamos en la naturaleza.
+### El punto de partida
 
-- Vía del movimiento. Todo lo que se mueve es movido por otro. Debe existir un primer motor inmóvil.
+Anselmo de Canterbury había propuesto en el siglo XI el argumento que después se llamó ontológico. Si entendemos por Dios aquello mayor que lo cual nada puede pensarse, tiene que existir, porque, si existiera solo en el pensamiento, podríamos pensar algo mayor. Tomás rechaza este argumento, porque de que tengamos esa idea se sigue que Dios existe en nuestra mente, pero no que exista en la realidad (I, q. 2, a. 1).
 
-- Vía de la causalidad eficiente. Nada puede ser causa de sí mismo. Debe existir una causa primera no causada.
+La demostración tiene que ser **_a posteriori_**, es decir, partir de los efectos que conocemos por los sentidos y llegar desde ellos a su causa.
 
-- Vía de la contingencia. Los seres que nos rodean pueden existir o no existir. Debe haber un ser necesario del que reciban la existencia.
+### Las cinco vías
 
-- Vía de los grados de perfección. Unas cosas son más o menos buenas, verdaderas y nobles que otras. Debe existir un ser máximamente perfecto que sea causa de esas perfecciones.
+Tomás expone cinco argumentos, que se conocen como las **cinco vías** (I, q. 2, a. 3). Cada una parte de un hecho observable y busca lo que lo explica:
 
-- Vía del orden o la finalidad. Los seres que carecen de inteligencia actúan de manera regular para alcanzar un fin, como la flecha dirigida por el arquero. Debe existir una inteligencia ordenadora.
+- **Por el movimiento.** Lo que se mueve es movido por otro, y este por otro. Como la serie no puede ser infinita, hay un primer motor que no es movido por nada.
 
-En estas vías reconocemos distintas influencias. La primera procede de Aristóteles, la tercera recoge ideas de Avicena y Maimónides, y la cuarta es de inspiración platónica. No hemos de imaginar la primera causa como el comienzo de una serie de acontecimientos muy antiguos. Tomás busca aquello de lo que el mundo depende ahora, como el movimiento de una piedra depende del bastón que la empuja y este, de la mano.
+- **Por la causa eficiente.** Nada puede ser causa de sí mismo. Si en la serie de las causas no hubiera una primera, tampoco habría las demás, y por eso existe una causa que no ha sido causada.
 
-Entre los seres creados hay uno que ocupa un lugar especial, porque pertenece a la vez al mundo material y al espiritual. ¿Qué es el ser humano?
+- **Por la contingencia.** Muchos seres empiezan a existir y dejan de hacerlo. Si todos fueran así, en algún momento no habría habido nada, y nada existiría ahora. Tiene que haber un ser necesario por sí mismo.
 
-> Tomás rechaza el argumento de Anselmo y propone demostrar la existencia de Dios a partir de sus efectos. Las cinco vías parten del movimiento, la causalidad, la contingencia, los grados de perfección y el orden.
+- **Por los grados de perfección.** Unas cosas son mejores, más verdaderas o más nobles que otras. Estos grados se miden por su cercanía a un máximo, que es la causa de todas las perfecciones.
+
+- **Por el orden.** Los seres sin inteligencia actúan de manera regular para alcanzar un fin, igual que la flecha llega al blanco porque la dirige el arquero. Existe, por tanto, una inteligencia que los ordena.
+
+Las tres primeras se apoyan en que una serie de causas no puede prolongarse hasta el infinito. Tomás no retrocede en el tiempo hasta un primer suceso, sino que busca aquello de lo que el mundo depende ahora, igual que el bastón mueve la piedra solo mientras la mano lo mueve a él.
+
+En las vías se reconocen distintas influencias. La del movimiento procede de Aristóteles, la de la contingencia recoge ideas de Avicena y de Maimónides, y la de los grados se inspira en la tradición platónica.
+
+> Tomás rechaza demostrar la existencia de Dios a partir de su idea y parte de sus efectos. Las cinco vías comienzan por el movimiento, la causalidad, la contingencia, los grados de perfección y el orden de la naturaleza.
+
+## Teoría del conocimiento
+
+Las vías empiezan por la experiencia porque, según Tomás, todo nuestro conocimiento empieza en ella. Rechaza que tengamos ideas innatas y sigue a Aristóteles al comparar el entendimiento con una tablilla en la que todavía no hay nada escrito.
+
+### La abstracción
+
+Los sentidos solo captan cosas particulares, mientras que la ciencia trata de lo universal. El paso de lo uno a lo otro se llama **abstracción**, y tiene varios momentos:
+
+- Los **sentidos** perciben un objeto concreto, por ejemplo un perro.
+
+- La **imaginación** forma y conserva una imagen de ese objeto.
+
+- El **entendimiento agente** prescinde de los rasgos individuales de la imagen, como el tamaño o el color, y descubre la esencia.
+
+- El **entendimiento posible** recibe esa esencia y forma el concepto universal de perro.
+
+Agustín había explicado el conocimiento de las verdades necesarias mediante una iluminación de Dios. Tomás reconoce que nuestra capacidad de entender procede de él, pero sostiene que el entendimiento agente es una facultad de cada persona y que necesita las imágenes de los sentidos (I, q. 84, a. 5 y 6).
+
+### Los universales y la verdad
+
+En la Edad Media se discutía si los **universales**, es decir, los conceptos generales como «perro» o «ser humano», corresponden a algo real. Tomás defiende un **realismo moderado**. Los universales existen en la mente de Dios, como modelos de lo creado, y en las cosas, como su esencia. En nuestra mente existen como conceptos, que obtenemos por abstracción.
+
+Si nuestros conceptos proceden de las cosas, el conocimiento consiste en ajustarse a ellas. Por eso define la **verdad** como la adecuación entre el entendimiento y la cosa (I, q. 16, a. 1). Un juicio es verdadero cuando afirma que es lo que es, y falso cuando se aparta de la realidad.
+
+> El conocimiento empieza en los sentidos y llega a lo universal por abstracción, gracias al entendimiento agente. Como los conceptos proceden de las cosas, la verdad consiste en la adecuación entre el entendimiento y la realidad.
 
 ## Antropología
 
-Tomás aplica al ser humano el hilemorfismo de Aristóteles. El alma es la forma del cuerpo y ambos constituyen una sola sustancia. Se aparta así de Platón, para quien el alma utiliza el cuerpo como el piloto dirige su nave. Una persona no es solamente su alma. Tenemos además una única alma, que realiza las funciones vegetativa, sensitiva e intelectiva.
+El conocimiento muestra que el ser humano pertenece a dos mundos, porque necesita el cuerpo para percibir, pero es capaz de pensar lo universal, que no es material. Tomás tiene que explicar cómo se unen en él ambas cosas.
 
-¿Desaparece entonces el alma cuando muere el cuerpo? Tomás considera que no. El alma humana puede conocer lo universal, y esta actividad no la realiza ningún órgano corporal. Si puede actuar sin depender del cuerpo, también puede subsistir sin él. Es, por tanto, inmortal. No obstante, el alma separada no es una persona completa, y por eso la fe en la resurrección del cuerpo resulta tan importante.
+### La unión de alma y cuerpo
 
-En este punto se enfrentó a los averroístas, que sostenían que existe un único entendimiento para toda la humanidad. Si fuera así, no sería cada uno de nosotros quien piensa, ni podríamos ser responsables de nuestros actos ni inmortales como individuos. Para Tomás, cada ser humano posee su propio entendimiento. ¿Cómo lo utiliza para conocer?
+Tomás acepta la solución de Aristóteles, para quien el alma es la forma del cuerpo y los dos constituyen una sola sustancia. Rechaza así la concepción platónica, en la que el alma utiliza el cuerpo desde fuera. Quien siente, piensa y actúa es la persona entera, y por eso no puede decirse que el ser humano sea solo su alma (I, q. 75, a. 4).
 
-> El ser humano es una sola sustancia compuesta de cuerpo y alma. El alma intelectual es individual e inmortal, aunque separada del cuerpo no constituye una persona completa.
+Cada persona tiene una única alma, que realiza todas las funciones de la vida, desde la nutrición hasta el pensamiento. En este punto se apartaba de otros teólogos, que admitían varias formas en un mismo cuerpo.
 
-## Epistemología
+### La inmortalidad del alma
 
-Todo conocimiento comienza en los sentidos. No poseemos ideas innatas y tampoco necesitamos una iluminación especial de Dios, como pensaba Agustín. Nos basta con la luz natural de la razón, que Dios nos ha dado.
+Si el alma es la forma del cuerpo, parece que debería desaparecer con él, como ocurre en los animales. Tomás piensa que el alma humana es una excepción, porque puede entender lo universal y esta actividad no la realiza ningún órgano corporal. Si actúa sin depender del cuerpo, también puede existir sin él y es, por tanto, **inmortal** (I, q. 75, a. 6).
 
-El conocimiento intelectual se alcanza por abstracción. Podemos distinguir varios momentos.
+El alma separada del cuerpo no es, sin embargo, una persona completa. La filosofía llega hasta aquí, y la fe añade la esperanza en la resurrección, en la que el alma volverá a unirse a su cuerpo.
 
-- Los sentidos perciben un objeto particular, por ejemplo un perro.
+Esta doctrina lo enfrentó a los averroístas, que defendían la existencia de un solo entendimiento para toda la humanidad. Tomás responde que entonces no sería cada uno de nosotros quien piensa, ni podría haber inmortalidad personal o responsabilidad por los propios actos.
 
-- La imaginación conserva una imagen de ese objeto.
+### La libertad
 
-- El entendimiento agente prescinde de lo individual, como el tamaño o el color, y extrae la esencia.
+El ser humano tiene **libre albedrío**, porque su voluntad sigue a la razón (I, q. 83, a. 1). La oveja huye del lobo por instinto, mientras que nosotros podemos comparar varias posibilidades y elegir entre ellas. Queremos necesariamente la felicidad, pero ningún bien concreto nos obliga a elegirlo, porque en todos encontramos alguna limitación.
 
-- El entendimiento posible recibe esa esencia y forma el concepto universal de perro.
-
-Los universales existen, por tanto, de tres maneras: en la mente de Dios, como modelos de la creación; en las cosas, como su esencia; y en nuestra mente, como conceptos. Esta posición se conoce como realismo moderado. Guillermo de Ockham la rechazará al afirmar que solo existen los individuos y que los universales son signos con los que nos referimos a muchos de ellos.
-
-La verdad consiste en la adecuación entre el entendimiento y la cosa. Conocer es, pues, ajustarse a la realidad. Pero la razón no se limita a conocer. También nos indica cómo debemos actuar.
-
-> El conocimiento comienza en los sentidos y llega a lo universal por abstracción. La verdad es la adecuación entre el entendimiento y la realidad.
+> El ser humano es una sola sustancia, compuesta de alma y cuerpo. Su alma es inmortal porque puede entender sin ningún órgano corporal, y su voluntad es libre porque la razón le permite comparar y elegir.
 
 ## Ética
 
-Como Aristóteles, Tomás considera que toda acción se dirige a un fin y que el fin último es la felicidad. Pero ningún bien de este mundo colma por completo nuestro deseo. Por ello distingue una felicidad imperfecta, que podemos alcanzar en esta vida mediante la virtud, y otra perfecta, que consiste en la contemplación de Dios después de la muerte.
+Como el ser humano es libre, tiene que saber hacia dónde dirigir sus actos. La ética de Tomás une la de Aristóteles con la idea cristiana de que la vida humana no termina en este mundo.
 
-Las virtudes son hábitos que nos disponen a obrar bien. A las virtudes intelectuales y morales de Aristóteles, entre las que destacan las cuatro cardinales (prudencia, justicia, fortaleza y templanza), Tomás añade las teologales (fe, esperanza y caridad), que nos ordenan hacia Dios y proceden de la gracia.
+### La felicidad
+
+Tomás acepta que todas las acciones se dirigen a un fin y que el fin último es la felicidad. Ningún bien creado puede colmarla, porque nuestro deseo de conocer y de amar siempre va más allá. Distingue, por ello, dos clases:
+
+- **Felicidad imperfecta.** Es la que podemos alcanzar en esta vida mediante la virtud y el conocimiento.
+
+- **Felicidad perfecta.** Consiste en la contemplación de Dios después de la muerte, y no puede lograrse sin su ayuda.
+
+### Las virtudes
+
+Las **virtudes** son hábitos que nos disponen a obrar bien. Tomás recoge las de Aristóteles, y entre las morales destaca las cuatro **cardinales**: prudencia, justicia, fortaleza y templanza. A ellas añade las tres **teologales**, que son la fe, la esperanza y la caridad. Mientras que las primeras se adquieren con la práctica, estas nos orientan a Dios y solo él puede darlas.
 
 ### La ley natural
 
-¿Cómo sabemos qué debemos hacer? El universo está regido por la ley eterna, que es la sabiduría con la que Dios lo gobierna. Los demás seres la siguen de manera necesaria. El ser humano participa en ella de forma consciente y libre mediante su razón. Esta participación es la ley natural.
+Las virtudes nos disponen a obrar bien, pero hace falta un criterio para saber qué está bien, y Tomás lo encuentra en la idea de ley. El universo está gobernado por la **ley eterna**, que es la sabiduría de Dios en cuanto dirige todas las cosas a su fin. Los demás seres la cumplen sin saberlo, mientras que el ser humano participa en ella con su razón, de manera consciente y libre. Esta participación es la **ley natural** (I-II, q. 91, a. 2).
 
-Su primer precepto es que «el bien ha de hacerse y buscarse, y el mal ha de evitarse» (_Suma de teología_, I-II, q. 94, a. 2). Los demás se descubren atendiendo a nuestras inclinaciones naturales.
+Su primer precepto, del que dependen todos los demás, es que «el bien ha de hacerse y buscarse, y el mal ha de evitarse» (I-II, q. 94, a. 2). El resto se descubre atendiendo a las inclinaciones de nuestra naturaleza:
 
-- Como todos los seres, tendemos a conservar la existencia. De ahí el deber de respetar la vida.
+- **Como todos los seres**, tendemos a conservar la existencia, y de ahí el deber de cuidar la vida.
 
-- Como los animales, tendemos a la reproducción y al cuidado de los hijos.
+- **Como los animales**, tendemos a reproducirnos y a criar a los hijos.
 
-- Como seres racionales, tendemos a conocer la verdad y a vivir en sociedad. De ahí el deber de buscar la verdad y de no dañar a los demás.
+- **Como seres racionales**, tendemos a conocer la verdad y a vivir en sociedad, y de ahí el deber de buscar esa verdad y de no dañar a los demás.
 
-La ley natural es universal, porque la naturaleza humana es la misma en todos. Es también inmutable en sus principios y evidente para la razón. Por ello puede conocerla cualquier persona, sea o no cristiana.
+La ley natural es la misma para todos en sus principios generales, sea cual sea su religión, porque todos tenemos la misma naturaleza y la misma razón. Las aplicaciones a casos concretos son menos seguras. Hay que devolver lo que otro nos ha confiado, por ejemplo, pero no si lo reclama para atacar a la propia patria (I-II, q. 94, a. 4).
 
-La ley natural contiene, sin embargo, principios muy generales. Para organizar la convivencia necesitamos normas más concretas, y con ello entramos en la política.
-
-> El fin último es la felicidad, que solo es perfecta en la contemplación de Dios. La ley natural es la participación del ser racional en la ley eterna, y su primer precepto es hacer el bien y evitar el mal.
+> El fin último es la felicidad, que solo será perfecta en la contemplación de Dios. La ley natural es la participación de nuestra razón en la ley eterna, y su primer precepto manda hacer el bien y evitar el mal.
 
 ## Política
 
-Para Agustín, el Estado era sobre todo un remedio para las consecuencias del pecado. Tomás sigue a Aristóteles. El ser humano es social por naturaleza y habría vivido en sociedad aunque no hubiera pecado. El Estado tiene, por tanto, un valor propio, y su finalidad es el bien común.
+La ley natural manda vivir en sociedad, pero sus principios son demasiado generales para organizarla. Hacen falta leyes más precisas y alguien que las establezca, y de ello se ocupa la política.
 
-La ley positiva o humana concreta la ley natural. Esta nos manda, por ejemplo, proteger la vida, pero no establece a qué velocidad pueden circular los vehículos. La ley humana es justa cuando busca el bien común, procede de una autoridad legítima y reparte las cargas de forma equitativa. Si contradice la ley natural, no es propiamente una ley, sino una corrupción de la ley, y no obliga en conciencia. A veces, sin embargo, puede ser prudente cumplirla para evitar males mayores. Pero hay un límite. Si manda hacer algo contrario a la ley divina, nunca debe obedecerse.
+### El Estado y el bien común
 
-En cuanto a las formas de gobierno, Tomás recoge la clasificación aristotélica y considera que la monarquía es la que mejor asegura la unidad y la paz. Para evitar que se convierta en tiranía, recomienda moderarla con elementos de aristocracia y de participación popular.
+Agustín había relacionado el poder político con las consecuencias del pecado. Tomás, que sigue a Aristóteles, considera que el ser humano es social por naturaleza y que habría necesitado un gobierno aunque no hubiera pecado (I, q. 96, a. 4). El Estado tiene, por tanto, un valor propio, y su finalidad es el **bien común**, las condiciones que permiten a todos vivir bien.
 
-El Estado es autónomo en los asuntos temporales. No obstante, puesto que el fin último del ser humano es sobrenatural, debe subordinarse a la Iglesia en lo que afecta a la salvación.
+### La ley humana
 
-> El Estado es una institución natural que busca el bien común. Una ley humana injusta no obliga en conciencia, aunque a veces convenga cumplirla para evitar un mal mayor. Si contradice la ley divina, debe desobedecerse.
+La **ley humana** o positiva es la que establecen los gobernantes. Concreta la ley natural, que nos manda, por ejemplo, proteger la vida, pero no dice a qué velocidad pueden circular los vehículos. Es **justa** cuando busca el bien común, la dicta una autoridad competente y reparte las cargas de forma proporcionada (I-II, q. 96, a. 4).
+
+Si contradice la ley natural, deja de ser propiamente una ley y se convierte en «corrupción de la ley» (I-II, q. 95, a. 2). Entonces no obliga en conciencia, aunque a veces convenga cumplirla para evitar un mal mayor. Lo que nunca debe obedecerse es una ley que mande actuar contra la ley divina.
+
+### Las formas de gobierno
+
+Tomás recoge la clasificación de Aristóteles y prefiere la monarquía, porque el gobierno de uno asegura mejor la unidad. Para evitar que se convierta en tiranía, propone un **régimen mixto**, en el que el rey gobierne con la ayuda de los mejores y el pueblo participe en la elección (I-II, q. 105, a. 1). Frente a un tirano admite la resistencia, siempre que no cause más daño que la propia tiranía (II-II, q. 42, a. 2).
+
+El Estado es autónomo en los asuntos de este mundo, pero debe subordinarse a la Iglesia en lo que se refiere a la salvación, porque el fin último del ser humano está más allá de la vida política.
+
+> El Estado es natural y tiene como finalidad el bien común. La ley humana concreta la ley natural y, si la contradice, no obliga en conciencia. Tomás prefiere una monarquía moderada por la participación de los mejores y del pueblo.
 
 ## Valoración e influencia
 
-En 1277, tres años después de su muerte, el obispo de París condenó más de doscientas tesis relacionadas con el aristotelismo, y algunas eran cercanas a las suyas. Más tarde, sin embargo, su filosofía se convirtió en la principal referencia del pensamiento católico.
+Tomás logró unir el pensamiento de Aristóteles y el cristianismo sin confundir la filosofía con la teología. Al reconocer que la razón puede conocer el mundo por sí misma, dio a la filosofía un campo propio. La teología sigue estando, no obstante, por encima, porque en caso de conflicto es la razón la que tiene que revisar sus argumentos.
 
-Las cinco vías han sido muy discutidas. Ockham consideró que la existencia del Dios cristiano pertenece a la fe y no puede demostrarse en sentido estricto. Hume negó que podamos extender la relación de causa y efecto a algo de lo que no tenemos experiencia. Kant sostuvo que la causalidad solo se aplica a los fenómenos. La teoría de la evolución ofreció, además, una explicación de la adaptación de los seres vivos que no recurre a una inteligencia ordenadora.
+Al principio sus ideas encontraron mucha resistencia. En 1277, tres años después de su muerte, el obispo de París condenó 219 tesis, y varias de ellas afectaban a la filosofía de Tomás. Con el tiempo se convirtió en el autor principal del pensamiento católico, y su influencia continúa en el **tomismo**.
 
-También la ley natural plantea un problema. ¿Podemos deducir lo que debemos hacer a partir de lo que somos? Hume advertirá que no es legítimo pasar sin justificación del ser al deber ser. Otros han encontrado en la ley natural un antecedente de los derechos humanos, porque establece un criterio desde el que juzgar las leyes de cualquier Estado.
+Estas son las principales críticas que ha recibido:
 
-Tomás compartió algunos prejuicios de su época. Aceptó la subordinación de la mujer al varón y justificó que el poder civil castigara con la muerte a los herejes. Su propia defensa de la razón y de la conciencia ofrece argumentos para criticarlo.
+- **Sobre las vías.** Guillermo de Ockham limitó lo que la razón puede demostrar acerca de Dios. Hume objetó que solo relacionamos causas y efectos cuando los hemos observado juntos, y Kant, que la causalidad no puede aplicarse más allá de la experiencia.
 
-La comparación con Agustín resume su aportación. Agustín parte de la interioridad, se apoya en Platón y no separa fe y razón. Tomás parte del mundo sensible, se apoya en Aristóteles y reconoce a la razón un campo propio.
+- **Sobre el orden de la naturaleza.** La teoría de la evolución explica la adaptación de los seres vivos sin recurrir a una inteligencia que los dirija. Los tomistas responden que la quinta vía se refiere a la regularidad de toda la naturaleza.
 
-> Tomás integró el aristotelismo en el cristianismo y reconoció la autonomía de la razón. Ockham, Hume y Kant criticaron su confianza en demostrar la existencia de Dios.
+- **Sobre la ley natural.** De que tengamos una inclinación no parece seguirse que debamos cumplirla, de acuerdo con la distinción de Hume entre el ser y el deber ser. Tampoco hay acuerdo sobre qué es propio de la naturaleza humana.
+
+- **Sobre sus prejuicios.** Consideró natural que la mujer estuviera sometida al varón (I, q. 92, a. 1) y justificó que el poder civil condenara a muerte a los herejes (II-II, q. 11, a. 3).
+
+La idea de una ley superior a la del Estado, que permite juzgar si sus normas son justas, se considera un antecedente de los derechos humanos.
+
+La comparación con Agustín y con Aristóteles resume su posición:
+
+- **Fe y razón.** Agustín no las separa y busca comprender lo que cree. Tomás las distingue, aunque cree que llevan a la misma verdad.
+
+- **Conocimiento.** Agustín parte del interior del alma y de la iluminación. Tomás, como Aristóteles, parte de los sentidos.
+
+- **Dios.** El Dios de Aristóteles mueve un mundo eterno que no ha creado. El de Tomás le da el ser y se ocupa de él.
+
+- **Alma.** En Aristóteles la inmortalidad personal es dudosa. Tomás la defiende con argumentos filosóficos.
+
+- **Política.** Agustín relaciona el poder con el pecado, mientras que Tomás y Aristóteles lo consideran natural.
+
+> Tomás integró la filosofía de Aristóteles en el cristianismo y reconoció a la razón un campo propio. Se discuten sus pruebas de la existencia de Dios y su idea de ley natural, que influyó en la reflexión posterior sobre los derechos humanos.
 
 Referencia | aquinas
