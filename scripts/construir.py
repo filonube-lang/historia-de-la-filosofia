@@ -877,12 +877,22 @@ def leer_tests(temas, carpeta="tests", prefijo="tema"):
     return tests
 
 
-def leer_cronologia(temas):
+def leer_cronologia(temas, manual):
     """Resuelve los identificadores y empaqueta los retratos para la consulta sin conexión."""
     carpeta = CONTENIDO / "linea-del-tiempo"
     ruta = carpeta / "autores.json"
     try:
         fichas = json.loads(leer(ruta))
+        portadas = json.loads(leer(CONTENIDO / "manual" / "portadas.json"))
+        # El mismo WebP identifica al autor en la cronología y su capítulo publicado.
+        capitulos = {}
+        for _, bloques in manual:
+            for _, lista in bloques:
+                for n, _, enlace in lista:
+                    if enlace:
+                        for _, archivo, *_ in portadas.get(str(n), {}).get("retratos", []):
+                            if archivo not in capitulos or len(portadas[str(n)]["retratos"]) == 1:
+                                capitulos[archivo] = enlace + ".html"
         indices = {}
         autores = []
         for clave, ficha in fichas.items():
@@ -899,6 +909,8 @@ def leer_cronologia(temas):
             if ficha["color"] not in range(14) or not isinstance(ficha["aproximada"], bool):
                 raise ValueError(f"{clave}: revisa el color o la indicación de fecha aproximada")
             imagen = ficha["retrato"]
+            if imagen in capitulos:
+                ficha["pagina"] = capitulos[imagen]
             if imagen:
                 if not re.fullmatch(r"[a-z0-9-]+[.]webp", imagen):
                     raise ValueError(f"{clave}: nombre de retrato no válido")
@@ -1082,7 +1094,6 @@ def main():
     tests = leer_tests(temas)
     mapas = leer_esquemas_interactivos(temas)
     presentaciones = leer_presentaciones(temas)
-    cronologia = leer_cronologia(temas)
     problemas = leer_problemas()
     textos_primero = reunir("problemas/comentarios", leer_comentarios, problemas, "unidad")
     for texto in textos_primero:
@@ -1093,6 +1104,7 @@ def main():
     presentaciones_problemas = leer_presentaciones(problemas, "problemas/presentaciones", "unidad")
     mapas_problemas = leer_esquemas_interactivos(problemas, "problemas/esquemas", "unidad")
     manual = leer_manual()
+    cronologia = leer_cronologia(temas, manual)
     pies = manual_capitulos.pies_manual(manual)
     paginas_manual = manual_capitulos.preparar(
         manual, pies, CONTENIDO / "manual", RAIZ / "apps" / "word", leer_plantilla("capitulo.html"), navegacion, con_formato, error)

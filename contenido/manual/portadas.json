@@ -57,7 +57,7 @@
       ],
       [
         "Diógenes de Sinope",
-        "diogenes.png"
+        "diogenes.webp"
       ]
     ]
   },
@@ -77,18 +77,15 @@
     "retratos": [
       [
         "Justino",
-        "lamina-medieval.png",
-        0
+        "justino.webp"
       ],
       [
         "Tertuliano",
-        "lamina-medieval.png",
-        1
+        "tertuliano.webp"
       ],
       [
         "Boecio",
-        "lamina-medieval.png",
-        2
+        "boecio.webp"
       ]
     ]
   },
@@ -96,18 +93,15 @@
     "retratos": [
       [
         "Anselmo de Canterbury",
-        "lamina-medieval.png",
-        3
+        "anselmo.webp"
       ],
       [
         "Pedro Abelardo",
-        "lamina-medieval.png",
-        4
+        "abelardo.webp"
       ],
       [
         "Hildegarda de Bingen",
-        "lamina-medieval.png",
-        5
+        "hildegarda.webp"
       ]
     ]
   },
@@ -127,18 +121,15 @@
     "retratos": [
       [
         "Buenaventura",
-        "lamina-0.png",
-        0
+        "buenaventura.webp"
       ],
       [
         "Ramon Llull",
-        "lamina-0.png",
-        1
+        "llull.webp"
       ],
       [
         "Duns Escoto",
-        "lamina-0.png",
-        2
+        "escoto.webp"
       ]
     ]
   },
@@ -158,8 +149,7 @@
     "retratos": [
       [
         "Nicolás Maquiavelo",
-        "lamina-0.png",
-        3
+        "maquiavelo.webp"
       ]
     ],
     "fechas": "1469–1527"
@@ -193,7 +183,7 @@
     "retratos": [
       [
         "Gottfried Wilhelm Leibniz",
-        "leibniz.png"
+        "leibniz.webp"
       ]
     ],
     "fechas": "1646–1716"
@@ -220,8 +210,7 @@
     "retratos": [
       [
         "George Berkeley",
-        "lamina-0.png",
-        4
+        "berkeley.webp"
       ]
     ],
     "fechas": "1685–1753"
@@ -270,8 +259,7 @@
     "retratos": [
       [
         "Auguste Comte",
-        "lamina-0.png",
-        5
+        "comte.webp"
       ]
     ],
     "fechas": "1798–1857"
@@ -284,8 +272,7 @@
       ],
       [
         "Søren Kierkegaard",
-        "lamina-0.png",
-        6
+        "kierkegaard.webp"
       ]
     ]
   },
@@ -308,8 +295,7 @@
     "retratos": [
       [
         "Edmund Husserl",
-        "lamina-0.png",
-        7
+        "husserl.webp"
       ]
     ],
     "fechas": "1859–1938"
@@ -318,8 +304,7 @@
     "retratos": [
       [
         "Martin Heidegger",
-        "lamina-0.png",
-        8
+        "heidegger.webp"
       ]
     ],
     "fechas": "1889–1976"
@@ -332,8 +317,7 @@
       ],
       [
         "Albert Camus",
-        "lamina-1.png",
-        0
+        "camus.webp"
       ]
     ]
   },
@@ -349,13 +333,11 @@
     "retratos": [
       [
         "Miguel de Unamuno",
-        "lamina-1.png",
-        1
+        "unamuno.webp"
       ],
       [
         "Xavier Zubiri",
-        "lamina-1.png",
-        2
+        "zubiri.webp"
       ]
     ]
   },
@@ -363,8 +345,7 @@
     "retratos": [
       [
         "José Ortega y Gasset",
-        "lamina-1.png",
-        3
+        "ortega.webp"
       ]
     ],
     "fechas": "1883–1955"
@@ -373,23 +354,28 @@
     "retratos": [
       [
         "María Zambrano",
-        "lamina-1.png",
-        4
+        "zambrano.webp"
       ]
     ],
     "fechas": "1904–1991"
   },
   "49": {
     "retratos": [
-      ["Gottlob Frege", "frege.png"],
-      ["Bertrand Russell", "russell.png"]
+      [
+        "Gottlob Frege",
+        "frege.webp"
+      ],
+      [
+        "Bertrand Russell",
+        "russell.webp"
+      ]
     ]
   },
   "50": {
     "retratos": [
       [
         "Ludwig Wittgenstein",
-        "wittgenstein.png"
+        "wittgenstein.webp"
       ]
     ],
     "fechas": "1889–1951"
@@ -407,8 +393,7 @@
     "retratos": [
       [
         "Hannah Arendt",
-        "lamina-1.png",
-        5
+        "arendt.webp"
       ]
     ],
     "fechas": "1906–1975"
@@ -417,8 +402,7 @@
     "retratos": [
       [
         "Simone Weil",
-        "lamina-1.png",
-        6
+        "weil.webp"
       ]
     ],
     "fechas": "1909–1943"
@@ -427,8 +411,7 @@
     "retratos": [
       [
         "Jürgen Habermas",
-        "lamina-1.png",
-        7
+        "habermas.webp"
       ]
     ],
     "fechas": "1929–2026"
@@ -448,8 +431,7 @@
     "retratos": [
       [
         "Michel Foucault",
-        "lamina-1.png",
-        8
+        "foucault.webp"
       ]
     ],
     "fechas": "1926–1984"

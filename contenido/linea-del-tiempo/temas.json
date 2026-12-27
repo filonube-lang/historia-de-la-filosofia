@@ -78,7 +78,8 @@
       "plotino",
       "porfirio",
       "agustin",
-      "hipatia"
+      "hipatia",
+      "justino"
     ],
     [
       "agustin",
@@ -88,6 +89,16 @@
       "averroes",
       "maimonides",
       "tomas-de-aquino",
+      "guillermo-de-ockham"
+    ],
+    [
+      "anselmo",
+      "abelardo",
+      "hildegarda",
+      "buenaventura",
+      "tomas-de-aquino",
+      "llull",
+      "escoto",
       "guillermo-de-ockham"
     ]
   ],
@@ -109,6 +120,13 @@
       "kepler",
       "descartes",
       "newton"
+    ],
+    [
+      "maquiavelo",
+      "martin-lutero",
+      "hobbes",
+      "spinoza",
+      "locke"
     ]
   ],
   [
@@ -139,6 +157,31 @@
       "karl-marx",
       "nietzsche",
       "sigmund-freud"
+    ],
+    [
+      "hegel",
+      "comte",
+      "kierkegaard",
+      "karl-marx",
+      "nietzsche"
+    ],
+    [
+      "husserl",
+      "heidegger",
+      "jean-paul-sartre",
+      "simone-de-beauvoir",
+      "camus"
+    ],
+    [
+      "unamuno",
+      "ortega",
+      "zubiri",
+      "zambrano"
+    ],
+    [
+      "frege",
+      "russell",
+      "wittgenstein"
     ]
   ],
   [
@@ -166,6 +209,13 @@
       "harriet-taylor",
       "elizabeth-cady-stanton",
       "clara-campoamor"
+    ],
+    [
+      "arendt",
+      "simone-de-beauvoir",
+      "weil",
+      "foucault",
+      "habermas"
     ]
   ]
 ]

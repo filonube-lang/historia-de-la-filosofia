@@ -49,7 +49,7 @@
     "pregunta": "El aire y sus transformaciones",
     "texto": "El aire se convierte en fuego al hacerse más tenue. Cuando se condensa, da lugar al viento, las nubes, el agua, la tierra y la piedra.",
     "comparacion": "Compara a los tres milesios. ¿Qué añade Anaxímenes al explicar cómo se transforma el principio originario?",
-    "retrato": ""
+    "retrato": "anaximenes.webp"
   },
   "pitagoras": {
     "nombre": "Pitágoras",
@@ -117,7 +117,7 @@
     "pregunta": "¿Cómo se ordena la mezcla?",
     "texto": "En cada cosa hay porciones de todas las demás. El Nous, una inteligencia independiente de la mezcla, inicia el movimiento que permite distinguirlas.",
     "comparacion": "Empédocles explica la diversidad con cuatro raíces. Anaxágoras propone una variedad ilimitada de ingredientes.",
-    "retrato": ""
+    "retrato": "anaxagoras.webp"
   },
   "empedocles": {
     "nombre": "Empédocles",
@@ -151,7 +151,7 @@
     "pregunta": "Aquiles y la tortuga",
     "texto": "Cuando Aquiles alcanza el lugar donde estaba la tortuga, esta ya ha avanzado. El razonamiento se puede repetir indefinidamente.",
     "comparacion": "Este Zenón defendió a Parménides. El fundador del estoicismo, Zenón de Citio, vivió más de un siglo después.",
-    "retrato": ""
+    "retrato": "zenon-de-elea.webp"
   },
   "democrito": {
     "nombre": "Demócrito",
@@ -203,7 +203,7 @@
     "pregunta": "¿Qué puede hacer un discurso?",
     "texto": "En el Elogio de Helena, Gorgias compara el efecto de las palabras sobre el alma con el de los fármacos sobre el cuerpo. Un discurso puede despertar miedo, alegría o compasión.",
     "comparacion": "¿Convencer a un auditorio equivale a demostrar que una afirmación es verdadera?",
-    "retrato": ""
+    "retrato": "gorgias.webp"
   },
   "aspasia": {
     "nombre": "Aspasia",
@@ -276,7 +276,7 @@
     "pregunta": "Vivir con lo necesario",
     "texto": "Diógenes de Sinope cuestionó las convenciones de la ciudad mediante su forma de vida. El cinismo buscaba la independencia frente a la riqueza, el prestigio y las necesidades artificiales.",
     "comparacion": "¿De qué cosas podrías prescindir para depender menos de la opinión ajena?",
-    "retrato": ""
+    "retrato": "diogenes.webp"
   },
   "aristoteles": {
     "nombre": "Aristóteles",
@@ -312,7 +312,7 @@
     "pregunta": "Suspender el juicio",
     "texto": "La tradición escéptica vinculada a Pirrón de Elis invita a suspender el juicio cuando no hay razones decisivas para elegir entre dos posiciones.",
     "comparacion": "¿Por qué podría aportar tranquilidad reconocer que no podemos resolver una disputa?",
-    "retrato": ""
+    "retrato": "pirron.webp"
   },
   "epicuro": {
     "nombre": "Epicuro",
@@ -346,7 +346,7 @@
     "pregunta": "La escuela del Pórtico",
     "texto": "Zenón enseñó en un pórtico de Atenas, la Stoa. Para los estoicos, vivir bien consiste en orientar nuestras decisiones de acuerdo con la razón y la naturaleza.",
     "comparacion": "Compara a los dos Zenones. El de Elea estudió el movimiento. El de Citio fundó el estoicismo.",
-    "retrato": ""
+    "retrato": "zenon-de-citio.webp"
   },
   "ciceron": {
     "nombre": "Cicerón",
@@ -363,7 +363,7 @@
     "pregunta": "Filosofar en latín",
     "texto": "Cicerón trasladó al latín los debates entre escuelas griegas y reflexionó sobre los deberes de quienes participan en la vida pública.",
     "comparacion": "En Sobre los deberes se pregunta si lo que parece útil puede estar en conflicto con lo moralmente honesto.",
-    "retrato": ""
+    "retrato": "ciceron.webp"
   },
   "lucrecio": {
     "nombre": "Lucrecio",
@@ -380,7 +380,7 @@
     "pregunta": "La naturaleza en verso",
     "texto": "En Sobre la naturaleza de las cosas, Lucrecio expuso la física de Epicuro en un poema latino. Explicar los fenómenos mediante átomos y vacío debía ayudar a vencer el miedo a los dioses y a la muerte.",
     "comparacion": "Sigue el recorrido del atomismo desde Demócrito hasta Epicuro y Lucrecio.",
-    "retrato": ""
+    "retrato": "lucrecio.webp"
   },
   "filon": {
     "nombre": "Filón",
@@ -397,7 +397,7 @@
     "pregunta": "Alejandría y la tradición bíblica",
     "texto": "Filón de Alejandría empleó conceptos de la filosofía griega para interpretar las Escrituras judías. La lectura alegórica le permitía buscar un sentido filosófico en los relatos bíblicos.",
     "comparacion": "¿Qué posibilidades abre interpretar un relato en varios niveles?",
-    "retrato": ""
+    "retrato": "filon.webp"
   },
   "seneca": {
     "nombre": "Séneca",
@@ -431,7 +431,7 @@
     "pregunta": "Lo que depende de nosotros",
     "texto": "Epicteto distingue nuestros juicios y decisiones de lo que escapa a nuestro control, como la fama o la reacción de los demás. Esa distinción orienta la práctica de la libertad interior.",
     "comparacion": "Al preparar un examen, ¿qué decisiones dependen de ti y qué resultados no puedes garantizar?",
-    "retrato": ""
+    "retrato": "epicteto.webp"
   },
   "marco-aurelio": {
     "nombre": "Marco Aurelio",
@@ -448,7 +448,7 @@
     "pregunta": "El ejercicio de la filosofía",
     "texto": "En sus Meditaciones, el emperador Marco Aurelio se recuerda a sí mismo que debe examinar sus juicios y cumplir sus deberes hacia los demás.",
     "comparacion": "Un antiguo esclavo, Epicteto, y un emperador compartieron la tradición estoica. ¿Cómo entiende cada uno la libertad?",
-    "retrato": ""
+    "retrato": "marco-aurelio.webp"
   },
   "plotino": {
     "nombre": "Plotino",
@@ -482,7 +482,7 @@
     "pregunta": "Ordenar una obra filosófica",
     "texto": "Porfirio fue discípulo de Plotino. Organizó sus escritos en seis grupos de nueve tratados, las Enéadas. También escribió una introducción a las Categorías de Aristóteles.",
     "comparacion": "¿Qué papel desempeñan los discípulos en la conservación y transmisión de las ideas?",
-    "retrato": ""
+    "retrato": "porfirio.webp"
   },
   "agustin": {
     "nombre": "Agustín",
@@ -533,7 +533,7 @@
     "pregunta": "La revelación y la filosofía",
     "texto": "Tertuliano desconfía de que las categorías de las escuelas griegas permitan determinar el contenido de la fe cristiana. La revelación constituye su punto de partida.",
     "comparacion": "Compara su actitud ante la filosofía con la de Agustín.",
-    "retrato": ""
+    "retrato": "tertuliano.webp"
   },
   "boecio": {
     "nombre": "Boecio",
@@ -550,7 +550,7 @@
     "pregunta": "¿Existen los universales?",
     "texto": "Boecio tradujo y comentó obras de lógica de Aristóteles y estudió la introducción de Porfirio a las categorías.",
     "comparacion": "Cuando decimos «ser humano», ¿nombramos una realidad común o una manera de clasificar individuos?",
-    "retrato": ""
+    "retrato": "boecio.webp"
   },
   "avicena": {
     "nombre": "Avicena",
@@ -584,7 +584,7 @@
     "pregunta": "La fe que busca comprender",
     "texto": "Anselmo de Canterbury parte de la fe e intenta entender racionalmente aquello en lo que cree. En el Proslogion examina el concepto de Dios.",
     "comparacion": "Relaciona su proyecto con el de Agustín. ¿En qué momento interviene la razón?",
-    "retrato": ""
+    "retrato": "anselmo.webp"
   },
   "averroes": {
     "nombre": "Averroes",
@@ -618,7 +618,7 @@
     "pregunta": "Interpretar las Escrituras",
     "texto": "En la Guía de perplejos, Maimónides aborda las dificultades de quien conoce la filosofía y desea comprender la tradición judía.",
     "comparacion": "Si un texto atribuye manos a Dios, ¿qué sucede al interpretarlo literalmente?",
-    "retrato": ""
+    "retrato": "maimonides.webp"
   },
   "tomas-de-aquino": {
     "nombre": "Tomás de Aquino",
@@ -669,7 +669,7 @@
     "pregunta": "El regreso a los clásicos",
     "texto": "Francesco Petrarca recuperó textos antiguos y encontró en ellos interlocutores para pensar la formación personal y la vida moral.",
     "comparacion": "¿Qué puede enseñarnos la lectura de un autor de otro siglo sobre nuestra propia vida?",
-    "retrato": ""
+    "retrato": "petrarca.webp"
   },
   "christine-de-pizan": {
     "nombre": "Christine de Pizan",
@@ -720,7 +720,7 @@
     "pregunta": "La cuestión de la autoridad",
     "texto": "La controversia sobre las indulgencias y la autoridad religiosa impulsó la Reforma. La lectura de las Escrituras adquirió una nueva importancia.",
     "comparacion": "Cuando dos autoridades discrepan, ¿qué criterio permite decidir?",
-    "retrato": ""
+    "retrato": "martin-lutero.webp"
   },
   "francis-bacon": {
     "nombre": "Francis Bacon",
@@ -737,7 +737,7 @@
     "pregunta": "La inducción",
     "texto": "Bacon propuso comparar casos y buscar también aquellos en que un fenómeno no se produce. Los prejuicios del investigador pueden desviar la observación.",
     "comparacion": "¿Por qué conviene buscar casos que pongan en duda nuestra primera explicación?",
-    "retrato": ""
+    "retrato": "francis-bacon.webp"
   },
   "galileo": {
     "nombre": "Galileo",
@@ -771,7 +771,7 @@
     "pregunta": "Las órbitas planetarias",
     "texto": "Johannes Kepler utilizó observaciones astronómicas para establecer que las órbitas planetarias son elípticas.",
     "comparacion": "¿Qué debe hacer un investigador cuando las mediciones contradicen su modelo?",
-    "retrato": ""
+    "retrato": "kepler.webp"
   },
   "hobbes": {
     "nombre": "Hobbes",
@@ -874,7 +874,7 @@
     "pregunta": "Las mónadas",
     "texto": "Leibniz concibe una pluralidad de sustancias simples. La armonía preestablecida por Dios explica la correspondencia entre sus estados.",
     "comparacion": "¿En qué se diferencia una verdad de razón de una verdad de hecho?",
-    "retrato": ""
+    "retrato": "leibniz.webp"
   },
   "poulain-de-la-barre": {
     "nombre": "Poulain de la Barre",
@@ -891,7 +891,7 @@
     "pregunta": "Dudar del prejuicio",
     "texto": "François Poulain de la Barre aplicó la duda cartesiana a la supuesta inferioridad intelectual de las mujeres. La costumbre puede adquirir la apariencia de una verdad evidente.",
     "comparacion": "¿Qué tendríamos que comprobar antes de atribuir una diferencia a la naturaleza?",
-    "retrato": ""
+    "retrato": "poulain-de-la-barre.webp"
   },
   "mary-astell": {
     "nombre": "Mary Astell",
@@ -908,7 +908,7 @@
     "pregunta": "La educación de las mujeres",
     "texto": "Astell defendió que las mujeres debían disponer de tiempo e instituciones para desarrollar su juicio racional y examinó las relaciones de poder dentro del matrimonio.",
     "comparacion": "¿Cómo se aprende a decidir cuando la educación prepara para obedecer?",
-    "retrato": ""
+    "retrato": "mary-astell.webp"
   },
   "berkeley": {
     "nombre": "Berkeley",
@@ -925,7 +925,7 @@
     "pregunta": "Ser es ser percibido",
     "texto": "George Berkeley analiza los objetos sensibles como conjuntos de cualidades percibidas. La percepción divina garantiza su continuidad cuando nadie los observa.",
     "comparacion": "¿Qué conocemos de una manzana si dejamos de lado su color, textura, olor y sabor?",
-    "retrato": ""
+    "retrato": "berkeley.webp"
   },
   "hume": {
     "nombre": "Hume",
@@ -1081,7 +1081,7 @@
     "pregunta": "La religión como proyección",
     "texto": "Ludwig Feuerbach interpreta los atributos divinos como cualidades humanas idealizadas que acabamos considerando ajenas a nosotros.",
     "comparacion": "Marx añade una pregunta. ¿Qué condiciones de vida hacen necesaria esa proyección?",
-    "retrato": ""
+    "retrato": "feuerbach.webp"
   },
   "john-stuart-mill": {
     "nombre": "John Stuart Mill",
@@ -1115,7 +1115,7 @@
     "pregunta": "La emancipación de las mujeres",
     "texto": "Harriet Taylor Mill defendió el acceso de las mujeres al voto, la educación y el empleo. Su colaboración intelectual con John Stuart Mill vinculó libertad individual e igualdad civil.",
     "comparacion": "¿Qué libertad de elección existe cuando una persona depende económicamente de otra?",
-    "retrato": ""
+    "retrato": "harriet-taylor.webp"
   },
   "karl-marx": {
     "nombre": "Karl Marx",
@@ -1183,7 +1183,7 @@
     "pregunta": "El voto en España",
     "texto": "Campoamor defendió el derecho de las mujeres al voto en las Cortes constituyentes de 1931. La ciudadanía política debía reconocerse con independencia de las previsiones electorales.",
     "comparacion": "¿Puede aplazarse un derecho por temor al uso que hagan de él quienes lo reciben?",
-    "retrato": ""
+    "retrato": "clara-campoamor.webp"
   },
   "jean-paul-sartre": {
     "nombre": "Jean-Paul Sartre",
@@ -1251,7 +1251,7 @@
     "pregunta": "La diferencia sexual",
     "texto": "Irigaray cuestiona que un modelo masculino de sujeto se presente como medida universal de lo humano.",
     "comparacion": "¿Cómo reconocer diferencias sin convertirlas en destinos obligatorios?",
-    "retrato": ""
+    "retrato": "luce-irigaray.webp"
   },
   "carla-lonzi": {
     "nombre": "Carla Lonzi",
@@ -1268,7 +1268,7 @@
     "pregunta": "¿Iguales a quién?",
     "texto": "Lonzi cuestiona que la emancipación consista en incorporarse a un modelo de vida definido por otros. Destaca la autonomía y la reflexión compartida entre mujeres.",
     "comparacion": "¿Qué cambia si también se discute el criterio que sirve para medir la igualdad?",
-    "retrato": ""
+    "retrato": "carla-lonzi.webp"
   },
   "kate-millett": {
     "nombre": "Kate Millett",
@@ -1285,7 +1285,7 @@
     "pregunta": "Política sexual",
     "texto": "Millett analiza cómo se reproducen relaciones de poder en la familia, la sexualidad y la literatura. El ámbito privado también puede ser objeto de análisis político.",
     "comparacion": "¿Qué relaciones de autoridad quedan ocultas al separar lo público y lo privado?",
-    "retrato": ""
+    "retrato": "kate-millett.webp"
   },
   "shulamith-firestone": {
     "nombre": "Shulamith Firestone",
@@ -1302,7 +1302,7 @@
     "pregunta": "La organización de la reproducción",
     "texto": "Firestone investiga la relación entre desigualdad sexual, reproducción y organización familiar. Propone transformar las condiciones materiales que generan dependencia.",
     "comparacion": "¿Qué parte del reparto de los cuidados depende de decisiones sociales?",
-    "retrato": ""
+    "retrato": "shulamith-firestone.webp"
   },
   "martha-nussbaum": {
     "nombre": "Martha Nussbaum",
@@ -1336,7 +1336,7 @@
     "pregunta": "La performatividad del género",
     "texto": "Butler analiza cómo la reiteración de normas y prácticas produce la apariencia de una identidad estable. También examina cómo clasificamos los cuerpos.",
     "comparacion": "¿Qué relación encuentras entre la repetición de normas y la idea de llegar a ser mujer en Beauvoir?",
-    "retrato": ""
+    "retrato": "judith-butler.webp"
   },
   "kimberle-crenshaw": {
     "nombre": "Kimberlé Crenshaw",
@@ -1353,7 +1353,7 @@
     "pregunta": "Cruces de desigualdad",
     "texto": "Crenshaw muestra que estudiar por separado el racismo y el sexismo puede dejar fuera experiencias específicas de discriminación de las mujeres negras.",
     "comparacion": "Vuelve al discurso de Sojourner Truth. ¿Qué experiencia resulta difícil explicar si analizamos una sola desigualdad?",
-    "retrato": ""
+    "retrato": "kimberle-crenshaw.webp"
   },
   "elizabeth-cady-stanton": {
     "nombre": "Elizabeth Cady Stanton",
@@ -1370,7 +1370,7 @@
     "pregunta": "La Declaración de Sentimientos",
     "texto": "En 1848, Elizabeth Cady Stanton participó en la organización de la convención de Seneca Falls y en la redacción de la Declaración de Sentimientos. El documento denunció las restricciones civiles y políticas que sufrían las mujeres.",
     "comparacion": "Compara el uso del lenguaje de la independencia estadounidense en Seneca Falls con la revisión de la Declaración francesa que propuso Olympe de Gouges.",
-    "retrato": ""
+    "retrato": "elizabeth-cady-stanton.webp"
   },
   "homero": {
     "nombre": "Homero",
@@ -1387,7 +1387,7 @@
     "pregunta": "Los poemas homéricos",
     "texto": "La Ilíada y la Odisea transmiten modelos de conducta y representan a los dioses con pasiones humanas. La tradición atribuye ambos poemas a Homero.",
     "comparacion": "El siglo indicado sitúa la composición de los poemas. La identidad y las fechas de Homero son inciertas.",
-    "retrato": ""
+    "retrato": "homero.webp"
   },
   "hesiodo": {
     "nombre": "Hesíodo",
@@ -1404,6 +1404,397 @@
     "pregunta": "La genealogía de los dioses",
     "texto": "En la Teogonía, Hesíodo relata el origen del cosmos a través de generaciones de divinidades. La genealogía da un orden al mundo.",
     "comparacion": "Compara esta explicación con la búsqueda de un principio natural en Tales.",
-    "retrato": ""
+    "retrato": "hesiodo.webp"
+  },
+  "justino": {
+    "nombre": "Justino",
+    "nacimiento": 100,
+    "muerte": 165,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Apologética",
+    "color": 0,
+    "temas": [
+      7
+    ],
+    "alias": "Justino Mártir",
+    "pregunta": "¿Puede un griego conocer parte de la verdad cristiana?",
+    "texto": "Justino sostiene que todo ser humano participa del Logos. Así explica que Sócrates pudiera descubrir verdades antes de la predicación cristiana.",
+    "comparacion": "¿Por qué Tertuliano desconfía de esa cercanía entre filosofía y fe?",
+    "retrato": "justino.webp"
+  },
+  "abelardo": {
+    "nombre": "Pedro Abelardo",
+    "nacimiento": 1079,
+    "muerte": 1142,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Escolástica",
+    "color": 2,
+    "temas": [
+      7
+    ],
+    "alias": "Pierre Abélard",
+    "pregunta": "¿Qué tienen en común dos caballos?",
+    "texto": "Cada caballo es un individuo. Podemos aplicarles el mismo término porque advertimos una semejanza que permite formar un concepto común.",
+    "comparacion": "¿Hace falta una cosa universal además de los caballos particulares?",
+    "retrato": "abelardo.webp"
+  },
+  "hildegarda": {
+    "nombre": "Hildegarda de Bingen",
+    "nacimiento": 1098,
+    "muerte": 1179,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Pensamiento monástico",
+    "color": 1,
+    "temas": [
+      7
+    ],
+    "alias": "Hildegard von Bingen",
+    "pregunta": "¿Qué relación guarda el cuerpo con el cosmos?",
+    "texto": "En sus visiones, Hildegarda representa al ser humano como un pequeño mundo. Relaciona los procesos del cuerpo con las fuerzas que actúan en la creación.",
+    "comparacion": "¿Qué puede mostrar una imagen que sería difícil expresar con un argumento?",
+    "retrato": "hildegarda.webp"
+  },
+  "buenaventura": {
+    "nombre": "Buenaventura",
+    "nacimiento": 1221,
+    "muerte": 1274,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Escolástica",
+    "color": 2,
+    "temas": [
+      7
+    ],
+    "alias": "",
+    "pregunta": "¿Cómo puede la naturaleza conducir a Dios?",
+    "texto": "Buenaventura propone comenzar por las huellas del creador en las cosas sensibles. El recorrido continúa en la propia mente y culmina en la contemplación.",
+    "comparacion": "¿Qué papel desempeña la experiencia sensible en ese recorrido?",
+    "retrato": "buenaventura.webp"
+  },
+  "llull": {
+    "nombre": "Ramon Llull",
+    "nacimiento": 1232,
+    "muerte": 1316,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Escolástica",
+    "color": 2,
+    "temas": [
+      7
+    ],
+    "alias": "Raimundo Lulio Ramón",
+    "pregunta": "¿Cómo discutir con quien no comparte mi fe?",
+    "texto": "Llull combina principios como la bondad y la grandeza mediante figuras y reglas. Busca argumentos que sus interlocutores puedan examinar sin aceptar antes la autoridad de la Biblia.",
+    "comparacion": "¿Qué principios tendrían que compartir para iniciar el diálogo?",
+    "retrato": "llull.webp"
+  },
+  "escoto": {
+    "nombre": "Duns Escoto",
+    "nacimiento": 1266,
+    "muerte": 1308,
+    "aproximada": true,
+    "fecha": "",
+    "grupo": "Escolástica",
+    "color": 2,
+    "temas": [
+      7
+    ],
+    "alias": "Juan Duns Scotus",
+    "pregunta": "¿Qué hace que este individuo sea precisamente este?",
+    "texto": "Dos personas comparten la naturaleza humana. Escoto llama haecceidad al principio que hace de cada una un individuo irrepetible.",
+    "comparacion": "¿Basta describir los rasgos de alguien para explicar su individualidad?",
+    "retrato": "escoto.webp"
+  },
+  "maquiavelo": {
+    "nombre": "Nicolás Maquiavelo",
+    "nacimiento": 1469,
+    "muerte": 1527,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Pensamiento político",
+    "color": 3,
+    "temas": [
+      8
+    ],
+    "alias": "Niccolò Machiavelli",
+    "pregunta": "¿Puede gobernarse la fortuna?",
+    "texto": "Maquiavelo compara la fortuna con un río que se desborda. En tiempos tranquilos podemos levantar diques. También el gobernante puede prepararse para los cambios.",
+    "comparacion": "¿Qué ocurre si mantiene la misma estrategia cuando cambian las circunstancias?",
+    "retrato": "maquiavelo.webp"
+  },
+  "comte": {
+    "nombre": "Auguste Comte",
+    "nacimiento": 1798,
+    "muerte": 1857,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Positivismo",
+    "color": 4,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Qué explica una ley científica?",
+    "texto": "Comte distingue tres estadios del pensamiento. En el positivo buscamos relaciones regulares entre fenómenos que permitan anticipar lo que ocurrirá.",
+    "comparacion": "¿Podemos predecir un fenómeno sin conocer su causa última?",
+    "retrato": "comte.webp"
+  },
+  "kierkegaard": {
+    "nombre": "Søren Kierkegaard",
+    "nacimiento": 1813,
+    "muerte": 1855,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Existencia",
+    "color": 5,
+    "temas": [
+      11
+    ],
+    "alias": "Soren",
+    "pregunta": "¿Por qué produce angustia la libertad?",
+    "texto": "La posibilidad de elegir nos enfrenta a futuros que dependen de nuestra decisión. Para Kierkegaard, esa apertura explica la angustia incluso cuando nada concreto nos amenaza.",
+    "comparacion": "¿En qué se distingue la angustia del miedo a algo determinado?",
+    "retrato": "kierkegaard.webp"
+  },
+  "husserl": {
+    "nombre": "Edmund Husserl",
+    "nacimiento": 1859,
+    "muerte": 1938,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Fenomenología",
+    "color": 6,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Cómo vemos una mesa entera desde un solo lado?",
+    "texto": "La conciencia se dirige siempre a algo. Al percibir la mesa vemos una cara y anticipamos otras posibles perspectivas del mismo objeto.",
+    "comparacion": "¿Qué cambia al rodear la mesa y qué reconocemos como idéntico?",
+    "retrato": "husserl.webp"
+  },
+  "heidegger": {
+    "nombre": "Martin Heidegger",
+    "nacimiento": 1889,
+    "muerte": 1976,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Fenomenología",
+    "color": 6,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Cuándo nos fijamos en el martillo?",
+    "texto": "Mientras clavamos un clavo, el martillo forma parte de una tarea. Cuando se rompe, advertimos la red de usos y fines que daba sentido al instrumento.",
+    "comparacion": "¿Conocemos las cosas de la misma manera al usarlas y al observarlas?",
+    "retrato": "heidegger.webp"
+  },
+  "camus": {
+    "nombre": "Albert Camus",
+    "nacimiento": 1913,
+    "muerte": 1960,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "El absurdo",
+    "color": 7,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Por qué imaginar feliz a Sísifo?",
+    "texto": "Camus sitúa el absurdo en el choque entre nuestra exigencia de sentido y el silencio del mundo. Sísifo conoce su destino y vuelve a empujar la piedra con lucidez.",
+    "comparacion": "¿Puede cambiar nuestra relación con una tarea aunque la tarea siga igual?",
+    "retrato": "camus.webp"
+  },
+  "unamuno": {
+    "nombre": "Miguel de Unamuno",
+    "nacimiento": 1864,
+    "muerte": 1936,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía española",
+    "color": 8,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Por qué nos preocupa la inmortalidad personal?",
+    "texto": "Unamuno parte del deseo de seguir siendo uno mismo. La razón no logra garantizar que sobrevivamos a la muerte y tampoco apaga ese deseo.",
+    "comparacion": "¿Es lo mismo perdurar en el recuerdo de otros que seguir viviendo?",
+    "retrato": "unamuno.webp"
+  },
+  "zubiri": {
+    "nombre": "Xavier Zubiri",
+    "nacimiento": 1898,
+    "muerte": 1983,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía española",
+    "color": 8,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Sentir y entender son dos pasos separados?",
+    "texto": "Zubiri llama inteligencia sentiente al acto por el que sentimos algo como real. El calor se nos presenta como un rasgo de la cosa que quema.",
+    "comparacion": "¿Qué diferencia hay entre reaccionar a un estímulo y captar algo como real?",
+    "retrato": "zubiri.webp"
+  },
+  "ortega": {
+    "nombre": "José Ortega y Gasset",
+    "nacimiento": 1883,
+    "muerte": 1955,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía española",
+    "color": 8,
+    "temas": [
+      11
+    ],
+    "alias": "Ortega y Gasset",
+    "pregunta": "¿Quién elige las circunstancias de su vida?",
+    "texto": "Cada persona tiene que decidir qué hacer con posibilidades que encuentra en una situación histórica concreta. Esa circunstancia forma parte de su vida.",
+    "comparacion": "¿Cómo pueden dos perspectivas distintas aportar verdad sobre un mismo paisaje?",
+    "retrato": "ortega.webp"
+  },
+  "zambrano": {
+    "nombre": "María Zambrano",
+    "nacimiento": 1904,
+    "muerte": 1991,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía española",
+    "color": 8,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Qué puede conocer la poesía?",
+    "texto": "Zambrano propone una razón poética capaz de atender a dimensiones íntimas de la experiencia. La imagen y la metáfora ayudan a expresar lo que se pierde al generalizar.",
+    "comparacion": "¿Qué revela un poema sobre el exilio que una definición deja fuera?",
+    "retrato": "zambrano.webp"
+  },
+  "wittgenstein": {
+    "nombre": "Ludwig Wittgenstein",
+    "nacimiento": 1889,
+    "muerte": 1951,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía del lenguaje",
+    "color": 9,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Qué significa decir «agua»?",
+    "texto": "En sus investigaciones tardías, Wittgenstein invita a observar el uso de las palabras. En una mesa, «agua» puede ser una petición. Frente a una fuga, puede ser una advertencia.",
+    "comparacion": "¿Qué reglas compartidas permiten reconocer la intención de quien habla?",
+    "retrato": "wittgenstein.webp"
+  },
+  "arendt": {
+    "nombre": "Hannah Arendt",
+    "nacimiento": 1906,
+    "muerte": 1975,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía política",
+    "color": 10,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿Por qué necesita la política una pluralidad de voces?",
+    "texto": "Para Arendt, al hablar y actuar ante otras personas mostramos quiénes somos e iniciamos algo cuyo resultado depende también de ellas.",
+    "comparacion": "¿Puede una sola persona controlar todas las consecuencias de una acción política?",
+    "retrato": "arendt.webp"
+  },
+  "weil": {
+    "nombre": "Simone Weil",
+    "nacimiento": 1909,
+    "muerte": 1943,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Ética y trabajo",
+    "color": 11,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿Qué exige prestar atención a quien sufre?",
+    "texto": "Weil entiende la atención como una disposición a recibir lo que otra persona vive, dejando en suspenso nuestras respuestas precipitadas.",
+    "comparacion": "¿Cómo puede el deseo de ayudar impedirnos escuchar?",
+    "retrato": "weil.webp"
+  },
+  "habermas": {
+    "nombre": "Jürgen Habermas",
+    "nacimiento": 1929,
+    "muerte": 2026,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Ética del discurso",
+    "color": 12,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿Cuándo es legítima una norma?",
+    "texto": "Habermas propone examinar si todas las personas afectadas podrían aceptar la norma tras discutir sus consecuencias en condiciones de igualdad.",
+    "comparacion": "¿Qué valor tiene el consenso si alguien teme las consecuencias de disentir?",
+    "retrato": "habermas.webp"
+  },
+  "foucault": {
+    "nombre": "Michel Foucault",
+    "nacimiento": 1926,
+    "muerte": 1984,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Poder y saber",
+    "color": 13,
+    "temas": [
+      12
+    ],
+    "alias": "",
+    "pregunta": "¿Cómo cambia nuestra conducta cuando podemos ser observados?",
+    "texto": "Al estudiar el panóptico, Foucault muestra cómo la posibilidad de vigilancia puede llevar a las personas a regular su propia conducta.",
+    "comparacion": "¿Hace falta que alguien esté mirando en todo momento para que la vigilancia funcione?",
+    "retrato": "foucault.webp"
+  },
+  "frege": {
+    "nombre": "Gottlob Frege",
+    "nacimiento": 1848,
+    "muerte": 1925,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía del lenguaje",
+    "color": 9,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Por qué fue un descubrimiento que el lucero del alba fuera el lucero de la tarde?",
+    "texto": "Ambas expresiones se refieren a Venus, pero presentan el planeta de maneras distintas. Frege llama sentido al modo de presentar una referencia.",
+    "comparacion": "¿Qué aprendemos al descubrir que dos nombres designan lo mismo?",
+    "retrato": "frege.webp"
+  },
+  "russell": {
+    "nombre": "Bertrand Russell",
+    "nacimiento": 1872,
+    "muerte": 1970,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía del lenguaje",
+    "color": 9,
+    "temas": [
+      11
+    ],
+    "alias": "",
+    "pregunta": "¿Cómo hablar del actual rey de Francia si Francia es una república?",
+    "texto": "Para Russell, decir que el actual rey de Francia es calvo implica que existe exactamente un rey de Francia y que es calvo. Al fallar la primera condición, la afirmación es falsa.",
+    "comparacion": "¿En qué se distingue negar que haya un rey de afirmar que el rey tiene pelo?",
+    "retrato": "russell.webp"
   }
 }

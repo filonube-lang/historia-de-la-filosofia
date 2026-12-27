@@ -145,8 +145,8 @@ const headings=['Del mito al logos','Los presocráticos','Sócrates y los sofist
 const integrated=window!==top;
 if(integrated)document.documentElement.classList.add('embedded');
 
-const parts={6:['Helenismo y Roma','Antigüedad tardía','Filosofía medieval'],7:['Racionalistas y empiristas','Contexto y revolución científica'],11:['Beauvoir y debates actuales','Antecedentes y sufragismo']};
-const names={6:['Helenismo y Roma','Antigüedad tardía','Filosofía medieval'],7:['Razón y experiencia','Ciencia moderna'],11:['Simone de Beauvoir','Historia del feminismo']};
+const parts={6:['Helenismo y Roma','Antigüedad tardía','Filosofía medieval','Escuelas y universidades'],7:['Racionalistas y empiristas','Contexto y revolución científica','Política moderna'],10:['Filosofía de la sospecha','El siglo XIX','Fenomenología y existencia','Filosofía española','Filosofía analítica'],11:['Beauvoir y debates actuales','Antecedentes y sufragismo','Ética y poder']};
+const names={6:['Helenismo y Roma','Antigüedad tardía','Filosofía medieval','Escuelas y universidades'],7:['Razón y experiencia','Ciencia moderna','Política moderna'],10:['Filosofía de la sospecha','El siglo XIX','Fenomenología y existencia','Filosofía española','Filosofía analítica'],11:['Simone de Beauvoir','Historia del feminismo','Ética y poder']};
 function readTopic(){return Number(location.hash.match(/^#tema-([1-9]|1[0-2])$/)?.[1]||1)-1}
 let part=0;
 let stage=readTopic(),chart=false,zoom=2,focusId=0;
@@ -160,7 +160,7 @@ function dates(i){if(!comparable(i))return '<span class="date">'+autores[i].fech
 function bio(i){
 const [name,born,end,g,topic,title,body,more,img]=data[i],links=[...topic];
 if(routes[stage].some(r=>r.includes(i)))links.unshift(stage+1);
-$('bio').innerHTML='<div class="tools g'+col(i)+'">'+(img?'<span class="face"><img alt="" src="'+img+'"></span>':'')+'<div><div class="k">'+group(i)+'</div><h2 id="who">'+name+'</h2>'+dates(i)+'</div></div><h3>'+title+'</h3><p>'+body+'</p><p class="compare">'+more+'</p><div class="links">'+(autores[i].pagina?'<a target="_top" href="'+autores[i].pagina+'">Conocer su pensamiento →</a>':'')+[...new Set(links)].map(t=>'<a target="_top" href="'+root+'apuntes.html#tema-'+t+'">Apuntes · T'+t+'</a>').join('')+(links[0]!==7||autores[i].id==='agustin'?'<a target="_top" href="'+'esquemas.html#tema-'+links[0]+'">Presentación ↗</a>':'')+'</div>';
+$('bio').innerHTML='<div class="tools g'+col(i)+'">'+(img?'<span class="face"><img alt="" src="'+img+'"></span>':'')+'<div><div class="k">'+group(i)+'</div><h2 id="who">'+name+'</h2>'+dates(i)+'</div></div><h3>'+title+'</h3><p>'+body+'</p><p class="compare">'+more+'</p><div class="links">'+(autores[i].pagina?'<a target="_top" href="'+autores[i].pagina+'">Leer en el manual →</a>':'')+[...new Set(links)].map(t=>'<a target="_top" href="'+root+'apuntes.html#tema-'+t+'">Apuntes · T'+t+'</a>').join('')+(links[0]!==7||autores[i].id==='agustin'?'<a target="_top" href="'+'esquemas.html#tema-'+links[0]+'">Presentación ↗</a>':'')+'</div>';
 $('modal').setAttribute('aria-labelledby','who');$('modal').showModal();if(integrated)parent.postMessage({kind:'ficha',y:$('modal').getBoundingClientRect().top},'*');$('modal').scrollTop=0}
 
 const events=[
@@ -177,12 +177,15 @@ const historyByTopic=[
 [[['Siglo VIII a. C.','Los poemas homéricos transmiten modelos de conducta y explicaciones del mundo.'],['Hacia 700 a. C.','Hesíodo organiza en la Teogonía el origen de los dioses y el cosmos.'],['Siglo VI a. C.','En Mileto se buscan causas naturales para explicar los cambios.'],['Del mito al logos','¿Qué cambia cuando podemos discutir las razones de una explicación?']]],
 [events[0]],[ [events[0][1],['Siglo V a. C.','La participación en la asamblea da protagonismo al dominio de la palabra.'],events[1][0],events[1][1]] ],
 ...Array(3).fill([[events[1][1],['Hacia 387 a. C.','Platón funda la Academia en Atenas.'],['Hacia 335 a. C.','Aristóteles inicia su enseñanza en el Liceo.'],events[1][2]]]),
-[[events[1][2],events[1][3],events[2][0],events[2][1]],events[2],events[3]],
-[[events[4][3],['1677','Se publica la Ética de Spinoza.'],['1690','El Ensayo de Locke estudia el origen y el alcance del conocimiento.'],['1748','Hume publica su Investigación sobre el entendimiento humano.']],events[4]],
+[[events[1][2],events[1][3],events[2][0],events[2][1]],events[2],events[3],events[3]],
+[[events[4][3],['1677','Se publica la Ética de Spinoza.'],['1690','El Ensayo de Locke estudia el origen y el alcance del conocimiento.'],['1748','Hume publica su Investigación sobre el entendimiento humano.']],events[4],[events[4][0],['1532','Se publica El príncipe de Maquiavelo.'],['1651','Hobbes publica Leviatán.'],['1670','Aparece el Tratado teológico-político de Spinoza.']]],
 [[events[5][1],['1748','Hume examina la conexión necesaria entre causa y efecto.'],events[5][3],['1788','Kant publica la Crítica de la razón práctica.']]],
 [[['1651','Hobbes publica Leviatán.'],events[5][2],events[6][0],events[6][1]]],
-[[['Siglo XIX','La industrialización transforma las relaciones laborales.'],events[6][2],events[6][3],['1887','Nietzsche publica La genealogía de la moral.']]],
-[events[7],[events[3][3],events[5][0],events[6][1],events[6][2]]]
+[[['Siglo XIX','La industrialización transforma las relaciones laborales.'],events[6][2],events[6][3],['1887','Nietzsche publica La genealogía de la moral.']],[['1830','Comte inicia su Curso de filosofía positiva.'],['1843','Kierkegaard publica Temor y temblor.'],events[6][2],events[6][3]],
+[['1900–1901','Husserl publica Investigaciones lógicas.'],['1927','Aparece Ser y tiempo de Heidegger.'],['1942','Camus publica El mito de Sísifo.'],['1949','Beauvoir publica El segundo sexo.']],
+[['1913','Se publica en libro Del sentimiento trágico de la vida de Unamuno.'],['1914','Ortega publica Meditaciones del Quijote.'],['1939','Zambrano inicia su exilio.'],['1980','Zubiri publica el primer volumen de Inteligencia sentiente.']],[['1879','Frege publica la Conceptografía.'],['1905','Russell publica Sobre la denotación.'],['1921','Aparece en alemán el Tractatus de Wittgenstein.'],['1953','Se publican las Investigaciones filosóficas de Wittgenstein.']]],
+[events[7],[events[3][3],events[5][0],events[6][1],events[6][2]],
+[['1934–1935','Simone Weil trabaja en fábricas francesas.'],['1958','Arendt publica La condición humana.'],['1975','Foucault publica Vigilar y castigar.'],['1981','Habermas publica Teoría de la acción comunicativa.']]]
 ];
 const box=$('chart'),selector=$('period');
 periods.forEach((s,i)=>selector.add(new Option((i+1)+' · '+s,i)));

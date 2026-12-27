@@ -241,7 +241,7 @@ Los vídeos aparecen en el orden de las líneas. Para compartir la página de un
 
 1. Edita la ficha correspondiente en `linea-del-tiempo/autores.json`. Para añadir una, copia una existente y asígnale una clave única en minúsculas, por ejemplo `tales`. Usa años negativos antes de Cristo y positivos después. Para una persona viva escribe `null` en muerte. Usa `aproximada` para mostrar «c.». Deja `fecha` vacía salvo en figuras sin un intervalo comparable, como Homero.
 2. En `temas` indica los números de los apuntes relacionados. En `alias` puedes añadir palabras para la búsqueda. Conserva un color del 0 al 13.
-3. Para añadir un retrato, guarda un WebP en `linea-del-tiempo/retratos/` y escribe su nombre en `retrato`, por ejemplo `tales.webp`. Usa letras minúsculas sin tildes, números y guiones. Sin retrato, deja una cadena vacía.
+3. Para añadir un retrato, guarda un WebP en `linea-del-tiempo/retratos/` y escribe su nombre en `retrato`, por ejemplo `tales.webp`. Usa letras minúsculas sin tildes, números y guiones. Sin retrato, deja una cadena vacía. Para compartir una ilustración, usa ese mismo nombre de archivo en `manual/portadas.json`. La ficha enlaza automáticamente al primer capítulo publicado que utiliza ese retrato. Tienen prioridad los capítulos con un solo retrato y, por encima de ellos, las páginas propias de autor.
 4. En `linea-del-tiempo/temas.json` hay una lista por tema en orden del 1 al 12. Añade la clave al grupo correspondiente. Puede aparecer en varios temas. Mantén los grupos existentes, que tienen sus títulos en la plantilla.
 5. Ejecuta `python scripts/construir.py` desde la raíz y abre `apps/linea-del-tiempo.html` para revisar las fichas y la comparación. El archivo publicado se reconstruye automáticamente.
 
