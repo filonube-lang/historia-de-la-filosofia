@@ -101,7 +101,7 @@ summary { cursor:pointer; font-weight:650; }
   <aside class="controls" aria-label="Navegación por los conceptos">
     <form class="field search" role="search">
       <label for="query">Buscar en todo el banco</label>
-      <input id="query" type="search" placeholder="Concepto, autor o definición" autocomplete="off">
+      <input id="query" type="search" placeholder="<!--SI primero-->Concepto o definición<!--SINO primero-->Concepto, autor o definición<!--FIN primero-->" autocomplete="off">
     </form>
     <div class="field topic-field">
       <span class="field-label" id="topic-label">{{GRUPO}}</span>
@@ -134,7 +134,10 @@ summary { cursor:pointer; font-weight:650; }
 {{FORMATO}}
 const byId = id => document.getElementById(id);
 const data = JSON.parse(byId('data').textContent);
-{{NAVEGACION_UNIDAD}}const entries = groupConcepts(data.entries);
+{{NAVEGACION_UNIDAD}}const entries = groupConcepts(data.entries);<!--SI primero-->
+// En 1.º los conceptos van por orden alfabético. El autor solo se muestra si hay varias definiciones.
+entries.sort((a, b) => a.topics[0] - b.topics[0] || a.term.replaceAll('*', '').localeCompare(b.term.replaceAll('*', ''), 'es'));
+for (const { variants } of entries) if (variants.length === 1) variants[0].attribution = '';<!--SINO primero--><!--FIN primero-->
 let matches = [];
 let topic = 1;
 let selected = entries[0]?.id;
@@ -344,7 +347,7 @@ function buildCardTools(group, entry, status) {
   const done = element('input');
   done.type = 'checkbox';
   done.checked = state.done;
-  done.setAttribute('aria-label', 'Marcar «' + group.term + '» (' + entry.attribution + ') como estudiado');
+  done.setAttribute('aria-label', 'Marcar «' + group.term + '»' + (entry.attribution ? ' (' + entry.attribution + ')' : '') + ' como estudiado');
   label.append(done, 'Estudiado');
   done.addEventListener('change', () => {
     state.done = done.checked;
@@ -377,7 +380,7 @@ function renderCard(entry) {
     const section = element('section', '', 'concept-variant');
     const author = styled(element('h3', '', 'variant-author'), variant.attribution);
     author.id = 'autor-' + variant.id;
-    section.setAttribute('aria-labelledby', author.id);
+    section.setAttribute('aria-labelledby', variant.attribution ? author.id : title.id);
 
     const passage = element('div', '', 'fragment');
     for (const paragraph of variant.paragraphs) {
@@ -387,7 +390,7 @@ function renderCard(entry) {
     status.setAttribute('aria-live', 'polite');
     const tools = buildCardTools(entry, variant, status);
     const heading = element('div', '', 'variant-head');
-    heading.append(author);
+    if (variant.attribution) heading.append(author);
     if (entry.variants.length === 1) head.append(tools);
     else heading.append(tools);
     section.append(heading, status, passage);

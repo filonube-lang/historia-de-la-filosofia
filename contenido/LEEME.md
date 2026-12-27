@@ -171,7 +171,7 @@ El enlace aparece automáticamente en el tema. Para compartir el test directamen
 ### Comentario y Vocabulario de 1.º
 
 - En `problemas/comentarios/unidad-NN.md` escribe un bloque por fragmento. Usa `## Autor`, una línea `id:` con una clave única y estable y el apartado `### Texto`. Cada párrafo ocupa una línea. Las cursivas se marcan con asteriscos. No añadas `pau:`. El comentario resuelto de 1.º tiene solo dos apartados, `### 1.1 Tema y problema` y `### 1.2 Tesis y estructura`. Deja una línea en blanco entre la tesis y la explicación de los argumentos.
-- En `problemas/vocabulario/unidad-NN.md` usa el formato de Vocabulario descrito arriba, con `## Término`, `id:`, `autor:` y, si hay variantes, `concepto:`. Separa los datos de la definición con una línea en blanco. La unidad puede quedar sin entradas hasta que haya material.
+- En `problemas/vocabulario/unidad-NN.md` usa el formato de Vocabulario descrito arriba, con `## Término`, `id:`, `autor:` y, si hay variantes, `concepto:`. Separa los datos de la definición con una línea en blanco. Los conceptos se ordenan solos alfabéticamente. La línea `autor:` es obligatoria, pero en 1.º solo se ve cuando un concepto tiene varias definiciones; si no hay autor, pon el apartado de la unidad. La unidad puede quedar sin entradas hasta que haya material.
 - Las guías se editan en `problemas/ayuda-comentario.md` y `problemas/ayuda-vocabulario.md`. El primer párrafo sirve de introducción. Cada `##` abre un desplegable y `> ` destaca una recomendación.
 - Las dos actividades comparten plantillas con 2.º, pero tienen bancos y progreso independientes. Ejemplos de enlaces locales: `apps/problemas-comentario.html#texto-popper-prejuicios` y `apps/problemas-vocabulario.html#unidad-1`.
 

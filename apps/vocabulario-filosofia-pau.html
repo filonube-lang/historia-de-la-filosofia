@@ -387,7 +387,7 @@ function buildCardTools(group, entry, status) {
   const done = element('input');
   done.type = 'checkbox';
   done.checked = state.done;
-  done.setAttribute('aria-label', 'Marcar «' + group.term + '» (' + entry.attribution + ') como estudiado');
+  done.setAttribute('aria-label', 'Marcar «' + group.term + '»' + (entry.attribution ? ' (' + entry.attribution + ')' : '') + ' como estudiado');
   label.append(done, 'Estudiado');
   done.addEventListener('change', () => {
     state.done = done.checked;
@@ -420,7 +420,7 @@ function renderCard(entry) {
     const section = element('section', '', 'concept-variant');
     const author = styled(element('h3', '', 'variant-author'), variant.attribution);
     author.id = 'autor-' + variant.id;
-    section.setAttribute('aria-labelledby', author.id);
+    section.setAttribute('aria-labelledby', variant.attribution ? author.id : title.id);
 
     const passage = element('div', '', 'fragment');
     for (const paragraph of variant.paragraphs) {
@@ -430,7 +430,7 @@ function renderCard(entry) {
     status.setAttribute('aria-live', 'polite');
     const tools = buildCardTools(entry, variant, status);
     const heading = element('div', '', 'variant-head');
-    heading.append(author);
+    if (variant.attribution) heading.append(author);
     if (entry.variants.length === 1) head.append(tools);
     else heading.append(tools);
     section.append(heading, status, passage);

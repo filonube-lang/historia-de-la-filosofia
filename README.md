@@ -33,7 +33,7 @@ Web pública: <https://filonube-lang.github.io/historia-de-la-filosofia/>
 - `apps/problemas.html`: lista de las seis unidades. Por ahora está publicada la primera, «Qué es la filosofía»
   (`apps/problemas-01.html`), con resumen, test, presentación, esquemas y descarga en Word.
 - `apps/problemas-comentario.html` y `apps/problemas-vocabulario.html`: comentario y vocabulario de 1.º, con su propia guía
-  y un progreso independiente del de 2.º. El vocabulario todavía no tiene conceptos.
+  y un progreso independiente del de 2.º.
 - Los textos están en `contenido/problemas/`.
 
 ### Manual de Historia de la Filosofía
