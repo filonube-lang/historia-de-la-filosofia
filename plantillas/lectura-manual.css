@@ -12,3 +12,4 @@ li{margin:6px 0 6px 16px}
 summary{cursor:pointer}
 details{background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
+@media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}

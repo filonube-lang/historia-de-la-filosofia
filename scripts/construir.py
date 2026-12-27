@@ -1120,7 +1120,7 @@ def main():
     cronologia = leer_cronologia(temas, manual)
     pies = manual_capitulos.pies_manual(manual)
     paginas_manual = manual_capitulos.preparar(
-        manual, pies, CONTENIDO / "manual", RAIZ / "apps" / "word", leer_plantilla("capitulo.html"), navegacion, con_formato, error)
+        manual, pies, CONTENIDO / "manual", RAIZ / "apps" / "word", leer_plantilla("capitulo.html"), navegacion, con_formato, error, temas)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)

@@ -277,5 +277,9 @@ del índice a `4. Sócrates | capitulo-04` en la misma revisión. Usa `#` para e
 apartado seguido de sus párrafos, `###` para subtítulos y `> ` para resúmenes. Comprueba el índice,
 la lectura y el regreso al manual. Los HTML se regeneran con `python scripts/construir.py`.
 
+En `portadas.json`, `temas` indica los apuntes de la PAU relacionados con el capítulo, por ejemplo
+`"temas": [8, 10]`. Salen en la columna lateral, como en las fichas de autor. Pon solo los temas que tratan
+el autor o el problema del capítulo. Sin `temas`, el bloque no aparece.
+
 Las imágenes PNG de `manual/retratos/` son ilustraciones generadas con IA. Las láminas reúnen nueve
 dibujos numerados de 0 a 8 por filas. Los WebP se reutilizan de la línea del tiempo.

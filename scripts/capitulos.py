@@ -21,7 +21,7 @@ def pies_manual(epocas):
     return pies
 
 
-def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error):
+def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error, temas):
     portadas = json.loads((carpeta / "portadas.json").read_text(encoding="utf-8"))
     paginas = {}
     for epoca, bloques in epocas:
@@ -42,6 +42,14 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                     error(ruta, None, "No se puede enlazar un capítulo sin apartado y texto")
                 if not enlace and texto.strip():
                     error(ruta, None, "Guarda los borradores fuera de la web hasta aprobar el capítulo")
+                relacionados = portada.get("temas", [])
+                if any(t not in range(1, len(temas) + 1) for t in relacionados):
+                    error(carpeta / "portadas.json", None, f"Capítulo {n}: revisa los números de «temas»")
+                    relacionados = []
+                apuntes = "".join(f'<a href="apuntes.html#tema-{t}">{t:02} · {escape(temas[t-1])}</a>'
+                                  for t in relacionados)
+                if apuntes:
+                    apuntes = "<small>Apuntes relacionados</small>" + apuntes
                 imagenes = []
                 for nombre, fichero, *celda in portada["retratos"]:
                     base = "manual" if fichero.endswith(".png") else "linea-del-tiempo"
@@ -99,7 +107,7 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                     "ROTULO": escape(rotulo),
                     "LECTURA": ('<div class="layout"><aside><small>En esta página</small>'
                                 '<nav id="indice" aria-label="Índice del capítulo">'
-                                + "".join(indice) + f'</nav><a class="word" href="word/{clave}.docx" download>'
+                                + "".join(indice) + f'</nav>{apuntes}<a class="word" href="word/{clave}.docx" download>'
                                 'Descargar en Word ↓</a></aside><article id="lectura">'  + "\n".join(cuerpo)
                                 + "</article></div>") if enlace else '<p class="estado">Capítulo en preparación.</p>',
                 }
