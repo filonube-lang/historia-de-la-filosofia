@@ -32,20 +32,20 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 19. Descartes | descartes
 20. Spinoza | capitulo-20
 21. Leibniz | capitulo-21
-22. Hobbes
-23. Locke
-24. Berkeley
+22. Hobbes | capitulo-22
+23. Locke | capitulo-23
+24. Berkeley | capitulo-24
 25. Hume | hume
-26. La Ilustración
+26. La Ilustración | capitulo-26
 27. Rousseau | rousseau
-28. Las filósofas modernas y los derechos de las mujeres
+28. Las filósofas modernas y los derechos de las mujeres | capitulo-28
 29. Mary Wollstonecraft | mary-wollstonecraft
 30. Kant | kant
 
 ## IV. Siglo XIX
 
-31. El siglo XIX y el idealismo alemán
-32. Hegel
+31. El siglo XIX y el idealismo alemán | capitulo-31
+32. Hegel | capitulo-32
 33. El utilitarismo
 34. Comte y el positivismo
 35. Schopenhauer y Kierkegaard
