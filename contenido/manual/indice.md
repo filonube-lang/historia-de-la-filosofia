@@ -5,7 +5,7 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 
 ## I. Filosofía antigua
 
-1. Grecia, el mito y el nacimiento de la filosofía
+1. El nacimiento de la filosofía
 2. Los presocráticos
 3. Los sofistas y la Atenas democrática
 4. Sócrates
