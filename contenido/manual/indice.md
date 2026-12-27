@@ -46,55 +46,55 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 
 31. El siglo XIX y el idealismo alemán | capitulo-31
 32. Hegel | capitulo-32
-33. El utilitarismo
-34. Comte y el positivismo
-35. Schopenhauer y Kierkegaard
+33. El utilitarismo | capitulo-33
+34. Comte y el positivismo | capitulo-34
+35. Schopenhauer y Kierkegaard | capitulo-35
 36. Karl Marx | karl-marx
 37. Nietzsche | nietzsche
-38. Freud y la sospecha
+38. Freud y la sospecha | capitulo-38
 
 ## V. Siglos XX y XXI
 
 ### La crisis de la razón
 
-39. El siglo XX
-40. Vida, historia y acción
-41. Husserl y la fenomenología
-42. Heidegger
+39. El siglo XX | capitulo-39
+40. Vida, historia y acción | capitulo-40
+41. Husserl y la fenomenología | capitulo-41
+42. Heidegger | capitulo-42
 
 ### La existencia
 
-43. El existencialismo: Sartre y Camus
+43. El existencialismo: Sartre y Camus | capitulo-43
 
 ### Beauvoir y el feminismo
 
 44. Simone de Beauvoir | simone-de-beauvoir
-45. El feminismo contemporáneo
+45. El feminismo contemporáneo | capitulo-45
 
 ### La filosofía española
 
-46. Unamuno y Zubiri
-47. Ortega y Gasset
-48. María Zambrano
+46. Unamuno y Zubiri | capitulo-46
+47. Ortega y Gasset | capitulo-47
+48. María Zambrano | capitulo-48
 
 ### Lenguaje y ciencia
 
-49. El origen de la filosofía analítica
+49. El origen de la filosofía analítica | capitulo-49
 50. Wittgenstein | capitulo-50
-51. La filosofía de la ciencia
-52. El lenguaje y la mente
+51. La filosofía de la ciencia | capitulo-51
+52. El lenguaje y la mente | capitulo-52
 
 ### Política y sociedad
 
-53. La Escuela de Fráncfort
-54. Hannah Arendt
-55. Simone Weil
-56. Habermas y la ética del diálogo
-57. Justicia y ética contemporáneas
+53. La Escuela de Fráncfort | capitulo-53
+54. Hannah Arendt | capitulo-54
+55. Simone Weil | capitulo-55
+56. Habermas y la ética del diálogo | capitulo-56
+57. Justicia y ética contemporáneas | capitulo-57
 
 ### Últimas corrientes
 
-58. La hermenéutica
-59. Foucault y el estructuralismo
-60. La posmodernidad
-61. La filosofía en el siglo XXI
+58. La hermenéutica | capitulo-58
+59. Foucault y el estructuralismo | capitulo-59
+60. La posmodernidad | capitulo-60
+61. La filosofía en el siglo XXI | capitulo-61

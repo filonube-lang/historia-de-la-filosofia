@@ -544,6 +544,7 @@ def leer_manual():
 
 def escribir_manual(epocas):
     indice, secciones = [], []
+    pendientes = False
     for k, (epoca, bloques) in enumerate(epocas, 1):
         indice.append(f'<a href="#epoca-{k}">{html.escape(epoca)}</a>')
         partes = [f'<section id="epoca-{k}">', f"<h2>{html.escape(epoca)}</h2>"]
@@ -552,6 +553,7 @@ def escribir_manual(epocas):
                 partes.append(f"<h3>{html.escape(bloque)}</h3>")
             partes.append(f'<ol class="capitulos" start="{capitulos[0][0]}">' if capitulos else "<ol>")
             for n, nombre, archivo in capitulos:
+                pendientes |= not archivo
                 nombre = html.escape(nombre)
                 contenido = f'<a href="{archivo}.html">{nombre}</a>' if archivo else (
                     f'<a href="capitulo-{n:02}.html" style="text-decoration-style:dotted" '
@@ -561,8 +563,9 @@ def escribir_manual(epocas):
         secciones.append("\n".join(partes + ["</section>"]))
     escribir_lectura("manual.html", "Manual · Historia de la Filosofía", "", titulo_cabecera("Historia de la filosofía"),
                      None,
-                     '<h1>Índice</h1>\n<p class="nota">El subrayado de puntos indica que el capítulo está en preparación. Puedes abrir su portada.</p>\n'
-                     '<div class="layout"><aside>\n<p>Épocas</p>\n'
+                     '<h1>Índice</h1>\n'
+                     + ('<p class="nota">El subrayado de puntos indica que el capítulo está en preparación. Puedes abrir su portada.</p>\n' if pendientes else '')
+                     + '<div class="layout"><aside>\n<p>Épocas</p>\n'
                      f'<nav id="indice" aria-label="Épocas">{"".join(indice)}</nav>\n</aside>\n<article>\n'
                      + "\n".join(secciones) + "\n</article></div>")
 
