@@ -178,7 +178,7 @@ El enlace aparece automáticamente en el tema. Para compartir el test directamen
 ## Índice del manual: `manual/indice.md`
 
 Un capítulo por línea, con su número. Para enlazarlo, añade una barra y el nombre de su archivo de `autores/` sin `.md`: `5. Platón | platon`.
-Sin barra, el capítulo aparece sin enlace. `##` es una época y `###`, un bloque.
+Sin barra, el capítulo enlaza a su portada en preparación. `##` es una época y `###`, un bloque.
 
 ## Exámenes de años anteriores
 
@@ -269,7 +269,7 @@ Los textos de autor se editan por separado de los apuntes temáticos. Para proba
 
 Las doce fichas existentes siguen en `contenido/autores/`. Los demás capítulos parten de un título en
 `contenido/manual/capitulo-NN.md` y de su cabecera en `contenido/manual/portadas.json`. El generador
-crea `apps/capitulo-NN.html` con aviso de preparación y `noindex` mientras el índice no lo enlace.
+crea `apps/capitulo-NN.html` con aviso de preparación y `noindex` mientras no se marque como aprobado en el índice.
 El repositorio y las direcciones directas son públicos. Mantén fuera de él todos los borradores.
 
 Cuando se apruebe, por ejemplo, el capítulo 4, incorpora el texto a `capitulo-04.md` y cambia la línea

@@ -548,13 +548,15 @@ def escribir_manual(epocas):
             partes.append(f'<ol class="capitulos" start="{capitulos[0][0]}">' if capitulos else "<ol>")
             for n, nombre, archivo in capitulos:
                 nombre = html.escape(nombre)
-                contenido = f'<a href="{archivo}.html">{nombre}</a>' if archivo else nombre
+                contenido = f'<a href="{archivo}.html">{nombre}</a>' if archivo else (
+                    f'<a href="capitulo-{n:02}.html" style="text-decoration-style:dotted" '
+                    f'aria-label="{nombre} (en preparación)">{nombre}</a>')
                 partes.append(f"<li><span>{n}</span><span>{contenido}</span></li>")
             partes.append("</ol>")
         secciones.append("\n".join(partes + ["</section>"]))
     escribir_lectura("manual.html", "Manual · Historia de la Filosofía", "Manual", titulo_cabecera("Historia de la filosofía"),
                      [("../index.html", "← Inicio")],
-                     '<h1>Índice</h1>\n<p class="nota">Los capítulos sin enlace están en preparación.</p>\n'
+                     '<h1>Índice</h1>\n<p class="nota">El subrayado de puntos indica que el capítulo está en preparación. Puedes abrir su portada.</p>\n'
                      '<div class="layout"><aside>\n<p>Épocas</p>\n'
                      f'<nav id="indice" aria-label="Épocas">{"".join(indice)}</nav>\n</aside>\n<article>\n'
                      + "\n".join(secciones) + "\n</article></div>")
