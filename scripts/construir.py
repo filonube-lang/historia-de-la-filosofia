@@ -21,6 +21,7 @@ Escribe:
   apps/apuntes.html
   apps/examenes.html
   apps/manual.html                    índice del manual
+  apps/manual-buscador.js             texto de los capítulos para el buscador del índice
   apps/problemas.html y problemas-NN.html  Problemas filosóficos (1.º de Bachillerato)
   apps/presentaciones/tema-NN/*.html
   apps/word/*.docx                    apuntes individuales y temario completo
@@ -37,6 +38,7 @@ import sys
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
+import buscador
 import capitulos as manual_capitulos
 from validaciones import comprobar_enlaces, comprobar_recursos
 from apuntes_word import exportar, exportar_autor, exportar_unidad
@@ -504,7 +506,7 @@ def con_formato(texto):
     return re.sub(r"\*([^*]+)\*|(?<!\w)_([^_]+)_(?!\w)", lambda m: f"<em>{m[1] or m[2]}</em>", texto)
 
 
-def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo):
+def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo, estilos=""):
     """Página de lectura con índice lateral. La usan Problemas filosóficos y el manual."""
     nav = navegacion(destino) if enlaces is None else "".join(f'<a class="action" href="{h}"' + (' aria-current="page"' if h == destino else "")
                   + f">{t}</a>" for h, t in enlaces)
@@ -514,6 +516,8 @@ def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo):
     for marca, valor in {"TITULO": html.escape(titulo), "DESCRIPCION": html.escape(descripcion), "ROTULO": rotulo, "SECCION": seccion, "NAV": nav,
                          "CUERPO": cuerpo}.items():
         texto = texto.replace("{{" + marca + "}}", valor)
+    if estilos:
+        texto = texto.replace("</style>", estilos + "</style>", 1)
     guardar(RAIZ / "apps" / destino, texto)
 
 
@@ -542,6 +546,12 @@ def leer_manual():
     return epocas
 
 
+# Apartados de las fichas que conservan su dirección anterior.
+ANCLAS = {"platon": {"La condena de Sócrates": "socrates", "Política": "politica",
+                     "Antropología": "antropologia", "Epistemología": "epistemologia",
+                     "Metafísica y ontología": "metafisica", "Pedagogía": "pedagogia", "Ética": "etica"}}
+
+
 def escribir_manual(epocas):
     indice, secciones = [], []
     pendientes = False
@@ -566,8 +576,14 @@ def escribir_manual(epocas):
                      '<h1>Índice</h1>\n'
                      + ('<p class="nota">El subrayado de puntos indica que el capítulo está en preparación. Puedes abrir su portada.</p>\n' if pendientes else '')
                      + '<div class="layout"><aside>\n<p>Épocas</p>\n'
-                     f'<nav id="indice" aria-label="Épocas">{"".join(indice)}</nav>\n</aside>\n<article>\n'
-                     + "\n".join(secciones) + "\n</article></div>")
+                     f'<nav id="indice" aria-label="Épocas">{"".join(indice)}</nav>\n'
+                     '<div class="buscador" hidden><label for="buscar">Buscar en el manual</label>'
+                     '<input id="buscar" type="search" placeholder="Concepto, autor u obra" autocomplete="off" spellcheck="false">'
+                     '<p id="estado" role="status"></p></div>\n</aside>\n<article>\n<div id="resultados" hidden></div>\n'
+                     + "\n".join(secciones) + "\n</article></div>\n<script>\n"
+                     + leer(RAIZ / "plantillas" / "buscador-manual.js") + "</script>",
+                     leer(RAIZ / "plantillas" / "buscador-manual.css"))
+    guardar(RAIZ / "apps" / "manual-buscador.js", buscador.datos(epocas, CONTENIDO, ANCLAS))
 
 
 def esquemas_de_unidad(n, mapas, presentaciones):
@@ -1049,11 +1065,8 @@ def construir_autores(cronologia, temas, pies):
             ids.append("apartado-" + str(i))
             textos.append("## " + cuerpo.strip())
             resumenes.append(resumen.strip())
-        if clave == "platon":
-            anclas = {"La condena de Sócrates": "socrates", "Política": "politica",
-                      "Antropología": "antropologia", "Epistemología": "epistemologia",
-                      "Metafísica y ontología": "metafisica", "Pedagogía": "pedagogia", "Ética": "etica"}
-            ids = [anclas.get(t.splitlines()[0][3:], k) for t, k in zip(textos, ids)]
+        anclas = ANCLAS.get(clave, {})
+        ids = [anclas.get(t.splitlines()[0][3:], k) for t, k in zip(textos, ids)]
         destino = clave + ".html"
         autor["pagina"] = destino
         relacionados = []

@@ -42,7 +42,9 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 29. Mary Wollstonecraft | mary-wollstonecraft
 30. Kant | kant
 
-## IV. Siglo XIX
+## IV. Filosofía contemporánea
+
+### El siglo XIX
 
 31. El siglo XIX y el idealismo alemán | capitulo-31
 32. Hegel | capitulo-32
@@ -52,8 +54,6 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 36. Karl Marx | karl-marx
 37. Nietzsche | nietzsche
 38. Freud y la sospecha | capitulo-38
-
-## V. Siglos XX y XXI
 
 ### La crisis de la razón
 
