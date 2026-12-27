@@ -2,7 +2,7 @@ name: Construir las apps
 
 # Cuando cambias algo en contenido/, plantillas/ o scripts/, reconstruye las apps
 # (comentario, vocabulario, redacciones, apuntes, simulador...) y las guarda en apps/.
-# Si hay un error de formato, falla con un aviso y no cambia nada de lo publicado.
+# Si hay un error de formato o un enlace interno roto, falla con un aviso y no guarda las apps.
 
 on:
   push:
@@ -11,6 +11,8 @@ on:
       - "contenido/**"
       - "plantillas/**"
       - "scripts/**"
+      - "apps/instrucciones-pau.html"
+      - "apps/ayuda-*.html"
   workflow_dispatch:
 
 permissions:

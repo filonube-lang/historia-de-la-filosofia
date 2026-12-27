@@ -35,12 +35,13 @@ import json
 import re
 import sys
 from pathlib import Path
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 from apuntes_word import exportar, exportar_autor, exportar_unidad
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONTENIDO = RAIZ / "contenido"
+SITIO = "https://filonube-lang.github.io/historia-de-la-filosofia/"  # si cambia el alojamiento, actualízalo aquí
 errores = []
 EXAMENES = {}  # «2025-junio» -> (nombre para el alumno, enlace al PDF); lo rellena main()
 
@@ -330,8 +331,23 @@ def aplicar_condicionales(texto, primero=False):
     return re.sub(r"<!--SI (\w+)-->(.*?)<!--SINO \1-->(.*?)<!--FIN \1-->", elegir, texto, flags=re.S)
 
 
+def vista_previa(ruta, texto):
+    """Título y descripción que se ven al compartir el enlace (etiquetas Open Graph)."""
+    titulo = re.search(r"<title>(.*?)</title>", texto)
+    descripcion = re.search(r'<meta name="description" content="(.*?)">', texto)
+    if not titulo or not descripcion:
+        return texto
+    datos = {"type": "website", "locale": "es_ES", "site_name": "Historia de la filosofía",
+             "title": titulo[1].replace('"', "&quot;"), "description": descripcion[1],
+             "url": SITIO + quote(ruta.relative_to(RAIZ).as_posix()).removesuffix("index.html")}
+    etiquetas = "".join(f'\n<meta property="og:{k}" content="{v}">' for k, v in datos.items())
+    return texto[:titulo.end()] + etiquetas + texto[titulo.end():]
+
+
 def guardar(ruta, nuevo):
     nombre = ruta.relative_to(RAIZ)
+    if ruta.suffix == ".html" and ruta.parent in (RAIZ, RAIZ / "apps"):
+        nuevo = vista_previa(ruta, nuevo)
     if not ruta.exists() or ruta.read_text(encoding="utf-8") != nuevo:
         ruta.write_text(nuevo, encoding="utf-8")
         print(f"  actualizado: {nombre}")
@@ -472,7 +488,9 @@ def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo):
     nav = "".join(f'<a class="action" href="{h}"' + (' aria-current="page"' if h == destino else "")
                   + f">{t}</a>" for h, t in enlaces)
     texto = leer_plantilla("lectura.html")
-    for marca, valor in {"TITULO": html.escape(titulo), "ROTULO": rotulo, "SECCION": seccion, "NAV": nav,
+    descripcion = ("Índice del manual de Historia de la Filosofía, por épocas y autores." if destino == "manual.html" else
+                   f"{titulo.partition(' · ')[0]}. Materiales de Filosofía para 1.º de Bachillerato.")
+    for marca, valor in {"TITULO": html.escape(titulo), "DESCRIPCION": html.escape(descripcion), "ROTULO": rotulo, "SECCION": seccion, "NAV": nav,
                          "CUERPO": cuerpo}.items():
         texto = texto.replace("{{" + marca + "}}", valor)
     guardar(RAIZ / "apps" / destino, texto)
@@ -1016,6 +1034,33 @@ def construir_autores(cronologia, temas):
     return enlaces
 
 
+def comprobar_enlaces():
+    """Avisa si una página enlaza un archivo de la web que no existe. No comprueba las páginas externas."""
+    paginas = [RAIZ / "index.html", *sorted((RAIZ / "apps").rglob("*.html")),
+               *sorted((CONTENIDO / "esquemas").rglob("*.html"))]
+    comprobados = 0
+    for pagina in paginas:
+        original = pagina.read_text(encoding="utf-8")
+        con_programa = "<script" in original  # sus apartados pueden crearse al abrir la página
+        texto = re.sub(r"<(script|style)\b.*?</\1>", "", original, flags=re.S | re.I)
+        ids = set(re.findall(r'\bid="([^"]+)"', texto))
+        enlaces = {html.unescape(e) for e in re.findall(r'<[^>]*?\s(?:href|src)="([^"]*)"', texto)}
+        for enlace in sorted(enlaces):
+            partes = urlsplit(enlace)
+            if partes.scheme or partes.netloc:
+                continue
+            comprobados += 1
+            if partes.path:
+                # Se compara nombre a nombre: en la web importan las mayúsculas, aunque Windows no las distinga.
+                destino = (pagina.parent / unquote(partes.path)).resolve()
+                if not destino.exists() or (nombre := Path(unquote(partes.path)).name) not in ("", "..") and \
+                        nombre not in {f.name for f in destino.parent.iterdir()}:
+                    error(pagina, None, f"enlace roto a «{unquote(partes.path)}»")
+            elif partes.fragment and not con_programa and unquote(partes.fragment) not in ids:
+                error(pagina, None, f"no existe el apartado «#{partes.fragment}»")
+    print(f"{comprobados} enlaces internos comprobados en {len(paginas)} páginas")
+
+
 def main():
     temas = leer_temas()
     titulos_multimedia, videos = leer_videos(temas)
@@ -1139,6 +1184,11 @@ def main():
         sys.exit(1)
 
     exportar(RAIZ / "apps" / "word", temas, titulos, apuntes)
+    comprobar_enlaces()
+    if errores:
+        print("Hay enlaces que no llevan a ningún sitio. Corrígelos antes de publicar:\n", file=sys.stderr)
+        print("\n".join(errores), file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
