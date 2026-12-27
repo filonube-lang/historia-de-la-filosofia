@@ -34,6 +34,7 @@ header .nav-links .guia { color:#f1ce96; }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
 .masthead strong:has(span:empty){font-size:clamp(1.85rem,5vw,2.85rem)}
+body:has(.capitulos) .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
 .masthead strong span:empty,#resumen:not(:target),#resumen:target~section{display:none}
 #resumen h2:not(:first-child){margin-top:30px}
 .masthead strong{font:normal clamp(1.55rem,2.6vw,2.35rem)/1.15 Georgia,serif;letter-spacing:-.025em}
@@ -131,7 +132,11 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong><span>Manual</span>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="../index.html">← Inicio</a></nav></div></header>
+<header><div class="masthead"><strong><span></span>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
+      <a class="action" href="comentario-texto-pau.html">Comentario</a>
+      <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
+      <a class="action" href="redacciones.html">Redacción</a>
+      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1">
 <h1>Índice</h1>
 <p class="nota">El subrayado de puntos indica que el capítulo está en preparación. Puedes abrir su portada.</p>

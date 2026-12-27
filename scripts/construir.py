@@ -506,7 +506,7 @@ def con_formato(texto):
 
 def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo):
     """Página de lectura con índice lateral. La usan Problemas filosóficos y el manual."""
-    nav = "".join(f'<a class="action" href="{h}"' + (' aria-current="page"' if h == destino else "")
+    nav = navegacion(destino) if enlaces is None else "".join(f'<a class="action" href="{h}"' + (' aria-current="page"' if h == destino else "")
                   + f">{t}</a>" for h, t in enlaces)
     texto = leer_plantilla("lectura.html")
     descripcion = ("Índice del manual de Historia de la Filosofía, por épocas y autores." if destino == "manual.html" else
@@ -559,8 +559,8 @@ def escribir_manual(epocas):
                 partes.append(f"<li><span>{n}</span><span>{contenido}</span></li>")
             partes.append("</ol>")
         secciones.append("\n".join(partes + ["</section>"]))
-    escribir_lectura("manual.html", "Manual · Historia de la Filosofía", "Manual", titulo_cabecera("Historia de la filosofía"),
-                     [("../index.html", "← Inicio")],
+    escribir_lectura("manual.html", "Manual · Historia de la Filosofía", "", titulo_cabecera("Historia de la filosofía"),
+                     None,
                      '<h1>Índice</h1>\n<p class="nota">El subrayado de puntos indica que el capítulo está en preparación. Puedes abrir su portada.</p>\n'
                      '<div class="layout"><aside>\n<p>Épocas</p>\n'
                      f'<nav id="indice" aria-label="Épocas">{"".join(indice)}</nav>\n</aside>\n<article>\n'
