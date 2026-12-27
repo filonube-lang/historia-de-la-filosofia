@@ -1,6 +1,7 @@
 """Comprobaciones del sitio estático y de los recursos que carga JavaScript."""
 from html.parser import HTMLParser
 import json
+import os
 import re
 from urllib.parse import unquote, urlsplit
 
@@ -10,15 +11,17 @@ class Pagina(HTMLParser):
         super().__init__()
         self.ids = set()
         self.enlaces = []
-        self.programa = False
+        self.en_programa = False
+        self.programa = ""
+        self.unidades = 0
         self.datos = False
         self.entradas = set()
         self.ruta = ruta
         self.error = error
 
     def handle_starttag(self, tag, attrs):
-        self.programa |= tag == "script"
         self.datos = tag == "script" and dict(attrs).get("id") == "data"
+        self.en_programa = tag == "script" and not self.datos
         for clave, valor in attrs:
             if not valor:
                 continue
@@ -34,10 +37,29 @@ class Pagina(HTMLParser):
             banco = json.loads(datos)
             if isinstance(banco, dict):
                 self.entradas.update(e["id"] for e in banco.get("entries", []))
+                self.unidades = len(banco.get("topics", []))
+        elif self.en_programa:
+            self.programa += datos
 
     def handle_endtag(self, tag):
         if tag == "script":
-            self.datos = False
+            self.datos = self.en_programa = False
+
+    def crea_apartado(self, fragmento):
+        """El apartado se crea al abrir la página si su nombre aparece entre comillas en el código."""
+        return re.search(r"""(["'`])#?""" + re.escape(fragmento) + r"\1", self.programa) is not None
+
+
+def mismo_nombre(raiz, destino, carpetas):
+    """Compara letra a letra: en la web importan las mayúsculas, aunque Windows no las distinga."""
+    carpeta = raiz
+    for nombre in destino.relative_to(raiz).parts:
+        if carpeta not in carpetas:
+            carpetas[carpeta] = set(os.listdir(carpeta))
+        if nombre not in carpetas[carpeta]:
+            return False
+        carpeta = carpeta / nombre
+    return True
 
 
 def comprobar_enlaces(raiz, error, temas, tests):
@@ -58,15 +80,20 @@ def comprobar_enlaces(raiz, error, temas, tests):
         paginas[ruta] = pagina
 
     total = 0
+    carpetas = {}
     for ruta, pagina in paginas.items():
         for enlace, linea in pagina.enlaces:
             partes = urlsplit(enlace)
             if partes.scheme or partes.netloc:
                 continue
             total += 1
-            destino = (ruta.parent / unquote(partes.path)).resolve() if partes.path else ruta
+            # Sin resolve(): en Windows corregiría las mayúsculas y ocultaría el fallo.
+            destino = type(ruta)(os.path.normpath(ruta.parent / unquote(partes.path))) if partes.path else ruta
             if not destino.is_relative_to(raiz) or not destino.exists():
                 error(ruta, linea, f"Enlace interno roto: {enlace}")
+                continue
+            if not mismo_nombre(raiz, destino, carpetas):
+                error(ruta, linea, f"Mayúsculas o minúsculas distintas de las del archivo: {enlace}")
                 continue
             if destino.is_dir():
                 destino = destino / "index.html"
@@ -84,13 +111,16 @@ def comprobar_enlaces(raiz, error, temas, tests):
                           if tipo == "test" else 1 <= int(numero) <= len(temas))
                 if not valido:
                     error(ruta, linea, f"Ruta de estudio inexistente: {enlace}")
+            elif (unidad := re.fullmatch(r"unidad-(\d+)", fragmento)) and objetivo.unidades:
+                if not 1 <= int(unidad[1]) <= objetivo.unidades:
+                    error(ruta, linea, f"Unidad inexistente: {enlace}")
             elif objetivo.entradas and fragmento.startswith(("texto-", "concepto-", "e-")):
                 identificador = fragmento.split("-", 1)[1]
                 if destino.name == "apuntes.html":
                     identificador = re.sub(r"~[0-9]+$", "", identificador)
                 if identificador not in objetivo.entradas:
                     error(ruta, linea, f"Entrada inexistente: {enlace}")
-            elif not objetivo.programa or fragmento == "contenido-principal":
+            elif fragmento == "contenido-principal" or not objetivo.crea_apartado(fragmento):
                 error(ruta, linea, f"No existe el apartado de {enlace}")
     print(f"{total} enlaces internos comprobados en {len(paginas)} páginas")
 
