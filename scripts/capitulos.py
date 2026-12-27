@@ -1,0 +1,65 @@
+"""Capítulos adicionales del manual, independientes de los bancos de la PAU."""
+from html import escape
+import json
+import re
+
+
+def preparar(epocas, carpeta, plantilla, nav, formato, error):
+    portadas = json.loads((carpeta / "portadas.json").read_text(encoding="utf-8"))
+    paginas = {}
+    for epoca, bloques in epocas:
+        for _, capitulos in bloques:
+            for n, _, enlace in capitulos:
+                clave = f"capitulo-{n:02}"
+                if enlace and enlace != clave:
+                    continue
+                ruta = carpeta / (clave + ".md")
+                if not ruta.is_file() or str(n) not in portadas:
+                    error(ruta, None, "Falta el capítulo o su entrada en portadas.json")
+                    continue
+                portada = portadas[str(n)]
+                titulo, _, texto = ruta.read_text(encoding="utf-8").partition("\n")
+                if not titulo.startswith("# ") or not titulo[2:].strip():
+                    error(ruta, 1, "Falta el título del capítulo")
+                if enlace and not re.search(r"^## .+\n\s*[^#>\s]", texto, re.M):
+                    error(ruta, None, "No se puede enlazar un capítulo sin apartado y texto")
+                if not enlace and texto.strip():
+                    error(ruta, None, "Guarda los borradores fuera de la web hasta aprobar el capítulo")
+                imagenes = []
+                for nombre, fichero, *celda in portada["retratos"]:
+                    base = "manual" if fichero.endswith(".png") else "linea-del-tiempo"
+                    src = f"../contenido/{base}/retratos/{fichero}"
+                    estilo = ""
+                    if celda:
+                        y, x = divmod(celda[0], 3)
+                        estilo = f' style="width:300%;transform:translate({-x*100/3:.5f}%,{-y*100/3:.5f}%)"'
+                    imagenes.append(f'<span><img src="{escape(src)}" alt="{escape(nombre)}"{estilo}></span>')
+                rotulo = portada.get("fechas", f"Capítulo {n:02} · {epoca}")
+                cuerpo, indice = [], []
+                for linea in texto.splitlines():
+                    linea = linea.strip()
+                    if not linea or linea.startswith("Referencia |"):
+                        continue
+                    if linea.startswith("## "):
+                        ancla = f"apartado-{len(indice)}"
+                        titulo_bloque = formato(linea[3:])
+                        indice.append(f'<a href="#{ancla}">{titulo_bloque}</a>')
+                        cuerpo.append(f'<h2 id="{ancla}">{titulo_bloque}</h2>')
+                    elif linea.startswith("### "):
+                        cuerpo.append(f"<h3>{formato(linea[4:])}</h3>")
+                    elif linea.startswith("> "):
+                        cuerpo.append(f"<details><summary>Resumen</summary><p>{formato(linea[2:])}</p></details>")
+                    else:
+                        cuerpo.append(f"<p>{formato(linea)}</p>")
+                destino = clave + ".html"
+                marcas = {
+                    "TITULO": escape(titulo[2:].strip()), "NAV": nav(destino),
+                    "ROBOTS": "" if enlace else '<meta name="robots" content="noindex">',
+                    "RETRATOS": "".join(imagenes) or f"<span>{n:02}</span>",
+                    "ROTULO": escape(rotulo),
+                    "LECTURA": ('<div class="layout"><aside><nav aria-label="Índice del capítulo">'
+                                + "".join(indice) + "</nav></aside><article>" + "\n".join(cuerpo)
+                                + "</article></div>") if enlace else '<p class="estado">Capítulo en preparación.</p>',
+                }
+                paginas[destino] = re.sub(r"\{\{(\w+)\}\}", lambda m: marcas[m[1]], plantilla)
+    return paginas

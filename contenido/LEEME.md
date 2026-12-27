@@ -264,3 +264,18 @@ La primera línea lleva `# Nombre` y la siguiente contiene la pregunta inicial. 
 Las citas entre comillas son breves y llevan la obra y el lugar entre paréntesis. Si reproducen una edición, se indica el traductor. Las demás son versiones en castellano preparadas para esta web.
 
 Los textos de autor se editan por separado de los apuntes temáticos. Para probarlos ejecuta `python scripts/construir.py` y abre el HTML de ese autor en `apps/`.
+
+## Capítulos del manual
+
+Las doce fichas existentes siguen en `contenido/autores/`. Los demás capítulos parten de un título en
+`contenido/manual/capitulo-NN.md` y de su cabecera en `contenido/manual/portadas.json`. El generador
+crea `apps/capitulo-NN.html` con aviso de preparación y `noindex` mientras el índice no lo enlace.
+El repositorio y las direcciones directas son públicos. Mantén fuera de él todos los borradores.
+
+Cuando se apruebe, por ejemplo, el capítulo 4, incorpora el texto a `capitulo-04.md` y cambia la línea
+del índice a `4. Sócrates | capitulo-04` en la misma revisión. Usa `#` para el título, `##` para cada
+apartado seguido de sus párrafos, `###` para subtítulos y `> ` para resúmenes. Comprueba el índice,
+la lectura y el regreso al manual. Los HTML se regeneran con `python scripts/construir.py`.
+
+Las imágenes PNG de `manual/retratos/` son ilustraciones generadas con IA. Las láminas reúnen nueve
+dibujos numerados de 0 a 8 por filas. Los WebP se reutilizan de la línea del tiempo.

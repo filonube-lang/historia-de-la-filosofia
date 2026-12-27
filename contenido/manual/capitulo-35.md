@@ -1,0 +1,1 @@
+# Schopenhauer y Kierkegaard

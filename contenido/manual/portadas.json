@@ -1,0 +1,409 @@
+{
+  "1": {
+    "retratos": []
+  },
+  "2": {
+    "retratos": [
+      [
+        "Tales",
+        "tales.webp"
+      ],
+      [
+        "Heráclito",
+        "heraclito.webp"
+      ],
+      [
+        "Parménides",
+        "parmenides.webp"
+      ]
+    ]
+  },
+  "3": {
+    "retratos": [
+      [
+        "Protágoras",
+        "protagoras.webp"
+      ],
+      [
+        "Aspasia",
+        "aspasia.webp"
+      ]
+    ]
+  },
+  "4": {
+    "retratos": [
+      [
+        "Sócrates",
+        "socrates.webp"
+      ]
+    ],
+    "fechas": "470–399 a. C."
+  },
+  "7": {
+    "retratos": [
+      [
+        "Epicuro",
+        "epicuro.webp"
+      ],
+      [
+        "Séneca",
+        "seneca.webp"
+      ]
+    ]
+  },
+  "8": {
+    "retratos": [
+      [
+        "Plotino",
+        "plotino.webp"
+      ],
+      [
+        "Hipatia",
+        "hipatia.webp"
+      ]
+    ]
+  },
+  "9": {
+    "retratos": []
+  },
+  "11": {
+    "retratos": []
+  },
+  "12": {
+    "retratos": [
+      [
+        "Avicena",
+        "avicena.webp"
+      ],
+      [
+        "Averroes",
+        "averroes.webp"
+      ]
+    ]
+  },
+  "14": {
+    "retratos": [
+      [
+        "Buenaventura",
+        "lamina-0.png",
+        0
+      ],
+      [
+        "Ramon Llull",
+        "lamina-0.png",
+        1
+      ],
+      [
+        "Duns Escoto",
+        "lamina-0.png",
+        2
+      ]
+    ]
+  },
+  "15": {
+    "retratos": [
+      [
+        "Guillermo de Ockham",
+        "guillermo-de-ockham.webp"
+      ]
+    ],
+    "fechas": "c. 1287–1347"
+  },
+  "16": {
+    "retratos": []
+  },
+  "17": {
+    "retratos": [
+      [
+        "Nicolás Maquiavelo",
+        "lamina-0.png",
+        3
+      ]
+    ],
+    "fechas": "1469–1527"
+  },
+  "18": {
+    "retratos": [
+      [
+        "Copérnico",
+        "copernico.webp"
+      ],
+      [
+        "Galileo",
+        "galileo.webp"
+      ],
+      [
+        "Newton",
+        "newton.webp"
+      ]
+    ]
+  },
+  "20": {
+    "retratos": [
+      [
+        "Spinoza",
+        "spinoza.webp"
+      ]
+    ],
+    "fechas": "1632–1677"
+  },
+  "21": {
+    "retratos": [
+      [
+        "Gottfried Wilhelm Leibniz",
+        "leibniz.png"
+      ]
+    ],
+    "fechas": "1646–1716"
+  },
+  "22": {
+    "retratos": [
+      [
+        "Hobbes",
+        "hobbes.webp"
+      ]
+    ],
+    "fechas": "1588–1679"
+  },
+  "23": {
+    "retratos": [
+      [
+        "Locke",
+        "locke.webp"
+      ]
+    ],
+    "fechas": "1632–1704"
+  },
+  "24": {
+    "retratos": [
+      [
+        "George Berkeley",
+        "lamina-0.png",
+        4
+      ]
+    ],
+    "fechas": "1685–1753"
+  },
+  "26": {
+    "retratos": []
+  },
+  "28": {
+    "retratos": [
+      [
+        "Olympe de Gouges",
+        "olympe-de-gouges.webp"
+      ]
+    ]
+  },
+  "31": {
+    "retratos": []
+  },
+  "32": {
+    "retratos": [
+      [
+        "Hegel",
+        "hegel.webp"
+      ]
+    ],
+    "fechas": "1770–1831"
+  },
+  "33": {
+    "retratos": [
+      [
+        "John Stuart Mill",
+        "john-stuart-mill.webp"
+      ]
+    ]
+  },
+  "34": {
+    "retratos": [
+      [
+        "Auguste Comte",
+        "lamina-0.png",
+        5
+      ]
+    ],
+    "fechas": "1798–1857"
+  },
+  "35": {
+    "retratos": [
+      [
+        "Schopenhauer",
+        "schopenhauer.webp"
+      ],
+      [
+        "Søren Kierkegaard",
+        "lamina-0.png",
+        6
+      ]
+    ]
+  },
+  "38": {
+    "retratos": [
+      [
+        "Sigmund Freud",
+        "sigmund-freud.webp"
+      ]
+    ],
+    "fechas": "1856–1939"
+  },
+  "39": {
+    "retratos": []
+  },
+  "40": {
+    "retratos": []
+  },
+  "41": {
+    "retratos": [
+      [
+        "Edmund Husserl",
+        "lamina-0.png",
+        7
+      ]
+    ],
+    "fechas": "1859–1938"
+  },
+  "42": {
+    "retratos": [
+      [
+        "Martin Heidegger",
+        "lamina-0.png",
+        8
+      ]
+    ],
+    "fechas": "1889–1976"
+  },
+  "43": {
+    "retratos": [
+      [
+        "Jean-Paul Sartre",
+        "jean-paul-sartre.webp"
+      ],
+      [
+        "Albert Camus",
+        "lamina-1.png",
+        0
+      ]
+    ]
+  },
+  "45": {
+    "retratos": [
+      [
+        "Betty Friedan",
+        "betty-friedan.webp"
+      ]
+    ]
+  },
+  "46": {
+    "retratos": [
+      [
+        "Miguel de Unamuno",
+        "lamina-1.png",
+        1
+      ],
+      [
+        "Xavier Zubiri",
+        "lamina-1.png",
+        2
+      ]
+    ]
+  },
+  "47": {
+    "retratos": [
+      [
+        "José Ortega y Gasset",
+        "lamina-1.png",
+        3
+      ]
+    ],
+    "fechas": "1883–1955"
+  },
+  "48": {
+    "retratos": [
+      [
+        "María Zambrano",
+        "lamina-1.png",
+        4
+      ]
+    ],
+    "fechas": "1904–1991"
+  },
+  "49": {
+    "retratos": []
+  },
+  "50": {
+    "retratos": [
+      [
+        "Ludwig Wittgenstein",
+        "wittgenstein.png"
+      ]
+    ],
+    "fechas": "1889–1951"
+  },
+  "51": {
+    "retratos": []
+  },
+  "52": {
+    "retratos": []
+  },
+  "53": {
+    "retratos": []
+  },
+  "54": {
+    "retratos": [
+      [
+        "Hannah Arendt",
+        "lamina-1.png",
+        5
+      ]
+    ],
+    "fechas": "1906–1975"
+  },
+  "55": {
+    "retratos": [
+      [
+        "Simone Weil",
+        "lamina-1.png",
+        6
+      ]
+    ],
+    "fechas": "1909–1943"
+  },
+  "56": {
+    "retratos": [
+      [
+        "Jürgen Habermas",
+        "lamina-1.png",
+        7
+      ]
+    ],
+    "fechas": "1929–2026"
+  },
+  "57": {
+    "retratos": [
+      [
+        "Martha Nussbaum",
+        "martha-nussbaum.webp"
+      ]
+    ]
+  },
+  "58": {
+    "retratos": []
+  },
+  "59": {
+    "retratos": [
+      [
+        "Michel Foucault",
+        "lamina-1.png",
+        8
+      ]
+    ],
+    "fechas": "1926–1984"
+  },
+  "60": {
+    "retratos": []
+  },
+  "61": {
+    "retratos": []
+  }
+}

@@ -37,6 +37,7 @@ import sys
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
+import capitulos as manual_capitulos
 from validaciones import comprobar_enlaces, comprobar_recursos
 from apuntes_word import exportar, exportar_autor, exportar_unidad
 
@@ -526,7 +527,7 @@ def leer_manual():
             if int(m[1]) != siguiente:
                 error(ruta, i, f"se esperaba el capítulo {siguiente}")
             siguiente = int(m[1]) + 1
-            if m[3] and not (CONTENIDO / "autores" / f"{m[3]}.md").is_file():
+            if m[3] and m[3] != f"capitulo-{int(m[1]):02}" and not (CONTENIDO / "autores" / f"{m[3]}.md").is_file():
                 error(ruta, i, f"no existe contenido/autores/{m[3]}.md")
             if not epocas[-1][1]:
                 epocas[-1][1].append(("", []))
@@ -551,7 +552,7 @@ def escribir_manual(epocas):
                 partes.append(f"<li><span>{n}</span><span>{contenido}</span></li>")
             partes.append("</ol>")
         secciones.append("\n".join(partes + ["</section>"]))
-    escribir_lectura("manual.html", "Manual · Historia de la Filosofía", "Manual", "Historia de la Filosofía",
+    escribir_lectura("manual.html", "Manual · Historia de la Filosofía", "Manual", titulo_cabecera("Historia de la filosofía"),
                      [("../index.html", "← Inicio")],
                      '<h1>Índice</h1>\n<p class="nota">Los capítulos sin enlace están en preparación.</p>\n'
                      '<div class="layout"><aside>\n<p>Épocas</p>\n'
@@ -1080,6 +1081,8 @@ def main():
     presentaciones_problemas = leer_presentaciones(problemas, "problemas/presentaciones", "unidad")
     mapas_problemas = leer_esquemas_interactivos(problemas, "problemas/esquemas", "unidad")
     manual = leer_manual()
+    paginas_manual = manual_capitulos.preparar(
+        manual, CONTENIDO / "manual", leer_plantilla("capitulo.html"), navegacion, con_formato, error)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
@@ -1164,6 +1167,8 @@ def main():
             "topics": [u["nombre"] for u in problemas], "entries": entradas,
         }) and ok
         escribir_guia_primero(actividad, destino)
+    for destino, pagina in paginas_manual.items():
+        guardar(RAIZ / "apps" / destino, pagina)
     escribir_manual(manual)
     CUANTOS.update({"examenes": len(examenes)})
     escribir_portada()
