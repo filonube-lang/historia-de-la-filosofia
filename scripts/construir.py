@@ -418,6 +418,7 @@ def leer_plantilla(nombre):
     texto = leer(carpeta / nombre)
     texto = texto.replace("{{FAVICON}}", leer(carpeta / "favicon.html").strip())
     if "{{LECTURA_CSS}}" in texto:
+        texto = texto.replace("{{TITULO_MANUAL_JS}}", leer(carpeta / "titulo-manual.js").strip())
         texto = texto.replace("{{LECTURA_CSS}}", leer(carpeta / "lectura-manual.css").strip())
         texto = texto.replace("{{LECTURA_JS}}", leer(carpeta / "lectura-manual.js").strip())
     if "{{ESTILOS_MANUAL}}" in texto:

@@ -70,7 +70,7 @@ details{background:#f4ecd9;margin:16px 0}
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
  .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
- .hero>div:last-child{flex:1;text-align:center}
+ .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
@@ -110,6 +110,25 @@ main#contenido-principal:focus { outline:none; }
 <article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-09.html"><span>← Anterior</span>9. El cristianismo y la filosofía griega</a><a rel="next" href="capitulo-11.html"><span>Siguiente →</span>11. La filosofía cristiana entre los siglos V y XII</a></nav>
 </main>
 <script>
+// Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
+function ajustarTituloManual(){
+ const titulo=document.querySelector('.hero h1');
+ titulo.style.removeProperty('font-size');
+ if(!matchMedia('screen and (min-width:761px)').matches)return;
+ const disponible=titulo.getBoundingClientRect().width;
+ titulo.style.width='max-content';
+ const ancho=titulo.getBoundingClientRect().width;
+ titulo.style.removeProperty('width');
+ if(ancho<=disponible)return;
+ const tamano=parseFloat(getComputedStyle(titulo).fontSize);
+ const ajuste=Math.floor(tamano*(disponible-2)/ancho);
+ if(ajuste>=2*parseFloat(getComputedStyle(document.documentElement).fontSize)){
+  titulo.style.fontSize=ajuste+'px';
+ }
+}
+ajustarTituloManual();
+window.addEventListener('resize',ajustarTituloManual);
+document.fonts.ready.then(ajustarTituloManual);
 // Se admite _cursiva_ dentro de **negrita** y a la inversa.
 const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
 function styled(node, value, plain = (target, text) => target.append(text)) {
