@@ -1,13 +1,33 @@
-main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px) 48px}
-.hero{margin:12px 0 24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;overflow-wrap:anywhere}
-.layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
-article{max-width:840px}
-aside .destacado{margin:6px 0;background:var(--soft);padding:9px 10px}
-.destacado:hover{text-decoration:underline}
+main{max-width:none;padding:clamp(18px,3vw,48px) clamp(14px,3vw,44px) 50px}
+.layout{grid-template-columns:clamp(215px,22vw,280px) minmax(0,1fr);gap:clamp(15px,2.5vw,32px)}
+article{padding:12px clamp(4px,2vw,28px)}
+article .unidad{letter-spacing:.14em;font-size:.75rem;margin-bottom:6px}
+article h1{font-size:clamp(1.9rem,3.2vw,2.85rem);line-height:1.12;overflow-wrap:anywhere;text-wrap:pretty;margin:0 0 24px}
+article section{border:0;padding:0;margin:0 0 2.45em}
+article h2{color:#205344;font:normal 1.4em/1.22 Georgia,serif;letter-spacing:-.02em;margin:0 0 .55em}
+article p{margin-bottom:.55em}
+article details{margin:1.2em 0 0}
+article h3{font:bold 1rem/1.72 Georgia,serif;margin:1.4em 0 .5em}
+aside{min-width:0;scrollbar-width:thin;padding:5px;margin:-5px}
+aside label{display:block;font-weight:700;font-size:.875rem}
+aside select,aside input{width:100%;font:inherit;color:inherit;padding:9px 10px;background:var(--white);border:1px solid #9faf9f;border-radius:5px;margin:4px 0 12px}
+aside select{font-weight:600}
+aside input{font-size:1rem}
+.temario{margin:0;padding:0;border-top:1px solid var(--line);border-radius:0;background:none}
+.temario summary{padding:10px 0;font-size:.9rem}
+#indice{margin-bottom:12px}
+#indice a{padding:5px 0;font-size:.86rem;line-height:1.4;color:var(--ink)}
+#indice [aria-current]{background:none}
+#indice a:hover,#resultados a:hover{text-decoration:underline}
+.recursos{padding:6px 0 14px}
+.recursos a{padding:5px 0;font-size:.92rem}
+.recursos a:hover,.recursos [aria-current]{background:none;text-decoration:underline;text-underline-offset:3px}
+#cuenta{color:var(--muted)}
+#resultados a{border-top:1px solid var(--line);padding:9px 0;font-weight:600;overflow-wrap:anywhere}
+#resultados span{display:block;font-weight:400;color:var(--ink)}
 @media(max-width:760px){
- main{padding:10px 16px 36px}
- .hero h1{font-size:clamp(1.7rem,8vw,2.6rem)}
- #indice{display:flex;overflow:auto;white-space:nowrap}
+ aside{margin:0 0 12px;padding:4px 4px 0}
+ #resultados{max-height:42vh;overflow:auto}
+ aside select{font-size:1rem}
 }
-@media print{main{padding:0}}
+@media print{main,article{padding:0}}

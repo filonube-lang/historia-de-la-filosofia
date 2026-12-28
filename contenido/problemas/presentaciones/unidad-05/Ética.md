@@ -1,141 +1,156 @@
 # Ética
 
 Tema: UNIDAD 5   /   PROBLEMAS FILOSÓFICOS
-Resumen: Cómo deliberamos cuando chocan nuestras obligaciones y qué razones justifican una decisión.
+Resumen: Qué es la ética, en qué consiste una vida buena y cómo se han justificado las normas a lo largo de la historia.
 
-## 1. ¿Por qué somos morales?
+## 1. ¿Qué es la ética?
 
-### ¿Guardarías el secreto?
+### La ética y la moral
 
-- Un amigo te cuenta que sufre burlas y te pide que guardes el secreto. Días después deja de ir a clase por miedo.
-- ¿Cómo puedes **cumplir tu promesa** y **proteger a tu amigo**?
+- La **moral** es el conjunto de valores, normas y costumbres que orientan la conducta.
+- La **ética** es la rama de la filosofía que examina qué razones justifican la moral y cómo debemos vivir.
 
-### ¿Cómo aprendemos a convivir?
+### Los valores y las normas
 
-- La **socialización** nos permite aprender valores y normas en la familia, en la escuela y con nuestros amigos.
-- La sinceridad es un **valor**. Decir la verdad es una **norma** que lo concreta.
+- Un **valor** es algo que consideramos deseable, como la sinceridad.
+- Una **norma** indica lo que debemos hacer o evitar, como decir la verdad.
 
-### Tres maneras de estar obligado
+### La decisión y la libertad
 
-- Saludar al entrar es una regla de **trato social**. Respetar un semáforo es una obligación **jurídica**.
-- Aunque nadie me vea, puedo reconocer que he puesto en peligro a un peatón. Ese juicio es **moral**.
+- Tenemos que elegir entre distintas posibilidades, y cada **decisión** contribuye a formar nuestra manera de ser.
+- Solo se puede actuar bien o mal si hay **libertad**. De ella depende la **responsabilidad**.
 
-### De la moral a la ética
+### La razón
 
-- La **moral** orienta nuestras acciones. La **ética** pregunta qué razones justifican las normas.
-- Ante un dilema conviene aclarar los hechos, buscar alternativas y valorar la intención, los medios y las consecuencias.
+- La **razón** permite deliberar, prever las consecuencias y justificar lo que hacemos.
+- También intervienen los deseos, los sentimientos y la voluntad.
 
-### ¿Por qué devolver una cartera?
+## 2. La virtud y la felicidad en la ética griega
 
-- **Kohlberg** distingue tres niveles de razonamiento moral.
-- Podemos devolverla para evitar un castigo, para cumplir lo que esperan los demás o porque reconocemos un derecho que defenderíamos para cualquiera.
+### Los sofistas y Sócrates
 
-## 2. ¿Se puede aprender a vivir bien?
+- Algunos **sofistas** defienden que las normas morales dependen de lo que acuerda cada ciudad.
+- **Sócrates** busca mediante la razón qué son el bien y la justicia.
 
-### Sócrates y el conocimiento del bien
+### El intelectualismo moral
 
-- Un gobernante corrupto sabe que infringe la ley. ¿Qué ignora entonces?
-- Según el **intelectualismo moral**, se equivoca al creer que enriquecerse injustamente le permitirá vivir mejor.
+- La virtud es conocimiento. Quien conoce el bien lo practica y quien obra mal lo hace por **ignorancia**.
+- El que comete una injusticia confunde una ventaja inmediata con su verdadero bien.
+
+### Platón y la justicia del alma
+
+- La **sabiduría** corresponde a la razón, la **fortaleza** al ánimo y la **moderación** a los apetitos.
+- Hay **justicia** cuando cada parte del alma cumple su función.
 
 ### El anillo de Giges
 
-- Imagina que pudieras hacerte invisible. ¿Seguirías siendo justo si nadie pudiera castigarte?
-- Para **Platón**, la injusticia perjudica a quien la comete porque desordena su alma.
+- El relato plantea si hay razones para ser justo cuando nadie puede castigarnos.
+- Para **Platón** las hay, porque la injusticia desordena el alma de quien la comete.
 
-### La justicia interior
+### Aristóteles y la felicidad
 
-- La **sabiduría** orienta la razón y la **fortaleza** sostiene sus decisiones ante el miedo.
-- La **moderación** expresa el acuerdo sobre quién dirige. Hay **justicia** cuando cada parte cumple su función.
+- La **felicidad** es el fin último, porque se busca por sí misma.
+- Consiste en vivir conforme a la razón y a la virtud a lo largo de una vida completa.
 
-### ¿Para qué queremos ser felices?
+### El hábito y el término medio
 
-- Para **Aristóteles**, buscamos muchas cosas como medios para alcanzar otras. La **felicidad** se busca por sí misma.
-- Vivir bien exige ejercitar nuestras capacidades con excelencia a lo largo de la vida.
+- Las virtudes éticas se adquieren mediante el **hábito** y forman el carácter.
+- La **prudencia** permite encontrar el término medio entre dos vicios, como la valentía entre la cobardía y la temeridad.
 
-### ¿Cómo se aprende a ser valiente?
+## 3. La felicidad, la voluntad y los sentimientos
 
-- El carácter se forma mediante **hábitos**. Una explicación sobre la valentía no basta para ser valiente.
-- La **prudencia** ayuda a encontrar en cada situación el término medio entre cobardía y temeridad.
+### Los cínicos
 
-## 3. ¿De qué depende que seamos buenos?
+- **Antístenes** y **Diógenes de Sinope** buscan la felicidad en una vida conforme a la naturaleza.
+- Quien prescinde de riquezas, fama y convenciones alcanza la **autarquía** y es libre.
 
-### Epicuro y los deseos
+### Epicuro y el placer
 
-- Beber agua elimina la sed. Si solo aceptamos una bebida muy cara, satisfacer esa necesidad se vuelve difícil.
-- **Epicuro** aconseja distinguir lo necesario de lo que multiplica nuestras preocupaciones para alcanzar la **ataraxia** o tranquilidad.
+- El fin de la vida es el **placer**, entendido como ausencia de dolor y de turbación.
+- Para alcanzar la **ataraxia** hay que satisfacer los deseos naturales y necesarios y evitar los que nunca se sacian.
 
-### ¿Qué depende de mí?
+### Los estoicos
 
-- Un corredor puede prepararse bien y perder porque otro corre más rápido.
-- Los **estoicos** sitúan el bien en la manera de juzgar y actuar ante lo que escapa a nuestro control.
+- Nuestros juicios dependen de nosotros. La salud, la riqueza y la fama, no.
+- El bien reside en la virtud, que consiste en vivir conforme a la razón.
 
 ### Agustín y el orden del amor
 
-- Querer el bienestar de la propia familia puede llevarnos a perjudicar injustamente a otras.
-- Para **Agustín**, importa qué bienes preferimos. La voluntad conserva el **libre albedrío** y necesita la gracia para orientarse plenamente al bien.
+- Una vida buena ama cada bien según su valor. El **mal moral** prefiere un bien inferior a uno superior.
+- La voluntad tiene **libre albedrío**, pero necesita la **gracia** para querer el verdadero bien.
 
-### ¿Basta la razón para movernos a actuar?
+### Tomás de Aquino y la ley natural
 
-- Para **Hume**, la simpatía permite que nos afecte el sufrimiento ajeno.
-- **Rousseau** considera que la piedad precede a la reflexión y que el deseo de sobresalir puede debilitarla.
+- La razón puede reconocer principios morales válidos para todos.
+- El primero manda hacer el bien y evitar el mal.
 
-## 4. ¿Qué debo hacer?
+### Hume y Rousseau
 
-### El comerciante de Kant
+- Para **Hume**, los juicios morales se basan en los sentimientos, y la **simpatía** nos permite participar de los ajenos.
+- **Rousseau** considera que la **piedad** es anterior a la reflexión y que la vida social puede debilitarla.
 
-- Un comerciante cobra lo justo para conservar su clientela. Otro lo hace porque considera injusto aprovecharse del comprador.
-- Ambos actúan **conforme al deber**. El segundo actúa **por deber**.
+## 4. Kant y la ética del deber
 
-### ¿Podría querer que todos hicieran lo mismo?
+### Dos tipos de éticas
 
-- La **máxima** es el principio que guía mi decisión. El imperativo categórico exige que pueda quererlo como ley universal.
-- Si cualquiera pudiera prometer en falso para obtener dinero, desaparecería la confianza que hace posible el préstamo.
+- Las **teleológicas** juzgan una acción según conduzca o no a un fin, como la felicidad.
+- Las **deontológicas** la juzgan por el deber, con independencia de lo que se consiga.
 
-### La dignidad de las personas
+### Conforme al deber y por deber
 
-- Pedir ayuda explicando el propósito permite que el otro decida.
-- Engañarlo para obtener su colaboración le impide elegir. **Kant** exige tratar a las personas como fines y nunca solamente como medios.
+- El comerciante que cobra lo justo para no perder clientes actúa **conforme al deber**.
+- Si lo hace porque reconoce que engañar está mal, actúa **por deber** y su acción tiene valor moral.
 
-### ¿Somos responsables de todo lo que hacemos?
+### El imperativo categórico
 
-- Empujar a alguien deliberadamente y caer sobre él porque nos han empujado pueden causar el mismo daño.
-- Para atribuir **responsabilidad** examinamos la intención, la libertad de actuar y la posible coacción.
+- El imperativo **hipotético** manda algo como medio para un fin. El **categórico** manda de manera incondicionada.
+- Exige obrar según una máxima que podamos querer como ley universal.
 
-## 5. ¿Cómo podemos justificar nuestros valores?
+### La dignidad y la autonomía
 
-### El utilitarismo y el bienestar
+- Las personas deben tratarse siempre como fines y nunca solamente como medios.
+- La **autonomía** es la capacidad de darse a sí mismo la ley moral.
 
-- ¿Ampliar unas instalaciones deportivas muy utilizadas o adaptar el único autobús que llega al hospital?
-- **Bentham y Mill** invitan a considerar imparcialmente el bienestar de todos. Importan la intensidad y la duración de los efectos.
+### La libertad como postulado
 
-### Marx y los intereses sociales
+- El **determinismo** sostiene que nuestras decisiones son el efecto necesario de causas anteriores.
+- Para **Kant**, la libertad es un **postulado**. Debemos admitirla para que la moral tenga sentido.
 
-- Un empresario elogia al trabajador que acepta jornadas agotadoras sin protestar.
-- La crítica de la **ideología** pregunta a quién favorece presentar esa conducta como una virtud universal.
+## 5. La crítica de los valores en los siglos XIX y XX
+
+### El utilitarismo
+
+- **Bentham y Mill** consideran correcta la acción que produce la mayor felicidad para el mayor número.
+- Su dificultad es que podría justificar el sacrificio de una minoría.
+
+### Marx y la ideología
+
+- Las ideas morales están condicionadas por la organización económica.
+- La **ideología** presenta los intereses de una clase como si fueran los de todos.
 
 ### Nietzsche y la genealogía
 
-- ¿Por qué la humildad, que un aristócrata antiguo podía despreciar, llegó a considerarse una virtud?
-- **Nietzsche** investiga el origen de los valores y pregunta qué formas de vida fomentan.
+- La **moral de señores** aprecia la fuerza y el orgullo. La **moral de esclavos** nace del resentimiento.
+- Tras la **muerte de Dios** hay que crear valores que afirmen la vida.
 
-### ¿Puede ser injusto un acuerdo unánime?
+### Las mujeres y la autonomía moral
 
-- Todos aceptan una propuesta por miedo a perder su empleo.
-- Para **Habermas y Apel**, una norma debe poder justificarse ante todos los afectados en un diálogo libre de coacción.
+- **Wollstonecraft** denuncia que se exija virtud a las mujeres y se les niegue la formación necesaria.
+- Para **Beauvoir**, la libertad se ejerce en una situación concreta, que amplía o limita las posibilidades.
 
-## 6. ¿Hay obligaciones que tenemos con cualquier persona?
+## 6. La ética en la actualidad
 
-### ¿Podemos juzgar una costumbre ajena?
+### Relativismo y universalismo
 
-- El **etnocentrismo** toma la propia cultura como medida de las demás.
-- Si bastase la aprobación social para justificar una práctica, ¿cómo criticaríamos la esclavitud allí donde estaba aceptada?
+- El **relativismo** ayuda a comprender otras culturas, pero impide criticar injusticias que una sociedad acepta.
+- El **universalismo** defiende valores válidos para cualquiera, como los de la Declaración Universal de los Derechos Humanos.
 
-### La ética del cuidado
+### La ética del discurso
 
-- Dos hermanos se reparten por igual las horas de cuidado de su padre. Uno tarda dos horas en llegar y el otro vive con él.
-- **Carol Gilligan** invita a atender a las necesidades concretas. ¿Qué reparto sería justo? ¿Qué quiere el padre?
+- Para **Apel y Habermas**, una norma es válida si pueden aceptarla todos los afectados.
+- El diálogo debe ser libre e igualitario. Un acuerdo por miedo no justifica nada.
 
-### Volvamos a la promesa
+### El cuidado y las éticas aplicadas
 
-- Divulgar el secreto y pedir ayuda confidencial tienen consecuencias distintas.
-- ¿Cómo podrías acompañar a tu amigo a pedir ayuda? ¿Qué le explicarías si para protegerlo tuvieras que actuar contra su petición?
+- La **ética del cuidado** atiende a las necesidades concretas de quienes dependen de nosotros.
+- Las **éticas aplicadas** estudian problemas como la pobreza, la guerra, el medio ambiente o el trato a los animales.

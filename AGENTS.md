@@ -51,6 +51,7 @@ Lee `contenido/LEEME.md` para conocer los formatos. Usa UTF-8 y conserva tildes,
 - Cuando cambies el título de un capítulo del manual, actualiza también su entrada en `contenido/manual/indice.md` en la misma revisión. Conserva su URL y comprueba el título en el índice y la cabecera.
 - El índice del manual tiene un buscador que recorre el texto de los capítulos y las fichas y enlaza con cada apartado. Sus datos (`apps/manual-buscador.js`) los genera `scripts/buscador.py` y se cargan solo al buscar. El diseño y el funcionamiento están en `plantillas/buscador-manual.css` y `plantillas/buscador-manual.js`.
 - Ambos usan `plantillas/lectura.html`. Las unidades de 1.º están en `contenido/problemas/` y el índice del manual, en `contenido/manual/indice.md`. El test de 1.º está en `plantillas/test.js`.
+- Las unidades de 1.º tienen el aspecto de los apuntes de 2.º (selector, índice plegable, recursos y buscador) y conservan los resúmenes desplegables al final de cada apartado. Los estilos están en `plantillas/unidad.css` y el buscador, en `plantillas/buscador-unidad.js`.
 - Son seis unidades, organizadas por problemas. No remiten a los temas de 2.º. Bajo el índice van Descargar unidad en Word, Materiales multimedia, Esquemas y Test de autoevaluación, en gris hasta que haya contenido.
 - La redacción de la unidad 1 está terminada. No la reescribas ni la humanices. Las negritas señalan conceptos clave y autores; los términos griegos van en negrita y cursiva.
 

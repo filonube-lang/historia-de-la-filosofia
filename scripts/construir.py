@@ -493,6 +493,8 @@ def leer_problemas():
                 error(ruta, i, "hay texto antes del primer apartado «##»")
             elif linea.startswith("### "):
                 u["apartados"][-1][1].append(("h3", linea[4:]))
+            elif linea.startswith("- "):
+                u["apartados"][-1][1].append(("li", linea[2:]))
             else:
                 u["apartados"][-1][1].append(("p", linea))
         if not u["apartados"]:
@@ -658,6 +660,15 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
     publicadas = [(u["n"], u["nombre"], f'problemas-{u["n"]:02d}') for u in unidades if u["apartados"]]
     pies = manual_capitulos.pies_lectura(publicadas, "Unidades de Problemas filosóficos")
 
+    busqueda = []
+    for unidad in unidades:
+        for k, (titulo, bloques) in enumerate(unidad["apartados"], 1):
+            texto = " ".join(x for _, x in bloques).replace("*", "").replace("_", "")
+            busqueda.append([unidad["n"], unidad["nombre"], k, titulo, texto])
+    guardar(RAIZ / "apps" / "problemas-buscador.js",
+            "const apartadosPrimero = " + json.dumps(busqueda, ensure_ascii=False) + ";\n"
+            + leer(RAIZ / "plantillas" / "buscador-unidad.js"))
+
     def pagina(destino, titulo, cuerpo, rotulo="", seccion="Problemas de filosofía", css=""):
         unidad = re.match(r"problemas-(\d+)", destino)
         enlaces = [(ruta + (f"#unidad-{int(unidad[1])}" if unidad and ruta != "problemas.html" else ""), nombre)
@@ -688,6 +699,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
         for k, (titulo, bloques) in enumerate(u["apartados"], 1):
             indice.append(f'<a href="#apartado-{k}">{html.escape(titulo)}</a>')
             contenido = "\n".join(f"<{e}>{con_formato(x)}</{e}>" for e, x in bloques)
+            contenido = re.sub(r"(?:^<li>.*</li>\n?)+", lambda m: f"<ul>\n{m[0].rstrip()}\n</ul>\n", contenido, flags=re.M)
             if resumenes:
                 contenido += (f'\n<details><summary>{html.escape(titulo)}</summary>'
                               f'<p>{con_formato(resumenes[k-1])}</p></details>')
@@ -712,6 +724,8 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
             f'<a href="{clave}-esquemas.html#{ident}">{html.escape(nombre)} →</a>'
             for ident, nombre, _ in vistas if ident.startswith("presentacion") or nombre == "Esquema interactivo")
         recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">'
+            f'<a href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
+            f'Descargar unidad {u["n"]} en Word ↓</a>'
             + ('<a href="#resumen">' if general or resumenes else '<a aria-disabled="true">') + 'Resumen →</a>'
             + enlaces_visores
             + (f'<a href="{clave}-esquemas.html#{laminas[0]}">Esquemas →</a>'
@@ -719,8 +733,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                '' if vistas else '<a aria-disabled="true">Esquemas →</a>')
             + ('<a id="test-link" href="#test">' if test else '<a aria-disabled="true">')
             + 'Test de autoevaluación →</a><div id="notas"></div>'
-            f'<a class="destacado" href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
-            f'Descargar unidad {u["n"]} en Word ↓</a></div>')
+            '</div>')
         resumen = ""
         if general or resumenes:
             parrafos = "\n".join(f'<p>{con_formato(p.strip())}</p>' for p in general.splitlines() if p.strip()) if general else "".join(
@@ -734,11 +747,19 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
         quiz = ('\n<section hidden id="quiz" aria-label="Test de autoevaluación"></section>\n'
                 f'<script id="test-datos" type="application/json">{datos}</script>\n<script>\n'
                 + leer(RAIZ / "plantillas" / "test.js") + "</script>") if test else ""
-        pagina(f'problemas-{u["n"]:02d}.html', u["nombre"],
-               f'<div class="hero"><p class="unidad">Unidad {u["n"]}</p>'
-               f'<h1>{html.escape(u["nombre"])}</h1></div>'
-               '<div class="layout"><aside>\n<p>En esta unidad</p>\n'
-               f'<nav id="indice" aria-label="Contenido">{"".join(indice)}</nav>\n{recursos}\n</aside>\n<article>\n'
+        opciones = "".join(
+            f'<option value="{archivo}.html"{" selected" if archivo == clave else ""}>{n}. {html.escape(nombre)}</option>'
+            for n, nombre, archivo in publicadas)
+        pagina(f'{clave}.html', u["nombre"],
+               '<div class="layout"><aside><label for="selector">Unidad</label>'
+               f'<select id="selector">{opciones}</select>'
+               '<details class="temario" open><summary>Índice de la unidad</summary>'
+               f'<nav id="indice" aria-label="Contenido">{"".join(indice)}</nav></details>{recursos}'
+               '<div role="search"><label for="buscar">Buscar en los apuntes</label>'
+               '<input id="buscar" type="search" placeholder="Unidad, autor o palabra clave">'
+               '<div role="status" id="cuenta"></div><div id="resultados"></div></div>'
+               '</aside><script defer src="problemas-buscador.js"></script><article>'
+               f'<p class="unidad">Unidad {u["n"]}</p><h1>{html.escape(u["nombre"])}</h1>'
                + resumen + "\n".join(secciones) + f"\n</article>{quiz}</div>" + pies.get(clave, ""), css=estilos)
 
 

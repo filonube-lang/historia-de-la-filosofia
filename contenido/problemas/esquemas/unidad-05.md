@@ -1,72 +1,79 @@
 # Ética
-## 1. ¿Por qué somos morales?
-- Socialización
+## 1. ¿Qué es la ética?
+- Objeto
+  - Reflexión sobre la moral
+  - Cómo debemos vivir
+- Valores y normas
   - Valores que orientan
   - Normas que concretan
-- Tipos de normas
-  - Morales
-  - Jurídicas
-  - Trato social
-- Dilema
-  - Hechos y alternativas
-  - Intención, medios y consecuencias
-- Kohlberg
-  - Interés propio
-  - Aprobación y orden social
-  - Principios justificables
-## 2. ¿Se puede aprender a vivir bien?
+- Decisión
+  - Libertad
+  - Responsabilidad
+- Razón
+  - Deliberar
+  - Justificar lo que hacemos
+## 2. La virtud y la felicidad en la ética griega
+- Sofistas
+  - Normas convencionales
 - Sócrates
-  - Bien e ignorancia
+  - Virtud es conocimiento
+  - El mal procede de la ignorancia
 - Platón
   - Sabiduría, fortaleza y moderación
-  - Justicia interior
+  - Justicia como armonía del alma
 - Aristóteles
   - Felicidad como fin último
   - Hábito y prudencia
-  - Término medio y bienes exteriores
-## 3. ¿De qué depende que seamos buenos?
-- Helenismo
+  - Término medio
+  - Bienes exteriores
+## 3. La felicidad, la voluntad y los sentimientos
+- Escuelas helenísticas
+  - Cínicos y la autarquía
   - Epicuro y la ataraxia
-  - Estoicos y control del juicio
+  - Estoicos y lo que depende de nosotros
 - Agustín
   - Orden del amor
-  - Libre albedrío y gracia
+  - Libre albedrío, libertad y gracia
+- Tomás de Aquino
+  - Ley natural
 - Sentimientos
   - Simpatía en Hume
   - Piedad en Rousseau
-## 4. ¿Qué debo hacer?
-- Motivo
+## 4. Kant y la ética del deber
+- Tipos de éticas
+  - Teleológicas
+  - Deontológicas
+- Buena voluntad
   - Conforme al deber
   - Por deber
 - Imperativos
-  - Hipotético y condicionado
-  - Categórico y universal
+  - Hipotéticos
+  - Categórico
 - Dignidad
   - Personas como fines
-  - Autonomía
-- Responsabilidad
-  - Libertad práctica
+  - Autonomía y heteronomía
+- Libertad
+  - Postulado de la razón práctica
   - Problema del determinismo
-## 5. ¿Cómo podemos justificar nuestros valores?
+## 5. La crítica de los valores en los siglos XIX y XX
 - Utilitarismo
-  - Bienestar de todos
+  - Mayor felicidad para el mayor número
   - Calidad de los placeres
-- Crítica de los valores
-  - Marx e ideología
-  - Nietzsche y genealogía
-- Autonomía
-  - Wollstonecraft y educación
-  - Beauvoir y situación
+- Origen de los valores
+  - Marx y la ideología
+  - Nietzsche y la genealogía
+- Autonomía de las mujeres
+  - Wollstonecraft y la educación
+  - Beauvoir y la situación
+## 6. La ética en la actualidad
+- Pluralismo
+  - Relativismo
+  - Universalismo y derechos humanos
 - Ética del discurso
-  - Participación de los afectados
-  - Diálogo sin coacción
-## 6. ¿Hay obligaciones que tenemos con cualquier persona?
-- Diversidad moral
-  - Etnocentrismo
-  - Relativismo y universalismo
-- Aplicaciones
-  - Pobreza, guerra y ambiente
-  - Sufrimiento animal
-- Cuidado
-  - Vulnerabilidad y vínculos
-  - Escuchar a la persona afectada
+  - Todos los afectados
+  - Diálogo libre e igualitario
+- Ética del cuidado
+  - Necesidades concretas
+- Éticas aplicadas
+  - Pobreza y guerra
+  - Medio ambiente y animales

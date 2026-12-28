@@ -155,12 +155,12 @@ def exportar(carpeta, temas, titulos, apuntes):
 
 
 def exportar_unidad(ruta, titulo, apartados):
-    """Unidad de 1.º: apartados con sus párrafos («p») y subtítulos («h3»)."""
+    """Unidad de 1.º: apartados con sus párrafos («p»), subtítulos («h3») y puntos de lista («li»)."""
     ruta.parent.mkdir(parents=True, exist_ok=True)
     cuerpo = [parrafo(titulo, "Heading1")]
     for nombre, bloques in apartados:
         cuerpo.append(parrafo(nombre, "Heading2"))
-        cuerpo += [parrafo(x, "Heading3" if tipo == "h3" else "Normal") for tipo, x in bloques]
+        cuerpo += [parrafo("• " + x if tipo == "li" else x, "Heading3" if tipo == "h3" else "Normal") for tipo, x in bloques]
     guardar(ruta, "".join(cuerpo))
 
 

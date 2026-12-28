@@ -1,11 +1,11 @@
-La **moral** orienta la conducta mediante valores y normas aprendidos socialmente. La **ética** pregunta por su justificación. Cuando chocan dos obligaciones, deliberar exige aclarar los hechos y valorar intenciones, medios y consecuencias.
+La **ética** reflexiona sobre la moral y se pregunta cómo debemos vivir. Decidimos guiados por valores y normas, y la decisión moral presupone libertad, responsabilidad y una razón capaz de justificar lo que hacemos.
 
-**Sócrates** relaciona virtud y conocimiento. **Platón** entiende la justicia como armonía del alma. Para **Aristóteles**, la felicidad requiere practicar las virtudes y aprender a decidir con prudencia.
+**Sócrates** identifica la virtud con el conocimiento del bien y **Platón** entiende la justicia como armonía del alma. **Aristóteles** sitúa la felicidad en una vida racional y virtuosa, que requiere hábito y prudencia.
 
-**Epicuro** y los estoicos buscan vivir bien ante la incertidumbre. **Agustín** examina el orden del amor. **Hume** y **Rousseau** estudian la importancia de los sentimientos en la conducta.
+Las **escuelas helenísticas** buscan la felicidad en la autarquía, en la tranquilidad o en la virtud. **Agustín** da prioridad a la voluntad y **Tomás de Aquino** defiende una ley natural. **Hume** y **Rousseau** destacan los sentimientos.
 
-**Kant** atribuye valor moral a la voluntad que actúa por deber. Una máxima debe poder valer para todos y respetar a cada persona como fin. La responsabilidad exige examinar la libertad con la que se actuó.
+Para **Kant**, una acción tiene valor moral si se hace por deber. El imperativo categórico exige máximas universalizables y respeto a las personas como fines, y presupone que somos libres y autónomos.
 
-El **utilitarismo** compara consecuencias. Marx y Nietzsche investigan el origen y la función de los valores. La ética del discurso pregunta si las normas podrían justificarse ante todos los afectados.
+El **utilitarismo** juzga las acciones por sus consecuencias, mientras que **Marx** y **Nietzsche** investigan el origen de los valores. **Wollstonecraft** y **Beauvoir** muestran los obstáculos sociales a la autonomía de las mujeres.
 
-El **universalismo** busca principios que protejan a cualquiera. La **ética del cuidado** atiende a los vínculos, las necesidades y la situación concreta de quienes dependen de nuestras decisiones.
+El **universalismo** defiende valores válidos para todos. La **ética del discurso** los justifica mediante el diálogo entre los afectados, la **ética del cuidado** atiende a las necesidades concretas y las **éticas aplicadas** estudian problemas actuales.

@@ -75,6 +75,8 @@ button:focus-visible{outline:3px solid #337c65;outline-offset:3px}
 .revision p{font:1rem/1.72 Georgia,serif;margin:.55em 0 0}
 article{font:1rem/1.72 Georgia,serif;min-width:0}
 article p{margin:0 0 1.05em}
+section[id^=apartado]>ul{margin:0 0 1.05em;padding:14px 22px 14px 38px;background:var(--soft);border-radius:12px}
+section[id^=apartado]>ul li{margin:5px 0}
 details{background:#f4ecd9;margin:16px 0;padding:16px 22px;border-radius:12px}
 summary{cursor:pointer;color:var(--green);font:600 .88rem/1.5 "Segoe UI",sans-serif}
 details p{margin:12px 0 0}
@@ -123,19 +125,39 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
-main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px) 48px}
-.hero{margin:12px 0 24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;overflow-wrap:anywhere}
-.layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
-article{max-width:840px}
-aside .destacado{margin:6px 0;background:var(--soft);padding:9px 10px}
-.destacado:hover{text-decoration:underline}
+main{max-width:none;padding:clamp(18px,3vw,48px) clamp(14px,3vw,44px) 50px}
+.layout{grid-template-columns:clamp(215px,22vw,280px) minmax(0,1fr);gap:clamp(15px,2.5vw,32px)}
+article{padding:12px clamp(4px,2vw,28px)}
+article .unidad{letter-spacing:.14em;font-size:.75rem;margin-bottom:6px}
+article h1{font-size:clamp(1.9rem,3.2vw,2.85rem);line-height:1.12;overflow-wrap:anywhere;text-wrap:pretty;margin:0 0 24px}
+article section{border:0;padding:0;margin:0 0 2.45em}
+article h2{color:#205344;font:normal 1.4em/1.22 Georgia,serif;letter-spacing:-.02em;margin:0 0 .55em}
+article p{margin-bottom:.55em}
+article details{margin:1.2em 0 0}
+article h3{font:bold 1rem/1.72 Georgia,serif;margin:1.4em 0 .5em}
+aside{min-width:0;scrollbar-width:thin;padding:5px;margin:-5px}
+aside label{display:block;font-weight:700;font-size:.875rem}
+aside select,aside input{width:100%;font:inherit;color:inherit;padding:9px 10px;background:var(--white);border:1px solid #9faf9f;border-radius:5px;margin:4px 0 12px}
+aside select{font-weight:600}
+aside input{font-size:1rem}
+.temario{margin:0;padding:0;border-top:1px solid var(--line);border-radius:0;background:none}
+.temario summary{padding:10px 0;font-size:.9rem}
+#indice{margin-bottom:12px}
+#indice a{padding:5px 0;font-size:.86rem;line-height:1.4;color:var(--ink)}
+#indice [aria-current]{background:none}
+#indice a:hover,#resultados a:hover{text-decoration:underline}
+.recursos{padding:6px 0 14px}
+.recursos a{padding:5px 0;font-size:.92rem}
+.recursos a:hover,.recursos [aria-current]{background:none;text-decoration:underline;text-underline-offset:3px}
+#cuenta{color:var(--muted)}
+#resultados a{border-top:1px solid var(--line);padding:9px 0;font-weight:600;overflow-wrap:anywhere}
+#resultados span{display:block;font-weight:400;color:var(--ink)}
 @media(max-width:760px){
- main{padding:10px 16px 36px}
- .hero h1{font-size:clamp(1.7rem,8vw,2.6rem)}
- #indice{display:flex;overflow:auto;white-space:nowrap}
+ aside{margin:0 0 12px;padding:4px 4px 0}
+ #resultados{max-height:42vh;overflow:auto}
+ aside select{font-size:1rem}
 }
-@media print{main{padding:0}}
+@media print{main,article{padding:0}}
 .pie-manual{display:flex;gap:24px;margin-top:28px;padding-top:12px;border-top:1px solid #cedbd3}
 .pie-manual a{max-width:48%;padding:8px 0;color:var(--green);font:600 .94rem/1.45 "Segoe UI",sans-serif;text-decoration:none;overflow-wrap:anywhere}
 .pie-manual span{display:block;font-size:.81rem;font-weight:400;margin-bottom:3px}
@@ -161,13 +183,7 @@ main#contenido-principal:focus { outline:none; }
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong><span></span>Problemas de <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Apuntes</a><a class="action" href="problemas-comentario.html#unidad-6">Comentario</a><a class="action" href="problemas-vocabulario.html#unidad-6">Vocabulario</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1">
-<div class="hero"><p class="unidad">Unidad 6</p><h1>Política</h1></div><div class="layout"><aside>
-<p>En esta unidad</p>
-<nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Por qué tenemos que obedecer?</a><a href="#apartado-2">2. ¿Quién debe gobernar la ciudad?</a><a href="#apartado-3">3. El bien común y los límites del poder</a><a href="#apartado-4">4. El contrato social. ¿Podemos ser libres y obedecer las leyes?</a><a href="#apartado-5">5. ¿A quién se reconoce como ciudadano?</a><a href="#apartado-6">6. ¿Qué límites debe respetar una mayoría?</a></nav>
-<div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="#resumen">Resumen →</a><a href="problemas-06-esquemas.html#presentacion">Presentación →</a><a href="problemas-06-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div><a class="destacado" href="word/problemas-06.docx" download="Problemas-filosoficos-unidad-06.docx">Descargar unidad 6 en Word ↓</a></div>
-</aside>
-<article>
-<div id="resumen"><p>Si dos pueblos comparten un río, una votación en uno de ellos puede dejar al otro sin agua. Para valorar la decisión hay que distinguir el <strong>poder</strong> de imponerla, la <strong>autoridad</strong> que se reconoce a quien decide y la <strong>legitimidad</strong> de su actuación. El Estado coordina intereses y reclama el uso legítimo de la fuerza. ¿Qué nos protege de sus posibles abusos?</p>
+<div class="layout"><aside><label for="selector">Unidad</label><select id="selector"><option value="problemas-01.html">1. Qué es la filosofía</option><option value="problemas-02.html">2. Metafísica y epistemología</option><option value="problemas-03.html">3. Lógica y filosofía de la ciencia</option><option value="problemas-04.html">4. Antropología</option><option value="problemas-05.html">5. Ética</option><option value="problemas-06.html" selected>6. Política</option></select><details class="temario" open><summary>Índice de la unidad</summary><nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Por qué tenemos que obedecer?</a><a href="#apartado-2">2. ¿Quién debe gobernar la ciudad?</a><a href="#apartado-3">3. El bien común y los límites del poder</a><a href="#apartado-4">4. El contrato social. ¿Podemos ser libres y obedecer las leyes?</a><a href="#apartado-5">5. ¿A quién se reconoce como ciudadano?</a><a href="#apartado-6">6. ¿Qué límites debe respetar una mayoría?</a></nav></details><div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="word/problemas-06.docx" download="Problemas-filosoficos-unidad-06.docx">Descargar unidad 6 en Word ↓</a><a href="#resumen">Resumen →</a><a href="problemas-06-esquemas.html#presentacion">Presentación →</a><a href="problemas-06-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div></div><div role="search"><label for="buscar">Buscar en los apuntes</label><input id="buscar" type="search" placeholder="Unidad, autor o palabra clave"><div role="status" id="cuenta"></div><div id="resultados"></div></div></aside><script defer src="problemas-buscador.js"></script><article><p class="unidad">Unidad 6</p><h1>Política</h1><div id="resumen"><p>Si dos pueblos comparten un río, una votación en uno de ellos puede dejar al otro sin agua. Para valorar la decisión hay que distinguir el <strong>poder</strong> de imponerla, la <strong>autoridad</strong> que se reconoce a quien decide y la <strong>legitimidad</strong> de su actuación. El Estado coordina intereses y reclama el uso legítimo de la fuerza. ¿Qué nos protege de sus posibles abusos?</p>
 <p>En Atenas los ciudadanos deliberaban en la asamblea, aunque muchos habitantes quedaban excluidos. El relato de <strong>Protágoras</strong> explica por qué todos necesitan cierto sentido de la justicia. <strong>Platón</strong> teme que triunfe quien convence mejor. Su ciudad distribuye funciones entre productores, guardianes auxiliares y gobernantes. La educación y las restricciones a los intereses familiares y económicos de los guardianes pretenden impedir que gobiernen en beneficio propio.</p>
 <p>Para <strong>Aristóteles</strong>, la palabra permite deliberar sobre la justicia. La ciudad existe para vivir bien y debe preservar su pluralidad. Podemos clasificar sus gobiernos preguntando cuántos mandan y a quién favorecen. Una constitución mixta puede equilibrar los intereses de ricos y pobres. <strong>Agustín</strong> limita las expectativas de la política. Quienes discrepan sobre el sentido último de la vida pueden compartir el interés por la paz.</p>
 <p><strong>Hobbes</strong> muestra cómo el miedo a la agresión puede desencadenar un conflicto incluso entre quienes desean la paz. Propone un soberano que haga cumplir los pactos. <strong>Locke</strong> parte de derechos naturales que limitan al gobierno y justifican resistir sus abusos. Para <strong>Rousseau</strong>, el pueblo conserva la soberanía. La voluntad general busca el interés común y puede diferir de la suma de las preferencias privadas.</p>
