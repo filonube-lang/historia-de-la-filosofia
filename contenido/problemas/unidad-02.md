@@ -1,4 +1,4 @@
-# Unidad 2. Realidad y conocimiento
+# Unidad 2. Metafísica y epistemología
 
 ## 1. Los presocráticos y el problema de la realidad
 
