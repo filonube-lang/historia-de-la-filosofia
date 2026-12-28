@@ -11,7 +11,7 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 4. Sócrates | capitulo-04
 5. Platón | platon
 6. Aristóteles | aristoteles
-7. Escuelas helenísticas | capitulo-07
+7. Las escuelas helenísticas | capitulo-07
 8. El neoplatonismo y la ciencia de Alejandría | capitulo-08
 
 ## II. Filosofía medieval
