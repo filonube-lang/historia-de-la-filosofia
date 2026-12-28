@@ -2,7 +2,7 @@
 
 ## Vida
 
-Sócrates nació en Atenas hacia el 469 a. C. Su padre, Sofronisco, trabajaba la piedra, y su madre, Fenáreta, era comadrona. La familia no era rica ni noble, pero él era ciudadano y recibió la educación habitual. Combatió como soldado en la guerra del Peloponeso, que enfrentó a Atenas con Esparta, y se casó con Jantipa, con la que tuvo tres hijos.
+Sócrates nació en Atenas hacia el 470 a. C. Su padre, Sofronisco, trabajaba la piedra, y su madre, Fenáreta, era comadrona. La familia no era rica ni noble, pero él era ciudadano y recibió la educación habitual. Combatió como soldado en la guerra del Peloponeso, que enfrentó a Atenas con Esparta, y se casó con Jantipa, con la que tuvo tres hijos.
 
 Dedicó su vida a conversar en las calles y las plazas con políticos, artesanos y jóvenes sobre la mejor manera de vivir. No fundó una escuela, no cobraba por sus enseñanzas y no escribió nada. Entre quienes lo seguían había jóvenes de familias ricas, como Platón, Jenofonte y Alcibíades.
 
