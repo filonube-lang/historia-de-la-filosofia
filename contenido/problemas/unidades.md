@@ -6,5 +6,5 @@ Una unidad por línea: número, nombre y, tras la barra, la descripción de la l
 2. Realidad y conocimiento | Qué es real, cómo cambió la imagen del universo y qué podemos conocer.
 3. Lógica y argumentación | Cómo se construye un buen argumento y cómo se detecta uno malo.
 4. Antropología | Qué es el ser humano, si somos libres y qué nos hace ser quienes somos.
-5. Ética y estética | Cómo debemos actuar, qué es una vida buena y qué es la belleza.
+5. Ética | Cómo debemos actuar, cómo justificamos nuestras decisiones y en qué consiste una vida buena.
 6. Política | Qué hace justa a una sociedad y legítimo a un gobierno.
