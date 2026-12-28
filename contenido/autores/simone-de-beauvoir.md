@@ -2,7 +2,7 @@
 
 ## Vida y obras
 
-Simone de Beauvoir nació en París en 1908, en una familia burguesa que perdió buena parte de su fortuna después de la Primera Guerra Mundial. Su madre era muy religiosa y la llevó a un colegio católico para niñas, donde conoció a su gran amiga Zaza. Siendo adolescente perdió la fe, y decidió dedicarse a estudiar y a escribir en lugar de prepararse para el matrimonio.
+Simone de Beauvoir nació en París en 1908, en una familia burguesa que perdió buena parte de su fortuna después de la Primera Guerra Mundial. Su madre era muy religiosa y la llevó a un colegio católico para niñas, donde conoció a su gran amiga Zaza. En la adolescencia perdió la fe, y decidió dedicarse a estudiar y a escribir en lugar de prepararse para el matrimonio.
 
 Estudió Filosofía en la Sorbona. En 1929 aprobó la oposición para ser profesora con el segundo puesto, y a sus veintiún años fue la persona más joven que lo había logrado. El primero fue Jean-Paul Sartre, con quien mantuvo hasta la muerte de él una relación intelectual y amorosa, sin casarse ni vivir juntos y con libertad para tener otras parejas.
 
@@ -30,7 +30,7 @@ Beauvoir se pregunta qué es una mujer, pero antes necesita aclarar qué es un s
 
 ### La existencia y la libertad
 
-Sartre resume el punto de partida en una fórmula, «la existencia precede a la esencia» (_El existencialismo es un humanismo_). Un cuchillo se fabrica según una idea previa y para una finalidad. El ser humano, en cambio, no tiene una naturaleza que fije lo que ha de ser. Primero existe y después se va haciendo mediante sus decisiones, de modo que es siempre un **proyecto** sin terminar.
+Sartre resume el punto de partida en una fórmula, «la existencia precede a la esencia» (_El existencialismo es un humanismo_). Un cuchillo se fabrica según una idea previa y para una finalidad. El ser humano, en cambio, no tiene una naturaleza que fije lo que ha de ser. Primero existe y después se va haciendo mediante sus decisiones, y por eso es siempre un **proyecto** sin terminar.
 
 No podemos dejar de elegir, porque también quien se deja llevar por la costumbre ha decidido hacerlo. Esta libertad produce inquietud, y a menudo intentamos ocultárnosla. La **mala fe** es el engaño por el que una persona se convence a sí misma de que no podía actuar de otra manera.
 
@@ -74,13 +74,13 @@ Durante la infancia, los valores parecen tan firmes como el sol y la luna, porqu
 
 Todo valor nace de la libertad de alguien. Quien quiere que su vida tenga valor debe querer, por tanto, la libertad que lo hace posible, y no puede limitarse a la suya. Nuestros proyectos necesitan que otras personas los comprendan, los continúen o los discutan, y un reconocimiento obtenido por la fuerza no sirve de nada. «Quererse libre es también querer libres a los demás».
 
-La opresión es, en consecuencia, inmoral, y quien la sufre tiene derecho a rebelarse. Para impedirlo, los opresores suelen presentarla como un hecho natural, ya que nadie puede rebelarse contra la naturaleza. Esta observación prepara el análisis de la situación de las mujeres.
+La opresión es, en consecuencia, inmoral, y quien la sufre tiene derecho a rebelarse. Para impedirlo, los opresores suelen presentar la opresión como un hecho natural, porque nadie puede rebelarse contra la naturaleza. Esta observación prepara el análisis de la situación de las mujeres.
 
 > La moral no necesita valores eternos, porque se funda en la libertad humana. Como nuestros proyectos dependen de los demás, querer la propia libertad obliga a querer también la de ellos y a combatir la opresión.
 
 ## La mujer como la Otra
 
-En _El segundo sexo_, Beauvoir aplica estas ideas a la mitad de la humanidad. Observa que un hombre no necesita explicar que lo es, porque el varón se considera el modelo de ser humano. La mujer aparece, en cambio, como un caso particular que debe definirse.
+En _El segundo sexo_, Beauvoir aplica estas ideas a la mitad de la humanidad. Observa que un hombre no necesita explicar que lo es, porque el varón se considera el modelo de ser humano, mientras que la mujer aparece como un caso particular que debe definirse.
 
 ### El Sujeto y la Otra
 
@@ -128,7 +128,7 @@ El segundo volumen, _La experiencia vivida_, estudia cómo viven las mujeres esa
 
 ### El aprendizaje de la feminidad
 
-La frase no niega que existan diferencias biológicas. Afirma que la **feminidad**, el conjunto de actitudes y comportamientos que se esperan de una mujer, es una construcción social que se aprende.
+La frase no niega que existan diferencias biológicas, sino que afirma que la **feminidad**, el conjunto de actitudes y comportamientos que se esperan de una mujer, es una construcción social que se aprende.
 
 El aprendizaje empieza muy pronto. Al niño se le anima a explorar, a competir y a valerse por sí mismo, mientras que a la niña se le enseña a ser dulce, a cuidar su aspecto y a gustar. Ella se acostumbra así a verse como un objeto para la mirada de los demás. Más tarde, el matrimonio y la maternidad se le presentan como su destino, y no como una elección entre otras.
 
@@ -136,7 +136,7 @@ El aprendizaje empieza muy pronto. Al niño se le anima a explorar, a competir y
 
 La vida del ama de casa tradicional es el mejor ejemplo de inmanencia impuesta. La limpieza y la cocina deben repetirse cada día y no dejan una obra duradera. Beauvoir las compara con el castigo de Sísifo, condenado a subir una y otra vez una piedra que siempre vuelve a caer.
 
-Su crítica no se dirige a quienes hacen estas tareas ni al cuidado en sí mismo. Una persona puede elegirlo, compartirlo y tener además otros proyectos. Lo que rechaza es que se imponga solo a las mujeres y les cierre los demás caminos.
+Su crítica no se dirige a quienes hacen estas tareas ni al cuidado en sí mismo. Una persona puede elegirlo, compartirlo y tener además otros proyectos. Lo que rechaza Beauvoir es que se imponga solo a las mujeres y les cierre los demás caminos.
 
 A menudo se responde que muchas mujeres son felices así. Beauvoir no acepta este argumento, porque nadie puede medir la felicidad ajena y resulta fácil llamar feliz a la situación que nos conviene mantener. Lo que debe juzgarse es la libertad, es decir, las posibilidades reales de decidir sobre la propia vida.
 
@@ -156,13 +156,13 @@ Lo que se ha construido puede cambiarse, aunque no basta para ello el esfuerzo d
 
 - **Educación igualitaria.** Niñas y niños han de recibir la misma formación, con las mismas exigencias y la misma libertad.
 
-- **Maternidad libre.** Tener hijos debe ser una elección. Beauvoir defiende por ello los anticonceptivos y el aborto legal, y pide que la sociedad colabore en el cuidado de los niños.
+- **Maternidad libre.** Tener hijos debe ser una elección. Por eso Beauvoir defiende los anticonceptivos y el aborto legal, y pide que la sociedad colabore en el cuidado de los niños.
 
 - **Acción colectiva.** Las leyes y las costumbres solo cambian si las mujeres actúan juntas.
 
 En 1949 confiaba en que el socialismo traería la igualdad. Con el tiempo comprobó que no era así, y en 1972 se declaró feminista y defendió una lucha propia de las mujeres. Un año antes había firmado el Manifiesto de las 343, en el que otras tantas mujeres declaraban haber abortado cuando hacerlo era un delito en Francia.
 
-La meta no es que las mujeres dominen a los varones ni que desaparezcan todas las diferencias. Consiste en que unos y otras se reconozcan como sujetos libres, también en el amor, que solo es auténtico entre iguales.
+La meta no es que las mujeres dominen a los varones ni que desaparezcan todas las diferencias, sino que unos y otras se reconozcan como sujetos libres, también en el amor, que solo es auténtico entre iguales.
 
 ### La vejez
 
@@ -172,7 +172,7 @@ En _La vejez_, Beauvoir aplica un análisis parecido a los ancianos. También a 
 
 ## Valoración e influencia
 
-_El segundo sexo_ causó un gran escándalo, y la Iglesia católica lo incluyó en el índice de libros prohibidos. Con los años se convirtió en una de las obras fundamentales del feminismo e influyó en autoras como Betty Friedan y Kate Millett. Durante mucho tiempo se consideró a Beauvoir una simple seguidora de Sartre. Hoy se reconoce que su análisis de la situación y de la dependencia de los demás es una aportación propia.
+_El segundo sexo_ causó un gran escándalo, y la Iglesia católica lo incluyó en el índice de libros prohibidos. Con los años se convirtió en una de las obras fundamentales del feminismo e influyó en autoras como Betty Friedan y Kate Millett. Durante mucho tiempo se consideró a Beauvoir una simple seguidora de Sartre, pero hoy se reconoce que su análisis de la situación y de la dependencia de los demás es una aportación propia.
 
 ### Las críticas
 

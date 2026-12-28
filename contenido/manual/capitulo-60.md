@@ -18,11 +18,11 @@ Bajo este nombre se reúne a autores muy distintos, y varios de ellos no lo acep
 
 ## Jean-François Lyotard
 
-**Jean-François Lyotard** (1924-1998) popularizó el término en **_La condición posmoderna_** (1979), un informe sobre el saber en las sociedades avanzadas. Definió lo posmoderno como la incredulidad ante los **metarrelatos**. Se refiere a las grandes narraciones que daban sentido a toda la historia, como la salvación cristiana, el progreso ilustrado o la liberación del proletariado.
+**Jean-François Lyotard** (1924-1998) popularizó el término en **_La condición posmoderna_** (1979), un informe sobre el saber en las sociedades avanzadas. Definió lo posmoderno como la incredulidad ante los **metarrelatos**, es decir, ante las grandes narraciones que daban sentido a toda la historia, como la salvación cristiana, el progreso ilustrado o la liberación del proletariado.
 
-Han perdido su fuerza porque los hechos los desmintieron. En su lugar hay muchos **pequeños relatos**, válidos para un grupo o una actividad. Lyotard se apoya en los juegos de lenguaje de Wittgenstein para afirmar que la ciencia, el arte y la moral tienen reglas diferentes, y que ninguna puede juzgar a las demás.
+Los metarrelatos han perdido su fuerza porque los hechos los desmintieron. En su lugar hay muchos **pequeños relatos**, válidos para un grupo o una actividad. Lyotard se apoya en los juegos de lenguaje de Wittgenstein para afirmar que la ciencia, el arte y la moral tienen reglas diferentes, y que ninguna puede juzgar a las demás.
 
-Ve en este cambio una ventaja, porque los metarrelatos se utilizaron para justificar la violencia. Advierte también de un peligro. El saber puede convertirse en una mercancía, y valer solo por su **eficacia**. En lugar del consenso que buscaba Habermas, prefiere el **disenso**, que permite inventar reglas nuevas.
+Ve en este cambio una ventaja, porque los metarrelatos se utilizaron para justificar la violencia. Advierte también de un peligro: el saber puede convertirse en una mercancía y valer solo por su **eficacia**. En lugar del consenso que buscaba Habermas, prefiere el **disenso**, que permite inventar reglas nuevas.
 
 > Lyotard define la posmodernidad como la incredulidad ante los metarrelatos que daban sentido a la historia. Los sustituyen muchos pequeños relatos, y el saber corre el riesgo de medirse solo por su eficacia.
 
@@ -32,7 +32,7 @@ Ve en este cambio una ventaja, porque los metarrelatos se utilizaron para justif
 
 La filosofía occidental ha pensado mediante parejas de opuestos, como el alma y el cuerpo, la razón y la pasión, el hombre y la mujer o el habla y la escritura. En cada una hay un término superior y otro que se presenta como derivado o peligroso. La deconstrucción muestra que el primero necesita al segundo, y que la jerarquía no se sostiene. Platón condenó la escritura en favor del habla, y lo hizo por escrito.
 
-Un signo solo significa por su diferencia con otros, como había visto Saussure, y remite siempre a otros más. El sentido nunca está presente por completo, y se aplaza sin fin. Derrida lo expresó con un término inventado, **_différance_**, que une en francés las ideas de ser diferente y de aplazar. Ninguna lectura es, por ello, la última.
+Un signo solo significa por su diferencia con otros, como había visto Saussure, y remite siempre a otros más. El sentido nunca está presente por completo, y se aplaza sin fin. Derrida lo expresó con un término inventado, **_différance_**, que une en francés las ideas de ser diferente y de aplazar. Por eso ninguna lectura es la última.
 
 En su última época se ocupó de la ética y de la política. Distinguió el derecho, que puede deconstruirse, de la **justicia**, que nos exige siempre más de lo que las leyes conceden.
 
@@ -52,7 +52,7 @@ El **deseo** se ha entendido, desde Platón hasta Freud, como la falta de algo. 
 
 El italiano **Gianni Vattimo** (1936-2023), traductor de Gadamer, llamó **pensamiento débil** a su propuesta. Los pensamientos fuertes afirmaban poseer un fundamento absoluto, y a menudo lo impusieron por la violencia. Después de Nietzsche y de Heidegger ya no se puede mantener esa pretensión.
 
-No considera esta pérdida como una desgracia, ya que el **nihilismo** es una oportunidad. Sin verdades absolutas, dice, resulta más fácil la tolerancia. La verdad pasa a ser algo que construimos en el diálogo. Vattimo, que era católico y militante de izquierdas, vio incluso un parecido con el cristianismo, en el que Dios renuncia a su poder y se hace débil por amor.
+No considera esta pérdida como una desgracia, porque para él el **nihilismo** es una oportunidad. Sin verdades absolutas, dice, resulta más fácil la tolerancia. La verdad pasa a ser algo que construimos en el diálogo. Vattimo, que era católico y militante de izquierdas, vio incluso un parecido con el cristianismo, en el que Dios renuncia a su poder y se hace débil por amor.
 
 > Vattimo defiende un pensamiento débil, que renuncia a los fundamentos absolutos. La pérdida de las verdades definitivas es para él una ocasión de reducir la violencia y favorecer la tolerancia.
 
@@ -60,7 +60,7 @@ No considera esta pérdida como una desgracia, ya que el **nihilismo** es una op
 
 ### El simulacro
 
-El sociólogo francés **Jean Baudrillard** (1929-2007) estudió la sociedad de los medios de comunicación. Los objetos ya no se compran solo por su utilidad, sino por lo que dicen de quien los tiene. Las imágenes, que antes copiaban la realidad, han acabado por sustituirla. Las llama **simulacros**, copias sin original.
+El sociólogo francés **Jean Baudrillard** (1929-2007) estudió la sociedad de los medios de comunicación. Los objetos ya no se compran solo por su utilidad, sino por lo que dicen de quien los tiene. Las imágenes, que antes copiaban la realidad, han acabado por sustituirla. Baudrillard las llama **simulacros**, copias sin original.
 
 El resultado es la **hiperrealidad**, un mundo de pantallas que parece más real que el auténtico. Una guerra vista por televisión se convierte en un espectáculo, y es difícil distinguir lo sucedido de su representación.
 
@@ -68,7 +68,7 @@ El resultado es la **hiperrealidad**, un mundo de pantallas que parece más real
 
 El sociólogo polaco **Zygmunt Bauman** (1925-2017) prefirió hablar de **modernidad líquida**. La primera modernidad era sólida, porque ofrecía instituciones estables, como un empleo para toda la vida, un matrimonio duradero o una clase social. Ahora todo cambia antes de tomar forma, como un líquido.
 
-Las personas ganan libertad y pierden **seguridad**. Tienen que inventar su vida solas, y si fracasan se consideran culpables de problemas que son de todos. También las relaciones se vuelven líquidas. Se desean los vínculos y se temen los compromisos, de modo que se tratan como productos que se pueden devolver.
+Las personas ganan libertad y pierden **seguridad**. Tienen que inventar su vida solas, y si fracasan se consideran culpables de problemas que son de todos. También las relaciones se vuelven líquidas: se desean los vínculos, pero se temen los compromisos, y por eso se tratan como productos que se pueden devolver.
 
 > Baudrillard sostiene que las imágenes han sustituido a la realidad y han creado una hiperrealidad. Bauman describe una modernidad líquida, en la que los vínculos y las instituciones ya no ofrecen estabilidad.
 
@@ -88,7 +88,7 @@ Las personas ganan libertad y pierden **seguridad**. Tienen que inventar su vida
 
 Estos autores enseñaron a desconfiar de quienes hablan en nombre de toda la humanidad, y dieron valor a voces que se habían despreciado. Han influido en el arte, la arquitectura, el feminismo y los estudios sobre el colonialismo.
 
-Las críticas son también importantes. La primera es que la tesis de Lyotard parece un **metarrelato** más, la historia del final de todos los relatos. Habermas añadió que renunciar a la razón universal deja sin defensa a las víctimas, que necesitan apelar a unos derechos válidos para todos. Otros les reprochan un estilo oscuro. En 1996, el físico Alan Sokal consiguió que una revista publicara un artículo lleno de disparates escrito con ese vocabulario.
+Las críticas son también importantes. La primera es que la tesis de Lyotard parece un **metarrelato** más: la historia del final de todos los relatos. Habermas añadió que renunciar a la razón universal deja sin defensa a las víctimas, que necesitan apelar a unos derechos válidos para todos. Otros les reprochan un estilo oscuro. En 1996, el físico Alan Sokal consiguió que una revista publicara un artículo lleno de disparates escrito con ese vocabulario.
 
 Se ha discutido, por último, si su desconfianza de la verdad ha facilitado la difusión de noticias falsas. La acusación es en parte injusta, porque analizar cómo se construye una verdad no equivale a mentir. Muestra, con todo, una dificultad real, la de criticar los abusos de la razón sin perder los medios para distinguir lo verdadero de lo falso.
 

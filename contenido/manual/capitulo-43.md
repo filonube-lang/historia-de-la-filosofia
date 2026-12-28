@@ -24,19 +24,19 @@ Expuso sus ideas en la novela **_La náusea_** (1938), en su gran obra **_El ser
 
 ### El ser y la conciencia
 
-Sartre distingue dos maneras de ser. Las cosas son un ser **en sí**, ya que una piedra es lo que es, sin relación consigo misma y sin posibilidades. La conciencia, en cambio, es un ser **para sí**. No tiene contenido propio, porque siempre es conciencia de otra cosa, y puede separarse de lo que hay, imaginar lo que falta y rechazar lo que es. De ahí el título de su libro. La **nada** entra en el mundo con el ser humano, el único que puede decir que no.
+Sartre distingue dos maneras de ser. Las cosas son un ser **en sí**, porque una piedra es lo que es, sin relación consigo misma y sin posibilidades. La conciencia, en cambio, es un ser **para sí**. No tiene contenido propio, porque siempre es conciencia de otra cosa, y puede separarse de lo que hay, imaginar lo que falta y rechazar lo que es. De ahí el título de su libro: la **nada** entra en el mundo con el ser humano, el único que puede decir que no.
 
 Las cosas existen, además, sin ninguna razón. No son necesarias ni responden a un plan, y este descubrimiento de la **contingencia** es lo que provoca la náusea al protagonista de su novela.
 
 ### La existencia precede a la esencia
 
-Quien fabrica un abrecartas sabe antes para qué va a servir. En los objetos, la esencia es anterior a la existencia. Si Dios hubiera creado al ser humano con un fin, ocurriría lo mismo con nosotros. Sartre es ateo, y concluye que en nuestro caso **la existencia precede a la esencia**. Primero existimos, y después nos vamos definiendo con lo que hacemos.
+Quien fabrica un abrecartas sabe antes para qué va a servir. En los objetos, por tanto, la esencia es anterior a la existencia. Si Dios hubiera creado al ser humano con un fin, ocurriría lo mismo con nosotros. Pero Sartre es ateo, y concluye que en nuestro caso **la existencia precede a la esencia**: primero existimos, y después nos vamos definiendo con lo que hacemos.
 
 No hay, por tanto, una naturaleza humana que nos sirva de excusa. Estamos **condenados a ser libres**. Condenados, porque no hemos elegido nacer, y libres, porque desde entonces somos responsables de todo lo que hacemos. No elegir es también una elección.
 
 Esta libertad se ejerce siempre en una **situación**. No escogemos el país, la clase social ni el cuerpo con los que nacemos, pero decidimos qué hacemos con ellos. Una misma montaña es un obstáculo para quien quiere cruzarla y un paisaje para quien la contempla.
 
-Sartre cuenta el caso de un alumno que, durante la guerra, dudaba entre unirse a la Resistencia y quedarse con su madre, que solo lo tenía a él. Ninguna moral podía resolver el problema en su lugar, y tuvo que inventar su respuesta. Esto no convierte la elección en un capricho, puesto que al elegir presentamos lo elegido como valioso para cualquiera. Somos responsables ante toda la humanidad, y de esa responsabilidad nace la **angustia**.
+Sartre cuenta el caso de un alumno que, durante la guerra, dudaba entre unirse a la Resistencia y quedarse con su madre, que solo lo tenía a él. Ninguna moral podía resolver el problema en su lugar, y tuvo que inventar su respuesta. Esto no convierte la elección en un capricho, porque al elegir presentamos lo elegido como valioso para cualquiera. Somos responsables ante toda la humanidad, y de esa responsabilidad nace la **angustia**.
 
 ### La mala fe y los otros
 
@@ -52,7 +52,7 @@ Los demás nos ponen ante otra dificultad. Si alguien me sorprende espiando por 
 
 ### El absurdo
 
-**_El mito de Sísifo_** (1942) comienza con la cuestión que considera más seria, la de si la vida merece la pena. Los seres humanos queremos que el mundo tenga un sentido, y el mundo guarda silencio. El **absurdo** no está en nosotros ni en las cosas, sino en ese desacuerdo.
+**_El mito de Sísifo_** (1942) comienza con la cuestión que considera más seria, la de si la vida merece la pena. Los seres humanos queremos que el mundo tenga un sentido, pero el mundo guarda silencio. El **absurdo** no está en nosotros ni en las cosas, sino en ese desacuerdo.
 
 Camus rechaza dos salidas. El suicidio elimina uno de los términos del problema y no lo resuelve. La esperanza en otra vida, a la que llama suicidio filosófico, inventa un sentido que no podemos conocer. Lo que propone es mantener los ojos abiertos y vivir con pasión, sin engañarse.
 
@@ -62,7 +62,7 @@ Su imagen es **Sísifo**, a quien los dioses condenaron a empujar una roca hasta
 
 Si nada tuviera valor, también el asesinato sería indiferente. Camus, que había visto los crímenes del nazismo, quiso responder a esta dificultad en **_El hombre rebelde_** (1951). El esclavo que un día dice que no a su amo afirma a la vez que hay algo en él que debe respetarse. Ese algo no es solo suyo, pues pertenece a todos los seres humanos. La **rebeldía** descubre así un valor común, y la soledad del absurdo se convierte en solidaridad.
 
-La rebeldía tiene un límite, el respeto a la vida ajena. Muchas revoluciones lo olvidaron, y sacrificaron a personas reales en nombre de una sociedad futura. Camus incluyó entre ellas la soviética. Sartre y sus amigos lo criticaron con dureza, y los dos rompieron su amistad en 1952.
+La rebeldía tiene un límite, el respeto a la vida ajena. Muchas revoluciones, y Camus incluyó entre ellas la soviética, lo olvidaron y sacrificaron a personas reales en nombre de una sociedad futura. Sartre y sus amigos lo criticaron con dureza, y los dos rompieron su amistad en 1952.
 
 > Camus llama absurdo al desacuerdo entre nuestro deseo de sentido y el silencio del mundo. Rechaza el suicidio y las falsas esperanzas, y encuentra en la rebeldía un valor común que nos une y que prohíbe matar en nombre de una idea.
 
@@ -70,7 +70,7 @@ La rebeldía tiene un límite, el respeto a la vida ajena. Muchas revoluciones l
 
 No todas las filosofías de la existencia son ateas. **Karl Jaspers** (1883-1969), médico y filósofo alemán, estudió las **situaciones límite**, como la muerte, el sufrimiento, la lucha y la culpa. No podemos evitarlas ni dominarlas, y al enfrentarnos a ellas descubrimos quiénes somos y nos abrimos a algo que nos supera. Dio también mucha importancia a la comunicación, porque nadie llega a ser él mismo sin los demás. Los nazis lo apartaron de la universidad por estar casado con una mujer judía.
 
-El francés **Emmanuel Mounier** (1905-1950) fundó la revista _Esprit_ y el **personalismo** comunitario, una corriente cristiana próxima al existencialismo, pero distinta de él. La **persona** no es un individuo aislado, como quiere el liberalismo, ni una pieza del Estado, como pretenden los totalitarismos. Es un ser único que se realiza al entregarse a los demás. Donde el primer Sartre ve en el otro una amenaza, Mounier ve la condición para ser uno mismo.
+El francés **Emmanuel Mounier** (1905-1950) fundó la revista _Esprit_ y el **personalismo** comunitario, una corriente cristiana próxima al existencialismo, pero distinta de él. La **persona** no es un individuo aislado, como quiere el liberalismo, ni una pieza del Estado, como pretenden los totalitarismos. Es un ser único, que se realiza al entregarse a los demás. Donde el primer Sartre ve en el otro una amenaza, Mounier ve la condición para ser uno mismo.
 
 > Jaspers muestra que las situaciones límite y la comunicación nos revelan nuestra existencia. El personalismo de Mounier defiende a la persona frente al individualismo y al totalitarismo, y la entiende como apertura a los demás.
 
@@ -90,7 +90,7 @@ El francés **Emmanuel Mounier** (1905-1950) fundó la revista _Esprit_ y el **p
 
 El existencialismo sacó la filosofía de las aulas y la llevó a las novelas, los teatros y los periódicos. Recordó que nadie puede vivir en nuestro lugar y que muchas excusas son una forma de cobardía. Beauvoir aplicó sus conceptos a la situación de las mujeres, y Frantz Fanon, a la de los pueblos colonizados.
 
-Las objeciones proceden de lugares distintos. Los marxistas vieron en Sartre un individualismo que olvida las condiciones económicas, y él mismo intentó corregirlo. Heidegger le reprochó que siguiera poniendo al ser humano en el centro de todo. Los estructuralistas, como Lévi-Strauss, sostuvieron que nuestras decisiones dependen de estructuras del lenguaje y de la cultura que no conocemos. Se le ha criticado también que no ofrezca un criterio para distinguir una elección buena de otra mala. Si cada uno inventa sus valores, no queda claro cómo condenar a quien elige con sinceridad la injusticia.
+Las objeciones proceden de lugares distintos. Los marxistas vieron en Sartre un individualismo que olvida las condiciones económicas, y él mismo intentó corregirlo. Heidegger le reprochó que siguiera poniendo al ser humano en el centro de todo. Los estructuralistas, como Lévi-Strauss, sostuvieron que nuestras decisiones dependen de estructuras del lenguaje y de la cultura que no conocemos. Tampoco ofrece, según otra crítica, un criterio para distinguir una elección buena de otra mala: si cada uno inventa sus valores, no queda claro cómo condenar a quien elige con sinceridad la injusticia.
 
 La comparación con **Kant** es útil en este punto. Los dos hacen depender la moral de la libertad y piensan que quien elige debe tener en cuenta a toda la humanidad. Para Kant hay, sin embargo, una ley de la razón que vale para todos, mientras que para Sartre no existe ninguna ley anterior a nuestra decisión.
 

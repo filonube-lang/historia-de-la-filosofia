@@ -20,15 +20,15 @@ La posguerra trajo nuevos problemas y también nuevas esperanzas:
 
 ## La crisis de la razón
 
-La Ilustración había confiado en que el avance de los conocimientos haría a los seres humanos más libres y mejores. Los hechos parecían desmentirla. Un país con grandes científicos, músicos y filósofos había organizado el exterminio con los métodos de una fábrica. A esta pérdida de confianza se le llama **crisis de la razón**, y tiene al menos tres causas:
+La Ilustración había confiado en que el avance de los conocimientos haría a los seres humanos más libres y mejores, pero los hechos parecían desmentirla. Un país con grandes científicos, músicos y filósofos había organizado el exterminio con los métodos de una fábrica. A esta pérdida de confianza se le llama **crisis de la razón**, y tiene al menos tres causas:
 
 - **La experiencia histórica.** La ciencia y la técnica sirven igual para curar que para matar, porque indican los medios y no los fines.
 
 - **La herencia de la sospecha.** Marx, Nietzsche y Freud habían enseñado que detrás de las razones puede haber intereses, afán de poder o deseos ocultos.
 
-- **Los cambios de la ciencia.** La física de Newton se tenía por definitiva. La **teoría de la relatividad** de Einstein mostró que el espacio y el tiempo no son absolutos, y la **mecánica cuántica** introdujo la probabilidad en la explicación de las partículas. Al mismo tiempo, en las matemáticas aparecieron contradicciones inesperadas.
+- **Los cambios de la ciencia.** La física de Newton se tenía por definitiva, pero la **teoría de la relatividad** de Einstein mostró que el espacio y el tiempo no son absolutos. La **mecánica cuántica**, por su parte, introdujo la probabilidad en la explicación de las partículas. Al mismo tiempo, en las matemáticas aparecieron contradicciones inesperadas.
 
-Hablar de crisis no significa que se abandonara la razón. La mayoría de los filósofos quiso comprender qué había fallado y buscar una idea de razón más amplia o más modesta. Unos se dirigieron a la vida y a la experiencia, otros al lenguaje, y otros a la sociedad en la que se piensa.
+Hablar de crisis no significa que se abandonara la razón, porque la mayoría de los filósofos quiso comprender qué había fallado y buscar una idea de razón más amplia o más modesta. Unos se dirigieron a la vida y a la experiencia, otros al lenguaje, y otros a la sociedad en la que se piensa.
 
 > La confianza ilustrada en la razón entró en crisis a causa de las guerras, de la filosofía de la sospecha y de los cambios en la ciencia. Los filósofos trataron de averiguar qué había fallado y de pensar la razón de otro modo.
 
@@ -52,11 +52,11 @@ El **feminismo** atraviesa varias de estas corrientes, y pregunta desde qué pun
 
 ## Dos maneras de hacer filosofía
 
-Suele hablarse de dos tradiciones. La **filosofía analítica** predomina en los países de lengua inglesa. Procede de la lógica, trata los problemas por separado y da mucha importancia a la claridad y a los argumentos. La **filosofía continental**, desarrollada sobre todo en Alemania y en Francia, está más unida a la historia, a la literatura y a la crítica de la sociedad.
+Suele hablarse de dos tradiciones. La **filosofía analítica**, que predomina en los países de lengua inglesa, procede de la lógica, trata los problemas por separado y da mucha importancia a la claridad y a los argumentos. La **filosofía continental**, desarrollada sobre todo en Alemania y en Francia, está más unida a la historia, a la literatura y a la crítica de la sociedad.
 
-La división es útil para empezar, pero no debe exagerarse. Frege y Wittgenstein, a los que se considera fundadores de la analítica, eran alemán y austriaco. Los nombres tampoco son paralelos, ya que uno se refiere a un método y el otro a un lugar. Hay además autores que pertenecen a las dos tradiciones o a ninguna de ellas.
+La división es útil para empezar, pero no debe exagerarse. Frege y Wittgenstein, a los que se considera fundadores de la analítica, eran alemán y austriaco. Los nombres tampoco son paralelos, porque uno se refiere a un método y el otro a un lugar. Hay, además, autores que pertenecen a las dos tradiciones o a ninguna de ellas.
 
-Las dos comparten un interés que caracteriza a todo el siglo, el **lenguaje**. La filosofía antigua había preguntado sobre todo por la realidad, y la moderna por el conocimiento. Muchos filósofos del siglo XX piensan que las palabras no son una simple etiqueta que ponemos a las ideas, puesto que con ellas ordenamos el mundo y nos entendemos con los demás. A este cambio se le ha llamado **giro lingüístico**.
+Las dos comparten un interés que caracteriza a todo el siglo, el **lenguaje**. La filosofía antigua había preguntado sobre todo por la realidad, y la moderna por el conocimiento. Muchos filósofos del siglo XX piensan que las palabras no son una simple etiqueta que ponemos a las ideas, porque con ellas ordenamos el mundo y nos entendemos con los demás. A este cambio se le ha llamado **giro lingüístico**.
 
 El siglo comienza, sin embargo, con otra cuestión. El positivismo había reducido el saber a las ciencias de la naturaleza, y quedaba por explicar aquello que estas no saben medir, como la vida que cada uno vive, la historia y la acción.
 

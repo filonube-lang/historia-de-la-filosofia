@@ -22,9 +22,9 @@ Entre sus obras destacan las siguientes:
 
 ### Los límites de la razón
 
-Zambrano aprendió de Ortega que la razón debe estar unida a la vida, pero pensó que su maestro no había llegado hasta el fondo. La razón vital comprende lo que hacemos y proyectamos. Deja fuera los sueños, la esperanza, el dolor, el amor y todo lo que sentimos sin poder explicarlo con claridad.
+Zambrano aprendió de Ortega que la razón debe estar unida a la vida, pero pensó que su maestro no había llegado hasta el fondo. La razón vital comprende lo que hacemos y proyectamos, pero deja fuera los sueños, la esperanza, el dolor, el amor y todo lo que sentimos sin poder explicarlo con claridad.
 
-La causa está en el origen de la filosofía. Al principio hay una admiración ante las cosas. El filósofo se aparta pronto de ellas, porque quiere reducir su variedad a una unidad que pueda poseer mediante conceptos. Esa conquista tiene un precio, el olvido de lo que cambia y es único. Platón, que había sido poeta, expulsó a los poetas de su ciudad ideal, y la separación se mantuvo desde entonces. El racionalismo moderno la agravó al confiar en una razón que quiere dominarlo todo, y que fracasó en las guerras del siglo XX.
+La causa está en el origen de la filosofía. Al principio hay una admiración ante las cosas, pero el filósofo se aparta pronto de ellas, porque quiere reducir su variedad a una unidad que pueda poseer mediante conceptos. Esa conquista tiene un precio: el olvido de lo que cambia y es único. Platón, que había sido poeta, expulsó a los poetas de su ciudad ideal, y la separación se mantuvo desde entonces. El racionalismo moderno la agravó al confiar en una razón que quiere dominarlo todo, y que fracasó en las guerras del siglo XX.
 
 ### Filosofía y poesía
 
@@ -46,7 +46,7 @@ El ser humano se siente, desde el principio, rodeado por algo misterioso que lo 
 
 La filosofía dio un paso más y transformó a los dioses en una idea, como hicieron los griegos al buscar el principio de todas las cosas. El cristianismo pensó después un Dios que se hace hombre. La época moderna ha querido prescindir de Él, y el ser humano ha intentado ocupar su lugar.
 
-Zambrano no se alegra de esta situación ni pide un regreso al pasado. Advierte de un peligro. Lo que negamos no desaparece, y cuando falta lo divino se convierten en dioses la historia, el Estado o el futuro, a los que se sacrifican personas reales. La **muerte de Dios** que anunció Nietzsche no nos libera, por tanto, de la necesidad de relacionarnos con lo que nos supera.
+Zambrano no se alegra de esta situación ni pide un regreso al pasado. Advierte de un peligro: lo que negamos no desaparece, y cuando falta lo divino se convierten en dioses la historia, el Estado o el futuro, a los que se sacrifican personas reales. La **muerte de Dios** que anunció Nietzsche no nos libera, por tanto, de la necesidad de relacionarnos con lo que nos supera.
 
 > Lo sagrado es el fondo misterioso de la realidad, y lo divino, la forma que le damos. Cuando se niega, el ser humano adora en su lugar a la historia o al Estado y les ofrece víctimas.
 
@@ -56,17 +56,17 @@ Zambrano no se alegra de esta situación ni pide un regreso al pasado. Advierte 
 
 La historia ha funcionado hasta ahora, según Zambrano, como un **sacrificio**. Unos pocos se han elevado a la categoría de ídolos, y otros han sido sus víctimas. Los totalitarismos del siglo XX llevaron este esquema hasta el extremo, en nombre de una raza o de una sociedad futura.
 
-La historia puede dejar de ser trágica si los seres humanos toman conciencia de que la hacen ellos. No basta para eso con cambiar de gobierno. Es necesario que cada uno se reconozca, a sí mismo y a los demás, como **persona**.
+La historia puede dejar de ser trágica si los seres humanos toman conciencia de que la hacen ellos. Para eso no basta con cambiar de gobierno, sino que es necesario que cada uno se reconozca, a sí mismo y a los demás, como **persona**.
 
 ### La persona
 
-El **individuo** forma parte de un grupo y se define por oposición a los otros. La persona es más, porque tiene un interior propio, una soledad en la que puede decidir, y no se reduce al papel que representa en la sociedad. No nace terminada, y se va haciendo a lo largo del tiempo.
+El **individuo** forma parte de un grupo y se define por oposición a los otros. La persona es más, porque tiene un interior propio, una soledad en la que puede decidir, y no se reduce al papel que representa en la sociedad. No nace terminada, sino que se va haciendo a lo largo del tiempo.
 
 La **democracia** es la sociedad en la que no solo está permitido ser persona, sino que se exige serlo. No consiste en que todos sean iguales de la misma manera, como los soldados de un desfile. Zambrano la compara con la música, en la que las voces diferentes forman un orden común. Por eso ha de respetar los distintos ritmos, y no puede ser solo el gobierno de una mayoría.
 
 ### El exilio
 
-El exilio fue para ella más que una desgracia personal. El **exiliado** ha perdido su casa, su lugar en la sociedad y su futuro previsto. Al quedarse sin nada descubre algo que los demás no ven, que nadie tiene del todo asegurado su sitio en el mundo. Conserva además una memoria que su país ha querido borrar. Al final de su vida escribió que amaba su exilio, porque se había convertido en su patria.
+El exilio fue para ella más que una desgracia personal. El **exiliado** ha perdido su casa, su lugar en la sociedad y su futuro previsto. Al quedarse sin nada, descubre algo que los demás no ven: que nadie tiene del todo asegurado su sitio en el mundo. Conserva además una memoria que su país ha querido borrar. Al final de su vida escribió que amaba su exilio, porque se había convertido en su patria.
 
 > La historia ha exigido víctimas, y solo dejará de hacerlo si cada uno es reconocido como persona. La democracia es el orden en el que se exige serlo, y el exiliado muestra la fragilidad que compartimos todos.
 

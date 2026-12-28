@@ -4,7 +4,7 @@
 
 Tomás de Aquino nació hacia 1225 en el castillo de Roccasecca, entre Roma y Nápoles. Su familia era noble y tenía al menos nueve hijos, de los que él era el menor. A los cinco años lo llevaron al monasterio benedictino de Montecassino, donde sus padres esperaban que llegara a ser abad.
 
-Continuó sus estudios en Nápoles, y allí conoció a los dominicos, una orden recién fundada que se dedicaba a la predicación y al estudio. Cuando decidió unirse a ellos, a los diecinueve años, su familia se opuso y lo retuvo alrededor de un año, hasta que cedió y Tomás pudo marcharse a París.
+Continuó sus estudios en Nápoles, donde conoció a los dominicos, una orden recién fundada que se dedicaba a la predicación y al estudio. Cuando decidió unirse a ellos, a los diecinueve años, su familia se opuso y lo retuvo alrededor de un año, hasta que cedió y Tomás pudo marcharse a París.
 
 Estudió después en Colonia con **Alberto Magno**, uno de los primeros filósofos cristianos que utilizaron a fondo la obra de Aristóteles. En 1252 volvió a París, donde se doctoró y fue profesor de teología. Pasó casi toda la década siguiente en Italia, y en 1268 regresó a París en medio de un fuerte debate sobre Aristóteles.
 
@@ -12,7 +12,7 @@ En 1273 dejó de escribir. Según el testimonio de sus compañeros, dijo que tod
 
 Sus obras más importantes son estas:
 
-- _El ser y la esencia_. Es un tratado breve de juventud, en el que expone los conceptos principales de su metafísica.
+- _El ser y la esencia_. Tratado breve de juventud, en el que expone los conceptos principales de su metafísica.
 
 - _Suma contra los gentiles_. Defiende las verdades cristianas, en su mayor parte con argumentos que puede aceptar también quien no comparte la fe.
 
@@ -24,13 +24,13 @@ Sus obras más importantes son estas:
 
 ## Fe y razón
 
-En los siglos XII y XIII se tradujeron al latín casi todas las obras de Aristóteles, que el Occidente cristiano había perdido, junto con los comentarios de Avicena y de Averroes. Ofrecían una explicación completa del mundo basada solo en la razón, y algunas de sus tesis chocaban con la fe. Aristóteles afirmaba que el mundo es eterno, y su Dios no lo había creado ni se ocupaba de él.
+En los siglos XII y XIII se tradujeron al latín casi todas las obras de Aristóteles, que el Occidente cristiano había perdido, junto con los comentarios de Avicena y de Averroes. Ofrecían una explicación completa del mundo basada solo en la razón, pero algunas de sus tesis chocaban con la fe, porque Aristóteles afirmaba que el mundo es eterno, y su Dios no lo había creado ni se ocupaba de él.
 
 Ante esta dificultad hubo dos posturas extremas. Algunos teólogos, fieles a la tradición de Agustín, desconfiaban de Aristóteles, y ya en 1210 se había prohibido en París enseñar su filosofía de la naturaleza. Los llamados **averroístas latinos**, en cambio, lo seguían también en los puntos que parecían contrarios a la fe. Tomás pensaba que se podía aceptar lo que Aristóteles había demostrado sin dejar de ser cristiano, pero para ello había que aclarar qué relación tienen la fe y la razón.
 
 ### Dos fuentes de conocimiento
 
-La **razón** parte de lo que conocemos por los sentidos y avanza mediante demostraciones, mientras que la **fe** acepta lo que Dios ha revelado, aunque no pueda demostrarse. La filosofía se sirve solo de la primera y la teología parte de la segunda, de modo que son saberes distintos. Aun así, tienen algunas verdades en común, y por eso Tomás distingue tres clases:
+La **razón** parte de lo que conocemos por los sentidos y avanza mediante demostraciones, mientras que la **fe** acepta lo que Dios ha revelado, aunque no pueda demostrarse. La filosofía se sirve solo de la primera y la teología parte de la segunda, así que son saberes distintos, aunque tienen algunas verdades en común, y por eso Tomás distingue tres clases:
 
 - **Verdades de razón.** Se conocen solo con la razón, como las que estudian las ciencias de la naturaleza.
 
@@ -44,7 +44,7 @@ Aunque los preámbulos estén al alcance de la razón, Tomás considera convenie
 
 La fe y la razón no pueden contradecirse, porque las dos proceden de Dios y la verdad es una sola. Cuando parece que se oponen, o bien hay un error en el razonamiento, o bien se ha interpretado mal lo revelado.
 
-Además, se ayudan. La fe advierte a la razón de que puede haberse equivocado, y la razón ofrece a la teología orden, argumentos y respuestas a las objeciones. Tomás expresa esta relación con una frase muy conocida: «la gracia no destruye la naturaleza, sino que la perfecciona» (I, q. 1, a. 8).
+Además, se ayudan: la fe advierte a la razón de que puede haberse equivocado, y la razón ofrece a la teología orden, argumentos y respuestas a las objeciones. Tomás expresa esta relación con una frase muy conocida: «la gracia no destruye la naturaleza, sino que la perfecciona» (I, q. 1, a. 8).
 
 El método con el que trabaja es el de la **escolástica**, la filosofía que se enseñaba en las escuelas y universidades medievales. Cada artículo de la _Suma_ plantea una pregunta, expone las razones contrarias, da una solución y contesta una por una a las objeciones.
 
@@ -52,7 +52,7 @@ El método con el que trabaja es el de la **escolástica**, la filosofía que se
 
 ## Metafísica
 
-Si la razón tiene un campo propio, puede estudiar la realidad con sus propios medios. Tomás utiliza los conceptos de Aristóteles, como sustancia y accidentes, materia y forma, potencia y acto. Necesita, sin embargo, explicar algo que Aristóteles no se había planteado, que el mundo ha sido creado y podría no haber existido.
+Si la razón tiene un campo propio, puede estudiar la realidad con sus propios medios. Tomás utiliza los conceptos de Aristóteles, como sustancia y accidentes, materia y forma, potencia y acto. Necesita, sin embargo, explicar algo que Aristóteles no se había planteado: que el mundo ha sido creado y podría no haber existido.
 
 ### Esencia y existencia
 
@@ -86,13 +86,13 @@ Las criaturas se parecen a Dios en distinta medida, y forman una escala según s
 
 ### El lenguaje sobre Dios
 
-Como Dios supera todo lo que conocemos, cabe dudar de que nuestras palabras puedan referirse a él, y a esta dificultad responde Tomás con la teoría de la **analogía** (I, q. 13, a. 5). Al decir que una persona es buena y que Dios es bueno, no usamos la palabra con el mismo significado, pero tampoco con dos significados sin relación. Hay una semejanza, porque la bondad de las criaturas procede de la de Dios, aunque en él se da de un modo infinitamente superior.
+Como Dios supera todo lo que conocemos, podemos dudar de que nuestras palabras se refieran realmente a él. Tomás responde a esta dificultad con la teoría de la **analogía** (I, q. 13, a. 5). Al decir que una persona es buena y que Dios es bueno, no usamos la palabra con el mismo significado, pero tampoco con dos significados sin relación. Hay una semejanza, porque la bondad de las criaturas procede de la de Dios, aunque en él se da de un modo infinitamente superior.
 
 > En las criaturas la esencia es distinta de la existencia, que reciben de Dios en cada momento, mientras que en Dios las dos coinciden. La razón puede demostrar que el mundo depende de él, pero no que tuviera un comienzo.
 
 ## La existencia de Dios
 
-Toda esta metafísica supone que Dios existe, y Tomás considera que la razón puede demostrarlo. Lo primero es decidir qué clase de demostración sirve.
+Toda esta metafísica supone que Dios existe, y Tomás considera que la razón puede demostrarlo. Pero antes hay que decidir qué clase de demostración sirve.
 
 ### El punto de partida
 
@@ -122,7 +122,7 @@ En las vías se reconocen distintas influencias. La del movimiento procede de Ar
 
 ## Teoría del conocimiento
 
-Las vías empiezan por la experiencia porque, según Tomás, todo nuestro conocimiento empieza en ella. Rechaza que tengamos ideas innatas y sigue a Aristóteles al comparar el entendimiento con una tablilla en la que todavía no hay nada escrito.
+Las vías empiezan por la experiencia porque, según Tomás, todo nuestro conocimiento empieza en ella. No admite que tengamos ideas innatas y, como Aristóteles, compara el entendimiento con una tablilla en la que todavía no hay nada escrito.
 
 ### La abstracción
 
@@ -152,7 +152,7 @@ El conocimiento muestra que el ser humano pertenece a dos mundos, porque necesit
 
 ### La unión de alma y cuerpo
 
-Tomás acepta la solución de Aristóteles, para quien el alma es la forma del cuerpo y los dos constituyen una sola sustancia. Rechaza así la concepción platónica, en la que el alma utiliza el cuerpo desde fuera. Quien siente, piensa y actúa es la persona entera, y por eso no puede decirse que el ser humano sea solo su alma (I, q. 75, a. 4).
+Tomás acepta la solución de Aristóteles, para quien el alma es la forma del cuerpo y los dos constituyen una sola sustancia. Rechaza así la concepción platónica, en la que el alma utiliza el cuerpo desde fuera. Es la persona entera quien siente, piensa y actúa, y por eso no puede decirse que el ser humano sea solo su alma (I, q. 75, a. 4).
 
 Cada persona tiene una única alma, que realiza todas las funciones de la vida, desde la nutrición hasta el pensamiento. En este punto se apartaba de otros teólogos, que admitían varias formas en un mismo cuerpo.
 
@@ -176,7 +176,7 @@ Como el ser humano es libre, tiene que saber hacia dónde dirigir sus actos. La 
 
 ### La felicidad
 
-Tomás acepta que todas las acciones se dirigen a un fin y que el fin último es la felicidad. Ningún bien creado puede colmarla, porque nuestro deseo de conocer y de amar siempre va más allá. Distingue, por ello, dos clases:
+Tomás acepta que todas las acciones se dirigen a un fin y que el fin último es la felicidad. Sin embargo, ningún bien creado puede colmarla, porque nuestro deseo de conocer y de amar siempre va más allá. Distingue, por ello, dos clases:
 
 - **Felicidad imperfecta.** Es la que podemos alcanzar en esta vida mediante la virtud y el conocimiento.
 
@@ -226,7 +226,7 @@ El Estado es autónomo en los asuntos de este mundo, pero debe subordinarse a la
 
 ## Valoración e influencia
 
-Tomás logró unir el pensamiento de Aristóteles y el cristianismo sin confundir la filosofía con la teología. Al reconocer que la razón puede conocer el mundo por sí misma, dio a la filosofía un campo propio. La teología sigue estando, no obstante, por encima, porque en caso de conflicto es la razón la que tiene que revisar sus argumentos.
+Tomás logró unir el pensamiento de Aristóteles y el cristianismo sin confundir la filosofía con la teología. Al reconocer que la razón puede conocer el mundo por sí misma, dio a la filosofía un campo propio. Aun así, la teología sigue estando por encima, porque en caso de conflicto es la razón la que tiene que revisar sus argumentos.
 
 Al principio sus ideas encontraron mucha resistencia. En 1277, tres años después de su muerte, el obispo de París condenó 219 tesis, y varias de ellas afectaban a la filosofía de Tomás. Con el tiempo se convirtió en el autor principal del pensamiento católico, y su influencia continúa en el **tomismo**.
 

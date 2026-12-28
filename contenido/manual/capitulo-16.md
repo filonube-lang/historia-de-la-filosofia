@@ -2,7 +2,7 @@
 
 ## Una época de cambios
 
-El **Renacimiento** es el movimiento cultural que nació en las ciudades italianas en el siglo XIV y se extendió por Europa durante los dos siguientes. Sus protagonistas creían que con ellos renacía la cultura de Grecia y de Roma, después de una larga época oscura a la que llamaron Edad Media. Esta idea era exagerada, pues los medievales nunca dejaron de leer a los antiguos, pero muestra que tenían conciencia de vivir en un tiempo nuevo.
+El **Renacimiento** es el movimiento cultural que nació en las ciudades italianas en el siglo XIV y se extendió por Europa durante los dos siguientes. Sus protagonistas creían que con ellos renacía la cultura de Grecia y de Roma, después de una larga época oscura a la que llamaron Edad Media. La idea era exagerada, pues en la Edad Media nunca se dejó de leer a los antiguos, pero muestra que tenían conciencia de vivir en un tiempo nuevo.
 
 Varios hechos cambiaron la vida y el pensamiento de los europeos:
 
@@ -28,7 +28,7 @@ Petrarca, en el siglo XIV, fue uno de los primeros. Después, Marsilio Ficino tr
 
 **Pico** (1463-1494) reunió novecientas tesis de filosofías y religiones distintas para discutirlas en público en Roma, porque creía que todas contenían una parte de la verdad. El papa prohibió el debate, y solo quedó el discurso que debía abrirlo, titulado más tarde _Sobre la dignidad del hombre_.
 
-Según cuenta en él, Dios dio a cada criatura una naturaleza fija, salvo al ser humano, que puede elegir la suya. Es capaz de rebajarse hasta vivir como los animales o de elevarse hasta parecerse a los ángeles. Su **dignidad** se encuentra en esa libertad para hacerse a sí mismo.
+Según cuenta en él, Dios dio a cada criatura una naturaleza fija, salvo al ser humano, que puede elegir la suya. Es capaz de rebajarse hasta vivir como los animales o de elevarse hasta parecerse a los ángeles. En esa libertad para hacerse a sí mismo está su **dignidad**.
 
 ### Erasmo de Rotterdam
 
@@ -50,7 +50,7 @@ La crítica de los humanistas a la Iglesia preparó el terreno para una ruptura 
 
 La inició **Martín Lutero** (1483-1546), un fraile agustino y profesor de la Universidad de Wittenberg. En 1517 hizo públicas noventa y cinco tesis contra la venta de indulgencias, con las que se prometía reducir, a cambio de dinero, el castigo por los pecados. El conflicto creció hasta su excomunión, en 1521. Sus ideas principales son tres:
 
-- **La salvación por la fe.** El ser humano no puede ganarse la salvación con sus obras. Es un regalo de Dios, que se recibe por la fe.
+- **La salvación por la fe.** El ser humano no puede ganarse la salvación con sus obras, porque es un regalo de Dios que se recibe por la fe.
 
 - **La autoridad de la _Biblia_.** Solo ella contiene la palabra de Dios, por encima del papa y de los concilios. Lutero la tradujo al alemán para que pudieran leerla quienes no sabían latín.
 
@@ -70,11 +70,11 @@ La Iglesia católica respondió en el Concilio de Trento, que corrigió abusos y
 
 **Michel de Montaigne** (1533-1592) vivió en Francia durante las guerras entre católicos y protestantes. Fue magistrado y alcalde de Burdeos, y se retiró a su castillo para escribir los _Ensayos_, la obra que dio nombre a este género. En ella examina toda clase de asuntos a partir de su propia experiencia, sin intención de construir un sistema.
 
-Las novedades de su siglo le llevaron a desconfiar de las certezas. Los sabios se contradicen, las costumbres cambian de un país a otro y los sentidos nos engañan. Montaigne recuperó los argumentos de los escépticos griegos y tomó como lema una pregunta, «¿qué sé yo?». Su **escepticismo** no lleva a la desesperación, sino a la modestia y a la tolerancia, porque quien conoce sus límites no mata a otro por una opinión.
+Las novedades de su siglo lo llevaron a desconfiar de las certezas, porque los sabios se contradicen, las costumbres cambian de un país a otro y los sentidos nos engañan. Montaigne recuperó los argumentos de los escépticos griegos y tomó como lema una pregunta, «¿qué sé yo?». Su **escepticismo** no lleva a la desesperación, sino a la modestia y a la tolerancia, porque quien conoce sus límites no mata a otro por una opinión.
 
 En el ensayo «De los caníbales» habla de los pueblos de América y observa que llamamos barbarie a lo que no es costumbre nuestra. Los europeos, que torturaban a sus vecinos por motivos religiosos, no tenían derecho a creerse superiores.
 
-A finales del siglo XVI se habían puesto en duda la autoridad de la Iglesia, la de Aristóteles y hasta la imagen del universo. Hacía falta un fundamento nuevo, tanto para la política como para el conocimiento. Maquiavelo ya había cambiado la manera de estudiar el poder, la nueva ciencia cambiaría la de estudiar la naturaleza, y Descartes, buen lector de Montaigne, intentaría encontrar una verdad que resistiera todas las dudas.
+A finales del siglo XVI se habían puesto en duda la autoridad de la Iglesia, la de Aristóteles y hasta la imagen del universo. Hacía falta, por tanto, un fundamento nuevo, tanto para la política como para el conocimiento. Maquiavelo ya había cambiado la manera de estudiar el poder, la nueva ciencia cambiaría la de estudiar la naturaleza, y Descartes, buen lector de Montaigne, intentaría encontrar una verdad que resistiera todas las dudas.
 
 > Montaigne recuperó el escepticismo antiguo en una Europa dividida por la religión. Reconocer los límites de nuestro conocimiento nos hace más tolerantes, pero dejaba pendiente la búsqueda de una nueva certeza.
 

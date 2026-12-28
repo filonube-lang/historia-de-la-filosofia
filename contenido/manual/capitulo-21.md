@@ -8,7 +8,7 @@ Entre 1672 y 1676 vivió en París, donde se puso al día en matemáticas y desc
 
 En Hannover pasó el resto de su vida como bibliotecario, historiador y consejero de los duques. Se interesó por casi todo, desde la lógica, la geología y las lenguas hasta la construcción de una máquina de calcular, y trató de reconciliar a católicos y protestantes. Murió en 1716, cuando ya había perdido el favor de la corte.
 
-No dejó una obra que reúna todo su sistema. La mayor parte de sus ideas se encuentra en cartas y escritos breves, como el **_Discurso de metafísica_** (1686) y la **_Monadología_** (1714). En vida publicó un solo libro extenso de filosofía, la **_Teodicea_** (1710). Los **_Nuevos ensayos sobre el entendimiento humano_**, en los que discute a Locke, aparecieron muchos años después de su muerte.
+No dejó una obra que reúna todo su sistema, y la mayor parte de sus ideas se encuentra en cartas y escritos breves, como el **_Discurso de metafísica_** (1686) y la **_Monadología_** (1714). En vida publicó un solo libro extenso de filosofía, la **_Teodicea_** (1710). Los **_Nuevos ensayos sobre el entendimiento humano_**, en los que discute a Locke, aparecieron muchos años después de su muerte.
 
 > Leibniz fue matemático, diplomático y filósofo, y sirvió durante cuarenta años a los duques de Hannover. Expuso su sistema en textos breves, entre los que destaca la _Monadología_.
 
@@ -16,9 +16,9 @@ No dejó una obra que reúna todo su sistema. La mayor parte de sus ideas se enc
 
 ### La sustancia es actividad
 
-Descartes había dicho que la esencia de los cuerpos es la extensión, es decir, ocupar un espacio. A Leibniz no le convence, porque la extensión no explica por qué los cuerpos se mueven y ofrecen resistencia. Tampoco explica su unidad. Todo lo extenso puede dividirse en partes, y estas en otras, de modo que un cuerpo se parece a un montón de piedras o a un rebaño, que llamamos uno aunque se componga de muchos.
+Descartes había dicho que la esencia de los cuerpos es la extensión, es decir, ocupar un espacio. A Leibniz no le convence, porque la extensión no explica por qué los cuerpos se mueven y ofrecen resistencia. Tampoco explica su unidad, ya que todo lo extenso puede dividirse en partes, y estas en otras. Un cuerpo se parece, por eso, a un montón de piedras o a un rebaño, que llamamos uno aunque se componga de muchos.
 
-Si hay cosas compuestas, tiene que haber elementos simples que las formen, y no pueden ser materiales, ya que entonces volverían a dividirse. Leibniz los llama **mónadas**, una palabra que viene del griego y significa «unidad». Son sustancias simples, sin partes ni extensión, cuya naturaleza consiste en actuar. Existe un número infinito de ellas, y por eso su doctrina recibe el nombre de **pluralismo**.
+Si hay cosas compuestas, tiene que haber elementos simples que las formen, y no pueden ser materiales, porque entonces volverían a dividirse. Leibniz los llama **mónadas**, una palabra que viene del griego y significa «unidad». Son sustancias simples, sin partes ni extensión, cuya naturaleza consiste en actuar. Existe un número infinito de ellas, y por eso su doctrina recibe el nombre de **pluralismo**.
 
 Las mónadas se parecen más a un alma que a un átomo. Tienen dos clases de actividad:
 
@@ -26,7 +26,7 @@ Las mónadas se parecen más a un alma que a un átomo. Tienen dos clases de act
 
 - **La apetición** es la tendencia que la lleva a pasar de una percepción a otra.
 
-Cada mónada representa el universo entero desde su propio punto de vista, y Leibniz la llama por eso un espejo vivo del universo. Ocurre como con una ciudad, que parece distinta según el lugar desde el que se mira, aunque es siempre la misma.
+Cada mónada representa el universo entero desde su propio punto de vista, y por eso Leibniz la llama un espejo vivo del universo. Ocurre como con una ciudad, que parece distinta según el lugar desde el que se mira, aunque es siempre la misma.
 
 ### Los grados de las mónadas
 
@@ -46,9 +46,9 @@ La respuesta es la **armonía preestablecida**. Al crear las mónadas, Dios las 
 
 ### Las ideas innatas
 
-Si la mónada no tiene ventanas, todo su conocimiento ha de surgir de ella misma. Leibniz defiende, por tanto, las ideas innatas, pero corrige la versión de Descartes. Locke había objetado que los niños no conocen los principios de la lógica, como deberían si hubieran nacido con ellos. Leibniz responde que las ideas no están en la mente ya terminadas, sino como disposiciones que la experiencia ayuda a despertar. Esta posición se llama **innatismo virtual**.
+Si la mónada no tiene ventanas, todo su conocimiento ha de surgir de ella misma. Leibniz defiende, por tanto, las ideas innatas, aunque corrige la versión de Descartes. Locke había objetado que los niños no conocen los principios de la lógica, como deberían si hubieran nacido con ellos. Leibniz responde que las ideas no están en la mente ya terminadas, sino como disposiciones que la experiencia ayuda a despertar. Esta posición se llama **innatismo virtual**.
 
-La mente no es una hoja en blanco. Se parece más a un bloque de mármol cuyas vetas dibujan ya la figura de una estatua, aunque haga falta trabajo para sacarla a la luz. Los empiristas decían que no hay nada en el entendimiento que no haya estado antes en los sentidos, y Leibniz añade que hay una excepción, el entendimiento mismo.
+La mente no es una hoja en blanco, sino que se parece más a un bloque de mármol cuyas vetas dibujan ya la figura de una estatua, aunque haga falta trabajo para sacarla a la luz. Los empiristas decían que no hay nada en el entendimiento que no haya estado antes en los sentidos, y Leibniz añade que hay una excepción, el entendimiento mismo.
 
 ### Dos principios y dos clases de verdades
 
@@ -58,7 +58,7 @@ Todos nuestros razonamientos se apoyan en dos grandes principios. El **principio
 
 - **Las verdades de hecho** son contingentes, porque su contrario es posible. Que César cruzó el Rubicón es verdad, pero no habría sido contradictorio que no lo hiciera. Los seres humanos las conocemos por la experiencia.
 
-Leibniz va, sin embargo, más lejos. En toda proposición verdadera, el predicado está contenido en el concepto del sujeto. Quien conociera por completo el concepto de César sabría que en él se incluye haber cruzado el Rubicón. Nosotros no podemos realizar ese análisis, que sería infinito, y solo Dios ve de una vez la razón de cada hecho.
+Leibniz va, sin embargo, más lejos, y sostiene que en toda proposición verdadera el predicado está contenido en el concepto del sujeto. Quien conociera por completo el concepto de César sabría que en él se incluye haber cruzado el Rubicón. Nosotros no podemos realizar ese análisis, que sería infinito, y solo Dios ve de una vez la razón de cada hecho.
 
 > Las ideas innatas son disposiciones que la experiencia despierta. Las verdades de razón se basan en el principio de contradicción y son necesarias; las de hecho se basan en el de razón suficiente y son contingentes.
 
@@ -78,7 +78,7 @@ El optimismo parece chocar con lo que vemos cada día. La _Teodicea_ intenta mos
 
 - **El mal moral** es el pecado. Dios no lo quiere, pero lo permite, porque un mundo con seres libres es mejor que uno sin ellos.
 
-Leibniz no dice que todo sea bueno. Sostiene que cualquier otro mundo habría sido, en conjunto, peor, aunque nosotros solo vemos una parte y no podamos comprobarlo. Una sombra en un cuadro puede parecer una mancha si se mira de cerca, y ser necesaria para la belleza del conjunto.
+Leibniz no dice que todo sea bueno, sino que cualquier otro mundo habría sido, en conjunto, peor, aunque nosotros solo vemos una parte y no podamos comprobarlo. Una sombra en un cuadro puede parecer una mancha si se mira de cerca, y ser necesaria para la belleza del conjunto.
 
 ### La libertad
 
@@ -88,7 +88,7 @@ Leibniz quería evitar el determinismo de Spinoza, para quien todo es necesario.
 
 ## Valoración e influencia
 
-Los tres grandes racionalistas parten de la misma pregunta, qué es una sustancia, y dan respuestas distintas. Para Descartes hay tres clases de sustancias, para Spinoza hay una sola, y para Leibniz existen infinitas. Los tres confían en que la razón puede conocer la estructura de la realidad, y los tres necesitan a Dios para garantizar su orden.
+Los tres grandes racionalistas parten de la misma pregunta, qué es una sustancia, y dan respuestas distintas: para Descartes hay tres clases de sustancias, para Spinoza hay una sola, y para Leibniz existen infinitas. Los tres confían en que la razón puede conocer la estructura de la realidad, y los tres necesitan a Dios para garantizar su orden.
 
 Su discípulo Christian Wolff convirtió estas ideas en un sistema que dominó las universidades alemanas y en el que se formó Kant. La distinción entre verdades de razón y de hecho reaparece en Hume, que habla de relaciones de ideas y cuestiones de hecho, y en los juicios analíticos y sintéticos de Kant. Leibniz soñó además con un lenguaje de símbolos que permitiera resolver las discusiones mediante el cálculo, y por eso se le considera un antecesor de la lógica moderna y de la informática.
 

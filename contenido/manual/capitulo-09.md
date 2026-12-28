@@ -2,11 +2,11 @@
 
 ## Una religión nueva en el mundo romano
 
-El cristianismo nació en Judea, una provincia del Imperio romano, a partir de la predicación de Jesús de Nazaret, que fue crucificado hacia el año 30. Sus primeros seguidores eran judíos, pero Pablo de Tarso llevó el mensaje a las ciudades de lengua griega y lo dirigió a todos los pueblos. Los cristianos anunciaban una salvación abierta a cualquier persona, y no una teoría filosófica.
+El cristianismo nació en Judea, una provincia del Imperio romano, a partir de la predicación de Jesús de Nazaret, que fue crucificado hacia el año 30. Sus primeros seguidores eran judíos, pero Pablo de Tarso llevó el mensaje a las ciudades de lengua griega y lo dirigió a todos los pueblos. Lo que anunciaban los cristianos era una salvación abierta a cualquier persona, y no una teoría filosófica.
 
 El encuentro con la filosofía fue, sin embargo, inevitable, porque las personas cultas a las que se dirigían se habían educado en ella. Los _Hechos de los Apóstoles_ cuentan que Pablo habló en Atenas ante filósofos epicúreos y estoicos. Lo escucharon con curiosidad hasta que mencionó la resurrección de los muertos, y entonces algunos se burlaron de él (17, 16-34).
 
-Los cristianos se negaban a dar culto a los dioses de Roma y al emperador, y por ello sufrieron persecuciones en distintos momentos. La situación cambió en el siglo IV. En el año 313, el Edicto de Milán les concedió libertad religiosa, y en el 380 el emperador Teodosio convirtió el cristianismo en la religión oficial. En menos de cien años pasó de ser perseguido a contar con el apoyo del poder.
+Los cristianos se negaban a dar culto a los dioses de Roma y al emperador, y por ello sufrieron persecuciones en distintos momentos. La situación cambió en el siglo IV: en el año 313, el Edicto de Milán les concedió libertad religiosa, y en el 380 el emperador Teodosio convirtió el cristianismo en la religión oficial. En menos de cien años pasó de ser perseguido a contar con el apoyo del poder.
 
 > El cristianismo nació en Judea y se extendió por un mundo educado en la filosofía griega. Fue perseguido hasta comienzos del siglo IV y se convirtió en la religión oficial del Imperio en el año 380.
 
@@ -40,7 +40,7 @@ Había también novedades que chocaban con la mentalidad griega:
 
 Estas coincidencias y diferencias plantearon una cuestión que recorre toda la Edad Media. La **fe** es la aceptación de lo que Dios ha revelado, y la **razón**, la capacidad de conocer por nosotros mismos mediante argumentos. El problema consiste en saber si ambas se ayudan, se estorban o pertenecen a terrenos distintos.
 
-Quienes primero lo afrontaron fueron los **apologistas**, autores de los siglos II y III que defendieron el cristianismo de las acusaciones de sus adversarios. Con ellos empieza la **patrística**, el pensamiento de los Padres de la Iglesia. Sus respuestas no coincidieron.
+Los primeros en afrontarlo fueron los **apologistas**, autores de los siglos II y III que defendieron el cristianismo de las acusaciones de sus adversarios. Con ellos empieza la **patrística**, el pensamiento de los Padres de la Iglesia, aunque sus respuestas no coincidieron.
 
 ### Justino, la razón repartida entre todos
 
@@ -78,7 +78,7 @@ El último emperador romano de Occidente fue depuesto en el año 476. En los rei
 
 **Boecio** (hacia 480-524), un noble romano que llegó a ser ministro del rey ostrogodo Teodorico, se propuso traducir al latín y comentar las obras de Platón y Aristóteles. Solo pudo completar una parte de la lógica aristotélica, pero durante siglos fue casi lo único que se conoció de Aristóteles en Occidente. Al comentar a Porfirio, transmitió además la pregunta sobre la realidad de los conceptos generales, que ocuparía a los filósofos medievales.
 
-Acusado de traición, escribió en prisión _La consolación de la filosofía_ antes de ser ejecutado. En ella, la Filosofía se le aparece como una mujer y le recuerda que la fortuna cambia siempre. La felicidad verdadera no está, por tanto, en la riqueza ni en el poder, sino en Dios, que es el bien supremo. El libro explica también cómo puede ser compatible nuestra libertad con el conocimiento que Dios tiene del futuro. Dios no ve las cosas antes de que ocurran, sino que lo contempla todo en un presente eterno.
+Acusado de traición, escribió en prisión _La consolación de la filosofía_ antes de ser ejecutado. En ella, la Filosofía se le aparece como una mujer y le recuerda que la fortuna cambia siempre. La felicidad verdadera no está, por tanto, en la riqueza ni en el poder, sino en Dios, que es el bien supremo. El libro explica también cómo puede ser compatible nuestra libertad con el conocimiento que Dios tiene del futuro, porque Dios no ve las cosas antes de que ocurran, sino que lo contempla todo en un presente eterno.
 
 Aunque Boecio era cristiano, en esta obra no menciona a Cristo y razona solo como filósofo. Representa así una forma de unir las dos tradiciones, en la que cada una conserva su propio camino. Un siglo antes, Agustín de Hipona había dado la respuesta que más influyó en la Edad Media, y a él se dedica el capítulo siguiente.
 

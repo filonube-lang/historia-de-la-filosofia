@@ -10,7 +10,7 @@ En los países islámicos vivían también comunidades judías, que compartían 
 
 ### Problemas comunes
 
-Musulmanes, judíos y cristianos creen en un único Dios que ha creado el mundo y se ha revelado en un libro. La filosofía de Aristóteles les planteaba por eso las mismas dificultades:
+Musulmanes, judíos y cristianos creen en un único Dios que ha creado el mundo y se ha revelado en un libro. Por eso la filosofía de Aristóteles les planteaba las mismas dificultades:
 
 - **La fe y la razón.** Había que saber si la filosofía es compatible con la revelación.
 
@@ -30,9 +30,9 @@ Su aportación más importante a la metafísica consiste en distinguir dos aspec
 
 - **El ser posible** o contingente. Puede existir o no existir, y necesita una causa que le dé la existencia. Así son todas las cosas del mundo.
 
-- **El ser necesario.** Existe por sí mismo y no puede no existir. Es Dios.
+- **El ser necesario.** Es Dios, que existe por sí mismo y no puede no existir.
 
-Esta distinción permite demostrar que Dios existe. Si todo fuera posible, nada tendría en sí mismo la razón de su existencia, y ha de haber, por tanto, un ser necesario del que dependa lo demás. Tomás de Aquino recogerá estas ideas en su metafísica y en una de sus vías.
+Esta distinción permite demostrar que Dios existe. Si todo fuera posible, nada tendría en sí mismo la razón de su existencia. Tiene que haber, por tanto, un ser necesario del que dependa lo demás. Tomás de Aquino recogerá estas ideas en su metafísica y en una de sus vías.
 
 ### El mundo y el alma
 
@@ -46,7 +46,7 @@ Defiende también que el alma es distinta del cuerpo y sobrevive a él. Para mos
 
 No todos los musulmanes aceptaron estas doctrinas. El teólogo **Algacel** (hacia 1056-1111), llamado en árabe Al-Ghazali, las estudió a fondo y escribió contra ellas _La incoherencia de los filósofos_. Les reprochaba que presentaran como demostradas veinte tesis que no lo estaban. Tres le parecían además contrarias al islam: que el mundo es eterno, que Dios no conoce las cosas particulares y que los cuerpos no resucitarán.
 
-También puso en duda que podamos conocer una relación necesaria entre causa y efecto. Vemos que el algodón arde cuando lo toca el fuego, pero no que tenga que arder. Las cosas suceden de forma regular porque Dios lo quiere así, y él puede cambiarlo. Siglos después, Hume analizará la causalidad de una manera parecida, aunque sin recurrir a Dios.
+También puso en duda que podamos conocer una relación necesaria entre causa y efecto. Vemos que el algodón arde cuando lo toca el fuego, pero no que tenga que arder. Las cosas suceden de forma regular porque Dios lo quiere así, y también puede cambiarlo. Siglos después, Hume analizará la causalidad de una manera parecida, aunque sin recurrir a Dios.
 
 Algacel no rechazaba toda la filosofía, pues consideraba útiles la lógica y las matemáticas. Pensaba, eso sí, que la verdad más alta se alcanza por la experiencia religiosa y no por la demostración.
 
@@ -68,11 +68,11 @@ La filosofía y la religión no pueden contradecirse, porque «la verdad no se o
 
 - **Los filósofos** exigen demostraciones.
 
-La verdad es la misma para todos, pero cada grupo la conoce a su manera. Algunos autores cristianos atribuyeron a los seguidores de Averroes la teoría de la **doble verdad**, según la cual una afirmación podría ser verdadera en filosofía y falsa en religión. Averroes nunca la defendió, y su tesis es justamente la contraria.
+La verdad es la misma para todos, pero cada grupo la conoce a su manera. Algunos autores cristianos atribuyeron a los seguidores de Averroes la teoría de la **doble verdad**, según la cual una afirmación podría ser verdadera en filosofía y falsa en religión. Averroes nunca la defendió, porque su tesis es justamente la contraria.
 
 ### La eternidad del mundo y el entendimiento
 
-Averroes acepta con Aristóteles que el mundo es eterno, y piensa que no por ello deja de depender de Dios. Su doctrina más discutida se refiere al **entendimiento**, la capacidad de comprender lo universal, que considera único para toda la humanidad. Cada persona aporta sus propias imágenes, pero lo que comprende es común. Parece seguirse de aquí que el alma individual no es inmortal, y por eso Tomás de Aquino combatió esta teoría.
+Averroes acepta con Aristóteles que el mundo es eterno, y piensa que no por ello deja de depender de Dios. Su doctrina más discutida se refiere al **entendimiento**, la capacidad de comprender lo universal, que considera único para toda la humanidad. Cada persona aporta sus propias imágenes, pero lo que comprende es común. De aquí parece seguirse que el alma individual no es inmortal, y por eso Tomás de Aquino combatió esta teoría.
 
 ### La situación de las mujeres
 
@@ -86,7 +86,7 @@ Al comentar la _República_ de Platón, sostuvo que las mujeres tienen la misma 
 
 ### La _Guía de perplejos_
 
-Esta obra se dirige a quienes han estudiado filosofía y no saben cómo hacerla compatible con su religión. Creen que deben renunciar a la razón o abandonar la fe, y de ahí su perplejidad. Maimónides les muestra que el conflicto desaparece cuando se comprende que la _Biblia_ utiliza a menudo un lenguaje figurado. Al hablar de la mano o de los ojos de Dios, por ejemplo, no dice que tenga cuerpo.
+Esta obra se dirige a quienes han estudiado filosofía y no saben cómo hacerla compatible con su religión. Su perplejidad viene de que creen que deben renunciar a la razón o abandonar la fe. Maimónides les muestra que el conflicto desaparece cuando se comprende que la _Biblia_ utiliza a menudo un lenguaje figurado. Al hablar de la mano o de los ojos de Dios, por ejemplo, no dice que tenga cuerpo.
 
 ### El conocimiento de Dios
 

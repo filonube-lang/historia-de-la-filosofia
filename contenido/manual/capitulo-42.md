@@ -20,11 +20,11 @@ Suelen distinguirse dos etapas en su obra. En la primera llega al ser a través 
 
 ## La pregunta por el ser
 
-Decimos que una piedra es, que un amigo es y que un número es, pero no sabríamos explicar qué significa ese «es». Heidegger piensa que la filosofía nació de esta pregunta y que después la olvidó. La sustituyó por otra más fácil, la de qué cosas hay y cuál es la más importante.
+Decimos que una piedra es, que un amigo es y que un número es, pero no sabríamos explicar qué significa ese «es». Heidegger piensa que la filosofía nació de esta pregunta, pero que después la olvidó y la sustituyó por otra más fácil, la de qué cosas hay y cuál es la más importante.
 
-Distingue por ello el **ente**, que es cualquier cosa que existe, y el **ser**, aquello por lo que los entes son y se nos hacen comprensibles. A esta distinción la llama **diferencia ontológica**. La metafísica la ha pasado por alto, porque ha explicado el ser como si fuera un ente superior, ya sea la Idea de Platón, el Dios de los medievales o el sujeto de Descartes. Esta es la historia del **olvido del ser**.
+Por eso distingue el **ente**, que es cualquier cosa que existe, y el **ser**, aquello por lo que los entes son y se nos hacen comprensibles. A esta distinción la llama **diferencia ontológica**. La metafísica la ha pasado por alto, porque ha explicado el ser como si fuera un ente superior, ya sea la Idea de Platón, el Dios de los medievales o el sujeto de Descartes. Esta es la historia del **olvido del ser**.
 
-Para volver a plantear la cuestión hay que empezar por un ente que ya tenga alguna comprensión del ser. Solo hay uno, el ser humano, que se pregunta por él. Heidegger lo llama **_Dasein_**, una palabra alemana que significa existencia y que, por sus partes, equivale a «ser ahí». Evita así términos como sujeto, alma o conciencia, que arrastran ideas de la tradición.
+Para volver a plantear la cuestión hay que empezar por un ente que ya tenga alguna comprensión del ser. Solo hay uno, el ser humano, que se pregunta por el ser. Heidegger lo llama **_Dasein_**, una palabra alemana que significa existencia y que, por sus partes, equivale a «ser ahí». Evita así términos como sujeto, alma o conciencia, que arrastran ideas de la tradición.
 
 > Heidegger quiere recuperar la pregunta por el ser, que la metafísica olvidó al confundirlo con un ente. Para ello analiza al ser humano, el _Dasein_, que es el único que se pregunta qué significa ser.
 
@@ -36,13 +36,13 @@ El _Dasein_ no tiene una naturaleza fija, como una herramienta. Su ser consiste 
 
 Existir es, desde el principio, **ser en el mundo**. No hay primero un sujeto y después un mundo al que tiene que llegar, porque estamos ya en él, ocupados con las cosas y con otras personas. Normalmente no contemplamos los objetos, sino que los usamos. El carpintero no piensa en el martillo mientras trabaja, y solo se fija en él como en una cosa cuando se rompe. El conocimiento teórico, que la filosofía había puesto en primer lugar, nace de esa relación práctica.
 
-En esa situación hay siempre dos aspectos. No hemos elegido nacer, ni la época, la familia o la lengua que nos han tocado, de modo que nos encontramos **arrojados** en el mundo. Al mismo tiempo somos **proyecto**, porque a partir de ahí tenemos que decidir quiénes queremos ser.
+En esa situación hay siempre dos aspectos. No hemos elegido nacer, ni la época, la familia o la lengua que nos han tocado, y por eso nos encontramos **arrojados** en el mundo. Al mismo tiempo somos **proyecto**, porque a partir de ahí tenemos que decidir quiénes queremos ser.
 
 ### La vida inauténtica
 
 En la vida diaria no solemos decidir por nosotros mismos. Leemos lo que se lee, opinamos lo que se opina y nos escandalizamos de lo que escandaliza a todos. Ese sujeto, que son todos y no es nadie, es el **«se»** impersonal. Nos quita la responsabilidad y nos ofrece tranquilidad a cambio.
 
-Heidegger llama a esta forma de vivir **inautenticidad**. No pretende condenarla como un pecado, ya que todos empezamos así y volvemos a ella con frecuencia. Lo que se pierde en ella es la existencia como algo propio.
+Heidegger llama a esta forma de vivir **inautenticidad**. No pretende condenarla como un pecado, porque todos empezamos así y volvemos a ella con frecuencia. Lo que se pierde en ella es la existencia como algo propio.
 
 ### La angustia y la muerte
 
@@ -64,13 +64,13 @@ También el arte abre un mundo. En un cuadro de Van Gogh, unos zapatos gastados 
 
 La **técnica** es la forma en que el ser se muestra en nuestra época. No es solo un conjunto de máquinas, sino una manera de ver la realidad, que la convierte en una reserva de energía disponible para ser explotada. Un río deja de ser un río y pasa a ser la fuerza que mueve una central eléctrica. El peligro mayor es que también las personas acaben tratadas como recursos humanos.
 
-Heidegger no propone destruir las máquinas. Pide una actitud más libre, la **serenidad**, que permite usar los aparatos sin dejar que dominen toda nuestra vida.
+Heidegger no propone destruir las máquinas, sino que pide una actitud más libre, la **serenidad**, que permite usar los aparatos sin dejar que dominen toda nuestra vida.
 
 > En su segunda etapa, Heidegger busca el ser en el lenguaje y en el arte. La técnica moderna reduce la naturaleza y las personas a recursos, y frente a ella propone una relación más serena con las cosas.
 
 ## Heidegger y el nazismo
 
-La relación de Heidegger con el nazismo no fue un simple descuido. Como rector apoyó en público a Hitler y colaboró en la adaptación de la universidad al nuevo régimen. Después de dimitir se distanció de la política del partido, pero nunca pidió perdón de manera clara. Solo en contadas ocasiones se refirió al exterminio de los judíos. En 2014 empezaron a publicarse sus **_Cuadernos negros_**, unas notas privadas que contienen afirmaciones antisemitas.
+La relación de Heidegger con el nazismo no fue un simple descuido. Como rector apoyó en público a Hitler y colaboró en la adaptación de la universidad al nuevo régimen. Después de dimitir se distanció de la política del partido, pero nunca pidió perdón de manera clara, y solo en contadas ocasiones se refirió al exterminio de los judíos. En 2014 empezaron a publicarse sus **_Cuadernos negros_**, unas notas privadas que contienen afirmaciones antisemitas.
 
 La discusión se centra en qué consecuencias tiene esto para su filosofía. Se pueden distinguir tres respuestas:
 
@@ -86,7 +86,7 @@ La discusión se centra en qué consecuencias tiene esto para su filosofía. Se 
 
 Heidegger renovó la filosofía al situar al ser humano en el mundo antes que en la conciencia. Sus análisis de la vida diaria, la angustia y el tiempo influyeron en el existencialismo, y sus reflexiones sobre la técnica se han vuelto más actuales con la crisis ecológica y la inteligencia artificial.
 
-Se le hacen varias críticas, además de la política. Rudolf Carnap sostuvo que muchas de sus frases carecen de sentido, porque usan las palabras contra las reglas de la lógica. Otros le reprochan la oscuridad de su estilo. Emmanuel Levinas, que había sido alumno suyo, le objetó que pusiera el ser por delante del otro, y defendió que la primera filosofía es la ética. Hannah Arendt respondió indirectamente a su maestro al destacar el nacimiento, la capacidad de empezar algo nuevo, frente a la muerte.
+Se le hacen varias críticas, además de la política. Rudolf Carnap sostuvo que muchas de sus frases carecen de sentido, porque usan las palabras contra las reglas de la lógica. Otros critican la oscuridad de su estilo. Emmanuel Levinas, que había sido alumno suyo, le objetó que pusiera el ser por delante del otro, y defendió que la primera filosofía es la ética. Hannah Arendt respondió indirectamente a su maestro al destacar el nacimiento, la capacidad de empezar algo nuevo, frente a la muerte.
 
 La comparación con otros autores muestra su posición:
 

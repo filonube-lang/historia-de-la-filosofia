@@ -2,11 +2,11 @@
 
 ## El estructuralismo
 
-En los años sesenta, el existencialismo de Sartre perdió en Francia el lugar central que había ocupado. Lo sustituyó el **estructuralismo**, que nació en las ciencias humanas. Sartre partía de un sujeto libre que da sentido a sus actos. Los estructuralistas sostienen que ese sujeto depende de estructuras que no conoce, igual que hablamos una lengua sin pensar en su gramática.
+En los años sesenta, el existencialismo de Sartre perdió en Francia el lugar central que había ocupado. Lo sustituyó el **estructuralismo**, que nació en las ciencias humanas. Sartre partía de un sujeto libre que da sentido a sus actos, mientras que los estructuralistas sostienen que ese sujeto depende de estructuras que no conoce, igual que hablamos una lengua sin pensar en su gramática.
 
 ### Saussure
 
-El origen está en la lingüística. El suizo **Ferdinand de Saussure** (1857-1913) distinguió la **lengua**, que es el sistema común, del **habla**, que es el uso que hace de ella cada persona. Para estudiar la lengua no basta con seguir la historia de cada palabra. Hay que ver cómo se relacionan todas en un momento dado.
+El origen está en la lingüística. El suizo **Ferdinand de Saussure** (1857-1913) distinguió la **lengua**, que es el sistema común, del **habla**, que es el uso que hace de ella cada persona. Para estudiar la lengua no basta con seguir la historia de cada palabra, sino que hay que ver cómo se relacionan todas en un momento dado.
 
 El **signo** une un sonido, el **significante**, con un concepto, el **significado**. Esta unión es arbitraria, como prueba el hecho de que cada idioma emplee un sonido distinto para la misma idea. Un signo vale por su diferencia con los otros. Ocurre como en el ajedrez, donde un alfil se define por lo que lo distingue de la torre y el caballo, y no por la madera de la que está hecho.
 
@@ -14,7 +14,7 @@ El **signo** une un sonido, el **significante**, con un concepto, el **significa
 
 El antropólogo **Claude Lévi-Strauss** (1908-2009) aplicó este método a la cultura. Estudió el parentesco en sociedades de varios continentes y los mitos de los pueblos indígenas de América, y encontró que obedecen a reglas tan precisas como las del lenguaje. Los mitos ordenan el mundo mediante **oposiciones**, como lo crudo y lo cocido, la naturaleza y la cultura, o la vida y la muerte.
 
-Sus conclusiones fueron dos. El llamado pensamiento salvaje no es inferior al nuestro, ya que es igual de lógico y trabaja con otros materiales. Además, los seres humanos no piensan los mitos, sino que estos se piensan en ellos, sin que lo sepan.
+Sus conclusiones fueron dos. El llamado pensamiento salvaje no es inferior al nuestro, porque es igual de lógico y trabaja con otros materiales. Además, los seres humanos no piensan los mitos, sino que estos se piensan en ellos, sin que lo sepan.
 
 > El estructuralismo explica la conducta humana por sistemas de relaciones que actúan sin que lo advirtamos. Saussure los estudió en la lengua, y Lévi-Strauss, en el parentesco y en los mitos.
 
@@ -38,7 +38,7 @@ Foucault llamó **arqueología** a su primer método. Igual que el arqueólogo d
 
 Entre una y otra no hay un progreso continuo, sino **rupturas**. En esto coincide con lo que Kuhn dice de los paradigmas, aunque Foucault se ocupa sobre todo de las ciencias humanas.
 
-La **locura** es un buen ejemplo. En el Renacimiento, el loco vivía en la sociedad y se le atribuía a veces una sabiduría especial. En el siglo XVII se le encerró junto a los mendigos y los vagos. A finales del XVIII pasó a ser un enfermo, en manos de los médicos. La enfermedad mental no es, por tanto, un objeto que estuviera esperando a ser descubierto. Se fue formando al mismo tiempo que las instituciones que la trataban.
+La **locura** es un buen ejemplo. En el Renacimiento, el loco vivía en la sociedad y se le atribuía a veces una sabiduría especial. En el siglo XVII se le encerró junto a los mendigos y los vagos. A finales del XVIII pasó a ser un enfermo, en manos de los médicos. La enfermedad mental no es, por tanto, un objeto que estuviera esperando a ser descubierto, sino que se fue formando al mismo tiempo que las instituciones que la trataban.
 
 También es reciente la idea del **hombre** como objeto de ciencia, que Foucault sitúa a finales del siglo XVIII. Podría desaparecer si cambian las condiciones que la hicieron posible, como un rostro dibujado en la arena a la orilla del mar. A esta tesis se la llama la **muerte del hombre**. No anuncia el fin de la especie, sino el de un modo de pensar que ponía al sujeto en el centro.
 
@@ -50,17 +50,17 @@ También es reciente la idea del **hombre** como objeto de ciencia, que Foucault
 
 En los años setenta, Foucault adoptó el método de la **genealogía**, inspirado en Nietzsche. Busca el origen de nuestras prácticas en las luchas y en los intereses que las formaron.
 
-Solemos imaginar el **poder** como algo que posee el Estado y que consiste en prohibir. Foucault lo ve de otra manera. El poder es una **relación**, que se da también en la escuela, la familia, el hospital y la fábrica. No solo prohíbe, puesto que además **produce** conductas, conocimientos y tipos de personas. Donde hay poder hay siempre resistencia.
+Solemos imaginar el **poder** como algo que posee el Estado y que consiste en prohibir. Foucault lo ve de otra manera. El poder es una **relación**, que se da también en la escuela, la familia, el hospital y la fábrica. No solo prohíbe, porque también **produce** conductas, conocimientos y tipos de personas. Donde hay poder hay siempre resistencia.
 
 Poder y **saber** van unidos. El médico, el psicólogo o el pedagogo obtienen conocimientos porque tienen autoridad para observar y clasificar a otros, y esos conocimientos aumentan a su vez su autoridad.
 
 ### La disciplina
 
-_Vigilar y castigar_ comienza con la descripción de una ejecución pública en 1757, larga y cruel. Ochenta años después, el castigo es un reglamento que fija el horario de unos presos. El cambio suele explicarse por un aumento de la humanidad. Foucault añade que se había encontrado un modo más eficaz de dominar.
+_Vigilar y castigar_ comienza con la descripción de una ejecución pública en 1757, larga y cruel. Ochenta años después, el castigo es un reglamento que fija el horario de unos presos. El cambio suele explicarse porque los castigos se hicieron más humanos. Foucault añade que se había encontrado un modo más eficaz de dominar.
 
 Lo llama **disciplina**. Distribuye a las personas en el espacio, controla su tiempo, las examina y las compara con una **norma**. Consigue así cuerpos útiles y obedientes. Se desarrolló en los cuarteles y en los conventos, y pasó a las fábricas y a las escuelas, donde los alumnos se colocan en filas, siguen un horario y reciben notas.
 
-Su imagen es el **panóptico** de Bentham, la cárcel en la que un guardián puede ver a los presos sin que ellos lo vean. Como no saben si los observan, se comportan como si los vigilaran siempre. Acaban por vigilarse a sí mismos.
+Su imagen es el **panóptico** de Bentham, la cárcel en la que un guardián puede ver a los presos sin que ellos lo vean. Como no saben si los observan, se comportan como si los vigilaran siempre, y acaban por vigilarse a sí mismos.
 
 ### La biopolítica
 
@@ -74,7 +74,7 @@ En sus últimos años, Foucault volvió al tema que había parecido eliminar. Si
 
 Los griegos y los romanos practicaban el **cuidado de sí**. No obedecían un código igual para todos, sino que se ejercitaban para dar una forma bella a su vida, mediante la reflexión, la moderación, la escritura o el examen de conciencia. El cristianismo y la ciencia moderna sustituyeron ese cuidado por la obligación de descubrir y confesar la verdad sobre uno mismo.
 
-Foucault no proponía regresar a Grecia, cuya moral estaba hecha para los varones libres. Le interesaba la posibilidad de entender la vida como una obra, de crear **nuevas formas de ser** en lugar de buscar nuestra identidad verdadera. Relacionó con la Ilustración de Kant esta crítica de los límites que nos han impuesto. Kant había buscado límites necesarios, y Foucault se interesa por los que podemos traspasar.
+Foucault no proponía regresar a Grecia, cuya moral estaba hecha para los varones libres. Le interesaba la posibilidad de entender la vida como una obra, de crear **nuevas formas de ser** en lugar de buscar nuestra identidad verdadera. Relacionó esta crítica de los límites que nos han impuesto con la Ilustración de Kant, pero Kant había buscado límites necesarios, y Foucault se interesa por los que podemos traspasar.
 
 > En su última etapa, Foucault estudió el cuidado de sí de los antiguos, con el que cada uno daba forma a su propia vida. La libertad consiste en transformar lo que las relaciones de poder han hecho de nosotros.
 

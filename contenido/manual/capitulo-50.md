@@ -12,7 +12,7 @@ Sus dos obras principales corresponden a dos etapas de su pensamiento:
 
 - **_Investigaciones filosóficas_** (1953). Se publicó después de su muerte. Critica muchas ideas del libro anterior y estudia el lenguaje tal como se usa en la vida diaria.
 
-Por eso se habla de un primer y un segundo Wittgenstein. Los dos parten de una misma convicción, que muchos problemas filosóficos nacen de no entender el lenguaje. Antes de discutir si una afirmación es verdadera, conviene saber si dice algo.
+Por eso se habla de un primer y un segundo Wittgenstein. Los dos parten de una misma convicción: que muchos problemas filosóficos nacen de no entender el lenguaje. Antes de discutir si una afirmación es verdadera, conviene saber si dice algo.
 
 > Wittgenstein piensa que muchos problemas filosóficos nacen de no entender el lenguaje. Dio dos respuestas distintas a la cuestión de cómo funciona, una en el _Tractatus_ y otra en las _Investigaciones filosóficas_.
 
@@ -24,11 +24,11 @@ El _Tractatus_ comienza por explicar cómo es el mundo. «El mundo es la totalid
 
 El lenguaje representa los hechos mediante **proposiciones**, que son frases que afirman o niegan algo. Una proposición es una **figura** de la realidad. Funciona como una maqueta, en la que cada pieza ocupa el lugar de una cosa y las piezas se relacionan entre sí como podrían relacionarse las cosas. Wittgenstein tomó la idea de un juicio de París en el que se había representado un accidente de automóvil con muñecos. En «el gato está sobre la mesa», los nombres sustituyen a los objetos y la frase muestra su relación.
 
-La figura y lo representado han de tener algo en común. No es el parecido, porque la palabra «gato» no se parece a un gato. Es la **forma lógica**, la posibilidad de que los elementos se combinen de una determinada manera. El lenguaje y el mundo comparten esa forma, y por eso podemos hablar de las cosas.
+La figura y lo representado han de tener algo en común. No es el parecido, porque la palabra «gato» no se parece a un gato, sino la **forma lógica**, la posibilidad de que los elementos se combinen de una determinada manera. El lenguaje y el mundo comparten esa forma, y por eso podemos hablar de las cosas.
 
 ### El sentido y la verdad
 
-Entendemos la frase «hay un gato en la cocina» aunque no hayamos entrado en ella. Comprender una proposición es saber qué ocurre si es verdadera (_Tractatus_, 4.024). Su **sentido** es la situación posible que describe. Para averiguar si es verdadera hay que compararla con la realidad, y será falsa si el hecho no se da. Una proposición falsa tiene también sentido, puesto que describe algo que podría haber ocurrido.
+Entendemos la frase «hay un gato en la cocina» aunque no hayamos entrado en ella. Comprender una proposición es saber qué ocurre si es verdadera (_Tractatus_, 4.024). Su **sentido** es la situación posible que describe. Para averiguar si es verdadera hay que compararla con la realidad, y será falsa si el hecho no se da. Una proposición falsa tiene también sentido, porque describe algo que podría haber ocurrido.
 
 > Para el primer Wittgenstein, el mundo está formado por hechos y las proposiciones son sus figuras. Una proposición tiene sentido si describe un hecho posible, y es verdadera cuando ese hecho se da en la realidad.
 
@@ -36,7 +36,7 @@ Entendemos la frase «hay un gato en la cocina» aunque no hayamos entrado en el
 
 ### Lo que se puede decir
 
-El propósito del _Tractatus_ es trazar un límite entre lo que se puede decir y lo que no. Lo expresa en su frase más conocida, «Los límites de mi lenguaje significan los límites de mi mundo» (_Tractatus_, 5.6). Según este criterio hay tres clases de enunciados:
+El propósito del _Tractatus_ es trazar un límite entre lo que se puede decir y lo que no. Lo expresa en su frase más conocida: «Los límites de mi lenguaje significan los límites de mi mundo» (_Tractatus_, 5.6). Según este criterio hay tres clases de enunciados:
 
 - **Los que tienen sentido.** Describen hechos posibles, y pueden ser verdaderos o falsos. Los verdaderos forman el conjunto de las ciencias naturales.
 
@@ -52,7 +52,7 @@ La **ética** queda también fuera del lenguaje. En una conferencia de 1929, Wit
 
 Esto no significa que la ética carezca de importancia. Aunque la ciencia respondiera a todas sus preguntas, «nuestros problemas vitales ni siquiera se habrían rozado» (_Tractatus_, 6.52). El sentido de la vida, el valor y el hecho mismo de que exista un mundo no se pueden decir, pero se muestran. A eso lo llama **lo místico**.
 
-El propio _Tractatus_ no describe hechos, sino la relación entre el lenguaje y el mundo. Según su criterio, tampoco sus frases tienen sentido. Wittgenstein lo reconoce, y las compara con una escalera que hay que tirar después de haber subido por ella. El libro termina con una advertencia, «De lo que no se puede hablar hay que callar» (_Tractatus_, 7).
+El propio _Tractatus_ no describe hechos, sino la relación entre el lenguaje y el mundo. Según su criterio, tampoco sus frases tienen sentido. Wittgenstein lo reconoce, y las compara con una escalera que hay que tirar después de haber subido por ella. El libro termina con una advertencia: «De lo que no se puede hablar hay que callar» (_Tractatus_, 7).
 
 > Solo tienen sentido las proposiciones que describen hechos posibles, como las de la ciencia. La metafísica produce sinsentidos. La ética y el sentido de la vida no pueden decirse, aunque para Wittgenstein son lo más importante.
 
@@ -72,7 +72,7 @@ Wittgenstein llama **juego de lenguaje** al conjunto formado por unas palabras y
 
 Una misma frase puede pertenecer a juegos diferentes. «Hace frío» es una descripción en un parte meteorológico, pero dicha por alguien que mira una ventana abierta puede ser una petición.
 
-Los juegos de lenguaje no tienen un rasgo común a todos. Tampoco lo tienen los juegos en sentido corriente, ya que en unos se compite y en otros no, y algunos se juegan a solas. Entre ellos hay semejanzas que aparecen y desaparecen, como los rasgos de los miembros de una familia. A esta relación la llama **parecido de familia**. Podemos usar bien una palabra sin conocer una definición que valga para todos los casos.
+Los juegos de lenguaje no tienen un rasgo común a todos. Tampoco lo tienen los juegos en sentido corriente, porque en unos se compite y en otros no, y algunos se juegan a solas. Entre ellos hay semejanzas que aparecen y desaparecen, como los rasgos de los miembros de una familia. A esta relación la llama **parecido de familia**. Podemos usar bien una palabra sin conocer una definición que valga para todos los casos.
 
 > El significado de una palabra depende, en general, del uso que hacemos de ella en una actividad. Hay muchos juegos de lenguaje, con reglas distintas, y entre ellos solo existe un parecido de familia.
 
@@ -82,7 +82,7 @@ Los juegos de lenguaje no tienen un rasgo común a todos. Tampoco lo tienen los 
 
 Usar una palabra es seguir una regla, y debe haber una diferencia entre cumplirla y creer que se cumple. Wittgenstein imagina a una persona que lleva un diario de una sensación que solo ella conoce. Cada vez que la siente escribe la letra S. Si un día duda de que sea la misma sensación, únicamente puede consultar su recuerdo, y no tiene nada con que comprobarlo. Le parecerá correcto cualquier uso de la letra, y entonces ya no tiene sentido hablar de usos correctos (_Investigaciones filosóficas_, 258).
 
-Un **lenguaje privado**, que solo pudiera entender quien lo habla, es por tanto imposible. Wittgenstein no niega que cada uno sienta sus propias sensaciones. Sostiene que la palabra «dolor» tiene significado porque la aprendimos con otros, que veían nuestra herida y nos consolaban.
+Un **lenguaje privado**, que solo pudiera entender quien lo habla, es por tanto imposible. Wittgenstein no niega que cada uno sienta sus propias sensaciones, sino que sostiene que la palabra «dolor» tiene significado porque la aprendimos con otros, que veían nuestra herida y nos consolaban.
 
 Esta tesis se opone a una tradición que viene de Descartes. Según ella, conocemos primero nuestra mente y después salimos al encuentro de los demás. Wittgenstein muestra que hasta para hablar de lo más íntimo necesitamos un lenguaje recibido de los otros.
 
@@ -94,7 +94,7 @@ Los juegos de lenguaje descansan en algo más amplio, la **forma de vida**. Es e
 
 ## La filosofía como terapia
 
-Agustín de Hipona confesaba que sabía qué es el tiempo si nadie se lo preguntaba, y que dejaba de saberlo si tenía que explicarlo. Wittgenstein recuerda este pasaje para mostrar cómo nace un problema filosófico. En la vida diaria usamos la palabra «tiempo» sin dificultad. La confusión surge al sacarla de esas frases y preguntar qué cosa es el tiempo, como si detrás del nombre se escondiera un objeto.
+Agustín de Hipona confesaba que sabía qué es el tiempo si nadie se lo preguntaba, y que dejaba de saberlo si tenía que explicarlo. Wittgenstein recuerda este pasaje para mostrar cómo nace un problema filosófico. En la vida diaria usamos la palabra «tiempo» sin dificultad, pero la confusión surge al sacarla de esas frases y preguntar qué cosa es el tiempo, como si detrás del nombre se escondiera un objeto.
 
 La filosofía es, según su definición, «una lucha contra el embrujo de nuestro entendimiento por medio del lenguaje» (_Investigaciones filosóficas_, 109). El remedio es devolver las palabras a su uso cotidiano. No construye teorías ni descubre hechos nuevos, sino que describe cómo hablamos hasta que la confusión desaparece. Se parece así a una **terapia**.
 
@@ -122,13 +122,13 @@ Se le han planteado varias objeciones:
 
 - **El final del _Tractatus_.** Si sus frases son sinsentidos, no se entiende cómo pueden enseñarnos algo.
 
-- **La crítica de los usos.** La filosofía, dice Wittgenstein, «deja todo como está» (_Investigaciones filosóficas_, 124). Parece entonces que no puede denunciar un uso injusto de las palabras.
+- **La crítica de los usos.** La filosofía, dice Wittgenstein, «deja todo como está» (_Investigaciones filosóficas_, 124), y parece entonces que no puede denunciar un uso injusto de las palabras.
 
 - **Los problemas que permanecen.** Cuestiones como la justicia o la libertad no desaparecen cuando aclaramos el lenguaje.
 
 La comparación con **Platón** ayuda a situarlo. Sócrates no se conformaba con ejemplos de actos justos y buscaba lo que todos tienen en común, que Platón encontró en una Idea única e inmutable. Wittgenstein cree que esa búsqueda parte de un prejuicio, porque el hecho de que usemos una sola palabra no demuestra que exista una sola esencia.
 
-Hume y **Kant** pusieron también límites a la metafísica. Hume preguntaba de qué impresión procede una idea, y Kant examinó hasta dónde puede llegar la razón. Wittgenstein plantea una cuestión anterior, si la frase que estamos discutiendo tiene sentido.
+Hume y **Kant** pusieron también límites a la metafísica. Hume preguntaba de qué impresión procede una idea, y Kant examinó hasta dónde puede llegar la razón. Wittgenstein plantea una cuestión anterior: si la frase que estamos discutiendo tiene sentido.
 
 > Wittgenstein llevó el centro de la filosofía al lenguaje, e influyó en el Círculo de Viena y en la filosofía del lenguaje ordinario. Frente a Platón, niega que detrás de cada palabra haya una esencia común.
 

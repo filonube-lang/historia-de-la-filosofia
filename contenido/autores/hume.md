@@ -2,13 +2,13 @@
 
 ## Vida y obras
 
-David Hume nació en Edimburgo, la capital de Escocia, el 26 de abril de 1711, según el calendario que se usaba entonces en Gran Bretaña. Su familia era de buena posición, pero no rica. Su padre murió cuando él era muy pequeño, de modo que fue su madre quien se ocupó de educarlo. A los once años empezó a asistir a la Universidad de Edimburgo.
+David Hume nació en Edimburgo, la capital de Escocia, el 26 de abril de 1711, según el calendario que se usaba entonces en Gran Bretaña. Su familia era de buena posición, pero no rica. Su padre murió cuando él era muy pequeño, y fue su madre quien se ocupó de educarlo. A los once años empezó a asistir a la Universidad de Edimburgo.
 
 La familia quería que fuera abogado, pero él sentía rechazo por todo lo que no fuera la filosofía y las letras, según cuenta en _Mi vida_, una autobiografía de pocas páginas. Después de una breve experiencia en el comercio se marchó a Francia y se instaló en La Flèche, la localidad donde había estudiado Descartes. Allí escribió la mayor parte de su primera obra, el _Tratado de la naturaleza humana_, que publicó antes de cumplir los treinta años. Se vendió poco, y Hume dijo que había «nacido muerto de la imprenta».
 
 Tuvo más suerte con sus ensayos, escritos para un público amplio. Pensó entonces que el _Tratado_ había fracasado por la forma y no por el contenido, y volvió a exponer sus ideas en dos libros más breves y claros. En 1745 aspiró a una cátedra en Edimburgo y en 1751 a otra en Glasgow, pero no obtuvo ninguna, en gran parte por su fama de escéptico y de ateo. Nunca fue profesor de universidad.
 
-En 1752 lo nombraron bibliotecario de la Facultad de Abogados de Edimburgo. Con los libros que tenía a su alcance escribió una _Historia de Inglaterra_ que le dio fama y dinero. Entre 1763 y 1766 trabajó en la embajada británica en París, donde trató a los ilustrados franceses. Ayudó a Rousseau a refugiarse en Inglaterra, pero la amistad terminó en una disputa pública. Fue también amigo del economista Adam Smith.
+En 1752 lo nombraron bibliotecario de la Facultad de Abogados de Edimburgo. Con los libros que allí tenía a su alcance escribió una _Historia de Inglaterra_ que le dio fama y dinero. Entre 1763 y 1766 trabajó en la embajada británica en París, donde trató a los ilustrados franceses. Ayudó a Rousseau a refugiarse en Inglaterra, pero la amistad terminó en una disputa pública. Fue también amigo del economista Adam Smith.
 
 Pasó sus últimos años en Edimburgo y murió allí en 1776, después de más de un año de enfermedad, que afrontó con tranquilidad.
 
@@ -56,7 +56,7 @@ El **principio de copia** afirma que nuestras ideas simples proceden de impresio
 
 La imaginación tiene libertad para combinar las ideas. Podemos pensar en una montaña de oro sin haberla visto, porque conocemos las montañas y conocemos el oro, pero los materiales proceden siempre de la experiencia.
 
-De este principio obtiene Hume un **criterio** para examinar cualquier concepto. Si dudamos de que una palabra tenga significado, debemos preguntar de qué impresión procede la idea y, si no encontramos ninguna, nuestra sospecha queda confirmada. Con este criterio analizará después las grandes nociones de la metafísica.
+De este principio obtiene Hume un **criterio** para examinar cualquier concepto. Si dudamos de que una palabra tenga significado, debemos preguntar de qué impresión procede la idea. Si no encontramos ninguna, nuestra sospecha queda confirmada. Con este criterio analizará después las grandes nociones de la metafísica.
 
 ### La asociación de ideas
 
@@ -76,7 +76,7 @@ Con las ideas formamos juicios. En la _Investigación sobre el entendimiento hum
 
 - Las **cuestiones de hecho** se refieren a lo que existe u ocurre. Solo se conocen por la experiencia y son contingentes, porque su contrario siempre es posible. A ellas pertenecen las ciencias de la naturaleza y casi todo lo que creemos en la vida diaria.
 
-Que el Sol no salga mañana es falso para todos nosotros, pero podemos pensarlo sin dificultad, porque no es contradictorio. La razón sola no puede demostrar, por tanto, que saldrá.
+Todos creemos falso que el Sol no vaya a salir mañana, pero podemos pensarlo sin dificultad, porque no es contradictorio. La razón sola no puede demostrar, por tanto, que saldrá.
 
 > La mente contiene impresiones e ideas, y las ideas simples son copias de impresiones. Las relaciones de ideas son necesarias porque no dependen de la experiencia, mientras que las cuestiones de hecho dependen de ella y son contingentes.
 
@@ -100,7 +100,7 @@ No se observa ninguna fuerza que obligue a la segunda bola a moverse, y tampoco 
 
 La idea de conexión necesaria tiene que venir, entonces, de otra parte. Cuando hemos visto muchas veces dos hechos unidos, la aparición del primero nos lleva a esperar el segundo, y Hume llama **hábito** o costumbre a esta tendencia. Sentimos que nuestra mente pasa de uno a otro, y de esa impresión interna nace la idea de necesidad, que después atribuimos a las cosas, aunque solo está en nosotros.
 
-Lo que resulta de este proceso es una **creencia**, que se distingue de una simple fantasía porque la pensamos con más fuerza y viveza. Hume no niega que haya causas. Lo que dice es que la necesidad que les atribuimos no se puede observar ni demostrar.
+Lo que resulta de este proceso es una **creencia**, que se distingue de una simple fantasía porque la pensamos con más fuerza y viveza. Hume no niega que haya causas, sino que la necesidad que les atribuimos se pueda observar o demostrar.
 
 ### El problema de la inducción
 
@@ -122,7 +122,7 @@ La **sustancia** se entendía como el soporte de las cualidades de una cosa. Per
 
 Todos creemos que las cosas siguen existiendo cuando no las percibimos. Hume observa que esa creencia no puede justificarse, porque lo único que tenemos son percepciones y no podemos salir de ellas para compararlas con las cosas.
 
-La creencia es obra de la imaginación. Si cierro los ojos y vuelvo a abrirlos, la habitación me parece igual que antes, y la mente une esas percepciones parecidas y supone que ha existido algo todo el tiempo. Es una **creencia natural**, que no podemos demostrar y de la que tampoco podemos librarnos.
+La creencia es obra de la imaginación. Si cierro los ojos y vuelvo a abrirlos, la habitación me parece igual que antes, y la mente une esas percepciones parecidas y supone que ha existido algo todo el tiempo. Es una **creencia natural**, que no podemos demostrar, pero de la que tampoco podemos librarnos.
 
 Esta posición se ha llamado **fenomenismo**, porque limita el conocimiento a los fenómenos, es decir, a lo que aparece en nuestra percepción.
 
@@ -168,7 +168,7 @@ Hume no quedó satisfecho con esta explicación. En un apéndice del _Tratado_ r
 
 ### La razón y las pasiones
 
-Hume llama **pasiones** a las emociones y los deseos, como la alegría, el miedo, el orgullo o el amor. Desde Platón, muchos filósofos habían pensado que la razón debe gobernarlas. Hume cree que se equivocan sobre lo que la razón puede hacer.
+Hume llama **pasiones** a las emociones y los deseos, como la alegría, el miedo, el orgullo o el amor. Desde Platón, muchos filósofos habían pensado que la razón debe gobernarlas, pero Hume cree que se equivocan sobre lo que la razón puede hacer.
 
 La **razón** descubre relaciones entre ideas y nos informa sobre los hechos. Puede decirnos que un medicamento cura una enfermedad, pero ese conocimiento no nos mueve a tomarlo si no deseamos curarnos. El fin lo ponen los deseos, y la razón busca los medios. De ahí su conocida frase: «la razón es, y solo debe ser, esclava de las pasiones» (_Tratado_, II, 3, 3).
 
@@ -182,15 +182,15 @@ Las acciones humanas también tienen causas. Hay una relación regular entre el 
 
 ## Ética
 
-Los juicios morales influyen en lo que hacemos. Si la razón no puede movernos, tampoco puede ser, por tanto, el fundamento de la moral, y Hume se opone así a una tradición que venía de Sócrates.
+Los juicios morales influyen en lo que hacemos. Si la razón no puede movernos, tampoco puede ser el fundamento de la moral, y con esta conclusión Hume se opone a una tradición que venía de Sócrates.
 
 ### El sentimiento moral
 
 La razón tampoco descubre el bien y el mal en los hechos. Si examinamos un asesinato, propone Hume (_Tratado_, III, 1, 1), encontraremos unas acciones, unos motivos y unas consecuencias, pero ninguna cualidad que sea la maldad. Esta solo aparece cuando atendemos al sentimiento de rechazo que el hecho provoca en nosotros.
 
-El fundamento de la moral es, por tanto, el **sentimiento moral**, la aprobación o el rechazo que sentimos ante una acción o un carácter. Llamamos **virtud** a la cualidad que produce aprobación en quien la contempla, y **vicio** a la que produce rechazo. En los manuales esta teoría se llama **emotivismo moral**. El nombre es posterior, y conviene no entenderlo como si la moral fuera un simple desahogo, porque para Hume los juicios morales pueden discutirse y corregirse.
+El fundamento de la moral es, por tanto, el **sentimiento moral**, la aprobación o el rechazo que sentimos ante una acción o un carácter. Llamamos **virtud** a la cualidad que produce aprobación en quien la contempla, y **vicio** a la que produce rechazo. En los manuales, esta teoría se llama **emotivismo moral**. El nombre es posterior y no significa que la moral sea un simple desahogo, porque para Hume los juicios morales pueden discutirse y corregirse.
 
-La razón ayuda en esa tarea, ya que nos informa de las consecuencias de las acciones, y a menudo un hecho mal conocido nos lleva a aprobar lo que no debíamos.
+La razón ayuda en esa tarea, porque nos informa de las consecuencias de las acciones. A menudo, un hecho mal conocido nos lleva a aprobar lo que no debíamos.
 
 ### El paso del ser al deber ser
 
@@ -214,7 +214,7 @@ La simpatía basta para tratar bien a la familia y a los amigos, pero no para co
 
 Hume distingue dos clases de virtudes. Las **virtudes naturales** nacen de nuestra propia inclinación, como el cariño a los hijos o la compasión, y las **virtudes artificiales** dependen de normas que los seres humanos han creado. La más importante de estas es la **justicia**, que consiste sobre todo en respetar la propiedad y cumplir las promesas.
 
-La justicia es necesaria por dos motivos: los bienes son escasos y nuestra generosidad es limitada. Si hubiera de todo en abundancia, o si nos preocupáramos por los demás tanto como por nosotros, no haría falta. Sus normas surgieron poco a poco, al comprobar que a todos nos conviene respetarlas. Hume lo compara con dos personas que reman en un bote y coordinan sus movimientos sin haberse prometido nada (_Tratado_, III, 2, 2).
+La justicia es necesaria por dos motivos: los bienes son escasos y nuestra generosidad es limitada. No haría falta si hubiera de todo en abundancia o si nos preocupáramos por los demás tanto como por nosotros. Sus normas surgieron poco a poco, al comprobar que a todos nos conviene respetarlas. Hume lo compara con dos personas que reman en un bote y coordinan sus movimientos sin haberse prometido nada (_Tratado_, III, 2, 2).
 
 Que la justicia sea artificial no significa que sea arbitraria, porque sin ese invento no habría sociedad.
 

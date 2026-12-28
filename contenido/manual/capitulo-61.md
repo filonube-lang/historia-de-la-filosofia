@@ -2,7 +2,7 @@
 
 ## Un mundo distinto
 
-En 1989 cayó el muro de Berlín, y dos años después desapareció la Unión Soviética. El politólogo estadounidense **Francis Fukuyama** habló entonces del **fin de la historia**. No quería decir que no fueran a ocurrir más cosas. Sostenía que la democracia liberal y la economía de mercado habían vencido a sus rivales, y que no se conocía un sistema mejor. Se apoyaba en una lectura de Hegel, para quien la historia avanza hacia la libertad.
+En 1989 cayó el muro de Berlín, y dos años después desapareció la Unión Soviética. El politólogo estadounidense **Francis Fukuyama** habló entonces del **fin de la historia**. No quería decir que no fueran a ocurrir más cosas, sino que la democracia liberal y la economía de mercado habían vencido a sus rivales y que no se conocía un sistema mejor. Se apoyaba en una lectura de Hegel, para quien la historia avanza hacia la libertad.
 
 Los hechos de las décadas siguientes pusieron en duda esa conclusión. Se sucedieron los atentados del 11 de septiembre de 2001, la crisis económica de 2008, la pandemia de 2020 y el regreso de la guerra a Europa. El avance de los gobiernos autoritarios mostró que la democracia no está asegurada. A la vez, Internet y los teléfonos móviles cambiaron la manera de trabajar, informarse y relacionarse.
 
@@ -24,13 +24,13 @@ Durante siglos se pensó que la técnica es un medio que puede usarse bien o mal
 
 El filósofo **Byung-Chul Han**, nacido en Corea del Sur en 1959 y profesor en Alemania, ha descrito los efectos de esta forma de vida. Foucault había estudiado una sociedad de la disciplina, basada en la prohibición. Han cree que vivimos en una **sociedad del rendimiento**, en la que nadie nos obliga desde fuera, porque nos exigimos a nosotros mismos ser cada vez más productivos.
 
-El que se explota a sí mismo se cree libre, y acaba agotado o deprimido. Las redes sociales completan el proceso, ya que cada uno expone su intimidad de forma voluntaria. Frente a ello, Han defiende la atención, el silencio y la contemplación.
+El que se explota a sí mismo se cree libre, pero acaba agotado o deprimido. Las redes sociales completan el proceso, porque en ellas cada uno expone su intimidad de forma voluntaria. Frente a ello, Han defiende la atención, el silencio y la contemplación.
 
 > La inteligencia artificial plantea si las máquinas comprenden, quién responde por ellas y cómo evitar la injusticia y la vigilancia. Han describe una sociedad del rendimiento en la que cada uno se explota a sí mismo.
 
 ## El futuro del ser humano
 
-El **transhumanismo** propone utilizar la técnica para superar los límites biológicos de nuestra especie. No se conforma con curar enfermedades. Quiere aumentar la inteligencia, mejorar el cuerpo y retrasar el envejecimiento, quizá hasta vencer a la muerte. Uno de sus defensores más conocidos es el filósofo sueco **Nick Bostrom**, que ha estudiado también los riesgos de una inteligencia superior a la humana.
+El **transhumanismo** propone utilizar la técnica para superar los límites biológicos de nuestra especie. No se conforma con curar enfermedades, sino que quiere aumentar la inteligencia, mejorar el cuerpo y retrasar el envejecimiento, quizá hasta vencer a la muerte. Uno de sus defensores más conocidos es el filósofo sueco **Nick Bostrom**, que ha estudiado también los riesgos de una inteligencia superior a la humana.
 
 Sus partidarios recuerdan que siempre hemos modificado nuestra condición, con las gafas, las vacunas o la escritura. Quienes lo critican plantean varios problemas. Las mejoras podrían estar solo al alcance de los ricos y crear una desigualdad nueva, inscrita en el propio cuerpo. Habermas ha añadido que unos hijos diseñados por sus padres quizá no podrían considerarse autores de su vida. Queda además una cuestión que interesó a Unamuno y a Heidegger, la de si una existencia sin muerte seguiría siendo humana.
 
@@ -40,7 +40,7 @@ Sus partidarios recuerdan que siempre hemos modificado nuestra condición, con l
 
 El **cambio climático** y la desaparición de especies han obligado a revisar la relación con la naturaleza. La tradición ha sido casi siempre **antropocéntrica**, es decir, ha considerado que solo los seres humanos tienen valor moral por sí mismos. Las respuestas actuales son diversas:
 
-- **La responsabilidad con el futuro.** El alemán **Hans Jonas** propuso en 1979 un nuevo imperativo. Debemos actuar de tal manera que los efectos de nuestra acción permitan que siga habiendo una vida humana auténtica en la Tierra. Kant pensó en las personas presentes, y Jonas incluye a las que aún no han nacido.
+- **La responsabilidad con el futuro.** El alemán **Hans Jonas** propuso en 1979 un nuevo imperativo: debemos actuar de tal manera que los efectos de nuestra acción permitan que siga habiendo una vida humana auténtica en la Tierra. Kant pensó en las personas presentes, y Jonas incluye a las que aún no han nacido.
 
 - **La consideración de los animales.** El australiano **Peter Singer** continúa a Bentham, y sostiene que el sufrimiento de un animal cuenta moralmente. Llama **especismo** al desprecio de sus intereses solo porque no pertenecen a nuestra especie.
 
@@ -54,7 +54,7 @@ A estas propuestas se une una cuestión de justicia. Los países que menos han c
 
 Las cuestiones actuales son nuevas, pero se enlazan con las antiguas. La discusión sobre si una máquina piensa obliga a volver a Descartes. La difusión de noticias falsas recuerda el enfrentamiento de Sócrates con los sofistas, y la protección de los datos personales continúa la defensa de la libertad individual que hizo Mill. Quien habla de los derechos de los refugiados se encuentra con Kant y con Arendt.
 
-Esto no significa que los filósofos del pasado tuvieran ya las respuestas. Muchos justificaron la esclavitud o excluyeron a las mujeres, y ninguno conoció nuestros problemas. Lo que ofrecen son conceptos, distinciones y maneras de argumentar que podemos aprovechar y corregir.
+Esto no significa que los filósofos del pasado tuvieran ya las respuestas. Muchos justificaron la esclavitud o excluyeron a las mujeres, y ninguno conoció nuestros problemas. Lo que sí ofrecen son conceptos, distinciones y maneras de argumentar que podemos aprovechar y corregir.
 
 La filosofía comenzó en Grecia cuando algunas personas quisieron dar razones en lugar de repetir lo que habían recibido. Desde entonces ha cambiado de temas, de lenguas y de métodos, pero conserva esa exigencia. Ninguna ciencia y ninguna máquina pueden decidir por nosotros qué vida merece la pena ni qué sociedad es justa. Mientras haya que elegir, seguirá siendo necesario pensar.
 

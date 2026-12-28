@@ -4,7 +4,7 @@
 
 La **filosofía analítica** es una corriente que intenta resolver los problemas filosóficos mediante el análisis del lenguaje. Nació a finales del siglo XIX y comienzos del XX con los trabajos de Gottlob Frege en Alemania y de Bertrand Russell y G. E. Moore en Inglaterra. En la Viena de los años veinte adoptó una forma más radical, y con la llegada del nazismo muchos de sus miembros la llevaron a los Estados Unidos.
 
-Su origen está en las matemáticas. Los matemáticos querían asegurar los fundamentos de su ciencia, y para ello necesitaban razonamientos sin ningún salto ni ambigüedad. La lógica de Aristóteles, que apenas había cambiado en dos mil años, no era suficiente. Hizo falta inventar una nueva, escrita con símbolos.
+Su origen está en las matemáticas. Los matemáticos querían asegurar los fundamentos de su ciencia, y para ello necesitaban razonamientos sin ningún salto ni ambigüedad. La lógica de Aristóteles, que apenas había cambiado en dos mil años, no era suficiente, y hubo que inventar una nueva, escrita con símbolos.
 
 Esa lógica resultó útil también para la filosofía. El lenguaje corriente oculta a veces la estructura de lo que decimos, y nos hace ver problemas donde no los hay. Estos autores comparten, por tanto, tres ideas:
 
@@ -24,15 +24,15 @@ Quería demostrar que la aritmética es una parte de la lógica, una tesis que r
 
 ### Sentido y referencia
 
-En un artículo de 1892 planteó un problema que parece sencillo. Los antiguos llamaban lucero del alba a una estrella que se ve al amanecer, y lucero de la tarde a otra que se ve al anochecer. Los dos son en realidad Venus. Decir que el lucero del alba es el lucero de la tarde nos informa de algo que hubo que descubrir. Decir, en cambio, que el lucero del alba es el lucero del alba no enseña nada.
+En un artículo de 1892 planteó un problema que parece sencillo. Los antiguos llamaban lucero del alba a una estrella que se ve al amanecer, y lucero de la tarde a otra que se ve al anochecer, pero los dos son en realidad Venus. Decir que el lucero del alba es el lucero de la tarde nos informa de algo que hubo que descubrir. Decir, en cambio, que el lucero del alba es el lucero del alba no enseña nada.
 
-Frege distingue por ello dos aspectos de una expresión. La **referencia** es el objeto que nombra, y el **sentido** es la manera en que lo presenta. Las dos expresiones tienen la misma referencia y distinto sentido. Este no debe confundirse con la imagen que cada cual se forma, que es privada. El sentido es común, y por eso podemos entendernos.
+Por eso Frege distingue dos aspectos de una expresión. La **referencia** es el objeto que nombra, y el **sentido** es la manera en que lo presenta. Las dos expresiones tienen la misma referencia y distinto sentido. El sentido no debe confundirse con la imagen que cada cual se forma, porque esta es privada y él es común, y por eso podemos entendernos.
 
 > Frege creó la lógica moderna e intentó fundar en ella la aritmética. Distinguió la referencia de una expresión, que es el objeto que nombra, de su sentido, que es el modo de presentarlo.
 
 ## Bertrand Russell
 
-**Bertrand Russell** (1872-1970), de familia aristocrática, estudió y enseñó en Cambridge. Fue también un ciudadano comprometido. Estuvo en la cárcel por oponerse a la Primera Guerra Mundial, defendió el voto de las mujeres y luchó contra las armas nucleares. En 1950 recibió el Premio Nobel de Literatura.
+**Bertrand Russell** (1872-1970), de familia aristocrática, estudió y enseñó en Cambridge. Fue también un ciudadano comprometido: estuvo en la cárcel por oponerse a la Primera Guerra Mundial, defendió el voto de las mujeres y luchó contra las armas nucleares. En 1950 recibió el Premio Nobel de Literatura.
 
 ### La paradoja
 
@@ -42,7 +42,7 @@ Un ejemplo ayuda a entenderlo. El barbero de un pueblo afeita a todos los que no
 
 ### La teoría de las descripciones
 
-Russell aplicó la lógica a otro problema. La frase «El actual rey de Francia es calvo» parece hablar de alguien, pero Francia no tiene rey. Algunos filósofos habían supuesto que esos objetos inexistentes tienen algún tipo de ser. Russell mostró en 1905 que la gramática nos engaña. La frase afirma en realidad que hay una persona, y solo una, que reina hoy en Francia, y que esa persona es calva. Como la primera parte es falsa, toda la frase lo es, y no hace falta admitir ningún rey misterioso.
+Russell aplicó la lógica a otro problema. La frase «El actual rey de Francia es calvo» parece hablar de alguien, pero Francia no tiene rey. Algunos filósofos habían supuesto que esos objetos inexistentes tienen algún tipo de ser. Russell mostró en 1905 que la gramática nos engaña, porque la frase afirma en realidad que hay una persona, y solo una, que reina hoy en Francia, y que esa persona es calva. Como la primera parte es falsa, toda la frase lo es, y no hace falta admitir ningún rey misterioso.
 
 Este análisis se convirtió en un modelo. La forma aparente de una frase puede ser distinta de su **forma lógica**, y descubrirla hace desaparecer el problema.
 
@@ -64,7 +64,7 @@ Muchos querían también una sociedad más justa, y veían en la claridad un arm
 
 Los neopositivistas distinguen dos clases de enunciados con sentido. Los de la lógica y las matemáticas son verdaderos por el significado de sus términos, y no informan sobre el mundo. Los de las ciencias describen hechos. Para estos propusieron el **criterio de verificación**, según el cual un enunciado tiene sentido solo si sabemos qué experiencias permitirían comprobarlo.
 
-Una frase como «En la cara oculta de la Luna hay montañas» tenía sentido antes de que nadie pudiera verla, puesto que se sabía qué habría que observar. En cambio, «La nada nadea», una expresión de Heidegger que Carnap tomó como ejemplo, no es falsa, sino que **carece de sentido**. Está construida como una frase normal, pero ninguna experiencia podría confirmarla ni desmentirla.
+Una frase como «En la cara oculta de la Luna hay montañas» tenía sentido antes de que nadie pudiera verla, porque se sabía qué habría que observar. En cambio, «La nada nadea», una expresión de Heidegger que Carnap tomó como ejemplo, no es falsa, sino que **carece de sentido**. Está construida como una frase normal, pero ninguna experiencia podría confirmarla ni desmentirla.
 
 La **metafísica** y la teología quedan así fuera del conocimiento. No describen nada, y a lo sumo expresan una actitud ante la vida, como lo hace la música. Algo parecido ocurre con la ética, cuyos juicios manifiestan sentimientos o deseos. La filosofía no tiene un objeto propio, y su tarea es aclarar los enunciados de la ciencia.
 
@@ -84,7 +84,7 @@ La **metafísica** y la teología quedan así fuera del conocimiento. No describ
 
 La nueva lógica fue uno de los grandes avances del siglo, y sin ella no existirían los ordenadores. La filosofía analítica extendió además unos hábitos de claridad y de argumentación que siguen siendo su mejor herencia.
 
-Sus proyectos más ambiciosos, en cambio, fracasaron. En 1931, Kurt Gödel demostró que ningún sistema de reglas que incluya la aritmética, si carece de contradicciones, puede probar todas las verdades sobre los números. El criterio de verificación tampoco resistió las críticas. No puede comprobarse por la experiencia, y según su propia norma carecería de sentido. Karl Popper añadió que las leyes científicas, que hablan de todos los casos, nunca pueden verificarse por completo.
+Sus proyectos más ambiciosos, en cambio, fracasaron. En 1931, Kurt Gödel demostró que ningún sistema de reglas que incluya la aritmética, si carece de contradicciones, puede probar todas las verdades sobre los números. El criterio de verificación tampoco resistió las críticas, porque él mismo no puede comprobarse por la experiencia y, según su propia norma, carecería de sentido. Karl Popper añadió que las leyes científicas, que hablan de todos los casos, nunca pueden verificarse por completo.
 
 La comparación con **Hume** es la más clara. Él había pedido que se arrojaran al fuego los libros que no contuvieran ni razonamientos matemáticos ni razonamientos basados en la experiencia. El Círculo de Viena repite la misma división, pero ya no pregunta de qué impresión procede una idea, sino si una frase tiene sentido. Con ello, la crítica del conocimiento se convierte en crítica del lenguaje, y ese será también el centro de la filosofía de Wittgenstein.
 

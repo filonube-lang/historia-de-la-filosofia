@@ -8,7 +8,7 @@ La mayoría no vivió en Atenas, sino en las colonias griegas de Asia Menor y de
 
 ### La _physis_ y el _arjé_
 
-Todos ellos se preguntan por la **_physis_** o naturaleza, que para los griegos es el conjunto de lo que existe y también la fuerza interna que lo hace nacer y cambiar. Observan que las cosas se transforman sin cesar, pero que el mundo conserva un orden, como muestran las estaciones o el movimiento de los astros.
+Todos se preguntan por la **_physis_** o naturaleza, que para los griegos es el conjunto de lo que existe y también la fuerza interna que lo hace nacer y cambiar. Observan que las cosas se transforman sin cesar, pero que el mundo conserva un orden, como muestran las estaciones o el movimiento de los astros.
 
 Para explicarlo buscan el **_arjé_**, el principio del que proceden todas las cosas y que permanece en medio de los cambios. Según su respuesta, suelen clasificarse en dos grupos:
 
@@ -24,17 +24,17 @@ La filosofía comenzó en Mileto, una rica ciudad comercial de Asia Menor, duran
 
 ### Tales
 
-**Tales** es considerado el primer filósofo. Fue también astrónomo, y la tradición cuenta que predijo un eclipse de Sol en el año 585 a. C. Afirmó que el _arjé_ es el agua, y aunque no conservamos sus razones, Aristóteles supone que se fijó en que el alimento y las semillas de todos los seres vivos son húmedos (_Metafísica_, I, 3).
+**Tales** es considerado el primer filósofo. Fue también astrónomo, y la tradición cuenta que predijo un eclipse de Sol en el año 585 a. C. Afirmó que el _arjé_ es el agua. No conservamos sus razones, aunque Aristóteles supone que se fijó en que el alimento y las semillas de todos los seres vivos son húmedos (_Metafísica_, I, 3).
 
 ### Anaximandro
 
-**Anaximandro** vio una dificultad en esa respuesta. En la naturaleza hay contrarios, como lo caliente y lo frío o lo seco y lo húmedo. Si uno de ellos fuera el principio de todo, habría destruido a su opuesto, de modo que el origen debe ser algo que no tenga ninguna de esas cualidades, y lo llamó **_ápeiron_**, lo ilimitado e indeterminado.
+**Anaximandro** vio una dificultad en esa respuesta. En la naturaleza hay contrarios, como lo caliente y lo frío o lo seco y lo húmedo. Si uno de ellos fuera el principio de todo, habría destruido a su opuesto. El origen debe ser, por tanto, algo que no tenga ninguna de esas cualidades, y Anaximandro lo llamó **_ápeiron_**, lo ilimitado e indeterminado.
 
 Los contrarios se separan del _ápeiron_ y dominan por turnos, como el calor en verano y el frío en invierno. Anaximandro compara este orden con la justicia, ya que el exceso de cada uno se paga con el triunfo del otro. Sostuvo además que la Tierra se mantiene en el centro del universo sin apoyarse en nada, y que los seres humanos proceden de otros animales parecidos a los peces.
 
 ### Anaxímenes
 
-**Anaxímenes** volvió a un elemento concreto, el aire, pero explicó cómo se convierte en todo lo demás. Al dilatarse se transforma en fuego, un proceso que se llama **rarefacción**. Al comprimirse se convierte en viento, nube, agua, tierra y piedra, por **condensación**. Las diferencias entre las cosas se deben así a que el mismo aire está más o menos concentrado.
+**Anaxímenes** volvió a un elemento concreto, el aire, pero explicó cómo se convierte en todo lo demás. Al dilatarse se transforma en fuego, un proceso que se llama **rarefacción**, y al comprimirse se convierte en viento, nube, agua, tierra y piedra, por **condensación**. Las diferencias entre las cosas se deben así a que el mismo aire está más o menos concentrado.
 
 > Los tres filósofos de Mileto explican la naturaleza por un principio único. Tales propone el agua, Anaximandro lo indeterminado y Anaxímenes el aire, cuya condensación y rarefacción permiten entender cómo una sola cosa produce muchas.
 
@@ -46,7 +46,7 @@ Los filósofos de Mileto habían preguntado de qué están hechas las cosas. Los
 
 ### Los números
 
-Los pitagóricos descubrieron que los sonidos que combinan bien dependen de proporciones sencillas. Una cuerda con la mitad de longitud que otra produce la misma nota, pero más aguda, la octava. Si la música obedece a los números, pensaron, también puede hacerlo el resto de la realidad.
+Los pitagóricos descubrieron que los sonidos que combinan bien dependen de proporciones sencillas. Una cuerda con la mitad de longitud que otra produce la misma nota, pero más aguda, la octava. Pensaron entonces que, si la música obedece a los números, también puede hacerlo el resto de la realidad.
 
 Aristóteles resume su doctrina diciendo que para ellos las cosas son números (_Metafísica_, I, 5). El principio de la realidad es, según esta idea, la proporción matemática que da a cada cosa su forma. Llamaron **armonía** al acuerdo entre elementos opuestos, y la encontraban tanto en la música como en los movimientos de los astros.
 
@@ -58,7 +58,7 @@ Pitágoras enseñaba que el alma es inmortal y que, al morir el cuerpo, pasa a o
 
 ## Heráclito
 
-Los filósofos anteriores habían buscado aquello que permanece bajo los cambios, mientras que **Heráclito** convierte el propio cambio en el centro de su filosofía. Vivió en Éfeso, en Asia Menor, hacia el año 500 a. C., y escribió en frases breves y difíciles que le valieron el apodo de «el Oscuro».
+Los filósofos anteriores habían buscado aquello que permanece bajo los cambios. **Heráclito**, en cambio, convierte el propio cambio en el centro de su filosofía. Vivió en Éfeso, en Asia Menor, hacia el año 500 a. C., y escribió en frases breves y difíciles que le valieron el apodo de «el Oscuro».
 
 ### El cambio
 
@@ -86,7 +86,7 @@ Mientras Heráclito buscaba el orden dentro del cambio, en Elea, al sur de Itali
 
 ### El ser
 
-La vía de la verdad parte de un principio que suele resumirse así: el ser es y el no ser no es. El **ser** es lo que existe. El **no ser**, en cambio, es la nada, que no existe y ni siquiera puede pensarse, porque pensar es siempre pensar en algo. De este principio se deducen los rasgos del ser:
+La vía de la verdad parte de un principio que suele resumirse así: el ser es y el no ser no es. El **ser** es lo que existe, mientras que el **no ser** es la nada, que no existe y ni siquiera puede pensarse, porque pensar es siempre pensar en algo. De este principio se deducen los rasgos del ser:
 
 - **Es eterno.** Si hubiera nacido, habría salido de la nada, y de la nada no puede salir nada. Por la misma razón no puede desaparecer.
 
@@ -100,7 +100,7 @@ Los sentidos nos muestran muchas cosas que cambian, pero Parménides concluye qu
 
 **Zenón**, discípulo de Parménides, defendió esta filosofía, según cuenta Platón, mostrando que las ideas habituales también llevan a conclusiones absurdas. Lo hizo mediante **paradojas**, argumentos que parten de lo que todos aceptan y llegan a un resultado inaceptable.
 
-La más conocida es la de Aquiles y la tortuga. Aquiles da ventaja a la tortuga en una carrera, y cuando llega al punto donde ella estaba, la tortuga ha avanzado un poco. Al alcanzar esa nueva posición, ella ha vuelto a avanzar. Como esto se repite sin fin, parece que nunca podrá alcanzarla, aunque la experiencia diga lo contrario.
+La más conocida es la de Aquiles y la tortuga. Aquiles da ventaja a la tortuga en una carrera, y cuando llega al punto donde ella estaba, la tortuga ha avanzado un poco. Al alcanzar esa nueva posición, ella ha vuelto a avanzar, y como esto se repite sin fin, parece que nunca podrá alcanzarla, aunque la experiencia diga lo contrario.
 
 > Parménides deduce mediante la razón que el ser es eterno, único e inmóvil, porque el cambio exigiría pasar por el no ser, que no existe. Zenón apoyó esta tesis con paradojas sobre el movimiento.
 
@@ -116,7 +116,7 @@ Las raíces no se mueven solas, sino que una fuerza las une, el **Amor**, y otra
 
 ### Anaxágoras
 
-**Anaxágoras** nació en Clazómenas, en Asia Menor, y enseñó durante años en Atenas. Pensaba que cuatro elementos no bastan para explicar tanta variedad. Si comemos pan y crecen la carne y los huesos, estos debían estar ya de algún modo en el pan.
+**Anaxágoras** nació en Clazómenas, en Asia Menor, y enseñó durante años en Atenas. Pensaba que cuatro elementos no bastan para explicar tanta variedad, porque, si comemos pan y crecen la carne y los huesos, estos debían estar ya de algún modo en el pan.
 
 La realidad se compone de infinitas **semillas**, a las que Aristóteles llamó **homeomerías**. En cada cosa hay una porción de todas las demás, y le damos el nombre de lo que predomina en ella.
 
@@ -132,7 +132,7 @@ Al principio todas las semillas estaban mezcladas. El **_Nous_**, una inteligenc
 
 Los átomos chocan, se enganchan y forman los cuerpos, igual que con las mismas letras se escriben palabras diferentes. No tienen color ni sabor, ya que estas cualidades aparecen cuando los átomos de las cosas actúan sobre nuestros sentidos. Por este motivo la misma miel puede parecer dulce a una persona y amarga a otra.
 
-En este universo no interviene ninguna inteligencia ni hay una finalidad. Todo ocurre por necesidad, como resultado de los movimientos y los choques anteriores, y esta forma de explicar la naturaleza se llama **mecanicismo**. También el alma está hecha de átomos que se dispersan con la muerte.
+En este universo no interviene ninguna inteligencia ni hay una finalidad. Todo ocurre por necesidad, como resultado de los movimientos y los choques anteriores. Esta forma de explicar la naturaleza se llama **mecanicismo**. También el alma está hecha de átomos que se dispersan con la muerte.
 
 Demócrito escribió además sobre ética, y defendió que la felicidad consiste en la serenidad de ánimo, que se consigue con la moderación.
 

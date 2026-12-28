@@ -16,13 +16,13 @@ La hermenéutica del siglo XX parte de esta idea. Hans-Georg Gadamer y Paul Rico
 
 ### Los prejuicios y la tradición
 
-La Ilustración quiso eliminar todos los **prejuicios**, y Gadamer responde que esa pretensión es también un prejuicio. La palabra significa solo un juicio previo, que puede ser falso o verdadero. Nadie se acerca a un texto con la mente vacía, porque hemos recibido un lenguaje, unas expectativas y unas preguntas de nuestra **tradición**. Gracias a ellos empezamos a comprender.
+La Ilustración quiso eliminar todos los **prejuicios**, y Gadamer responde que esa pretensión es también un prejuicio. La palabra solo significa un juicio previo, que puede ser falso o verdadero. Nadie se acerca a un texto con la mente vacía, porque hemos recibido un lenguaje, unas expectativas y unas preguntas de nuestra **tradición**. Gracias a ellos empezamos a comprender.
 
-Esto no obliga a conservarlos. Cuando leemos con atención, el texto nos sorprende y nos hace corregir lo que esperábamos. De ese modo distinguimos los prejuicios que ayudan de los que impiden entender.
+Esto no obliga a conservarlos, porque, cuando leemos con atención, el texto nos sorprende y nos hace corregir lo que esperábamos. De ese modo distinguimos los prejuicios que ayudan de los que impiden entender.
 
 ### El círculo hermenéutico y la fusión de horizontes
 
-La comprensión se mueve en un círculo. Para entender una frase necesitamos una idea del libro entero, y esa idea se forma a partir de las frases. Este **círculo hermenéutico** no es un error de razonamiento, sino el modo en que avanza toda lectura. Cada vuelta mejora la anterior.
+La comprensión se mueve en un círculo: para entender una frase necesitamos una idea del libro entero, y esa idea se forma a partir de las frases. Este **círculo hermenéutico** no es un error de razonamiento, sino el modo en que avanza toda lectura, en la que cada vuelta mejora la anterior.
 
 Quien lee un libro antiguo tiene además un **horizonte**, todo lo que puede ver desde su época, y el autor tenía otro distinto. No podemos abandonar el nuestro para trasladarnos al pasado, ni debemos imponérselo. Comprender es una **fusión de horizontes**, en la que ambos se amplían. Por eso cada época entiende de otra manera a Platón o a Cervantes, sin que haya una interpretación definitiva.
 
@@ -48,7 +48,7 @@ Su aportación más conocida se refiere a la persona. Hemos cambiado de aspecto,
 
 - **La ipseidad** es la fidelidad a uno mismo. Quien cumple una promesa sigue siendo él, aunque hayan cambiado sus sentimientos.
 
-Las dos se unen en el **relato**. Respondemos a la pregunta de quiénes somos contando nuestra vida, y al contarla damos un orden a los hechos dispersos. Es una **identidad narrativa**, que puede revisarse y en la que intervienen los demás, puesto que aparecen en nuestra historia y nosotros en la suya. En **_Sí mismo como otro_** (1990) la relacionó con la ética, que resume como el deseo de una vida buena, con otros y para otros, en instituciones justas.
+Las dos se unen en el **relato**. Respondemos a la pregunta de quiénes somos contando nuestra vida, y al contarla damos un orden a los hechos dispersos. Es una **identidad narrativa**, que puede revisarse y en la que intervienen los demás, porque aparecen en nuestra historia y nosotros en la suya. En **_Sí mismo como otro_** (1990) la relacionó con la ética, que resume como el deseo de una vida buena, con otros y para otros, en instituciones justas.
 
 > Ricoeur une la confianza y la sospecha, la explicación y la comprensión. Nuestra identidad es narrativa, porque nos entendemos al contar nuestra vida, y se mantiene mediante la fidelidad a la palabra dada.
 
@@ -56,11 +56,11 @@ Las dos se unen en el **relato**. Respondemos a la pregunta de quiénes somos co
 
 **Emmanuel Levinas** (1906-1995) nació en Lituania, en una familia judía, y se hizo francés. Estudió con Husserl y Heidegger. Durante la guerra estuvo en un campo de prisioneros, mientras los nazis asesinaban a casi toda su familia en su país. Se preguntó desde entonces cómo una cultura tan rica en filosofía había permitido la barbarie. Su obra principal es **_Totalidad e infinito_** (1961).
 
-Cree que la filosofía occidental ha buscado siempre la **totalidad**. Ha querido reunir todas las cosas en un sistema, reducir lo distinto a lo ya conocido, y esa actitud acaba justificando la violencia. También Heidegger pone el ser por delante de las personas.
+Cree que la filosofía occidental ha buscado siempre la **totalidad**. Ha querido reunir todas las cosas en un sistema y reducir lo distinto a lo ya conocido, y esa actitud acaba justificando la violencia. También Heidegger pone el ser por delante de las personas.
 
 El **otro** no se deja encerrar en ningún concepto. Lo descubrimos en su **rostro**, que no es solo la forma de su cara, sino su presencia frágil y expuesta, que nos mira y nos habla. Antes de cualquier razonamiento, el rostro dice «no matarás». Nos hace **responsables** de él sin que lo hayamos elegido, y sin que podamos exigirle lo mismo a cambio.
 
-La **ética** es por eso la filosofía primera. No se añade a una teoría previa del ser o del conocimiento, porque la relación con el otro es anterior a las dos. En ella se abre una huella del **infinito**, de aquello que nunca podremos poseer, y Levinas llama Dios a ese infinito.
+Por eso la **ética** es la filosofía primera. No se añade a una teoría previa del ser o del conocimiento, porque la relación con el otro es anterior a las dos. En ella se abre una huella del **infinito**, de aquello que nunca podremos poseer, y Levinas llama Dios a ese infinito.
 
 > Levinas critica una filosofía que reduce al otro a un concepto. Su rostro nos hace responsables antes de cualquier decisión, y por ello la ética es la filosofía primera.
 

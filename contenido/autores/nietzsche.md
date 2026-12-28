@@ -28,7 +28,7 @@ Muchos de estos libros están formados por **aforismos**, textos breves que pres
 
 ## El punto de partida: la vida y la tragedia griega
 
-En la segunda mitad del siglo XIX, Europa confiaba en la ciencia y en el progreso. Nietzsche piensa, por el contrario, que su cultura está enferma, porque lleva siglos despreciando el cuerpo, los instintos y las pasiones. Su filosofía es un **vitalismo**, ya que considera la vida como la realidad fundamental y como el criterio para juzgar las ideas y los valores. De cada uno de ellos pregunta si fortalece la vida o la debilita.
+En la segunda mitad del siglo XIX, Europa confiaba en la ciencia y en el progreso. Nietzsche piensa, por el contrario, que su cultura está enferma, porque lleva siglos despreciando el cuerpo, los instintos y las pasiones. Su filosofía es un **vitalismo**, porque considera la vida como la realidad fundamental y como el criterio para juzgar las ideas y los valores. De cada uno de ellos pregunta si fortalece la vida o la debilita.
 
 ### Lo apolíneo y lo dionisíaco
 
@@ -50,11 +50,11 @@ No se trata, por tanto, de una victoria de Apolo sobre Dioniso, porque la traged
 
 ## La crítica de la metafísica
 
-Platón había dividido la realidad en dos mundos. El verdadero era el de las Ideas, eterno e inmutable, mientras que el mundo de los sentidos, en el que todo nace y muere, quedaba reducido a una copia imperfecta. Nietzsche considera que este **dualismo** es el gran error de la filosofía.
+Platón había dividido la realidad en dos mundos: el verdadero era el de las Ideas, eterno e inmutable, mientras que el mundo de los sentidos, en el que todo nace y muere, quedaba reducido a una copia imperfecta. Nietzsche considera que este **dualismo** es el gran error de la filosofía.
 
 El llamado mundo verdadero es una invención. Solo existe la realidad que muestran los sentidos, y esa realidad es **devenir**, un cambio continuo sin nada permanente por debajo. Por eso elogia a Heráclito, aunque le reprocha que también desconfiara de los sentidos.
 
-La invención tiene una causa psicológica. El cambio, el dolor y la muerte nos asustan, y nos tranquiliza imaginar otra realidad donde no existan. Quien inventa ese mundo está juzgando este, puesto que lo considera insuficiente. Detrás de la metafísica hay, en consecuencia, un rechazo de la vida.
+La invención tiene una causa psicológica. El cambio, el dolor y la muerte nos asustan, y nos tranquiliza imaginar otra realidad donde no existan. Quien inventa ese mundo está juzgando este, porque lo considera insuficiente. Por eso, detrás de la metafísica hay un rechazo de la vida.
 
 Influye además el lenguaje. Como decimos «yo pienso» o «el rayo brilla», creemos que detrás de cada acción hay una cosa estable que la realiza, y trasladamos a la realidad lo que solo es una regla de la gramática. En _El crepúsculo de los ídolos_ llega a decir que no nos libraremos de Dios mientras sigamos creyendo en la gramática.
 
@@ -96,7 +96,7 @@ La genealogía descubre dos formas opuestas de valorar:
 
 - **Moral de esclavos.** Nace de quienes padecen el poder de los fuertes. Llaman malvado al poderoso y, por contraste, bueno al humilde, al paciente y al que sufre.
 
-La primera comienza por una afirmación y la segunda por una negación. Su origen es el **resentimiento**, el odio de quien no puede vengarse con actos y lo hace mediante los valores. Nietzsche lo explica con una comparación. Los corderos consideran malvadas a las aves de presa y se creen buenos por no ser como ellas, de manera que presentan como un mérito lo que es incapacidad.
+La primera comienza por una afirmación y la segunda por una negación. Su origen es el **resentimiento**, el odio de quien no puede vengarse con actos y lo hace mediante los valores. Nietzsche lo explica con una comparación: los corderos consideran malvadas a las aves de presa y se creen buenos por no ser como ellas, y así presentan como un mérito lo que es incapacidad.
 
 Esta inversión comenzó, a su juicio, con el judaísmo y triunfó con el cristianismo, que convirtió en virtudes la humildad, la obediencia y la compasión, y en pecados el orgullo y los instintos.
 
@@ -114,7 +114,7 @@ Nietzsche cree que la moral de esclavos sigue dominando Europa, incluso entre qu
 
 Los valores de Occidente se apoyaban en la fe en Dios, y Nietzsche advierte que esa fe está desapareciendo. En _La gaya ciencia_ (§ 125), un hombre loco busca a Dios en la plaza con una linterna encendida en pleno día y termina por anunciar: «¡Dios ha muerto! ¡Dios sigue muerto! ¡Y nosotros lo hemos matado!». Quienes se ríen de él tampoco creen en Dios, pero no comprenden lo que han perdido.
 
-La **muerte de Dios** no es un argumento contra su existencia. Es un diagnóstico sobre la cultura europea, en la que Dios ha dejado de servir de fundamento a la verdad, a la moral y al sentido de la vida. La ciencia y la crítica ilustrada han hecho increíble esa creencia, y sin embargo se pretende conservar los valores que dependían de ella.
+La **muerte de Dios** no es un argumento contra su existencia, sino un diagnóstico sobre la cultura europea, en la que Dios ha dejado de servir de fundamento a la verdad, a la moral y al sentido de la vida. La ciencia y la crítica ilustrada han hecho increíble esa creencia y, sin embargo, se pretende conservar los valores que dependían de ella.
 
 ### El nihilismo
 
@@ -136,7 +136,7 @@ Destruir los viejos valores solo es la mitad de la tarea. La otra mitad consiste
 
 ### La voluntad de poder
 
-Los seres vivos no buscan solo conservarse, como suele creerse. Quieren crecer, vencer resistencias y dar forma a lo que los rodea, y a ese impulso lo llama Nietzsche **voluntad de poder**. Schopenhauer había hablado también de una voluntad que lo mueve todo, pero proponía apagarla para dejar de sufrir. Nietzsche propone afirmarla.
+Los seres vivos no buscan solo conservarse, como suele creerse, sino que quieren crecer, vencer resistencias y dar forma a lo que los rodea, y a ese impulso lo llama Nietzsche **voluntad de poder**. Schopenhauer había hablado también de una voluntad que lo mueve todo, pero proponía apagarla para dejar de sufrir, mientras que Nietzsche propone afirmarla.
 
 No equivale al simple deseo de dominar a otros. Una de sus formas más altas es el dominio de uno mismo, y otra, la creación del artista. Tampoco sería fiel a los textos presentarla como algo inofensivo, porque Nietzsche incluye en ella la lucha y la jerarquía. Los especialistas discuten si se trata de una teoría sobre toda la realidad o solo sobre la vida y la psicología.
 
@@ -160,7 +160,7 @@ El paso del león al niño es el más importante. Decir que no a un mandato nos 
 
 El **eterno retorno** es la idea de que todo lo que ocurre se repetirá infinitas veces y exactamente igual. Nietzsche la presenta en _La gaya ciencia_ (§ 341) con una suposición. Un demonio nos anuncia que tendremos que vivir de nuevo nuestra vida, con cada dolor y cada alegría, sin nada distinto, y pregunta si lo maldeciríamos o lo recibiríamos como una buena noticia.
 
-En algunas notas exploró esta idea como una teoría sobre el universo, pero en sus libros funciona sobre todo como una prueba. Solo quien ama su vida puede desear que se repita. Se opone, además, al tiempo lineal del cristianismo, que espera al final de la historia una salvación que dé sentido a lo anterior. En el eterno retorno cada momento vale por sí mismo.
+En algunas notas exploró esta idea como una teoría sobre el universo, pero en sus libros funciona sobre todo como una prueba. Solo quien ama su vida puede desear que se repita. El eterno retorno se opone, además, al tiempo lineal del cristianismo, que espera al final de la historia una salvación que dé sentido a lo anterior. En él, en cambio, cada momento vale por sí mismo.
 
 A esa aceptación completa la llama **_amor fati_**, amor al destino. No es una resignación ante lo inevitable, sino la capacidad de querer la propia vida tal como ha sido, con sus sufrimientos.
 

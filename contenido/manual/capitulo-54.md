@@ -22,7 +22,7 @@ No quería que la llamaran filósofa, porque pensaba que la filosofía había de
 
 ### Una forma nueva de poder
 
-Arendt sostiene que el **totalitarismo** no es una tiranía más dura que las antiguas. El tirano persigue a sus enemigos y quiere que los demás se queden en su casa. El régimen totalitario pretende controlarlo todo, incluidas las ideas y la vida privada, y continúa aterrorizando cuando ya no le quedan opositores. Hitler y Stalin son sus dos ejemplos.
+Arendt sostiene que el **totalitarismo** no es una tiranía más dura que las antiguas. El tirano persigue a sus enemigos y quiere que los demás se queden en su casa, mientras que el régimen totalitario pretende controlarlo todo, incluidas las ideas y la vida privada, y continúa aterrorizando cuando ya no le quedan opositores. Hitler y Stalin son sus dos ejemplos.
 
 Se apoya en dos instrumentos:
 
@@ -30,13 +30,13 @@ Se apoya en dos instrumentos:
 
 - **El terror.** Elimina a grupos enteros por lo que son, y no por lo que han hecho. Al destruir la confianza entre las personas impide que actúen juntas.
 
-Ambos encuentran su público en una sociedad de **masas**, formada por individuos aislados que han perdido sus vínculos y sienten que no cuentan para nadie. La **soledad** es para Arendt el terreno en el que crece el totalitarismo, ya que ofrece a esas personas un lugar en un gran movimiento.
+Ambos encuentran su público en una sociedad de **masas**, formada por individuos aislados que han perdido sus vínculos y sienten que no cuentan para nadie. La **soledad** es para Arendt el terreno en el que crece el totalitarismo, porque este ofrece a esas personas un lugar en un gran movimiento.
 
 ### Los campos y los derechos
 
 Los campos de concentración eran el centro del sistema. En ellos se intentó demostrar que todo es posible y que se puede hacer superfluos a los seres humanos. Primero se les quitaban los derechos, después la condición moral y por último la individualidad, hasta reducirlos a un número.
 
-El primer paso había comenzado mucho antes. Los apátridas y refugiados descubrieron que los **derechos humanos**, que se consideran propios de cualquier persona, no los protegía nadie cuando perdían la ciudadanía. Arendt concluye que hay un derecho anterior a todos los demás, el **derecho a tener derechos**, es decir, a pertenecer a una comunidad que los garantice.
+El primer paso se había dado mucho antes. Los apátridas y refugiados descubrieron que los **derechos humanos**, que se consideran propios de cualquier persona, no los protegía nadie cuando perdían la ciudadanía. Arendt concluye que hay un derecho anterior a todos los demás, el **derecho a tener derechos**, es decir, a pertenecer a una comunidad que los garantice.
 
 > El totalitarismo quiere dominar la vida entera mediante la ideología y el terror, y se apoya en masas de individuos solos. Sus campos hacen superfluas a las personas. Frente a ello, Arendt reclama el derecho a tener derechos.
 
@@ -64,7 +64,7 @@ La acción tiene también sus riesgos, porque no podemos deshacer lo que hemos h
 
 La acción necesita un lugar en el que unos aparezcan ante otros. Arendt lo encuentra en la **polis** griega, donde los ciudadanos salían de su casa para debatir entre iguales. Ese es el **espacio público**, distinto del privado, dedicado a las necesidades de la vida. El **poder** nace allí cuando las personas actúan de acuerdo. No debe confundirse con la **violencia**, que utiliza instrumentos y aparece precisamente cuando el poder se debilita.
 
-La época moderna ha hecho retroceder la política. La labor y el consumo ocupan el primer lugar, y la administración de la economía sustituye al debate. Una sociedad en la que cada uno se ocupa solo de sus asuntos corre el peligro de perder la libertad. Para Arendt, esta no es una cualidad interior, sino algo que se ejerce al participar con otros.
+La época moderna ha hecho retroceder la política. La labor y el consumo ocupan el primer lugar, y la administración de la economía sustituye al debate. Una sociedad en la que cada uno se ocupa solo de sus asuntos corre el peligro de perder la libertad. Para Arendt, la libertad no es una cualidad interior, sino algo que se ejerce al participar con otros.
 
 > Arendt distingue la labor, que mantiene la vida, el trabajo, que construye un mundo, y la acción, que nos une a los demás. La política es el espacio donde personas distintas e iguales comienzan juntas algo nuevo.
 
@@ -74,7 +74,7 @@ En 1961, Arendt asistió en Jerusalén al juicio de **Adolf Eichmann**, el funci
 
 Llamó a esto la **banalidad del mal**. No quería decir que los crímenes fueran banales ni que Eichmann fuera inocente, pues aprobó su condena. Lo que carecía de profundidad eran sus motivos. El mayor daño puede causarlo alguien que no odia de manera especial, pero que ha renunciado a **pensar** en lo que hace y a ponerse en el lugar de los otros.
 
-Pensar es para Arendt un diálogo de cada uno consigo mismo, como había enseñado Sócrates. Quien lo practica sabe que tendrá que convivir con el autor de sus actos, y hay cosas que no hará por ese motivo. El pensamiento no garantiza la bondad, pero puede evitar catástrofes en los momentos en que todos se dejan arrastrar.
+Pensar es para Arendt un diálogo de cada uno consigo mismo, como había enseñado Sócrates. Quien lo practica sabe que tendrá que convivir con el autor de sus actos, y por ese motivo hay cosas que no hará. El pensamiento no garantiza la bondad, pero puede evitar catástrofes en los momentos en que todos se dejan arrastrar.
 
 El libro provocó una gran polémica. Se la acusó de disculpar a Eichmann y de culpar a las víctimas, porque criticó también la conducta de algunos dirigentes judíos.
 
@@ -90,7 +90,7 @@ Se le han hecho varias objeciones:
 
 - **La separación entre lo privado y lo público.** Al dejar fuera de la política las necesidades de la vida, parece excluir de ella la pobreza y el trabajo doméstico. El feminismo ha insistido en que lo personal es también político.
 
-- **El retrato de Eichmann.** Investigaciones posteriores sostienen que era un nazi convencido, y que ante el tribunal fingió ser un simple funcionario. Aunque Arendt se equivocara en este caso, su idea puede servir para comprender otros.
+- **El retrato de Eichmann.** Investigaciones posteriores sostienen que era un nazi convencido, y que ante el tribunal fingió ser un simple funcionario. Aun así, aunque Arendt se equivocara en este caso, su idea puede servir para comprender otros.
 
 La comparación con otros autores precisa su posición:
 

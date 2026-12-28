@@ -4,7 +4,7 @@
 
 La **filosofía de la ciencia** estudia cómo trabajan los científicos, qué distingue sus teorías de otras creencias y en qué consiste su progreso. No compite con la física ni con la biología, sino que reflexiona sobre ellas. En el siglo XX se convirtió en una disciplina propia, a causa del enorme prestigio de la ciencia y de los cambios que había sufrido la física con Einstein y con la mecánica cuántica.
 
-La imagen más extendida era la del **inductivismo**. Según ella, el científico observa muchos casos, descubre una regularidad y la convierte en una ley. El Círculo de Viena la perfeccionó con el criterio de verificación, que exige comprobar los enunciados mediante la experiencia. Las teorías se irían acumulando, y cada una añadiría algo a las anteriores.
+La imagen más extendida era la del **inductivismo**. Según ella, el científico observa muchos casos, descubre una regularidad y la convierte en una ley. El Círculo de Viena perfeccionó esta idea con el criterio de verificación, que exige comprobar los enunciados mediante la experiencia. Las teorías se irían acumulando, y cada una añadiría algo a las anteriores.
 
 Karl Popper, Thomas Kuhn, Imre Lakatos y Paul Feyerabend discutieron esta imagen, y también discutieron entre ellos. Sus respuestas giran en torno a tres problemas:
 
@@ -34,13 +34,13 @@ El método de la ciencia es el de las **conjeturas y refutaciones**. El científ
 
 ### La sociedad abierta
 
-Popper trasladó esta actitud a la política. En **_La sociedad abierta y sus enemigos_** (1945) criticó a Platón, a Hegel y a Marx, porque creían conocer las leyes de la historia o el modelo de la sociedad perfecta. Quien está seguro de poseer la verdad no admite críticas. Una **sociedad abierta** reconoce que puede equivocarse, y la democracia es el sistema que permite corregir los errores y cambiar a los gobernantes sin violencia. En lugar de grandes revoluciones, propuso reformas parciales cuyos resultados se puedan comprobar.
+Popper trasladó esta actitud a la política. En **_La sociedad abierta y sus enemigos_** (1945) criticó a Platón, a Hegel y a Marx, porque creían conocer las leyes de la historia o el modelo de la sociedad perfecta. Quien está seguro de poseer la verdad no admite críticas. Una **sociedad abierta**, en cambio, reconoce que puede equivocarse, y la democracia es el sistema que permite corregir los errores y cambiar a los gobernantes sin violencia. En lugar de grandes revoluciones, propuso reformas parciales cuyos resultados se puedan comprobar.
 
 > Para Popper, ninguna teoría puede verificarse por completo. Es científica si puede ser refutada por la experiencia, y la ciencia avanza al eliminar errores. La misma actitud crítica caracteriza a la sociedad abierta y democrática.
 
 ## Thomas Kuhn
 
-**Thomas Kuhn** (1922-1996), físico e historiador estadounidense, comparó estas teorías con lo que habían hecho los científicos en realidad. En **_La estructura de las revoluciones científicas_** (1962) concluyó que casi nunca intentan refutar sus propias ideas. Trabajan dentro de un **paradigma**, que es el conjunto de teorías, métodos, ejemplos y valores que comparte una comunidad científica en una época. La astronomía de Ptolomeo y la física de Newton fueron paradigmas.
+**Thomas Kuhn** (1922-1996), físico e historiador estadounidense, comparó estas teorías con lo que habían hecho los científicos en realidad. En **_La estructura de las revoluciones científicas_** (1962) concluyó que casi nunca intentan refutar sus propias ideas, sino que trabajan dentro de un **paradigma**, que es el conjunto de teorías, métodos, ejemplos y valores que comparte una comunidad científica en una época. La astronomía de Ptolomeo y la física de Newton fueron paradigmas.
 
 La historia de una ciencia sigue varias fases:
 
@@ -58,9 +58,9 @@ La elección entre dos paradigmas no puede decidirse, por tanto, solo con prueba
 
 ## Imre Lakatos
 
-**Imre Lakatos** (1922-1974), húngaro exiliado en Londres, quiso reunir lo mejor de los dos. Kuhn tenía razón en que los científicos no abandonan una teoría por un solo fallo. Popper la tenía al exigir razones para preferir una a otra.
+**Imre Lakatos** (1922-1974), húngaro exiliado en Londres, quiso reunir lo mejor de los dos. Kuhn tenía razón en que los científicos no abandonan una teoría por un solo fallo, y Popper la tenía al exigir razones para preferir una a otra.
 
-Lo que se debe juzgar no es una teoría aislada, sino un **programa de investigación**, una serie de teorías que se desarrolla durante años. Tiene un **núcleo** de ideas que no se discuten, como las leyes de Newton, y un **cinturón protector** de hipótesis secundarias, que se modifican cuando surge un problema. Cuando se observó que Urano no seguía la órbita prevista, los astrónomos no rechazaron a Newton. Supusieron que había otro planeta, y así se descubrió Neptuno.
+Lo que se debe juzgar no es una teoría aislada, sino un **programa de investigación**, una serie de teorías que se desarrolla durante años. Tiene un **núcleo** de ideas que no se discuten, como las leyes de Newton, y un **cinturón protector** de hipótesis secundarias, que se modifican cuando surge un problema. Cuando se observó que Urano no seguía la órbita prevista, los astrónomos no rechazaron a Newton, sino que supusieron que había otro planeta, y así se descubrió Neptuno.
 
 Un programa es **progresivo** si predice hechos nuevos, y **degenerativo** si solo inventa excusas para salvarse de las dificultades. Es razonable abandonar el segundo por el primero, aunque nadie puede asegurar que un programa en decadencia no vaya a recuperarse.
 
@@ -68,9 +68,9 @@ Un programa es **progresivo** si predice hechos nuevos, y **degenerativo** si so
 
 ## Paul Feyerabend
 
-**Paul Feyerabend** (1924-1994), austriaco, fue seguidor de Popper y acabó por ser su crítico más provocador. En **_Contra el método_** (1975) defendió el **anarquismo epistemológico**. No existe un método único, y los grandes avances se produjeron cuando alguien incumplió las reglas. Galileo defendió a Copérnico con argumentos que contradecían las observaciones aceptadas, y se ayudó de la propaganda y de un telescopio en el que muchos aún no confiaban.
+**Paul Feyerabend** (1924-1994), austriaco, fue seguidor de Popper y acabó por ser su crítico más provocador. En **_Contra el método_** (1975) defendió el **anarquismo epistemológico**. Según él, no existe un método único, y los grandes avances se produjeron cuando alguien incumplió las reglas. Galileo defendió a Copérnico con argumentos que contradecían las observaciones aceptadas, y se ayudó de la propaganda y de un telescopio en el que muchos aún no confiaban.
 
-La única regla que no estorba al progreso es, según su famosa expresión, **«todo vale»**. No recomendaba con ella trabajar sin cuidado. Quería mostrar que cualquier norma, por razonable que parezca, ha tenido que romperse alguna vez.
+La única regla que no estorba al progreso es, según su famosa expresión, **«todo vale»**. No recomendaba con ella trabajar sin cuidado, sino que quería mostrar que cualquier norma, por razonable que parezca, ha tenido que romperse alguna vez.
 
 Feyerabend sacó también una conclusión política. La ciencia se ha convertido en una autoridad parecida a la que tuvo la Iglesia, y una sociedad libre debería poder decidir qué lugar le concede entre otras tradiciones.
 
@@ -92,11 +92,11 @@ Feyerabend sacó también una conclusión política. La ciencia se ha convertido
 
 Estas discusiones cambiaron la idea de la ciencia. Hoy se acepta que toda observación depende en parte de una teoría, y que las comunidades y sus intereses cuentan. La palabra «paradigma» ha pasado incluso al lenguaje corriente.
 
-Cada posición tiene sus dificultades. Contra Popper se dice que una prueba fallida no indica por sí sola dónde está el error, si en la teoría, en los instrumentos o en alguna suposición. A Kuhn se le ha acusado de relativismo, ya que, si no se pueden comparar los paradigmas, no es fácil justificar que uno sea mejor.
+Cada posición tiene sus dificultades. Contra Popper se dice que una prueba fallida no indica por sí sola dónde está el error, si en la teoría, en los instrumentos o en alguna suposición. A Kuhn se le ha acusado de relativismo, porque, si no se pueden comparar los paradigmas, no es fácil justificar que uno sea mejor.
 
 A Lakatos se le objeta que solo permite juzgar un programa cuando ya ha pasado el tiempo. Frente a Feyerabend cabe recordar que las vacunas o los aviones funcionan en cualquier cultura, y que no todas las tradiciones consiguen lo mismo.
 
-Se puede reconocer, por tanto, que la ciencia es una obra humana y revisable sin concluir que sea una opinión como las demás. La comparación con **Kant** ilumina este punto. Él pensaba que la mente ordena la experiencia con unas formas fijas y universales. Kuhn mantiene que ordenamos lo que vemos, pero cree que esas formas cambian con la historia.
+Se puede reconocer, por tanto, que la ciencia es una obra humana y revisable sin concluir que sea una opinión como las demás. La comparación con **Kant** ilumina este punto. Kant pensaba que la mente ordena la experiencia con unas formas fijas y universales. Kuhn mantiene que ordenamos lo que vemos, pero cree que esas formas cambian con la historia.
 
 > La ciencia aparece hoy como una actividad humana, histórica y corregible. Popper, Kuhn, Lakatos y Feyerabend discuten hasta dónde llega su racionalidad, y el riesgo principal de sus críticas es caer en el relativismo.
 

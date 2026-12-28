@@ -24,9 +24,9 @@ El realismo parte de una visión pesimista de las personas. En general, dice Maq
 
 ## El príncipe y la moral
 
-Si los gobernantes actúan entre personas que no siempre son buenas, surge la duda de si pueden cumplir en todo momento las normas morales. Maquiavelo responde que no. El primer deber de un príncipe es conservar el Estado, porque sin él no hay seguridad ni leyes para nadie. A veces tendrá que mentir, faltar a su palabra o usar la fuerza para lograrlo.
+Si los gobernantes actúan entre personas que no siempre son buenas, surge la duda de si pueden cumplir en todo momento las normas morales. Maquiavelo responde que no. El primer deber de un príncipe es conservar el Estado, porque sin él no hay seguridad ni leyes para nadie, y a veces tendrá que mentir, faltar a su palabra o usar la fuerza para lograrlo.
 
-Lo explica con la imagen de dos animales. El príncipe debe ser zorro para descubrir las trampas y león para asustar a los lobos. Quien solo tiene fuerza cae en los engaños, y quien solo tiene astucia no puede defenderse.
+Lo explica con la imagen de dos animales: el príncipe debe ser zorro para descubrir las trampas y león para asustar a los lobos. Quien solo tiene fuerza cae en los engaños, y quien solo tiene astucia no puede defenderse.
 
 También discute si es mejor ser amado o temido. Lo deseable sería conseguir las dos cosas, pero, si hay que elegir, es más seguro el temor, ya que el amor se olvida cuando deja de convenir. Aun así, el príncipe debe evitar el odio de su pueblo, y para ello tiene que respetar los bienes y las familias de sus súbditos. La crueldad continua es, por tanto, un error político.
 
@@ -40,7 +40,7 @@ Se produce así una **separación entre ética y política**. La política tiene
 
 El éxito de un gobernante depende de dos factores. La **_virtù_** es el conjunto de cualidades que permiten alcanzar y conservar el poder, como la energía, la inteligencia, el valor y la capacidad de decidir a tiempo. Aunque la palabra italiana significa «virtud», no se refiere aquí a la bondad moral, y por eso suele dejarse sin traducir.
 
-La **fortuna** es todo lo que no depende de nosotros, es decir, la suerte y las circunstancias. Maquiavelo calcula que gobierna la mitad de nuestras acciones y que nos deja dirigir la otra mitad, o casi. La compara con un río que se desborda y arrasa los campos. Nadie puede detenerlo durante la crecida, pero en tiempo de calma se pueden construir diques que reduzcan el daño.
+La **fortuna** es todo lo que no depende de nosotros, es decir, la suerte y las circunstancias. Maquiavelo calcula que gobierna la mitad de nuestras acciones y que nos deja dirigir la otra mitad, o casi. La compara con un río que se desborda y arrasa los campos: nadie puede detenerlo durante la crecida, pero en tiempo de calma se pueden construir diques que reduzcan el daño.
 
 La _virtù_ consiste, en buena medida, en construir esos diques y en adaptarse a los tiempos. Un gobernante prudente fracasa cuando la situación exige audacia, y uno audaz fracasa cuando exige paciencia. Lo difícil es cambiar de conducta a la vez que cambian las circunstancias, porque cada uno tiende a repetir lo que le ha dado buen resultado.
 
@@ -50,11 +50,11 @@ La _virtù_ consiste, en buena medida, en construir esos diques y en adaptarse a
 
 Quien solo lea _El príncipe_ pensará que Maquiavelo prefería el gobierno de uno solo. En los _Discursos_, sin embargo, defiende la **república**, el régimen en el que los ciudadanos participan en el gobierno y obedecen a las leyes, no a la voluntad de un hombre. Un príncipe con _virtù_ puede ser necesario para fundar un Estado o para rescatarlo de la corrupción, pero una república lo conserva mejor.
 
-El modelo es la Roma antigua. Allí se enfrentaban los nobles, que deseaban dominar, y el pueblo, que deseaba no ser dominado. La mayoría de los autores veía en esas disputas la debilidad de Roma. Maquiavelo sostiene lo contrario, pues de aquel conflicto salieron leyes que protegían la **libertad** de todos. La discordia es útil cuando se resuelve mediante instituciones, y se vuelve peligrosa cuando se resuelve con las armas.
+El modelo es la Roma antigua. Allí se enfrentaban los nobles, que deseaban dominar, y el pueblo, que deseaba no ser dominado. La mayoría de los autores veía en esas disputas la debilidad de Roma, pero Maquiavelo sostiene lo contrario, porque de aquel conflicto salieron leyes que protegían la **libertad** de todos. La discordia es útil cuando se resuelve mediante instituciones, y se vuelve peligrosa cuando se resuelve con las armas.
 
 Una república necesita además ciudadanos dispuestos a poner el bien común por delante del propio. A ello contribuyen las buenas leyes, un ejército formado por los propios ciudadanos en lugar de mercenarios, y la religión, que Maquiavelo valora por su utilidad para unir al pueblo. Confía también en el juicio de la mayoría, hasta el punto de afirmar que un pueblo sometido a las leyes es más prudente y constante que un príncipe.
 
-Los especialistas discuten cómo se relacionan los dos libros. Lo más habitual es entender que responden a situaciones distintas. _El príncipe_ se ocupa de un poder nuevo, en una Italia dividida e invadida, y los _Discursos_, de un pueblo capaz de gobernarse a sí mismo.
+Los especialistas discuten cómo se relacionan los dos libros. Lo más habitual es entender que responden a situaciones distintas: _El príncipe_ se ocupa de un poder nuevo, en una Italia dividida e invadida, y los _Discursos_, de un pueblo capaz de gobernarse a sí mismo.
 
 > En los _Discursos_, Maquiavelo prefiere la república, basada en las leyes y en la participación. Los conflictos entre los nobles y el pueblo pueden favorecer la libertad si las instituciones les dan salida.
 
@@ -70,7 +70,7 @@ Vitoria entendía que los pueblos forman una comunidad con normas comunes, el **
 
 ## Valoración e influencia
 
-Maquiavelo suele considerarse el fundador de la ciencia política moderna, porque estudió el poder como un hecho con reglas propias. Su diferencia con Platón es clara. Para Platón, deben gobernar quienes conocen el bien, mientras que Maquiavelo se pregunta qué debe hacer un gobernante para que su Estado no se hunda. También se aleja de Aristóteles y de Tomás de Aquino, que unían la política con la ética y con la vida buena.
+Maquiavelo suele considerarse el fundador de la ciencia política moderna, porque estudió el poder como un hecho con reglas propias. Para Platón, deben gobernar quienes conocen el bien, mientras que Maquiavelo se pregunta qué debe hacer un gobernante para que su Estado no se hunda. También se aleja de Aristóteles y de Tomás de Aquino, que unían la política con la ética y con la vida buena.
 
 Su fama fue mala desde el principio. La Iglesia incluyó sus obras en el Índice de libros prohibidos, y «maquiavélico» pasó a significar astuto y sin escrúpulos. Otros lectores, como Spinoza y Rousseau, vieron en él a un defensor de la libertad que mostraba al pueblo cómo actúan los tiranos.
 

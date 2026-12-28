@@ -2,7 +2,7 @@
 
 ## Grecia en la época arcaica
 
-La filosofía occidental nació en las ciudades griegas a comienzos del siglo VI a. C. Grecia era entonces un conjunto de ciudades independientes repartidas por la península balcánica, las islas del Egeo, la costa de Asia Menor y el sur de Italia. A los griegos los unían la lengua, los dioses y unas costumbres comunes, aunque con frecuencia luchaban entre sí.
+La filosofía occidental nació en las ciudades griegas a comienzos del siglo VI a. C. Grecia era entonces un conjunto de ciudades independientes repartidas por la península balcánica, las islas del Egeo, la costa de Asia Menor y el sur de Italia. Los griegos compartían la lengua, los dioses y muchas costumbres, aunque con frecuencia luchaban entre sí.
 
 Entre los siglos VIII y VI a. C., en la llamada época arcaica, la vida de estas ciudades cambió mucho. La población creció, se fundaron colonias por el Mediterráneo y el comercio puso a los griegos en contacto con otros pueblos. También se recuperó la escritura, que se había perdido siglos antes, gracias a un alfabeto adaptado del fenicio.
 
@@ -12,11 +12,11 @@ La forma de organización propia de este mundo es la **polis**, una ciudad indep
 
 ## El mito
 
-Antes de la filosofía ya existía una explicación del mundo. El **mito** es un relato tradicional, protagonizado por dioses y héroes, que cuenta el origen de las cosas y da sentido a la vida de una comunidad. Durante siglos se transmitió de forma oral, por medio de poetas que cantaban ante un público.
+Antes de la filosofía ya existía una explicación del mundo, la del **mito**, que es un relato tradicional, protagonizado por dioses y héroes, que cuenta el origen de las cosas y da sentido a la vida de una comunidad. Durante siglos se transmitió de forma oral, por medio de poetas que cantaban ante un público.
 
 ### Homero y Hesíodo
 
-Los griegos no tenían un libro sagrado, y aprendían quiénes eran sus dioses en las obras de los poetas. Dos de ellos fueron los más importantes:
+Los griegos no tenían un libro sagrado, y aprendían quiénes eran sus dioses en las obras de los poetas. Los dos más importantes fueron estos:
 
 - **Homero.** Se le atribuyen la _Ilíada_ y la _Odisea_, dos poemas sobre la guerra de Troya y el regreso de Ulises. Sus héroes encarnan la **areté** o excelencia, que en esa sociedad aristocrática consistía sobre todo en el valor, el honor y la fama.
 
@@ -26,7 +26,7 @@ Los griegos no tenían un libro sagrado, y aprendían quiénes eran sus dioses e
 
 Los dioses del mito son **antropomórficos**, es decir, tienen figura y pasiones humanas. Los fenómenos naturales se entienden como acciones suyas, de manera que el rayo es el arma de Zeus y un terremoto se debe a la ira de Poseidón. Explicar un hecho consiste en averiguar qué dios lo ha causado y con qué intención.
 
-El mito no necesita pruebas, porque su autoridad procede de la tradición. Pueden existir varias versiones de un mismo relato sin que nadie se sienta obligado a elegir entre ellas. Sería un error, sin embargo, considerarlo una simple fantasía, porque transmitía normas de conducta, unía a la comunidad y respondía a preguntas que la filosofía heredó, como la del origen del mundo.
+El mito no necesita pruebas, porque su autoridad procede de la tradición. Por eso pueden existir varias versiones de un mismo relato sin que nadie se sienta obligado a elegir entre ellas. Sería un error, sin embargo, considerarlo una simple fantasía, porque transmitía normas de conducta, unía a la comunidad y respondía a preguntas que la filosofía heredó, como la del origen del mundo.
 
 > El mito explica el mundo mediante relatos tradicionales sobre dioses con pasiones humanas. Homero y Hesíodo fueron sus principales transmisores. No ofrece pruebas, pero daba a la comunidad unos valores y una imagen ordenada de la realidad.
 
@@ -48,7 +48,7 @@ Ningún hecho aislado explica la aparición de la filosofía. Se suelen señalar
 
 ### La deuda con Oriente
 
-Los griegos aprendieron mucho de otras culturas. Las matemáticas egipcias y la astronomía de Babilonia eran más antiguas que las suyas, y algunos de sus mitos se parecen a los de Oriente Próximo. Mileto, la ciudad de los primeros filósofos, estaba en la costa de la actual Turquía, en contacto con esos pueblos. Los griegos no empezaron, por tanto, de cero. Su aportación fue buscar una explicación general de la naturaleza y someterla a discusión.
+Los griegos aprendieron mucho de otras culturas. Las matemáticas egipcias y la astronomía de Babilonia eran más antiguas que las suyas, y algunos de sus mitos se parecen a los de Oriente Próximo. Mileto, la ciudad de los primeros filósofos, estaba en la costa de la actual Turquía, en contacto con esos pueblos. Los griegos no empezaron, por tanto, de cero, y su aportación fue buscar una explicación general de la naturaleza y someterla a discusión.
 
 > La filosofía fue posible gracias al contacto con otros pueblos, los cambios sociales, la escritura, los debates de la polis, la falta de una doctrina religiosa obligatoria y el ocio. Los griegos aprovecharon además conocimientos de Egipto y Babilonia.
 
@@ -68,19 +68,19 @@ En estas condiciones, algunos pensadores empezaron a explicar la naturaleza de o
 
 ### La crítica de los dioses
 
-Jenófanes, que vivió entre los siglos VI y V a. C., muestra bien esta actitud. Reprochó a Homero y a Hesíodo que atribuyeran a los dioses robos, adulterios y engaños. Señaló también que cada pueblo los imagina a su imagen, y añadió que, si los caballos supieran dibujar, los pintarían con forma de caballo. Con ello no negaba lo divino, pero rechazaba que se lo representara con figura y defectos humanos.
+Jenófanes, que vivió entre los siglos VI y V a. C., muestra bien esta actitud. Reprochó a Homero y a Hesíodo que atribuyeran a los dioses robos, adulterios y engaños. Señaló también que cada pueblo los imagina a su imagen: si los caballos supieran dibujar, añadió, los pintarían con forma de caballo. Con ello no negaba lo divino, pero rechazaba que se lo representara con figura y defectos humanos.
 
 ### Una transformación gradual
 
 El cambio no fue repentino ni completo. Los mitos siguieron presentes en la religión, la educación y el teatro, y los primeros filósofos conservaron algunas de sus ideas y seguían hablando de lo divino. Más tarde, Platón creó sus propios mitos para expresar ideas difíciles de demostrar.
 
-Tampoco debe entenderse como el paso de la ignorancia a la verdad. El mito tenía su propio orden y muchas teorías de los primeros filósofos resultaron falsas, por lo que la novedad está en la forma de justificar lo que se afirma.
+Tampoco debe entenderse como el paso de la ignorancia a la verdad. El mito tenía su propio orden, y muchas teorías de los primeros filósofos resultaron falsas. La novedad está en la forma de justificar lo que se afirma.
 
 > El _logos_ busca causas naturales y principios generales, se apoya en argumentos y acepta la crítica. El paso del mito al _logos_ fue gradual, y ambos convivieron durante mucho tiempo.
 
 ## Qué es la filosofía
 
-La palabra **filosofía** significa en griego amor a la sabiduría, y quien la ama no cree poseerla, pero la busca. Una tradición antigua atribuye el término a Pitágoras, aunque hoy se considera dudoso.
+La palabra **filosofía** significa en griego amor a la sabiduría. Quien la ama no cree poseerla, pero la busca. Una tradición antigua atribuye el término a Pitágoras, aunque hoy se considera dudoso.
 
 Platón y Aristóteles sitúan su origen en el **asombro**, la extrañeza que sentimos ante algo que no comprendemos. Según Aristóteles, los seres humanos se asombraron primero de lo más cercano y después se preguntaron por la Luna, el Sol y el origen del universo. Al asombrarse reconocían su ignorancia, y filosofaban para salir de ella, sin buscar otra utilidad (_Metafísica_, I, 2).
 

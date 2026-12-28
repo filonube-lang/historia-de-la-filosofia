@@ -8,7 +8,7 @@ A los dieciocho años leyó el _Hortensio_, una obra de Cicerón hoy perdida, qu
 
 Hacia 384 llegó a Milán como profesor de retórica. Allí escuchó los sermones del obispo Ambrosio y leyó a los neoplatónicos, que le enseñaron a concebir una realidad que no fuera material. Se convirtió al cristianismo en 386 y recibió el bautismo al año siguiente.
 
-De vuelta en África, fue ordenado sacerdote en 391 y obispo de Hipona hacia el 395. Dedicó el resto de su vida a gobernar su diócesis, a predicar y a discutir con quienes defendían otras doctrinas. Murió en el 430, mientras los vándalos asediaban la ciudad.
+De vuelta en África, fue ordenado sacerdote en 391 y obispo de Hipona hacia el 395. El resto de su vida lo dedicó a gobernar su diócesis, a predicar y a discutir con quienes defendían otras doctrinas. Murió en el 430, mientras los vándalos asediaban la ciudad.
 
 Entre sus numerosas obras destacan estas:
 
@@ -56,7 +56,7 @@ Para que esa búsqueda tenga sentido, la verdad tiene que poder encontrarse. Los
 
 El escéptico sostiene que podemos engañarnos en todo. Agustín contesta que, aun en ese caso, hay algo seguro: «si me equivoco, existo» (_La ciudad de Dios_, XI, 26). Quien no existe no puede equivocarse, de modo que el propio error demuestra la existencia de quien lo comete. Con la misma seguridad sabemos que pensamos, que recordamos y que queremos.
 
-Doce siglos más tarde, Descartes utilizará un argumento parecido con una finalidad distinta. Mientras que Descartes busca un fundamento para las ciencias, Agustín quiere mostrar que la verdad no está fuera de nosotros. Este camino hacia dentro se llama **interioridad**: «No vayas fuera, vuelve a ti mismo. En el interior del ser humano habita la verdad» (_La verdadera religión_, 39, 72).
+Doce siglos más tarde, Descartes utilizará un argumento parecido con una finalidad distinta. Descartes busca un fundamento para las ciencias, y Agustín quiere mostrar que la verdad no está fuera de nosotros. Este camino hacia dentro se llama **interioridad**: «No vayas fuera, vuelve a ti mismo. En el interior del ser humano habita la verdad» (_La verdadera religión_, 39, 72).
 
 ### Los grados del conocimiento
 
@@ -72,7 +72,7 @@ La razón inferior y la superior son dos usos de una sola mente. La primera bast
 
 ### La iluminación
 
-Las verdades eternas plantean un problema. Siete y tres serán siempre diez, aunque nadie haga la suma, mientras que nuestra mente cambia, olvida y se corrige. Si la mente juzga según esas verdades, no puede ser ella quien las ha creado, y hay que explicar cómo llega a conocerlas.
+Las verdades eternas plantean un problema. Siete y tres serán siempre diez, aunque nadie haga la suma. Nuestra mente, en cambio, cambia, olvida y se corrige. Si la mente juzga según esas verdades, no puede ser ella quien las ha creado, y hay que explicar cómo llega a conocerlas.
 
 Platón había respondido con la reminiscencia, según la cual el alma recuerda las Ideas que contempló antes de unirse al cuerpo. Como Agustín no acepta esa vida anterior, la sustituye por la **iluminación**. Igual que los ojos necesitan la luz del Sol para ver los objetos, la inteligencia necesita la luz de Dios para reconocer lo eterno. No se trata de la fe, porque esta ayuda permite conocer también a quien no es creyente.
 
@@ -82,7 +82,7 @@ La iluminación ofrece, además, un camino hacia Dios. Si en la mente hay verdad
 
 ## Metafísica
 
-El conocimiento ha llevado hasta Dios, y desde él explica Agustín toda la realidad. Conserva la distinción platónica entre lo eterno y lo cambiante, pero la modifica para que sea compatible con la idea cristiana de creación.
+El estudio del conocimiento ha llevado hasta Dios, y Agustín explica desde él toda la realidad. Conserva la distinción platónica entre lo eterno y lo cambiante, pero la modifica para que sea compatible con la idea cristiana de creación.
 
 ### Dios y las Ideas
 
@@ -104,7 +104,7 @@ La existencia del mal parece incompatible con un Dios bueno que lo ha creado tod
 
 Una privación no es una simple falta. A una piedra no le corresponde ver, y nada malo le ocurre por no hacerlo, mientras que en un ser humano la ceguera sí es un mal, porque le falta algo propio de su naturaleza. Todo lo que existe es bueno en la medida en que existe, aunque sea limitado.
 
-Conviene distinguir, además, dos clases de mal:
+Hay, además, dos clases de mal:
 
 - **Mal físico.** Es el que se padece, como la enfermedad, que es una pérdida de la salud.
 
@@ -116,7 +116,7 @@ El dinero no es malo en sí mismo. Lo malo es el desorden de quien lo antepone a
 
 ## Antropología
 
-Si el mal moral nace de la voluntad, hay que estudiar al ser que la posee. También aquí parte Agustín de Platón, aunque lo corrige en varios puntos importantes.
+Si el mal moral nace de la voluntad, hay que estudiar al ser que la posee. También aquí parte Agustín de Platón, aunque lo corrige en varios puntos.
 
 ### El alma y el cuerpo
 
@@ -130,9 +130,9 @@ El ser humano está formado por un cuerpo y un alma racional que lo gobierna. El
 
 ### La imagen de Dios
 
-La Biblia afirma que el ser humano fue creado a imagen de Dios, y Agustín busca esa imagen en el alma. Encuentra en ella tres facultades, que son la **memoria**, el **entendimiento** y la **voluntad**. Son distintas, pero forman una sola mente, y por eso reflejan de algún modo la Trinidad, en la que tres personas son un único Dios (_La Trinidad_, X, 11).
+La Biblia afirma que el ser humano fue creado a imagen de Dios, y Agustín busca esa imagen en el alma. Encuentra en ella tres facultades, la **memoria**, el **entendimiento** y la **voluntad**, que son distintas, pero forman una sola mente. Por eso reflejan de algún modo la Trinidad, en la que tres personas son un único Dios (_La Trinidad_, X, 11).
 
-La voluntad es la que más influye en nuestra vida, porque dirige a las demás hacia aquello que amamos. En las _Confesiones_ Agustín recuerda que de joven robó unas peras con sus amigos sin tener hambre, por el gusto de hacer lo prohibido. Sócrates y Platón habían defendido que quien obra mal lo hace por ignorancia. Agustín sostiene, en cambio, que podemos conocer el bien y no quererlo, e incluso querer y no querer algo a la vez.
+La voluntad es la que más influye en nuestra vida, porque dirige a las demás hacia aquello que amamos. En las _Confesiones_ Agustín recuerda que de joven robó unas peras con sus amigos sin tener hambre, por el gusto de hacer lo prohibido. Frente a Sócrates y Platón, que habían defendido que quien obra mal lo hace por ignorancia, Agustín sostiene que podemos conocer el bien y no quererlo, e incluso querer y no querer algo a la vez.
 
 > El alma, creada por Dios e inmortal, gobierna un cuerpo que también es bueno. Sus tres facultades, memoria, entendimiento y voluntad, son una imagen de la Trinidad. El pecado nace de la voluntad, y no de la ignorancia ni del cuerpo.
 
@@ -168,7 +168,7 @@ Esta doctrina se desarrolló en la polémica con el monje Pelagio, que confiaba 
 
 ## Historia y política
 
-El amor no solo orienta la vida de cada persona, sino que une a quienes aman lo mismo. Con esta idea interpreta Agustín la historia entera en _La ciudad de Dios_, que empezó a escribir después de que los visigodos saquearan Roma en el año 410. Muchos paganos culpaban del desastre a los cristianos, por haber abandonado a los dioses antiguos.
+El amor orienta la vida de cada persona y une también a quienes aman lo mismo. Con esta idea interpreta Agustín la historia entera en _La ciudad de Dios_, que empezó a escribir después de que los visigodos saquearan Roma en el año 410. Muchos paganos culpaban del desastre a los cristianos, por haber abandonado a los dioses antiguos.
 
 ### Las dos ciudades
 
@@ -182,7 +182,7 @@ No equivalen al Estado y a la Iglesia, porque en las dos instituciones hay perso
 
 ### El sentido de la historia
 
-Entre los griegos era frecuente pensar que el tiempo se repite en ciclos. Agustín lo rechaza, porque Cristo murió una sola vez, y propone una **concepción lineal de la historia**, que comienza en la creación, tiene su centro en Cristo y avanza hacia un final. Como incluye a todos los pueblos, suele considerarse la primera gran filosofía de la historia.
+Entre los griegos era frecuente pensar que el tiempo se repite en ciclos. Agustín rechaza esa idea, porque Cristo murió una sola vez, y propone una **concepción lineal de la historia**, que comienza en la creación, tiene su centro en Cristo y avanza hacia un final. Como incluye a todos los pueblos, suele considerarse la primera gran filosofía de la historia.
 
 ### El Estado
 
@@ -194,7 +194,7 @@ Ningún Estado puede realizar la justicia perfecta que Platón había imaginado 
 
 ## Valoración e influencia
 
-Agustín unió la filosofía platónica y el cristianismo en una obra que dominó el pensamiento occidental hasta el siglo XIII. Anselmo de Canterbury y Buenaventura continuaron su camino, y Tomás de Aquino, aun cuando prefirió a Aristóteles, lo citó constantemente. Su doctrina de la gracia influyó después en Lutero y en Calvino.
+Agustín unió la filosofía platónica y el cristianismo en una obra que dominó el pensamiento occidental hasta el siglo XIII. Anselmo de Canterbury y Buenaventura continuaron su camino, y Tomás de Aquino, aunque prefirió a Aristóteles, lo citó constantemente. Su doctrina de la gracia influyó después en Lutero y en Calvino.
 
 También fue nueva la atención que prestó a la vida interior. Su análisis de la memoria, del tiempo y de la voluntad dividida ha interesado a filósofos muy posteriores, entre ellos Husserl y Heidegger, que no compartían su punto de partida religioso.
 

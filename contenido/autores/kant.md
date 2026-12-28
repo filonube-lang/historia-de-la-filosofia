@@ -2,9 +2,9 @@
 
 ## Vida y obras
 
-Immanuel Kant nació el 22 de abril de 1724 en Königsberg, la capital de Prusia Oriental, que hoy se llama Kaliningrado y pertenece a Rusia. Su padre era un artesano que fabricaba correas y arneses. La familia era modesta y seguía el pietismo, una corriente del luteranismo que daba mucha importancia a la devoción personal y a la conducta.
+Immanuel Kant nació el 22 de abril de 1724 en Königsberg, la capital de Prusia Oriental, que hoy se llama Kaliningrado y pertenece a Rusia. Su padre era un artesano que fabricaba correas y arneses. La familia, modesta, seguía el pietismo, una corriente del luteranismo que daba mucha importancia a la devoción personal y a la conducta.
 
-Estudió en un colegio pietista y después en la universidad de su ciudad, donde conoció la filosofía racionalista de Leibniz y Wolff y la física de Newton. Al terminar trabajó varios años como profesor particular. En 1755 empezó a dar clases en la universidad, y en 1770 obtuvo la cátedra de lógica y metafísica. Enseñó hasta 1796 y apenas salió de los alrededores de Königsberg.
+Estudió en un colegio pietista y después en la universidad de su ciudad, donde conoció la filosofía racionalista de Leibniz y Wolff y la física de Newton. Al terminar trabajó varios años como profesor particular, hasta que en 1755 empezó a dar clases en la universidad. En 1770 obtuvo la cátedra de lógica y metafísica. Enseñó hasta 1796 y apenas salió de los alrededores de Königsberg.
 
 Después de conseguir la cátedra estuvo casi once años sin publicar ninguna obra importante, porque preparaba la _Crítica de la razón pura_, que apareció en 1781, cuando tenía cincuenta y siete años. En los años siguientes publicó sus demás obras principales. Se suele llamar **período precrítico** a la etapa anterior y **período crítico** a la que empieza con esa obra.
 
@@ -50,7 +50,7 @@ En la _Lógica_, que un discípulo publicó en 1800 a partir de sus apuntes, apa
 
 ## Teoría del conocimiento
 
-La primera pregunta exige empezar por el conocimiento más seguro. Las matemáticas y la física avanzan y sus resultados son aceptados por todos, mientras que la metafísica sigue discutiendo los mismos asuntos desde hace siglos. Kant quiere saber qué hace posibles a las primeras, para averiguar después si la metafísica puede ser también una ciencia.
+La primera pregunta exige empezar por el conocimiento más seguro. Las matemáticas y la física avanzan y todos aceptan sus resultados, mientras que la metafísica sigue discutiendo los mismos asuntos desde hace siglos. Kant quiere saber qué hace posibles a las primeras, para averiguar después si la metafísica puede ser también una ciencia.
 
 ### Los juicios de la ciencia
 
@@ -72,7 +72,7 @@ Los racionalistas y Hume no habían reconocido este tipo de juicios, y la pregun
 
 ### El giro copernicano
 
-Hasta entonces se había supuesto que, al conocer, el sujeto se adapta a los objetos. Como con esa suposición no se explica que sepamos algo de ellos antes de la experiencia, Kant propone probar lo contrario, que son los objetos los que se adaptan a nuestra manera de conocer.
+Hasta entonces se había supuesto que, al conocer, el sujeto se adapta a los objetos. Pero así no se explica que sepamos algo de ellos antes de la experiencia, y Kant propone probar lo contrario: que son los objetos los que se adaptan a nuestra manera de conocer.
 
 Este cambio se conoce como **giro copernicano**. Copérnico no conseguía explicar el movimiento de los astros suponiendo que giraban alrededor del observador, y probó a hacer que se moviera el observador. Kant hace algo parecido con el conocimiento, y concluye que podemos saber _a priori_ de las cosas aquello que nosotros mismos ponemos en ellas.
 
@@ -98,9 +98,9 @@ Así se explica que las matemáticas sean universales y necesarias. La geometrí
 
 ### El entendimiento: las categorías
 
-Recibir impresiones no es todavía conocer un objeto. Hay que pensarlas, y de ello se encarga el **entendimiento**, que las une mediante conceptos. Unos son empíricos, como el de perro, y se forman a partir de la experiencia. A los que son puros, es decir, a los que no proceden de ella, Kant los llama **categorías** y cuenta doce, de las que las más conocidas son la sustancia y la causalidad.
+Recibir impresiones no es todavía conocer un objeto. Hay que pensarlas, y de ello se encarga el **entendimiento**, que las une mediante conceptos. Unos son empíricos, como el de perro, y se forman a partir de la experiencia. Otros son puros, es decir, no proceden de ella, y Kant los llama **categorías**. Cuenta doce, y las más conocidas son la sustancia y la causalidad.
 
-Esta es su respuesta a Hume. Kant acepta que la conexión necesaria entre causa y efecto no se percibe, pero niega que proceda del hábito. La causalidad es una categoría que el entendimiento aplica a las percepciones para convertirlas en experiencia de un mundo ordenado, y por eso sabemos _a priori_ que todo cambio tiene una causa. Cuál es la causa de un cambio concreto solo se averigua investigando.
+Esta es su respuesta a Hume. Kant acepta que la conexión necesaria entre causa y efecto no se percibe, pero niega que proceda del hábito. La causalidad es una categoría que el entendimiento aplica a las percepciones para convertirlas en experiencia de un mundo ordenado, y por eso sabemos _a priori_ que todo cambio tiene una causa. En cambio, cuál es la causa de un cambio concreto solo se averigua investigando.
 
 Todas estas operaciones exigen un sujeto que una las percepciones y las reconozca como suyas. Kant lo expresa diciendo que el «**yo pienso**» tiene que poder acompañar a todas mis representaciones. A diferencia de Descartes, no lo considera una sustancia, y tampoco un simple haz de percepciones, como Hume, sino la condición para que haya conocimiento.
 
@@ -110,7 +110,7 @@ La sensibilidad y el entendimiento se necesitan. «Los pensamientos sin contenid
 
 ## Los límites de la metafísica
 
-Si las categorías solo sirven para la experiencia, el conocimiento termina donde termina ella. Con este límite Kant puede responder a la pregunta de si la metafísica es una ciencia.
+Si las categorías solo sirven para la experiencia, el conocimiento termina donde ella termina. Con este límite, Kant puede responder a la pregunta de si la metafísica es una ciencia.
 
 ### Fenómeno y noúmeno
 
@@ -144,9 +144,9 @@ De ninguna de ellas tenemos experiencia, y el error de la metafísica es tratarl
 
 ### El resultado de la crítica
 
-La metafísica que pretende conocer el alma, el mundo como totalidad y Dios no puede ser una ciencia. Las Ideas conservan, sin embargo, una utilidad, que Kant llama **uso regulativo**, porque orientan la investigación y nos animan a buscar siempre una unidad mayor.
+La metafísica que pretende conocer el alma, el mundo como totalidad y Dios no puede ser una ciencia. Las Ideas conservan, sin embargo, una utilidad, que Kant llama **uso regulativo**: orientan la investigación y nos animan a buscar siempre una unidad mayor.
 
-El límite tiene también una ventaja. No se puede demostrar que Dios exista o que seamos libres, pero tampoco lo contrario, y esas cuestiones pasan a la moral. Kant escribe que tuvo que suprimir el saber para dejar sitio a la fe (B XXX).
+El límite tiene también una ventaja. No se puede demostrar que Dios exista o que seamos libres, pero tampoco lo contrario, así que esas cuestiones pasan a la moral. Kant escribe que tuvo que suprimir el saber para dejar sitio a la fe (B XXX).
 
 > Solo conocemos fenómenos, mientras que la cosa en sí puede pensarse, pero no conocerse. Las Ideas de alma, mundo y Dios orientan la investigación, aunque no pueden ser objeto de una ciencia, porque no tenemos experiencia de ellas.
 
@@ -192,7 +192,7 @@ Kant propone una **ética formal**, que en lugar de señalar un bien u ofrecer u
 
 ### La buena voluntad y el deber
 
-Lo único bueno sin restricción es una **buena voluntad**, ya que la inteligencia, el valor o la riqueza pueden usarse para hacer daño. La voluntad es buena por su manera de querer y no por lo que consigue.
+Lo único bueno sin restricción es una **buena voluntad**, porque la inteligencia, el valor o la riqueza pueden usarse para hacer daño. La voluntad es buena por su manera de querer y no por lo que consigue.
 
 Una voluntad es buena cuando actúa por **deber**, es decir, por respeto a la ley moral. Un comerciante que atiende a un niño puede actuar de tres maneras:
 
@@ -242,7 +242,7 @@ Kant llama **postulados de la razón práctica** a tres afirmaciones que no se p
 
 - **La existencia de Dios.** La virtud nos hace dignos de ser felices, pero en este mundo muchas personas justas son desgraciadas. La razón pide que virtud y felicidad vayan unidas, y a esa unión, que solo Dios puede garantizar, Kant la llama **bien supremo**.
 
-Los postulados no son conocimientos, sino que expresan una **fe racional**, que se apoya en la moral. Kant invierte así el orden habitual. Si fuéramos buenos porque Dios lo manda o para recibir un premio, actuaríamos por interés. Es la moral la que lleva a la religión.
+Los postulados no son conocimientos, sino que expresan una **fe racional**, que se apoya en la moral. Si fuéramos buenos porque Dios lo manda o para recibir un premio, actuaríamos por interés. Kant invierte así el orden habitual, y es la moral la que lleva a la religión.
 
 > La libertad, la inmortalidad y la existencia de Dios son postulados de la razón práctica, que no pueden demostrarse, pero dan sentido a la moral. Por eso la religión se apoya en la moral, y no al revés.
 
@@ -290,7 +290,7 @@ Estas son las principales críticas que ha recibido:
 
 - **El rigor.** Kant defendió que no es lícito mentir ni siquiera a un asesino que busca a su víctima. Los utilitaristas, como John Stuart Mill, piensan que las consecuencias también cuentan.
 
-- **Las exclusiones.** Negó la ciudadanía activa a las mujeres y a quienes dependían de otros para vivir. Durante buena parte de su vida defendió además una jerarquía de razas. Esas ideas contradicen la dignidad universal que él mismo había formulado.
+- **Las exclusiones.** Negó la ciudadanía activa a las mujeres y a quienes dependían de otros para vivir. Durante buena parte de su vida defendió, además, una jerarquía de razas. Esas ideas contradicen la dignidad universal que él mismo había formulado.
 
 Su influencia es una de las mayores de la filosofía moderna. El idealismo alemán nació de la discusión de su obra y, en el siglo XX, Rawls y Habermas renovaron su ética y su idea de la justicia. La idea de dignidad está presente en la Declaración Universal de los Derechos Humanos, y su proyecto de una federación de Estados se ha comparado con la Sociedad de Naciones y con las Naciones Unidas.
 

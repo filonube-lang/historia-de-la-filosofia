@@ -4,7 +4,7 @@
 
 **José Ortega y Gasset** nació en Madrid en 1883, en una familia dedicada al periodismo y a la política. Estudió Filosofía en Madrid y amplió sus estudios en Alemania, sobre todo en Marburgo, donde se enseñaba la filosofía de Kant. En 1910 obtuvo la cátedra de Metafísica de la Universidad de Madrid.
 
-Pensaba que España necesitaba ciencia y educación para salir de su atraso, y que la filosofía debía contribuir a ello. Lo resumió en una frase de juventud, según la cual España era el problema y Europa la solución. Escribió por eso en los periódicos con un estilo claro y lleno de imágenes, y en 1923 fundó la **_Revista de Occidente_**, que dio a conocer el pensamiento europeo.
+Pensaba que España necesitaba ciencia y educación para salir de su atraso, y que la filosofía debía contribuir a ello. Lo resumió en una frase de juventud, según la cual España era el problema y Europa la solución. Por eso escribió en los periódicos, con un estilo claro y lleno de imágenes, y en 1923 fundó la **_Revista de Occidente_**, que dio a conocer el pensamiento europeo.
 
 Participó en la llegada de la Segunda República y fue diputado, pero se retiró pronto de la política, decepcionado. Al estallar la Guerra Civil abandonó el país. Vivió en París, Buenos Aires y Lisboa, y volvió en 1945, aunque no recuperó su cátedra. Murió en Madrid en 1955.
 
@@ -24,15 +24,15 @@ Sus obras más importantes son estas:
 
 ### La superación del realismo y del idealismo
 
-La filosofía busca un punto de partida seguro. Ortega distingue dos respuestas en su historia. El **realismo**, propio de la Antigüedad, parte de las cosas, que existirían con independencia de quien las conoce. El **idealismo**, que comienza con Descartes, parte del sujeto. Lo único indudable es el pensamiento, y las cosas solo son seguras en cuanto alguien las piensa.
+La filosofía busca un punto de partida seguro. Ortega distingue dos respuestas en su historia. El **realismo**, propio de la Antigüedad, parte de las cosas, que existirían con independencia de quien las conoce. El **idealismo**, que comienza con Descartes, parte del sujeto: lo único indudable es el pensamiento, y las cosas solo son seguras en cuanto alguien las piensa.
 
-Las dos separan lo que siempre se da unido. No hay un mundo del que yo pueda hablar sin que esté presente para mí, pero tampoco hay un yo que no esté ocupado con algo. Si veo una mesa, no existe solo la mesa ni solo mi pensamiento. Lo que existe es mi vida, en la que yo me encuentro con ella.
+Las dos separan lo que siempre se da unido. No hay un mundo del que yo pueda hablar sin que esté presente para mí, pero tampoco hay un yo que no esté ocupado con algo. Si veo una mesa, no existe solo la mesa ni solo mi pensamiento, sino mi vida, en la que yo me encuentro con ella.
 
-La **vida** es, por tanto, la **realidad radical**. No es la única realidad ni la más importante, sino la raíz de todas las demás, porque cualquier otra cosa tiene que aparecer en ella. Ortega no se refiere a la vida biológica. Habla de la vida de cada uno, la que cuenta quien explica lo que le ha pasado.
+La **vida** es, por tanto, la **realidad radical**. No es la única realidad ni la más importante, sino la raíz de todas las demás, porque cualquier otra cosa tiene que aparecer en ella. Ortega no se refiere a la vida biológica, sino a la vida de cada uno, la que cuenta quien explica lo que le ha pasado.
 
 ### Yo soy yo y mi circunstancia
 
-La fórmula más conocida de Ortega aparece en su primer libro, «Yo soy yo y mi circunstancia, y si no la salvo a ella no me salvo yo». La **circunstancia** es todo aquello que me rodea y con lo que tengo que contar. Incluye el país, la época, la familia y la lengua, y también mi cuerpo y mi carácter, que no he elegido.
+La fórmula más conocida de Ortega aparece en su primer libro: «Yo soy yo y mi circunstancia, y si no la salvo a ella no me salvo yo». La **circunstancia** es todo aquello que me rodea y con lo que tengo que contar. Incluye el país, la época, la familia y la lengua, y también mi cuerpo y mi carácter, que no he elegido.
 
 No es un simple decorado, sino la mitad de lo que soy, porque la misma persona, nacida en otro siglo, habría tenido otras posibilidades. La segunda parte de la frase añade una tarea. Quien quiera mejorar su propia vida tiene que ocuparse también de su entorno, y así entendía Ortega su trabajo por España.
 
@@ -58,11 +58,11 @@ Cada persona tiene además una **vocación**, un proyecto en el que sería ella 
 
 El **racionalismo** ha entendido la razón como una facultad separada de la vida, capaz de alcanzar verdades eternas. El **vitalismo** de Nietzsche reaccionó contra ella y la convirtió en un instrumento de los impulsos. Ortega considera que las dos posiciones son parciales. No se puede vivir sin pensar, porque hay que saber a qué atenerse, ni se puede pensar fuera de la vida.
 
-Propone por ello la **razón vital**. No es una razón más débil que la de la ciencia, sino la razón que usamos para vivir, orientada a comprender situaciones concretas. A su filosofía se la llama **raciovitalismo**.
+Por eso propone la **razón vital**. No es una razón más débil que la de la ciencia, sino la razón que usamos para vivir, orientada a comprender situaciones concretas. A su filosofía se la llama **raciovitalismo**.
 
 ### El perspectivismo
 
-La verdad plantea un problema parecido. El racionalismo cree que hay una verdad única, igual para todos los tiempos. El **relativismo** responde que hay tantas verdades como personas, lo que equivale a decir que no hay ninguna. Ortega defiende el **perspectivismo**, según el cual cada uno ve la realidad desde un lugar, y ese punto de vista forma parte de ella.
+La verdad plantea un problema parecido. El racionalismo cree que hay una verdad única, igual para todos los tiempos, y el **relativismo** responde que hay tantas verdades como personas, lo que equivale a decir que no hay ninguna. Ortega defiende el **perspectivismo**, según el cual cada uno ve la realidad desde un lugar, y ese punto de vista forma parte de ella.
 
 Dos personas que miran una sierra desde vertientes opuestas ven cosas distintas, y ninguna se equivoca. Sería absurdo que cada una declarara falso el paisaje de la otra. Tampoco existe un paisaje visto desde ninguna parte. Una perspectiva es verdadera cuando es fiel a lo que ve, y solo es falsa la que pretende ser la única. La verdad completa se alcanzaría al reunir todos los puntos de vista, y por eso cada individuo y cada pueblo es necesario.
 
@@ -76,7 +76,7 @@ Las creencias se heredan de la sociedad y sostienen nuestra vida. A veces fallan
 
 ## La razón histórica
 
-Una piedra tiene una naturaleza fija, y la física puede estudiarla mediante leyes. Lo que es una persona depende de lo que ha hecho y de lo que le ha pasado. Ortega llega a afirmar que el hombre no tiene naturaleza, sino **historia**. La frase no niega que tengamos un cuerpo, sino que este baste para explicar quiénes somos.
+Una piedra tiene una naturaleza fija, y la física puede estudiarla mediante leyes. En cambio, lo que es una persona depende de lo que ha hecho y de lo que le ha pasado. Ortega llega a afirmar que el hombre no tiene naturaleza, sino **historia**. La frase no niega que tengamos un cuerpo, sino que este baste para explicar quiénes somos.
 
 Para comprender algo humano hay que contar una historia. Ante un país o una persona, preguntamos cómo llegó a su situación actual y qué quería hacer. La **razón histórica** es esta razón que narra, y completa la razón vital. El pasado no determina el futuro, pero sigue actuando en nosotros, porque sabemos lo que ya se ha intentado y no podemos repetirlo como si fuera nuevo.
 
@@ -86,7 +86,7 @@ La historia avanza por **generaciones**. Los que nacen en años cercanos compart
 
 ## La rebelión de las masas
 
-Ortega aplicó estas ideas a la crisis de Europa. Toda sociedad está formada, según él, por una **minoría** y una **masa**, una división que no se refiere a la clase social ni al dinero. Pertenece a la minoría quien se exige más que los demás y se pone al servicio de un proyecto. El **hombre masa** está satisfecho de ser como es y no se exige nada. Puede ser un obrero, un aristócrata o un científico que solo conoce su especialidad y opina de todo con la misma seguridad.
+Ortega aplicó estas ideas a la crisis de Europa. Toda sociedad está formada, según él, por una **minoría** y una **masa**, una división que no se refiere a la clase social ni al dinero. Pertenece a la minoría quien se exige más que los demás y se pone al servicio de un proyecto. El **hombre masa**, por el contrario, está satisfecho de ser como es y no se exige nada. Puede ser un obrero, un aristócrata o un científico que solo conoce su especialidad y opina de todo con la misma seguridad.
 
 La democracia y la técnica habían mejorado mucho la vida de la mayoría. El hombre masa disfruta de estos bienes como si fueran naturales, igual que un niño mimado, sin pensar en el esfuerzo que costaron. La **rebelión de las masas** consiste en que quiere imponer sus gustos y opiniones sin dar razones. Ortega vio en el fascismo y en el comunismo soviético dos ejemplos de este rechazo del diálogo.
 

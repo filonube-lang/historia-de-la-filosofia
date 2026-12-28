@@ -4,7 +4,7 @@
 
 El siglo XIX europeo nace de dos grandes transformaciones, una política y otra económica. La **Revolución francesa** había mostrado que un pueblo podía cambiar por completo su forma de gobierno. Napoleón extendió después por Europa las leyes que suprimían los privilegios, pero lo hizo con sus ejércitos. Tras su derrota, en 1815, los reyes intentaron volver al orden anterior, y durante décadas se sucedieron las revoluciones, sobre todo en 1830 y en 1848.
 
-La **Revolución Industrial**, que había comenzado en Inglaterra en el siglo XVIII, sustituyó los talleres por fábricas movidas por máquinas de vapor. Multiplicó la riqueza y llenó las ciudades de campesinos en busca de trabajo. Apareció así una nueva clase, el **proletariado**, formada por quienes solo podían vivir de su salario.
+La **Revolución Industrial**, que había comenzado en Inglaterra en el siglo XVIII, sustituyó los talleres por fábricas movidas por máquinas de vapor. Multiplicó la riqueza y llenó las ciudades de campesinos en busca de trabajo, y así apareció una nueva clase, el **proletariado**, formada por quienes solo podían vivir de su salario.
 
 De estos cambios surgieron las grandes ideologías políticas de la época:
 
@@ -40,19 +40,19 @@ En la ciudad alemana de Jena se reunió hacia 1800 un grupo de románticos, con 
 
 El **idealismo alemán** es la corriente filosófica que se desarrolló en Alemania entre las últimas décadas del siglo XVIII y la primera mitad del XIX. Sus principales representantes son Fichte, Schelling y Hegel, y los tres parten de la filosofía de Kant.
 
-Kant había enseñado que el sujeto da forma a lo que conoce, y que solo conocemos los fenómenos, es decir, las cosas tal como se nos aparecen. La **cosa en sí** queda fuera de nuestro alcance, aunque hay que suponerla. Sus lectores encontraron en esta doctrina dos dificultades.
+Kant había enseñado que el sujeto da forma a lo que conoce, y que solo conocemos los fenómenos, es decir, las cosas tal como se nos aparecen. La **cosa en sí** queda fuera de nuestro alcance, aunque hay que suponerla. Sus lectores encontraron dos dificultades en esta doctrina.
 
-La primera la señaló Friedrich Heinrich Jacobi. Si la causalidad solo se aplica a los fenómenos, no podemos decir que la cosa en sí cause nuestras sensaciones. Sin ella, escribió, no se puede entrar en el sistema de Kant, pero con ella no es posible permanecer dentro.
+La primera la señaló Friedrich Heinrich Jacobi: si la causalidad solo se aplica a los fenómenos, no podemos decir que la cosa en sí cause nuestras sensaciones. Sin ella, escribió, no se puede entrar en el sistema de Kant, pero con ella no es posible permanecer dentro.
 
-La segunda es que Kant deja la realidad dividida. Separa el fenómeno de la cosa en sí, la sensibilidad del entendimiento, y la naturaleza, donde todo está determinado, de la moral, que exige libertad. Los idealistas buscan un principio único del que se pueda derivar todo lo demás. Lo llaman **lo Absoluto**, porque no depende de ninguna otra cosa.
+La segunda es que Kant deja la realidad dividida. Separa el fenómeno de la cosa en sí, la sensibilidad del entendimiento, y la naturaleza, donde todo está determinado, de la moral, que exige libertad. Los idealistas buscan un principio único del que se pueda derivar todo lo demás, y lo llaman **lo Absoluto**, porque no depende de ninguna otra cosa.
 
-La solución consiste en eliminar la cosa en sí. Si no hay nada ajeno al pensamiento, la realidad entera puede entenderse como la actividad de un sujeto o de un espíritu. Este idealismo no afirma que el mundo sea una fantasía de cada persona. El sujeto del que habla no es el de un individuo, y su actividad sigue un orden que la razón puede conocer.
+La solución consiste en eliminar la cosa en sí. Si no hay nada ajeno al pensamiento, la realidad entera puede entenderse como la actividad de un sujeto o de un espíritu. Este idealismo no afirma que el mundo sea una fantasía de cada persona. El sujeto del que habla no es un individuo, y su actividad sigue un orden que la razón puede conocer.
 
 > Los idealistas alemanes parten de Kant, pero rechazan la cosa en sí y las separaciones de su filosofía. Buscan un principio único, lo Absoluto, y entienden la realidad como la actividad de un sujeto o de un espíritu.
 
 ## Fichte: el yo y la libertad
 
-**Johann Gottlieb Fichte** (1762-1814) era hijo de un tejedor pobre y pudo estudiar gracias a la ayuda de un noble. Se hizo famoso con un libro sobre la religión que apareció sin su nombre y que muchos atribuyeron a Kant. Fue profesor en Jena, de donde tuvo que marcharse tras ser acusado de ateísmo, y más tarde en Berlín.
+**Johann Gottlieb Fichte** (1762-1814) era hijo de un tejedor pobre y pudo estudiar gracias a la ayuda de un noble. Se hizo famoso con un libro sobre la religión, que apareció sin su nombre y que muchos atribuyeron a Kant. Después fue profesor en Jena, de donde tuvo que marcharse tras ser acusado de ateísmo, y más tarde en Berlín.
 
 Según Fichte, solo hay dos filosofías coherentes. El **dogmatismo** parte de las cosas y acaba explicando al ser humano como una cosa más, sometida a la necesidad. El idealismo parte del yo y salva la libertad. Ninguna de las dos puede refutar a la otra con la teoría sola, y la elección depende de la clase de persona que se es. Quien se sabe libre elegirá el idealismo.
 
@@ -74,7 +74,7 @@ Con Berlín ocupado por las tropas de Napoleón, Fichte pronunció los _Discurso
 
 **Friedrich Schelling** (1775-1854) estudió en Tubinga con Hegel y con el poeta Hölderlin, y a los veintitrés años era ya profesor en Jena. Empezó siguiendo a Fichte, pero pronto le reprochó que redujera la naturaleza a un simple obstáculo.
 
-Para Schelling, la **naturaleza** tiene vida y valor propios. En ella actúa la misma fuerza creadora que en nosotros, aunque sin conciencia, y se eleva por grados desde la materia hasta los organismos y el ser humano. La naturaleza es el espíritu visible, y el espíritu es la naturaleza invisible. Por eso podemos conocerla, ya que no nos es extraña.
+Para Schelling, la **naturaleza** tiene vida y valor propios. En ella actúa la misma fuerza creadora que en nosotros, aunque sin conciencia, y se eleva por grados desde la materia hasta los organismos y el ser humano. La naturaleza es el espíritu visible, y el espíritu es la naturaleza invisible. Por eso podemos conocerla, porque no nos es extraña.
 
 Lo Absoluto no es entonces el yo, sino la **identidad** de espíritu y naturaleza, anterior a la división entre sujeto y objeto. La razón la comprende con dificultad, porque siempre separa lo que piensa. El **arte**, en cambio, nos la muestra. El artista trabaja con una intención consciente, pero en su obra hay más de lo que él se había propuesto, y en ella se unen la libertad y la naturaleza.
 

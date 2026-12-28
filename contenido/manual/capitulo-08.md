@@ -6,7 +6,7 @@ Alejandro Magno fundó Alejandría en la costa de Egipto en el año 331 a. C. Lo
 
 Los Ptolomeos crearon allí dos instituciones unidas entre sí. El **Museo**, dedicado a las Musas, era un centro de investigación donde los sabios vivían y trabajaban pagados por el rey. La **Biblioteca** reunió la mayor colección de libros de la Antigüedad. No desapareció en un solo incendio, como a veces se cuenta, sino que fue perdiendo importancia a lo largo de varios siglos.
 
-Esta protección permitió que las ciencias se separaran poco a poco de la filosofía. En lugar de buscar una explicación de toda la realidad, cada investigador se dedicaba a un campo concreto y utilizaba en él las matemáticas o la observación.
+Esta protección permitió que las ciencias se separaran poco a poco de la filosofía. En lugar de buscar una explicación de toda la realidad, cada investigador se dedicaba a un campo concreto, en el que utilizaba las matemáticas o la observación.
 
 > Los reyes de Egipto hicieron de Alejandría el centro científico del mundo antiguo gracias al Museo y a la Biblioteca. Con su apoyo, las ciencias empezaron a especializarse y a separarse de la filosofía.
 
@@ -32,7 +32,7 @@ La medicina también progresó, gracias al estudio directo del cuerpo humano. En
 
 ## Plotino
 
-En el siglo III d. C., el Imperio romano sufrió guerras, epidemias y una grave crisis económica. Creció el interés por la religión y por la salvación del alma, y la filosofía que mejor respondió a él nació de una nueva lectura de Platón. Se llama **neoplatonismo**, aunque sus autores se consideraban simplemente platónicos.
+En el siglo III d. C., el Imperio romano sufrió guerras, epidemias y una grave crisis económica. Creció entonces el interés por la religión y por la salvación del alma, y la filosofía que mejor respondió a él, el **neoplatonismo**, nació de una nueva lectura de Platón. Se llama así aunque sus autores se consideraban simplemente platónicos.
 
 **Plotino** nació en Egipto hacia el 204. Estudió once años en Alejandría con Amonio Saccas, y después se unió a una expedición contra Persia porque quería conocer la sabiduría de Oriente. Más tarde abrió en Roma una escuela a la que acudían senadores, mujeres y médicos. Murió en el 270, y su discípulo Porfirio ordenó sus escritos en seis grupos de nueve tratados, las _Enéadas_.
 
@@ -40,9 +40,9 @@ En el siglo III d. C., el Imperio romano sufrió guerras, epidemias y una grave 
 
 Plotino se pregunta de dónde procede la multiplicidad de las cosas. Todo lo que existe tiene alguna unidad, ya que un ejército, una casa o un ser vivo dejan de ser lo que son cuando se dispersan sus partes. Debe haber, por tanto, un principio absolutamente simple del que reciban esa unidad.
 
-Lo llama el **Uno**, y lo identifica con el Bien de Platón. Está más allá del ser y del pensamiento, de modo que no podemos definirlo y solo cabe decir lo que no es, porque cualquier cualidad que le atribuyéramos lo limitaría.
+Lo llama el **Uno**, y lo identifica con el Bien de Platón. Está más allá del ser y del pensamiento, así que no podemos definirlo, sino solo decir lo que no es, porque cualquier cualidad que le atribuyéramos lo limitaría.
 
-El Uno no crea el mundo por una decisión. Su perfección se desborda, y de él procede todo lo demás de forma necesaria y eterna, como la luz procede del sol sin que este se gaste. Este proceso se llama **emanación**.
+El Uno no crea el mundo por una decisión, sino que su perfección se desborda y de él procede todo lo demás de forma necesaria y eterna, como la luz procede del sol sin que este se gaste. Este proceso se llama **emanación**.
 
 ### Los niveles de la realidad
 
@@ -54,7 +54,7 @@ De la emanación resultan tres realidades principales, las **hipóstasis**, orde
 
 - **El Alma.** Procede de la Inteligencia y une el mundo inteligible con el sensible, al que da vida y orden según el modelo de las Ideas. De ella forman parte las almas de los seres vivos.
 
-El mundo sensible es una imagen del inteligible, y tiene por eso belleza y orden. En el extremo más alejado del Uno está la **materia**, a la que ya no llega su perfección. El **mal** no es entonces una fuerza opuesta al bien, sino una falta de bien, igual que la oscuridad es falta de luz.
+El mundo sensible tiene belleza y orden porque es una imagen del inteligible. En el extremo más alejado del Uno está la **materia**, a la que ya no llega su perfección. El **mal** no es entonces una fuerza opuesta al bien, sino una falta de bien, igual que la oscuridad es falta de luz.
 
 ### El regreso al Uno
 
@@ -88,7 +88,7 @@ La filosofía neoplatónica y la ciencia alejandrina se unieron en la enseñanza
 
 Hipatia enseñó filosofía, matemáticas y astronomía, y alcanzó un prestigio poco frecuente para una mujer de su época. Tuvo alumnos paganos y cristianos, entre ellos Sinesio de Cirene, que llegó a ser obispo y le escribió cartas llenas de admiración. Para los neoplatónicos, las matemáticas preparaban el alma para la filosofía, porque la acostumbran a pensar en realidades que no se perciben con los sentidos.
 
-Se le atribuyen comentarios a obras de Diofanto y de Apolonio, y se cree que participó en la edición del _Almagesto_ de Ptolomeo. Ningún escrito se conserva con su nombre, así que no sabemos qué ideas propias defendió, y tampoco hay pruebas de que sostuviera el heliocentrismo, como se ve en alguna película.
+Se le atribuyen comentarios a obras de Diofanto y de Apolonio, y se cree que participó en la edición del _Almagesto_ de Ptolomeo. No se conserva ningún escrito con su nombre, así que no sabemos qué ideas propias defendió, y tampoco hay pruebas de que sostuviera el heliocentrismo, como se ve en alguna película.
 
 ### Su muerte
 
@@ -110,7 +110,7 @@ El neoplatonismo influyó mucho en la filosofía posterior. Agustín encontró e
 
 - **El cristianismo.** Coincide en que todo procede de un único principio perfecto. Para los cristianos, sin embargo, Dios crea el mundo libremente y de la nada, mientras que el Uno lo produce de forma necesaria.
 
-- **Los epicúreos y los estoicos.** Todos enseñan cómo alcanzar la felicidad. Aquellos la buscan en este mundo, que consideran material, y Plotino, en la unión con una realidad superior.
+- **Los epicúreos y los estoicos.** Todos enseñan cómo alcanzar la felicidad, pero aquellos la buscan en este mundo, que consideran material, y Plotino, en la unión con una realidad superior.
 
 ### Límites
 

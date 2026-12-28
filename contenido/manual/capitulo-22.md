@@ -14,7 +14,7 @@ Su obra más importante es el **_Leviatán_** (1651), que escribió durante el e
 
 ## Una filosofía de los cuerpos
 
-Hobbes extrae de la nueva física una consecuencia que otros no se atrevieron a sacar. Si la naturaleza se explica por el movimiento de los cuerpos, no hace falta suponer que exista otra cosa. Su **materialismo** sostiene que todo lo real es corporal, incluida la mente. Descartes había separado el alma pensante del cuerpo, y Hobbes le responde que una sustancia sin cuerpo es una expresión sin sentido.
+Hobbes extrae de la nueva física una consecuencia que otros no se atrevieron a sacar. Si la naturaleza se explica por el movimiento de los cuerpos, no hace falta suponer que exista nada más. Su **materialismo** sostiene que todo lo real es corporal, incluida la mente. Descartes había separado el alma pensante del cuerpo, y Hobbes le responde que una sustancia sin cuerpo es una expresión sin sentido.
 
 El conocimiento comienza en los sentidos. Los objetos presionan nuestros órganos, el movimiento llega al cerebro y allí aparece la sensación. Cuando el objeto desaparece queda una huella cada vez más débil, que llamamos imaginación o memoria. Por esta manera de explicar el origen de las ideas se le considera un precursor del **empirismo**.
 
@@ -26,15 +26,15 @@ La razón trabaja después con las palabras. Los nombres universales, como «hom
 
 Como cualquier otro cuerpo, el ser humano se mueve. Lo que lo atrae produce en él un **deseo**, y lo que lo repele, una **aversión**. Llamamos bueno a lo que deseamos y malo a lo que rechazamos, de manera que las cosas no son buenas o malas por sí mismas, sino en relación con cada persona.
 
-Cuando dudamos entre varias opciones, los deseos y los temores se alternan en nosotros. La **voluntad** no es una facultad que decida desde fuera, pues consiste en el último deseo, el que lleva a la acción. Hobbes niega por eso el libre albedrío y entiende la **libertad** como la ausencia de obstáculos externos. El agua es libre de correr por su cauce si nada la detiene, y una persona es libre si nadie le impide hacer lo que quiere, aunque su querer tenga causas.
+Cuando dudamos entre varias opciones, los deseos y los temores se alternan en nosotros. La **voluntad** no es una facultad que decida desde fuera, pues consiste en el último deseo, el que lleva a la acción. Por eso Hobbes niega el libre albedrío y entiende la **libertad** como la ausencia de obstáculos externos. El agua es libre de correr por su cauce si nada la detiene, y una persona es libre si nadie le impide hacer lo que quiere, aunque su querer tenga causas.
 
-La felicidad no puede ser un estado de reposo, porque mientras vivimos seguimos deseando. Consiste en ir logrando lo que se desea, una cosa tras otra. Para asegurarse de que podrá seguir haciéndolo, cada uno busca **poder**, es decir, los medios para conseguir sus fines, y ese afán solo termina con la muerte. Lo que más tememos, por la misma razón, es morir de forma violenta.
+La felicidad no puede ser un estado de reposo, porque mientras vivimos seguimos deseando. Consiste en ir logrando lo que se desea, una cosa tras otra. Para asegurarse de que podrá seguir haciéndolo, cada uno busca **poder**, es decir, los medios para conseguir sus fines, y ese afán solo termina con la muerte. Por la misma razón, lo que más tememos es morir de forma violenta.
 
 > El ser humano se mueve por deseos y temores, y llama bueno a lo que desea. Es libre cuando nada le impide actuar, busca siempre más poder y teme sobre todo la muerte violenta.
 
 ## El estado de naturaleza
 
-¿Cómo vivirían unos seres así si no existiera ninguna autoridad? Hobbes llama **estado de naturaleza** a esa situación sin leyes ni gobierno. No pretende contar cómo empezó la historia, pues él mismo cree que nunca se dio a la vez en todo el mundo. Quiere mostrar qué ocurre cuando falta un poder común, y le parece que una guerra civil se le acerca mucho.
+¿Cómo vivirían unos seres así si no existiera ninguna autoridad? Hobbes llama **estado de naturaleza** a esa situación sin leyes ni gobierno. No pretende contar cómo empezó la historia, pues él mismo cree que nunca se dio a la vez en todo el mundo, sino mostrar qué ocurre cuando falta un poder común, y le parece que una guerra civil se le acerca mucho.
 
 En ese estado todos somos iguales, porque hasta el más débil puede matar al más fuerte si emplea la astucia o se une a otros. La igualdad hace que todos esperen conseguir lo mismo, y, si dos desean algo que no pueden compartir, se convierten en enemigos. Hay tres causas de conflicto:
 
@@ -62,7 +62,7 @@ Ese poder nace del **contrato social**. Cada uno acuerda con todos los demás en
 
 ### El poder del soberano
 
-Quien recibe el poder es el **soberano**. No firma el contrato, porque el acuerdo se hace entre los individuos, y por ello no puede incumplirlo ni ser acusado de injusticia. Su poder es **absoluto**. Hace las leyes, juzga, decide la paz y la guerra, y controla las opiniones y el culto que puedan poner en peligro la paz. No debe dividirse, ya que dos poderes enfrentados llevan otra vez a la guerra. Hobbes prefiere la monarquía, aunque admite que el soberano sea una asamblea.
+Quien recibe el poder es el **soberano**. No firma el contrato, porque el acuerdo se hace entre los individuos, y por ello no puede incumplirlo ni ser acusado de injusticia. Su poder es **absoluto**: hace las leyes, juzga, decide la paz y la guerra, y controla las opiniones y el culto que puedan poner en peligro la paz. No debe dividirse, ya que dos poderes enfrentados llevan otra vez a la guerra. Hobbes prefiere la monarquía, aunque admite que el soberano sea una asamblea.
 
 Este poder tiene, con todo, algunos límites. Nadie puede renunciar a defender su vida, porque la hizo un pacto precisamente para conservarla, de modo que un condenado puede resistirse a quien va a matarlo. La obediencia dura solo mientras el soberano sea capaz de proteger a sus súbditos. Y en todo lo que las leyes no regulan, como los negocios, el oficio o la educación de los hijos, cada uno puede hacer lo que quiera.
 
@@ -76,9 +76,9 @@ Hobbes explicó el poder político sin recurrir a la voluntad de Dios ni a la na
 
 Los autores posteriores aceptaron el contrato, pero cambiaron su contenido. Para Locke, existen derechos anteriores al Estado que ningún gobierno puede violar, y un poder absoluto es peor que el estado de naturaleza. Rousseau reprocha a Hobbes que atribuya al ser humano natural defectos que ha adquirido en la sociedad, como la vanidad, y propone que el soberano sea el propio pueblo. Con Maquiavelo comparte el realismo y la preocupación por la seguridad.
 
-Su teoría presenta varias dificultades. Si en el estado de naturaleza nadie confía en nadie, no es fácil entender cómo se llega a firmar el pacto. Tampoco queda claro quién protege a los ciudadanos cuando es el propio soberano el que los amenaza. Se le ha reprochado, por último, una imagen demasiado sombría del ser humano, que olvida la confianza y la ayuda mutua. En su defensa puede decirse que el conflicto no nace de la maldad, sino de la falta de seguridad.
+Su teoría presenta varias dificultades. Si en el estado de naturaleza nadie confía en nadie, no es fácil entender cómo se llega a firmar el pacto. Tampoco está claro quién protege a los ciudadanos cuando es el propio soberano quien los amenaza. Se le ha reprochado, por último, una imagen demasiado sombría del ser humano, que olvida la confianza y la ayuda mutua. En su defensa puede decirse que el conflicto no nace de la maldad, sino de la falta de seguridad.
 
-Su análisis sigue utilizándose para estudiar las relaciones entre los Estados, que no tienen un poder común por encima de ellos. También sigue abierta la pregunta que planteó, cuánta libertad estamos dispuestos a perder a cambio de seguridad.
+Su análisis sigue utilizándose para estudiar las relaciones entre los Estados, que no tienen un poder común por encima de ellos. También sigue abierta la pregunta que planteó: cuánta libertad estamos dispuestos a perder a cambio de seguridad.
 
 > Hobbes fundó el poder en un pacto entre iguales y no en Dios. Su defensa del poder absoluto fue rechazada por Locke y Rousseau, pero su análisis de la relación entre libertad y seguridad conserva su interés.
 

@@ -2,7 +2,7 @@
 
 ## El origen de la fenomenología
 
-**Edmund Husserl** (1859-1938) nació en Moravia, que pertenecía entonces al Imperio austriaco, en una familia judía. Se doctoró en Matemáticas y se pasó a la filosofía cuando buscaba un fundamento seguro para esa ciencia. Enseñó en Gotinga y en Friburgo, donde tuvo como ayudante a Heidegger. Tras la llegada de Hitler al poder fue apartado de la universidad por su origen. Un religioso belga salvó sus manuscritos, unas cuarenta mil páginas, al llevarlos a Lovaina.
+**Edmund Husserl** (1859-1938) nació en Moravia, que pertenecía entonces al Imperio austriaco, en una familia judía. Se doctoró en Matemáticas y llegó a la filosofía cuando buscaba un fundamento seguro para esa ciencia. Enseñó en Gotinga y en Friburgo, donde tuvo como ayudante a Heidegger. Tras la llegada de Hitler al poder, lo apartaron de la universidad por su origen. Un religioso belga salvó sus manuscritos, unas cuarenta mil páginas, al llevarlos a Lovaina.
 
 Sus obras más importantes son las **_Investigaciones lógicas_** (1900-1901), las **_Ideas para una fenomenología pura_** (1913) y **_La crisis de las ciencias europeas_** (1936).
 
@@ -16,11 +16,11 @@ La **fenomenología** es el método que propuso para conseguirlo. Consiste en de
 
 ### La intencionalidad
 
-La característica principal de la conciencia es la **intencionalidad**, un concepto que Husserl tomó de su maestro Franz Brentano. No se refiere a las intenciones de quien quiere hacer algo. Significa que toda conciencia es conciencia de algo. Quien percibe, percibe un árbol; quien recuerda, recuerda un viaje; quien teme, teme un peligro.
+La característica principal de la conciencia es la **intencionalidad**, un concepto que Husserl tomó de su maestro Franz Brentano. No se refiere a las intenciones de quien quiere hacer algo, sino a que toda conciencia es conciencia de algo. Quien percibe, percibe un árbol; quien recuerda, recuerda un viaje; quien teme, teme un peligro.
 
-La tesis parece sencilla, pero corrige una idea muy extendida desde Descartes. La mente no es una habitación cerrada llena de imágenes, de la que habría que salir para comprobar si existe el mundo. Desde el principio está dirigida a las cosas.
+La tesis parece sencilla, pero corrige una idea muy extendida desde Descartes. La mente no es una habitación cerrada llena de imágenes, de la que habría que salir para comprobar si existe el mundo, sino que desde el principio está dirigida a las cosas.
 
-El mismo objeto puede aparecer además de maneras distintas. Un árbol se ve desde un lado, se recuerda, se imagina o se desea, y nunca lo percibimos entero de una vez. Mientras vemos una de sus caras contamos con las otras, que esperamos encontrar si damos la vuelta. La fenomenología analiza estas relaciones entre los actos de la conciencia y sus objetos.
+Además, el mismo objeto puede aparecer de maneras distintas. Un árbol se ve desde un lado, se recuerda, se imagina o se desea, y nunca lo percibimos entero de una vez. Mientras vemos una de sus caras contamos con las otras, que esperamos encontrar si damos la vuelta. La fenomenología analiza estas relaciones entre los actos de la conciencia y sus objetos.
 
 ### La _epoché_ y las esencias
 
@@ -34,11 +34,11 @@ El método busca además las **esencias**, lo que no puede faltar en una cosa pa
 
 ## La crisis de las ciencias y el mundo de la vida
 
-En su última obra, escrita bajo la amenaza del nazismo, Husserl estudia la **crisis de las ciencias europeas**. No discute sus resultados, que son extraordinarios. La crisis consiste en que han dejado de decir algo sobre las cuestiones que más importan, el sentido de la vida y el uso de la libertad. Las ciencias tratan solo de hechos, y quienes se forman solo en ellas acaban viendo también a las personas como simples hechos.
+En su última obra, escrita bajo la amenaza del nazismo, Husserl estudia la **crisis de las ciencias europeas**. No discute sus resultados, que son extraordinarios. La crisis consiste en que han dejado de decir algo sobre las cuestiones que más importan: el sentido de la vida y el uso de la libertad. Las ciencias tratan solo de hechos, y quienes se forman solo en ellas acaban viendo también a las personas como simples hechos.
 
 Husserl sitúa el origen del problema en Galileo. La nueva física sustituyó el mundo que percibimos por otro de figuras y números, y olvidó después que lo había construido a partir del primero. El termómetro mide la temperatura, pero nadie habría inventado un termómetro si antes no hubiera sentido el calor y el frío.
 
-La base olvidada de todas las ciencias es el **mundo de la vida**. Es el mundo que compartimos antes de cualquier teoría, con sus colores, sus tareas, sus costumbres y los demás seres humanos. Recordarlo no obliga a abandonar la ciencia, sino a devolverle su relación con la vida de las personas.
+La base olvidada de todas las ciencias es el **mundo de la vida**, el mundo que compartimos antes de cualquier teoría, con sus colores, sus tareas, sus costumbres y los demás seres humanos. Recordarlo no obliga a abandonar la ciencia, sino a devolverle su relación con la vida de las personas.
 
 > Las ciencias están en crisis porque han olvidado las preguntas sobre el sentido de la vida. Su fundamento es el mundo de la vida, el que percibimos y compartimos antes de medirlo y de formular teorías sobre él.
 
@@ -52,7 +52,7 @@ La fenomenología fue menos una escuela que un punto de partida, y casi todos lo
 
 El **cuerpo propio** no es un objeto que tenemos, como una silla o un abrigo, sino nuestra manera de estar en el mundo. Un organista no calcula dónde está cada tecla, porque sus manos lo saben. Una persona ciega no siente el bastón como un objeto más, sino que siente el suelo en su extremo. Hay, por tanto, un saber del cuerpo anterior a la reflexión.
 
-Con ello se supera la separación de Descartes entre el alma y el cuerpo. No somos una conciencia encerrada en una máquina. La percepción tampoco es completa ni transparente, ya que siempre vemos desde una posición, y esa limitación es la que nos permite tener un mundo.
+Con ello se supera la separación de Descartes entre el alma y el cuerpo, porque no somos una conciencia encerrada en una máquina. La percepción tampoco es completa ni transparente, porque siempre vemos desde una posición, pero esa limitación es la que nos permite tener un mundo.
 
 > Los discípulos de Husserl llevaron la fenomenología a otros campos, como los valores o la empatía. Merleau-Ponty mostró que percibimos y conocemos con el cuerpo, que es nuestra manera de estar en el mundo.
 

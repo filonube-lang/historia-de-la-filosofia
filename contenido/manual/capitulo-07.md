@@ -4,7 +4,7 @@
 
 El **helenismo** es el periodo que comienza con la muerte de Alejandro Magno, en el 323 a. C., y termina cuando Roma conquista Egipto, en el 30 a. C. Alejandro había creado un imperio que llegaba hasta la India, y sus generales se lo repartieron en grandes reinos. La lengua y la cultura griegas se extendieron por todos ellos, mezcladas con las de Oriente.
 
-Las ciudades griegas perdieron su independencia y los asuntos importantes pasaron a decidirse en la corte de un rey lejano, de modo que la vida política dejó de ser el camino principal para realizarse como persona. Platón y Aristóteles habían pensado al ser humano como ciudadano, mientras que los filósofos helenísticos se dirigen sobre todo al individuo, que debe aprender a vivir en un mundo inseguro.
+Las ciudades griegas perdieron su independencia y los asuntos importantes pasaron a decidirse en la corte de un rey lejano, así que la vida política dejó de ser el camino principal para realizarse como persona. Platón y Aristóteles habían pensado al ser humano como ciudadano. Los filósofos helenísticos, en cambio, se dirigen sobre todo al individuo, que debe aprender a vivir en un mundo inseguro.
 
 ### Rasgos comunes
 
@@ -22,11 +22,11 @@ Atenas siguió siendo el centro de la filosofía, y en ella convivieron la Acade
 
 ## El cinismo
 
-La escuela cínica es la más antigua, pues su origen está en los discípulos de Sócrates. Suele considerarse iniciador a Antístenes, aunque su figura más célebre es **Diógenes de Sinope**, contemporáneo de Alejandro. El nombre procede de la palabra griega que significa «perro», y alude a una vida sin comodidades ni vergüenza.
+La escuela cínica es la más antigua, porque surgió entre los discípulos de Sócrates. Suele considerarse iniciador a Antístenes, aunque su figura más célebre es **Diógenes de Sinope**, contemporáneo de Alejandro. El nombre procede de la palabra griega que significa «perro», y alude a una vida sin comodidades ni vergüenza.
 
 El **cinismo** sostiene que para ser feliz basta con vivir de acuerdo con la naturaleza. Las riquezas, la fama y las normas sociales crean necesidades falsas y nos hacen esclavos, mientras que quien se conforma con poco consigue la **autarquía**, la capacidad de bastarse a uno mismo.
 
-Los cínicos enseñaban con su forma de vivir más que con teorías. Se cuenta que Diógenes dormía en una gran tinaja y que, cuando Alejandro le ofreció lo que quisiera, le pidió que se apartara porque le tapaba el sol. Al preguntarle de dónde era, respondió que era ciudadano del mundo, con lo que rechazaba las fronteras entre las ciudades. Hiparquia, una de las pocas filósofas antiguas de las que tenemos noticia, renunció a la riqueza de su familia para llevar esta vida.
+Los cínicos enseñaban con su forma de vivir más que con teorías. Se cuenta que Diógenes dormía en una gran tinaja y que, cuando Alejandro le ofreció lo que quisiera, le pidió que se apartara porque le tapaba el sol. Al preguntarle de dónde era, respondió que era ciudadano del mundo, y rechazaba así las fronteras entre las ciudades. Hiparquia, una de las pocas filósofas antiguas de las que tenemos noticia, renunció a la riqueza de su familia para llevar esta vida.
 
 > Los cínicos buscan la felicidad en una vida natural y sencilla, sin riquezas ni convenciones. La autarquía los hace libres, y su ejemplo influyó en los estoicos.
 
@@ -38,7 +38,7 @@ Los cínicos enseñaban con su forma de vivir más que con teorías. Se cuenta q
 
 Todo conocimiento procede de las **sensaciones**, que son siempre fiables, y el error aparece cuando añadimos a lo que sentimos una opinión que no hemos comprobado.
 
-En física, Epicuro sigue el atomismo de Demócrito. Todo está formado por átomos que se mueven en el vacío, sin que ningún dios los dirija. Lucrecio, su discípulo romano, explica que a veces se desvían un poco de su trayectoria, un movimiento llamado **_clinamen_**. Gracias a él no todo está determinado, y hay lugar para la libertad.
+En física, Epicuro sigue el atomismo de Demócrito. Todo está formado por átomos que se mueven en el vacío, sin que ningún dios los dirija. Lucrecio, su discípulo romano, explica que a veces se desvían un poco de su trayectoria, un movimiento llamado **_clinamen_**. Gracias a él, no todo está determinado y hay lugar para la libertad.
 
 ### Los cuatro remedios
 
@@ -82,11 +82,11 @@ La lógica estudia el razonamiento y también el conocimiento. Recibimos impresi
 
 El universo es para ellos un gran ser vivo, material y racional. Lo penetra y lo ordena el **_logos_**, una razón divina que identifican con Dios, con la naturaleza y con un fuego que da forma a todo. Esta identificación de Dios con el mundo se llama **panteísmo**.
 
-Nada ocurre por azar, porque el **destino** es la cadena de causas por la que todo sucede necesariamente, y como la razón divina la dirige hacia el bien del conjunto, es también providencia. Epicuro veía en la naturaleza choques de átomos sin finalidad, y los estoicos, un orden racional.
+Nada ocurre por azar, porque el **destino** es la cadena de causas por la que todo sucede necesariamente. Como la razón divina la dirige hacia el bien del conjunto, es también providencia. Epicuro veía en la naturaleza choques de átomos sin finalidad, y los estoicos, un orden racional.
 
 ### Vivir conforme a la razón
 
-Si el mundo es racional, y también lo es nuestra naturaleza, vivir bien consiste en vivir conforme a la razón. Esta es la **virtud**, el único bien verdadero, que basta para ser feliz, igual que el vicio es el único mal.
+Si el mundo es racional, y también lo es nuestra naturaleza, vivir bien consiste en vivir conforme a la razón. En eso consiste la **virtud**, el único bien verdadero, que basta para ser feliz, igual que el vicio es el único mal.
 
 La salud, la riqueza o la fama son **indiferentes**, porque no nos hacen mejores ni peores. Es razonable preferir la salud a la enfermedad, pero no hacer depender de ella nuestra felicidad.
 
@@ -98,11 +98,11 @@ No podemos cambiar el destino, aunque sí nuestra actitud. Epicteto lo expresó 
 
 ### Las pasiones
 
-Las pasiones, como el miedo, la ira o la codicia, nacen de juicios equivocados. Quien se desespera por perder dinero cree que era un verdadero bien, mientras que el sabio corrige esos juicios y alcanza la **_apatheia_**, la ausencia de pasiones. No es la apatía o indiferencia actual, ya que conserva sentimientos razonables, como la alegría, y se preocupa por los demás.
+Las pasiones, como el miedo, la ira o la codicia, nacen de juicios equivocados. Quien se desespera por perder dinero cree que era un verdadero bien. El sabio, en cambio, corrige esos juicios y alcanza la **_apatheia_**, la ausencia de pasiones. No es la apatía o indiferencia actual, ya que conserva sentimientos razonables, como la alegría, y se preocupa por los demás.
 
 ### La comunidad humana
 
-Todos los seres humanos participan del mismo _logos_, sean griegos o extranjeros, libres o esclavos. Forman por ello una sola comunidad, una idea que los cínicos ya habían apuntado y que se conoce como **cosmopolitismo**. Por encima de las leyes de cada ciudad hay una **ley natural**, común a todos y conocida por la razón. A diferencia de los epicúreos, los estoicos consideraban un deber participar en la política.
+Todos los seres humanos participan del mismo _logos_, sean griegos o extranjeros, libres o esclavos. Forman, pues, una sola comunidad, una idea que los cínicos ya habían apuntado y que se conoce como **cosmopolitismo**. Por encima de las leyes de cada ciudad hay una **ley natural**, común a todos y conocida por la razón. A diferencia de los epicúreos, los estoicos consideraban un deber participar en la política.
 
 > Los estoicos afirman que una razón divina ordena el mundo y que la felicidad consiste en vivir según ella. El sabio cuida lo que depende de él, acepta lo demás y se siente parte de una única comunidad humana.
 
@@ -110,9 +110,9 @@ Todos los seres humanos participan del mismo _logos_, sean griegos o extranjeros
 
 Epicúreos y estoicos confiaban en conocer la naturaleza, pero la describían de formas opuestas. Los escépticos concluyeron que era más prudente no defender ninguna de las dos.
 
-**Pirrón de Elis**, que acompañó a Alejandro hasta la India, no escribió nada. El **escepticismo** que se inspira en él sostiene que solo conocemos cómo nos aparecen las cosas, y no cómo son. La miel nos parece dulce, pero no podemos asegurar que lo sea en sí misma. A cada argumento puede oponerse otro de igual fuerza, por lo que hay que practicar la **_epojé_** o suspensión del juicio. De ella nace la ataraxia, porque quien no se aferra a una opinión no sufre por defenderla.
+**Pirrón de Elis**, que acompañó a Alejandro hasta la India, no escribió nada. El **escepticismo** que se inspira en él sostiene que solo conocemos cómo nos aparecen las cosas, y no cómo son. La miel nos parece dulce, pero no podemos asegurar que lo sea en sí misma. Como a cada argumento puede oponerse otro de igual fuerza, hay que practicar la **_epojé_** o suspensión del juicio. De ella nace la ataraxia, porque quien no se aferra a una opinión no sufre por defenderla.
 
-El escéptico no queda por ello paralizado, ya que en la vida diaria se guía por las apariencias, las costumbres y las leyes de su país, sin afirmar que sean las mejores.
+El escéptico no queda paralizado, porque en la vida diaria se guía por las apariencias, las costumbres y las leyes de su país, sin afirmar que sean las mejores.
 
 La Academia de Platón también adoptó una postura escéptica durante dos siglos. Arcesilao la dirigió contra los estoicos, y Carnéades añadió que, aunque no haya certeza, unas opiniones son más convincentes que otras y bastan para actuar. En el siglo II d. C., **Sexto Empírico** reunió los argumentos de la escuela, y gracias a él los conocemos.
 

@@ -2,17 +2,17 @@
 
 ## La Atenas democrática
 
-En el siglo V a. C., Atenas se convirtió en la ciudad más importante de Grecia. Había tenido un papel decisivo en la defensa contra los persas, dominaba el comercio del Egeo y atraía a artistas y pensadores de otras ciudades. Alcanzó su mayor esplendor con Pericles, el político más influyente de la ciudad durante unos treinta años.
+En el siglo V a. C., Atenas se convirtió en la ciudad más importante de Grecia. Había sido decisiva en la defensa contra los persas, dominaba el comercio del Egeo y atraía a artistas y pensadores de otras ciudades. Alcanzó su mayor esplendor con Pericles, el político más influyente de la ciudad durante unos treinta años.
 
 Su régimen era una **democracia directa**, en la que los ciudadanos no elegían representantes, sino que votaban ellos mismos las leyes en la Asamblea y juzgaban en los tribunales. Solo eran ciudadanos los varones libres de familia ateniense, de modo que las mujeres, los esclavos y los extranjeros quedaban fuera. Aun con estos límites, el poder dejó de depender únicamente del linaje, y saber hablar en público pasó a ser una necesidad.
 
-La filosofía se ocupó entonces de otros problemas. Se llama **giro antropológico** al cambio de interés que llevó del estudio de la naturaleza al del ser humano, con temas como la educación, las leyes, la moral y el lenguaje. Influyó la vida democrática, pero también el cansancio ante las teorías de los presocráticos, que se contradecían entre sí sin que pudiera decidirse cuál era la verdadera.
+La filosofía se ocupó entonces de otros problemas. Se llama **giro antropológico** al cambio de interés que llevó del estudio de la naturaleza al del ser humano, con temas como la educación, las leyes, la moral y el lenguaje. En él influyó la vida democrática, pero también el cansancio ante las teorías de los presocráticos, que se contradecían entre sí sin que pudiera decidirse cuál era la verdadera.
 
 > La democracia ateniense dio a la palabra un valor político que antes no tenía. Este cambio, unido al desacuerdo entre los presocráticos, llevó la filosofía del estudio de la naturaleza al del ser humano y la ciudad.
 
 ## Quiénes eran los sofistas
 
-Los **sofistas** eran maestros que iban de ciudad en ciudad y cobraban por enseñar a hablar en público y a desenvolverse en la política. La palabra procede de _sophía_, sabiduría, y al principio no tenía un sentido negativo. La mayoría eran extranjeros en Atenas, por lo que podían educar a los ciudadanos, pero no participar en su Asamblea.
+Los **sofistas** eran maestros que iban de ciudad en ciudad y cobraban por enseñar a hablar en público y a desenvolverse en la política. La palabra procede de _sophía_, sabiduría, y al principio no tenía un sentido negativo. Como la mayoría eran extranjeros en Atenas, podían educar a los ciudadanos, pero no participar en su Asamblea.
 
 No formaron una escuela ni defendieron una doctrina común. Estos son los más conocidos:
 
@@ -26,17 +26,17 @@ No formaron una escuela ni defendieron una doctrina común. Estos son los más c
 
 - **Trasímaco** y **Calicles** aparecen en los diálogos de Platón como defensores del poder de los más fuertes. No es seguro que Calicles existiera.
 
-Casi todos sus escritos se han perdido, y los conocemos sobre todo por Platón, que los criticó con dureza. Por este motivo hay que leer con cautela lo que se dice de ellos.
+Casi todos sus escritos se han perdido, y los conocemos sobre todo por Platón, que los criticó con dureza. Hay que leer, por tanto, con cautela lo que se dice de ellos.
 
 ### La enseñanza de la virtud
 
-Los nobles creían que la _areté_, la virtud o excelencia, se heredaba con la sangre. Los sofistas sostuvieron, en cambio, que podía enseñarse y aprenderse, aunque la entendían sobre todo como la capacidad de actuar con éxito en la vida pública. Con ello abrieron la educación política a quienes no pertenecían a la aristocracia, si bien solo podían recibirla los que tenían dinero para pagarla.
+Los nobles creían que la _areté_, la virtud o excelencia, se heredaba con la sangre. Los sofistas sostuvieron, en cambio, que podía enseñarse y aprenderse, y la entendían sobre todo como la capacidad de actuar con éxito en la vida pública. Con ello abrieron la educación política a quienes no pertenecían a la aristocracia, aunque solo podían recibirla los que tenían dinero para pagarla.
 
 > Los sofistas fueron maestros ambulantes que cobraban por preparar a los ciudadanos para la vida pública. Aunque no compartían una doctrina, coincidían en que la virtud no se hereda y puede enseñarse.
 
 ## La naturaleza y la ley
 
-Como viajaban mucho, los sofistas observaron que cada ciudad tenía normas diferentes. Este hecho los llevó a distinguir dos conceptos que los griegos solían unir:
+Como viajaban mucho, los sofistas observaron que cada ciudad tenía normas diferentes. Eso los llevó a distinguir dos conceptos que los griegos solían unir:
 
 - **_Phýsis_**, la naturaleza. Es lo que existe por sí mismo y es igual en todas partes, como la necesidad de respirar.
 
@@ -64,7 +64,7 @@ La crítica más radical es la que Platón pone en boca de Calicles y de Trasím
 
 ## Protágoras: el hombre como medida
 
-Si las normas cambian de una ciudad a otra, cabe preguntarse si ocurre lo mismo con la verdad. Protágoras, nacido hacia el 490 a. C., respondió con la frase más famosa de los sofistas, «el hombre es la medida de todas las cosas». Su sentido es discutido, porque la obra se ha perdido.
+Si las normas cambian de una ciudad a otra, podemos preguntarnos si ocurre lo mismo con la verdad. Protágoras, nacido hacia el 490 a. C., respondió con la frase más famosa de los sofistas, «el hombre es la medida de todas las cosas». Su sentido es discutido, porque la obra se ha perdido.
 
 ### El relativismo
 
@@ -98,7 +98,7 @@ No se sabe si hablaba en serio o si quería mostrar que con buenos argumentos pu
 
 ### La persuasión
 
-Si las palabras no reflejan la realidad, conservan al menos su poder sobre quien las escucha. En el _Encomio de Helena_, Gorgias defiende a la mujer a la que se culpaba de la guerra de Troya, y uno de sus argumentos es que pudo ser convencida con palabras. El discurso actúa sobre el alma, dice, como las drogas sobre el cuerpo, y puede causar miedo, alegría o compasión.
+Aunque las palabras no reflejen la realidad, conservan su poder sobre quien las escucha. En el _Encomio de Helena_, Gorgias defiende a la mujer a la que se culpaba de la guerra de Troya, y uno de sus argumentos es que pudo ser convencida con palabras. El discurso actúa sobre el alma, dice, como las drogas sobre el cuerpo, y puede causar miedo, alegría o compasión.
 
 La retórica sirve para defender una causa justa y también para engañar. A los sofistas se les reprochaba que hicieran fuerte el argumento más débil, es decir, que enseñaran a ganar una discusión sin tener razón. La **persuasión**, que consiste en lograr que alguien acepte una idea, no garantiza que esa idea sea verdadera.
 
@@ -110,7 +110,7 @@ Los sofistas discutieron si las diferencias entre las personas proceden de la na
 
 **Aspasia de Mileto** fue una excepción. Llegó a Atenas como extranjera y fue la compañera de Pericles, con quien tuvo un hijo. Según la tradición, su casa era un lugar de encuentro para políticos y filósofos, y varios autores antiguos la presentan como maestra de retórica. En el _Menéxeno_, Platón hace decir a Sócrates que aprendió de ella, aunque el tono del diálogo es irónico.
 
-No conservamos ningún escrito suyo, y los poetas cómicos se burlaron de ella para atacar a Pericles. Plutarco cuenta que fue acusada de impiedad y absuelta, aunque muchos historiadores dudan de que ese juicio existiera. Lo que sabemos procede de autores antiguos, todos varones, por lo que no es posible reconstruir su pensamiento. Su caso muestra que una mujer podía destacar en la vida intelectual de Atenas y, al mismo tiempo, lo difícil que era que se reconociera su valor.
+No conservamos ningún escrito suyo, y los poetas cómicos se burlaron de ella para atacar a Pericles. Plutarco cuenta que fue acusada de impiedad y absuelta, aunque muchos historiadores dudan de que ese juicio existiera. Lo que sabemos procede de autores antiguos, todos varones, y no es posible reconstruir su pensamiento. Su caso muestra que una mujer podía destacar en la vida intelectual de Atenas y, al mismo tiempo, lo difícil que era que se reconociera su valor.
 
 > Las mujeres atenienses estaban excluidas de la política y de la educación superior. Aspasia destacó como maestra de retórica, pero no se conserva ninguna obra suya y solo la conocemos por lo que otros escribieron.
 
@@ -130,7 +130,7 @@ La palabra «sofista» se usa hoy para quien engaña con argumentos falsos que p
 
 - **Los presocráticos** investigaron la naturaleza, mientras que los sofistas se centraron en el ser humano y la ciudad.
 
-- **Sócrates** se interesó por los mismos temas y también discutía en público, por lo que muchos lo tomaron por un sofista. No cobraba, sin embargo, por enseñar, y buscaba definiciones válidas para todos.
+- **Sócrates** se interesó por los mismos temas y también discutía en público, por lo que muchos lo tomaron por un sofista. Sin embargo, no cobraba por enseñar y buscaba definiciones válidas para todos.
 
 - **Platón** opuso a la opinión un conocimiento seguro, y al convencionalismo, una justicia que no depende de los acuerdos.
 

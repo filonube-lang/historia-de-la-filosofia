@@ -2,7 +2,7 @@
 
 ## Vida y obras
 
-Mary Wollstonecraft nació en Londres en 1759 y fue la segunda de siete hermanos. Su padre malgastó la herencia familiar y era violento, de modo que creció en una casa cada vez más pobre. Solo uno de sus hermanos recibió una educación completa. Ella se formó en gran parte por su cuenta, gracias a sus lecturas y a la ayuda de algunos amigos.
+Mary Wollstonecraft nació en Londres en 1759 y fue la segunda de siete hermanos. Su padre era violento y malgastó la herencia familiar, así que creció en una casa cada vez más pobre. Solo uno de sus hermanos recibió una educación completa, y ella se formó en gran parte por su cuenta, gracias a sus lecturas y a la ayuda de algunos amigos.
 
 Para ganarse la vida ejerció los pocos trabajos que se consideraban adecuados para una mujer de su condición. Fue dama de compañía, maestra e institutriz, y abrió una escuela con dos de sus hermanas y su amiga Fanny Blood. Cuando la escuela fracasó, el editor Joseph Johnson le encargó traducciones y reseñas, y desde 1787 pudo vivir de su trabajo como escritora.
 
@@ -24,7 +24,7 @@ Estas son sus obras principales:
 
 ## La razón y los derechos
 
-Los ilustrados afirmaban que todos los seres humanos tienen razón y que de ella proceden sus derechos. Casi todos consideraban natural, sin embargo, que las mujeres quedaran fuera de la educación, de las profesiones y de la política. Wollstonecraft no rechaza la Ilustración, sino que le exige coherencia. A eso se refiere la palabra **vindicación**, que significa reclamar lo que a uno le pertenece.
+Los ilustrados afirmaban que todos los seres humanos tienen razón y que de ella proceden sus derechos. Sin embargo, casi todos consideraban natural que las mujeres quedaran fuera de la educación, de las profesiones y de la política. Wollstonecraft no rechaza la Ilustración, sino que le exige coherencia. A eso se refiere la palabra **vindicación**, que significa reclamar lo que a uno le pertenece.
 
 ### Contra la tradición
 
@@ -42,7 +42,7 @@ Su razonamiento principal tiene tres pasos:
 
 - Por tanto, las mujeres tienen los mismos derechos naturales.
 
-Quien quiera excluirlas debe probar que carecen de razón, y mientras no lo haga estará actuando como un tirano. A este argumento añade otro de carácter religioso. Dios ha dado a hombres y mujeres un alma inmortal y la capacidad de perfeccionarla, y sería absurdo que hubiera creado a la mitad de la humanidad solo para agradar a la otra mitad.
+Quien quiera excluirlas debe probar que carecen de razón, y mientras no lo haga estará actuando como un tirano. A este argumento añade otro de carácter religioso: Dios ha dado a hombres y mujeres un alma inmortal y la capacidad de perfeccionarla, y sería absurdo que hubiera creado a la mitad de la humanidad solo para agradar a la otra mitad.
 
 > Los derechos se fundan en la razón, que es común a mujeres y hombres. La tradición no justifica el poder de los maridos, del mismo modo que no justificaba el poder absoluto de los reyes.
 
@@ -52,11 +52,11 @@ Sus adversarios podían responder que muchas mujeres de la época parecían supe
 
 ### Una feminidad aprendida
 
-Desde pequeñas, las niñas aprenden que su principal tarea es gustar a los hombres y conseguir un buen matrimonio. Se las anima a cuidar su aspecto, a mostrarse débiles y a obtener con astucia lo que no pueden pedir abiertamente, mientras se descuidan su cuerpo y su inteligencia. La mente acaba adaptándose a esas condiciones y se conforma con adornar su prisión, que es una «jaula dorada» (cap. 3).
+Desde pequeñas, las niñas aprenden que su principal tarea es gustar a los hombres y conseguir un buen matrimonio. Se las anima a cuidar su aspecto, a mostrarse débiles y a obtener con astucia lo que no pueden pedir abiertamente, y se descuida, en cambio, la formación de su cuerpo y de su inteligencia. La mente acaba adaptándose a esas condiciones y se conforma con adornar su prisión, que es una «jaula dorada» (cap. 3).
 
-Para demostrarlo compara a las mujeres con los oficiales jóvenes del ejército. También ellos recibían una formación superficial, se preocupaban por la ropa y la galantería y obedecían sin preguntar, y mostraban por ello los mismos defectos. Si esos rasgos aparecen en varones educados de forma parecida, no pueden servir de prueba de una inferioridad natural de las mujeres.
+Para demostrarlo compara a las mujeres con los oficiales jóvenes del ejército. También ellos recibían una formación superficial, se preocupaban por la ropa y la galantería y obedecían sin preguntar, y por eso mostraban los mismos defectos. Si esos rasgos aparecen en varones educados de forma parecida, no pueden servir de prueba de una inferioridad natural de las mujeres.
 
-Quienes defienden esa inferioridad razonan, en realidad, en círculo. Impiden a las mujeres desarrollar la razón y después presentan el resultado como una prueba de que no la tienen. Para conocer sus verdaderas capacidades habría que ofrecerles antes las mismas oportunidades.
+Quienes defienden esa inferioridad razonan, en realidad, en círculo, porque impiden a las mujeres desarrollar la razón y después presentan el resultado como una prueba de que no la tienen. Para conocer sus verdaderas capacidades habría que ofrecerles antes las mismas oportunidades.
 
 Wollstonecraft reconoce que los varones suelen tener más fuerza física. De esa diferencia no se sigue, sin embargo, que sean superiores en inteligencia o en virtud, ni que tengan derecho a mandar.
 
@@ -64,7 +64,7 @@ Wollstonecraft reconoce que los varones suelen tener más fuerza física. De esa
 
 Rousseau había mostrado que la desigualdad entre los seres humanos es obra de la sociedad, y quería que Emilio aprendiera a juzgar por sí mismo. A Sofía, en cambio, la educaba para agradar a su marido y obedecerlo, como si en este caso la desigualdad fuera natural.
 
-Wollstonecraft admira a Rousseau, y precisamente por eso le reprocha que no sea fiel a sus principios. También se aparta de él en otro punto. Rousseau pensaba que la civilización había corrompido al ser humano, mientras que ella confía en que el desarrollo de la razón pueda mejorarlo.
+Wollstonecraft admira a Rousseau, y precisamente por eso le reprocha que no sea fiel a sus principios. También se aparta de él en otro punto, porque Rousseau pensaba que la civilización había corrompido al ser humano, mientras que ella confía en que el desarrollo de la razón pueda mejorarlo.
 
 Rousseau advertía, además, que las mujeres perderían su poder sobre los hombres si se educaban como ellos. La respuesta de Wollstonecraft resume todo su pensamiento: «No quiero que tengan poder sobre los hombres, sino sobre sí mismas» (cap. 4).
 
@@ -76,11 +76,11 @@ Si hombres y mujeres comparten la misma naturaleza racional, también debe ser l
 
 ### La virtud y la razón
 
-Una acción es virtuosa cuando comprendemos por qué es buena y la realizamos por decisión propia. Quien se limita a obedecer puede comportarse correctamente, pero no por ello es virtuoso. A las mujeres se les exigía, por tanto, algo contradictorio, porque debían ser buenas sin desarrollar la capacidad que permite serlo.
+Una acción es virtuosa cuando comprendemos por qué es buena y la realizamos por decisión propia. Quien se limita a obedecer puede comportarse correctamente, pero no por ello es virtuoso. A las mujeres se les exigía, por tanto, algo contradictorio: debían ser buenas sin desarrollar la capacidad que permite serlo.
 
 ### La independencia
 
-La condición de toda virtud es la **independencia**, que consiste en poder guiarse por la propia razón sin estar sometido a la voluntad arbitraria de otro. La dependencia corrompe a las dos partes. Quien está sometido aprende a engañar y a adular, y quien manda sin límites se vuelve caprichoso y tirano.
+La condición de toda virtud es la **independencia**, que consiste en poder guiarse por la propia razón sin estar sometido a la voluntad arbitraria de otro. La dependencia corrompe a las dos partes, porque quien está sometido aprende a engañar y a adular, y quien manda sin límites se vuelve caprichoso y tirano.
 
 Por esta razón critica también la galantería. Las atenciones que reciben las mujeres parecen un privilegio, pero ocultan que se las trata como a menores de edad en todo lo importante.
 

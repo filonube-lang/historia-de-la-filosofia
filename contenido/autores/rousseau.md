@@ -6,7 +6,7 @@ Jean-Jacques Rousseau nació en 1712 en Ginebra, que entonces era una república
 
 Vivió de oficios muy distintos, entre ellos los de criado, profesor de música y secretario de un embajador, y en la década de 1740 se estableció en París. Allí fue amigo de Diderot y escribió para la _Enciclopedia_ artículos sobre música. Con Thérèse Levasseur, una lavandera que más tarde fue su esposa, tuvo cinco hijos, y según su propio relato los entregó todos a un hospicio.
 
-La fama le llegó en 1750, cuando ganó un concurso de la Academia de Dijon con un escrito contra el progreso de las ciencias y las artes. En 1762 publicó sus dos libros más importantes, _El contrato social_ y _Emilio_. Las autoridades de París condenaron el segundo, y las de Ginebra, los dos, sobre todo por sus ideas religiosas. Tuvo que huir para no ser detenido.
+La fama le llegó en 1750, cuando ganó un concurso de la Academia de Dijon con un escrito contra el progreso de las ciencias y las artes. En 1762 publicó sus dos libros más importantes, _El contrato social_ y _Emilio_. Las autoridades de París condenaron el segundo, y las de Ginebra, los dos, sobre todo por sus ideas religiosas, y tuvo que huir para no ser detenido.
 
 Pasó un tiempo en Suiza y después en Inglaterra, invitado por Hume, con quien rompió porque creía que conspiraba contra él. Regresó a Francia y murió en 1778. Dieciséis años más tarde, los revolucionarios franceses trasladaron sus restos al Panteón.
 
@@ -28,15 +28,15 @@ Estas son sus obras principales:
 
 La mayoría de los ilustrados confiaba en que la razón y las ciencias harían a los seres humanos mejores y más felices. Rousseau comparte con ellos la defensa de la libertad y de la igualdad, así como el rechazo de los privilegios, pero no esa confianza en el progreso.
 
-En su primer _Discurso_ afirma que las ciencias y las artes nos han hecho más refinados, y no más virtuosos. La vida social premia la buena apariencia, de modo que aprendemos a **parecer** buenos sin serlo. El lujo aumenta la desigualdad, y el deseo de brillar sustituye al de cumplir con el deber.
+En su primer _Discurso_ afirma que las ciencias y las artes nos han hecho más refinados, pero no más virtuosos. La vida social premia la buena apariencia, de modo que aprendemos a **parecer** buenos sin serlo. El lujo aumenta la desigualdad, y el deseo de brillar sustituye al de cumplir con el deber.
 
-Rousseau no propone destruir los libros ni cerrar las academias. Lo que critica es que el saber y la técnica avancen sin que mejoren a la vez la moral y la política. Para explicar cómo hemos llegado a esta situación, compara al ser humano actual con el que habría existido antes de la sociedad.
+Rousseau no propone destruir los libros ni cerrar las academias, sino que critica que el saber y la técnica avancen sin que mejoren a la vez la moral y la política. Para explicar cómo hemos llegado a esta situación, compara al ser humano actual con el que habría existido antes de la sociedad.
 
 > Rousseau defiende la libertad y la igualdad, como los demás ilustrados, pero no cree que el progreso de las ciencias nos haga mejores. La sociedad nos ha enseñado a parecer virtuosos más que a serlo.
 
 ## Antropología
 
-La idea central de su pensamiento es que el ser humano es bueno por naturaleza y que la sociedad lo corrompe. Para distinguir lo que debemos a la naturaleza de lo que debemos a la vida social, Rousseau recurre al **estado de naturaleza**. Se trata de una hipótesis, que sirve para comprender nuestra condición y no describe ningún periodo histórico.
+La idea central de su pensamiento es que el ser humano es bueno por naturaleza y que la sociedad lo corrompe. Para distinguir lo que debemos a la naturaleza de lo que debemos a la vida social, Rousseau recurre al **estado de naturaleza**. Se trata de una hipótesis que sirve para comprender nuestra condición, y no de la descripción de un periodo histórico.
 
 ### El ser humano natural
 
@@ -48,11 +48,11 @@ En ese estado viviríamos dispersos, con pocas necesidades y sin depender de nad
 
 Este ser humano no conoce aún el bien ni el mal morales. Es bueno en el sentido de que no tiene motivos para hacer daño. La tradición lo ha llamado **buen salvaje**, aunque Rousseau no dio ese nombre a su teoría.
 
-La diferencia con Hobbes es clara. Para este, el estado de naturaleza era una guerra de todos contra todos, causada por la competencia, la desconfianza y el deseo de gloria. Rousseau responde que esas pasiones nacen de la vida en sociedad, y que Hobbes las atribuyó por error a la naturaleza.
+Para Hobbes, en cambio, el estado de naturaleza era una guerra de todos contra todos, causada por la competencia, la desconfianza y el deseo de gloria. Rousseau responde que esas pasiones nacen de la vida en sociedad, y que Hobbes las atribuyó por error a la naturaleza.
 
 ### Libertad y perfectibilidad
 
-Dos rasgos nos separan de los demás animales. Mientras que ellos siguen siempre su instinto, nosotros podemos resistirnos a él, y en eso consiste nuestra **libertad**. Además, tenemos la capacidad de aprender y de adquirir facultades nuevas, a la que llama **perfectibilidad**.
+Dos rasgos nos separan de los demás animales. Mientras que ellos siguen siempre su instinto, nosotros podemos resistirnos a él, y en eso consiste nuestra **libertad**. Además, tenemos la capacidad de aprender y de adquirir facultades nuevas, que Rousseau llama **perfectibilidad**.
 
 Gracias a la perfectibilidad han nacido el lenguaje, la razón y la moral. De ella proceden también nuestros vicios, porque lo que nos permite mejorar nos permite igualmente corrompernos.
 
@@ -70,13 +70,13 @@ La primera no justifica la segunda, porque los que mandan no son siempre los má
 
 ### El amor propio
 
-Al formarse las familias y las primeras aldeas, los seres humanos empezaron a compararse. Nació así el **amor propio**, que es el deseo de ser considerado superior a los demás. No debe confundirse con el amor de sí. Quien solo busca conservarse queda satisfecho cuando cubre sus necesidades, mientras que quien busca la admiración depende siempre de la opinión ajena.
+Al formarse las familias y las primeras aldeas, los seres humanos empezaron a compararse. Nació así el **amor propio**, que es el deseo de ser considerado superior a los demás. No debe confundirse con el amor de sí, porque quien solo busca conservarse queda satisfecho cuando cubre sus necesidades, mientras que quien busca la admiración depende siempre de la opinión ajena.
 
 ### La propiedad privada
 
 La agricultura y la metalurgia trajeron la división del trabajo, y con ella la **propiedad privada**. Según Rousseau, el verdadero fundador de la sociedad fue el primero que cercó un terreno, dijo que era suyo y encontró gente que lo creyera. Desde entonces crecieron la dependencia, la ambición y los conflictos.
 
-Para Locke, la propiedad era un derecho natural, anterior a la sociedad. Rousseau la considera una institución humana. No pide que se suprima, pero cree que la ley debe impedir las grandes diferencias de riqueza.
+Para Locke, la propiedad era un derecho natural, anterior a la sociedad. Rousseau la considera, en cambio, una institución humana. No pide que se suprima, pero cree que la ley debe impedir las grandes diferencias de riqueza.
 
 ### El pacto de los ricos
 
@@ -86,13 +86,13 @@ Los ricos, que eran los que más podían perder, propusieron unirse bajo unas le
 
 ## Política
 
-No es posible volver al estado de naturaleza, porque no podemos olvidar lo que hemos aprendido. Queda, sin embargo, otra salida, que es organizar la sociedad de manera justa. De ello trata _El contrato social_, que comienza con una frase célebre: «El hombre ha nacido libre, y por todas partes se encuentra encadenado» (I, 1).
+No es posible volver al estado de naturaleza, porque no podemos olvidar lo que hemos aprendido. Queda, sin embargo, otra salida: organizar la sociedad de manera justa. De ello trata _El contrato social_, que comienza con una frase célebre: «El hombre ha nacido libre, y por todas partes se encuentra encadenado» (I, 1).
 
 ### El contrato social
 
 Rousseau no explica en esta obra cómo surgió el poder, sino qué puede hacerlo legítimo. La fuerza no basta, porque ceder ante ella es una necesidad y no un deber. Tampoco basta la naturaleza, ya que nadie nace con derecho a mandar sobre otro. Solo un acuerdo libre puede crear una autoridad legítima.
 
-El acuerdo tiene que resolver un problema difícil. Debe proteger a cada persona con la fuerza de todos y lograr, al mismo tiempo, que cada una siga siendo tan libre como antes. La solución es el **contrato social**, por el que cada individuo se entrega con todos sus derechos a la comunidad entera (I, 6). Como la condición es igual para todos, nadie tiene interés en hacerla dura, y quien se entrega a todos no se somete a ninguno en particular.
+El acuerdo tiene que resolver un problema difícil, porque debe proteger a cada persona con la fuerza de todos y lograr, al mismo tiempo, que cada una siga siendo tan libre como antes. La solución es el **contrato social**, por el que cada individuo se entrega con todos sus derechos a la comunidad entera (I, 6). Como la condición es igual para todos, nadie tiene interés en hacerla dura, y quien se entrega a todos no se somete a ninguno en particular.
 
 ### La voluntad general
 
@@ -104,7 +104,7 @@ Al unirse, los individuos forman un cuerpo político con una voluntad propia. Ro
 
 - **Voluntad general.** Es la que busca el bien común.
 
-Si los vecinos de un pueblo votan un impuesto pensando cada uno en lo que va a pagar, el resultado será la voluntad de todos. La voluntad general aparece cuando se preguntan qué impuesto conviene al pueblo en su conjunto. Puede ocurrir, por tanto, que la mayoría se equivoque sobre el bien común.
+Si los vecinos de un pueblo votan un impuesto pensando cada uno en lo que va a pagar, el resultado será la voluntad de todos. La voluntad general aparece, en cambio, cuando se preguntan qué impuesto conviene al pueblo en su conjunto. Puede ocurrir, por tanto, que la mayoría se equivoque sobre el bien común.
 
 Para que una votación exprese la voluntad general hacen falta ciertas condiciones. Los ciudadanos deben estar informados y juzgar por sí mismos, sin seguir los intereses de un grupo. También hay que evitar las grandes desigualdades, de manera que nadie sea tan rico como para comprar a otro ni tan pobre como para tener que venderse (II, 11).
 
@@ -168,7 +168,7 @@ La enseñanza de su época llenaba al niño de conocimientos que no comprendía 
 
 - **Retrasar la razón y la moral.** Los libros, la moral y la religión llegan cuando está preparado para entenderlos.
 
-El objetivo es formar a una persona libre, que no dependa de la opinión de los demás. Este ideal, sin embargo, no alcanza a las mujeres. A Sofía, la futura esposa de Emilio, se la educa para agradar a su marido y cuidar de él. Mary Wollstonecraft denunciará la contradicción, porque, si la razón y la libertad son propias del ser humano, deben cultivarse en ambos sexos.
+El objetivo es formar a una persona libre, que no dependa de la opinión de los demás. Este ideal, sin embargo, no alcanza a las mujeres, pues a Sofía, la futura esposa de Emilio, se la educa para agradar a su marido y cuidar de él. Mary Wollstonecraft denunciará la contradicción, porque, si la razón y la libertad son propias del ser humano, deben cultivarse en ambos sexos.
 
 > La educación debe respetar el desarrollo natural del niño y enseñarle a pensar por sí mismo mediante la experiencia. Rousseau reservó este ideal a los hombres y propuso para las mujeres una educación subordinada a ellos.
 

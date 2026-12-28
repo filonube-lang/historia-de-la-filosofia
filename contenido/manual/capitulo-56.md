@@ -26,11 +26,11 @@ Horkheimer y Adorno habían reducido la razón moderna a un instrumento de domin
 
 - **La acción comunicativa** busca el entendimiento. Quien participa en ella quiere llegar a un acuerdo con el otro mediante razones, sin forzarlo ni manipularlo.
 
-La Ilustración no ha fracasado, por tanto. Es un **proyecto inacabado**, que ha desarrollado mucho la primera forma de razón y muy poco la segunda.
+La Ilustración no ha fracasado, por tanto, sino que es un **proyecto inacabado**, que ha desarrollado mucho la primera forma de razón y muy poco la segunda.
 
 ### Las pretensiones de validez
 
-La razón comunicativa no es un ideal que venga de fuera, puesto que está en el lenguaje. Cada vez que hablamos en serio con alguien, damos a entender que nuestras palabras cumplen ciertas condiciones, que Habermas llama **pretensiones de validez**. Lo que decimos ha de ser comprensible, verdadero, correcto según unas normas y sincero.
+La razón comunicativa no es un ideal que venga de fuera, porque está en el lenguaje. Cada vez que hablamos en serio con alguien, damos a entender que nuestras palabras cumplen ciertas condiciones, que Habermas llama **pretensiones de validez**. Lo que decimos ha de ser comprensible, verdadero, correcto según unas normas y sincero.
 
 Si un profesor pide a un alumno que abra la ventana, este puede preguntar si de verdad hace calor, si el profesor tiene derecho a pedírselo o si lo dice en serio. En todos esos casos habrá que dar razones. Hasta la mentira depende de esta confianza, porque solo funciona si el otro cree que decimos la verdad.
 
@@ -44,7 +44,7 @@ Una sociedad compleja necesita los dos. La injusticia aparece cuando el sistema 
 
 ## La ética del diálogo
 
-La **ética discursiva** o ética del diálogo fue elaborada por Habermas y por su amigo **Karl-Otto Apel** (1922-2017). Quieren conservar la idea central de Kant, que una norma moral debe valer para todos. Kant pensaba, sin embargo, que cada persona puede comprobarlo por su cuenta, y es fácil que alguien confunda su propio punto de vista con el de la humanidad. Hay que preguntar a los demás.
+La **ética discursiva** o ética del diálogo fue elaborada por Habermas y por su amigo **Karl-Otto Apel** (1922-2017). Los dos quieren conservar la idea central de Kant: que una norma moral debe valer para todos. Kant pensaba, sin embargo, que cada persona puede comprobarlo por su cuenta, y es fácil que alguien confunda su propio punto de vista con el de la humanidad. Por eso hay que preguntar a los demás.
 
 Una norma es válida, según el **principio del discurso**, si podrían aceptarla todos los afectados después de participar en un diálogo en condiciones justas. Esas condiciones son las siguientes:
 
@@ -66,13 +66,13 @@ Apel dio a estas ideas un fundamento más fuerte. Quien discute ha aceptado ya l
 
 ## La democracia deliberativa
 
-Habermas aplicó estos principios a la política. La democracia no consiste solo en votar, porque una mayoría puede decidir sin escuchar a nadie. Lo que da legitimidad a una ley es el debate que la precede. A este modelo se le llama **democracia deliberativa**.
+Habermas aplicó estos principios a la política. La democracia no consiste solo en votar, porque una mayoría puede decidir sin escuchar a nadie. Lo que da legitimidad a una ley es el debate que la precede, y por eso a este modelo se le llama **democracia deliberativa**.
 
 Supone una **esfera pública**, en la que los ciudadanos se informan y discuten, en asociaciones, periódicos o asambleas. De ahí salen los problemas y las opiniones que el Parlamento debe convertir en leyes. Cuando los medios de comunicación solo buscan beneficios o difunden mentiras, la democracia se debilita, aunque se sigan celebrando elecciones.
 
 Intentó también superar la oposición entre dos tradiciones. El liberalismo, con Locke, destaca los derechos del individuo, mientras que el republicanismo, con Rousseau, da prioridad a la voluntad del pueblo. Para Habermas, los dos se necesitan. No hay debate libre sin derechos, y los derechos solo son legítimos si los ciudadanos pueden considerarse sus autores.
 
-Después del nazismo, un país no podía fundar su unidad en la sangre ni en la grandeza nacional. Propuso por ello un **patriotismo constitucional**, la adhesión a los principios de una constitución democrática, que pueden compartir personas de culturas diferentes.
+Después del nazismo, un país no podía fundar su unidad en la sangre ni en la grandeza nacional. Por eso propuso un **patriotismo constitucional**, la adhesión a los principios de una constitución democrática, que pueden compartir personas de culturas diferentes.
 
 > En la democracia deliberativa, las leyes son legítimas si nacen de un debate público libre. Los derechos individuales y la voluntad popular se necesitan mutuamente, y la unidad de los ciudadanos se basa en los principios constitucionales.
 
@@ -82,7 +82,7 @@ Después del nazismo, un país no podía fundar su unidad en la sangre ni en la 
 
 Propuso una **ética mínima**, que distingue dos niveles. Los **mínimos de justicia** son los valores que una sociedad debe exigir a todos, como la libertad, la igualdad o el respeto. Los **máximos de felicidad** son las propuestas de vida buena, religiosas o no, que cada uno puede aceptar libremente y a las que solo se puede invitar.
 
-Le parece que el diálogo no es suficiente si falta el reconocimiento de los demás. Su **razón cordial** une el argumento con la compasión y la estima. También ha dado nombre a un problema que se confundía con otros, la **aporofobia**, el rechazo al pobre. Muchas veces no molesta el extranjero, puesto que al turista rico se le recibe bien, sino el que no tiene nada que ofrecer.
+Le parece que el diálogo no es suficiente si falta el reconocimiento de los demás. Su **razón cordial** une el argumento con la compasión y la estima. También ha dado nombre a un problema que se confundía con otros, la **aporofobia**, el rechazo al pobre. Muchas veces no molesta el extranjero, porque al turista rico se le recibe bien, sino el que no tiene nada que ofrecer.
 
 > Adela Cortina distingue los mínimos de justicia, exigibles a todos, de los máximos de felicidad, que cada uno elige. Completa la ética del diálogo con una razón cordial, y ha dado nombre al rechazo de los pobres.
 

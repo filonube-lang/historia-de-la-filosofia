@@ -14,7 +14,7 @@ Miguel de Unamuno y Zubiri representan dos momentos de esta historia. El primero
 
 ## Miguel de Unamuno
 
-**Miguel de Unamuno** (1864-1936) nació en Bilbao y fue catedrático de Griego y rector en la Universidad de Salamanca. En su juventud simpatizó con el socialismo y confió en la ciencia. En 1897 sufrió una crisis religiosa, y desde entonces la muerte fue su gran preocupación. Por oponerse a la dictadura de Primo de Rivera fue desterrado a Fuerteventura en 1924. En 1936 apoyó la sublevación militar, pero pronto se arrepintió, y fue destituido como rector. Murió el último día de ese año.
+**Miguel de Unamuno** (1864-1936) nació en Bilbao y fue catedrático de Griego y rector en la Universidad de Salamanca. En su juventud simpatizó con el socialismo y confió en la ciencia. En 1897 sufrió una crisis religiosa, y desde entonces la muerte fue su gran preocupación. Por oponerse a la dictadura de Primo de Rivera fue desterrado a Fuerteventura en 1924. En 1936 apoyó la sublevación militar, pero pronto se arrepintió y fue destituido como rector. Murió el último día de ese año.
 
 Entre sus obras destacan _Vida de don Quijote y Sancho_ (1905), **_Del sentimiento trágico de la vida_** (1913), la novela _Niebla_ (1914) y _San Manuel Bueno, mártir_ (1931).
 
@@ -26,9 +26,9 @@ Lo más propio de ese hombre es el deseo de no morir. No le basta con sobrevivir
 
 ### El sentimiento trágico
 
-El deseo de **inmortalidad** choca con la razón, que no encuentra ningún argumento sólido en su favor y todo lo que muestra es que la conciencia depende del cuerpo. La vida exige lo que la razón niega. Ninguna de las dos puede vencer, puesto que no podemos dejar de pensar ni dejar de querer vivir. Este conflicto sin solución es el **sentimiento trágico de la vida**.
+El deseo de **inmortalidad** choca con la razón, que no encuentra ningún argumento sólido en su favor y todo lo que muestra es que la conciencia depende del cuerpo. La vida exige lo que la razón niega, y ninguna de las dos puede vencer, porque no podemos dejar de pensar ni dejar de querer vivir. Este conflicto sin solución es el **sentimiento trágico de la vida**.
 
-Unamuno no busca una síntesis, como habría hecho Hegel. Propone permanecer en la lucha, a la que llama **agonía** en el sentido griego de combate. La **fe** nace de la incertidumbre. Creer en Dios es, ante todo, querer que exista, y una fe que nunca dudara estaría muerta. De ese modo, la duda deja de ser un obstáculo y se convierte en su alimento.
+Unamuno no busca una síntesis, como habría hecho Hegel, sino que propone permanecer en la lucha, a la que llama **agonía** en el sentido griego de combate. La **fe** nace de la incertidumbre. Creer en Dios es, ante todo, querer que exista, y una fe que nunca dudara estaría muerta. De ese modo, la duda deja de ser un obstáculo y se convierte en su alimento.
 
 Esta actitud tiene consecuencias morales. Hay que vivir de tal manera que merezcamos la inmortalidad, y que, si nos espera la nada, sea una injusticia. Su modelo es **don Quijote**, que lucha por un ideal aunque todos se rían de él.
 
@@ -46,13 +46,13 @@ En sus primeros ensayos distinguió la historia, que narran los periódicos, de 
 
 La tradición había separado dos facultades, los sentidos, que reciben datos, y la inteligencia, que los ordena después mediante conceptos. Zubiri piensa que esa división es falsa. En el ser humano, sentir e inteligir forman un solo acto, que él llama **inteligencia sentiente**.
 
-La diferencia con los animales no está en que ellos sientan y nosotros pensemos, sino en la manera de sentir. Para un perro, el calor es un **estímulo** que provoca una respuesta, como alejarse del fuego. Nosotros sentimos que el fuego es caliente, que el calor le pertenece aunque nos apartemos. Captamos las cosas como algo que es **«de suyo»**, por sí mismo. A esa manera de presentarse la llama **realidad**, y define al ser humano como **animal de realidades**.
+La diferencia con los animales no está en que ellos sientan y nosotros pensemos, sino en la manera de sentir. Para un perro, el calor es un **estímulo** que provoca una respuesta, como alejarse del fuego. Nosotros, en cambio, sentimos que el fuego es caliente, que el calor le pertenece aunque nos apartemos. Captamos las cosas como algo que es **«de suyo»**, por sí mismo. A esa manera de presentarse la llama **realidad**, y define al ser humano como **animal de realidades**.
 
 La inteligencia no empieza, por tanto, juzgando ni razonando. Estamos en la realidad desde la primera sensación. Después, el logos compara unas cosas con otras y la razón investiga qué son en el fondo, en una búsqueda que nunca termina.
 
 ### La persona y la religación
 
-El ser humano no está encerrado en sus instintos, y tiene que decidir cómo responder a las cosas. Al hacerlo se construye a sí mismo. Es además **persona**, porque se pertenece, es dueño de su propio ser.
+El ser humano no está encerrado en sus instintos, y tiene que decidir cómo responder a las cosas. Al hacerlo se construye a sí mismo. Es, además, **persona**, porque se pertenece y es dueño de su propio ser.
 
 Para vivir nos apoyamos en la realidad, que nos sostiene y nos empuja a elegir. Zubiri llama **religación** a este vínculo. No es todavía una religión, sino un hecho que comparten el creyente y el ateo. Nos lleva a preguntar por el fundamento de la realidad, y ahí se plantea el problema de Dios, al que unos responden con la fe y otros sin ella.
 
@@ -70,7 +70,7 @@ Para vivir nos apoyamos en la realidad, que nos sostiene y nos empuja a elegir. 
 
 ## Valoración e influencia
 
-Unamuno expresó con mucha fuerza un deseo que la filosofía solía callar. Se le reprocha que exagere la oposición entre la razón y la vida, y que convierta su angustia personal en la de todos, cuando hay personas que aceptan la muerte con serenidad, como proponía Epicuro. Por su defensa del individuo y su lectura de Kierkegaard se le considera un precursor del existencialismo.
+Unamuno expresó con mucha fuerza un deseo que la filosofía solía callar. Sus críticos consideran que exagera la oposición entre la razón y la vida, y que convierte su angustia personal en la de todos, cuando hay personas que aceptan la muerte con serenidad, como proponía Epicuro. Por su defensa del individuo y su lectura de Kierkegaard se le considera un precursor del existencialismo.
 
 Zubiri dejó una de las obras más sistemáticas de la filosofía en español. Su lenguaje es difícil, y eso ha limitado su difusión. También se discute que podamos captar la realidad antes de cualquier interpretación, algo que negaría la hermenéutica. Influyó en Ignacio Ellacuría, filósofo y jesuita asesinado en El Salvador en 1989, que aplicó sus ideas a la historia y a la liberación de los pobres.
 

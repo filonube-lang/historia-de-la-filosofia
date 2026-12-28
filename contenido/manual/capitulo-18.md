@@ -6,7 +6,7 @@ Se llama **revolución científica** al conjunto de cambios que transformaron el
 
 Hasta entonces dominaba la visión de Aristóteles, completada por la astronomía de Ptolomeo. La Tierra estaba inmóvil en el centro de un universo finito y con forma de esfera, dividido en dos regiones distintas. En la nuestra, compuesta de tierra, agua, aire y fuego, las cosas nacen y se destruyen. En la de los astros, hechos de una materia perfecta llamada éter, nada cambia salvo la posición, y todo gira en círculos.
 
-Cada cosa se movía, además, según su naturaleza y hacia un fin. La piedra cae porque tiende a su lugar natural, que está abajo. Se trataba, por tanto, de una física de cualidades y de finalidades, en la que apenas intervenían las matemáticas. Los autores cristianos la habían unido a la teología, de manera que discutirla parecía poner en duda también la fe.
+Cada cosa se movía, además, según su naturaleza y hacia un fin: la piedra cae porque tiende a su lugar natural, que está abajo. Se trataba, por tanto, de una física de cualidades y de finalidades, en la que apenas intervenían las matemáticas. Los autores cristianos la habían unido a la teología, de manera que discutirla parecía poner en duda también la fe.
 
 Esta imagen recibió algunas críticas antes de Copérnico. En el siglo XV, el cardenal **Nicolás de Cusa** sostuvo que el universo no tiene límites ni un centro fijo, y que la Tierra no puede estar en reposo absoluto. No se apoyaba en observaciones, sino en su idea de Dios, el único ser que es infinito en sentido pleno.
 
@@ -18,11 +18,11 @@ Esta imagen recibió algunas críticas antes de Copérnico. En el siglo XV, el c
 
 **Nicolás Copérnico** (1473-1543), canónigo y astrónomo polaco, propuso que la Tierra gira sobre sí misma y alrededor del Sol. Este **heliocentrismo**, que Aristarco ya había defendido en la Antigüedad, explicaba con más orden los movimientos aparentes de los planetas. Copérnico conservó, no obstante, los movimientos circulares y las esferas de la tradición.
 
-Su libro, _Sobre las revoluciones de los orbes celestes_, apareció el año de su muerte. El teólogo Andreas Osiander añadió un prólogo sin firma en el que presentaba la teoría como un simple instrumento para hacer cálculos. Copérnico, en cambio, creía que describía la realidad. Detrás había un problema filosófico que sigue vivo, el de si las teorías científicas nos dicen cómo es el mundo o solo sirven para predecir lo que observamos.
+Su libro, _Sobre las revoluciones de los orbes celestes_, apareció el año de su muerte. El teólogo Andreas Osiander añadió un prólogo sin firma en el que presentaba la teoría como un simple instrumento para hacer cálculos. Copérnico, en cambio, creía que describía la realidad. Detrás de esta diferencia hay un problema filosófico que sigue vivo, el de si las teorías científicas nos dicen cómo es el mundo o solo sirven para predecir lo que observamos.
 
 ### Bruno
 
-**Giordano Bruno** (1548-1600) llevó más lejos la nueva imagen. Afirmó que el universo es infinito y que contiene innumerables mundos, con otros soles y otros planetas. Murió en la hoguera en Roma, condenado por la Inquisición. En su condena pesaron sobre todo sus opiniones religiosas, y no se sabe con seguridad qué importancia tuvieron las astronómicas.
+**Giordano Bruno** (1548-1600) llevó más lejos la nueva imagen. Afirmó que el universo es infinito y que contiene innumerables mundos, con otros soles y otros planetas. La Inquisición lo condenó y murió en la hoguera en Roma. En su condena pesaron sobre todo sus opiniones religiosas, y no se sabe con seguridad qué importancia tuvieron las astronómicas.
 
 ### Kepler
 
@@ -40,7 +40,7 @@ Kepler creía que Dios había creado el mundo según proporciones matemáticas, 
 
 Galileo escribió que el universo es un libro abierto ante nuestros ojos, escrito en lengua matemática. Por eso no se pregunta para qué cae un cuerpo, sino cómo cae, y busca la relación entre la distancia recorrida y el tiempo empleado. La explicación por los fines deja paso a la medida.
 
-De esta idea se deriva una distinción importante. El tamaño, la figura y el movimiento pertenecen a las cosas mismas y pueden medirse. El color, el olor o el sabor, en cambio, solo existen en quien los percibe. Más tarde se llamarán **cualidades primarias** y **cualidades secundarias**, y tendrán un papel destacado en Descartes y en Locke.
+De esta idea se deriva una distinción. El tamaño, la figura y el movimiento pertenecen a las cosas mismas y pueden medirse, mientras que el color, el olor o el sabor solo existen en quien los percibe. Más tarde se llamarán **cualidades primarias** y **cualidades secundarias**, y tendrán un papel destacado en Descartes y en Locke.
 
 Su forma de trabajar suele presentarse como ejemplo del **método hipotético-deductivo**, que sigue cuatro pasos:
 
@@ -52,7 +52,7 @@ Su forma de trabajar suele presentarse como ejemplo del **método hipotético-de
 
 - **Experimentación.** Se comprueba si ocurre lo previsto. Galileo hizo rodar bolas por un plano inclinado, donde el movimiento es más lento y se puede medir.
 
-El **experimento** no consiste solo en mirar. Es una situación preparada para responder a una pregunta, en la que se elimina lo que estorba, como el rozamiento. Así se unen la razón, que plantea la hipótesis, y la experiencia, que la confirma o la rechaza.
+El **experimento** no consiste solo en mirar, porque es una situación preparada para responder a una pregunta, en la que se elimina lo que estorba, como el rozamiento. Así se unen la razón, que plantea la hipótesis, y la experiencia, que la confirma o la rechaza.
 
 ### El conflicto con la Iglesia
 
@@ -76,7 +76,7 @@ Antes de investigar hay que librarse de los prejuicios, a los que llama **ídolo
 
 - **Ídolos del teatro.** Vienen de los sistemas filosóficos aceptados por la autoridad de quien los enseña.
 
-El método que propone es la **inducción**, que va de los casos particulares a las leyes generales. No basta con reunir ejemplos favorables. Hay que comparar los casos en que un fenómeno aparece con aquellos en que falta, e ir descartando explicaciones. Bacon compara al buen investigador con la abeja, que recoge el material de las flores y lo transforma. La hormiga, en cambio, solo acumula, y la araña lo saca todo de sí misma.
+El método que propone es la **inducción**, que va de los casos particulares a las leyes generales. No basta con reunir ejemplos favorables, sino que hay que comparar los casos en que un fenómeno aparece con aquellos en que falta, e ir descartando explicaciones. Bacon compara al buen investigador con la abeja, que recoge el material de las flores y lo transforma. La hormiga, en cambio, solo acumula, y la araña lo saca todo de sí misma.
 
 Su confianza en la experiencia anuncia el empirismo. Concedió, sin embargo, poca importancia a las matemáticas y a las hipótesis, que resultaron decisivas en el trabajo de Galileo y de Newton.
 
@@ -84,7 +84,7 @@ Su confianza en la experiencia anuncia el empirismo. Concedió, sin embargo, poc
 
 ## Newton y la nueva imagen del mundo
 
-**Isaac Newton** (1643-1727) reunió los resultados anteriores en una sola teoría. En los _Principios matemáticos de la filosofía natural_, de 1687, formuló las leyes del movimiento y la **ley de la gravitación universal**. Según esta última, todos los cuerpos se atraen con una fuerza que depende de sus masas y de la distancia que los separa. La misma fuerza hace caer una manzana y mantiene a la Luna en su órbita. Desaparecía así la división entre el cielo y la Tierra, porque en todo el universo rigen las mismas leyes.
+**Isaac Newton** (1643-1727) reunió los resultados anteriores en una sola teoría. En los _Principios matemáticos de la filosofía natural_, de 1687, formuló las leyes del movimiento y la **ley de la gravitación universal**. Según esta última, todos los cuerpos se atraen con una fuerza que depende de sus masas y de la distancia que los separa. La misma fuerza hace caer una manzana y mantiene a la Luna en su órbita, de modo que desaparecía la división entre el cielo y la Tierra, porque en todo el universo rigen las mismas leyes.
 
 Newton podía calcular los efectos de la gravedad, pero reconoció que no conocía su causa. Prefirió no inventarla y escribió que él no fingía hipótesis, es decir, que no daba por buena una explicación que no pudiera derivarse de los fenómenos. Su manera de entender el método puede compararse con las anteriores:
 
@@ -100,7 +100,7 @@ De su física surgió una imagen nueva, el **mecanicismo**, que entiende la natu
 
 ## Valoración e influencia
 
-La nueva ciencia dio a la filosofía un modelo de conocimiento seguro y, al mismo tiempo, varios problemas. El primero es el de la certeza. Si durante siglos se había creído algo tan evidente como que el Sol se mueve, los sentidos y la tradición podían engañar también en otras cosas. Descartes buscará por ello una verdad de la que no se pueda dudar.
+La nueva ciencia dio a la filosofía un modelo de conocimiento seguro y, al mismo tiempo, varios problemas. El primero es el de la certeza. Si durante siglos se había creído algo tan evidente como que el Sol se mueve, los sentidos y la tradición podían engañar también en otras cosas. Por eso Descartes buscará una verdad de la que no se pueda dudar.
 
 El segundo es el del método. Los racionalistas tomaron como modelo las matemáticas, y los empiristas, la experiencia. Galileo y Newton habían utilizado las dos, y Kant intentará explicar cómo es posible esa unión.
 

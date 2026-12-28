@@ -6,7 +6,7 @@ Durante siglos se dio por supuesto que las mujeres eran inferiores a los hombres
 
 Desde finales de la Edad Media, algunas autoras y algunos autores discutieron esa creencia. El debate, que se extendió por Europa hasta el siglo XVIII, se conoce como la **querella de las mujeres**. En él se preguntaba si ellas tienen la misma capacidad que los hombres y qué educación debían recibir.
 
-Una de sus iniciadoras fue **Christine de Pizan** (1364-1430), que nació en Venecia y vivió en Francia. Cuando quedó viuda, mantuvo a su familia con lo que ganaba como escritora. En **_La ciudad de las damas_** (1405) imagina una ciudad construida para proteger a las mujeres de las calumnias, y la llena de reinas, sabias y santas. Estos ejemplos muestran que las mujeres han sido capaces de gobernar y de crear conocimiento. Si las niñas fueran a la escuela como los niños, añade, aprenderían tan bien como ellos.
+Una de sus iniciadoras fue **Christine de Pizan** (1364-1430), que nació en Venecia y vivió en Francia. Al quedar viuda, mantuvo a su familia con lo que ganaba como escritora. En **_La ciudad de las damas_** (1405) imagina una ciudad construida para proteger a las mujeres de las calumnias, y la llena de reinas, sabias y santas. Estos ejemplos muestran que las mujeres han sido capaces de gobernar y de crear conocimiento. Si las niñas fueran a la escuela como los niños, añade, aprenderían tan bien como ellos.
 
 Pizan defiende a las mujeres con ejemplos de la historia, pero todavía no pide que cambien las leyes. En los siglos siguientes, la defensa se apoyará en la razón y, más tarde, en los derechos.
 
@@ -18,13 +18,13 @@ En el siglo XVII las universidades seguían cerradas, pero la nueva filosofía s
 
 ### Isabel de Bohemia
 
-La princesa **Isabel de Bohemia** (1618-1680) mantuvo durante años una correspondencia con Descartes. En ella planteó una de las mejores objeciones a su filosofía. Si el alma no tiene extensión, no puede tocar el cuerpo, y no se entiende cómo consigue moverlo. Descartes no llegó a darle una respuesta convincente, y el problema de la unión del alma y el cuerpo ocupó a los racionalistas posteriores.
+La princesa **Isabel de Bohemia** (1618-1680) mantuvo durante años una correspondencia con Descartes. En ella planteó una de las mejores objeciones a su filosofía: si el alma no tiene extensión, no puede tocar el cuerpo, y no se entiende cómo consigue moverlo. Descartes no llegó a darle una respuesta convincente, y el problema de la unión del alma y el cuerpo ocupó a los racionalistas posteriores.
 
 ### Margaret Cavendish
 
 **Margaret Cavendish** (1623-1673), duquesa de Newcastle, no recibió una educación científica y aprendió por su cuenta. Publicó con su nombre obras de filosofía, poesía y teatro, algo poco frecuente entre las mujeres de su tiempo. En 1667 consiguió visitar la Royal Society, la principal sociedad científica inglesa, que no admitía mujeres.
 
-Su filosofía es un **materialismo**, porque sostiene que todo lo que existe en la naturaleza es material, incluida la mente humana. Se opone por ello al dualismo de Descartes. Rechaza también el mecanicismo, según el cual los cuerpos son piezas inertes que se mueven cuando otras las empujan. Para Cavendish, la **materia** está viva, se mueve por sí misma y posee sensibilidad y razón en distintos grados. Solo así se explica el orden que vemos en los animales y en las plantas.
+Su filosofía es un **materialismo**, porque sostiene que todo lo que existe en la naturaleza es material, incluida la mente humana. Por eso se opone al dualismo de Descartes, y también al mecanicismo, según el cual los cuerpos son piezas inertes que se mueven cuando otras las empujan. Para Cavendish, la **materia** está viva, se mueve por sí misma y posee sensibilidad y razón en distintos grados. Solo así se explica el orden que vemos en los animales y en las plantas.
 
 De esta idea se sigue una crítica al orgullo humano. Si toda la naturaleza conoce a su manera, no somos dueños de un mundo de máquinas, sino una parte de él. Cavendish desconfiaba asimismo de quienes creían que los microscopios revelarían la verdad de las cosas, pues los instrumentos muestran la superficie de los cuerpos y pueden deformarla.
 
@@ -32,7 +32,7 @@ De esta idea se sigue una crítica al orgullo humano. Si toda la naturaleza cono
 
 ## Poulain de la Barre: la mente no tiene sexo
 
-El francés **François Poulain de la Barre** (1648-1723) no fue una filósofa, sino un sacerdote que acabó haciéndose protestante. Ocupa un lugar importante en esta historia porque aplicó el método de Descartes a la desigualdad entre los sexos. En **_De la igualdad de los dos sexos_** (1673) somete a examen la creencia en la inferioridad de las mujeres, y concluye que es un **prejuicio**. Está tan extendida que nadie se ha molestado en probarla.
+El francés **François Poulain de la Barre** (1648-1723) no fue una filósofa, sino un sacerdote que acabó haciéndose protestante. Ocupa un lugar importante en esta historia porque aplicó el método de Descartes a la desigualdad entre los sexos. En **_De la igualdad de los dos sexos_** (1673) somete a examen la creencia en la inferioridad de las mujeres, y concluye que es un **prejuicio**, tan extendido que nadie se ha molestado en probarlo.
 
 Sus razones principales son tres:
 
@@ -44,15 +44,15 @@ Sus razones principales son tres:
 
 Poulain advierte que hay que desconfiar de lo que los hombres han escrito sobre las mujeres, porque son a la vez jueces y parte interesada. Simone de Beauvoir pondrá esta frase al comienzo de _El segundo sexo_.
 
-En Inglaterra, **Mary Astell** (1666-1731) utilizó también las ideas de Descartes para pedir una educación superior femenina. A los defensores de la libertad política les hizo una pregunta incómoda, por qué las mujeres nacen esclavas si todos los hombres nacen libres.
+En Inglaterra, **Mary Astell** (1666-1731) utilizó también las ideas de Descartes para pedir una educación superior femenina. A los defensores de la libertad política les hizo una pregunta incómoda: por qué las mujeres nacen esclavas si todos los hombres nacen libres.
 
 > Poulain de la Barre aplicó la duda cartesiana a la inferioridad de las mujeres y concluyó que era un prejuicio. La mente no tiene sexo, y las diferencias proceden de la educación y de la costumbre.
 
 ## Olympe de Gouges: los derechos de la mujer
 
-**Olympe de Gouges** (1748-1793), cuyo verdadero nombre era Marie Gouze, nació en Montauban, en el sur de Francia. La casaron muy joven y contra su voluntad, y enviudó pronto. Se trasladó a París, donde escribió obras de teatro y folletos políticos. En una de sus obras denunció la **esclavitud** de los negros en las colonias, y propuso también medidas en favor de los pobres y de los hijos nacidos fuera del matrimonio.
+**Olympe de Gouges** (1748-1793), cuyo verdadero nombre era Marie Gouze, nació en Montauban, en el sur de Francia. La casaron muy joven y contra su voluntad, pero enviudó pronto y se trasladó a París, donde escribió obras de teatro y folletos políticos. En una de sus obras denunció la **esclavitud** de los negros en las colonias, y propuso también medidas en favor de los pobres y de los hijos nacidos fuera del matrimonio.
 
-La Declaración de 1789 había proclamado los derechos del hombre y del ciudadano, pero las mujeres no podían votar ni ocupar cargos públicos. De Gouges respondió en 1791 con la **_Declaración de los Derechos de la Mujer y de la Ciudadana_**. Sigue el texto de 1789 artículo por artículo y lo modifica para incluir a las mujeres, con lo que deja a la vista a quién se había excluido.
+La Declaración de 1789 había proclamado los derechos del hombre y del ciudadano, pero las mujeres no podían votar ni ocupar cargos públicos. De Gouges respondió en 1791 con la **_Declaración de los Derechos de la Mujer y de la Ciudadana_**. Sigue el texto de 1789 artículo por artículo y lo modifica para incluir a las mujeres, y así deja a la vista a quién se había excluido.
 
 Sus ideas principales son las siguientes:
 

@@ -8,7 +8,7 @@ Estudió en el colegio de La Flèche, dirigido por los jesuitas, uno de los mejo
 
 Terminados los estudios, decidió viajar y aprender de lo que llamó «el gran libro del mundo». En 1618 se alistó en el ejército de Mauricio de Nassau, en Holanda, y al año siguiente pasó al del duque de Baviera, en Alemania. En noviembre de 1619 tuvo tres sueños que interpretó como una llamada a buscar la verdad por medio de la razón.
 
-Hacia 1629 se instaló en Holanda, donde vivió unos veinte años dedicado a la filosofía y a la ciencia. Trabajaba en un tratado de física, _El mundo_, cuando supo que Galileo había sido condenado en 1633, y decidió no publicarlo, porque también él defendía que la Tierra se mueve.
+Hacia 1629 se instaló en Holanda, donde vivió unos veinte años dedicado a la filosofía y a la ciencia. Trabajaba en un tratado de física, _El mundo_, cuando supo que Galileo había sido condenado en 1633. Decidió entonces no publicarlo, porque también él defendía que la Tierra se mueve.
 
 En 1643 comenzó a escribirse con la princesa Isabel de Bohemia, que le planteó algunas de las objeciones más importantes a su filosofía. En 1649 aceptó la invitación de la reina Cristina de Suecia y viajó a Estocolmo, donde murió el 11 de febrero de 1650, a los cincuenta y tres años.
 
@@ -64,7 +64,7 @@ La comparación indica también por dónde se debe empezar. Si todas las ciencia
 
 ## Teoría del conocimiento
 
-Para encontrar esa primera verdad, Descartes aplica con rigor la regla de la evidencia. Decide rechazar, como si fuera falso, todo aquello en lo que pueda encontrar el menor motivo de duda, de modo que, si después queda algo, será completamente seguro.
+Para encontrar esa primera verdad, Descartes aplica con rigor la regla de la evidencia. Decide rechazar, como si fuera falso, todo aquello en lo que pueda encontrar el menor motivo de duda. Si después queda algo, será completamente seguro.
 
 ### La duda metódica
 
@@ -78,7 +78,7 @@ En la primera de las _Meditaciones_, la duda avanza en tres pasos:
 
 - **El posible engaño de la razón.** Dormidos o despiertos, dos y tres suman cinco. Pero podríamos haber sido creados de tal manera que nos equivocáramos incluso en lo más evidente. Para no olvidar esta posibilidad, Descartes imagina un **genio maligno**, muy poderoso y astuto, que se dedica a engañarlo.
 
-Descartes no cree que ese genio exista. Lo supone para llevar la duda hasta el extremo y no volver por costumbre a sus antiguas opiniones. Con esta suposición quedan en suspenso el mundo exterior, el propio cuerpo y las matemáticas.
+Descartes no cree que ese genio exista, pero lo supone para llevar la duda hasta el extremo y no volver por costumbre a sus antiguas opiniones. Así quedan en suspenso el mundo exterior, el propio cuerpo y las matemáticas.
 
 ### La primera verdad: el _cogito_
 
@@ -92,7 +92,7 @@ El _cogito_ sirve además de modelo. Si estoy seguro de él porque lo percibo de
 
 ### Las ideas
 
-El sujeto tiene seguridad sobre su propio pensamiento, pero necesita saber si existe algo más. El único camino es examinar lo que encuentra en su mente, que son las **ideas**. Descartes las clasifica según su origen aparente:
+El sujeto está seguro de su propio pensamiento, pero necesita saber si existe algo más, y el único camino es examinar lo que encuentra en su mente, las **ideas**. Descartes las clasifica según su origen aparente:
 
 - **Ideas adventicias.** Parecen venir de fuera, como la idea del Sol o la de un ruido.
 
@@ -108,11 +108,11 @@ Tener una idea no garantiza que exista fuera de la mente lo que representa. Desc
 
 ## Metafísica
 
-La idea que permite salir del yo es la de Dios, entendido como una sustancia infinita y perfecta. La metafísica de Descartes pasa, por tanto, del yo a Dios y de Dios al mundo. Este es el orden en que los conocemos, porque en el orden de la realidad Dios es anterior, ya que todo depende de él.
+La idea que permite salir del yo es la de Dios, entendido como una sustancia infinita y perfecta. La metafísica de Descartes pasa, por tanto, del yo a Dios y de Dios al mundo. Este es el orden en que los conocemos. En el orden de la realidad, en cambio, Dios es anterior, porque todo depende de él.
 
 ### La existencia de Dios
 
-Descartes propone tres argumentos. Los dos primeros están en la tercera de las _Meditaciones_ y el último, en la quinta.
+Descartes propone tres argumentos, los dos primeros en la tercera de las _Meditaciones_ y el último en la quinta.
 
 - **Por la idea de infinito.** Una causa debe tener al menos tanta realidad como su efecto. Como yo dudo y soy, por tanto, finito e imperfecto, no puedo ser la causa de la idea de un ser infinito. Tiene que haberla puesto en mí un ser que sea realmente infinito, como un artesano que deja su marca en la obra.
 
@@ -124,7 +124,7 @@ Descartes propone tres argumentos. Los dos primeros están en la tercera de las 
 
 Un ser perfecto no puede ser engañador, porque engañar es una imperfección, y así desaparece la sospecha de que nuestra razón esté mal hecha. Dios garantiza que lo que percibimos con claridad y distinción es verdadero, y las matemáticas quedan recuperadas.
 
-Si Dios no nos engaña, hay que explicar por qué nos equivocamos. En la cuarta de las _Meditaciones_, Descartes responde que el error nace del uso conjunto de dos facultades. El **entendimiento** es limitado y solo comprende algunas cosas, mientras que la **voluntad** es mucho más amplia, porque puede afirmar o negar cualquiera. Nos equivocamos cuando afirmamos algo que todavía no comprendemos con claridad. El error se debe a nosotros, y podemos evitarlo si suspendemos el juicio.
+Si Dios no nos engaña, hay que explicar por qué nos equivocamos. En la cuarta de las _Meditaciones_, Descartes responde que el error nace del uso conjunto de dos facultades. El **entendimiento** es limitado y solo comprende algunas cosas, mientras que la **voluntad** es mucho más amplia, porque puede afirmar o negar cualquiera. Nos equivocamos cuando afirmamos algo que todavía no comprendemos con claridad. El error se debe, por tanto, a nosotros, y podemos evitarlo si suspendemos el juicio.
 
 ### La existencia del mundo
 
@@ -158,7 +158,7 @@ En los cuerpos distinguimos dos clases de cualidades. Los nombres con que se con
 
 - **Cualidades secundarias.** Son el color, el olor, el sabor o el sonido, es decir, sensaciones que los cuerpos producen en nosotros y que no se parecen a lo que hay en ellos.
 
-Un ejemplo de las _Meditaciones_ (II) ayuda a entenderlo. Un trozo de cera recién sacado de la colmena es duro, huele a flores y tiene un color y una forma. Al acercarlo al fuego, todas esas características cambian y, sin embargo, juzgamos que es la misma cera. Lo que permanece es algo extenso y capaz de cambiar de forma, que no captamos con los sentidos ni con la imaginación, sino con el entendimiento.
+Un ejemplo de las _Meditaciones_ (II) ayuda a entenderlo. Un trozo de cera recién sacado de la colmena es duro, huele a flores y tiene un color y una forma. Al acercarlo al fuego cambia todo eso y, sin embargo, juzgamos que es la misma cera. Lo que permanece es algo extenso y capaz de cambiar de forma, que no captamos con los sentidos ni con la imaginación, sino con el entendimiento.
 
 ### El mecanicismo
 
@@ -190,7 +190,7 @@ Este dualismo recuerda al de Platón y se aparta del hilemorfismo de Aristótele
 
 ### La relación entre el alma y el cuerpo
 
-La experiencia muestra que alma y cuerpo se influyen, porque, si quiero levantar el brazo, el brazo se levanta y, si me hiero, siento dolor. Descartes reconoce que el alma no está en el cuerpo solo como un piloto en su barco, pues está tan unida a él que forman como un todo (_Meditaciones_, VI).
+La experiencia muestra que alma y cuerpo se influyen: si quiero levantar el brazo, se levanta, y si me hiero, siento dolor. Descartes reconoce que el alma no está en el cuerpo solo como un piloto en su barco, pues está tan unida a él que forman como un todo (_Meditaciones_, VI).
 
 Esto plantea el problema de la **comunicación de las sustancias**. Los cuerpos se mueven por contacto, pero el alma no es extensa ni puede tocar nada. Isabel de Bohemia le preguntó en una carta de 1643 cómo puede entonces el alma mover el cuerpo.
 
@@ -218,7 +218,7 @@ A ellas añade la decisión de dedicar la vida a cultivar la razón y a avanzar 
 
 Descartes no llegó a escribir la moral definitiva, y sus ideas más maduras están en las cartas a Isabel de Bohemia y en _Las pasiones del alma_.
 
-Las **pasiones** son emociones que el alma experimenta a causa del cuerpo, como el miedo, la alegría o la tristeza. No son malas, porque nos ayudan a conservar la vida. El problema está en su exceso y en dejarse llevar por ellas, y por eso la voluntad, guiada por la razón, debe aprender a dirigirlas.
+Las **pasiones** son emociones que el alma experimenta a causa del cuerpo, como el miedo, la alegría o la tristeza. No son malas, porque nos ayudan a conservar la vida. El problema está en su exceso y en dejarse llevar por ellas, así que la voluntad, guiada por la razón, debe aprender a dirigirlas.
 
 La virtud más importante es la **generosidad**, que en Descartes tiene un sentido especial. Consiste en saber que lo único que de verdad nos pertenece es la libertad de nuestra voluntad, y en tener la firme decisión de usarla bien (art. 153). Quien la posee se estima a sí mismo por lo que depende de él y respeta a los demás, porque sabe que también son libres.
 

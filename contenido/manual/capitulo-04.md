@@ -34,7 +34,7 @@ Los sofistas enseñaban a convencer, y algunos dudaban de que hubiera una verdad
 
 ### La ignorancia reconocida
 
-Un amigo de Sócrates preguntó al oráculo de Delfos si había alguien más sabio que él, y la respuesta fue que no. Sorprendido, interrogó a políticos, poetas y artesanos con fama de sabios. Comprobó que creían saber cosas que en realidad ignoraban, mientras que él, al menos, era consciente de su ignorancia (_Apología_, 21a-23b).
+Un amigo de Sócrates preguntó al oráculo de Delfos si había alguien más sabio que él, y la respuesta fue que no. Sorprendido, interrogó a políticos, poetas y artesanos con fama de sabios, y comprobó que creían saber cosas que en realidad ignoraban, mientras que él, al menos, era consciente de su ignorancia (_Apología_, 21a-23b).
 
 La frase «solo sé que no sé nada» resume este pasaje, aunque no aparece así en Platón. No expresa un escepticismo como el de Gorgias, para quien nada podía conocerse. Reconocer que no sabemos es el primer paso para aprender, pues quien cree saberlo todo no investiga.
 
@@ -52,7 +52,7 @@ Los diálogos buscan una **definición universal**, la que expresa lo que tienen
 
 El _Laques_ muestra cómo se avanza hacia ella. Un general define la valentía como mantenerse en el puesto durante el combate, pero también es valiente quien se retira para atacar mejor o quien soporta una enfermedad. Propone después que sea la firmeza del alma, y Sócrates le hace notar que una firmeza insensata puede ser dañina.
 
-Para llegar a lo común hay que comparar casos particulares, un procedimiento que Aristóteles llamó **inducción**. Muchos de estos diálogos terminan sin una respuesta definitiva. No son por ello inútiles, ya que quienes participan han descartado errores y saben mejor qué buscan.
+Para llegar a lo común hay que comparar casos particulares, un procedimiento que Aristóteles llamó **inducción**. Muchos de estos diálogos terminan sin una respuesta definitiva. Aun así, no son inútiles, porque quienes participan han descartado errores y saben mejor qué buscan.
 
 > Para conocer hay que empezar por admitir la propia ignorancia. Mediante la ironía se examinan las opiniones falsas, y mediante la mayéutica se busca, a partir de casos particulares, una definición que valga para todos.
 
@@ -62,13 +62,13 @@ Sócrates dejó a un lado la investigación de la naturaleza y se centró en el 
 
 ### El cuidado del alma
 
-El **alma** es para Sócrates la parte de nosotros que piensa, decide y puede ser buena o mala. En ella está lo que verdaderamente somos, por lo que debe importarnos más que el cuerpo o las posesiones. En la _Apología_ cuenta que recorría la ciudad reprochando a sus vecinos que se preocuparan del dinero y de la fama y descuidaran su alma (29d-30b).
+El **alma** es para Sócrates la parte de nosotros que piensa, decide y puede ser buena o mala. Como en ella está lo que verdaderamente somos, debe importarnos más que el cuerpo o las posesiones. En la _Apología_ cuenta que recorría la ciudad reprochando a sus vecinos que se preocuparan del dinero y de la fama y descuidaran su alma (29d-30b).
 
-La riqueza o la salud no son malas, pero solo benefician a quien sabe utilizarlas. Por este motivo, el **cuidado del alma**, que consiste en mejorarla mediante el conocimiento y la virtud, es la tarea principal de cada persona.
+La riqueza o la salud no son malas, pero solo benefician a quien sabe utilizarlas. Por eso, el **cuidado del alma**, que consiste en mejorarla mediante el conocimiento y la virtud, es la tarea principal de cada persona.
 
 ### La vida examinada
 
-De ahí procede una de sus afirmaciones más conocidas, la de que una vida sin examen no merece la pena vivirse (_Apología_, 38a). Quien nunca se pregunta por qué actúa como lo hace se deja guiar por la costumbre o por los demás. Examinarse es una tarea que dura siempre y que se realiza con otros, porque el diálogo nos descubre errores que solos no veríamos.
+De ahí procede una de sus afirmaciones más conocidas: una vida sin examen no merece la pena vivirse (_Apología_, 38a). Quien nunca se pregunta por qué actúa como lo hace se deja guiar por la costumbre o por los demás. Examinarse es una tarea que dura siempre y que se realiza con otros, porque el diálogo nos descubre errores que solos no veríamos.
 
 Sócrates decía además que desde niño oía una voz interior, a la que se suele llamar **_daimon_**, que lo detenía cuando iba a hacer algo equivocado. Él la consideraba una señal divina, y sus acusadores la utilizaron como prueba de que introducía dioses nuevos.
 
@@ -108,9 +108,9 @@ Sócrates aplicó las mismas ideas a la ciudad. Aunque no propuso un modelo de g
 
 ### La crítica de la democracia
 
-En los asuntos técnicos, los atenienses consultaban a los expertos, pero en la política aceptaban la opinión de cualquiera y elegían muchos cargos por sorteo. A Sócrates le parecía incoherente, pues gobernar bien es más difícil que construir un barco. Una decisión no es justa porque la apoye la mayoría.
+En los asuntos técnicos, los atenienses consultaban a los expertos, pero en la política aceptaban la opinión de cualquiera y elegían muchos cargos por sorteo. A Sócrates le parecía incoherente, pues gobernar bien es más difícil que construir un barco y una decisión no es justa porque la apoye la mayoría.
 
-No defendió por ello la tiranía, a la que también se había negado a obedecer. En la _Apología_ se compara con un tábano que despierta a un caballo noble y perezoso, la ciudad (30e). Su crítica pretendía mejorar Atenas, y solo podía ejercerla donde existía el debate público.
+Eso no significa que defendiera la tiranía, a la que también se había negado a obedecer. En la _Apología_ se compara con un tábano que despierta a un caballo noble y perezoso, la ciudad (30e). Su crítica pretendía mejorar Atenas, y solo podía ejercerla donde existía el debate público.
 
 ### El juicio
 
@@ -128,7 +128,7 @@ Esta postura parece chocar con su negativa a obedecer a los Treinta o a dejar de
 
 ## Valoración e influencia
 
-Con Sócrates, la ética se convirtió en una parte central de la filosofía. Sus discípulos desarrollaron aspectos distintos de su enseñanza. Platón buscó en las Ideas el fundamento de las definiciones universales, y los cínicos y los estoicos tomaron como modelo su independencia y su serenidad ante la muerte.
+Con Sócrates, la ética se convirtió en una parte central de la filosofía, y sus discípulos desarrollaron aspectos distintos de su enseñanza. Platón buscó en las Ideas el fundamento de las definiciones universales, y los cínicos y los estoicos tomaron como modelo su independencia y su serenidad ante la muerte.
 
 ### Límites y críticas
 
@@ -142,7 +142,7 @@ Con Sócrates, la ética se convirtió en una parte central de la filosofía. Su
 
 ### Comparación con otros autores
 
-- **Los sofistas.** Comparten con él el interés por el ser humano, la educación y la palabra. Ellos buscan convencer y cobran por enseñar, y él busca la verdad junto a su interlocutor.
+- **Los sofistas.** Comparten con él el interés por el ser humano, la educación y la palabra. Pero ellos buscan convencer y cobran por enseñar, y él busca la verdad junto a su interlocutor.
 
 - **Su discípulo Platón.** Conserva la idea de que hay que conocer el bien para obrar bien. Añade una teoría de la realidad y divide el alma en partes, lo que le permite explicar los conflictos entre la razón y los deseos.
 

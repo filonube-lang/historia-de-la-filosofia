@@ -8,7 +8,7 @@ Los franciscanos se sentían más cerca de Agustín que de Aristóteles. Solían
 
 ## Buenaventura
 
-**Buenaventura** (hacia 1221-1274), nacido en Bagnoregio, en el centro de Italia, enseñó en París en los mismos años que Tomás y dirigió después la orden franciscana. Conocía bien a Aristóteles y utilizó muchos de sus conceptos, pero pensaba que una filosofía separada de la fe acaba cayendo en errores. El principal era, a su juicio, afirmar que el mundo es eterno. Tomás sostenía que la razón no puede decidir esta cuestión, mientras que Buenaventura creía posible demostrar que el mundo tuvo un comienzo.
+**Buenaventura** (hacia 1221-1274), nacido en Bagnoregio, en el centro de Italia, enseñó en París en los mismos años que Tomás y dirigió después la orden franciscana. Conocía bien a Aristóteles y utilizó muchos de sus conceptos, pero pensaba que una filosofía separada de la fe acaba cayendo en errores. El principal era, a su juicio, afirmar que el mundo es eterno. Tomás sostenía que la razón no puede decidir esta cuestión, y Buenaventura, en cambio, creía posible demostrar que el mundo tuvo un comienzo.
 
 Su idea central es el **ejemplarismo**. Dios ha creado todas las cosas según los modelos que existen en su mente, y por eso cada una lo refleja de algún modo. El mundo se parece a un libro en el que podemos leer a su autor. En la obra _Itinerario de la mente a Dios_ describe el camino que lleva hasta él:
 
@@ -28,7 +28,7 @@ Llull quería convertir a los musulmanes y a los judíos por medio de argumentos
 
 Con ellas construyó su **_Arte_**, un método para encontrar y demostrar verdades. Representaba los conceptos básicos con letras y los colocaba en figuras, algunas formadas por círculos que giraban. Al combinarlas aparecían todas las relaciones posibles entre los conceptos, y con ellas se podía responder a cualquier pregunta. Confiaba tanto en este método que pretendía probar incluso la Trinidad, una verdad que Tomás consideraba inaccesible para la razón.
 
-El _Arte_ no consiguió las conversiones que buscaba. Leibniz se interesó siglos después por la idea de razonar combinando signos, y por eso se cita a Llull como un antecedente lejano de la lógica matemática y de la informática. En el _Libro del gentil y los tres sabios_, un judío, un cristiano y un musulmán exponen su fe con respeto a un hombre sin religión. La obra termina sin decir cuál de las tres ha elegido.
+El _Arte_ no consiguió las conversiones que buscaba, pero siglos después Leibniz se interesó por la idea de razonar combinando signos, y por eso se cita a Llull como un antecedente lejano de la lógica matemática y de la informática. En el _Libro del gentil y los tres sabios_, un judío, un cristiano y un musulmán exponen su fe con respeto a un hombre sin religión. La obra termina sin decir cuál de las tres ha elegido.
 
 ## Juan Duns Escoto
 
@@ -44,9 +44,9 @@ Se preguntó también qué hace que cada cosa sea única. Sócrates y Platón co
 
 Escoto es el principal defensor medieval del **voluntarismo**, la teoría que concede a la voluntad un papel superior al del entendimiento. El entendimiento muestra lo que es bueno, pero no obliga a quererlo. La voluntad es libre porque puede aceptar o rechazar lo que se le presenta, y en el mismo momento en que elige una cosa podría elegir la contraria.
 
-La libertad de Dios es aún mayor. Podría haber creado un mundo distinto o ninguno, y muchas normas morales dependen de su decisión. Hay un límite, porque ni siquiera Dios puede mandar que se lo odie, ya que él es el bien supremo. Otros mandamientos, como el de respetar la propiedad, se ajustan bien a nuestra naturaleza, pero Dios habría podido establecer otros.
+La libertad de Dios es aún mayor, porque podría haber creado un mundo distinto o ninguno, y muchas normas morales dependen de su decisión. Hay un límite, porque ni siquiera Dios puede mandar que se lo odie, ya que él es el bien supremo. Otros mandamientos, como el de respetar la propiedad, se ajustan bien a nuestra naturaleza, pero Dios habría podido establecer otros.
 
-La razón conoce menos cosas de las que creía Tomás. Puede demostrar que existe un ser primero e infinito, y Escoto elaboró para ello una de las pruebas más complejas de la Edad Media. No puede probar, en cambio, la inmortalidad del alma, que se acepta por la fe.
+La razón conoce, según Escoto, menos cosas de las que creía Tomás. Puede demostrar que existe un ser primero e infinito, y él mismo elaboró para ello una de las pruebas más complejas de la Edad Media. No puede probar, en cambio, la inmortalidad del alma, que se acepta por la fe.
 
 ## Importancia de estos autores
 

@@ -4,9 +4,9 @@
 
 Karl Marx nació en 1818 en Tréveris, una ciudad que pertenecía entonces a Prusia. Su familia era de origen judío, y su padre, abogado, se convirtió al protestantismo para poder seguir ejerciendo. Estudió Derecho en Bonn y en Berlín, donde se unió a los jóvenes hegelianos, un grupo de seguidores de Hegel críticos con la religión y con el Estado prusiano. Se doctoró en 1841 con una tesis sobre Demócrito y Epicuro.
 
-Sus ideas le cerraron el acceso a la universidad, y se dedicó al periodismo. Dirigió en Colonia la _Gaceta Renana_ hasta que las autoridades la prohibieron en 1843. Ese año se casó con Jenny von Westphalen y se trasladó a París, donde estudió economía, conoció las organizaciones obreras e inició su amistad con Friedrich Engels, con quien colaboró toda la vida.
+Como sus ideas le cerraron el acceso a la universidad, se dedicó al periodismo. Dirigió en Colonia la _Gaceta Renana_ hasta que las autoridades la prohibieron en 1843. Ese año se casó con Jenny von Westphalen y se trasladó a París, donde estudió economía, conoció las organizaciones obreras e inició su amistad con Friedrich Engels, con quien colaboró toda la vida.
 
-Expulsado de Francia en 1845, vivió en Bruselas y participó en la revolución alemana de 1848. Después de su fracaso se instaló en Londres, donde permaneció hasta su muerte. Allí pasó años de gran pobreza, en los que perdió a varios de sus hijos, y pudo continuar sus estudios gracias al dinero que le enviaba Engels. En 1864 participó en la fundación de la Primera Internacional, que reunía a organizaciones obreras de distintos países. Murió en 1883.
+Expulsado de Francia en 1845, vivió en Bruselas y participó en la revolución alemana de 1848. Después de su fracaso se instaló en Londres, donde permaneció hasta su muerte. Allí pasó años de gran pobreza, en los que perdió a varios de sus hijos, pero pudo continuar sus estudios gracias al dinero que le enviaba Engels. En 1864 participó en la fundación de la Primera Internacional, que reunía a organizaciones obreras de distintos países. Murió en 1883.
 
 Estas son sus obras principales:
 
@@ -30,7 +30,7 @@ La Revolución Industrial había multiplicado la riqueza, pero quienes la produc
 
 ### La herencia de Hegel
 
-Hegel había interpretado la historia como un proceso racional en el que se desarrolla el Espíritu. Ese proceso es **dialéctico**, es decir, avanza mediante contradicciones. Cada época contiene fuerzas opuestas cuya tensión termina por transformarla y da lugar a una época nueva.
+Hegel había interpretado la historia como un proceso racional en el que se desarrolla el Espíritu. Ese proceso es **dialéctico**, es decir, avanza mediante contradicciones: cada época contiene fuerzas opuestas cuya tensión termina por transformarla y da lugar a una época nueva.
 
 Marx conserva la dialéctica y abandona el idealismo. Quienes hacen la historia son seres humanos concretos, que antes de pensar o de filosofar tienen que comer, vestirse y protegerse. Por esta razón, la explicación debe comenzar por la vida material y no por las ideas.
 
@@ -42,7 +42,7 @@ Marx acepta esta explicación, pero la considera incompleta, porque no aclara pa
 
 ### La praxis
 
-De esta crítica nace una nueva idea de la filosofía. «Los filósofos se han limitado a interpretar el mundo de distintos modos; de lo que se trata es de transformarlo» (_Tesis sobre Feuerbach_, 11). Marx llama **praxis** a la actividad consciente y social con la que los seres humanos transforman la realidad y, al hacerlo, se transforman a sí mismos. La teoría forma parte de esa actividad, ya que solo puede cambiarse bien lo que se comprende.
+De esta crítica nace una nueva idea de la filosofía. «Los filósofos se han limitado a interpretar el mundo de distintos modos; de lo que se trata es de transformarlo» (_Tesis sobre Feuerbach_, 11). Marx llama **praxis** a la actividad consciente y social con la que los seres humanos transforman la realidad y, al hacerlo, se transforman a sí mismos. La teoría forma parte de esa actividad, porque solo puede cambiarse bien lo que se comprende.
 
 > Marx toma de Hegel la dialéctica, pero la aplica a la vida material de los seres humanos. De Feuerbach acepta la crítica de la religión, y añade que es preciso transformar las condiciones sociales que la producen.
 
@@ -54,7 +54,7 @@ Para saber qué debe transformarse hay que saber antes qué es el ser humano. Ma
 
 El **trabajo** es la actividad consciente con la que el ser humano transforma la naturaleza para satisfacer sus necesidades. No equivale, por tanto, al empleo por el que se cobra un sueldo. También trabaja, en este sentido, quien pinta un cuadro o cultiva su huerto.
 
-Los animales modifican igualmente su entorno, pero lo hacen por instinto. Una abeja construye celdas que avergonzarían a muchos arquitectos. Sin embargo, hasta el peor arquitecto la supera en algo, porque ha imaginado la casa antes de levantarla (_El capital_, libro I). Mediante el trabajo desarrollamos nuestras capacidades, colaboramos con otros y podemos reconocernos en lo que hemos hecho.
+Los animales modifican igualmente su entorno, pero lo hacen por instinto. Una abeja construye celdas que avergonzarían a muchos arquitectos, pero hasta el peor arquitecto la supera en algo, porque ha imaginado la casa antes de levantarla (_El capital_, libro I). Mediante el trabajo desarrollamos nuestras capacidades, colaboramos con otros y podemos reconocernos en lo que hemos hecho.
 
 ### La alienación
 
@@ -70,7 +70,7 @@ En la sociedad capitalista, el trabajo produce el efecto contrario. La **alienac
 
 La alienación no es solo un sentimiento de malestar, porque también está alienado quien se siente satisfecho con su empleo. Tampoco desaparece con un salario más alto, ya que el trabajador seguiría sin controlar su actividad ni su resultado.
 
-Marx la relaciona con la **propiedad privada de los medios de producción**, es decir, de las fábricas, las máquinas y las tierras. En los _Manuscritos_ explica que esa propiedad es el resultado del trabajo alienado y que, una vez establecida, lo mantiene. Quien no posee medios para producir tiene que trabajar para quien los posee.
+Marx la relaciona con la **propiedad privada de los medios de producción**, es decir, de las fábricas, las máquinas y las tierras. En los _Manuscritos_ explica que esa propiedad es el resultado del trabajo alienado y que, una vez establecida, lo mantiene, porque quien no posee medios para producir tiene que trabajar para quien los posee.
 
 De esta alienación económica dependen las demás. El Estado y la religión son también creaciones humanas que se han vuelto ajenas a quienes las crearon, y no desaparecerán mientras no cambie la organización del trabajo.
 
@@ -118,7 +118,7 @@ Cada forma de unir fuerzas y relaciones de producción constituye un **modo de p
 
 El paso de un modo de producción a otro nace de una contradicción. Las fuerzas productivas se desarrollan con los avances técnicos, mientras que las relaciones de producción tienden a mantenerse porque benefician a la clase dominante. Llega un momento en que esas relaciones frenan el desarrollo que antes favorecían, y comienza entonces una época de revolución social.
 
-Así ocurrió al final del feudalismo. El comercio y la industria necesitaban trabajadores libres y mercados abiertos, y chocaban con los privilegios de la nobleza. La burguesía acabó con ellos, y Marx reconoce por eso que tuvo un papel revolucionario. En el capitalismo se está formando, a su juicio, una contradicción semejante.
+Así ocurrió al final del feudalismo. El comercio y la industria necesitaban trabajadores libres y mercados abiertos, y chocaban con los privilegios de la nobleza. La burguesía acabó con ellos, y por eso Marx reconoce que tuvo un papel revolucionario. En el capitalismo se está formando, a su juicio, una contradicción semejante.
 
 > La base económica condiciona las instituciones y las ideas de cada sociedad. La historia cambia cuando las relaciones de producción frenan el desarrollo de las fuerzas productivas, un conflicto que se manifiesta en la lucha de clases.
 
@@ -128,7 +128,7 @@ Si la mayoría sale perjudicada, hay que explicar por qué acepta esa situación
 
 La **ideología** es el conjunto de ideas que da una imagen deformada de la sociedad y justifica el dominio de una clase. Presenta como natural y beneficioso para todos lo que es histórico y favorece a unos pocos. Como la clase que controla la producción material dispone también de los medios para difundir el pensamiento, «las ideas de la clase dominante son las ideas dominantes en cada época» (_La ideología alemana_).
 
-Aristóteles, por ejemplo, sostuvo que algunas personas eran esclavas por naturaleza. No pretendía engañar a nadie, sino que tomaba por natural lo que era propio de la sociedad en que vivía. La ideología es una deformación que comparten incluso los perjudicados, y se diferencia en esto de la mentira. A menudo se la llama **falsa conciencia**, una expresión que procede de Engels.
+Aristóteles, por ejemplo, sostuvo que algunas personas eran esclavas por naturaleza. No pretendía engañar a nadie, sino que tomaba por natural lo que era propio de la sociedad en que vivía. La ideología se diferencia de la mentira en que es una deformación que comparten incluso los perjudicados. A menudo se la llama **falsa conciencia**, una expresión que procede de Engels.
 
 En el capitalismo, el contrato de trabajo aparece como un acuerdo entre dos personas libres e iguales. Desde el punto de vista legal es cierto, pero el trabajador necesita el salario para vivir y no tiene otra cosa que vender. Descubrir lo que oculta esa igualdad exige analizar la economía.
 
@@ -146,13 +146,13 @@ Toda mercancía tiene dos aspectos:
 
 - **Valor de cambio.** Es la proporción en que se intercambia por otras mercancías.
 
-Dos objetos muy distintos pueden intercambiarse porque tienen algo en común, y es que ambos son producto del trabajo. El valor de una mercancía depende, según Marx, del tiempo de trabajo **socialmente necesario** para producirla, es decir, del que se requiere con la técnica y la habilidad normales en una sociedad. Un trabajador lento no crea, por tanto, más valor que los demás.
+Dos objetos muy distintos pueden intercambiarse porque tienen algo en común: ambos son producto del trabajo. El valor de una mercancía depende, según Marx, del tiempo de trabajo **socialmente necesario** para producirla, es decir, del que se requiere con la técnica y la habilidad normales en una sociedad. Un trabajador lento no crea, por tanto, más valor que los demás.
 
 ### La plusvalía
 
 El trabajador vende al capitalista una mercancía especial, su **fuerza de trabajo**, que es su capacidad de trabajar durante un tiempo. El valor de esa capacidad equivale al de los bienes que necesitan él y su familia para vivir, y varía según la época y la sociedad. El salario es su precio.
 
-La fuerza de trabajo tiene, sin embargo, una propiedad que no posee ninguna otra mercancía, y es que al usarla crea más valor del que cuesta. La **plusvalía** es la diferencia entre el valor nuevo que crea el trabajador y el valor de su fuerza de trabajo. De ella se apropia el capitalista.
+La fuerza de trabajo tiene, sin embargo, una propiedad que no posee ninguna otra mercancía: al usarla crea más valor del que cuesta. La **plusvalía** es la diferencia entre el valor nuevo que crea el trabajador y el valor de su fuerza de trabajo. De ella se apropia el capitalista.
 
 Supongamos que un obrero crea en cuatro horas un valor equivalente a su salario diario, pero que su jornada es de ocho. Durante las cuatro restantes sigue creando valor sin recibir nada a cambio. Esta apropiación del trabajo ajeno es la **explotación**, y se produce aunque el empresario pague lo pactado y no engañe a nadie. Su origen no está en la maldad de algunos patronos, sino en el funcionamiento del sistema.
 
@@ -168,7 +168,7 @@ Al mismo tiempo, la industria reúne en las fábricas a un gran número de obrer
 
 ## Política
 
-El análisis de la economía conduce a una propuesta política. Los liberales presentaban el Estado como un árbitro que protege por igual los derechos de todos. Para Marx forma parte de la superestructura y defiende, por lo general, los intereses de la clase dominante.
+El análisis de la economía conduce a una propuesta política. Los liberales presentaban el Estado como un árbitro que protege por igual los derechos de todos. Para Marx, en cambio, forma parte de la superestructura y defiende, por lo general, los intereses de la clase dominante.
 
 La igualdad ante la ley es un avance frente a los privilegios feudales, pero resulta insuficiente. Dos personas con los mismos derechos no son igual de libres si una posee las fábricas y la otra depende de que la contraten. La emancipación completa exige cambiar la economía.
 

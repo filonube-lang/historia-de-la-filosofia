@@ -2,7 +2,7 @@
 
 ## El saber en la Edad Media
 
-Tras la caída del Imperio romano de Occidente, las ciudades se despoblaron y casi toda la cultura escrita quedó en manos de la Iglesia. Los monjes copiaban a mano los libros antiguos, y gracias a ese trabajo se conservó buena parte de la literatura latina. En sus bibliotecas dominaba Agustín, mientras que de Platón y de Aristóteles se conocían muy pocas obras.
+Tras la caída del Imperio romano de Occidente, las ciudades se despoblaron y casi toda la cultura escrita quedó en manos de la Iglesia. Gracias a los monjes, que copiaban a mano los libros antiguos, se conservó buena parte de la literatura latina. En sus bibliotecas dominaba Agustín, mientras que de Platón y de Aristóteles se conocían muy pocas obras.
 
 ### Los lugares de enseñanza
 
@@ -18,7 +18,7 @@ El estudio comenzaba con las siete artes liberales. Tres se ocupaban del lenguaj
 
 ### La escolástica
 
-La filosofía que se enseñaba en estas escuelas recibe el nombre de **escolástica**. Su propósito era comprender la fe con ayuda de la razón, y su manera de trabajar tenía dos pasos. En la **lectura** se explicaba un texto de prestigio, y en la **disputa** se planteaba una cuestión, se exponían argumentos a favor y en contra y el maestro daba una solución razonada.
+La filosofía que se enseñaba en estas escuelas recibe el nombre de **escolástica**. Su propósito era comprender la fe con ayuda de la razón, y trabajaba en dos pasos. En la **lectura** se explicaba un texto de prestigio, y en la **disputa** se planteaba una cuestión, se exponían argumentos a favor y en contra y el maestro daba una solución razonada.
 
 > El saber medieval pasó de los monasterios a las escuelas de las catedrales y de estas a las universidades. En ellas se desarrolló la escolástica, que utilizaba la lectura y la disputa para comprender la fe por medio de la razón.
 
@@ -28,7 +28,7 @@ La filosofía que se enseñaba en estas escuelas recibe el nombre de **escolást
 
 ### La fe que busca comprender
 
-«No busco comprender para creer, sino que creo para comprender», escribe Anselmo (_Proslogion_, 1). La fe es el punto de partida, pero el creyente no debe conformarse con ella si puede entender lo que cree. En sus obras intenta por eso demostrar algunas verdades cristianas solo con argumentos, sin apoyarse en la autoridad de la _Biblia_.
+«No busco comprender para creer, sino que creo para comprender», escribe Anselmo (_Proslogion_, 1). La fe es el punto de partida, pero el creyente no debe conformarse con ella si puede entender lo que cree. Por eso, en sus obras intenta demostrar algunas verdades cristianas solo con argumentos, sin apoyarse en la autoridad de la _Biblia_.
 
 ### El argumento sobre la existencia de Dios
 
@@ -52,7 +52,7 @@ La discusión continuó durante siglos. Tomás de Aquino y Kant rechazaron el ar
 
 ## El problema de los universales
 
-En las escuelas se debatía también una cuestión que Boecio había transmitido al comentar a Porfirio. Un **universal** es un concepto general, como «ser humano» o «rosa», que se aplica a muchos individuos. La discusión trata de aclarar si le corresponde algo real fuera de nuestra mente. Sócrates y Platón existen, pero no es evidente que exista además «el ser humano».
+En las escuelas se debatía también una cuestión que Boecio había transmitido al comentar a Porfirio. Un **universal** es un concepto general, como «ser humano» o «rosa», que se aplica a muchos individuos. La discusión trata de aclarar si le corresponde algo real fuera de nuestra mente, porque Sócrates y Platón existen, pero no es evidente que exista además «el ser humano».
 
 Las respuestas suelen agruparse en tres:
 
@@ -62,7 +62,7 @@ Las respuestas suelen agruparse en tres:
 
 - **Nominalismo.** Solo existen individuos, y los universales son palabras o signos con los que nos referimos a muchos a la vez. Guillermo de Ockham será su principal representante.
 
-El problema parece solo lógico, pero tenía consecuencias para la teología. El cristianismo enseña que el pecado original afecta a toda la humanidad, y es más fácil explicarlo si esta es algo real y no un simple nombre.
+Aunque el problema parece solo lógico, tenía consecuencias para la teología. El cristianismo enseña que el pecado original afecta a toda la humanidad, algo más fácil de explicar si esta es real y no un simple nombre.
 
 > Los universales son los conceptos generales. El realismo extremo les atribuye una existencia propia, el realismo moderado los sitúa en las cosas y el nominalismo los considera palabras o signos.
 
@@ -74,7 +74,7 @@ El problema parece solo lógico, pero tenía consecuencias para la teología. El
 
 Guillermo de Champeaux, uno de sus maestros, defendía que todos los seres humanos tienen la misma esencia. Abelardo le objetó que, en ese caso, una misma cosa sería racional en Sócrates y no racional en un asno, ya que ambos comparten la esencia de animal.
 
-A su juicio, solo existen individuos, y lo universal son las palabras. No se trata, sin embargo, de simples sonidos, porque tienen un significado. Podemos llamar «ser humano» a Sócrates y a Platón porque se parecen realmente en serlo, y nuestra mente se fija en ese parecido y deja aparte lo que los distingue.
+A su juicio, solo existen individuos, y lo universal son las palabras, que no son simples sonidos, porque tienen un significado. Podemos llamar «ser humano» a Sócrates y a Platón porque se parecen realmente en serlo, y nuestra mente se fija en ese parecido y deja aparte lo que los distingue.
 
 ### La razón y la autoridad
 
@@ -96,7 +96,7 @@ Su pensamiento no se presenta en forma de argumentos, sino de **visiones**, imá
 
 Hildegarda entiende el mundo como un conjunto en el que todo está relacionado. El ser humano es un **microcosmos**, un universo en pequeño, formado por los mismos elementos que el grande. Por eso la salud depende del equilibrio con la naturaleza, y las malas acciones alteran también el orden del mundo.
 
-Una misma fuerza, a la que llama **_viriditas_** o «verdor», da vida a las plantas, al cuerpo y al alma. Procede de Dios, y se pierde cuando el ser humano se aparta de él. El cuerpo no es, según esta idea, una cárcel, sino parte de una creación buena.
+Una misma fuerza, a la que llama **_viriditas_** o «verdor», da vida a las plantas, al cuerpo y al alma. Procede de Dios, y se pierde cuando el ser humano se aparta de él. Según esta idea, el cuerpo no es una cárcel, sino parte de una creación buena.
 
 > Hildegarda expresó su pensamiento por medio de visiones. Considera al ser humano como un pequeño universo unido a la naturaleza, y explica la vida por una fuerza que procede de Dios y lo recorre todo.
 

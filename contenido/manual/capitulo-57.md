@@ -18,9 +18,9 @@ Los autores de este capítulo no forman una escuela. Comparten, sin embargo, la 
 
 ### El velo de ignorancia
 
-Rawls recupera la idea del **contrato social** de Locke, Rousseau y Kant, y la convierte en un experimento mental. Imagina a un grupo de personas que deben elegir los principios de su sociedad. Están en una **posición original**, cubiertas por un **velo de ignorancia**. No saben si serán ricas o pobres, hombres o mujeres, sanas o enfermas, ni qué religión tendrán.
+Rawls recupera la idea del **contrato social** de Locke, Rousseau y Kant, y la convierte en un experimento mental. Imagina a un grupo de personas que deben elegir los principios de su sociedad y que están en una **posición original**, cubiertas por un **velo de ignorancia**. No saben si serán ricas o pobres, hombres o mujeres, sanas o enfermas, ni qué religión tendrán.
 
-El velo obliga a ser imparcial. Si alguien parte una tarta sin saber qué trozo le tocará, procurará que todos sean iguales. Del mismo modo, quien ignora su lugar en la sociedad no propondrá la esclavitud, porque podría ser esclavo.
+El velo obliga a ser imparcial: si alguien parte una tarta sin saber qué trozo le tocará, procurará que todos sean iguales. Del mismo modo, quien ignora su lugar en la sociedad no propondrá la esclavitud, porque podría ser esclavo.
 
 ### Los dos principios
 
@@ -40,7 +40,7 @@ En _El liberalismo político_ (1993) añadió que, en una sociedad con muchas re
 
 **Robert Nozick** (1938-2002), compañero de Rawls en Harvard, le respondió en **_Anarquía, Estado y utopía_** (1974). Es el representante más conocido del **libertarismo**, que lleva hasta el extremo la defensa de la libertad individual y de la propiedad.
 
-Parte de los derechos naturales de Locke. Cada persona es dueña de sí misma y de lo que obtiene con su trabajo. Solo es legítimo un **Estado mínimo**, que protege contra la violencia, el robo y el fraude. Cobrar impuestos para repartir la riqueza se parece, según Nozick, al trabajo forzado, puesto que obliga a alguien a trabajar unas horas para otros.
+Parte de los derechos naturales de Locke. Cada persona es dueña de sí misma y de lo que obtiene con su trabajo. Solo es legítimo un **Estado mínimo**, que protege contra la violencia, el robo y el fraude. Cobrar impuestos para repartir la riqueza se parece, según Nozick, al trabajo forzado, porque obliga a alguien a trabajar unas horas para otros.
 
 Una distribución no es justa por su resultado, sino por su **historia**. Si alguien adquirió algo sin perjudicar a nadie y después lo entregó de manera voluntaria, el nuevo dueño tiene derecho a ello. Nozick pone el ejemplo de Wilt Chamberlain, un famoso jugador de baloncesto. Miles de aficionados pagan con gusto una pequeña cantidad por verlo jugar, y al final de la temporada es mucho más rico que los demás. Nadie ha sufrido una injusticia, y para mantener la igualdad habría que prohibir a la gente que gastara su dinero como quisiera.
 
@@ -62,9 +62,9 @@ Nussbaum critica a Rawls que piense la sociedad como un acuerdo entre personas c
 
 **Iris Murdoch** (1919-1999), nacida en Dublín, enseñó en Oxford y fue una gran novelista. En **_La soberanía del bien_** (1970) criticó la ética de su tiempo, que se fijaba solo en el momento de la elección. El existencialismo y buena parte de la filosofía inglesa presentaban al ser humano como una voluntad libre y solitaria que decide entre varias opciones. Murdoch piensa que lo decisivo ocurre antes, en la manera en que vemos a los demás.
 
-Su ejemplo es el de una mujer que considera a su nuera vulgar e infantil. Se comporta siempre con corrección, así que nadie nota nada. Un día se pregunta si no será injusta por celos o por prejuicio, y se esfuerza por mirarla de otra forma. Descubre entonces que no es vulgar, sino sencilla, y que no es infantil, sino alegre. Su conducta no ha cambiado, pero se ha producido un avance moral.
+Su ejemplo es el de una mujer que considera a su nuera vulgar e infantil. Como se comporta siempre con corrección, nadie nota nada. Un día se pregunta si no será injusta por celos o por prejuicio, y se esfuerza por mirarla de otra forma. Descubre entonces que no es vulgar, sino sencilla, y que no es infantil, sino alegre. Su conducta no ha cambiado, pero se ha producido un avance moral.
 
-Este esfuerzo es la **atención**, un concepto que toma de Simone Weil. Consiste en una mirada justa y afectuosa hacia una persona real. Su principal obstáculo es el **yo**, que deforma lo que ve para protegerse o para darse importancia. La contemplación de la belleza, en la naturaleza o en el arte, nos ayuda a olvidarlo. De **Platón** recoge la idea de que el **Bien** es como un sol que no podemos mirar directamente, pero a cuya luz vemos las cosas como son.
+Este esfuerzo es la **atención**, un concepto que toma de Simone Weil. Consiste en una mirada justa y afectuosa hacia una persona real, y su principal obstáculo es el **yo**, que deforma lo que ve para protegerse o para darse importancia. La contemplación de la belleza, en la naturaleza o en el arte, nos ayuda a olvidarlo. De **Platón** recoge la idea de que el **Bien** es como un sol que no podemos mirar directamente, pero a cuya luz vemos las cosas como son.
 
 > Murdoch sostiene que la vida moral depende de cómo miramos a los demás, y no solo de nuestras elecciones. La atención es una mirada justa que supera el egoísmo y se orienta hacia el Bien.
 
@@ -76,7 +76,7 @@ La filósofa británica **Miranda Fricker** (1966) ha señalado una forma de inj
 
 - **Injusticia hermenéutica.** Alguien no puede comprender ni explicar lo que le pasa, porque la sociedad no tiene palabras para ello. Antes de que existiera la expresión «acoso sexual», muchas mujeres lo sufrían sin saber cómo nombrarlo.
 
-La solución exige cambios sociales, y también una virtud de quien escucha. Hay que estar atento a los propios prejuicios y corregir el crédito que damos a cada uno.
+La solución exige cambios sociales, y también una virtud de quien escucha, que ha de estar atento a los propios prejuicios y corregir el crédito que damos a cada uno.
 
 > Fricker llama injusticia epistémica al daño que se hace a alguien como sujeto de conocimiento. Puede consistir en no creerlo por un prejuicio, o en la falta de palabras comunes para expresar su experiencia.
 
@@ -96,7 +96,7 @@ La solución exige cambios sociales, y también una virtud de quien escucha. Hay
 
 Estos autores han dado argumentos a discusiones que aparecen cada día en los parlamentos, como la de los impuestos, la sanidad o la igualdad de oportunidades. El enfoque de las capacidades ha influido en los informes de las Naciones Unidas sobre el desarrollo humano.
 
-Cada propuesta tiene sus críticos. A Rawls se le reprocha que imagine a unos individuos sin historia ni comunidad. Los llamados **comunitaristas**, como Michael Sandel, responden que nuestra identidad depende de los vínculos que hemos recibido.
+Cada propuesta tiene sus críticos. A Rawls se le reprocha que imagine a unos individuos sin historia ni comunidad. Así lo hacen los llamados **comunitaristas**, como Michael Sandel, que responden que nuestra identidad depende de los vínculos que hemos recibido.
 
 De Nozick se dice que las grandes fortunas proceden a menudo de conquistas y abusos, y que quien no tiene nada no es verdaderamente libre al contratar. A Nussbaum se le pregunta con qué derecho propone una misma lista para todas las culturas. En el caso de Murdoch, mirar bien a los otros puede no ser suficiente cuando la injusticia está en las leyes.
 

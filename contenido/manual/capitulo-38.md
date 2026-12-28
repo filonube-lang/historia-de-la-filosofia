@@ -8,9 +8,9 @@ Entre sus obras destacan **_La interpretación de los sueños_** (1900), _El yo 
 
 ## El inconsciente
 
-Desde Descartes, la mayoría de los filósofos había identificado la mente con la conciencia. Freud sostiene que la conciencia es solo una pequeña parte de ella. La mayor parte está formada por el **inconsciente**, un conjunto de deseos, recuerdos e impulsos que influyen en nuestra conducta sin que lo sepamos.
+Desde Descartes, la mayoría de los filósofos había identificado la mente con la conciencia, pero Freud sostiene que la conciencia es solo una pequeña parte de ella. La mayor parte está formada por el **inconsciente**, un conjunto de deseos, recuerdos e impulsos que influyen en nuestra conducta sin que lo sepamos.
 
-Esos contenidos no se han olvidado por casualidad. Se han apartado de la conciencia porque resultan dolorosos o vergonzosos, un mecanismo que se llama **represión**. Lo reprimido, sin embargo, no desaparece, y se manifiesta de forma disfrazada en los sueños, en los olvidos y equivocaciones de la vida diaria y en los síntomas de la neurosis. El tratamiento consiste en que el paciente hable con libertad, para que lo oculto se haga consciente y pierda su poder.
+Esos contenidos no se han olvidado por casualidad, sino que se han apartado de la conciencia porque resultan dolorosos o vergonzosos. Este mecanismo se llama **represión**. Lo reprimido, sin embargo, no desaparece, y se manifiesta de forma disfrazada en los sueños, en los olvidos y equivocaciones de la vida diaria y en los síntomas de la neurosis. El tratamiento consiste en que el paciente hable con libertad, para que lo oculto se haga consciente y pierda su poder.
 
 En 1923, Freud propuso distinguir tres instancias en la mente:
 
@@ -20,13 +20,13 @@ En 1923, Freud propuso distinguir tres instancias en la mente:
 
 - **El yo** intenta poner de acuerdo las exigencias del ello, las del superyó y las de la realidad.
 
-El yo no es, por tanto, el dueño de la casa, como suponía la filosofía moderna. Freud comparaba su descubrimiento con los de Copérnico y Darwin. El primero había quitado a la Tierra el centro del universo, el segundo había incluido al ser humano entre los animales, y el psicoanálisis mostraba que ni siquiera gobernamos nuestra propia mente.
+El yo no es, por tanto, el dueño de la casa, como suponía la filosofía moderna. Freud comparaba su descubrimiento con los de Copérnico y Darwin: el primero había quitado a la Tierra el centro del universo, el segundo había incluido al ser humano entre los animales, y el psicoanálisis mostraba que ni siquiera gobernamos nuestra propia mente.
 
 ## La cultura y la religión
 
 Los impulsos humanos se reducen, según su última teoría, a dos. **Eros** es la tendencia a unir y a conservar la vida, e incluye la sexualidad. El **impulso de muerte** es la tendencia a destruir, y se expresa en la agresividad contra uno mismo o contra los demás.
 
-La vida en común exige renunciar a buena parte de ellos. La cultura nos protege y hace posible el arte y la ciencia, que Freud considera formas elevadas de emplear esa energía. A cambio nos impide satisfacer muchos deseos, y dirige nuestra agresividad hacia dentro en forma de culpa. De ahí procede el **malestar en la cultura**, un precio que se puede reducir, pero no eliminar. Freud, que había visto la Primera Guerra Mundial, desconfiaba de quienes prometían una sociedad perfectamente feliz.
+La vida en común exige renunciar a buena parte de ellos. La cultura nos protege y hace posible el arte y la ciencia, que Freud considera formas elevadas de emplear esa energía. A cambio, nos impide satisfacer muchos deseos, y dirige nuestra agresividad hacia dentro en forma de culpa. De ahí procede el **malestar en la cultura**, un precio que se puede reducir, pero no eliminar. Freud, que había visto la Primera Guerra Mundial, desconfiaba de quienes prometían una sociedad perfectamente feliz.
 
 La religión nace del mismo fondo. Ante los peligros de la naturaleza y la seguridad de la muerte nos sentimos como niños indefensos, e imaginamos un padre todopoderoso que nos cuida. Freud la considera una **ilusión**, es decir, una creencia que debe su fuerza a que deseamos que sea verdadera.
 
@@ -46,9 +46,9 @@ Ricoeur añade que la sospecha no termina en la destrucción. Los tres enseñan 
 
 Las ideas de Freud cambiaron la imagen que el ser humano tenía de sí mismo e influyeron en la literatura, el arte y la educación. La Escuela de Fráncfort las unió a las de Marx para comprender por qué tantas personas aceptan la dominación.
 
-Su valor científico, en cambio, se ha discutido mucho. Karl Popper objetó que el psicoanálisis puede explicar cualquier conducta y también la contraria, de modo que ningún hecho podría demostrar que es falso. Muchas de sus afirmaciones sobre la sexualidad infantil y sobre las mujeres no se han confirmado, y Beauvoir le reprochó que tomara al varón como modelo. Sartre, por su parte, rechazó la idea de un inconsciente, porque sirve para eludir la responsabilidad.
+Su valor científico, en cambio, se ha discutido mucho. Karl Popper objetó que el psicoanálisis puede explicar cualquier conducta y también la contraria, de modo que ningún hecho podría demostrar que es falso. Muchas de sus afirmaciones sobre la sexualidad infantil y sobre las mujeres no se han confirmado, y Beauvoir le reprochó que tomara al varón como modelo. Sartre, por su parte, rechazó la idea de un inconsciente porque, a su juicio, sirve para eludir la responsabilidad.
 
-La sospecha plantea además una pregunta que se dirige contra ella misma. Si toda conciencia se engaña, hace falta explicar por qué deberíamos confiar en quien la denuncia.
+La sospecha plantea además una pregunta que se dirige contra ella misma. Si toda conciencia se engaña, hay que explicar por qué deberíamos confiar en quien la denuncia.
 
 > Freud descubrió en el inconsciente un límite al poder de la conciencia, y explicó la cultura como una renuncia a los impulsos. Con Marx y Nietzsche forma el grupo de los maestros de la sospecha, que buscan lo que ocultan la razón y la moral.
 

@@ -12,19 +12,19 @@ Los dos trabajaron fuera de la universidad y apenas fueron escuchados en su épo
 
 ## Arthur Schopenhauer
 
-**Arthur Schopenhauer** (1788-1860) nació en Danzig, en una familia de ricos comerciantes. La herencia de su padre le permitió dedicarse a la filosofía. En Berlín puso sus clases a la misma hora que las de Hegel, al que despreciaba, y se quedó casi sin alumnos. Su obra principal, **_El mundo como voluntad y representación_** (1818), pasó inadvertida durante décadas, y la fama solo le llegó al final de su vida. Se inspiró en Platón, en Kant y en el pensamiento de la India, que fue uno de los primeros filósofos europeos en tomar en serio.
+**Arthur Schopenhauer** (1788-1860) nació en Danzig, en una familia de ricos comerciantes. La herencia de su padre le permitió dedicarse a la filosofía. En Berlín puso sus clases a la misma hora que las de Hegel, a quien despreciaba, y se quedó casi sin alumnos. Su obra principal, **_El mundo como voluntad y representación_** (1818), pasó inadvertida durante décadas, y la fama solo le llegó al final de su vida. Se inspiró en Platón, en Kant y en el pensamiento de la India, y fue uno de los primeros filósofos europeos que se tomó en serio este último.
 
 ### Representación y voluntad
 
-Schopenhauer acepta la distinción de Kant entre el fenómeno y la cosa en sí. El mundo que conocemos es nuestra **representación**, ya que siempre aparece ante un sujeto, ordenado en el espacio y en el tiempo y según relaciones de causa. Es como un velo que nos oculta la realidad, y emplea para nombrarlo una palabra de la filosofía india, _maya_.
+Schopenhauer acepta la distinción de Kant entre el fenómeno y la cosa en sí. El mundo que conocemos es nuestra **representación**, porque siempre aparece ante un sujeto, ordenado en el espacio y en el tiempo y según relaciones de causa. Es como un velo que nos oculta la realidad, y emplea para nombrarlo una palabra de la filosofía india, _maya_.
 
-Kant había afirmado que la cosa en sí no se puede conocer. Schopenhauer cree que hay una vía de acceso a ella, el propio cuerpo. Lo vemos desde fuera, como un objeto más, pero también lo sentimos desde dentro, como deseo y esfuerzo. Eso que experimentamos es la **voluntad**, y lo mismo que actúa en nosotros actúa en todo lo demás, desde la planta que busca la luz hasta la piedra que cae.
+Kant había afirmado que la cosa en sí no se puede conocer. Schopenhauer cree, en cambio, que hay una vía de acceso a ella: el propio cuerpo. Lo vemos desde fuera, como un objeto más, pero también lo sentimos desde dentro, como deseo y esfuerzo. Eso que experimentamos es la **voluntad**, y lo mismo que actúa en nosotros actúa en todo lo demás, desde la planta que busca la luz hasta la piedra que cae.
 
-La voluntad de la que habla no es la decisión consciente de una persona. Es una fuerza única, ciega y sin finalidad, que solo quiere seguir existiendo y que utiliza la inteligencia como un instrumento a su servicio.
+La voluntad de la que habla no es la decisión consciente de una persona, sino una fuerza única, ciega y sin finalidad, que solo quiere seguir existiendo y que utiliza la inteligencia como un instrumento a su servicio.
 
 ### El dolor de vivir
 
-De esta tesis nace su **pesimismo**. Desear es sentir una falta, de modo que mientras deseamos sufrimos. Cuando conseguimos lo que queríamos, la satisfacción dura poco y da paso al aburrimiento o a un deseo nuevo. La vida oscila así, como un péndulo, entre el dolor y el tedio. La historia no conduce a ninguna meta, y repite siempre los mismos sufrimientos con distintos personajes.
+De esta tesis nace su **pesimismo**. Desear es sentir una falta, y por eso, mientras deseamos, sufrimos. Cuando conseguimos lo que queríamos, la satisfacción dura poco y da paso al aburrimiento o a un deseo nuevo. La vida oscila así, como un péndulo, entre el dolor y el tedio. La historia no conduce a ninguna meta, y repite siempre los mismos sufrimientos con distintos personajes.
 
 Hay, con todo, tres formas de aliviar esa condición:
 
@@ -44,7 +44,7 @@ Hay, con todo, tres formas de aliviar esa condición:
 
 Lo que existe de verdad es el **individuo**, y no la humanidad en general ni el Espíritu. Existir significa estar siempre haciéndose, tener que elegir sin garantías y ser responsable de lo elegido. Un sistema contempla la vida desde fuera, cuando ya ha terminado, pero nadie puede vivir su propia vida de esa manera.
 
-Kierkegaard afirma por eso que la **verdad es subjetividad**. No quiere decir que cada cual tenga su verdad. En las cuestiones que afectan a la existencia, como la muerte o la fe, no basta con conocer una respuesta correcta. Es preciso hacerla propia y vivir de acuerdo con ella.
+Por eso Kierkegaard afirma que la **verdad es subjetividad**. No quiere decir que cada cual tenga su verdad, sino que en las cuestiones que afectan a la existencia, como la muerte o la fe, no basta con conocer una respuesta correcta. Es preciso hacerla propia y vivir de acuerdo con ella.
 
 Elegir produce **angustia**, que se distingue del miedo. Tememos algo concreto, como una enfermedad, mientras que la angustia aparece ante la posibilidad misma, cuando descubrimos que somos libres. Kierkegaard la compara con el vértigo de quien se asoma a un abismo y advierte que nada le impide saltar.
 
@@ -58,7 +58,7 @@ Hay tres maneras fundamentales de vivir, a las que llama estadios. No se pasa de
 
 - **Estadio religioso.** El individuo se encuentra solo ante Dios. Su figura es Abraham, dispuesto a sacrificar a su hijo por un mandato que ninguna ley moral puede justificar.
 
-La **fe** no es, por tanto, la conclusión de una demostración. Es una confianza que va más allá de la razón, y que se arriesga a creer una paradoja, que Dios eterno se hizo hombre en el tiempo. Desde esa idea criticó con dureza a la Iglesia de Dinamarca, que había convertido el cristianismo en una costumbre cómoda.
+La **fe** no es, por tanto, la conclusión de una demostración, sino una confianza que va más allá de la razón y que se arriesga a creer una paradoja: que Dios eterno se hizo hombre en el tiempo. Desde esa idea criticó con dureza a la Iglesia de Dinamarca, que había convertido el cristianismo en una costumbre cómoda.
 
 > Kierkegaard defiende al individuo que elige con angustia y sin garantías. Distingue los estadios estético, ético y religioso, entre los que se pasa por un salto, y entiende la fe como una decisión que la razón no puede demostrar.
 
@@ -76,9 +76,9 @@ La **fe** no es, por tanto, la conclusión de una demostración. Es una confianz
 
 Los dos llamaron la atención sobre aspectos que los grandes sistemas habían dejado de lado, como el deseo, el cuerpo, la angustia o la muerte.
 
-A Schopenhauer se le objeta que afirme conocer la cosa en sí a partir de una experiencia interior, cuando Kant había mostrado que también esta tiene la forma del tiempo. Tampoco queda claro cómo puede la voluntad, si lo domina todo, negarse a sí misma. A Kierkegaard se le reprocha que, si la fe está por encima de la moral y de la razón, no haya modo de distinguirla del fanatismo.
+A Schopenhauer se le objeta que afirme conocer la cosa en sí a partir de una experiencia interior, cuando Kant había mostrado que también esta tiene la forma del tiempo. Tampoco queda claro cómo puede la voluntad, si lo domina todo, negarse a sí misma. En el caso de Kierkegaard, si la fe está por encima de la moral y de la razón, no parece haber modo de distinguirla del fanatismo.
 
-Schopenhauer influyó en Wagner, en muchos escritores y, sobre todo, en Nietzsche. Este conservó la idea de una fuerza irracional, pero rechazó el pesimismo y quiso decir sí a la vida, incluido su dolor. Freud reconoció que Schopenhauer se había adelantado al papel que él concedía a los impulsos inconscientes. Kierkegaard fue poco leído fuera de su país hasta el siglo XX, cuando Heidegger, Sartre y Beauvoir recogieron sus análisis de la angustia y de la elección. Unamuno, que aprendió danés para leerlo, lo llamó hermano.
+Schopenhauer influyó en Wagner, en muchos escritores y, sobre todo, en Nietzsche, que conservó la idea de una fuerza irracional, pero rechazó el pesimismo y quiso decir sí a la vida, incluido su dolor. Freud reconoció que Schopenhauer se había adelantado al papel que él concedía a los impulsos inconscientes. Kierkegaard fue poco leído fuera de su país hasta el siglo XX, cuando Heidegger, Sartre y Beauvoir recogieron sus análisis de la angustia y de la elección. Unamuno, que aprendió danés para leerlo, lo llamó hermano.
 
 > Schopenhauer preparó el camino a Nietzsche y a Freud, y Kierkegaard al existencialismo. Se les critica que den demasiado poder a lo irracional, pero descubrieron la importancia del deseo, la angustia y la elección personal.
 
