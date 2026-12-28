@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Lógica y filosofía de la ciencia. Materiales de Filosofía para 1.º de Bachillerato.">
+<title>Lógica y filosofía de la ciencia · Problemas de filosofía</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Historia de la filosofía">
+<meta property="og:title" content="Lógica y filosofía de la ciencia · Problemas de filosofía">
+<meta property="og:description" content="Lógica y filosofía de la ciencia. Materiales de Filosofía para 1.º de Bachillerato.">
+<meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/problemas-03.html">
+<meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Historia de la filosofía">
+<link rel="icon" type="image/png" sizes="48x48" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAABgFBMVEUAAAAPERUOEBMOEBMOEBMNERIOFBQOEBMOEBMODhQODhIODxMPDxMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAChRer5AAAAgHRSTlMA+tGMUTIUcK8qSWeSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAt78IwAAAExSURBVHja1VXBlsMgCMwAgib7/9+7WmN122jDqW+9xJcMOgMD2bZ/tcycAYAzgMWHj058glMCexWAfHgFO8CSNsF+F34QIFkCm92JCQTK+RTU9ZGXldNLioCgIT8orOlUACPWJKUIpAV+r58TWBHPei/TW/lsRllDY08LHXYeq2XbjCFz02oW2o1xtLeEmQtloMsdxVNOPPgz9suk6X9vgOFu6gFhmqcBlPfqCsj6tXfSrQAaqjnXYFc0eNqr3I8Kw6mjtNc6PIl3Z/ypzmulu22OHjAv9KMZQtvZO8/LPJ3ufzrDhvxe26/2fjwDbd0/uUj5Dk6t0Dt96tB8R+nmWMQIl2C9MTYK8LHI9O4cPhD3oI456Rh7LfnBF0DuUR99eIH37wZ1Mvrx/m+dF3x5/QL/PwSels/a/QAAAABJRU5ErkJggg==">
+<style>
+:root { color-scheme: light; --paper:#f8f8f2; --white:#fffefa; --ink:#182c27; --muted:#4e6259; --line:#d6ded4; --green:#245544; --soft:#e6eee5; --small:.875rem; --heading:1.55rem; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 "Segoe UI",sans-serif; }
+a { color:inherit; }
+header { background:#17372e; color:#f8faf2; }
+.masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
+.nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
+header .nav-links a.action { padding-inline:0; white-space:nowrap; }
+header .nav-links [aria-current="page"] { color:#f1ce96; font-weight:600; }
+header .nav-links .guia { color:#f1ce96; }
+@media (max-width:680px) {
+  header .masthead { gap:6px; padding-block:14px; }
+  header .nav-links { gap:0 10px; }
+  header .nav-links .guia { flex-basis:100%; }
+  header .nav-links a.action { min-height:36px; font-size:.82rem; }
+}
+header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
+header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
+.masthead strong:has(span:empty){font-size:clamp(1.85rem,5vw,2.85rem)}
+body:has(.capitulos) .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
+.masthead strong span:empty,#resumen:not(:target),#resumen:target~section{display:none}
+#resumen h2:not(:first-child){margin-top:30px}
+.masthead strong{font:normal clamp(1.55rem,2.6vw,2.35rem)/1.15 Georgia,serif;letter-spacing:-.025em}
+.masthead strong span{display:block;font:600 .76rem/1.5 "Segoe UI",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#d5e4d9}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;width:0;background:#d89948;z-index:5}
+main{max-width:1180px;margin:auto;padding:26px clamp(16px,4vw,48px) 60px}
+a:focus-visible{outline:3px solid #337c65;outline-offset:3px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16;text-wrap:balance}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.03em;margin:4px 0 26px}
+.unidad{font:600 .82rem/1.5 "Segoe UI",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green);margin:0}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:5%}
+aside{position:sticky;top:20px;align-self:start;max-height:94vh;overflow:auto;font-size:.9rem}
+aside p{margin:0 0 6px;padding-inline:10px;font-weight:600;color:var(--muted)}
+aside nav{margin-bottom:22px}
+aside a{display:block;padding:7px 10px;border-radius:6px;color:var(--green);text-decoration:none}
+aside a:hover,aside [aria-current]{background:var(--soft)}
+.recursos{border-top:1px solid var(--line);padding-top:10px}
+.recursos a{padding-block:5px;font-size:.94rem;font-weight:600}
+.recursos a[aria-disabled]{color:var(--muted);font-weight:400;cursor:default;background:none}
+.recursos #notas:not(:empty){padding:2px 10px 6px;font-size:.84rem;line-height:1.55;color:var(--muted)}
+.enlace{display:inline;padding:4px 0;border:0;background:none;color:var(--green);font:500 .875rem/1.5 "Segoe UI",sans-serif;text-decoration:underline;text-decoration-color:#8ba89c;text-underline-offset:4px;cursor:pointer}
+#notas .enlace{font-size:.8125rem;font-weight:400;color:inherit}
+button:focus-visible{outline:3px solid #337c65;outline-offset:3px}
+[hidden]{display:none!important}
+#quiz{min-width:0;border:0;scroll-margin-top:12px}
+#quiz .barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px;padding-bottom:12px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+#quiz .barra strong{font:normal clamp(1.45rem,2.4vw,2rem)/1.2 Georgia,serif;color:var(--green)}
+#quiz .cuenta{margin:0;color:var(--green);font-weight:600}
+#quiz progress{width:100%;height:.5rem;accent-color:var(--green);margin:6px 0 20px}
+#quiz h2{font-size:clamp(1.3rem,3vw,1.75rem);outline:none}
+.opciones{display:grid;gap:10px}
+.opciones button{display:flex;align-items:baseline;gap:14px;padding:14px;font:inherit;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:8px;text-align:left;cursor:pointer}
+.opciones button span:first-child{font-weight:700;color:var(--green)}
+.opciones button:is(:hover,:focus-visible){background:var(--soft);border-color:var(--green)}
+.revision{padding:18px;background:var(--white);border-left:4px solid var(--green);margin-top:20px}
+.revision.error{border-color:#ad5939}
+.revision h3{font-size:1.2rem;color:var(--ink);margin:8px 0}
+.revision p{font:1rem/1.72 Georgia,serif;margin:.55em 0 0}
+article{font:1rem/1.72 Georgia,serif;min-width:0}
+article p{margin:0 0 1.05em}
+details{background:#f4ecd9;margin:16px 0;padding:16px 22px;border-radius:12px}
+summary{cursor:pointer;color:var(--green);font:600 .88rem/1.5 "Segoe UI",sans-serif}
+details p{margin:12px 0 0}
+.lamina+.abrir{margin-top:2px}
+section{scroll-margin-top:20px;border-bottom:1px solid var(--line);margin-bottom:34px;padding-bottom:18px}
+section:last-child{border:0}
+h2{font-size:1.8rem;margin:0 0 18px}
+h3{font-size:1.32rem;color:var(--green);margin:30px 0 12px}
+figure{margin:0}
+body:has(.esquemas) .masthead strong span{color:#f1ce96;font-size:.78rem;letter-spacing:.12em;margin-bottom:6px}
+main:has(.esquemas){max-width:none;padding:clamp(20px,3vw,46px) clamp(18px,4vw,60px)}
+.layout.esquemas{grid-template-columns:clamp(215px,22vw,280px) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+#pestanas a{font-weight:600;padding:5px 0}
+#pestanas a::after{content:" →"}
+#pestanas a[aria-current]{background:none;text-decoration:underline;text-underline-offset:4px}
+.esquemas figure iframe{height:clamp(560px,calc(100dvh - 200px),1100px)}
+@media(max-width:760px){.esquemas figure iframe{height:max(560px,92svh)}}
+.lamina{display:block;width:fit-content;max-width:100%;color:var(--green)}
+.lamina img{display:block;max-width:100%;height:auto;border-radius:6px;cursor:zoom-in}
+.lamina span,.abrir{display:inline-block;padding:8px 0;font:500 .875rem/1.5 "Segoe UI",sans-serif;color:var(--green);text-underline-offset:4px;text-decoration-color:#8ba89c}
+.lamina span{text-decoration:underline}
+figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1000px);background:var(--white);border:1px solid var(--line);border-radius:5px}
+@media(min-width:761px){.esquemas{gap:3%}.lamina img{max-height:max(360px,calc(100dvh - 275px))}}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{border-top:1px solid var(--line)}
+.lista li:last-child{border-bottom:1px solid var(--line)}
+.lista li>*{display:grid;grid-template-columns:2.4rem 1fr auto;gap:2px 14px;align-items:baseline;padding:18px 10px;text-decoration:none}
+.lista a:hover{background:var(--soft)}
+.lista .n,.lista b{font:normal 1.4rem/1.25 Georgia,serif}
+.lista .n{color:var(--green)}
+.lista .d{grid-column:2/-1;color:var(--muted)}
+.lista .estado{grid-column:3;grid-row:1;font-size:.86rem;color:var(--muted)}
+.lista div b,.lista div .n{color:var(--muted)}
+.nota{color:var(--muted);margin:-14px 0 28px}
+.capitulos{list-style:none;padding:0;margin:0;columns:2;column-gap:36px}
+.capitulos li{display:grid;grid-template-columns:2.2rem 1fr;break-inside:avoid;padding:6px 0;line-height:1.45;color:var(--muted)}
+.capitulos a{color:var(--green);text-underline-offset:4px;text-decoration-color:#98a99e}
+.capitulos a:hover{text-decoration-color:currentColor}
+@media screen and (min-width:761px){
+ main:has(.capitulos){max-width:1440px;padding:16px clamp(18px,4vw,60px) 40px}
+ main:has(.capitulos) h1{margin:0 0 16px}
+ .layout:has(.capitulos){grid-template-columns:clamp(210px,19vw,260px) minmax(0,1fr);gap:3%}
+ section:has(.capitulos){margin-bottom:22px;padding-bottom:12px}
+ section:has(.capitulos) h2{margin-bottom:10px}
+}
+@media(max-width:960px){.capitulos{columns:1}}
+@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
+
+.salto-contenido {
+  position:fixed; z-index:10000; left:1rem; top:1rem;
+  padding:.65rem 1rem; background:#fffefa; color:#17372e;
+  font:600 1rem/1.5 "Segoe UI",sans-serif;
+}
+.salto-contenido:not(:focus) { clip-path:inset(50%); pointer-events:none; }
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible:not(main) {
+  outline:3px solid #134f45 !important; outline-offset:2px;
+  box-shadow:0 0 0 6px #fffefa;
+}
+main#contenido-principal:focus { outline:none; }
+@media print { .salto-contenido { display:none; } }
+</style></head>
+<body><div id="progreso"></div>
+<a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
+<header><div class="masthead"><strong><span></span>Problemas de <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Apuntes</a><a class="action" href="problemas-comentario.html#unidad-3">Comentario</a><a class="action" href="problemas-vocabulario.html#unidad-3">Vocabulario</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
+<main id="contenido-principal" tabindex="-1">
+<p class="unidad">Unidad 3</p>
+<h1>Lógica y filosofía de la ciencia</h1>
+<div class="layout"><aside>
+<p>En esta unidad</p>
+<nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Por qué confiamos en la ciencia?</a><a href="#apartado-2">2. Las cosmovisiones científicas</a><a href="#apartado-3">3. La lógica y la argumentación</a><a href="#apartado-4">4. El método científico</a><a href="#apartado-5">5. ¿Qué razones tenemos para confiar en la ciencia?</a></nav>
+<div class="recursos" role="group" aria-label="Recursos de la unidad"><a aria-disabled="true">Resumen →</a><a aria-disabled="true">Esquemas →</a><a aria-disabled="true">Test de autoevaluación →</a><div id="notas"></div><a href="word/problemas-03.docx" download="Problemas-filosoficos-unidad-03.docx">Descargar unidad 3 en Word ↓</a></div>
+</aside>
+<article>
+<section id="apartado-1">
+<h2>1. ¿Por qué confiamos en la ciencia?</h2>
+<p>Si salimos al patio a primera hora de la mañana y volvemos a salir a mediodía, comprobaremos que el Sol ha cambiado de posición. En cambio, por mucho que nos fijemos en el suelo que pisamos, difícilmente advertiremos que la Tierra se mueve. ¿Por qué estamos tan seguros de que es la Tierra la que gira sobre sí misma? ¿Sabríamos dar alguna razón, aparte de que así nos lo han enseñado?</p>
+<p>Durante siglos, quienes se dedicaron a estudiar el cielo defendieron que la Tierra permanecía inmóvil en el centro del universo. Conocían los movimientos de los astros mucho mejor que la mayoría de nosotros y eran capaces de predecir eclipses. Si pudieron equivocarse en una cuestión tan importante, ¿qué razones tenemos para confiar en lo que nos dicen los científicos actuales?</p>
+<p>La astronomía estudia, entre otras cosas, el movimiento de los planetas. Cuando nos preguntamos qué valor tienen las pruebas que aportan los astrónomos, cómo se elige entre dos explicaciones de un mismo fenómeno o en qué sentido podemos decir que la ciencia progresa, estamos haciendo <strong>filosofía de la ciencia</strong>.</p>
+<h3>Las ciencias formales y las ciencias empíricas</h3>
+<p>Supongamos que dibujamos varios triángulos en la pizarra y medimos sus ángulos. Al sumarlos obtenemos en unos casos 179 grados y en otros 181. ¿Pondríamos en duda por ello que los ángulos interiores de un triángulo suman 180 grados en la geometría euclídea? Seguramente revisaríamos el dibujo y la manera en que hemos utilizado el transportador. Sabemos que esa propiedad puede demostrarse a partir de los principios de dicha geometría, sin medir un solo triángulo.</p>
+<p>Las <strong>ciencias formales</strong>, como la lógica y las matemáticas, estudian las relaciones que se establecen entre determinados elementos de acuerdo con unas reglas. Una demostración permite averiguar qué conclusiones se siguen necesariamente de los principios que hemos aceptado. Ahora bien, ¿cómo podemos saber si la geometría que hemos estudiado describe adecuadamente el espacio físico? Para responder a esta pregunta tendremos que hacer mediciones.</p>
+<p>Las <strong>ciencias empíricas</strong> estudian hechos y han de contrastar sus explicaciones con la experiencia. Entre ellas distinguimos las <strong>ciencias naturales</strong>, como la física y la biología, y las <strong>ciencias sociales</strong>, como la sociología y la economía. Un mismo acontecimiento puede interesar a unas y a otras. Durante una sequía, un meteorólogo puede investigar por qué han disminuido las precipitaciones y un economista estudiar por qué la escasez de agua ha afectado más a unas explotaciones agrícolas que a otras.</p>
+<p>¿Cómo se lleva a cabo esa contrastación? Al estudiar el cielo, los astrónomos se encuentran con una dificultad. Pueden observar los planetas, pero difícilmente pueden modificar sus órbitas para comprobar qué sucedería. ¿Cómo llegaron a averiguar que la Tierra era uno de ellos?</p>
+</section>
+<section id="apartado-2">
+<h2>2. Las cosmovisiones científicas</h2>
+<h3>La ciencia antigua</h3>
+<p>Llamamos <strong>cosmovisión</strong> a la imagen de conjunto que nos hacemos del universo, de su organización y del lugar que ocupamos en él. Para comprender la cosmovisión de los antiguos griegos conviene que imaginemos lo que podemos observar a simple vista durante una noche despejada.</p>
+<p>Con el paso de las horas, las estrellas parecen desplazarse juntas por el cielo, conservando las distancias entre ellas. Por eso podemos reconocer las mismas constelaciones al principio y al final de la noche. Si prolongamos nuestras observaciones durante meses, descubriremos que algunos puntos luminosos cambian de posición respecto a las estrellas. Los griegos los llamaron planetas, es decir, errantes. Algunos de ellos, como Marte, parecen detenerse, retroceder durante unas semanas y reanudar después su marcha habitual.</p>
+<p>Para <strong>Aristóteles</strong>, la Tierra permanece inmóvil en el centro de un universo finito y esférico. En el <strong>mundo sublunar</strong>, situado por debajo de la Luna, las cosas nacen, cambian y perecen. Están compuestas de tierra, agua, aire y fuego. Cada elemento tiende a ocupar su lugar natural. Por eso, al soltar una piedra, esta cae hacia el centro del universo, mientras que la llama de una hoguera se eleva.</p>
+<p>En el <strong>mundo supralunar</strong>, los astros están constituidos por un quinto elemento, el éter, cuyo movimiento natural es circular y uniforme. ¿Cómo explicar entonces que Marte retroceda? En el siglo II, <strong>Ptolomeo</strong> elaboró un modelo matemático en el que el planeta describe una circunferencia, llamada epiciclo, cuyo centro se desplaza a su vez sobre otra circunferencia mayor. La combinación de ambos movimientos permitía reproducir el retroceso aparente del planeta y calcular su posición en el cielo.</p>
+<h3>La revolución copernicana</h3>
+<p>En el siglo XVI, <strong>Nicolás Copérnico</strong> propuso que la Tierra gira diariamente sobre su eje y se desplaza alrededor del Sol, al igual que los demás planetas. El <strong>heliocentrismo</strong> permitía explicar de una manera muy sencilla por qué Marte parece retroceder. La Tierra recorre su órbita en menos tiempo que Marte. Cuando lo adelanta, lo vemos desplazarse hacia atrás sobre el fondo de las estrellas, del mismo modo que, desde un tren, podemos ver retroceder a otro que circula más despacio en la misma dirección.</p>
+<p>Sin embargo, la propuesta de Copérnico planteaba dificultades. Si miramos un dedo con un ojo cerrado y luego con el otro, veremos que cambia de posición respecto al fondo. Si la Tierra se desplaza alrededor del Sol, al observar una estrella cercana con seis meses de diferencia deberíamos apreciar un desplazamiento semejante respecto a las más lejanas. ¿Por qué nadie conseguía observarlo? Copérnico supuso que las estrellas se encontraban a distancias enormes. Hubo que esperar hasta el siglo XIX para medir con éxito esa <strong>paralaje estelar</strong>.</p>
+<p>El astrónomo danés <strong>Tycho Brahe</strong> propuso una solución que mantenía la Tierra inmóvil. El Sol giraba alrededor de ella y los demás planetas giraban alrededor del Sol. Sus cuidadosas observaciones de Marte permitieron a <strong>Johannes Kepler</strong> descubrir que, por más que ajustara sus cálculos, las posiciones observadas se desviaban de las previstas para una órbita circular. Kepler acabó abandonando una idea que aún compartía Copérnico. Los planetas describen elipses en uno de cuyos focos se encuentra el Sol y se mueven más deprisa cuanto más cerca están de él.</p>
+<h3>Galileo y Newton</h3>
+<p>En 1610, <strong>Galileo Galilei</strong> observó con su telescopio que Venus presenta fases como la Luna. Unas veces vemos una estrecha franja iluminada y otras casi todo el disco. En la disposición tradicional de Ptolomeo, Venus quedaba siempre entre la Tierra y la esfera del Sol, de modo que nunca podríamos verlo casi completamente iluminado. Para verlo así, Venus tenía que pasar al otro lado del Sol. ¿Demostraba esto que la Tierra se movía? Tanto Copérnico como Tycho Brahe admitían que Venus giraba alrededor del Sol.</p>
+<p>Quedaba además una dificultad que cualquiera podía entender. Si la Tierra gira, ¿por qué una piedra que soltamos desde lo alto de una torre cae junto a su base? Galileo invitaba a pensar en lo que sucede en el interior de un barco que avanza en línea recta con velocidad constante. Una gota que cae de un recipiente conserva el movimiento que compartía con el barco. Del mismo modo, la piedra ya participaba del movimiento de la Tierra antes de que la soltáramos.</p>
+<p>A finales del siglo XVII, <strong>Isaac Newton</strong> explicó mediante la ley de gravitación universal tanto la caída de la piedra como la órbita de la Luna. La Luna también cae hacia la Tierra, pero, mientras cae, avanza lo suficiente para seguir en órbita. La distinción aristotélica entre dos regiones del universo regidas por principios diferentes perdía así su razón de ser.</p>
+<p>Se impuso una concepción <strong>mecanicista</strong> de la naturaleza. El universo podía entenderse como una gran máquina cuyo funcionamiento obedecía a leyes matemáticas. De ahí surgió el ideal <strong>determinista</strong> que formularía más tarde Laplace. Una inteligencia que conociese todas las fuerzas de la naturaleza y el estado de cada uno de sus componentes en un instante podría, en principio, reconstruir el pasado y predecir el futuro.</p>
+<h3>La ciencia contemporánea</h3>
+<p>A comienzos del siglo XX, <strong>Albert Einstein</strong> modificó nuestra manera de entender el espacio y el tiempo. En la física de Newton se daba por supuesto que dos acontecimientos simultáneos para un observador lo serían también para cualquier otro. Según la teoría de la relatividad especial, dos rayos que caen en lugares distintos pueden ser simultáneos para una persona situada en el andén y producirse en momentos diferentes para otra que viaja en un tren en movimiento respecto al andén.</p>
+<p>La relatividad general ofreció también una nueva explicación de la gravedad. La presencia de materia y energía modifica la geometría del espacio-tiempo y esa geometría condiciona la trayectoria de los cuerpos y de la luz. ¿Debemos abandonar entonces los cálculos de Newton? Para averiguar cuánto tardará en caer una piedra desde una torre, sus resultados siguen siendo extraordinariamente precisos. Hoy podemos explicar además en qué condiciones dejarán de serlo.</p>
+<p>Por su parte, la <strong>mecánica cuántica</strong> obligó a revisar el ideal de predicción de la física clásica. Podemos calcular la probabilidad de que un núcleo radiactivo se desintegre durante la próxima hora, aunque la teoría no nos permite indicar el instante exacto en que lo hará. Cuando estudiamos una muestra con muchísimos núcleos del mismo tipo, podemos predecir con gran precisión qué proporción se habrá desintegrado al cabo de cierto tiempo.</p>
+<p>Si dos teorías distintas pueden acertar una misma predicción y una teoría que hemos corregido sigue resultándonos útil, ¿qué podemos concluir cuando un cálculo coincide con lo que observamos? Para responder conviene estudiar primero en qué consiste razonar correctamente.</p>
+</section>
+<section id="apartado-3">
+<h2>3. La lógica y la argumentación</h2>
+<h3>¿Qué es un razonamiento?</h3>
+<p>Imaginemos que queremos estudiar en la biblioteca del instituto. Un compañero nos asegura que podemos utilizar la sala de estudio y le preguntamos cómo lo sabe. Nos responde que siempre que la biblioteca está abierta se puede utilizar la sala y que acaba de ver al bibliotecario abrir la biblioteca. ¿Tenemos razones suficientes para ir allí?</p>
+<p>Al responder a nuestra pregunta, el compañero ha construido un <strong>argumento</strong>. Las afirmaciones que ofrece como razones se llaman <strong>premisas</strong> y la afirmación que pretende justificar es la <strong>conclusión</strong>. Cada una de ellas expresa una <strong>proposición</strong>, es decir, un contenido que puede ser verdadero o falso. «La biblioteca está abierta» expresa una proposición. En cambio, «¿Está abierta la biblioteca?» y «Abre la biblioteca» expresan, respectivamente, una pregunta y una orden.</p>
+<p>La <strong>lógica</strong> estudia qué relación debe existir entre las premisas y la conclusión para que un razonamiento sea correcto. En el ejemplo anterior, si aceptamos las dos premisas, tenemos que aceptar la conclusión. Este tipo de razonamiento se denomina <strong>deducción</strong>. Ahora bien, ¿cómo sabe nuestro compañero que la sala está disponible siempre que abre la biblioteca? Quizá ha ido veinte veces y en todas ellas ha podido utilizarla. Al pasar de los casos observados a una afirmación general ha realizado una <strong>inducción</strong>. Cabe la posibilidad de que mañana la sala esté reservada para una reunión.</p>
+<h3>Verdad y validez</h3>
+<p>Un argumento deductivo es <strong>válido</strong> cuando resulta imposible que sus premisas sean verdaderas y su conclusión falsa. La verdad o falsedad se atribuye a las proposiciones. La validez o invalidez se atribuye al razonamiento. Para entender la diferencia podemos examinar un <strong>silogismo</strong>, una de las formas de razonamiento que estudió Aristóteles en el siglo IV a. C.</p>
+<p>«Todos los planetas son estrellas. La Tierra es un planeta. Por tanto, la Tierra es una estrella». La primera premisa y la conclusión son falsas. Sin embargo, el razonamiento es válido. Si todos los planetas fueran estrellas y la Tierra fuera un planeta, tendríamos que admitir que la Tierra es una estrella.</p>
+<p>Veamos ahora qué ocurre si razonamos de la siguiente manera. «Todos los planetas del sistema solar giran alrededor del Sol. La Tierra gira alrededor del Sol. Por tanto, la Tierra es un planeta del sistema solar». Las tres afirmaciones son verdaderas, pero el razonamiento es inválido. Basta con sustituir la Tierra por el cometa Halley. Las premisas siguen siendo verdaderas y la conclusión es falsa. Hemos encontrado un <strong>contraejemplo</strong> que pone de manifiesto el defecto de esa forma de razonar.</p>
+<h3>La lógica proposicional</h3>
+<p>A partir del siglo XIX, autores como <strong>George Boole</strong> y <strong>Gottlob Frege</strong> contribuyeron al desarrollo de la lógica simbólica. Para <strong>formalizar</strong> un razonamiento prescindimos de su contenido concreto y representamos su estructura mediante símbolos. En la lógica proposicional podemos utilizar la letra p para representar «La biblioteca está abierta» y la letra q para «La sala de estudio está disponible».</p>
+<p>Mediante las <strong>conectivas lógicas</strong> podemos formar proposiciones más complejas. La negación (¬p) indica que la biblioteca no está abierta. La conjunción (p ∧ q) afirma que la biblioteca está abierta y la sala está disponible. La disyunción inclusiva (p ∨ q) es verdadera cuando se cumple al menos una de las dos condiciones, incluso si se cumplen ambas.</p>
+<p>El condicional (p → q) se lee «Si la biblioteca está abierta, entonces la sala de estudio está disponible». ¿En qué caso se incumple esta regla? Únicamente si encontramos la biblioteca abierta y la sala indisponible. Cuando la biblioteca está cerrada, la regla deja abierta la posibilidad de que se pueda entrar a la sala por otra puerta.</p>
+<p>Una <strong>tabla de verdad</strong> recoge todas las combinaciones posibles de los valores de verdad de las proposiciones. Si ordenamos los cuatro casos de p y q como (V, V), (V, F), (F, V) y (F, F), la columna del condicional será V, F, V, V. Para comprobar la validez de un argumento buscamos una fila en la que todas las premisas sean verdaderas y la conclusión falsa. Si encontramos una sola, el argumento es inválido.</p>
+<h3>Las falacias y los sesgos</h3>
+<p>Si sabemos que p → q y que se cumple p, podemos concluir q. Esta regla se conoce como <em>modus ponens</em>. Si sabemos que p → q y que no se cumple q, podemos concluir ¬p. Es el <em>modus tollens</em>. En nuestro ejemplo, si la regla se cumple y la sala está ocupada por una reunión, podemos concluir que la biblioteca no está abierta al público.</p>
+<p>¿Y si sabemos que la sala está disponible? Concluir que la biblioteca está abierta sería cometer una <strong>falacia formal</strong> llamada afirmación del consecuente. La tercera fila de la tabla nos muestra por qué. La sala puede estar disponible con la biblioteca cerrada. Del mismo modo, si el modelo de Copérnico es correcto, Venus debe presentar todas sus fases. Que las presente tampoco nos autoriza a concluir que ese modelo sea el único correcto.</p>
+<p>En las <strong>falacias informales</strong> tenemos que atender al contenido y al contexto de la discusión. Si descalificamos la propuesta de ampliar el horario porque quien la defiende suele llegar tarde, atacamos a la persona y dejamos sin examinar sus razones. Si afirmamos que solo cabe ampliar el horario o cerrar la biblioteca, planteamos un falso dilema.</p>
+<p>A veces somos nosotros mismos quienes seleccionamos mal las pruebas. Si estamos a favor de ampliar el horario, quizá recordemos con facilidad los días en que faltaban asientos y olvidemos aquellos en que la sala estaba casi vacía. Este <strong>sesgo de confirmación</strong> ayuda a entender por qué conviene decidir de antemano qué datos recogeremos para poner a prueba una hipótesis.</p>
+</section>
+<section id="apartado-4">
+<h2>4. El método científico</h2>
+<h3>¿Cómo se pone a prueba una hipótesis?</h3>
+<p>Supongamos que en el instituto se ha observado que pocos alumnos utilizan la biblioteca por la tarde. Una profesora propone una explicación. La biblioteca cierra tan pronto que a muchos alumnos no les compensa desplazarse hasta allí. Tenemos ya un problema y una <strong>hipótesis</strong>, es decir, una posible respuesta que podemos someter a prueba.</p>
+<p>Si la profesora tiene razón, ¿qué debería ocurrir al retrasar dos horas el cierre? Esperamos que aumente el número de alumnos que acuden por la tarde. Hemos deducido de la hipótesis una consecuencia observable. Para <strong>contrastarla</strong> podemos ampliar el horario durante unas semanas y comparar la asistencia con la de semanas semejantes en las que se mantuvo el horario anterior. Este procedimiento recibe el nombre de <strong>método hipotético-deductivo</strong>.</p>
+<p>Imaginemos que la asistencia se duplica. Antes de atribuir el aumento al nuevo horario convendría averiguar si esas semanas coincidieron con los exámenes. ¿Y si la asistencia sigue igual? Tal vez los alumnos desconocían el cambio. Al realizar la prueba dábamos por supuesto que se habían enterado. Por eso un resultado inesperado nos obliga a revisar también las condiciones en las que se hizo la investigación.</p>
+<h3>El problema de la inducción y el falsacionismo</h3>
+<p>Por muchas veces que hayamos observado que un fenómeno sucede de cierta manera, ¿qué nos garantiza que seguirá sucediendo así? En el siglo XVIII, <strong>David Hume</strong> advirtió que, si respondemos que la naturaleza seguirá comportándose como hasta ahora porque siempre lo ha hecho, damos por supuesto precisamente lo que queríamos demostrar. Para justificar la inducción hemos vuelto a utilizar un razonamiento inductivo.</p>
+<p>En el siglo XX, <strong>Karl Popper</strong> destacó una diferencia lógica entre verificar y refutar una afirmación universal. Por muchos cisnes blancos que observemos, siempre cabe la posibilidad de que exista alguno de otro color. En cambio, basta con identificar correctamente un cisne negro para refutar la afirmación «Todos los cisnes son blancos».</p>
+<p>Según el <strong>falsacionismo</strong> de Popper, una teoría empírica debe ser <strong>falsable</strong>. Esto significa que podemos indicar qué observaciones serían incompatibles con ella. Cuanto más precisa sea una predicción, más fácil será descubrir si nos hemos equivocado. Cuando una teoría supera pruebas exigentes, Popper dice que ha quedado corroborada. Seguimos teniendo razones para utilizarla, aunque otras pruebas futuras podrían obligarnos a revisarla.</p>
+<h3>Kuhn y las revoluciones científicas</h3>
+<p>Al estudiar la historia de la ciencia, <strong>Thomas Kuhn</strong> observó que los científicos suelen compartir durante largos periodos una serie de supuestos, técnicas y ejemplos de problemas bien resueltos que orientan su investigación. Kuhn utilizó el término <strong>paradigma</strong> para referirse a ese marco compartido. Durante la <strong>ciencia normal</strong>, los investigadores aprenden a resolver nuevos problemas siguiendo esos ejemplos.</p>
+<p>Cuando un resultado se resiste a la explicación esperada, aparece una <strong>anomalía</strong>. Lo habitual es revisar los cálculos, los instrumentos o alguna hipótesis particular. Si ciertas dificultades persisten y afectan a cuestiones fundamentales, puede abrirse una crisis. Cuando otro paradigma acaba sustituyendo al anterior se produce una <strong>revolución científica</strong>. Pensemos en lo que supuso considerar la Tierra un planeta. Desde ese momento había que explicar por qué quienes vivimos sobre un cuerpo en movimiento tenemos la impresión de permanecer quietos.</p>
+</section>
+<section id="apartado-5">
+<h2>5. ¿Qué razones tenemos para confiar en la ciencia?</h2>
+<p>Volvamos al patio del instituto. A simple vista seguimos viendo al Sol recorrer el cielo. Ahora bien, si la Tierra gira sobre su eje, deberíamos poder detectar ese movimiento sin mirar al Sol. En 1851, Léon Foucault mostró cómo hacerlo con un péndulo. En París, al dejarlo oscilar durante horas, se apreciaba que la dirección de sus oscilaciones iba cambiando respecto al suelo. El ritmo de ese cambio depende de la latitud del lugar, tal como cabe calcular a partir de la rotación terrestre.</p>
+<p>La mayoría de nosotros nunca ha construido un péndulo de Foucault. Buena parte de lo que sabemos depende del trabajo de otras personas. ¿Qué hace razonable esa confianza? Quien comunica un descubrimiento ha de explicar cómo ha obtenido sus resultados. Otros investigadores pueden revisar sus cálculos, repetir la experiencia en lugares distintos y comprobar si las diferencias observadas coinciden con las previstas. También pueden buscar pruebas del mismo fenómeno mediante procedimientos independientes.</p>
+<p>Una <strong>pseudociencia</strong> puede imitar el vocabulario de la ciencia y presentar numerosos testimonios favorables. Conviene preguntar qué ocurre con los casos desfavorables. Si alguien afirma que acierta sus predicciones cuando confiamos en él y que, cuando falla, se debe a nuestro escepticismo, siempre encontrará una manera de darse la razón. ¿Qué posibilidad tiene entonces de descubrir que se ha equivocado?</p>
+<p>La confianza que merece una explicación depende de la calidad y la variedad de las pruebas que ha superado. Por eso podemos estar muy seguros de que la Tierra gira y mantener dudas sobre la causa de la escasa asistencia a la biblioteca. En ambos casos podemos preguntarnos qué razones apoyan nuestra conclusión, qué otras explicaciones son posibles y qué nos haría cambiar de opinión. Aprender a distinguir cuánto permiten afirmar las pruebas es una de las principales aportaciones de la lógica a nuestra comprensión de la ciencia.</p>
+</section>
+</article></div>
+</main>
+<script>
+const enlaces=[...document.querySelectorAll('#indice a')],apartados=[...document.querySelectorAll('article>section')];
+function actualizar(){
+ if(!apartados.length)return;
+ const enlaceResumen=document.querySelector('a[href="#resumen"]');
+ const resumenActivo=location.hash==='#resumen';
+ if(enlaceResumen)resumenActivo?enlaceResumen.setAttribute('aria-current','location'):enlaceResumen.removeAttribute('aria-current');
+ let i=0;
+ apartados.forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ enlaces.forEach((a,j)=>!resumenActivo&&j===i?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+ document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
+}
+addEventListener('hashchange',actualizar);
+addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+let cerrados=[];
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+</script></body></html>
