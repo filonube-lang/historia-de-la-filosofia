@@ -1046,7 +1046,10 @@ def generar_esquemas_interactivos(mapas, prefijo="tema"):
         guardar(destino / f"{prefijo}-{n:02d}.html", plantilla.replace("{{FUENTE}}", datos))
 
 
-def construir_autores(cronologia, temas, pies):
+def construir_autores(cronologia, temas, pies, manual):
+    rotulos = {archivo: manual_capitulos.rotulo_manual(n, epoca)
+               for epoca, bloques in manual for _, capitulos in bloques
+               for n, _, archivo in capitulos if archivo}
     from html import escape
     enlaces = {}
     for autor in cronologia["autores"]:
@@ -1080,6 +1083,7 @@ def construir_autores(cronologia, temas, pies):
         exportar_autor(RAIZ / "apps" / "word" / archivo, nombre, pregunta, textos)
         marcas = {"PIE_MANUAL": pies.get(clave, ""), "WORD": archivo, "NOMBRE": escape(nombre), "PREGUNTA": f"<p>{escape(pregunta)}</p>" if pregunta else "",
                   "DESCRIPCION": (" " + escape(pregunta)) if pregunta else "", "FECHAS": fechas,
+                  "ROTULO_MANUAL": rotulos.get(clave, ""),
                   "RETRATO": autor["retrato"], "RELACIONADOS": "\n".join(relacionados),
                   "TEMA": str(autor["temas"][0])}
         if not escribir_app("autor.html", destino, datos, marcas):
@@ -1158,7 +1162,7 @@ def main():
         "topics": temas,
         "kinds": [{"id": "apunte", "singular": "Apuntes", "plural": "Apuntes"}],
         "vacio": "Todavía no hay apuntes publicados.",
-        "autores": construir_autores(cronologia, temas, pies),
+        "autores": construir_autores(cronologia, temas, pies, manual),
         "entries": apuntes,
         "tests": tests,
         **enlaces,

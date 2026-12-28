@@ -44,6 +44,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
 .back,small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
 .retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
 .retratos:has(span+span){flex-basis:32%}
@@ -75,7 +76,10 @@ details{background:#f4ecd9;margin:16px 0}
 #lectura ul{background:transparent;padding:0 0 0 .6em;margin:.6em 0}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
- .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
+ .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
+ .hero>div:last-child{flex:1;text-align:center}
+ .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
  .retratos{flex-basis:min(22%,146px)}
@@ -105,7 +109,7 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="redacciones.html">Redacción</a>
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/arendt.webp" alt="Hannah Arendt"></span></div><div><small>1906–1975</small><h1>Hannah Arendt</h1></div></div>
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/arendt.webp" alt="Hannah Arendt"></span></div><div><small>Capítulo 54 · IV. Filosofía contemporánea</small><h1>Hannah Arendt</h1><span class="fechas">1906–1975</span></div></div>
 <div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · Vida y obras</a><a href="#apartado-1">01 · El totalitarismo</a><a href="#apartado-2">02 · La condición humana</a><a href="#apartado-3">03 · La banalidad del mal</a><a href="#apartado-4">04 · Valoración e influencia</a></nav><a class="word" href="word/capitulo-54.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>Vida y obras</h2>
 <p><strong>Hannah Arendt</strong> nació en 1906 cerca de Hannover, en Alemania, en una familia judía. Estudió Filosofía en Marburgo con Heidegger, con quien tuvo una relación amorosa, y se doctoró en Heidelberg con Jaspers, que fue su amigo durante toda la vida. Su tesis trataba del amor en Agustín de Hipona.</p>
 <p>En 1933 fue detenida unos días por la policía nazi y huyó a París, donde ayudó a otros refugiados judíos. Los franceses la internaron en 1940 en el campo de Gurs, del que logró escapar, y al año siguiente llegó a Nueva York. Vivió como apátrida desde que Alemania le retiró la nacionalidad, en 1937, hasta que en 1951 obtuvo la estadounidense. Enseñó en varias universidades y murió en 1975.</p>

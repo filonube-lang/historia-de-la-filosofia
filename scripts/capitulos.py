@@ -5,6 +5,10 @@ import json
 import re
 
 
+def rotulo_manual(numero, epoca):
+    return escape(f"Capítulo {numero:02} · {epoca}")
+
+
 def pies_manual(epocas):
     publicados = [(n, titulo, archivo) for _, bloques in epocas
                   for _, capitulos in bloques for n, titulo, archivo in capitulos if archivo]
@@ -59,7 +63,7 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                         y, x = divmod(celda[0], 3)
                         estilo = f' style="width:300%;transform:translate({-x*100/3:.5f}%,{-y*100/3:.5f}%)"'
                     imagenes.append(f'<span><img src="{escape(src)}" alt="{escape(nombre)}"{estilo}></span>')
-                rotulo = portada.get("fechas", f"Capítulo {n:02} · {epoca}")
+                fechas = portada.get("fechas")
                 cuerpo, indice = [], []
                 en_lista = False
                 for linea in [*texto.splitlines(), ""]:
@@ -104,7 +108,8 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                     "PIE_MANUAL": pies.get(clave, ""),
                     "ROBOTS": "" if enlace else '<meta name="robots" content="noindex">',
                     "RETRATOS": "".join(imagenes) or f"<span>{n:02}</span>",
-                    "ROTULO": escape(rotulo),
+                    "ROTULO": rotulo_manual(n, epoca),
+                    "FECHAS": f'<span class="fechas">{escape(fechas)}</span>' if fechas else "",
                     "LECTURA": ('<div class="layout"><aside><small>En esta página</small>'
                                 '<nav id="indice" aria-label="Índice del capítulo">'
                                 + "".join(indice) + f'</nav>{apuntes}<a class="word" href="word/{clave}.docx" download>'

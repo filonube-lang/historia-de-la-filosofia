@@ -1,7 +1,5 @@
 # Platón
 
-¿Cómo construir una sociedad justa?
-
 ## La condena de Sócrates
 
 Platón nació hacia el 427 a. C. en el seno de una familia aristocrática ateniense. Todo parecía indicar que acabaría ocupando un cargo político en su ciudad. Durante su juventud vivió los desastres de la guerra del Peloponeso, que terminó en el 404 a. C. con la derrota de Atenas. A la guerra siguió el gobierno oligárquico de los Treinta Tiranos, del que formaban parte algunos de sus familiares.

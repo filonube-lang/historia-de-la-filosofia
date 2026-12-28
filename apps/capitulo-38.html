@@ -44,6 +44,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
 .back,small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
 .retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
 .retratos:has(span+span){flex-basis:32%}
@@ -75,7 +76,10 @@ details{background:#f4ecd9;margin:16px 0}
 #lectura ul{background:transparent;padding:0 0 0 .6em;margin:.6em 0}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
- .hero{padding:18px 4%;margin:12px 0 22px;gap:4%}
+ .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
+ .hero>div:last-child{flex:1;text-align:center}
+ .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
  .retratos{flex-basis:min(22%,146px)}
@@ -105,7 +109,7 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="redacciones.html">Redacción</a>
       <a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/sigmund-freud.webp" alt="Sigmund Freud"></span></div><div><small>1856–1939</small><h1>Freud y la sospecha</h1></div></div>
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/sigmund-freud.webp" alt="Sigmund Freud"></span></div><div><small>Capítulo 38 · IV. Filosofía contemporánea</small><h1>Freud y la sospecha</h1><span class="fechas">1856–1939</span></div></div>
 <div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">00 · Vida y obras</a><a href="#apartado-1">01 · El inconsciente</a><a href="#apartado-2">02 · La cultura y la religión</a><a href="#apartado-3">03 · Los maestros de la sospecha</a><a href="#apartado-4">04 · Importancia y límites</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-11">11 · Filosofía de la sospecha</a><a class="word" href="word/capitulo-38.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><small>Introducción</small><h2>Vida y obras</h2>
 <p><strong>Sigmund Freud</strong> (1856-1939) nació en Freiberg, una ciudad que hoy pertenece a la República Checa, y vivió en Viena desde niño. Era médico y se especializó en las enfermedades nerviosas. Al tratar a pacientes con síntomas que no tenían una causa física, como parálisis o cegueras, llegó a la conclusión de que procedían de recuerdos y deseos que ellos mismos ignoraban. De ese trabajo nació el <strong>psicoanálisis</strong>, que es a la vez un método de tratamiento y una teoría del ser humano.</p>
 <p>Entre sus obras destacan <strong><em>La interpretación de los sueños</em></strong> (1900), <em>El yo y el ello</em> (1923) y <strong><em>El malestar en la cultura</em></strong> (1930). Era de familia judía, y en 1938, cuando los nazis ocuparon Austria, se exilió en Londres, donde murió un año después.</p>
