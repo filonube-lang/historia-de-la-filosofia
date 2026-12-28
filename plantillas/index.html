@@ -52,7 +52,7 @@ small { position:static; display:block }
 .nav-links a[aria-current] { color:#f1ce96; font-weight:600 }
 .nav-links a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:5px }
 @media(max-width:680px){.nav-links a{font-size:.82rem;line-height:34px}.wrap{padding:18px 0 10px}}
-.exam-links { display:flex; flex-wrap:wrap; gap:4px 24px; margin-top:18px }
+.exam-links { display:flex; flex-wrap:wrap; justify-content:center; gap:4px 24px; margin-top:clamp(24px, 5vh, 40px) }
 .exam-links a { color:#486058; font-size:.875rem; padding:6px 0; text-decoration-color:#98a99e; text-underline-offset:4px }
 .exam-links a:is(:hover,:focus-visible) { color:#17372e; text-decoration-color:currentColor }
 </style>
