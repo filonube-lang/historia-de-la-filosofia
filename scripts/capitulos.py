@@ -12,6 +12,10 @@ def rotulo_manual(numero, epoca):
 def pies_manual(epocas):
     publicados = [(n, titulo, archivo) for _, bloques in epocas
                   for _, capitulos in bloques for n, titulo, archivo in capitulos if archivo]
+    return pies_lectura(publicados, "Capítulos del manual")
+
+
+def pies_lectura(publicados, etiqueta_nav):
     pies = {}
     for i, (_, _, archivo) in enumerate(publicados):
         enlaces = []
@@ -21,7 +25,7 @@ def pies_manual(epocas):
                 enlaces.append(f'<a rel="{rel}" href="{escape(destino)}.html">'
                                f'<span>{etiqueta}</span>{n}. {escape(titulo)}</a>')
         if enlaces:
-            pies[archivo] = '<nav class="pie-manual" aria-label="Capítulos del manual">' + "".join(enlaces) + "</nav>"
+            pies[archivo] = f'<nav class="pie-manual" aria-label="{escape(etiqueta_nav)}">' + "".join(enlaces) + "</nav>"
     return pies
 
 

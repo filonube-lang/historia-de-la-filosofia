@@ -123,6 +123,26 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
+main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px) 48px}
+.hero{margin:12px 0 24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;overflow-wrap:anywhere}
+.layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
+article{max-width:840px}
+aside .destacado{margin:6px 0;background:var(--soft);padding:9px 10px}
+.destacado:hover{text-decoration:underline}
+@media(max-width:760px){
+ main{padding:10px 16px 36px}
+ .hero h1{font-size:clamp(1.7rem,8vw,2.6rem)}
+ #indice{display:flex;overflow:auto;white-space:nowrap}
+}
+@media print{main{padding:0}}
+.pie-manual{display:flex;gap:24px;margin-top:28px;padding-top:12px;border-top:1px solid #cedbd3}
+.pie-manual a{max-width:48%;padding:8px 0;color:var(--green);font:600 .94rem/1.45 "Segoe UI",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.pie-manual span{display:block;font-size:.81rem;font-weight:400;margin-bottom:3px}
+.pie-manual a[rel=next]{margin-left:auto;text-align:right}
+.pie-manual a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
+@media print{.pie-manual{display:none}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -141,15 +161,17 @@ main#contenido-principal:focus { outline:none; }
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong><span></span>Problemas de <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Apuntes</a><a class="action" href="problemas-comentario.html#unidad-3">Comentario</a><a class="action" href="problemas-vocabulario.html#unidad-3">Vocabulario</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1">
-<p class="unidad">Unidad 3</p>
-<h1>Lógica y filosofía de la ciencia</h1>
-<div class="layout"><aside>
+<div class="hero"><p class="unidad">Unidad 3</p><h1>Lógica y filosofía de la ciencia</h1></div><div class="layout"><aside>
 <p>En esta unidad</p>
 <nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Por qué confiamos en la ciencia?</a><a href="#apartado-2">2. Las cosmovisiones científicas</a><a href="#apartado-3">3. La lógica y la argumentación</a><a href="#apartado-4">4. El método científico</a><a href="#apartado-5">5. ¿Qué razones tenemos para confiar en la ciencia?</a></nav>
-<div class="recursos" role="group" aria-label="Recursos de la unidad"><a aria-disabled="true">Resumen →</a><a aria-disabled="true">Esquemas →</a><a aria-disabled="true">Test de autoevaluación →</a><div id="notas"></div><a href="word/problemas-03.docx" download="Problemas-filosoficos-unidad-03.docx">Descargar unidad 3 en Word ↓</a></div>
+<div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="#resumen">Resumen →</a><a href="problemas-03-esquemas.html#presentacion">Presentación →</a><a href="problemas-03-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div><a class="destacado" href="word/problemas-03.docx" download="Problemas-filosoficos-unidad-03.docx">Descargar unidad 3 en Word ↓</a></div>
 </aside>
 <article>
-<section id="apartado-1">
+<div id="resumen"><p>Desde el patio vemos al Sol recorrer el cielo. Para explicar esa apariencia podemos imaginar que el Sol se mueve alrededor de la Tierra o que la Tierra gira sobre su eje. La <strong>filosofía de la ciencia</strong> pregunta cómo decidir entre explicaciones que coinciden en algunas predicciones. La respuesta depende del tipo de problema. Una demostración geométrica exige razones distintas de las que permiten determinar el movimiento de un planeta. Las <strong>ciencias formales</strong> demuestran conclusiones a partir de premisas mediante reglas lógicas. Las <strong>ciencias empíricas</strong> contrastan sus explicaciones con observaciones o experimentos.</p>
+<p>Una <strong>cosmovisión</strong> reúne ideas sobre la estructura del universo y las leyes que lo rigen. Aristóteles distinguía el mundo terrestre, sometido a cambios, del cielo, donde los astros describían movimientos circulares uniformes. Copérnico atribuyó a la Tierra una rotación diaria y una vuelta anual alrededor del Sol. Tycho Brahe conservó la Tierra inmóvil y situó a los demás planetas en órbita alrededor del Sol. Las fases de Venus observadas por Galileo eran compatibles con ambas propuestas. <strong>Newton</strong> explicó con la misma ley la caída de los cuerpos y las órbitas. La <strong>relatividad</strong> revisó las ideas de espacio, tiempo y gravedad. La física cuántica introdujo límites a la predicción de resultados individuales.</p>
+<p>Una proposición afirma algo que puede ser verdadero o falso. En un <strong>argumento</strong>, unas proposiciones sirven de razones para aceptar otra. Para comprobar la validez de una deducción intentamos imaginar una situación en la que las premisas sean verdaderas y la conclusión falsa. Si encontramos un solo caso así, hemos probado que la forma del razonamiento permite equivocarse aunque se parta de verdades. La <strong>validez</strong> depende de la relación entre premisas y conclusión. Las tablas de verdad permiten detectar fallos formales. Otras falacias requieren examinar el contexto. El sesgo de confirmación afecta a cómo seleccionamos las pruebas.</p>
+<p>Una profesora sospecha que el cierre temprano explica la escasa asistencia a la biblioteca. De esa hipótesis deduce una predicción y amplía el horario para contrastarla. Si aumenta la asistencia, todavía hay que averiguar si se acercaban los exámenes. Una hipótesis gana apoyo cuando supera pruebas capaces de ponerla en dificultades y cuando se descartan otras explicaciones del resultado. <strong>Hume</strong> cuestiona el paso de casos observados a una ley universal. <strong>Popper</strong> exige predicciones que puedan fallar. <strong>Kuhn</strong> estudia cómo las comunidades científicas trabajan dentro de paradigmas y en qué condiciones los cambian.</p>
+<p>Podemos ver girar el cielo y aceptar que la Tierra rota porque disponemos de pruebas independientes, como el péndulo de Foucault. La mayoría de nosotros conoce esas pruebas gracias al trabajo de otras personas. Para valorar su testimonio importa saber cómo obtuvieron los datos, si otros equipos pueden revisarlos y qué hacen cuando aparecen resultados adversos. Estas preguntas también nos ayudan a valorar las afirmaciones que circulan fuera del aula. La confianza en la ciencia se apoya en <strong>pruebas independientes</strong>, métodos públicos y crítica. Una pseudociencia puede imitar el lenguaje científico mientras evita las pruebas que podrían revelar un error.</p><a class="enlace" href="#apartado-1">← Volver a la unidad</a></div><section id="apartado-1">
 <h2>1. ¿Por qué confiamos en la ciencia?</h2>
 <p>Si salimos al patio a primera hora de la mañana y volvemos a salir a mediodía, comprobaremos que el Sol ha cambiado de posición. En cambio, por mucho que nos fijemos en el suelo que pisamos, difícilmente advertiremos que la Tierra se mueve. ¿Por qué estamos tan seguros de que es la Tierra la que gira sobre sí misma? ¿Sabríamos dar alguna razón, aparte de que así nos lo han enseñado?</p>
 <p>Durante siglos, quienes se dedicaron a estudiar el cielo defendieron que la Tierra permanecía inmóvil en el centro del universo. Conocían los movimientos de los astros mucho mejor que la mayoría de nosotros y eran capaces de predecir eclipses. Si pudieron equivocarse en una cuestión tan importante, ¿qué razones tenemos para confiar en lo que nos dicen los científicos actuales?</p>
@@ -159,6 +181,7 @@ main#contenido-principal:focus { outline:none; }
 <p>Las <strong>ciencias formales</strong>, como la lógica y las matemáticas, estudian las relaciones que se establecen entre determinados elementos de acuerdo con unas reglas. Una demostración permite averiguar qué conclusiones se siguen necesariamente de los principios que hemos aceptado. Ahora bien, ¿cómo podemos saber si la geometría que hemos estudiado describe adecuadamente el espacio físico? Para responder a esta pregunta tendremos que hacer mediciones.</p>
 <p>Las <strong>ciencias empíricas</strong> estudian hechos y han de contrastar sus explicaciones con la experiencia. Entre ellas distinguimos las <strong>ciencias naturales</strong>, como la física y la biología, y las <strong>ciencias sociales</strong>, como la sociología y la economía. Un mismo acontecimiento puede interesar a unas y a otras. Durante una sequía, un meteorólogo puede investigar por qué han disminuido las precipitaciones y un economista estudiar por qué la escasez de agua ha afectado más a unas explotaciones agrícolas que a otras.</p>
 <p>¿Cómo se lleva a cabo esa contrastación? Al estudiar el cielo, los astrónomos se encuentran con una dificultad. Pueden observar los planetas, pero difícilmente pueden modificar sus órbitas para comprobar qué sucedería. ¿Cómo llegaron a averiguar que la Tierra era uno de ellos?</p>
+<details><summary>1. ¿Por qué confiamos en la ciencia?</summary><p>Las <strong>ciencias formales</strong> demuestran conclusiones a partir de premisas mediante reglas lógicas. Las <strong>ciencias empíricas</strong> contrastan sus explicaciones con observaciones o experimentos.</p></details>
 </section>
 <section id="apartado-2">
 <h2>2. Las cosmovisiones científicas</h2>
@@ -181,6 +204,7 @@ main#contenido-principal:focus { outline:none; }
 <p>La relatividad general ofreció también una nueva explicación de la gravedad. La presencia de materia y energía modifica la geometría del espacio-tiempo y esa geometría condiciona la trayectoria de los cuerpos y de la luz. ¿Debemos abandonar entonces los cálculos de Newton? Para averiguar cuánto tardará en caer una piedra desde una torre, sus resultados siguen siendo extraordinariamente precisos. Hoy podemos explicar además en qué condiciones dejarán de serlo.</p>
 <p>Por su parte, la <strong>mecánica cuántica</strong> obligó a revisar el ideal de predicción de la física clásica. Podemos calcular la probabilidad de que un núcleo radiactivo se desintegre durante la próxima hora, aunque la teoría no nos permite indicar el instante exacto en que lo hará. Cuando estudiamos una muestra con muchísimos núcleos del mismo tipo, podemos predecir con gran precisión qué proporción se habrá desintegrado al cabo de cierto tiempo.</p>
 <p>Si dos teorías distintas pueden acertar una misma predicción y una teoría que hemos corregido sigue resultándonos útil, ¿qué podemos concluir cuando un cálculo coincide con lo que observamos? Para responder conviene estudiar primero en qué consiste razonar correctamente.</p>
+<details><summary>2. Las cosmovisiones científicas</summary><p><strong>Newton</strong> explicó con la misma ley la caída de los cuerpos y las órbitas. La <strong>relatividad</strong> revisó las ideas de espacio, tiempo y gravedad. La física cuántica introdujo límites a la predicción de resultados individuales.</p></details>
 </section>
 <section id="apartado-3">
 <h2>3. La lógica y la argumentación</h2>
@@ -202,6 +226,7 @@ main#contenido-principal:focus { outline:none; }
 <p>¿Y si sabemos que la sala está disponible? Concluir que la biblioteca está abierta sería cometer una <strong>falacia formal</strong> llamada afirmación del consecuente. La tercera fila de la tabla nos muestra por qué. La sala puede estar disponible con la biblioteca cerrada. Del mismo modo, si el modelo de Copérnico es correcto, Venus debe presentar todas sus fases. Que las presente tampoco nos autoriza a concluir que ese modelo sea el único correcto.</p>
 <p>En las <strong>falacias informales</strong> tenemos que atender al contenido y al contexto de la discusión. Si descalificamos la propuesta de ampliar el horario porque quien la defiende suele llegar tarde, atacamos a la persona y dejamos sin examinar sus razones. Si afirmamos que solo cabe ampliar el horario o cerrar la biblioteca, planteamos un falso dilema.</p>
 <p>A veces somos nosotros mismos quienes seleccionamos mal las pruebas. Si estamos a favor de ampliar el horario, quizá recordemos con facilidad los días en que faltaban asientos y olvidemos aquellos en que la sala estaba casi vacía. Este <strong>sesgo de confirmación</strong> ayuda a entender por qué conviene decidir de antemano qué datos recogeremos para poner a prueba una hipótesis.</p>
+<details><summary>3. La lógica y la argumentación</summary><p>La <strong>validez</strong> depende de la relación entre premisas y conclusión. Las tablas de verdad permiten detectar fallos formales. Otras falacias requieren examinar el contexto. El sesgo de confirmación afecta a cómo seleccionamos las pruebas.</p></details>
 </section>
 <section id="apartado-4">
 <h2>4. El método científico</h2>
@@ -216,6 +241,7 @@ main#contenido-principal:focus { outline:none; }
 <h3>Kuhn y las revoluciones científicas</h3>
 <p>Al estudiar la historia de la ciencia, <strong>Thomas Kuhn</strong> observó que los científicos suelen compartir durante largos periodos una serie de supuestos, técnicas y ejemplos de problemas bien resueltos que orientan su investigación. Kuhn utilizó el término <strong>paradigma</strong> para referirse a ese marco compartido. Durante la <strong>ciencia normal</strong>, los investigadores aprenden a resolver nuevos problemas siguiendo esos ejemplos.</p>
 <p>Cuando un resultado se resiste a la explicación esperada, aparece una <strong>anomalía</strong>. Lo habitual es revisar los cálculos, los instrumentos o alguna hipótesis particular. Si ciertas dificultades persisten y afectan a cuestiones fundamentales, puede abrirse una crisis. Cuando otro paradigma acaba sustituyendo al anterior se produce una <strong>revolución científica</strong>. Pensemos en lo que supuso considerar la Tierra un planeta. Desde ese momento había que explicar por qué quienes vivimos sobre un cuerpo en movimiento tenemos la impresión de permanecer quietos.</p>
+<details><summary>4. El método científico</summary><p><strong>Hume</strong> cuestiona el paso de casos observados a una ley universal. <strong>Popper</strong> exige predicciones que puedan fallar. <strong>Kuhn</strong> estudia cómo las comunidades científicas trabajan dentro de paradigmas y en qué condiciones los cambian.</p></details>
 </section>
 <section id="apartado-5">
 <h2>5. ¿Qué razones tenemos para confiar en la ciencia?</h2>
@@ -223,8 +249,133 @@ main#contenido-principal:focus { outline:none; }
 <p>La mayoría de nosotros nunca ha construido un péndulo de Foucault. Buena parte de lo que sabemos depende del trabajo de otras personas. ¿Qué hace razonable esa confianza? Quien comunica un descubrimiento ha de explicar cómo ha obtenido sus resultados. Otros investigadores pueden revisar sus cálculos, repetir la experiencia en lugares distintos y comprobar si las diferencias observadas coinciden con las previstas. También pueden buscar pruebas del mismo fenómeno mediante procedimientos independientes.</p>
 <p>Una <strong>pseudociencia</strong> puede imitar el vocabulario de la ciencia y presentar numerosos testimonios favorables. Conviene preguntar qué ocurre con los casos desfavorables. Si alguien afirma que acierta sus predicciones cuando confiamos en él y que, cuando falla, se debe a nuestro escepticismo, siempre encontrará una manera de darse la razón. ¿Qué posibilidad tiene entonces de descubrir que se ha equivocado?</p>
 <p>La confianza que merece una explicación depende de la calidad y la variedad de las pruebas que ha superado. Por eso podemos estar muy seguros de que la Tierra gira y mantener dudas sobre la causa de la escasa asistencia a la biblioteca. En ambos casos podemos preguntarnos qué razones apoyan nuestra conclusión, qué otras explicaciones son posibles y qué nos haría cambiar de opinión. Aprender a distinguir cuánto permiten afirmar las pruebas es una de las principales aportaciones de la lógica a nuestra comprensión de la ciencia.</p>
+<details><summary>5. ¿Qué razones tenemos para confiar en la ciencia?</summary><p>La confianza en la ciencia se apoya en <strong>pruebas independientes</strong>, métodos públicos y crítica. Una pseudociencia puede imitar el lenguaje científico mientras evita las pruebas que podrían revelar un error.</p></details>
 </section>
-</article></div>
+</article>
+<section hidden id="quiz" aria-label="Test de autoevaluación"></section>
+<script id="test-datos" type="application/json">{"unidad":3,"preguntas":[{"q":"¿Qué cuestión corresponde a la filosofía de la ciencia?","o":["¿A qué hora sale hoy el Sol?","¿Qué diámetro tiene Venus?","¿Qué prueba permite elegir entre dos teorías?","¿Cuántas lunas tiene Marte?"],"a":2,"e":"Preguntar cómo se justifican las explicaciones es examinar los fundamentos de la investigación científica."},{"q":"¿Qué permitiría establecer una propiedad de todos los triángulos euclídeos?","o":["Medir cien triángulos","Una demostración a partir de principios geométricos","Dibujar uno de cada tamaño conocido","Calcular la media de muchas mediciones"],"a":1,"e":"Una demostración establece por qué la propiedad se sigue de los principios para cualquier caso."},{"q":"¿Qué exige una explicación empírica además de coherencia lógica?","o":["Deducirla de definiciones únicamente","Obtener el acuerdo de todo el mundo","Evitar las predicciones arriesgadas","Contrastar sus consecuencias con los hechos"],"a":3,"e":"Una explicación coherente puede fallar al compararla con observaciones."},{"q":"¿Qué es una cosmovisión científica?","o":["Un registro de las observaciones de una noche","Una imagen de conjunto del universo y sus leyes","Una técnica para medir distancias","Una regla para deducir conclusiones"],"a":1,"e":"Una cosmovisión relaciona ideas sobre la estructura del universo y el comportamiento de sus componentes."},{"q":"¿Qué caracteriza al cielo en la física de Aristóteles?","o":["La caída natural hacia el centro de los cuatro elementos","La generación continua de nuevos astros","Los movimientos circulares uniformes","Las órbitas elípticas alrededor del Sol"],"a":2,"e":"Aristóteles distingue el cielo de éter del mundo sublunar sujeto a generación y corrupción."},{"q":"¿Cómo explica Copérnico el recorrido diario aparente del Sol?","o":["Por la rotación terrestre","Por la traslación anual de la Tierra","Por la órbita de Venus","Por la variación de la distancia a las estrellas"],"a":0,"e":"Al girar sobre su eje, la Tierra cambia la orientación del observador respecto al cielo."},{"q":"¿Por qué resultaba difícil observar la paralaje de las estrellas?","o":["Por su enorme distancia","Porque la Tierra no gira sobre su eje","Porque Venus atraviesa todas sus fases","Por la forma esférica de la Tierra"],"a":0,"e":"La misma separación entre dos puntos de observación produce un desplazamiento aparente menor en objetos lejanos."},{"q":"¿Qué compartían Copérnico y Tycho Brahe?","o":["La Tierra gira alrededor del Sol.","La Tierra permanece inmóvil.","Venus gira alrededor del Sol.","El Sol gira alrededor de Venus."],"a":2,"e":"Sus modelos diferían acerca de la Tierra, pero coincidían en la relación entre Venus y el Sol."},{"q":"¿Qué permitía descartar la observación de Venus casi completamente iluminado?","o":["El modelo de Tycho Brahe","La disposición tradicional de Ptolomeo","La propuesta de Copérnico","Cualquier modelo con la Tierra inmóvil"],"a":1,"e":"El sistema de Tycho mantenía la Tierra inmóvil y permitía esas fases. La disposición tradicional de Ptolomeo las impedía."},{"q":"¿Qué unificó Newton con la gravitación universal?","o":["La lógica y la geometría","El calor y el color","La rotación terrestre y la luz como fenómenos idénticos","La caída terrestre y el movimiento orbital"],"a":3,"e":"Una misma ley explica la atracción entre cuerpos terrestres y celestes."},{"q":"¿Qué cambio introdujo la relatividad general?","o":["Recuperó las esferas de éter.","Relacionó la gravedad con la geometría del espacio-tiempo.","Estableció un tiempo absoluto para todos.","Negó que pudiera medirse el movimiento."],"a":1,"e":"La distribución de materia y energía influye en la geometría del espacio-tiempo."},{"q":"¿Qué permite la mecánica cuántica ante varios resultados posibles?","o":["Calcular probabilidades de los resultados","Predecir siempre el resultado individual exacto","Descartar toda regularidad matemática","Determinar el resultado por mayoría de observadores"],"a":0,"e":"Puede haber predicciones probabilísticas precisas aunque un resultado individual sea incierto."},{"q":"¿Cuál de estas expresiones formula una proposición?","o":["¿Está abierta la biblioteca?","Abre la puerta.","¡Ojalá haya sitio!","La biblioteca abre a las ocho."],"a":3,"e":"La primera clase de enunciado afirma algo que puede comprobarse como verdadero o falso."},{"q":"«Hoy es festivo y los festivos cerramos. Por eso hoy cerramos». ¿Cuál es la conclusión?","o":["Hoy es festivo.","Los festivos cerramos.","Hoy cerramos.","Todos los días son festivos."],"a":2,"e":"La conclusión es lo que se pretende justificar mediante las otras afirmaciones."},{"q":"¿Qué basta para demostrar que una deducción es inválida?","o":["Una premisa falsa en el ejemplo real","Una conclusión verdadera","Un caso con todas las proposiciones falsas","Un caso con premisas verdaderas y conclusión falsa"],"a":3,"e":"Un solo contraejemplo muestra que la forma permite pasar de verdades a una falsedad."},{"q":"¿Puede una deducción válida tener una conclusión falsa?","o":["Sí, aunque todas sus premisas sean verdaderas.","Solo si no tiene premisas.","Sí, si alguna premisa es falsa.","Nunca, porque la validez garantiza la verdad absoluta."],"a":2,"e":"La validez garantiza una conclusión verdadera cuando todas las premisas son verdaderas."},{"q":"Si p es verdadera y q es falsa, ¿cuál es verdadera?","o":["p ∨ q","p ∧ q","¬p","p → q"],"a":0,"e":"La disyunción inclusiva solo exige que al menos una proposición sea verdadera."},{"q":"¿Cuándo es falsa la proposición p → q?","o":["Cuando ambas son verdaderas","Cuando p es verdadera y q falsa","Cuando ambas son falsas","Cuando p es falsa y q verdadera"],"a":1,"e":"El condicional se incumple si ocurre lo anunciado como condición y falta la consecuencia."},{"q":"Si p → q y sabemos que p, ¿qué conclusión autoriza el modus ponens?","o":["q","¬q","¬p","p ∧ ¬q"],"a":0,"e":"Al cumplirse el antecedente podemos afirmar el consecuente."},{"q":"Si abre la biblioteca, la sala está disponible. Hay sitio en la sala y deduzco que la biblioteca ha abierto. ¿Qué fallo cometo?","o":["Negar el consecuente","Afirmar el consecuente","Aplicar el modus ponens","Confundir una orden con una pregunta"],"a":1,"e":"Podría haber otra entrada a la sala. Su disponibilidad no garantiza que la biblioteca haya abierto."},{"q":"¿Qué ocurre si rechazo una propuesta solo porque me cae mal quien la hace?","o":["Refuto la propuesta por observación.","Identifico una contradicción formal.","Descalifico a la persona sin examinar sus razones.","Demuestro que la conclusión es falsa."],"a":2,"e":"Una valoración personal irrelevante para el argumento deja sus premisas sin examinar."},{"q":"¿Qué conducta ilustra el sesgo de confirmación?","o":["Registrar cada día con el mismo criterio","Buscar datos que contradigan mi idea","Publicar los resultados desfavorables","Anotar solo los días que apoyan mi propuesta"],"a":3,"e":"Seleccionar los casos favorables distorsiona el conjunto de pruebas."},{"q":"Si el cierre temprano explica la baja asistencia, ¿qué predicción permite contrastarlo?","o":["La biblioteca es un servicio importante.","La asistencia de ayer fue baja.","Al retrasar el cierre deberían acudir más alumnos.","El horario debe ser justo."],"a":2,"e":"La predicción concreta qué cambio observable esperamos si la hipótesis es correcta."},{"q":"Se amplía el horario justo antes de los exámenes. ¿Qué conviene hacer para evaluar su efecto?","o":["Comparar periodos con una presión de exámenes semejante","Atribuir todo el aumento al horario","Contar solo los días de mayor asistencia","Preguntar solo a quienes pidieron el cambio"],"a":0,"e":"La proximidad de los exámenes también podría aumentar las visitas."},{"q":"¿Qué problema plantea Hume a la inducción?","o":["Ningún hecho pasado puede recordarse.","Todas las generalizaciones son falsas.","Las deducciones dependen siempre del azar.","Lo observado no garantiza lógicamente los casos futuros."],"a":3,"e":"Es posible imaginar sin contradicción que el próximo caso difiera de los anteriores."},{"q":"¿Cuál de estas afirmaciones es falsable en el sentido de Popper?","o":["Mañana habrá visitas o no las habrá.","Todos los martes lectivos hay más de diez visitas.","Ocurra lo que ocurra, mi teoría acertará.","Una fuerza imposible de detectar guía cada visita."],"a":1,"e":"Un martes lectivo con diez visitas o menos contradice la predicción."},{"q":"¿Qué significa que una teoría supere una prueba rigurosa según Popper?","o":["Queda verificada para todos los casos futuros.","Queda corroborada provisionalmente.","Deja de ser falsable.","Ya no admite pruebas nuevas."],"a":1,"e":"Superar un intento de refutación aporta apoyo sin garantizar el éxito en pruebas futuras."},{"q":"¿Qué hacen los científicos durante la ciencia normal según Kuhn?","o":["Reemplazan sus fundamentos en cada experimento.","Evitan cualquier comparación con los hechos.","Investigan sin modelos de referencia.","Resuelven problemas dentro de un paradigma compartido."],"a":3,"e":"El paradigma proporciona problemas, métodos y ejemplos de solución."},{"q":"¿Qué puede desencadenar una crisis científica según Kuhn?","o":["La persistencia de anomalías importantes","Cada error aislado de medición","La repetición de resultados previstos","El acuerdo sobre una solución conocida"],"a":0,"e":"Muchas anomalías se investigan dentro del paradigma. Algunas dificultades persistentes ponen en cuestión sus fundamentos."},{"q":"¿Qué ayuda a distinguir una investigación fiable de una colección de testimonios favorables?","o":["Emplear palabras técnicas","Mostrar solo los éxitos más llamativos","Poder revisar los métodos y los intentos fallidos","Prometer resultados imposibles de comprobar"],"a":2,"e":"El registro completo permite evaluar los errores y comprobar si los aciertos superan lo que cabría esperar."}]}</script>
+<script>
+// Test de autoevaluación de las unidades de 1.º. Se abre con #test dentro de la misma página.
+(() => {
+  const {unidad, preguntas} = JSON.parse(document.getElementById('test-datos').textContent);
+  const quiz = document.getElementById('quiz'), articulo = document.querySelector('article');
+  const notas = document.getElementById('notas'), enlace = document.getElementById('test-link');
+  const clave = 'problemas-filosoficos/tests/v1/' + unidad;
+  let lectura = 0;
+
+  function nodo(tag, texto = '', clase = '') {
+    const e = document.createElement(tag);
+    e.textContent = texto;
+    if (clase) e.className = clase;
+    if (tag === 'button') e.type = 'button';
+    return e;
+  }
+  function barajar(lista) {
+    const copia = [...lista];
+    for (let i = copia.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copia[i], copia[j]] = [copia[j], copia[i]];
+    }
+    return copia;
+  }
+  function leerNota() {
+    try {
+      const n = JSON.parse(localStorage.getItem(clave));
+      if (Number.isInteger(n?.count) && n.count > 0 && [n.last, n.best, n.date].every(Number.isFinite)) return n;
+    } catch {}
+    return null;
+  }
+  const decimal = x => x.toLocaleString('es-ES', {maximumFractionDigits:1}) + '/10';
+  function mostrarNotas() {
+    notas.replaceChildren();
+    const n = leerNota();
+    if (!n) return;
+    const borrar = nodo('button', 'Borrar resultados', 'enlace');
+    borrar.onclick = () => {
+      if (!confirm('¿Borrar los resultados del test de la unidad ' + unidad + ' en este navegador?')) return;
+      try { localStorage.removeItem(clave); mostrarNotas(); enlace.focus(); }
+      catch { borrar.textContent = 'No se han podido borrar los resultados'; }
+    };
+    notas.append(nodo('div', 'Último intento: ' + decimal(n.last) + ' · ' + new Date(n.date).toLocaleDateString('es-ES')),
+      nodo('div', 'Mejor nota: ' + decimal(n.best) + ' · ' + n.count + (n.count === 1 ? ' intento' : ' intentos')), borrar);
+  }
+  function empezar() {
+    const items = barajar(preguntas), respuestas = [];
+    const barra = nodo('div', '', 'barra'), volver = nodo('button', '← Volver a la unidad', 'enlace');
+    volver.onclick = cerrar;
+    barra.append(nodo('strong', 'Test de autoevaluación'), volver);
+    const cuenta = nodo('p', '', 'cuenta'), avance = nodo('progress'), panel = nodo('div');
+    avance.max = 1;
+    avance.setAttribute('aria-label', 'Preguntas respondidas');
+    quiz.replaceChildren(barra, cuenta, avance, panel);
+    function mostrar(titulo, ...hijos) {
+      const h = nodo('h2', titulo);
+      h.tabIndex = -1;
+      panel.replaceChildren(h, ...hijos);
+      h.focus({preventScroll:true});
+      if (innerWidth <= 760) quiz.scrollIntoView(); else scrollTo(0, 0);
+    }
+    function siguiente() {
+      const i = respuestas.length, item = items[i];
+      if (!item) return resultados();
+      cuenta.textContent = 'Pregunta ' + (i + 1) + ' de ' + items.length;
+      avance.value = i / items.length;
+      const opciones = nodo('div', '', 'opciones');
+      barajar(item.o.map((_, k) => k)).forEach((k, j) => {
+        const b = nodo('button');
+        b.append(nodo('span', 'ABCD'[j]), nodo('span', item.o[k]));
+        b.onclick = () => { if (respuestas.length === i) { respuestas.push(k); siguiente(); } };
+        opciones.append(b);
+      });
+      mostrar(item.q, opciones);
+    }
+    function resultados() {
+      const aciertos = items.filter((x, i) => respuestas[i] === x.a).length, nota = 10 * aciertos / items.length;
+      const previa = leerNota();
+      let aviso = '';
+      try {
+        localStorage.setItem(clave, JSON.stringify({last:nota, best:Math.max(nota, previa?.best ?? 0),
+          count:(previa?.count ?? 0) + 1, date:Date.now()}));
+      } catch { aviso = 'No se ha podido guardar la nota en este navegador.'; }
+      mostrarNotas();
+      cuenta.textContent = 'Resultados del test';
+      avance.value = 1;
+      const repetir = nodo('button', 'Repetir test', 'enlace');
+      repetir.onclick = empezar;
+      const revision = items.map((x, i) => {
+        const bien = respuestas[i] === x.a, ficha = nodo('div', '', bien ? 'revision' : 'revision error');
+        ficha.append(nodo('strong', (i + 1) + (bien ? '. Acierto' : '. Error')), nodo('h3', x.q),
+          nodo('p', 'Tu respuesta: ' + x.o[respuestas[i]]));
+        if (!bien) ficha.append(nodo('p', 'Respuesta correcta: ' + x.o[x.a]));
+        if (x.e) ficha.append(nodo('p', x.e));
+        return ficha;
+      });
+      mostrar(aciertos + ' de ' + items.length + ' aciertos · ' + nota.toLocaleString('es-ES', {minimumFractionDigits:1}) + ' / 10',
+        ...(aviso ? [nodo('p', aviso)] : []), repetir, ...revision);
+    }
+    siguiente();
+  }
+  function cerrar() {
+    history.replaceState(null, '', location.pathname);
+    segunDireccion();
+    scrollTo(0, lectura);
+    enlace.focus({preventScroll:true});
+  }
+  function segunDireccion() {
+    const abierto = location.hash === '#test';
+    if (abierto === !quiz.hidden) return;
+    quiz.hidden = !abierto;
+    articulo.hidden = abierto;
+    if (abierto) empezar();
+    else if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+  }
+  enlace.addEventListener('click', () => { if (quiz.hidden) lectura = scrollY; });
+  addEventListener('hashchange', segunDireccion);
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !quiz.hidden) cerrar(); });
+  mostrarNotas();
+  segunDireccion();
+})();
+</script></div><nav class="pie-manual" aria-label="Unidades de Problemas filosóficos"><a rel="prev" href="problemas-02.html"><span>← Anterior</span>2. Metafísica y epistemología</a><a rel="next" href="problemas-04.html"><span>Siguiente →</span>4. Antropología</a></nav>
 </main>
 <script>
 const enlaces=[...document.querySelectorAll('#indice a')],apartados=[...document.querySelectorAll('article>section')];

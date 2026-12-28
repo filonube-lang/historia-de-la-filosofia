@@ -1,0 +1,85 @@
+# Metafísica y epistemología
+## 1. Los presocráticos y el problema de la realidad
+- El principio de la naturaleza
+  - Tales y el agua
+  - Anaximandro y lo indeterminado
+  - Anaxímenes y el aire
+  - Pitagóricos y proporciones
+- Orden y devenir
+  - Heráclito y el orden del cambio
+  - Parménides y la imposibilidad del no ser
+- Pluralistas
+  - Empédocles y las cuatro raíces
+  - Anaxágoras y el entendimiento ordenador
+  - Demócrito y el movimiento de los átomos en el vacío
+## 2. Platón y el conocimiento de las Ideas
+- Mundo sensible
+  - Cosas particulares y cambiantes
+  - Opinión basada en los sentidos
+- Mundo inteligible
+  - Ideas universales y estables
+  - Conocimiento racional de las esencias
+- Idea de Bien
+  - El sol hace visibles las cosas
+  - El Bien hace inteligibles las Ideas
+## 3. Aristóteles y la realidad de las cosas concretas
+- Sustancia y accidentes
+  - Individuo concreto y propiedades variables
+  - Materia y forma
+- Cuatro causas
+  - Material y formal
+  - Eficiente y final
+- Potencia y acto
+  - Posibilidades de cada ser
+  - Realización de una posibilidad
+- Abstracción
+  - Percepción de individuos
+  - Conocimiento de lo universal
+## 4. La creación y el conocimiento de la verdad en la filosofía medieval
+- Creación
+  - El artesano transforma materiales
+  - La materia también depende del creador
+- Agustín e iluminación
+  - Mente cambiante
+  - Verdades eternas
+- Tomás y la contingencia
+  - Esencia y existencia
+  - Seres contingentes y ser necesario
+## 5. El racionalismo y el empirismo
+- Duda metódica
+  - Hipótesis del genio maligno
+  - Certeza de existir mientras pienso
+- Sustancias
+  - Descartes y la distinción de mente y cuerpo
+  - Spinoza y la sustancia única
+  - Leibniz y las mónadas
+- Locke y Berkeley
+  - Locke y las ideas de sensación y reflexión
+  - Berkeley y la crítica del soporte material
+- Impresiones e ideas
+  - Vivacidad de la percepción presente
+  - Recuerdo menos intenso
+  - Relaciones de ideas y cuestiones de hecho
+- Hume y la causalidad
+  - Sucesión repetida
+  - Expectativa por costumbre
+## 6. Kant y los límites del conocimiento
+- Giro copernicano
+  - El sujeto aporta condiciones del conocer
+  - Espacio y tiempo
+- Categorías
+  - Causalidad como regla del entendimiento
+  - Orden objetivo de los sucesos
+- Límites de la razón
+  - Fenómeno y cosa en sí
+  - Antinomias de la razón
+## 7. Nietzsche y la crítica a la idea de un mundo verdadero
+- Formación de conceptos
+  - Diferencias entre hojas
+  - Selección de rasgos comunes
+- Crítica a Platón
+  - Preferencia platónica por lo estable
+  - Nietzsche y la reivindicación del devenir
+- Perspectivismo
+  - Interpretación situada
+  - Comparación de puntos de vista

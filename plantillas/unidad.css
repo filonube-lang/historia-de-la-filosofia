@@ -1,0 +1,13 @@
+main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px) 48px}
+.hero{margin:12px 0 24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;overflow-wrap:anywhere}
+.layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
+article{max-width:840px}
+aside .destacado{margin:6px 0;background:var(--soft);padding:9px 10px}
+.destacado:hover{text-decoration:underline}
+@media(max-width:760px){
+ main{padding:10px 16px 36px}
+ .hero h1{font-size:clamp(1.7rem,8vw,2.6rem)}
+ #indice{display:flex;overflow:auto;white-space:nowrap}
+}
+@media print{main{padding:0}}

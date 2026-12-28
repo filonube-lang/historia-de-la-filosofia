@@ -164,7 +164,7 @@ El enlace aparece automáticamente en el tema. Para compartir el test directamen
 - `problemas/unidades.md` tiene la lista de unidades: `1. Nombre | Descripción`. Las que no tienen archivo salen como «Próximamente».
 - `problemas/unidad-NN.md` es el texto de cada unidad. `##` abre un apartado del índice y `###`, un subtítulo. Cada línea es un párrafo. `**concepto**` es negrita, `_obra_` es cursiva y `**_logos_**`, las dos. El Word de la unidad se genera con ese texto.
 - `problemas/tests/unidad-NN.json` es su test, con el mismo formato que los de los temas. La explicación (`e`) es opcional.
-- `problemas/esquemas/unidad-NN/` guarda las láminas (PNG, JPG, JPEG, WebP o SVG propio revisado). Salen por orden alfabético. La pestaña usa el nombre del archivo o el título interno del SVG. `problemas/esquemas/unidad-NN.md` es el esquema interactivo, con el mismo formato que los de los temas. El visor de 1.º añade controles y vista de lista mediante `plantillas/esquema-unidad.js`.
+- `problemas/esquemas/unidad-NN/` guarda las láminas (PNG, JPG, JPEG, WebP o SVG propio revisado). Salen por orden alfabético. La pestaña usa el nombre del archivo o el título interno del SVG. `problemas/esquemas/unidad-NN.md` es el esquema interactivo, con el mismo formato que los de los temas. El visor es el mismo que en Apuntes de 2.º.
 - `problemas/presentaciones/unidad-NN/` guarda las presentaciones, con el mismo formato que las de los temas.
 - Los recursos sin contenido se ven en gris.
 

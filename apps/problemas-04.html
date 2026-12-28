@@ -123,6 +123,26 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
+main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px) 48px}
+.hero{margin:12px 0 24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;overflow-wrap:anywhere}
+.layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
+article{max-width:840px}
+aside .destacado{margin:6px 0;background:var(--soft);padding:9px 10px}
+.destacado:hover{text-decoration:underline}
+@media(max-width:760px){
+ main{padding:10px 16px 36px}
+ .hero h1{font-size:clamp(1.7rem,8vw,2.6rem)}
+ #indice{display:flex;overflow:auto;white-space:nowrap}
+}
+@media print{main{padding:0}}
+.pie-manual{display:flex;gap:24px;margin-top:28px;padding-top:12px;border-top:1px solid #cedbd3}
+.pie-manual a{max-width:48%;padding:8px 0;color:var(--green);font:600 .94rem/1.45 "Segoe UI",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.pie-manual span{display:block;font-size:.81rem;font-weight:400;margin-bottom:3px}
+.pie-manual a[rel=next]{margin-left:auto;text-align:right}
+.pie-manual a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
+@media print{.pie-manual{display:none}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -141,12 +161,10 @@ main#contenido-principal:focus { outline:none; }
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong><span></span>Problemas de <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Apuntes</a><a class="action" href="problemas-comentario.html#unidad-4">Comentario</a><a class="action" href="problemas-vocabulario.html#unidad-4">Vocabulario</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1">
-<p class="unidad">Unidad 4</p>
-<h1>Antropología</h1>
-<div class="layout"><aside>
+<div class="hero"><p class="unidad">Unidad 4</p><h1>Antropología</h1></div><div class="layout"><aside>
 <p>En esta unidad</p>
 <nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Qué es el ser humano?</a><a href="#apartado-2">2. Sócrates y el conocimiento de uno mismo</a><a href="#apartado-3">3. Platón y la relación entre el alma y el cuerpo</a><a href="#apartado-4">4. Aristóteles y el ser humano como ser vivo</a><a href="#apartado-5">5. ¿Qué descubro cuando me examino a mí mismo?</a><a href="#apartado-6">6. ¿Hasta qué punto podemos decidir quiénes somos?</a></nav>
-<div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="#resumen">Resumen →</a><a href="problemas-04-esquemas.html">Esquemas →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div><a href="word/problemas-04.docx" download="Problemas-filosoficos-unidad-04.docx">Descargar unidad 4 en Word ↓</a></div>
+<div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="#resumen">Resumen →</a><a href="problemas-04-esquemas.html#presentacion">Presentación →</a><a href="problemas-04-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div><a class="destacado" href="word/problemas-04.docx" download="Problemas-filosoficos-unidad-04.docx">Descargar unidad 4 en Word ↓</a></div>
 </aside>
 <article>
 <div id="resumen"><p>¿Qué tenemos en común quienes vivimos de maneras tan distintas? La <strong>antropología biológica</strong> estudia nuestra evolución y la <strong>cultural</strong>, las formas de vida aprendidas. La filosofía se pregunta qué revelan ambas sobre nuestra condición. También otros animales transmiten costumbres. Los seres humanos podemos explicar con palabras lo que nunca hemos visto, conservarlo por escrito y modificarlo. Así se acumula y diversifica la <strong>cultura</strong>.</p>
@@ -414,7 +432,7 @@ main#contenido-principal:focus { outline:none; }
   mostrarNotas();
   segunDireccion();
 })();
-</script></div>
+</script></div><nav class="pie-manual" aria-label="Unidades de Problemas filosóficos"><a rel="prev" href="problemas-03.html"><span>← Anterior</span>3. Lógica y filosofía de la ciencia</a><a rel="next" href="problemas-05.html"><span>Siguiente →</span>5. Ética</a></nav>
 </main>
 <script>
 const enlaces=[...document.querySelectorAll('#indice a')],apartados=[...document.querySelectorAll('article>section')];

@@ -40,7 +40,7 @@ html,body,#mindmap{width:100%;height:100%;margin:0;background:#fffefa;overflow:h
  svg.style.setProperty('--markmap-font','400 '+settings.font+'px/'+Math.round(settings.font*1.4)+'px Segoe UI,system-ui,sans-serif');
  if(innerWidth<600 && settings.depth==='yaml' && options.initialExpandLevel===-1)
    for(const node of root.children||[]) if(node.children?.length) node.payload={...node.payload,fold:1};
-{{VISTA_UNIDAD}} const mm=markmap.Markmap.create(svg,{...markmap.defaultOptions,...markmap.deriveOptions(options),autoFit:false,duration:0,scrollForPan:false,zoom:true,pan:true});
+ const mm=markmap.Markmap.create(svg,{...markmap.defaultOptions,...markmap.deriveOptions(options),autoFit:false,duration:0,scrollForPan:false,zoom:true,pan:true});
  tipsInit(svg);
  svg.addEventListener('load',event=>{if(event.target.tagName?.toLowerCase()==='img')mm.setData().then(()=>mm.fit())},true);
  await mm.setData(root);

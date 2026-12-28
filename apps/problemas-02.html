@@ -123,6 +123,26 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
+main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px) 48px}
+.hero{margin:12px 0 24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;overflow-wrap:anywhere}
+.layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
+article{max-width:840px}
+aside .destacado{margin:6px 0;background:var(--soft);padding:9px 10px}
+.destacado:hover{text-decoration:underline}
+@media(max-width:760px){
+ main{padding:10px 16px 36px}
+ .hero h1{font-size:clamp(1.7rem,8vw,2.6rem)}
+ #indice{display:flex;overflow:auto;white-space:nowrap}
+}
+@media print{main{padding:0}}
+.pie-manual{display:flex;gap:24px;margin-top:28px;padding-top:12px;border-top:1px solid #cedbd3}
+.pie-manual a{max-width:48%;padding:8px 0;color:var(--green);font:600 .94rem/1.45 "Segoe UI",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.pie-manual span{display:block;font-size:.81rem;font-weight:400;margin-bottom:3px}
+.pie-manual a[rel=next]{margin-left:auto;text-align:right}
+.pie-manual a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
+@media print{.pie-manual{display:none}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -141,15 +161,19 @@ main#contenido-principal:focus { outline:none; }
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header><div class="masthead"><strong><span></span>Problemas de <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Apuntes</a><a class="action" href="problemas-comentario.html#unidad-2">Comentario</a><a class="action" href="problemas-vocabulario.html#unidad-2">Vocabulario</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
 <main id="contenido-principal" tabindex="-1">
-<p class="unidad">Unidad 2</p>
-<h1>Metafísica y epistemología</h1>
-<div class="layout"><aside>
+<div class="hero"><p class="unidad">Unidad 2</p><h1>Metafísica y epistemología</h1></div><div class="layout"><aside>
 <p>En esta unidad</p>
 <nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. Los presocráticos y el problema de la realidad</a><a href="#apartado-2">2. Platón y el conocimiento de las Ideas</a><a href="#apartado-3">3. Aristóteles y la realidad de las cosas concretas</a><a href="#apartado-4">4. La creación y el conocimiento de la verdad en la filosofía medieval</a><a href="#apartado-5">5. El racionalismo y el empirismo</a><a href="#apartado-6">6. Kant y los límites del conocimiento</a><a href="#apartado-7">7. Nietzsche y la crítica a la idea de un mundo verdadero</a></nav>
-<div class="recursos" role="group" aria-label="Recursos de la unidad"><a aria-disabled="true">Resumen →</a><a aria-disabled="true">Esquemas →</a><a aria-disabled="true">Test de autoevaluación →</a><div id="notas"></div><a href="word/problemas-02.docx" download="Problemas-filosoficos-unidad-02.docx">Descargar unidad 2 en Word ↓</a></div>
+<div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="#resumen">Resumen →</a><a href="problemas-02-esquemas.html#presentacion">Presentación →</a><a href="problemas-02-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div><a class="destacado" href="word/problemas-02.docx" download="Problemas-filosoficos-unidad-02.docx">Descargar unidad 2 en Word ↓</a></div>
 </aside>
 <article>
-<section id="apartado-1">
+<div id="resumen"><p>¿Qué permanece cuando algo cambia? La <strong>metafísica</strong> estudia qué hay y cómo es lo real. La <strong>epistemología</strong> pregunta cómo podemos conocerlo. Los primeros filósofos griegos buscaron en la propia naturaleza un principio que explicara su diversidad. Tales propuso el agua, Anaximandro lo indeterminado y Anaxímenes el aire. Los pitagóricos atendieron a las proporciones que permiten explicar, por ejemplo, la armonía musical. Para <strong>Heráclito</strong>, el cambio sigue un orden. <strong>Parménides</strong> objeta que nada puede surgir del no ser. Los pluralistas explican el cambio por la combinación de elementos que permanecen.</p>
+<p>Dos dibujos pueden parecernos casi iguales. ¿Qué nos permite advertir que ninguno realiza la igualdad perfecta? <strong>Platón</strong> sostiene que juzgamos las cosas que percibimos a partir de sus esencias inteligibles. Cada dibujo puede borrarse o deformarse y, sin embargo, la igualdad sigue siendo lo que es. Esta diferencia entre lo cambiante y lo estable explica que Platón distinga dos modos de conocer. <strong>Platón</strong> distingue la opinión sobre las cosas sensibles del conocimiento racional de las <strong>Ideas</strong>. La Idea de Bien permite comprender por qué las demás Ideas son inteligibles.</p>
+<p>Un árbol crece, pierde hojas y sigue siendo el mismo árbol. <strong>Aristóteles</strong> llama sustancia al individuo y accidentes a las propiedades que pueden variar sin que deje de ser lo que es. La forma que hace del árbol un ser de cierta especie está en el propio árbol. Por eso podemos conocer lo universal observando individuos y prescindiendo de sus rasgos particulares. Para <strong>Aristóteles</strong>, la sustancia concreta reúne <strong>materia y forma</strong>. Cambiar consiste en realizar una posibilidad. El entendimiento obtiene lo universal por abstracción a partir de lo que perciben los sentidos.</p>
+<p>Quien fabrica una mesa cuenta de antemano con la madera. Al pensar la <strong>creación</strong>, los filósofos cristianos preguntan por el origen de todo cuanto existe, incluida la materia. Agustín busca también el fundamento de las verdades que descubrimos en nuestro interior. Podemos equivocarnos al sumar, pero nuestro error deja intacta la verdad de la suma. <strong>Agustín</strong> explica el conocimiento de verdades eternas mediante la iluminación divina. <strong>Tomás de Aquino</strong> distingue qué es algo de que exista y remite la existencia de los seres contingentes a un ser necesario.</p>
+<p><strong>Descartes</strong> busca una certeza que resista incluso la posibilidad de un engaño total. Para engañarme tengo que estar pensando y, mientras pienso, existo. Los racionalistas discrepan al explicar la realidad. Descartes distingue la mente y los cuerpos como sustancias creadas. Spinoza entiende pensamiento y extensión como atributos de una única sustancia. Leibniz sostiene que existen innumerables sustancias simples, las mónadas. El <strong>racionalismo</strong> busca en la razón un fundamento seguro. El <strong>empirismo</strong> investiga el origen de las ideas en la experiencia. Para <strong>Hume</strong>, la costumbre explica por qué esperamos que a una causa le siga cierto efecto.</p>
+<p>Cuando miro una casa puedo recorrer con la vista el tejado y luego la puerta o hacerlo al revés. Si observo una barca que baja por el río, sus posiciones siguen un orden que el movimiento impone. <strong>Kant</strong> se pregunta qué permite distinguir el orden de mis percepciones del orden de los acontecimientos. Para tener experiencia de un suceso tenemos que enlazar las percepciones según reglas. Según <strong>Kant</strong>, ordenamos lo sensible en el espacio y el tiempo y lo pensamos mediante categorías como la causalidad. Conocemos los <strong>fenómenos</strong>. La cosa en sí queda fuera del alcance de la experiencia.</p>
+<p>Recogemos hojas de un árbol y advertimos que difieren en el tamaño, el color y los nervios. Al llamarlas a todas hojas dejamos de lado esas diferencias. <strong>Nietzsche</strong> pregunta qué ocurre cuando olvidamos que hemos realizado esa selección y suponemos que existe una hoja perfecta de la que las demás son copias. Esa operación ayuda a entender su crítica a la preferencia platónica por lo permanente. Para <strong>Nietzsche</strong>, los conceptos igualan cosas distintas. Su <strong>perspectivismo</strong> invita a examinar desde qué posición interpretamos el devenir y qué aspectos deja fuera cada interpretación.</p><a class="enlace" href="#apartado-1">← Volver a la unidad</a></div><section id="apartado-1">
 <h2>1. Los presocráticos y el problema de la realidad</h2>
 <p>Si vemos una fotografía de cuando teníamos tres años, probablemente diremos «ese soy yo». Sin embargo, desde que se hizo la fotografía han cambiado nuestro cuerpo, nuestros gustos y hasta nuestra manera de pensar. ¿Qué ha permanecido para que podamos decir que seguimos siendo la misma persona? ¿Cómo hemos llegado a saber que aquel niño y nosotros somos la misma persona si ni siquiera recordamos el día en que nos hicieron la fotografía?</p>
 <p>La primera pregunta plantea un problema de <strong>metafísica</strong>, la rama de la filosofía que estudia qué es real y cuáles son los principios que permiten explicar lo que existe. La segunda plantea un problema de <strong>epistemología</strong> o teoría del conocimiento, que estudia cómo conocemos, qué razones tenemos para considerar verdadero lo que creemos saber y hasta dónde podemos conocer. Ambas cuestiones aparecen relacionadas desde los comienzos de la filosofía.</p>
@@ -172,6 +196,7 @@ main#contenido-principal:focus { outline:none; }
 <p><strong>Empédocles</strong> propone que todo está formado por cuatro raíces: tierra, agua, aire y fuego. Estas raíces son permanentes e indestructibles, pero se mezclan y separan por la acción de dos fuerzas: el Amor, que une, y la Discordia, que separa. Así se explica que las cosas nazcan y desaparezcan sin que sus componentes últimos dejen de existir. Un ser vivo, una piedra o una planta serían combinaciones distintas de esos elementos.</p>
 <p><strong>Anaxágoras</strong> sostiene que en cada cosa hay porciones de todos los ingredientes de la realidad, aunque unos predominan sobre otros, y que no existe una porción mínima indivisible. Esta idea intenta explicar, por ejemplo, cómo el alimento puede convertirse en carne, sangre o hueso: en lo que comemos ya habría porciones de esos componentes que después se organizarían en nuestro cuerpo. Además, Anaxágoras introduce el <strong><em>Nous</em></strong>, una inteligencia ordenadora que organiza la mezcla inicial.</p>
 <p><strong>Demócrito</strong> defiende que la realidad está formada por <strong>átomos y vacío</strong>. Los átomos son partículas materiales, eternas, indivisibles y en movimiento. Se diferencian entre sí por su forma, tamaño y posición. Algunos serían lisos, otros angulosos y otros tendrían formas que facilitarían su unión. Al combinarse, forman los cuerpos que percibimos y, al separarse, estos desaparecen. Así, el cambio no afecta a los átomos mismos, sino a sus agrupaciones. En definitiva, la realidad puede explicarse sin recurrir a fines ni voluntades divinas, sino solo mediante materia, vacío y movimiento.</p>
+<details><summary>1. Los presocráticos y el problema de la realidad</summary><p>Para <strong>Heráclito</strong>, el cambio sigue un orden. <strong>Parménides</strong> objeta que nada puede surgir del no ser. Los pluralistas explican el cambio por la combinación de elementos que permanecen.</p></details>
 </section>
 <section id="apartado-2">
 <h2>2. Platón y el conocimiento de las Ideas</h2>
@@ -183,6 +208,7 @@ main#contenido-principal:focus { outline:none; }
 <p>Las Ideas son las esencias de las cosas, aquello que hace que cada cosa sea lo que es. No son pensamientos subjetivos, sino realidades objetivas que existen independientemente de nuestra opinión. Además, son universales, pues se aplican a todos los casos particulares; eternas e inmutables, porque no cambian ni desaparecen; e inteligibles, ya que solo pueden ser conocidas mediante la razón. Las realidades sensibles dependen de las Ideas para ser lo que son (dependencia ontológica): una acción es justa porque participa de la Justicia, una cosa bella porque participa de la Belleza y una acción buena porque participa del Bien. Por ello, Platón considera que las Ideas poseen un grado de realidad superior al de las cosas sensibles, que son una copia imperfecta de aquellas.</p>
 <p>Además, las Ideas están jerarquizadas. En la cúspide se encuentra la <strong>Idea de Bien</strong>, que ilumina y da sentido al resto de Ideas. Del mismo modo que el Sol permite ver las cosas sensibles, la Idea de Bien permite conocer la realidad inteligible. El Bien es también el principio del orden que encontramos en la realidad.</p>
 <p>Por eso, Platón considera que el mundo físico no es caótico, sino que está ordenado según el modelo de las Ideas, de modo que el cosmos constituye un conjunto armónico, regido por proporciones matemáticas y orientado hacia el bien.</p>
+<details><summary>2. Platón y el conocimiento de las Ideas</summary><p><strong>Platón</strong> distingue la opinión sobre las cosas sensibles del conocimiento racional de las <strong>Ideas</strong>. La Idea de Bien permite comprender por qué las demás Ideas son inteligibles.</p></details>
 </section>
 <section id="apartado-3">
 <h2>3. Aristóteles y la realidad de las cosas concretas</h2>
@@ -199,6 +225,7 @@ main#contenido-principal:focus { outline:none; }
 <p>Esta tendencia a alcanzar la forma propia se explica mediante la distinción entre <strong>potencia y acto</strong>. Algo está en potencia cuando puede llegar a ser algo que todavía no es plenamente, y está en acto cuando ya ha realizado esa posibilidad. Una semilla no es un árbol en acto, pero sí lo es en potencia. Un bloque de mármol no es una estatua en acto, pero puede llegar a serlo. Así, el cambio no es el paso absoluto del no-ser al ser, como temía Parménides, sino el paso de la potencia al acto.</p>
 <p>Del mismo modo que Aristóteles rechaza el dualismo ontológico de Platón, también rechaza su dualismo epistemológico. Si las esencias de las cosas sensibles se encuentran en las propias sustancias concretas y no en un mundo separado, el conocimiento no puede consistir en apartarse del mundo sensible para contemplar las Ideas. Por el contrario, debe partir de las cosas que percibimos (empirismo).</p>
 <p>Por ello, Aristóteles sostiene que todo conocimiento comienza en los sentidos. No nacemos recordando Ideas contempladas antes de venir al mundo, como pensaba Platón. Conocemos primero individuos concretos: árboles, personas, animales u objetos. Después, mediante la memoria, la comparación y la <strong>abstracción</strong>, el entendimiento capta lo universal presente en ellos. Así, el conocimiento avanza de lo particular a lo universal.</p>
+<details><summary>3. Aristóteles y la realidad de las cosas concretas</summary><p>Para <strong>Aristóteles</strong>, la sustancia concreta reúne <strong>materia y forma</strong>. Cambiar consiste en realizar una posibilidad. El entendimiento obtiene lo universal por abstracción a partir de lo que perciben los sentidos.</p></details>
 </section>
 <section id="apartado-4">
 <h2>4. La creación y el conocimiento de la verdad en la filosofía medieval</h2>
@@ -212,6 +239,7 @@ main#contenido-principal:focus { outline:none; }
 <p>Esta diferencia se advierte mejor si pensamos en un animal del que hemos oído hablar, pero que nunca hemos visto. Podemos entender perfectamente qué es un ave fénix y seguir sin saber si existe. La <strong>esencia</strong> responde a la pregunta por lo que una cosa es. La <strong>existencia</strong> es el acto por el que esa cosa es real. Según Tomás, en los seres creados, conocer su esencia deja abierta la cuestión de su existencia.</p>
 <p>El árbol del patio existe, pero podría no haber existido. A los seres que pueden existir o no existir los llamamos <strong>contingentes</strong>. Para Tomás, ninguno de ellos tiene en sí mismo la razón última de su existencia. En una de sus cinco vías parte de la contingencia de las cosas para defender que tiene que haber un <strong>ser necesario</strong> que fundamente la existencia de los demás. En Dios, a diferencia de lo que sucede en las criaturas, la esencia y la existencia se identifican.</p>
 <p>Al razonar de este modo, Tomás parte de la experiencia y llega a afirmar la existencia de una realidad que no percibimos por los sentidos. ¿Hasta dónde podemos llegar por ese camino? ¿Qué garantías tenemos de que nuestras ideas se corresponden con algo que existe fuera de nuestra mente?</p>
+<details><summary>4. La creación y el conocimiento de la verdad en la filosofía medieval</summary><p><strong>Agustín</strong> explica el conocimiento de verdades eternas mediante la iluminación divina. <strong>Tomás de Aquino</strong> distingue qué es algo de que exista y remite la existencia de los seres contingentes a un ser necesario.</p></details>
 </section>
 <section id="apartado-5">
 <h2>5. El racionalismo y el empirismo</h2>
@@ -235,6 +263,7 @@ main#contenido-principal:focus { outline:none; }
 <p>Hume distingue entre las <strong>relaciones de ideas</strong> y las <strong>cuestiones de hecho</strong>. Podemos averiguar que tres veces cinco son quince sin consultar lo que ocurre en el mundo. Negarlo supone una contradicción. En cambio, para saber si hay quince alumnos en clase tenemos que comprobarlo. Podría haber catorce sin que ello implicase contradicción alguna.</p>
 <p>¿Cómo llegamos entonces a conocer hechos que todavía no hemos observado? Al ver que una bola de billar se dirige hacia otra, anticipamos lo que va a suceder. Vemos el movimiento de la primera, el choque y, a continuación, el movimiento de la segunda. ¿En qué momento hemos percibido la <strong>conexión necesaria</strong> que obliga a la segunda bola a moverse? Según Hume, después de observar muchas veces una sucesión semejante, la <strong>costumbre</strong> hace que, al percibir el primer acontecimiento, esperemos el segundo.</p>
 <p>Hume aplica el mismo análisis al conocimiento de nosotros mismos. Si dirijo la atención a mi interior, encuentro sensaciones, recuerdos, deseos y pensamientos que se suceden. ¿Encuentro además una impresión constante de un yo que permanezca idéntico durante toda mi vida? Descartes había pasado de la certeza de que piensa a afirmar que es una sustancia pensante. Para Hume, la experiencia nos da a conocer la sucesión de nuestras percepciones, pero resulta insuficiente para justificar ese paso.</p>
+<details><summary>5. El racionalismo y el empirismo</summary><p>El <strong>racionalismo</strong> busca en la razón un fundamento seguro. El <strong>empirismo</strong> investiga el origen de las ideas en la experiencia. Para <strong>Hume</strong>, la costumbre explica por qué esperamos que a una causa le siga cierto efecto.</p></details>
 </section>
 <section id="apartado-6">
 <h2>6. Kant y los límites del conocimiento</h2>
@@ -250,6 +279,7 @@ main#contenido-principal:focus { outline:none; }
 <p>Kant llama <strong>fenómeno</strong> al objeto tal como podemos conocerlo mediante nuestra sensibilidad y nuestro entendimiento. La casa que observamos es un fenómeno, aunque nadie se engañe al mirarla. La distinción entre fenómeno y <strong>cosa en sí</strong> se refiere a la diferencia entre las cosas tal como las conocemos y lo que puedan ser independientemente de nuestra manera de conocerlas. El concepto de <strong>noúmeno</strong>, entendido en sentido negativo, señala el límite de nuestro conocimiento sensible.</p>
 <p>La razón busca una explicación cada vez más completa. Al preguntar por la causa de un acontecimiento, podemos preguntar a su vez por la causa de esa causa. En su búsqueda de un fundamento último, la razón llega a plantearse cuestiones acerca del alma, del mundo considerado como una totalidad y de Dios. El problema surge cuando pretende conocer esas realidades aplicándoles las mismas categorías con las que ordenamos la experiencia.</p>
 <p>Podemos investigar cuándo comenzó un acontecimiento concreto. Pero, si preguntamos si el mundo en su conjunto tuvo un comienzo en el tiempo o si ha existido siempre, la razón encuentra argumentos para defender las dos respuestas opuestas. Kant llama <strong>antinomias</strong> a estos conflictos de la razón. La metafísica tradicional, cuando pretende conocer lo que está más allá de toda experiencia posible, carece de las condiciones necesarias para constituirse como ciencia. De esta limitación tampoco se deduce que Dios no exista o que el alma sea mortal.</p>
+<details><summary>6. Kant y los límites del conocimiento</summary><p>Según <strong>Kant</strong>, ordenamos lo sensible en el espacio y el tiempo y lo pensamos mediante categorías como la causalidad. Conocemos los <strong>fenómenos</strong>. La cosa en sí queda fuera del alcance de la experiencia.</p></details>
 </section>
 <section id="apartado-7">
 <h2>7. Nietzsche y la crítica a la idea de un mundo verdadero</h2>
@@ -260,8 +290,133 @@ main#contenido-principal:focus { outline:none; }
 <p>Según Nietzsche, la filosofía platónica ha dado mayor realidad a las Ideas eternas e inmutables que a las cosas que nacen, cambian y desaparecen. De este modo, el mundo en el que vivimos ha quedado reducido a la condición de apariencia. Nietzsche recupera la importancia que Heráclito había concedido al <strong>devenir</strong>. Si eliminamos la suposición de que existe otro mundo que merece en exclusiva el nombre de verdadero, ¿qué sentido tiene seguir llamando aparente a este?</p>
 <p>También nuestro conocimiento forma parte de esa realidad cambiante. Conocemos desde un cuerpo, con unas necesidades, unos intereses y una historia. A esta manera de entender el conocimiento se la denomina <strong>perspectivismo</strong>. Para Nietzsche, podemos enriquecer nuestra comprensión de las cosas en la medida en que seamos capaces de adoptar perspectivas distintas y de contrastar lo que cada una nos permite apreciar. La pretensión de conocer desde ningún punto de vista resulta tan difícil de entender como la de ver sin ojos.</p>
 <p>Volvamos a la fotografía de nuestra infancia. Al afirmar que somos la misma persona, ¿qué queremos decir exactamente? Podemos señalar que nuestro cuerpo ha crecido, que conservamos algunos recuerdos o que otras personas han seguido nuestra vida desde entonces. Hume nos preguntaría si entre todas esas experiencias encontramos alguna que permanezca siempre idéntica. Nietzsche nos invitaría a fijarnos en las diferencias que dejamos de lado al decir que seguimos siendo los mismos. Para saber qué permanece a través del cambio tenemos que aclarar también cómo hemos llegado a conocerlo.</p>
+<details><summary>7. Nietzsche y la crítica a la idea de un mundo verdadero</summary><p>Para <strong>Nietzsche</strong>, los conceptos igualan cosas distintas. Su <strong>perspectivismo</strong> invita a examinar desde qué posición interpretamos el devenir y qué aspectos deja fuera cada interpretación.</p></details>
 </section>
-</article></div>
+</article>
+<section hidden id="quiz" aria-label="Test de autoevaluación"></section>
+<script id="test-datos" type="application/json">{"unidad":2,"preguntas":[{"q":"¿Qué pregunta pertenece a la epistemología?","o":["¿Qué sustancias existen?","¿Qué hace justa una ley?","¿Cómo justificamos lo que creemos saber?","¿Qué es el tiempo?"],"a":2,"e":"La epistemología examina el origen, la justificación y los límites del conocimiento."},{"q":"¿Qué buscaban los milesios al investigar el arjé?","o":["Un principio natural que explicase la diversidad","Una norma para gobernar la ciudad","Un modelo de demostración matemática","Una definición universal de justicia"],"a":0,"e":"Tales, Anaximandro y Anaxímenes propusieron distintos principios para explicar la naturaleza."},{"q":"¿Qué distingue la propuesta de Anaximandro de la de Tales?","o":["El agua origina todas las cosas.","El aire se condensa y se dilata.","El vacío permite moverse a los átomos.","El principio es indeterminado."],"a":3,"e":"El ápeiron carece de la determinación propia de un elemento concreto como el agua."},{"q":"¿Qué expresa la imagen del río en Heráclito?","o":["El movimiento solo existe en la imaginación.","El cambio puede seguir un orden.","El agua es el origen de todo.","La realidad carece de regularidad."],"a":1,"e":"Las aguas se renuevan siguiendo un curso. El Logos permite comprender el orden del devenir."},{"q":"¿Qué dificultad plantea Parménides al explicar el nacimiento de algo?","o":["Cómo se combinan los cuatro elementos","Cómo podría surgir el ser del no ser","Qué proporción produce armonía","Qué fuerza desvía los átomos"],"a":1,"e":"Si lo que no es no puede ser, tampoco puede servir de origen a lo que es."},{"q":"¿Cómo explicaría Empédocles la aparición de un cuerpo nuevo?","o":["Por la creación de materia desde la nada","Por un cambio en la esencia de los átomos","Por la condensación del aire como único principio","Por una nueva mezcla de cuatro raíces"],"a":3,"e":"Tierra, agua, aire y fuego permanecen mientras cambian sus combinaciones."},{"q":"¿Qué función cumple el vacío en Demócrito?","o":["Permite el desplazamiento de los átomos.","Ordena los ingredientes con inteligencia.","Convierte el aire en agua.","Da a las cosas su finalidad."],"a":0,"e":"Los átomos pueden moverse, agruparse y separarse porque hay espacio vacío."},{"q":"¿Qué presupone para Platón juzgar dos dibujos casi iguales?","o":["Haber visto dos objetos perfectamente iguales","Conocer la composición de la tinta","Comprender la igualdad como criterio","Identificar la igualdad con una opinión mayoritaria"],"a":2,"e":"Reconocer que los dibujos se aproximan a la igualdad exige un criterio para juzgarlos."},{"q":"¿Qué corresponde a la episteme platónica?","o":["Una impresión sensible intensa","La opinión más extendida","El recuerdo de un color","El conocimiento racional de lo inteligible"],"a":3,"e":"El objeto de la ciencia platónica es estable y se comprende mediante la razón."},{"q":"¿Qué relación ilustra la comparación del Bien con el sol?","o":["El Bien ilumina físicamente los objetos.","El sol crea las Ideas al iluminar las cosas.","El Bien hace inteligibles las Ideas.","Cada persona elige su propia Idea de Bien."],"a":2,"e":"Así como la luz permite ver, el Bien hace posible el conocimiento de lo inteligible."},{"q":"Un árbol pierde sus hojas. ¿Qué permanece según Aristóteles?","o":["El color de la copa","La sustancia individual","El número de hojas","Cada una de sus propiedades"],"a":1,"e":"El mismo árbol puede experimentar cambios accidentales."},{"q":"¿Cuál es la causa eficiente de una mesa artesanal?","o":["Quien la fabrica","La madera","Su estructura","Su utilidad para escribir"],"a":0,"e":"La causa eficiente explica de dónde procede la transformación que produce la mesa."},{"q":"¿Qué expresa que una bellota sea una encina en potencia?","o":["Una encina adulta ya visible","Una posibilidad fundada en su naturaleza","Una transformación inevitable","La capacidad de convertirse en cualquier planta"],"a":1,"e":"La potencia puede realizarse si se dan las condiciones adecuadas."},{"q":"¿Cómo explica Aristóteles el paso de muchos árboles al concepto de árbol?","o":["Mediante la abstracción","Mediante el recuerdo de una Idea separada","Mediante la duda metódica","Mediante la iluminación divina"],"a":0,"e":"El entendimiento capta lo común en los individuos percibidos."},{"q":"¿Qué distingue la creación cristiana de la fabricación de una mesa?","o":["Crear requiere madera previa.","Fabricar da existencia a la materia misma.","La creación explica también la existencia de la materia.","Crear consiste en reunir átomos eternos."],"a":2,"e":"El artesano presupone materiales. La creación da razón de que haya algo con lo que trabajar."},{"q":"¿Qué explica la iluminación en Agustín?","o":["La percepción visual de colores","La existencia de ideas menos vivas que las impresiones","El movimiento de los cuerpos","El acceso de una mente cambiante a verdades eternas"],"a":3,"e":"La mente puede reconocer verdades cuya validez no cambia con sus opiniones."},{"q":"Entiendo qué es un unicornio. ¿Qué me falta para afirmar que existe alguno?","o":["Añadir rasgos a su definición","Conocer el origen de la palabra","Justificar que su esencia se realiza en un individuo","Imaginarlo con mayor precisión"],"a":2,"e":"La distinción de Tomás permite comprender una esencia sin afirmar su existencia efectiva."},{"q":"¿Por qué es contingente el árbol del patio?","o":["Porque ignoramos su edad","Porque resulta imposible definirlo","Porque cambia de color","Porque podría no haber existido"],"a":3,"e":"La contingencia se refiere a la posibilidad de existir o no existir."},{"q":"¿Qué certeza resiste la hipótesis del genio maligno?","o":["Existo mientras estoy dudando.","Mis sentidos siempre aciertan.","Mi cuerpo tiene la forma que percibo.","El mundo exterior es tal como lo imagino."],"a":0,"e":"Para ser engañado tengo que pensar y, por tanto, existir."},{"q":"¿Qué distingue principalmente la mente del cuerpo en Descartes?","o":["La extensión frente al movimiento","El pensamiento frente a la extensión","La materia frente al color","La sensación frente a la reflexión"],"a":1,"e":"Pensar caracteriza a la sustancia pensante y ocupar espacio a la extensa."},{"q":"¿Qué sostiene Spinoza sobre pensamiento y extensión?","o":["Son dos sustancias creadas independientes.","Son dos clases de mónadas.","Son dos impresiones sensibles.","Son atributos de una misma sustancia."],"a":3,"e":"Spinoza entiende la diversidad desde una única sustancia."},{"q":"¿Cómo llama Leibniz a las sustancias simples?","o":["Accidentes","Mónadas","Categorías","Fenómenos"],"a":1,"e":"Las mónadas son las unidades simples que fundamentan la realidad en Leibniz."},{"q":"¿Qué ejemplo corresponde a la reflexión en Locke?","o":["Percibir el rojo de una flor","Sentir frío al salir","Advertir que estoy recordando algo","Oír una campana"],"a":2,"e":"La reflexión tiene por objeto las operaciones de nuestra mente."},{"q":"¿Qué cuestiona Berkeley cuando analiza una manzana?","o":["Un soporte material independiente de toda percepción","La existencia de percepciones","La capacidad de recordar sabores","La diferencia entre colores y olores"],"a":0,"e":"Berkeley considera que las cualidades percibidas no justifican añadir una sustancia material imperceptible."},{"q":"¿Qué sería una idea en el sentido de Hume?","o":["Recordar el sabor de un limón","Saborear ahora el limón","Sentir un pinchazo","Oír un trueno en este instante"],"a":0,"e":"La idea reproduce con menor vivacidad una impresión anterior."},{"q":"¿Por qué esperamos que una bola mueva a otra al chocar, según Hume?","o":["Porque vemos la necesidad entre ambas","Porque negar el efecto implica contradicción lógica","Por la costumbre adquirida en casos semejantes","Porque conocemos de nacimiento las leyes del choque"],"a":2,"e":"La experiencia muestra sucesiones repetidas y el hábito genera la expectativa."},{"q":"¿Qué aporta la sensibilidad según Kant?","o":["El conocimiento de la cosa en sí","Espacio y tiempo como formas de la intuición","La categoría de causalidad","La demostración de la inmortalidad"],"a":1,"e":"Espacio y tiempo ordenan lo que se nos da. Las categorías corresponden al entendimiento."},{"q":"¿Qué función tiene la causalidad para Kant?","o":["Mostrar la realidad tal como es en sí misma","Registrar una sensación de necesidad","Reproducir una imagen del pasado","Pensar los cambios como sucesos sujetos a reglas"],"a":3,"e":"El entendimiento permite ordenar objetivamente los sucesos de la experiencia."},{"q":"¿Cuándo aparecen las antinomias kantianas?","o":["Cuando dos personas perciben colores distintos","Cuando la razón intenta conocer el mundo como totalidad","Cuando un cálculo contiene una errata","Cuando olvidamos una impresión"],"a":1,"e":"Más allá de la experiencia posible, la razón puede argumentar en favor de tesis opuestas."},{"q":"¿Qué muestra Nietzsche con el concepto de hoja?","o":["Cada ejemplar reproduce fielmente un modelo perfecto.","Las palabras conservan todos los detalles percibidos.","Para generalizar dejamos de lado diferencias individuales.","Una definición elimina cualquier perspectiva."],"a":2,"e":"El concepto reúne ejemplares distintos al seleccionar rasgos comunes. Nietzsche pregunta qué olvidamos en esa selección."}]}</script>
+<script>
+// Test de autoevaluación de las unidades de 1.º. Se abre con #test dentro de la misma página.
+(() => {
+  const {unidad, preguntas} = JSON.parse(document.getElementById('test-datos').textContent);
+  const quiz = document.getElementById('quiz'), articulo = document.querySelector('article');
+  const notas = document.getElementById('notas'), enlace = document.getElementById('test-link');
+  const clave = 'problemas-filosoficos/tests/v1/' + unidad;
+  let lectura = 0;
+
+  function nodo(tag, texto = '', clase = '') {
+    const e = document.createElement(tag);
+    e.textContent = texto;
+    if (clase) e.className = clase;
+    if (tag === 'button') e.type = 'button';
+    return e;
+  }
+  function barajar(lista) {
+    const copia = [...lista];
+    for (let i = copia.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copia[i], copia[j]] = [copia[j], copia[i]];
+    }
+    return copia;
+  }
+  function leerNota() {
+    try {
+      const n = JSON.parse(localStorage.getItem(clave));
+      if (Number.isInteger(n?.count) && n.count > 0 && [n.last, n.best, n.date].every(Number.isFinite)) return n;
+    } catch {}
+    return null;
+  }
+  const decimal = x => x.toLocaleString('es-ES', {maximumFractionDigits:1}) + '/10';
+  function mostrarNotas() {
+    notas.replaceChildren();
+    const n = leerNota();
+    if (!n) return;
+    const borrar = nodo('button', 'Borrar resultados', 'enlace');
+    borrar.onclick = () => {
+      if (!confirm('¿Borrar los resultados del test de la unidad ' + unidad + ' en este navegador?')) return;
+      try { localStorage.removeItem(clave); mostrarNotas(); enlace.focus(); }
+      catch { borrar.textContent = 'No se han podido borrar los resultados'; }
+    };
+    notas.append(nodo('div', 'Último intento: ' + decimal(n.last) + ' · ' + new Date(n.date).toLocaleDateString('es-ES')),
+      nodo('div', 'Mejor nota: ' + decimal(n.best) + ' · ' + n.count + (n.count === 1 ? ' intento' : ' intentos')), borrar);
+  }
+  function empezar() {
+    const items = barajar(preguntas), respuestas = [];
+    const barra = nodo('div', '', 'barra'), volver = nodo('button', '← Volver a la unidad', 'enlace');
+    volver.onclick = cerrar;
+    barra.append(nodo('strong', 'Test de autoevaluación'), volver);
+    const cuenta = nodo('p', '', 'cuenta'), avance = nodo('progress'), panel = nodo('div');
+    avance.max = 1;
+    avance.setAttribute('aria-label', 'Preguntas respondidas');
+    quiz.replaceChildren(barra, cuenta, avance, panel);
+    function mostrar(titulo, ...hijos) {
+      const h = nodo('h2', titulo);
+      h.tabIndex = -1;
+      panel.replaceChildren(h, ...hijos);
+      h.focus({preventScroll:true});
+      if (innerWidth <= 760) quiz.scrollIntoView(); else scrollTo(0, 0);
+    }
+    function siguiente() {
+      const i = respuestas.length, item = items[i];
+      if (!item) return resultados();
+      cuenta.textContent = 'Pregunta ' + (i + 1) + ' de ' + items.length;
+      avance.value = i / items.length;
+      const opciones = nodo('div', '', 'opciones');
+      barajar(item.o.map((_, k) => k)).forEach((k, j) => {
+        const b = nodo('button');
+        b.append(nodo('span', 'ABCD'[j]), nodo('span', item.o[k]));
+        b.onclick = () => { if (respuestas.length === i) { respuestas.push(k); siguiente(); } };
+        opciones.append(b);
+      });
+      mostrar(item.q, opciones);
+    }
+    function resultados() {
+      const aciertos = items.filter((x, i) => respuestas[i] === x.a).length, nota = 10 * aciertos / items.length;
+      const previa = leerNota();
+      let aviso = '';
+      try {
+        localStorage.setItem(clave, JSON.stringify({last:nota, best:Math.max(nota, previa?.best ?? 0),
+          count:(previa?.count ?? 0) + 1, date:Date.now()}));
+      } catch { aviso = 'No se ha podido guardar la nota en este navegador.'; }
+      mostrarNotas();
+      cuenta.textContent = 'Resultados del test';
+      avance.value = 1;
+      const repetir = nodo('button', 'Repetir test', 'enlace');
+      repetir.onclick = empezar;
+      const revision = items.map((x, i) => {
+        const bien = respuestas[i] === x.a, ficha = nodo('div', '', bien ? 'revision' : 'revision error');
+        ficha.append(nodo('strong', (i + 1) + (bien ? '. Acierto' : '. Error')), nodo('h3', x.q),
+          nodo('p', 'Tu respuesta: ' + x.o[respuestas[i]]));
+        if (!bien) ficha.append(nodo('p', 'Respuesta correcta: ' + x.o[x.a]));
+        if (x.e) ficha.append(nodo('p', x.e));
+        return ficha;
+      });
+      mostrar(aciertos + ' de ' + items.length + ' aciertos · ' + nota.toLocaleString('es-ES', {minimumFractionDigits:1}) + ' / 10',
+        ...(aviso ? [nodo('p', aviso)] : []), repetir, ...revision);
+    }
+    siguiente();
+  }
+  function cerrar() {
+    history.replaceState(null, '', location.pathname);
+    segunDireccion();
+    scrollTo(0, lectura);
+    enlace.focus({preventScroll:true});
+  }
+  function segunDireccion() {
+    const abierto = location.hash === '#test';
+    if (abierto === !quiz.hidden) return;
+    quiz.hidden = !abierto;
+    articulo.hidden = abierto;
+    if (abierto) empezar();
+    else if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+  }
+  enlace.addEventListener('click', () => { if (quiz.hidden) lectura = scrollY; });
+  addEventListener('hashchange', segunDireccion);
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !quiz.hidden) cerrar(); });
+  mostrarNotas();
+  segunDireccion();
+})();
+</script></div><nav class="pie-manual" aria-label="Unidades de Problemas filosóficos"><a rel="prev" href="problemas-01.html"><span>← Anterior</span>1. Qué es la filosofía</a><a rel="next" href="problemas-03.html"><span>Siguiente →</span>3. Lógica y filosofía de la ciencia</a></nav>
 </main>
 <script>
 const enlaces=[...document.querySelectorAll('#indice a')],apartados=[...document.querySelectorAll('article>section')];

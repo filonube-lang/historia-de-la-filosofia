@@ -1,0 +1,75 @@
+# Lógica y filosofía de la ciencia
+## 1. ¿Por qué confiamos en la ciencia?
+- Observación y explicación
+  - Movimiento aparente del Sol
+  - Explicaciones rivales
+- Ciencias formales
+  - Lógica y matemáticas
+  - Demostración deductiva
+- Ciencias empíricas
+  - Observación y experimentación
+  - Contraste de predicciones
+## 2. Las cosmovisiones científicas
+- Cosmos aristotélico
+  - Tierra inmóvil en el centro
+  - Cambio bajo la Luna
+  - Movimiento circular uniforme en el cielo
+- Copérnico y Tycho
+  - Movimiento terrestre o Tierra inmóvil
+  - Dificultad de observar la paralaje estelar
+- Fases de Venus
+  - Observación de Galileo
+  - Incompatibilidad con la disposición de Ptolomeo
+  - Compatibilidad con Copérnico y Tycho
+- Gravitación universal
+  - Newton y la unidad de las leyes físicas
+  - Concepción mecanicista
+- Relatividad y física cuántica
+  - Gravedad y espacio-tiempo
+  - Predicciones probabilísticas
+## 3. La lógica y la argumentación
+- Premisas y conclusión
+  - Proposiciones que aportan razones
+  - Afirmación que se justifica
+- Verdad y validez
+  - Verdad de las proposiciones
+  - Validez de la inferencia
+- Conectivas
+  - Negación
+  - Conjunción y disyunción inclusiva
+- Condicional
+  - Antecedente verdadero y consecuente falso
+  - Única fila falsa en la tabla de verdad
+- Falacias formales
+  - Modus ponens como inferencia válida
+  - Afirmación del consecuente como error
+- Falacias informales y sesgos
+  - Ataque a la persona
+  - Sesgo de confirmación
+## 4. El método científico
+- Hipótesis y predicción
+  - Explicación provisional
+  - Consecuencia observable
+- Control de variables
+  - Comparación de periodos semejantes
+  - Descarte de explicaciones alternativas
+- Inducción
+  - De casos observados a casos nuevos
+  - Hume y el problema de la justificación
+- Falsabilidad
+  - Popper y la posibilidad de refutación
+  - Corroboración provisional
+- Paradigmas y revoluciones
+  - Kuhn y la ciencia normal
+  - Anomalías y crisis
+  - Cambio de paradigma
+## 5. ¿Qué razones tenemos para confiar en la ciencia?
+- Pruebas independientes
+  - Movimiento aparente del Sol
+  - Péndulo de Foucault y rotación terrestre
+- Revisión pública
+  - Transparencia de los métodos
+  - Comprobación por otros equipos
+- Pseudociencia
+  - Selección interesada de aciertos
+  - Evasión de posibles refutaciones

@@ -654,13 +654,17 @@ def escribir_guia_primero(actividad, destino):
 
 
 def escribir_problemas(unidades, tests, mapas, presentaciones):
-    def pagina(destino, titulo, cuerpo, rotulo="", seccion="Problemas de filosofía"):
+    estilos = leer(RAIZ / "plantillas" / "unidad.css") + leer(RAIZ / "plantillas" / "pie-manual.css")
+    publicadas = [(u["n"], u["nombre"], f'problemas-{u["n"]:02d}') for u in unidades if u["apartados"]]
+    pies = manual_capitulos.pies_lectura(publicadas, "Unidades de Problemas filosóficos")
+
+    def pagina(destino, titulo, cuerpo, rotulo="", seccion="Problemas de filosofía", css=""):
         unidad = re.match(r"problemas-(\d+)", destino)
         enlaces = [(ruta + (f"#unidad-{int(unidad[1])}" if unidad and ruta != "problemas.html" else ""), nombre)
                    for ruta, nombre in SECCIONES_PRIMERO]
         escribir_lectura(destino, f"{titulo} · Problemas de filosofía", rotulo,
                          html.escape(seccion) if rotulo else titulo_cabecera(seccion),
-                         [*enlaces, ("../index.html", "← Inicio")], cuerpo)
+                         [*enlaces, ("../index.html", "← Inicio")], cuerpo, css)
 
     filas = []
     for u in unidades:
@@ -704,12 +708,18 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
         test = tests.get(u["n"])
         ruta_resumen = CONTENIDO / "problemas" / f"unidad-{u['n']:02d}-resumen.md"
         general = leer(ruta_resumen).strip() if ruta_resumen.exists() else ""
+        enlaces_visores = "".join(
+            f'<a href="{clave}-esquemas.html#{ident}">{html.escape(nombre)} →</a>'
+            for ident, nombre, _ in vistas if ident.startswith("presentacion") or nombre == "Esquema interactivo")
         recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">'
             + ('<a href="#resumen">' if general or resumenes else '<a aria-disabled="true">') + 'Resumen →</a>'
-            + (f'<a href="{clave}-esquemas.html">' if vistas else '<a aria-disabled="true">') + "Esquemas →</a>"
+            + enlaces_visores
+            + (f'<a href="{clave}-esquemas.html#{laminas[0]}">Esquemas →</a>'
+               if (laminas := [i for i, _, x in vistas if 'class="lamina"' in x]) else
+               '' if vistas else '<a aria-disabled="true">Esquemas →</a>')
             + ('<a id="test-link" href="#test">' if test else '<a aria-disabled="true">')
             + 'Test de autoevaluación →</a><div id="notas"></div>'
-            f'<a href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
+            f'<a class="destacado" href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
             f'Descargar unidad {u["n"]} en Word ↓</a></div>')
         resumen = ""
         if general or resumenes:
@@ -725,10 +735,11 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                 f'<script id="test-datos" type="application/json">{datos}</script>\n<script>\n'
                 + leer(RAIZ / "plantillas" / "test.js") + "</script>") if test else ""
         pagina(f'problemas-{u["n"]:02d}.html', u["nombre"],
-               f'<p class="unidad">Unidad {u["n"]}</p>\n<h1>{html.escape(u["nombre"])}</h1>\n'
+               f'<div class="hero"><p class="unidad">Unidad {u["n"]}</p>'
+               f'<h1>{html.escape(u["nombre"])}</h1></div>'
                '<div class="layout"><aside>\n<p>En esta unidad</p>\n'
                f'<nav id="indice" aria-label="Contenido">{"".join(indice)}</nav>\n{recursos}\n</aside>\n<article>\n'
-               + resumen + "\n".join(secciones) + f"\n</article>{quiz}</div>")
+               + resumen + "\n".join(secciones) + f"\n</article>{quiz}</div>" + pies.get(clave, ""), css=estilos)
 
 
 def leer_videos(temas):
@@ -1036,8 +1047,6 @@ def generar_esquemas_interactivos(mapas, prefijo="tema"):
     destino.mkdir(parents=True, exist_ok=True)
     base = RAIZ / "plantillas"
     plantilla = leer_plantilla("esquema.html")
-    vista = leer(base / "esquema-unidad.js") if prefijo == "unidad" else ""
-    plantilla = plantilla.replace("{{VISTA_UNIDAD}}", vista)
     plantilla = plantilla.replace("{{LECTOR}}", leer(base / "esquema.js"))
     plantilla = plantilla.replace("{{NOTAS}}", leer(base / "notas-esquema.css"))
     bibliotecas = leer(base / "markmap.json").replace("<", "\\u003c")
