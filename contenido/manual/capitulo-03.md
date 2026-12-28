@@ -2,7 +2,7 @@
 
 ## La Atenas democrática
 
-En el siglo V a. C., Atenas se convirtió en la ciudad más importante de Grecia. Había dirigido la defensa contra los persas, dominaba el comercio del Egeo y atraía a artistas y pensadores de otras ciudades. Alcanzó su mayor esplendor con Pericles, el político que la gobernó durante unos treinta años.
+En el siglo V a. C., Atenas se convirtió en la ciudad más importante de Grecia. Había tenido un papel decisivo en la defensa contra los persas, dominaba el comercio del Egeo y atraía a artistas y pensadores de otras ciudades. Alcanzó su mayor esplendor con Pericles, el político más influyente de la ciudad durante unos treinta años.
 
 Su régimen era una **democracia directa**, en la que los ciudadanos no elegían representantes, sino que votaban ellos mismos las leyes en la Asamblea y juzgaban en los tribunales. Solo eran ciudadanos los varones libres de familia ateniense, de modo que las mujeres, los esclavos y los extranjeros quedaban fuera. Aun con estos límites, el poder dejó de depender únicamente del linaje, y saber hablar en público pasó a ser una necesidad.
 
@@ -110,7 +110,7 @@ Los sofistas discutieron si las diferencias entre las personas proceden de la na
 
 **Aspasia de Mileto** fue una excepción. Llegó a Atenas como extranjera y fue la compañera de Pericles, con quien tuvo un hijo. Según la tradición, su casa era un lugar de encuentro para políticos y filósofos, y varios autores antiguos la presentan como maestra de retórica. En el _Menéxeno_, Platón hace decir a Sócrates que aprendió de ella, aunque el tono del diálogo es irónico.
 
-No conservamos ningún escrito suyo, y los poetas cómicos se burlaron de ella para atacar a Pericles. Lo que sabemos procede de autores antiguos, todos varones, por lo que no es posible reconstruir su pensamiento. Su caso muestra que una mujer podía destacar en la vida intelectual de Atenas y, al mismo tiempo, lo difícil que era que se reconociera su valor.
+No conservamos ningún escrito suyo, y los poetas cómicos se burlaron de ella para atacar a Pericles. Plutarco cuenta que fue acusada de impiedad y absuelta, aunque muchos historiadores dudan de que ese juicio existiera. Lo que sabemos procede de autores antiguos, todos varones, por lo que no es posible reconstruir su pensamiento. Su caso muestra que una mujer podía destacar en la vida intelectual de Atenas y, al mismo tiempo, lo difícil que era que se reconociera su valor.
 
 > Las mujeres atenienses estaban excluidas de la política y de la educación superior. Aspasia destacó como maestra de retórica, pero no se conserva ninguna obra suya y solo la conocemos por lo que otros escribieron.
 
