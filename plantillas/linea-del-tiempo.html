@@ -192,7 +192,10 @@ periods.forEach((s,i)=>selector.add(new Option((i+1)+' · '+s,i)));
 function setLabel(){
  selector.value=stage;$('prev').disabled=!stage;$('next').disabled=stage===periods.length-1;
  $('heading').textContent=chart?'Comparar vidas':names[stage]?.[part]||headings[stage];
- document.querySelector('.nav-links a').href='esquemas.html#tema-'+(stage+1);document.querySelector('.nav-links a').textContent='Esquemas · T'+(stage+1)
+ const esquemas=document.querySelector('.nav-links a[href^="esquemas.html"]');
+ esquemas.setAttribute('href','esquemas.html#tema-'+(stage+1));
+ esquemas.textContent='Esquemas · T'+(stage+1);
+ document.querySelector('.nav-links a[href^="apuntes.html"]').setAttribute('href','apuntes.html#tema-'+(stage+1));
 }
 function render(){
  setLabel();$('a').setAttribute('aria-pressed',!chart);$('b').setAttribute('aria-pressed',chart);
