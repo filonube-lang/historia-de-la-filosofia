@@ -1,7 +1,7 @@
 # Historia de la filosofía
 
 Materiales de Historia de la Filosofía para 2.º de Bachillerato, pensados para preparar la PAU de la Comunitat Valenciana.
-Incluye también una sección de Filosofía de 1.º, «Problemas filosóficos», y el índice de un manual en preparación.
+Incluye también una sección de Filosofía de 1.º, «Problemas filosóficos», y un manual de Historia de la Filosofía de 61 capítulos.
 Web pública: <https://filonube-lang.github.io/historia-de-la-filosofia/>
 
 ## Qué hay
@@ -38,8 +38,9 @@ Web pública: <https://filonube-lang.github.io/historia-de-la-filosofia/>
 
 ### Manual de Historia de la Filosofía
 
-- `apps/manual.html`: índice por épocas. Enlaza las doce fichas de autor y muestra sin enlace los capítulos pendientes.
-  Se edita en `contenido/manual/indice.md`.
+- `apps/manual.html`: índice por épocas, con buscador. Enlaza los 61 capítulos: las doce fichas de autor y los otros 49,
+  que están en `apps/capitulo-NN.html` y cuyos textos se guardan en `contenido/manual/`.
+  El índice se edita en `contenido/manual/indice.md`.
 
 ## Cómo se edita
 

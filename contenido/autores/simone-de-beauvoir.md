@@ -72,7 +72,7 @@ Durante la infancia, los valores parecen tan firmes como el sol y la luna, porqu
 
 ### Querer la libertad de los otros
 
-Todo valor nace de la libertad de alguien. Quien quiere que su vida tenga valor debe querer, por tanto, la libertad que lo hace posible, y no puede limitarse a la suya. Nuestros proyectos necesitan que otras personas los comprendan, los continúen o los discutan, y un reconocimiento obtenido por la fuerza no sirve de nada. «Quererse libre es también querer libres a los demás».
+Todo valor nace de la libertad de alguien. Quien quiere que su vida tenga valor debe querer, por tanto, la libertad que lo hace posible, y no puede limitarse a la suya. Nuestros proyectos necesitan que otras personas los comprendan, los continúen o los discutan, y un reconocimiento obtenido por la fuerza no sirve de nada. «Quererse libre es también querer libres a los demás» (_Para una moral de la ambigüedad_, II).
 
 La opresión es, en consecuencia, inmoral, y quien la sufre tiene derecho a rebelarse. Para impedirlo, los opresores suelen presentar la opresión como un hecho natural, porque nadie puede rebelarse contra la naturaleza. Esta observación prepara el análisis de la situación de las mujeres.
 
