@@ -1,14 +1,18 @@
 # Platón
 
-## La condena de Sócrates
+## Biografía de Platón
 
-Platón nació hacia el 427 a. C. en el seno de una familia aristocrática ateniense. Todo parecía indicar que acabaría ocupando un cargo político en su ciudad. Durante su juventud vivió los desastres de la guerra del Peloponeso, que terminó en el 404 a. C. con la derrota de Atenas. A la guerra siguió el gobierno oligárquico de los Treinta Tiranos, del que formaban parte algunos de sus familiares.
+Platón nació hacia el 427 a. C. en el seno de una familia aristocrática ateniense. Creció mientras Atenas y Esparta se disputaban la hegemonía sobre el mundo griego en la guerra del Peloponeso. Como muchos jóvenes de su condición, aspiraba a participar en el gobierno de su ciudad.
 
-Sócrates se negó a obedecer a los Treinta cuando le ordenaron detener a León de Salamina para darle muerte. Años después, en el 399 a. C., los tribunales de la democracia restaurada condenaron a muerte al propio Sócrates. ¿Cómo podían los encargados de administrar justicia condenar al hombre que Platón consideraba el más justo de su tiempo?
+En su juventud conoció a Sócrates y se unió al grupo de jóvenes que lo acompañaban en sus conversaciones por Atenas. Años después, al escribir sus diálogos, Platón hizo de su maestro el protagonista de muchos de ellos. Gracias a esas obras podemos hacernos una idea de lo que suponía conversar con Sócrates. Quien se creía capaz de gobernar la ciudad podía acabar reconociendo que ni siquiera sabía explicar qué era la justicia.
 
-Antes de dedicarse a la política tenía que reflexionar sobre cómo conseguir una sociedad justa. Por ello, podemos acercarnos a la filosofía de Platón partiendo de un interés político. En la República, la pregunta por la justicia de la ciudad acabará llevándonos hasta el interior de cada uno de nosotros.
+Cuando Atenas perdió la guerra en el 404 a. C., algunos parientes de Platón participaron en el gobierno de los Treinta Tiranos y lo invitaron a colaborar con ellos. Pronto se desengañó. Los Treinta llegaron a ordenar a Sócrates que detuviera a un ciudadano inocente, León de Salamina, para darle muerte. Sócrates se negó a obedecer. Pocos años después, en el 399 a. C., un tribunal de la democracia restaurada condenó a muerte a su maestro.
 
-> La experiencia de la tiranía y la condena de Sócrates bajo la democracia llevan a Platón a preguntarse qué hace justa a una ciudad.
+Hacia los cuarenta años, Platón viajó al sur de Italia y a Sicilia. En Siracusa trabó amistad con Dión, un joven emparentado con el tirano que gobernaba la ciudad. A su regreso a Atenas fundó, hacia el 387 a. C., una escuela de filosofía conocida como la Academia. Allí se formó, entre otros, Aristóteles.
+
+Platón tenía ya unos sesenta años cuando Dión lo animó a volver a Siracusa para encargarse de la educación del nuevo gobernante, Dionisio II. ¿Qué mejor ocasión para averiguar si la filosofía podía ayudar a alguien a gobernar con justicia? Platón volvió a Sicilia en dos ocasiones, pero sus intentos de educar al tirano fracasaron. Pasó sus últimos años en Atenas, donde murió hacia el 347 a. C.
+
+> Desde sus primeras experiencias en Atenas hasta sus viajes a Siracusa, a Platón le preocupó cómo formar a quienes habían de gobernar la ciudad.
 
 ## Política
 

@@ -548,7 +548,7 @@ def leer_manual():
 
 
 # Apartados de las fichas que conservan su dirección anterior.
-ANCLAS = {"platon": {"La condena de Sócrates": "socrates", "Política": "politica",
+ANCLAS = {"platon": {"Biografía de Platón": "socrates", "Política": "politica",
                      "Antropología": "antropologia", "Epistemología": "epistemologia",
                      "Metafísica y ontología": "metafisica", "Pedagogía": "pedagogia", "Ética": "etica"}}
 
