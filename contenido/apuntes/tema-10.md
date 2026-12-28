@@ -28,7 +28,7 @@ El esquema de Hobbes tiene forma contractualista, porque el poder político nace
 
 ### John Locke (1632-1704)
 
-Para **John Locke**, los seres humanos en **estado de naturaleza** no son violentos ni egoístas, sino básicamente bondadosos. Y lo más importante: ya antes de cualquier pacto poseen tres derechos que les pertenecen por el simple hecho de ser personas: el derecho a la vida, a la libertad y a la propiedad. Nadie se los ha concedido, y nadie puede arrebatárselos legítimamente.
+Para **John Locke**, los seres humanos en **estado de naturaleza** no viven en una guerra permanente. Son libres e iguales, y la razón les enseña una ley natural que prohíbe dañar a los demás. Y lo más importante: ya antes de cualquier pacto poseen tres derechos que les pertenecen por el simple hecho de ser personas: el derecho a la vida, a la libertad y a la propiedad. Nadie se los ha concedido, y nadie puede arrebatárselos legítimamente.
 
 El problema es que en el **estado de naturaleza**, sin ninguna autoridad que los proteja, esos derechos pueden ser violados por quienes anteponen sus intereses a los de los demás. Por eso los individuos deciden crear un gobierno, pero con un propósito muy concreto: garantizar el respeto a esos **derechos naturales**. El gobierno no recibe un **poder absoluto**, sino uno limitado y condicionado. Si los gobernantes incumplen ese mandato y vulneran los derechos de los ciudadanos, estos tienen derecho a rebelarse y a retirarles la autoridad que les habían concedido.
 
