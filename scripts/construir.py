@@ -400,7 +400,7 @@ def navegacion(destino, prefijo=""):
     if destino in GUIAS:
         guia, titulo = GUIAS[destino]
         enlaces.append(f'<a class="action guia" href="{guia}">{titulo}</a>')
-    secciones = SECCIONES_PRIMERO if destino.startswith("problemas-") else SECCIONES
+    secciones = SECCIONES_PRIMERO if destino == "problemas.html" or destino.startswith("problemas-") else SECCIONES
     if destino == "linea-del-tiempo.html":
         enlaces.append(f'<a class="action guia" href="{prefijo}esquemas.html#tema-1">Esquemas · T1</a>')
     for ruta, nombre in secciones:
@@ -655,6 +655,25 @@ def escribir_guia_primero(actividad, destino):
     guardar(RAIZ / "apps" / archivo, texto)
 
 
+def escribir_portada_problemas(unidades):
+    portada = leer_plantilla("problemas.html")
+    tarjetas = []
+    for u in unidades:
+        numero = f'{u["n"]:02d}'
+        dibujo = f"unidad-{numero}" if u["n"] <= 6 else "unidad-01"
+        interior = (
+            f'<svg class="dibujo" viewBox="0 0 72 64" aria-hidden="true"><use href="#{dibujo}"/></svg>'
+            f'<span class="numero">{numero}</span>'
+            f'<h3>{html.escape(u["nombre"])}</h3><p>{html.escape(u["descripcion"])}</p>'
+        )
+        if u["apartados"]:
+            tarjetas.append(f'<li><a href="problemas-{numero}.html">{interior}</a></li>')
+        else:
+            tarjetas.append(f'<li><div>{interior}<small>Próximamente</small></div></li>')
+    portada = portada.replace("{{NAV}}", navegacion("problemas.html"))
+    guardar(RAIZ / "apps" / "problemas.html", portada.replace("{{UNIDADES}}", "\n".join(tarjetas)))
+
+
 def escribir_problemas(unidades, tests, mapas, presentaciones):
     estilos = leer(RAIZ / "plantillas" / "unidad.css") + leer(RAIZ / "plantillas" / "pie-manual.css")
     publicadas = [(u["n"], u["nombre"], f'problemas-{u["n"]:02d}') for u in unidades if u["apartados"]]
@@ -677,16 +696,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                          html.escape(seccion) if rotulo else titulo_cabecera(seccion),
                          [*enlaces, ("../index.html", "← Inicio")], cuerpo, css)
 
-    filas = []
-    for u in unidades:
-        interior = (f'<span class="n">{u["n"]}</span><b>{html.escape(u["nombre"])}</b>'
-                    f'<span class="d">{html.escape(u["descripcion"])}</span>')
-        if u["apartados"]:
-            filas.append(f'<li><a href="problemas-{u["n"]:02d}.html">{interior}</a></li>')
-        else:
-            filas.append(f'<li><div>{interior}<span class="estado">Próximamente</span></div></li>')
-    pagina("problemas.html", "Unidades",
-           '<h1>Unidades</h1>\n<ol class="lista">\n' + "\n".join(filas) + "\n</ol>")
+    escribir_portada_problemas(unidades)
 
     for u in unidades:
         if not u["apartados"]:
