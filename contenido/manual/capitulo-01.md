@@ -36,6 +36,8 @@ Ningún hecho aislado explica la aparición de la filosofía. Se suelen señalar
 
 - **El contacto con otros pueblos.** Los viajes y las colonias mostraron que cada pueblo tenía sus propios dioses y relatos, de modo que resultaba más difícil creer que los propios fueran los únicos verdaderos.
 
+- **Los cambios sociales.** El comercio enriqueció a personas que no pertenecían a familias nobles. El ideal heroico de los poemas homéricos, propio de la aristocracia guerrera, tenía poco que ver con su forma de vida, y eso contribuyó a que el mito perdiera autoridad.
+
 - **La escritura.** Un relato escrito puede releerse y compararse con otros, y así es más fácil descubrir sus contradicciones que cuando solo se escucha.
 
 - **La vida de la polis.** Las leyes escritas y los debates públicos acostumbraron a los ciudadanos a pedir razones y a darlas. Quien quería convencer a los demás ya no podía apoyarse solo en su linaje.
@@ -48,7 +50,7 @@ Ningún hecho aislado explica la aparición de la filosofía. Se suelen señalar
 
 Los griegos aprendieron mucho de otras culturas. Las matemáticas egipcias y la astronomía de Babilonia eran más antiguas que las suyas, y algunos de sus mitos se parecen a los de Oriente Próximo. Mileto, la ciudad de los primeros filósofos, estaba en la costa de la actual Turquía, en contacto con esos pueblos. Los griegos no empezaron, por tanto, de cero. Su aportación fue buscar una explicación general de la naturaleza y someterla a discusión.
 
-> La filosofía fue posible gracias al contacto con otros pueblos, la escritura, los debates de la polis, la falta de una doctrina religiosa obligatoria y el ocio. Los griegos aprovecharon además conocimientos de Egipto y Babilonia.
+> La filosofía fue posible gracias al contacto con otros pueblos, los cambios sociales, la escritura, los debates de la polis, la falta de una doctrina religiosa obligatoria y el ocio. Los griegos aprovecharon además conocimientos de Egipto y Babilonia.
 
 ## Del mito al _logos_
 
