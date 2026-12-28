@@ -1796,5 +1796,39 @@
     "texto": "Para Russell, decir que el actual rey de Francia es calvo implica que existe exactamente un rey de Francia y que es calvo. Al fallar la primera condición, la afirmación es falsa.",
     "comparacion": "¿En qué se distingue negar que haya un rey de afirmar que el rey tiene pelo?",
     "retrato": "russell.webp"
+  },
+  "popper": {
+    "nombre": "Karl Popper",
+    "nacimiento": 1902,
+    "muerte": 1994,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía de la ciencia",
+    "color": 9,
+    "temas": [
+      11
+    ],
+    "alias": "Karl Raimund Popper",
+    "pregunta": "¿Cuántos cisnes blancos hacen falta para demostrar que todos lo son?",
+    "texto": "Por muchos cisnes blancos que observemos, uno negro bastaría para refutar la afirmación. Popper llama falsable a una teoría si podemos indicar qué observación sería incompatible con ella.",
+    "comparacion": "¿Qué resultado te haría abandonar una hipótesis?",
+    "retrato": "popper.webp"
+  },
+  "kuhn": {
+    "nombre": "Thomas Kuhn",
+    "nacimiento": 1922,
+    "muerte": 1996,
+    "aproximada": false,
+    "fecha": "",
+    "grupo": "Filosofía de la ciencia",
+    "color": 9,
+    "temas": [
+      11
+    ],
+    "alias": "Thomas Samuel Kuhn",
+    "pregunta": "¿Por qué los científicos mantienen una teoría cuando algo no encaja?",
+    "texto": "En la ciencia normal, los investigadores intentan resolver los problemas con los métodos y modelos que comparten. Kuhn llama paradigma a ese marco común. Si las anomalías persisten, puede abrirse una crisis.",
+    "comparacion": "¿Qué diferencia hay entre resolver un problema dentro de un paradigma y cambiar de paradigma?",
+    "retrato": "kuhn.webp"
   }
 }
