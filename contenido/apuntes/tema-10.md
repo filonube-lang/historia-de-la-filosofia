@@ -8,6 +8,8 @@ Con esa idea, los ilustrados aplicaron la razón al estudio de la moral, las ins
 
 Sin embargo, la realidad mostró una contradicción evidente: las mujeres, los esclavos y los pobres quedaban excluidos de esos derechos que se decían universales. Pensadoras como **Olympe de Gouges** y **Mary Wollstonecraft** lo señalaron y exigieron que los ideales de **igualdad** y libertad se aplicaran también a ellas, poniendo en evidencia los límites del propio movimiento ilustrado.
 
+Esa exclusión se debía a los prejuicios de la época y podía corregirse. Kant estudió un límite distinto, que pertenece a la propia **razón**. Podemos pensar que el alma es inmortal, pero no podemos demostrarlo ni refutarlo, porque nuestro conocimiento teórico no va más allá de la experiencia posible.
+
 Partiendo de la igualdad natural de los seres humanos, se derivaba una exigencia política: si todos somos libres e iguales por naturaleza, el poder debe justificarse mediante un pacto, es decir, un acuerdo deliberado entre individuos. Este es el punto de partida de las distintas teorías del **contrato social**.
 
 ## 1. El contrato social
@@ -103,3 +105,9 @@ Su fama se consolidó con la publicación de **_Vindicación de los derechos del
 En 1792 se trasladó a París para observar de cerca la **Revolución francesa**, cuyas reflexiones plasmó en una obra histórica publicada en 1794. Durante esta etapa mantuvo una relación con Gilbert Imlay, con quien tuvo una hija en 1794. Regresó a Londres en 1795 y atravesó un periodo de grave inestabilidad emocional, hasta la ruptura definitiva en 1796.
 
 En 1796 inició una relación con el filósofo **William Godwin**, con quien se casó en 1797. Ese mismo año dio a luz a su segunda hija, **Mary Shelley**, futura autora de _Frankenstein_. Mary Wollstonecraft murió el 10 de septiembre de 1797, once días después del parto, a causa de complicaciones posparto.
+
+### La igualdad de derechos en De Gouges y Wollstonecraft
+
+**Olympe de Gouges** parte de las obligaciones que la sociedad ya imponía a las mujeres. Si tenían que pagar impuestos y responder ante la ley de sus actos, debían poder intervenir también en la elaboración de esa ley y decidir sobre los impuestos. **Mary Wollstonecraft**, por su parte, examina el argumento con el que se justificaba su exclusión. A las niñas se las educaba para que dependieran del juicio de los hombres y después se alegaba esa misma dependencia como prueba de que eran incapaces de pensar por sí mismas.
+
+Las dos quisieron que las mujeres intervinieran en la política, pues también Wollstonecraft sugirió que tuvieran representantes. Se distinguen por el argumento que desarrollan. De Gouges muestra la contradicción de exigirles las obligaciones de la **ciudadanía** y negarles sus derechos, y Wollstonecraft explica cómo la **educación** hacía que esa desigualdad pareciera natural.

@@ -44,15 +44,15 @@
     "e": "Ambas corrientes comparten la inquietud, aunque proponen caminos opuestos."
   },
   {
-    "q": "¿Qué razonamiento aplica una regla general a un caso particular?",
+    "q": "¿En qué razonamiento la conclusión se sigue necesariamente de las premisas?",
     "o": [
       "La inducción, que generaliza a partir de casos particulares observados.",
-      "La deducción, que extrae conclusiones particulares de premisas generales.",
+      "La deducción, que garantiza la conclusión si las premisas son verdaderas.",
       "La intuición, que capta de golpe una verdad sin ningún razonamiento previo.",
       "La enumeración, que revisa todo el proceso para no omitir ningún paso."
     ],
     "a": 1,
-    "e": "Si las premisas son verdaderas, la conclusión lo es necesariamente."
+    "e": "En la inducción, los casos observados apoyan la conclusión sin garantizarla."
   },
   {
     "q": "¿Qué regla cartesiana aplicas al dividir un problema difícil en partes sencillas?",

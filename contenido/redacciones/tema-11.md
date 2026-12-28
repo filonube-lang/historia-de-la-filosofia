@@ -22,6 +22,6 @@ Esta moral de esclavos, institucionalizada por el cristianismo, representa una n
 
 El individuo que ha superado la moral tradicional, ha asumido el nihilismo y vive afirmando su existencia con todas sus contradicciones es un superhombre, pues asume el eterno retorno, es decir, la posibilidad de que su vida se repita infinitamente con todos sus sufrimientos y alegrías, y aun así la ama y la afirma plenamente.
 
-En conclusión, tanto Marx como Nietzsche, aunque parten de ámbitos distintos comparten la sospecha de que los discursos y valores establecidos ocultan intereses que deben ser desenmascaradas.
+En conclusión, tanto Marx como Nietzsche, aunque parten de ámbitos distintos comparten la sospecha de que los discursos y valores establecidos ocultan intereses que deben ser desenmascarados.
 
 Marx denunció la ideología como disfraz de la explotación capitalista y abogó por una revolución que liberara al ser humano de la alienación económica y social. Nietzsche, por su parte, denunció la moral tradicional como un veneno contra las fuerzas vitales del ser humano y propuso una transformación radical de los valores que permitiera al individuo afirmar su existencia con plenitud y autenticidad.
