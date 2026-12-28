@@ -1,4 +1,4 @@
-# De los monasterios a las universidades
+# La filosofía cristiana entre los siglos V y XII
 
 ## El saber en la Edad Media
 

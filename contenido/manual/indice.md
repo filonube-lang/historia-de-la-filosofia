@@ -18,7 +18,7 @@ Los capítulos sin barra enlazan a su portada en preparación. `##` es una époc
 
 9. El cristianismo y la filosofía griega | capitulo-09
 10. Agustín de Hipona | agustin
-11. De los monasterios a las universidades | capitulo-11
+11. La filosofía cristiana entre los siglos V y XII | capitulo-11
 12. La filosofía islámica y judía | capitulo-12
 13. Tomás de Aquino | tomas-de-aquino
 14. Buenaventura, Llull y Duns Escoto | capitulo-14
