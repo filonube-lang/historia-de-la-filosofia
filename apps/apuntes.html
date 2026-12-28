@@ -288,12 +288,15 @@ function renderList(searching) {
     resources.hidden = false;
     const videos = resourceLink('Materiales multimedia', 'videos.html#tema-' + topic);
     videos.id = 'videos-link';
-    resources.replaceChildren(
-      resourceLink('Apuntes del libro', bookLinks[topic]),
-      resourceLink('Ampliación', extraLinks[topic]),
-      videos,
-      resourceLink('Esquemas', 'esquemas.html#tema-' + topic)
-    );
+    const recursos = [];
+    if (bookLinks[topic]) {
+      recursos.push(resourceLink('Apuntes del libro', bookLinks[topic]));
+    }
+    if (extraLinks[topic]) {
+      recursos.push(resourceLink('Ampliación', extraLinks[topic]));
+    }
+    recursos.push(videos, resourceLink('Esquemas', 'esquemas.html#tema-' + topic));
+    resources.replaceChildren(...recursos);
     for (const [nombre, destino] of data.autores[topic] || []) {
       resources.append(resourceLink('Filosofía de ' + nombre, destino));
     }

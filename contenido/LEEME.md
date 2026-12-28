@@ -227,7 +227,7 @@ Apuntes del libro | https://ejemplo.org/tema-3
 Ampliación |
 ```
 
-El enlace vacío se muestra como «Próximamente». Usa una sola línea por recurso y tema.
+Si dejas la URL vacía o quitas la línea, el enlace no aparece en la web. Usa una sola línea por recurso y tema.
 Comprueba que el alumnado puede abrir el documento. Cambiar la dirección aquí no modifica los permisos de SharePoint.
 Al guardar los cambios en `main`, GitHub reconstruye la web.
 
