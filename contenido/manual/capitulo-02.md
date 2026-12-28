@@ -46,7 +46,7 @@ Los filósofos de Mileto habían preguntado de qué están hechas las cosas. Los
 
 ### Los números
 
-Los pitagóricos descubrieron que los sonidos que combinan bien dependen de proporciones sencillas. Una cuerda con la mitad de longitud que otra produce la misma nota en un tono más agudo, la octava. Si la música obedece a los números, pensaron, también puede hacerlo el resto de la realidad.
+Los pitagóricos descubrieron que los sonidos que combinan bien dependen de proporciones sencillas. Una cuerda con la mitad de longitud que otra produce la misma nota, pero más aguda, la octava. Si la música obedece a los números, pensaron, también puede hacerlo el resto de la realidad.
 
 Aristóteles resume su doctrina diciendo que para ellos las cosas son números (_Metafísica_, I, 5). El principio de la realidad es, según esta idea, la proporción matemática que da a cada cosa su forma. Llamaron **armonía** al acuerdo entre elementos opuestos, y la encontraban tanto en la música como en los movimientos de los astros.
 

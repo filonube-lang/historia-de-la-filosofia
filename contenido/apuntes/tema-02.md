@@ -54,7 +54,7 @@ Hasta este punto, los **presocráticos** habían tratado de explicar la realidad
 
 Con **Heráclito** de Éfeso, el **problema de la realidad** adopta una formulación radicalmente nueva. Frente a los filósofos anteriores, que buscaban un principio estable que permaneciera bajo el **cambio**, Heráclito situó el cambio mismo en el centro de la realidad. Su pensamiento se resume tradicionalmente en la expresión “todo fluye”, con la que pretendía indicar que nada permanece idéntico a sí mismo en el transcurso del tiempo.
 
-Para **Heráclito**, la realidad no es una colección de cosas fijas, sino un **proceso continuo de transformación**. Todo está en movimiento, todo deviene. La imagen del río, en el que no es posible bañarse dos veces porque el **agua** nunca es la misma, ilustra esta idea de forma clara. La estabilidad que creemos percibir no es más que una apariencia producida por nuestros sentidos.
+Para **Heráclito**, la realidad no es una colección de cosas fijas, sino un **proceso continuo de transformación**. Todo está en movimiento, todo deviene. La imagen del río, en el que no es posible bañarse dos veces porque el **agua** nunca es la misma, ilustra esta idea de forma clara. El río, sin embargo, sigue siendo el mismo, porque su estabilidad consiste precisamente en ese cambio continuo.
 
 Sin embargo, este cambio constante no implica caos. Heráclito sostiene que el **devenir** está regido por el _logos_, una razón o ley universal que gobierna el orden del **_cosmos_**. Aunque las cosas cambian, lo hacen conforme a una estructura racional que mantiene la armonía del conjunto. El mundo es un equilibrio dinámico, no una realidad desordenada.
 
