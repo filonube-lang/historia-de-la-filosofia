@@ -8,7 +8,7 @@ Estudió en un colegio pietista y después en la universidad de su ciudad, donde
 
 Después de conseguir la cátedra estuvo casi once años sin publicar ninguna obra importante, porque preparaba la _Crítica de la razón pura_, que apareció en 1781, cuando tenía cincuenta y siete años. En los años siguientes publicó sus demás obras principales. Se suele llamar **período precrítico** a la etapa anterior y **período crítico** a la que empieza con esa obra.
 
-Prusia estaba gobernada por Federico II, que protegía a los ilustrados y toleraba las distintas religiones. Su sucesor, Federico Guillermo II, aumentó la censura y en 1794 amenazó a Kant con sancionarlo si volvía a publicar ideas como las de su libro sobre la religión. Kant prometió no tratar más el tema y mantuvo la promesa hasta la muerte del rey. Kant siguió con interés la Revolución francesa y murió en Königsberg el 12 de febrero de 1804.
+Prusia estaba gobernada por Federico II, que protegía a los ilustrados y toleraba las distintas religiones. Su sucesor, Federico Guillermo II, aumentó la censura y en 1794 amenazó a Kant con sancionarlo si volvía a publicar ideas como las de su libro sobre la religión. Kant prometió no tratar más el tema y mantuvo la promesa hasta la muerte del rey. Siguió con interés la Revolución francesa y murió en Königsberg el 12 de febrero de 1804.
 
 Sus obras más importantes son estas:
 

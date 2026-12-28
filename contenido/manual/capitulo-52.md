@@ -12,7 +12,7 @@ A mediados del siglo XX, la filosofía analítica cambió de dirección. Los pri
 
 - **Acto perlocutivo.** Es el efecto que produce en quien escucha, que quizá se asuste y eche a correr.
 
-Un acto de habla no es verdadero ni falso, pero puede salir mal. Una promesa hecha sin intención de cumplirla es un fraude, y una condena pronunciada por quien no es juez carece de valor.
+Las promesas y las condenas no son verdaderas ni falsas, pero pueden salir mal. Una promesa hecha sin intención de cumplirla es un fraude, y una condena pronunciada por quien no es juez carece de valor.
 
 ## Quine y el conjunto de nuestras creencias
 

@@ -2,7 +2,7 @@
 
 ## Vida y obras
 
-**Ludwig Wittgenstein** nació en Viena en 1889, en una de las familias más ricas de Austria. Estudió ingeniería, y los cálculos lo llevaron a interesarse por los fundamentos de las matemáticas. En 1911 llegó a Cambridge para aprender lógica con Bertrand Russell, que pronto lo consideró su mejor alumno.
+**Ludwig Wittgenstein** nació en Viena en 1889, en una de las familias más ricas de Austria. Estudió ingeniería, y los cálculos lo llevaron a interesarse por los fundamentos de las matemáticas. En 1911 llegó a Cambridge para aprender lógica con Bertrand Russell, que pronto lo consideró un genio.
 
 En la Primera Guerra Mundial se alistó como voluntario en el ejército austriaco, y durante esos años escribió su primer libro. Creía haber resuelto en él, en lo esencial, los problemas de la filosofía. Renunció a su herencia y trabajó como maestro de escuela en pueblos de Austria. En 1929 volvió a Cambridge, convencido de que le quedaba trabajo por hacer, y allí enseñó hasta 1947. Murió en esa ciudad en 1951.
 

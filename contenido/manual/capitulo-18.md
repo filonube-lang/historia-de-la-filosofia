@@ -84,7 +84,7 @@ Su confianza en la experiencia anuncia el empirismo. Concedió, sin embargo, poc
 
 ## Newton y la nueva imagen del mundo
 
-**Isaac Newton** (1642-1727) reunió los resultados anteriores en una sola teoría. En los _Principios matemáticos de la filosofía natural_, de 1687, formuló las leyes del movimiento y la **ley de la gravitación universal**. Según esta última, todos los cuerpos se atraen con una fuerza que depende de sus masas y de la distancia que los separa. La misma fuerza hace caer una manzana y mantiene a la Luna en su órbita. Desaparecía así la división entre el cielo y la Tierra, porque en todo el universo rigen las mismas leyes.
+**Isaac Newton** (1643-1727) reunió los resultados anteriores en una sola teoría. En los _Principios matemáticos de la filosofía natural_, de 1687, formuló las leyes del movimiento y la **ley de la gravitación universal**. Según esta última, todos los cuerpos se atraen con una fuerza que depende de sus masas y de la distancia que los separa. La misma fuerza hace caer una manzana y mantiene a la Luna en su órbita. Desaparecía así la división entre el cielo y la Tierra, porque en todo el universo rigen las mismas leyes.
 
 Newton podía calcular los efectos de la gravedad, pero reconoció que no conocía su causa. Prefirió no inventarla y escribió que él no fingía hipótesis, es decir, que no daba por buena una explicación que no pudiera derivarse de los fenómenos. Su manera de entender el método puede compararse con las anteriores:
 

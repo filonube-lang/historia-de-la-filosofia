@@ -200,7 +200,7 @@ Su pensamiento dio lugar a corrientes muy distintas:
 
 - **Rosa Luxemburgo** confió más en la acción de los propios trabajadores y criticó a Lenin por limitar la democracia después de la revolución.
 
-- **La Escuela de Frankfurt** aplicó la crítica de la ideología a la cultura y a la sociedad de consumo del siglo XX.
+- **La Escuela de Fráncfort** aplicó la crítica de la ideología a la cultura y a la sociedad de consumo del siglo XX.
 
 ### Las críticas
 

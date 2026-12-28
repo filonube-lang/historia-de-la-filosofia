@@ -44,7 +44,7 @@ Quienes primero lo afrontaron fueron los **apologistas**, autores de los siglos 
 
 ### Justino, la razón repartida entre todos
 
-Justino, que murió mártir en Roma hacia el 165, había buscado la verdad en varias escuelas filosóficas antes de hacerse cristiano. Pensaba que el _Logos_, que se manifestó por completo en Cristo, estaba ya presente de forma parcial en todos los seres humanos. Los filósofos conocieron gracias a él una parte de la verdad, y quienes vivieron según la razón, como Sócrates y Heráclito, fueron en cierto modo cristianos sin saberlo (_Primera apología_, 46).
+**Justino**, que murió mártir en Roma hacia el 165, había buscado la verdad en varias escuelas filosóficas antes de hacerse cristiano. Pensaba que el _Logos_, que se manifestó por completo en Cristo, estaba ya presente de forma parcial en todos los seres humanos. Los filósofos conocieron gracias a él una parte de la verdad, y quienes vivieron según la razón, como Sócrates y Heráclito, fueron en cierto modo cristianos sin saberlo (_Primera apología_, 46).
 
 ### Tertuliano, la desconfianza hacia la filosofía
 

@@ -34,7 +34,7 @@ Adorno desconfiaba de los sistemas que, como el de Hegel, pretenden reconciliarl
 
 ## Walter Benjamin
 
-**Walter Benjamin** (1892-1940), berlinés y amigo de Adorno, colaboró con el Instituto sin pertenecer del todo a él. Vivió con dificultades de sus artículos. En 1940 huyó de la Francia ocupada y cruzó a pie los Pirineos, pero la policía española le negó el paso, y se quitó la vida en Portbou.
+**Walter Benjamin** (1892-1940), berlinés y amigo de Adorno, colaboró con el Instituto sin pertenecer del todo a él. Vivió con dificultades de sus artículos. En 1940 huyó de Francia tras la invasión alemana y cruzó a pie los Pirineos, pero la policía española le negó el paso, y se quitó la vida en Portbou.
 
 En _La obra de arte en la época de su reproducción técnica_ estudió los efectos de la fotografía y del cine. Una obra antigua tenía un **aura**, el valor de lo único, que está en un lugar determinado y se contempla con respeto. Las copias la destruyen. Benjamin no lo lamenta del todo, porque el arte deja de ser un objeto de culto y se acerca a la mayoría. Puede servir a la libertad, aunque también a la propaganda, como sabían muy bien los fascistas. Adorno fue más pesimista sobre este punto.
 

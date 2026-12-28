@@ -40,7 +40,7 @@ Sus razones principales son tres:
 
 - **Las diferencias se deben a la educación.** Las mujeres saben menos porque se les enseña menos. Con la misma formación podrían ser profesoras, juezas o gobernantes.
 
-- **La costumbre no es una razón.** Que siempre hayan estado sometidas no prueba que deban estarlo. Su dominio comenzó por la fuerza, y después se confundió con la naturaleza.
+- **La costumbre no es una razón.** Que siempre hayan estado sometidas no prueba que deban estarlo. El dominio de los hombres comenzó por la fuerza, y después se confundió con la naturaleza.
 
 Poulain advierte que hay que desconfiar de lo que los hombres han escrito sobre las mujeres, porque son a la vez jueces y parte interesada. Simone de Beauvoir pondrá esta frase al comienzo de _El segundo sexo_.
 
@@ -86,7 +86,7 @@ La historia de la filosofía ha olvidado durante mucho tiempo a estas autoras, y
 
 Sus propuestas tienen también límites. Casi todas pertenecían a grupos privilegiados, y el acceso al saber que consiguieron no cambió la vida de las demás mujeres. Pizan aceptaba la jerarquía social de su época, y Astell, que criticaba el poder de los maridos, defendía el de los reyes. A Poulain se le puede objetar que probar la igualdad de las mentes no basta para cambiar las leyes que mantienen la desigualdad.
 
-De Gouges dio ese paso, aunque su Declaración tuvo poca repercusión en su momento. Las francesas no pudieron votar hasta 1944. Su argumento, sin embargo, ha seguido utilizándose, porque unos derechos que excluyen a la mitad de la humanidad no pueden llamarse universales. Mary Wollstonecraft lo desarrolló en Inglaterra un año después, y puso el acento en la educación.
+De Gouges dio ese paso, aunque su Declaración tuvo poca repercusión en su momento. Las francesas no obtuvieron el derecho al voto hasta 1944. Su argumento, sin embargo, ha seguido utilizándose, porque unos derechos que excluyen a la mitad de la humanidad no pueden llamarse universales. Mary Wollstonecraft defendió una idea semejante en Inglaterra un año después, y puso el acento en la educación.
 
 > Estas autoras y Poulain mostraron que la desigualdad entre los sexos no tenía base en la razón ni en la naturaleza. Sus ideas tardaron en cambiar las leyes, pero prepararon el feminismo de los siglos siguientes.
 

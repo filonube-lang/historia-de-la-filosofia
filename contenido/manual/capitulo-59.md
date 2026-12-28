@@ -12,7 +12,7 @@ El **signo** une un sonido, el **significante**, con un concepto, el **significa
 
 ### Lévi-Strauss
 
-El antropólogo **Claude Lévi-Strauss** (1908-2009) aplicó este método a la cultura. Estudió el parentesco y los mitos de los pueblos indígenas de América, y encontró que obedecen a reglas tan precisas como las del lenguaje. Los mitos ordenan el mundo mediante **oposiciones**, como lo crudo y lo cocido, la naturaleza y la cultura, o la vida y la muerte.
+El antropólogo **Claude Lévi-Strauss** (1908-2009) aplicó este método a la cultura. Estudió el parentesco en sociedades de varios continentes y los mitos de los pueblos indígenas de América, y encontró que obedecen a reglas tan precisas como las del lenguaje. Los mitos ordenan el mundo mediante **oposiciones**, como lo crudo y lo cocido, la naturaleza y la cultura, o la vida y la muerte.
 
 Sus conclusiones fueron dos. El llamado pensamiento salvaje no es inferior al nuestro, ya que es igual de lógico y trabaja con otros materiales. Además, los seres humanos no piensan los mitos, sino que estos se piensan en ellos, sin que lo sepan.
 

@@ -50,7 +50,7 @@ La fenomenología fue menos una escuela que un punto de partida, y casi todos lo
 
 **Maurice Merleau-Ponty** (1908-1961), profesor en París y compañero de Sartre, es autor de la **_Fenomenología de la percepción_** (1945). En ella critica dos explicaciones opuestas. Para el empirismo, percibir es recibir sensaciones sueltas, y para el intelectualismo es juzgar con el entendimiento. Las dos olvidan que quien percibe es un cuerpo que vive en un lugar.
 
-El **cuerpo propio** no es un objeto que tenemos, como una silla o un abrigo, sino nuestra manera de estar en el mundo. Un pianista no calcula dónde está cada tecla, porque sus manos lo saben. Una persona ciega no siente el bastón como un objeto más, sino que siente el suelo en su extremo. Hay, por tanto, un saber del cuerpo anterior a la reflexión.
+El **cuerpo propio** no es un objeto que tenemos, como una silla o un abrigo, sino nuestra manera de estar en el mundo. Un organista no calcula dónde está cada tecla, porque sus manos lo saben. Una persona ciega no siente el bastón como un objeto más, sino que siente el suelo en su extremo. Hay, por tanto, un saber del cuerpo anterior a la reflexión.
 
 Con ello se supera la separación de Descartes entre el alma y el cuerpo. No somos una conciencia encerrada en una máquina. La percepción tampoco es completa ni transparente, ya que siempre vemos desde una posición, y esa limitación es la que nos permite tener un mundo.
 

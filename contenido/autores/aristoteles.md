@@ -242,7 +242,7 @@ La **virtud** (_areté_) es la excelencia con que se realiza una función. En el
 
 Nadie nace con virtudes éticas, aunque sí con la capacidad de adquirirlas, que desarrollamos al actuar. Nos hacemos justos realizando acciones justas, igual que se aprende a tocar la lira tocándola (II, 1). Como el **hábito** forma un carácter estable, la educación desde la infancia es muy importante.
 
-Aristóteles se aparta aquí del **intelectualismo moral** de Sócrates, para quien obra mal quien ignora el bien. La experiencia muestra que muchas veces sabemos lo que está bien y hacemos lo contrario, arrastrados por un deseo. A esta debilidad la llama _akrasía_ o incontinencia, y demuestra que, además de conocer el bien, hay que educar los deseos.
+Aristóteles se aparta aquí del **intelectualismo moral** de Sócrates, para quien obra mal quien ignora el bien. La experiencia muestra que muchas veces sabemos lo que está bien y hacemos lo contrario, arrastrados por un deseo. A esta debilidad la llama _akrasía_ o incontinencia, y muestra que, además de conocer el bien, hay que educar los deseos.
 
 ### El término medio y la prudencia
 

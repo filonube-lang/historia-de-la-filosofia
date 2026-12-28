@@ -32,7 +32,7 @@ Ve en este cambio una ventaja, porque los metarrelatos se utilizaron para justif
 
 La filosofía occidental ha pensado mediante parejas de opuestos, como el alma y el cuerpo, la razón y la pasión, el hombre y la mujer o el habla y la escritura. En cada una hay un término superior y otro que se presenta como derivado o peligroso. La deconstrucción muestra que el primero necesita al segundo, y que la jerarquía no se sostiene. Platón condenó la escritura en favor del habla, y lo hizo por escrito.
 
-Un signo solo significa por su diferencia con otros, como había visto Saussure, y remite siempre a otros más. El sentido nunca está presente por completo, y se aplaza sin fin. Derrida lo expresó con un término inventado, **_différance_**, que une en francés las ideas de diferir y aplazar. Ninguna lectura es, por ello, la última.
+Un signo solo significa por su diferencia con otros, como había visto Saussure, y remite siempre a otros más. El sentido nunca está presente por completo, y se aplaza sin fin. Derrida lo expresó con un término inventado, **_différance_**, que une en francés las ideas de ser diferente y de aplazar. Ninguna lectura es, por ello, la última.
 
 En su última época se ocupó de la ética y de la política. Distinguió el derecho, que puede deconstruirse, de la **justicia**, que nos exige siempre más de lo que las leyes conceden.
 
