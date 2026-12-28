@@ -1,332 +1,332 @@
 [
   {
-    "q": "¿Qué pregunta es propia de la antropología filosófica?",
+    "q": "¿Qué estudia la antropología filosófica?",
     "o": [
-      "¿Cuándo apareció un determinado fósil?",
-      "¿Qué parentesco genético tienen dos poblaciones?",
-      "¿Qué significa ser libre si aprendemos a elegir?",
-      "¿Cómo se distribuyen las tareas en una aldea?"
-    ],
-    "a": 2,
-    "e": "La primera cuestión pide interpretar qué implica el aprendizaje para la libertad humana."
-  },
-  {
-    "q": "¿Qué muestra la difusión del lavado de boniatos en Koshima?",
-    "o": [
-      "El lavado se hereda genéticamente.",
-      "Una conducta puede extenderse socialmente.",
-      "Los macacos transmiten recetas escritas.",
-      "Todos los individuos aprenden al mismo tiempo."
-    ],
-    "a": 1,
-    "e": "La innovación de Imo se fue extendiendo entre los miembros del grupo."
-  },
-  {
-    "q": "¿Qué permite una receta escrita hace dos siglos?",
-    "o": [
-      "Aprender de alguien a quien nunca conoceremos.",
-      "Evitar el uso de símbolos.",
-      "Demostrar que el gusto es innato.",
-      "Conservar intactas todas las costumbres."
+      "Qué es el ser humano y qué lo distingue.",
+      "Cómo se demuestra un teorema.",
+      "Qué régimen político es mejor.",
+      "Cuándo se formó la Tierra."
     ],
     "a": 0,
-    "e": "El lenguaje hace posible la transmisión sin contacto directo entre generaciones."
+    "e": "Plantea problemas que no se resuelven solo con la observación científica."
   },
   {
-    "q": "¿Qué actitud muestra quien llama atrasada a otra cultura solo porque difiere de la suya?",
+    "q": "¿Cuál de estos rasgos procede de la cultura?",
     "o": [
-      "Relativismo metodológico",
-      "Dualismo",
-      "Introspección",
-      "Etnocentrismo"
+      "La necesidad de comer.",
+      "El color de los ojos.",
+      "La capacidad de sentir dolor.",
+      "La lengua que hablamos."
     ],
     "a": 3,
-    "e": "Usa su propia cultura como medida de todas las demás."
+    "e": "La capacidad de hablar es natural, pero cada lengua se aprende en sociedad."
   },
   {
-    "q": "Comprender una costumbre en su contexto implica…",
+    "q": "¿Qué fue el giro antropológico?",
     "o": [
-      "Aceptar que es justa por ser tradicional.",
-      "Investigar qué sentido tiene para el grupo.",
-      "Renunciar a examinar sus consecuencias.",
-      "Explicarla solo por la herencia biológica."
+      "El abandono de la democracia ateniense.",
+      "El paso del estudio de la naturaleza a los asuntos humanos.",
+      "La defensa de la reencarnación.",
+      "El descubrimiento de la evolución."
     ],
     "a": 1,
-    "e": "La comprensión de una práctica y su justificación moral son tareas distintas."
+    "e": "Los sofistas y Sócrates se ocuparon de la educación, la moral y la política."
   },
   {
-    "q": "¿Qué favoreció el giro antropológico en Atenas?",
+    "q": "¿Qué límite tuvo el giro antropológico?",
     "o": [
-      "La necesidad de deliberar en público.",
-      "La desaparición de los tribunales.",
-      "La prohibición de discutir las leyes.",
-      "La sustitución de la asamblea por una monarquía."
+      "Prohibía discutir sobre moral.",
+      "Se ocupaba solo de los animales.",
+      "Pensaba casi siempre en el varón libre.",
+      "Negaba la importancia de la educación."
+    ],
+    "a": 2,
+    "e": "Las mujeres y los esclavos no participaban en la vida pública."
+  },
+  {
+    "q": "¿En qué consiste conocerse a uno mismo según Sócrates?",
+    "o": [
+      "En examinar las ideas que dirigen la vida.",
+      "En recordar la propia infancia.",
+      "En conseguir prestigio.",
+      "En obedecer a la mayoría."
     ],
     "a": 0,
-    "e": "Las decisiones colectivas dieron importancia a la educación del ciudadano."
+    "e": "El examen incluye reconocer lo que no sabemos."
   },
   {
-    "q": "¿Qué ejemplo se ajusta al concepto de nómos?",
+    "q": "¿Qué sostiene el dualismo antropológico de Platón?",
     "o": [
-      "La necesidad de alimentarse.",
-      "El envejecimiento del cuerpo.",
-      "La necesidad de dormir.",
-      "La edad legal para votar."
+      "El alma es una parte del cerebro.",
+      "El cuerpo es superior al alma.",
+      "El ser humano carece de alma.",
+      "El alma y el cuerpo son realidades distintas."
     ],
     "a": 3,
-    "e": "La edad electoral se establece por acuerdo y puede cambiar entre sociedades."
+    "e": "El cuerpo es material y mortal; el alma, inmaterial."
   },
   {
-    "q": "¿Qué objeción haría Sócrates a identificar éxito y buena vida?",
+    "q": "¿Por qué es inmortal el alma según Platón?",
     "o": [
-      "La riqueza impide adquirir conocimientos.",
-      "El éxito demuestra que se conoce el bien.",
-      "El poder puede emplearse injustamente.",
-      "Solo el prestigio permite obrar justamente."
+      "Porque está hecha de una materia muy dura.",
+      "Porque el cuerpo nunca muere.",
+      "Porque es simple y no puede descomponerse.",
+      "Porque la sociedad la recuerda."
     ],
     "a": 2,
-    "e": "El valor de esos bienes depende del uso que hagamos de ellos."
+    "e": "El cuerpo muere porque está formado por partes que se separan."
   },
   {
-    "q": "¿Para qué examina Sócrates las contradicciones de su interlocutor?",
+    "q": "¿Para qué distingue Platón tres partes en el alma?",
     "o": [
-      "Para que acepte la costumbre vigente.",
-      "Para que revise lo que creía saber.",
-      "Para memorizar un discurso persuasivo.",
-      "Para evitar buscar una definición común."
+      "Para clasificar los seres vivos.",
+      "Para explicar los conflictos entre deseos opuestos.",
+      "Para negar la reencarnación.",
+      "Para demostrar que el cuerpo es una máquina."
     ],
     "a": 1,
-    "e": "Reconocer la propia ignorancia permite empezar a investigar."
-  },
-  {
-    "q": "¿Qué conducta ilustra el cuidado socrático del alma?",
-    "o": [
-      "Adaptar las opiniones al auditorio.",
-      "Acumular reconocimientos públicos.",
-      "Delegar el propio juicio en la mayoría.",
-      "Preguntarse si el beneficio buscado es justo."
-    ],
-    "a": 3,
-    "e": "Examinar los fines de la propia conducta ayuda a vivir bien."
-  },
-  {
-    "q": "¿Qué distingue el dualismo antropológico platónico?",
-    "o": [
-      "Materia y forma de una planta",
-      "Potencia y acto",
-      "Alma y cuerpo",
-      "Costumbre y ley escrita"
-    ],
-    "a": 2,
-    "e": "Platón distingue el cuerpo material del alma capaz de conocer lo inteligible."
-  },
-  {
-    "q": "¿Qué permite juzgar que dos líneas son casi iguales para Platón?",
-    "o": [
-      "La Idea de igualdad",
-      "La aprobación de la mayoría",
-      "El apetito de conocer",
-      "La costumbre de dibujar"
-    ],
-    "a": 0,
-    "e": "Para reconocer la imperfección usamos un criterio de igualdad perfecta."
-  },
-  {
-    "q": "¿Qué supone la reminiscencia platónica?",
-    "o": [
-      "Las Ideas se crean al hablar.",
-      "La memoria conserva solo imágenes corporales.",
-      "El alma conocía las Ideas antes de nacer.",
-      "Aprendemos las Ideas por votación."
-    ],
-    "a": 2,
-    "e": "La experiencia sensible despierta un conocimiento anterior del alma."
-  },
-  {
-    "q": "¿Por qué la preexistencia del alma requiere otro argumento para probar su inmortalidad futura?",
-    "o": [
-      "La memoria elimina el pasado.",
-      "Existir antes de nacer no garantiza sobrevivir a la muerte.",
-      "Las Ideas envejecen con el cuerpo.",
-      "El cuerpo es necesariamente inmortal."
-    ],
-    "a": 1,
-    "e": "Platón recurre también a la afinidad del alma con lo simple e indestructible."
+    "e": "Una persona puede tener sed y contenerse porque sabe que no le conviene beber."
   },
   {
     "q": "¿Qué representa el auriga del carro alado?",
     "o": [
-      "La razón que dirige",
-      "El apetito corporal",
-      "El deseo de reconocimiento",
-      "La percepción sensible"
+      "La parte apetitiva.",
+      "La parte irascible.",
+      "El cuerpo mortal.",
+      "La parte racional."
+    ],
+    "a": 3,
+    "e": "La razón debe coordinar los dos caballos."
+  },
+  {
+    "q": "¿De qué parte del alma proceden el valor y la indignación según Platón?",
+    "o": [
+      "De la irascible.",
+      "De la racional.",
+      "De la apetitiva.",
+      "De la vegetativa."
     ],
     "a": 0,
-    "e": "El auriga ha de coordinar fuerzas que pueden tirar en direcciones distintas."
+    "e": "En el mito del carro la simboliza el caballo blanco."
   },
   {
     "q": "¿Qué es el alma para Aristóteles?",
     "o": [
-      "Una sustancia que recuerda otras vidas.",
-      "La figura externa del organismo.",
-      "Una colección de sensaciones aisladas.",
-      "La forma del cuerpo vivo."
-    ],
-    "a": 3,
-    "e": "La forma organiza la materia y hace posibles las funciones vitales."
-  },
-  {
-    "q": "Una niña todavía no sabe leer, pero puede aprender. ¿Qué concepto expresa esa capacidad?",
-    "o": [
-      "Accidente ya realizado",
-      "Potencia",
-      "Reminiscencia",
-      "Sustancia extensa"
-    ],
-    "a": 1,
-    "e": "La potencia es la posibilidad real de desarrollar una capacidad."
-  },
-  {
-    "q": "¿Qué conserva una persona dormida según el ejemplo del acto primero?",
-    "o": [
-      "La capacidad de razonar aunque no la ejerza.",
-      "Un razonamiento consciente permanente.",
-      "Solo las funciones de una planta.",
-      "El recuerdo de todas sus percepciones."
-    ],
-    "a": 0,
-    "e": "Poseer una capacidad es distinto de ejercerla en cada instante."
-  },
-  {
-    "q": "¿Qué función comparten un árbol y un ser humano?",
-    "o": [
-      "La deliberación",
-      "La percepción visual",
-      "La argumentación",
-      "La nutrición"
-    ],
-    "a": 3,
-    "e": "La función vegetativa corresponde también a las plantas."
-  },
-  {
-    "q": "¿Cómo conoce Aristóteles lo universal a partir de casos concretos?",
-    "o": [
-      "Por reminiscencia",
-      "Por duda metódica",
-      "Por abstracción",
-      "Por represión"
+      "Una sustancia encerrada en el cuerpo.",
+      "Un recuerdo de otra vida.",
+      "La forma que organiza un cuerpo vivo.",
+      "Una pieza del cerebro."
     ],
     "a": 2,
-    "e": "El entendimiento reconoce en los individuos rasgos comunes."
+    "e": "El alma y el cuerpo constituyen una sola sustancia."
   },
   {
-    "q": "Sé que debería disculparme, pero lo aplazo por orgullo. ¿Qué examinaría Agustín?",
+    "q": "¿Qué función del alma tienen en común las plantas y los seres humanos según Aristóteles?",
     "o": [
-      "Qué extensión ocupa la mente.",
-      "Qué bien prefiero al decidir.",
-      "Cómo abstraigo una forma.",
-      "Qué información genética he recibido."
+      "La sensitiva.",
+      "La vegetativa.",
+      "La racional.",
+      "La irascible."
     ],
     "a": 1,
-    "e": "La voluntad revela qué amamos más cuando entran en conflicto distintos bienes."
+    "e": "Permite nutrirse, crecer y reproducirse."
   },
   {
-    "q": "¿Qué certeza permanece mientras Descartes duda?",
+    "q": "¿Qué es lo propio del ser humano según Aristóteles?",
     "o": [
-      "Mi cuerpo tiene la apariencia que percibo.",
-      "Estoy despierto.",
-      "Todos mis recuerdos son fieles.",
-      "Existo mientras pienso."
+      "El logos.",
+      "La nutrición.",
+      "La percepción.",
+      "El movimiento."
+    ],
+    "a": 0,
+    "e": "El término significa a la vez razón y palabra."
+  },
+  {
+    "q": "¿Por qué es difícil que el alma sobreviva al cuerpo según Aristóteles?",
+    "o": [
+      "Porque el alma pasa a otro cuerpo.",
+      "Porque el alma es un castigo.",
+      "Porque el cuerpo no tiene materia.",
+      "Porque la forma no existe separada de la materia."
     ],
     "a": 3,
-    "e": "Incluso para equivocarme tengo que estar pensando."
+    "e": "Aristóteles parece reservar, no obstante, un carácter especial al entendimiento."
   },
   {
-    "q": "¿Qué dificultad plantea el dualismo cartesiano?",
+    "q": "¿En qué se aparta Agustín de Platón?",
     "o": [
-      "Por qué la materia ocupa espacio.",
+      "Niega que el alma sea inmortal.",
+      "Considera que el cuerpo es bueno.",
+      "Afirma que el alma es material.",
+      "Defiende la reencarnación."
+    ],
+    "a": 1,
+    "e": "El cuerpo es obra de Dios y resucitará."
+  },
+  {
+    "q": "¿Qué tres facultades encuentra Agustín en el alma?",
+    "o": [
+      "Razón, ánimo y apetito.",
+      "Nutrición, sensibilidad y razón.",
+      "Memoria, entendimiento y voluntad.",
+      "Camello, león y niño."
+    ],
+    "a": 2,
+    "e": "Son distintas y forman una sola mente, a imagen de la Trinidad."
+  },
+  {
+    "q": "¿Qué facultad tiene la primacía para Agustín?",
+    "o": [
+      "La voluntad.",
+      "La percepción.",
+      "La imaginación.",
+      "La nutrición."
+    ],
+    "a": 0,
+    "e": "Se puede saber lo que conviene y no hacerlo."
+  },
+  {
+    "q": "¿Para qué se necesita la gracia según Agustín?",
+    "o": [
+      "Para poder elegir entre varias opciones.",
+      "Para tener un cuerpo.",
+      "Para recordar otras vidas.",
+      "Para querer el bien y realizarlo."
+    ],
+    "a": 3,
+    "e": "El libre albedrío se conserva, pero el pecado original ha debilitado la voluntad."
+  },
+  {
+    "q": "¿Cómo entiende Descartes el cuerpo humano?",
+    "o": [
+      "Como una cárcel del alma.",
+      "Como una imagen de Dios.",
+      "Como una máquina.",
+      "Como una ilusión de los sentidos."
+    ],
+    "a": 2,
+    "e": "Funciona por causas físicas, igual que un reloj."
+  },
+  {
+    "q": "¿Qué problema deja abierto el dualismo de Descartes?",
+    "o": [
+      "Cómo crecen las plantas.",
+      "Cómo se influyen la mente y el cuerpo.",
       "Cómo se transmite una costumbre.",
-      "Cómo interactúan la mente y el cuerpo.",
-      "Por qué varían las leyes."
-    ],
-    "a": 2,
-    "e": "Una decisión parece mover el brazo aunque el pensamiento carezca de extensión."
-  },
-  {
-    "q": "¿Qué encuentra Hume al buscar una impresión permanente del yo?",
-    "o": [
-      "Percepciones que van cambiando.",
-      "Una sustancia simple visible.",
-      "La Idea de igualdad perfecta.",
-      "Una voluntad idéntica en cada instante."
-    ],
-    "a": 0,
-    "e": "Podemos enlazar recuerdos sin percibir un soporte invariable."
-  },
-  {
-    "q": "¿Qué exige para Kant comparar dos recuerdos propios?",
-    "o": [
-      "Probar la eternidad del alma.",
-      "Recordar todas mis experiencias.",
-      "Poder reconocerlos como míos.",
-      "Demostrar que el cuerpo es ilusorio."
-    ],
-    "a": 2,
-    "e": "La unidad de la conciencia permite relacionar experiencias distintas."
-  },
-  {
-    "q": "¿Qué ejemplo expresa la alienación en Marx?",
-    "o": [
-      "Un artesano reconoce su idea en una mesa.",
-      "Una obrera vive su actividad como algo ajeno.",
-      "Una alumna desarrolla una destreza.",
-      "Un grupo decide cómo organizar su trabajo."
+      "Cómo se organiza la ciudad."
     ],
     "a": 1,
-    "e": "El trabajador puede perder el control del proceso y del producto."
+    "e": "Se trata de dos sustancias que no tienen nada en común."
   },
   {
-    "q": "¿Qué exige la superación de uno mismo en Nietzsche?",
+    "q": "Según Spinoza, ¿por qué nos creemos libres?",
     "o": [
-      "Crear valores propios tras examinar los heredados.",
-      "Obedecer cualquier impulso inmediato.",
-      "Recuperar intactas las normas tradicionales.",
-      "Renunciar a todo criterio de valoración."
-    ],
-    "a": 0,
-    "e": "Rechazar órdenes ajenas todavía deja abierta la tarea de decidir qué valorar."
-  },
-  {
-    "q": "¿Qué llama Freud sublimación?",
-    "o": [
-      "Mantener una representación fuera de la conciencia.",
-      "Reconocer que un recuerdo es mío.",
-      "Clasificar una conducta como innata.",
-      "Orientar una pulsión hacia una actividad cultural."
+      "Porque el alma es una sustancia separada.",
+      "Porque Dios nos concede la gracia.",
+      "Porque la sociedad nos educa bien.",
+      "Porque ignoramos las causas de nuestros deseos."
     ],
     "a": 3,
-    "e": "Una pulsión puede encontrar satisfacción en una actividad como la creación artística."
+    "e": "Conocemos lo que deseamos, pero no lo que nos lleva a desearlo."
   },
   {
-    "q": "¿Por qué la cultura puede causar malestar según Freud?",
+    "q": "¿Cómo es el ser humano por naturaleza según Rousseau?",
     "o": [
-      "La convivencia elimina todos los deseos.",
-      "La protección mutua exige limitar impulsos.",
-      "La cultura impide cualquier cooperación.",
-      "Toda norma se aprende de forma consciente."
-    ],
-    "a": 1,
-    "e": "La misma limitación que protege frente a otros exige renuncias propias."
-  },
-  {
-    "q": "¿Qué ilustra la libertad situada en Beauvoir?",
-    "o": [
-      "Poder matricularse y carecer de tiempo para estudiar por las tareas de cuidado.",
-      "Poseer un destino fijado al nacer.",
-      "Elegir al margen de toda circunstancia.",
-      "Tener los mismos proyectos por compartir un derecho."
+      "Bueno, libre y compasivo.",
+      "Violento y ambicioso.",
+      "Envidioso y dependiente.",
+      "Incapaz de sentir piedad."
     ],
     "a": 0,
-    "e": "Las condiciones concretas influyen en las posibilidades reales de realizar un proyecto."
+    "e": "La propiedad privada y la vida social introducen la envidia y la dependencia."
+  },
+  {
+    "q": "¿A qué atribuye Wollstonecraft la supuesta debilidad de las mujeres?",
+    "o": [
+      "A la naturaleza de su alma.",
+      "A la falta de razón.",
+      "A la educación recibida.",
+      "A la evolución de la especie."
+    ],
+    "a": 2,
+    "e": "La razón es común a todos los seres humanos."
+  },
+  {
+    "q": "¿Qué tienen en común Marx, Nietzsche y Freud?",
+    "o": [
+      "Defienden la inmortalidad del alma.",
+      "Dudan de que la conciencia sea transparente.",
+      "Identifican al ser humano con la razón.",
+      "Rechazan que influya la sociedad."
+    ],
+    "a": 1,
+    "e": "Por eso se los llama filósofos de la sospecha."
+  },
+  {
+    "q": "¿Qué distingue el trabajo humano de la actividad de una abeja según Marx?",
+    "o": [
+      "Imaginamos lo que vamos a crear.",
+      "Trabajamos por instinto.",
+      "Repetimos siempre la misma obra.",
+      "No modificamos el entorno."
+    ],
+    "a": 0,
+    "e": "El arquitecto imagina el edificio antes de levantarlo."
+  },
+  {
+    "q": "¿Qué es la alienación para Marx?",
+    "o": [
+      "Tener deseos inconscientes.",
+      "Crear valores nuevos.",
+      "Desconocer otras culturas.",
+      "Vivir como ajeno lo que uno mismo ha creado."
+    ],
+    "a": 3,
+    "e": "Afecta al producto, a la actividad y a la condición humana."
+  },
+  {
+    "q": "¿Qué representa el león en las tres metamorfosis de Nietzsche?",
+    "o": [
+      "La obediencia al «tú debes».",
+      "La rebelión contra los valores impuestos.",
+      "La creación de valores nuevos.",
+      "El miedo a la muerte."
+    ],
+    "a": 1,
+    "e": "El león todavía no sabe crear otros valores; eso corresponde al niño."
+  },
+  {
+    "q": "¿A qué llama Freud represión?",
+    "o": [
+      "A castigar una conducta ilegal.",
+      "A reconocer un deseo propio.",
+      "A apartar de la conciencia lo inaceptable.",
+      "A educar a los hijos."
+    ],
+    "a": 2,
+    "e": "Lo reprimido sigue influyendo en nuestra conducta."
+  },
+  {
+    "q": "¿Qué significa la frase «No se nace mujer, se llega a serlo»?",
+    "o": [
+      "Que no hay diferencias corporales.",
+      "Que ser mujer no es un destino biológico.",
+      "Que solo son libres los hombres.",
+      "Que el alma no tiene sexo."
+    ],
+    "a": 1,
+    "e": "La sociedad construye expectativas y tareas sobre las diferencias corporales."
+  },
+  {
+    "q": "¿Qué propone el transhumanismo?",
+    "o": [
+      "Volver a la vida natural.",
+      "Prohibir la inteligencia artificial.",
+      "Superar los límites biológicos mediante la técnica.",
+      "Recuperar el dualismo de Platón."
+    ],
+    "a": 2,
+    "e": "Sus críticos advierten que podría aumentar la desigualdad."
   }
 ]

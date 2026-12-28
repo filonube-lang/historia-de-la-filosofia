@@ -1,237 +1,154 @@
 # Unidad 4. Antropología
 
-## 1. ¿Qué es el ser humano?
+## 1. ¿Qué es la antropología filosófica?
 
-Si nos preguntan quiénes somos, podemos decir nuestro nombre, dónde hemos nacido y a qué nos dedicamos. También podríamos contar algunas cosas que nos han ocurrido y explicar qué nos gustaría hacer en el futuro. Sin embargo, para contestar a la pregunta de qué somos tendríamos que averiguar qué tenemos en común con personas que han nacido en lugares distintos, han vivido en otras épocas y han querido hacer cosas muy diferentes de las nuestras.
+La palabra «antropología» procede del griego _ánthropos_, que significa ser humano, y _logos_, que significa razón o estudio. La **antropología filosófica** es la rama de la filosofía que se pregunta qué es el ser humano, qué lo distingue de los demás seres y qué lugar ocupa en la realidad.
 
-La **antropología** es el estudio del ser humano. Podemos abordarlo desde distintas ciencias, según el aspecto que queramos conocer y el método que utilicemos. De forma muy general, podemos distinguir dos grandes campos de investigación.
+También las ciencias estudian al ser humano. La **antropología biológica** investiga el origen y la evolución de nuestra especie, y la **antropología cultural** compara las formas de vida de las distintas sociedades. La filosofía tiene en cuenta sus resultados, pero plantea problemas que no se resuelven solo con la observación. La biología puede explicar, por ejemplo, cómo funciona el cerebro, y queda todavía por determinar qué significa ser libre o en qué consiste una vida propiamente humana.
 
-La **antropología física o biológica** estudia al ser humano como organismo animal. Investiga el origen y la evolución de nuestra especie, su parentesco con otros seres vivos y la variación biológica que existe dentro de las poblaciones humanas y entre ellas.
+Una parte de lo que somos procede de la **naturaleza**, es decir, de las características biológicas que heredamos. Otra procede de la **cultura**, que es el conjunto de conocimientos, costumbres, normas y formas de vida que aprendemos en sociedad. La capacidad de hablar es natural, pero la lengua que hablamos es cultural. Con frecuencia resulta difícil separar ambos aspectos, y algunas desigualdades se han justificado presentando como natural lo que era una costumbre.
 
-La **antropología cultural y social** estudia las formas de vida que aprendemos en sociedad. Investiga, por ejemplo, cómo se organizan las familias, cómo se distribuye el trabajo o cómo se educa a los niños en distintas comunidades y qué cambios han experimentado esas costumbres a lo largo del tiempo.
+La filosofía ha buscado además el rasgo que nos caracteriza. Muchos autores lo han encontrado en la **razón**, que permite pensar, hablar y deliberar. Otros han destacado la **voluntad**, el trabajo o la **libertad**, que es la capacidad de decidir y de orientar la propia vida. También se ha discutido si el ser humano se compone de un **cuerpo** material y un **alma** o mente distinta de él, o si ambos forman una sola realidad.
 
-La **antropología filosófica** relaciona los conocimientos que nos proporcionan estas disciplinas y se pregunta qué significan para comprender nuestra condición. Si otros animales también aprenden de sus semejantes, ¿qué tiene de peculiar la cultura humana? Si nuestra conducta depende en parte de la herencia biológica y de la educación recibida, ¿en qué consiste ser libres?
+Las respuestas han cambiado a lo largo de la historia. Los filósofos griegos relacionaron al ser humano con su alma racional. El cristianismo lo entendió como una criatura hecha a imagen de Dios, y la filosofía moderna lo concibió como un ser consciente de sí mismo. Desde el siglo XIX se ha insistido, en cambio, en todo lo que influye en nosotros sin que lo advirtamos, como la economía, los impulsos o la educación recibida.
 
-### ¿Por qué necesitamos a los demás?
+## 2. El alma y el cuerpo en la filosofía griega
 
-Durante un largo período de nuestra vida somos incapaces de sobrevivir sin los cuidados de otras personas. Necesitamos que nos alimenten, nos protejan y nos enseñen a desenvolvernos en el medio en que vivimos. La prolongada dependencia de la infancia nos permite, a su vez, aprender de los demás muchas de las conductas que necesitaremos para vivir.
+Los primeros filósofos griegos se habían ocupado sobre todo de la naturaleza. En el siglo V a. C., los sofistas y Sócrates centraron su atención en los asuntos humanos, como la educación, la moral y la política. Este cambio de interés se conoce como **giro antropológico**, y se vio favorecido por la democracia ateniense, que exigía ciudadanos capaces de hablar y de decidir en público.
 
-Todos necesitamos alimentarnos, pero difícilmente podríamos averiguar qué va a comer hoy una familia estudiando el aparato digestivo de sus miembros. Para saberlo tendríamos que conocer los alimentos de que disponen, las técnicas que utilizan para prepararlos, sus costumbres y hasta sus creencias religiosas. A la información que recibimos por herencia genética se añade la que adquirimos mediante el aprendizaje social. A este conjunto de informaciones aprendidas socialmente lo llamamos **cultura**.
+El giro tuvo, sin embargo, un límite importante. Cuando los filósofos hablaban del ser humano, pensaban casi siempre en el varón libre, ya que las mujeres y los esclavos no participaban en la vida pública.
 
-### ¿Tienen cultura otros animales?
+### Sócrates y el cuidado del alma
 
-En 1953 se observó en la isla japonesa de Koshima que una joven hembra de macaco, a la que los investigadores llamaron Imo, lavaba los boniatos que se dejaban en la playa. Al introducirlos en el agua desprendía la arena adherida a ellos. Con el tiempo, otros miembros del grupo, especialmente los jóvenes y algunas de sus madres, adquirieron también esa costumbre.
+Los **sofistas** enseñaban a los jóvenes a triunfar en la vida pública. **Sócrates** cree que la educación debe ayudar sobre todo a **vivir bien**. El dinero, el poder y el prestigio no lo garantizan, porque pueden utilizarse bien o mal. Lo más importante del ser humano es su **alma racional**, entendida como la capacidad de pensar, conocer el bien y orientar la conducta.
 
-Si entendemos la cultura como acabamos de definirla, podemos hablar de tradiciones culturales en otras especies. Conviene distinguir, sin embargo, dos cuestiones. Una es comprobar cómo se extiende una costumbre dentro de un grupo. Otra, más difícil, es averiguar cómo la aprende cada individuo. Puede imitar los movimientos de otro o descubrir por sí mismo qué ocurre al mojar el boniato después de que otro le haya llamado la atención sobre el agua.
+De ahí procede su invitación a cumplir el lema «**conócete a ti mismo**». Conocerse consiste en examinar las ideas que dirigen nuestra vida y reconocer lo que no sabemos. Quien habla mucho de la justicia puede descubrir, cuando intenta definirla, que sus ideas son confusas. Este examen se realiza mediante el diálogo, y Sócrates lo considera la mejor forma de **cuidar el alma**.
 
-También los seres humanos aprendemos por imitación. Pero si alguien quiere enseñarnos a preparar un alimento, puede explicarnos cómo hacerlo sin tener que cocinar delante de nosotros. Puede incluso advertirnos de lo que ocurriría si olvidásemos un paso. El **lenguaje simbólico** nos permite referirnos a cosas ausentes, a acontecimientos pasados y a posibilidades que nadie ha ensayado todavía.
+### Platón: el alma como verdadero yo
 
-Una receta escrita hace dos siglos puede llegar hasta nosotros, podemos modificarla y transmitir nuestra versión a personas que nunca conoceremos. Así se comprende el extraordinario desarrollo de la **cultura acumulativa** humana y la diversidad de formas de vida que ha producido una misma especie.
+**Platón** recoge de su maestro la importancia del alma y la relaciona con su teoría de las Ideas. El ser humano se compone de un cuerpo material y mortal, que pertenece al mundo sensible, y de un alma inmaterial, semejante a las Ideas que puede conocer. Esta concepción se llama **dualismo antropológico**. Las dos partes no tienen el mismo valor, porque el alma es nuestro verdadero yo y su unión con el cuerpo es pasajera.
 
-### ¿Cómo comprendemos una cultura distinta de la nuestra?
+Platón defiende la **inmortalidad del alma**. El cuerpo muere porque está formado por partes que se separan, mientras que el alma racional es simple y no puede descomponerse. Además, el alma existía antes de nacer. Siguiendo a los pitagóricos, Platón admite la **reencarnación** o _metempsicosis_, según la cual el alma puede unirse después de la muerte a otros cuerpos.
 
-Que una costumbre nos resulte extraña suele decir tanto de nuestra educación como de la costumbre que observamos. Llamamos **etnocentrismo** a la tendencia a juzgar las demás culturas tomando la propia como modelo. El **relativismo cultural**, entendido como método de estudio, propone comprender cada práctica dentro de la forma de vida a la que pertenece. Entender por qué existe una costumbre y decidir si está justificada son dos tareas diferentes.
+En algunos diálogos presenta el cuerpo como una prisión, porque sus necesidades y deseos apartan al alma de la sabiduría. La tarea del ser humano consiste entonces en la **purificación**, que se alcanza mediante la moderación y el ejercicio de la razón. Quien ha vivido de esta manera puede liberarse del ciclo de reencarnaciones.
 
-Si aprendemos de los demás incluso la manera de distinguir lo bueno de lo malo, ¿podemos examinar por nosotros mismos lo que nos han enseñado? Esta cuestión preocupó especialmente a los filósofos griegos.
+### Las partes del alma
 
-## 2. Sócrates y el conocimiento de uno mismo
+El alma puede desear al mismo tiempo cosas opuestas, como sucede cuando alguien tiene sed y se contiene porque sabe que el agua no es potable. Para explicar estos conflictos, Platón distingue en ella tres partes:
 
-Los primeros filósofos griegos se preocuparon por explicar la naturaleza, de la que también formamos parte. Los atomistas, por ejemplo, entendían que el alma estaba compuesta de átomos. En la Atenas del siglo V a. C., la participación de los ciudadanos en la asamblea y en los tribunales dio especial importancia a otra cuestión. Si de sus decisiones dependía la vida de la ciudad, ¿qué preparación necesitaba un ciudadano para decidir bien?
+- **Racional.** Piensa, busca la verdad y debe dirigir a las demás.
+- **Irascible.** Es el origen del valor, de la indignación y del deseo de reconocimiento. Puede ayudar a la razón.
+- **Apetitiva.** Es el origen de los deseos corporales, como el hambre o el deseo sexual, y del afán de riquezas.
 
-Los **sofistas** enseñaban a argumentar y a hablar en público. Al comparar las leyes y costumbres de distintos pueblos, distinguieron lo que existe por naturaleza, **_phýsis_**, de lo establecido por acuerdo o costumbre, **_nómos_**. Esta distinción permitía preguntarse si ciertas diferencias entre los seres humanos eran naturales o si dependían de la educación y las leyes. Llamamos **giro antropológico** a este desplazamiento de la atención hacia los asuntos humanos.
+En el _Fedro_ las representa mediante el mito del **carro alado**. El auriga simboliza la razón; el caballo blanco, que es dócil, la parte irascible, y el caballo negro, difícil de gobernar, la apetitiva. El auriga necesita a los dos caballos para avanzar, pero debe coordinarlos. Del mismo modo, una persona está en armonía cuando la razón gobierna sus impulsos, y la educación debe ayudarla a conseguirlo.
 
-**Sócrates** considera que educar a una persona significa ayudarla a **vivir bien**. Tener dinero, poder o prestigio no garantiza conseguirlo, porque esos bienes pueden utilizarse de maneras diferentes. Lo importante es aprender a distinguir qué es bueno y decidir cómo actuar.
+### Aristóteles: el alma como principio de la vida
 
-Por eso propone «**conócete a ti mismo**». Esta expresión invita a revisar las **ideas** que dirigen nuestra vida. Por ejemplo, alguien puede creer que ser feliz consiste en tener muchas cosas, pero debe preguntarse por qué lo cree y si eso realmente le permite vivir mejor.
+**Aristóteles** estudia al ser humano como un ser vivo más de la naturaleza. Rechaza el dualismo de Platón y le aplica su teoría de la materia y la forma: el cuerpo es la materia y el alma es la forma que lo organiza. No son dos cosas que se hayan juntado, sino dos aspectos de una sola sustancia. Esta relación se llama **unión sustancial**.
 
-Examinarse también significa **reconocer lo que no se sabe**. Una persona puede hablar continuamente de justicia y descubrir, cuando intenta explicarla, que sus ideas son confusas o contradictorias. Darse cuenta de esa dificultad es el primer paso para aprender. **Sócrates** llama vida examinada a esta manera de reflexionar sobre las propias creencias.
+El alma es, por tanto, el **principio vital**, aquello que hace que un cuerpo esté vivo y pueda realizar sus funciones. Aristóteles lo aclara con el ejemplo del ojo. Si el ojo fuera un animal, su alma sería la vista, y un ojo que no puede ver solo es un ojo de nombre. Como la forma no existe separada de la materia, es difícil admitir que el alma personal sobreviva a la muerte, aunque Aristóteles parece conceder al entendimiento un carácter especial que se ha interpretado de distintas maneras.
 
-Esta educación se dirige al **alma racional**, entendida como nuestra capacidad de pensar, conocer el bien y orientar la conducta. Para **Sócrates**, esta es la dimensión más importante del ser humano. Cuidarla significa aprender a juzgar mejor, para que nuestras decisiones no dependan únicamente de los deseos o de lo que opinan los demás.
+Todos los seres vivos tienen alma, pero no todos pueden hacer lo mismo. Aristóteles distingue tres funciones:
 
-### El diálogo y el conocimiento de uno mismo
+- **Vegetativa.** Permite nutrirse, crecer y reproducirse. Es la única que poseen las plantas.
+- **Sensitiva.** Permite percibir, desear y, en muchos casos, moverse. Se añade a la anterior en los animales.
+- **Racional.** Permite pensar y deliberar. Entre los seres vivos solo la posee el ser humano, que reúne las tres en una sola alma.
 
-Para conseguirlo utiliza el diálogo. La ironía consiste en hacer preguntas que ayuden al interlocutor a descubrir sus contradicciones y reconocer su **ignorancia**. Después, mediante la **mayéutica**, Sócrates le ayuda a buscar respuestas mejor razonadas. El término significa ayudar a «dar a luz»: el alumno debe comprender por sí mismo.
+Lo propio del ser humano es, en consecuencia, el **_logos_**, que significa a la vez razón y palabra. Gracias a él podemos conocer la realidad y también hablar con otros sobre lo justo y lo injusto. Como cada ser tiende a desarrollar su naturaleza, una vida plenamente humana es la que ejercita bien la razón, tanto en el conocimiento como en la conducta y en la convivencia.
 
-**Sócrates** cree que este aprendizaje permite actuar mejor. Su **intelectualismo moral** sostiene que quien conoce verdaderamente el bien actúa conforme a él. Cuando alguien obra mal, confunde lo bueno con algo que parece conveniente, como obtener una ventaja inmediata. Por eso, mejorar el conocimiento del bien permite mejorar la conducta.
+## 3. El ser humano en el cristianismo
 
-Su respuesta a la pregunta por el ser humano fundamenta así una propuesta educativa: somos seres capaces de examinar nuestras ideas y comprender cómo debemos vivir. La educación debe desarrollar esa capacidad mediante el **diálogo** y el **cuidado del alma**.
+El cristianismo aportó una idea nueva del ser humano. Todas las personas han sido creadas por Dios a su imagen y poseen por ello un valor propio. El mundo material, incluido el cuerpo, es bueno, puesto que también es obra de Dios. Los filósofos cristianos tuvieron que revisar desde esta perspectiva lo que habían aprendido de los griegos.
 
-## 3. Platón y la relación entre el alma y el cuerpo
+### Agustín de Hipona: el alma y el cuerpo
 
-**Platón** recoge de Sócrates la importancia del **alma racional** y de su educación. Sin embargo, necesita explicar por qué podemos conocer verdades universales si vivimos entre cosas que cambian. Esta dificultad afecta a la pregunta por el ser humano: comprender nuestra capacidad de conocer exige investigar qué realidad conocemos y qué relación mantiene el alma con ella.
+**Agustín de Hipona** conserva de Platón el dualismo, la superioridad del alma y su inmortalidad. Define al ser humano como un alma racional que utiliza un cuerpo. Corrige, sin embargo, el platonismo en los puntos que no concuerdan con la fe cristiana:
 
-### La teoría de las Ideas
+- **El cuerpo.** No es una cárcel ni algo malo. Tiene su propio bien y resucitará al final de los tiempos.
+- **El origen del alma.** Ha sido creada por Dios y no existía antes que el cuerpo. Tampoco pasa de unos cuerpos a otros.
 
-Su respuesta es la **teoría de las Ideas**, que pertenece a la ontología, la parte de la filosofía que estudia la realidad. Platón distingue el mundo sensible, formado por las cosas materiales que percibimos, y el **mundo inteligible**, accesible mediante la inteligencia. Esta distinción constituye su dualismo ontológico.
+Agustín invita a buscar la verdad en el interior de uno mismo, porque el alma es **imagen de Dios**. Encuentra en ella tres facultades, la **memoria**, el **entendimiento** y la **voluntad**, que son distintas y forman, no obstante, una sola mente. Las compara con la Trinidad, en la que tres personas son un solo Dios.
 
-Las cosas sensibles son particulares, cambiantes y perecederas. Una persona envejece, una planta crece y una acción se realiza en una situación concreta. Las **Ideas o Formas**, en cambio, son realidades objetivas, inmateriales, eternas e inmutables. Constituyen las esencias y los modelos de las cosas sensibles.
+### La voluntad y la libertad
 
-La **esencia** es aquello que hace que algo sea lo que es. La Idea de Justicia expresa la justicia misma, mientras que las acciones particulares pueden ser justas en distinto grado. Las **Ideas** existen con independencia de nuestras opiniones y permiten juzgar los casos concretos desde un criterio estable.
+Para los griegos, la facultad más importante era la razón. Agustín da la **primacía a la voluntad**, que es la facultad de querer y dirige nuestro amor hacia unos bienes u otros. Una persona puede saber perfectamente lo que le conviene y no hacerlo. Lo que somos depende, por tanto, de lo que amamos más que de lo que sabemos.
 
-La inteligencia puede reconocer lo que tienen en común cosas muy diferentes. Por eso Platón distingue la **opinión**, referida a las cosas sensibles, del **conocimiento** de las Ideas, que permanecen idénticas.
+Todo ser humano posee **libre albedrío**, es decir, la capacidad de elegir, y es responsable de sus actos. Pero el **pecado original** ha debilitado su voluntad y lo inclina al mal, de modo que necesita la ayuda de Dios, la **gracia**, para querer el bien y realizarlo. El ser humano aparece así como un ser dividido, capaz de lo mejor y a menudo incapaz de lograrlo por sí solo.
 
-### El alma y el cuerpo
+## 4. La mente, la libertad y la sociedad en la filosofía moderna
 
-La capacidad de conocer las Ideas permite comprender la naturaleza del ser humano. Para **Platón**, estamos compuestos por un cuerpo material, cambiante y mortal, y un alma inmaterial, capaz de conocer lo inteligible. Esta diferencia constituye el **dualismo antropológico**.
+A partir del siglo XV, los humanistas del Renacimiento recuperaron las obras clásicas y defendieron la dignidad del individuo y su derecho a pensar por sí mismo. El **teocentrismo** medieval, que situaba a Dios en el centro, dio paso al **antropocentrismo**, que se interesa ante todo por el ser humano, aunque sin abandonar la religión. Más tarde, la nueva ciencia planteó otro problema. Si la naturaleza funciona según leyes fijas, hay que averiguar si también nosotros estamos sometidos a ellas.
 
-El alma es nuestra dimensión principal y nuestro verdadero yo. Mientras que el **cuerpo** pertenece al **mundo sensible**, el alma guarda afinidad con las Ideas. Esa afinidad explica que pueda conocer realidades universales y estables, aunque durante la vida corporal se encuentre vinculada a necesidades y deseos.
+### Descartes: la mente y la máquina del cuerpo
 
-### La reminiscencia y la inmortalidad del alma
+**René Descartes** identifica el yo con el pensamiento. El ser humano se compone de dos sustancias distintas, un alma o mente que piensa y no ocupa espacio, y un cuerpo que ocupa espacio y no piensa. Su dualismo se parece al de Platón, pero concibe el cuerpo de otra manera, como una **máquina** que funciona por sí misma, igual que un reloj. El alma ya no es el principio de la vida, como en Aristóteles, sino solo del pensamiento.
 
-Para explicar cómo llega a conocerlas, Platón propone la **reminiscencia** o _anámnesis_: aprender es recordar. El alma habría conocido las Ideas antes de unirse al cuerpo, pero ese saber habría quedado oscurecido al encarnarse. La **experiencia** sensible puede estimular su recuperación, y la reflexión permite aclararlo.
+Los animales carecen de alma y son para él máquinas muy perfectas. Todo lo que sucede en los cuerpos se debe a causas físicas, mientras que el alma, al ser inmaterial, escapa a esas leyes y puede ser **libre**.
 
-Por ejemplo, observar cosas aproximadamente iguales puede llevarnos a pensar en la **igualdad perfecta**. Los ejemplos sensibles despiertan la reflexión, pero conocer la Idea exige actividad intelectual. La educación ayuda a recuperar de manera consciente y fundamentada aquello que el **alma** conoció anteriormente.
+Esta teoría plantea el **problema de la relación entre la mente y el cuerpo**. Cuando alguien decide levantar un brazo, el brazo se mueve, y cuando se quema, siente dolor. No resulta fácil entender cómo pueden influirse dos sustancias que no tienen nada en común. Descartes situó el lugar de esa relación en la glándula pineal, en el centro del cerebro, pero indicar dónde se produce no explica cómo es posible.
 
-Si el alma conoció las Ideas antes de unirse al cuerpo, debió de existir antes de nuestro nacimiento. Ahora bien, haber existido antes de nacer no garantiza que siga existiendo después de morir. En el _Fedón_, Platón argumenta también que el alma se asemeja a las realidades simples e inteligibles que carecen de partes y, por tanto, no se descomponen como el cuerpo.
+### Spinoza y el determinismo
 
-La filosofía adquiere así un sentido educativo y moral. Al aprender a razonar, el alma se libera de la dependencia de los sentidos y de los deseos corporales. Platón llama **purificación** a este proceso.
+**Baruch Spinoza** evita esa dificultad porque considera que la mente y el cuerpo no son dos sustancias. Son la misma realidad vista desde dos aspectos, el pensamiento y la extensión. El ser humano forma parte de la naturaleza y está sometido a sus leyes como todo lo demás. Esta posición, según la cual todo lo que ocurre está determinado por causas, se llama **determinismo**.
 
-### Las tres partes del alma
+Creemos que elegimos libremente porque conocemos nuestros deseos, pero ignoramos las causas que los producen. Spinoza no renuncia, sin embargo, a la palabra «libertad». Una persona es más libre cuanto mejor comprende lo que la mueve, porque entonces actúa guiada por la razón y no se deja arrastrar por las pasiones.
 
-¿Por qué necesitamos aprender a gobernar nuestros deseos? La **teoría tripartita del alma** permite responder a esta pregunta. **Platón** observa que una persona puede saber qué le conviene y sentir deseos que la impulsan en otra dirección. Para explicar esos conflictos, distingue tres dimensiones que originan motivaciones diferentes.
+**Kant** intentará después hacer compatibles la ciencia y la libertad. Como parte de la naturaleza, nuestros actos pueden explicarse por sus causas. Como seres racionales, debemos considerarnos libres, porque de otro modo no tendría sentido exigirnos responsabilidades.
 
-La **parte racional** piensa y busca la verdad. La **parte irascible** se relaciona con el valor, la indignación y el deseo de reconocimiento; puede apoyar las decisiones racionales. La **parte apetitiva** o concupiscible produce los deseos corporales y la búsqueda de bienes que permitan satisfacerlos.
+### La influencia de la sociedad
 
-Estas dimensiones explican tanto los **conflictos interiores** como las distintas inclinaciones personales. Según cuál predomine, se valorará especialmente el conocimiento, los honores o los placeres. Su diferenciación se refiere a funciones y motivaciones, no a piezas materiales del **alma**.
+En el siglo XVIII se discutió también qué parte de nuestro carácter es natural y qué parte procede de la sociedad. **Thomas Hobbes** había descrito un ser humano movido por el deseo de conservarse y por el miedo a los demás. **Jean-Jacques Rousseau** le responde que esos rasgos no son naturales. El ser humano es bueno, libre y compasivo por naturaleza, y son la propiedad privada y la vida social las que lo vuelven envidioso y dependiente de la opinión ajena.
 
-En el _Fedro_, Platón compara el alma con un **carro alado**. El auriga representa a la razón y los dos caballos, las fuerzas del ánimo y del deseo. La dificultad de conducir el carro permite comprender por qué a veces, aun sabiendo lo que nos conviene, hacemos otra cosa. La justicia interior exige que esas fuerzas se coordinen bajo la dirección de la razón.
+**Mary Wollstonecraft** aplica una idea semejante a la situación de las mujeres. El propio Rousseau pensaba que debían ser educadas para agradar al varón. Wollstonecraft sostiene que la razón es común a todos los seres humanos y que la supuesta debilidad femenina es el resultado de una **educación** que no les permite desarrollarla.
 
-## 4. Aristóteles y el ser humano como ser vivo
+## 5. La crítica del ser humano racional
 
-**Aristóteles** comparte la preocupación por comprender al ser humano para orientar su desarrollo. Sin embargo, considera que debemos estudiarlo como un ser vivo integrado en la naturaleza. Su explicación parte de una crítica a **Platón**: las esencias de los seres naturales se encuentran en los propios individuos, en lugar de existir separadas en otro mundo.
+La mayoría de los filósofos anteriores había definido al ser humano por su razón y su conciencia. En los siglos XIX y XX varios autores pusieron en duda esa imagen. A Marx, Nietzsche y Freud se los conoce como **filósofos de la sospecha**, expresión que procede de Paul Ricoeur, porque sostienen que detrás de lo que creemos pensar y querer libremente actúan otras fuerzas. Beauvoir mostró después que esa imagen del ser humano se había construido, además, a partir del varón.
 
-Por ello, para comprender qué es una persona, hay que estudiar al individuo concreto y sus capacidades. **Aristóteles** denomina **sustancia** a aquello que existe por sí mismo, como un árbol o un ser humano. Sus propiedades, como el color, el tamaño o la posición, son accidentes, porque existen en una sustancia y dependen de ella.
+### Marx: el trabajo y la alienación
 
-Esta distinción permite explicar que una persona cambie de aspecto o de lugar sin dejar de ser el mismo individuo. La pregunta por lo que es exige comprender **aquello que constituye su naturaleza**, más allá de las características que puede modificar.
+**Karl Marx** no niega que seamos racionales, pero cree que lo que mejor nos define es el **trabajo**, entendido como la actividad con la que transformamos la realidad de manera consciente y creativa. Una abeja construye siempre el mismo panal por instinto. Un arquitecto, en cambio, imagina el edificio antes de levantarlo. Al transformar el mundo nos transformamos también a nosotros mismos, y a esta actividad Marx la llama **_praxis_**.
 
-### El hilemorfismo
+En la sociedad capitalista, el trabajo deja de ser una forma de realizarse. Marx llama **alienación** a la situación de quien vive como algo ajeno lo que él mismo ha creado. Afecta al trabajador en tres sentidos:
 
-Para explicar esa constitución, Aristóteles propone el **hilemorfismo**: las sustancias naturales corpóreas están compuestas de **materia y forma**. La materia es aquello de lo que están hechas; la forma es el principio que determina qué son y cómo se organizan.
+- **Respecto al producto.** Lo que fabrica no le pertenece y enriquece a otro.
+- **Respecto a su actividad.** El trabajo es mecánico y repetitivo, y solo lo soporta por el salario.
+- **Respecto a su condición humana.** Una actividad que debería ser creativa se reduce a un medio para sobrevivir.
 
-La forma es inmanente, pues se encuentra en el propio ser. Comprende algo más que la apariencia exterior: en un organismo, designa la organización que permite realizar sus actividades. **Materia y forma** son principios inseparables de una misma **sustancia**.
+El ser humano no tiene, por tanto, una conciencia independiente de sus **condiciones materiales**. Nuestra forma de pensar depende en buena medida del lugar que ocupamos en la sociedad, y para superar la alienación no basta con cambiar las ideas, sino que hay que cambiar la organización del trabajo.
 
-### Potencia, acto y finalidad
+### Nietzsche: la vida y la superación de uno mismo
 
-Una persona que todavía no sabe leer puede aprender a hacerlo. Aristóteles llama **potencia** a la capacidad de llegar a ser algo y **acto** a la realización de esa capacidad. La naturaleza de un ser vivo permite comprender qué puede llegar a hacer y hacia qué fin se orienta su desarrollo. Esta manera de explicar los seres naturales atendiendo a sus fines se denomina **finalismo**.
+**Friedrich Nietzsche** critica la tradición que comienza con Sócrates y Platón y continúa en el cristianismo, porque valora el alma y desprecia el cuerpo. El ser humano es, ante todo, cuerpo, instinto y vida, y la razón es solo una parte de él. Lo que lo mueve es la **voluntad de poder**, que no consiste simplemente en dominar a otros. Es el impulso de superarse, de crear y de vivir con más intensidad.
 
-### El alma como principio vital
+Para Nietzsche, el ser humano actual no es una meta, sino un ser que debe superarse. En _Así habló Zaratustra_ representa este proceso con las **tres metamorfosis del espíritu**:
 
-Según el **hilemorfismo**, el cuerpo es la **materia** del ser humano y el alma su forma. Ambos constituyen una unión sustancial. La persona es el organismo completo, cuya organización hace posibles actividades como nutrirse, percibir y pensar.
+- **Camello.** Carga con los valores que le han impuesto y obedece al «tú debes».
+- **León.** Se rebela contra ellos y dice «yo quiero», pero aún no sabe crear otros.
+- **Niño.** Crea sus propios valores con la inocencia de quien juega.
 
-El alma es, por tanto, el **principio vital**. Explica que un **cuerpo** sea un ser vivo con determinadas capacidades. Se entiende como su principio de organización y actividad, no como una entidad alojada en él que lo dirige desde fuera.
+Quien alcanza esta última figura es el **superhombre**, que acepta la vida entera, incluido el sufrimiento, y sería capaz de querer que se repitiera eternamente. No se trata de una raza ni de un ser biológicamente superior, como pretendió el nazismo al manipular su pensamiento.
 
-Aristóteles la define como el **acto primero** de un cuerpo natural organizado que tiene **vida en potencia**. El acto primero significa que el organismo posee efectivamente sus capacidades vitales, aunque no las ejerza todas continuamente. Una persona dormida conserva la capacidad de percibir y razonar.
+### Freud: el inconsciente
 
-La muerte supone la **pérdida de esa organización vital**. Pueden permanecer componentes materiales, pero estos ya no forman el mismo organismo vivo. Las funciones vitales ordinarias cesan, por lo que esta concepción dificulta defender una supervivencia personal separada del cuerpo.
+**Sigmund Freud**, médico y fundador del **psicoanálisis**, sostiene que la conciencia es solo una pequeña parte de la mente. La mayor parte es **inconsciente** y está formada por deseos, recuerdos e impulsos que influyen en nuestra conducta sin que lo sepamos. Muchos han sido apartados de la conciencia porque resultaban dolorosos o inaceptables, un mecanismo que Freud llama **represión**.
 
-Algunos pasajes atribuyen un carácter especial al **intelecto**, o **_nous_**, y plantean una posible dimensión separable e imperecedera. Su interpretación es discutida. En cualquier caso, la explicación general del ser humano se apoya en la unidad de cuerpo y alma.
+El **yo** debe poner de acuerdo los impulsos que buscan una satisfacción inmediata, las normas que hemos aprendido y las exigencias de la realidad. No somos, en consecuencia, tan dueños de nosotros mismos como creía la filosofía moderna. El valor científico del psicoanálisis se ha discutido mucho, pero la idea de que no conocemos todos nuestros motivos ha tenido una gran influencia.
 
-### Las funciones del alma
+### Simone de Beauvoir: no se nace mujer
 
-Ahora bien, comprender el alma como **principio vital** todavía no explica qué distingue al ser humano. Plantas y animales también poseen alma, porque realizan actividades vitales. La diferencia depende de las funciones que pueden desarrollar, y **Aristóteles** distingue los niveles vegetativo, sensitivo y racional.
+**Simone de Beauvoir** pertenece al **existencialismo**, la corriente que sostiene que el ser humano no tiene una esencia fijada de antemano. Primero existimos y después nos hacemos mediante nuestras decisiones y proyectos. La **libertad** es, por tanto, la condición propia del ser humano.
 
-La **función vegetativa** permite nutrirse, crecer y reproducirse. Está presente en plantas, animales y seres humanos. La **función sensitiva**, propia de animales y seres humanos, permite percibir el entorno y se relaciona con el placer, el dolor y los deseos.
+En _El segundo sexo_, publicado en 1949, aplica esta idea a la pregunta por la mujer. Su respuesta se resume en la frase «**no se nace mujer, se llega a serlo**». Ser mujer no es un destino biológico. La sociedad toma unas diferencias corporales y construye sobre ellas expectativas, tareas y limitaciones que se aprenden desde la infancia. El feminismo posterior expresará esta diferencia con los términos **sexo**, que se refiere a lo biológico, y **género**, que se refiere a lo cultural.
 
-La **función racional** caracteriza al ser humano. Permite comprender, formular conceptos y deliberar. El **alma** humana reúne las funciones vegetativas, sensitivas y racionales: existe una sola alma con capacidades diversas. La razón se integra así en una vida que también incluye necesidades, percepciones y deseos.
+Beauvoir llama **trascendencia** a la capacidad de proyectarse hacia el futuro e **inmanencia** a la situación de quien queda encerrado en la repetición de lo mismo. Hombres y mujeres son igualmente capaces de trascendencia, pero la sociedad ha reservado a las mujeres las tareas domésticas que las mantienen en la inmanencia. El varón se ha presentado como el modelo de lo humano, y la mujer ha quedado definida en relación con él, como **la Otra**. Para que la libertad sea real tienen que cambiar las condiciones en las que se ejerce.
 
-### El conocimiento y la abstracción
+## 6. El ser humano en la actualidad
 
-Para educar esa capacidad racional hay que comprender cómo conoce. **Aristóteles** sostiene que el conocimiento comienza con los sentidos, que proporcionan información sobre individuos concretos. La **imaginación** permite conservar o reproducir representaciones, y la memoria hace posible retener experiencias.
+La biología ha confirmado que formamos parte de la naturaleza. La **teoría de la evolución**, que Charles Darwin expuso en el siglo XIX, mostró que descendemos de otras especies, y hoy sabemos que algunos animales utilizan herramientas, aprenden unos de otros y tienen formas complejas de comunicación. La diferencia entre ellos y nosotros parece menor de lo que se creía, y por eso se discute también cómo debemos tratarlos.
 
-A partir de ellas, el entendimiento capta los aspectos esenciales y distingue lo común de lo particular. La **abstracción** consiste en considerar la **esencia** prescindiendo de rasgos accidentales. La inducción permite avanzar desde casos particulares hacia conocimientos generales.
+El problema de la mente y el cuerpo se plantea ahora a partir del estudio del cerebro. Muchos filósofos y científicos rechazan el dualismo y defienden que los procesos mentales dependen de la actividad cerebral. Queda por explicar cómo surge de ella la **conciencia**, es decir, la experiencia que cada uno tiene de lo que siente y piensa. También se debate si una decisión puede ser libre cuando tiene causas físicas.
 
-Por ejemplo, conocemos personas de distintas edades, alturas y apariencias. Al comparar esas diferencias, comprendemos que ninguna determina por sí sola la naturaleza humana. El entendimiento capta lo esencial compartido y permite formar un **concepto universal**.
+La **inteligencia artificial** obliga a revisar la definición del ser humano como ser racional. Existen programas que redactan textos, resuelven problemas y mantienen conversaciones, tareas que antes se consideraban exclusivas de nuestra razón. Realizarlas no demuestra por sí solo que una máquina comprenda lo que dice o tenga experiencias propias, y sobre esta cuestión no hay acuerdo.
 
-Ese **universal** expresa una naturaleza presente en los individuos. La educación debe partir de la **experiencia** y favorecer su comprensión mediante la actividad intelectual. Las capacidades sensibles y racionales cooperan en el aprendizaje.
-
-### El _logos_ y la vida humana
-
-La característica específicamente humana es el **_logos_**, término que significa razón y lenguaje. Permite conocer la realidad, comunicar juicios sobre lo bueno y lo justo y deliberar. La razón tiene una dimensión teórica, orientada al conocimiento, y otra práctica, dirigida a decidir cómo actuar.
-
-Desde el **finalismo**, desarrollar estas capacidades permite realizar la naturaleza humana. La educación debe cultivar la **inteligencia** y formar los deseos mediante hábitos, porque conocer lo correcto necesita acompañarse de la práctica para actuar bien. La felicidad consiste en ejercer adecuadamente las capacidades humanas de acuerdo con la **virtud**, dentro de las condiciones corporales y sociales de nuestra existencia.
-
-## 5. ¿Qué descubro cuando me examino a mí mismo?
-
-### Agustín de Hipona y la voluntad
-
-En los siglos IV y V, **Agustín de Hipona** encontró en la tradición platónica una manera de explicar por qué podemos descubrir en nuestro interior verdades que no dependen de la apariencia cambiante de las cosas. Pero la creencia cristiana en la creación y en la resurrección le obligaba a reconsiderar la relación entre el cuerpo y el alma.
-
-Agustín distingue entre el cuerpo y el alma del ser humano y concede al alma la primacía en el conocimiento y en la orientación de la vida. Por ello, concibe al ser humano como un **alma racional que utiliza un cuerpo**. Sin embargo, no considera que el cuerpo sea una cárcel ni algo malo en sí mismo, ya que forma parte de la creación (que es buena) y posee un bien propio. De acuerdo con la fe cristiana, afirma además que **los cuerpos resucitarán**, algo ajeno al platonismo. En cuanto al alma, sostiene que es obra de Dios, pero **rechaza la preexistencia platónica**: el alma no existe antes que el cuerpo ni pasa de unos cuerpos a otros (rechaza la **_metempsicosis_** o transmigración de las almas).
-
-Agustín encuentra en el alma una **imagen de Dios**. La unidad de las tres personas en Dios se refleja, por analogía, en tres facultades estrechamente unidas: **la memoria, el entendimiento y la voluntad**. El ser humano puede conservar lo que conoce, hacerlo presente en su pensamiento y dirigir su amor hacia ello. Estas tres operaciones son distintas, pero forman una sola mente, del mismo modo que las tres personas divinas, aunque distintas, forman un solo Dios.
-
-Esta concepción del alma difiere del **intelectualismo platónico**. En la visión platónica, lo más importante es que la razón controle los deseos. Para Agustín, en cambio, lo más importante es la voluntad, es decir, la facultad mediante la cual el alma orienta su amor hacia unos bienes u otros. Esta **primacía de la voluntad y del amor** constituye la base de su ética.
-
-Puedo saber, por ejemplo, que he hecho daño a un amigo y que debería pedirle perdón. Puedo incluso tener decidido lo que voy a decirle y, cada vez que lo veo, aplazar la conversación. Para explicar lo que me ocurre habría que averiguar qué quiero más, si reparar el daño que le he causado o evitar la vergüenza de reconocerlo. El conocimiento de uno mismo exige examinar también los propios afectos.
-
-### Descartes y la certeza de existir
-
-En el siglo XVII, el desarrollo de la física hizo posible explicar mediante leyes matemáticas el movimiento de los cuerpos. Si nuestro cuerpo ocupa un lugar en el espacio y se mueve como los demás, ¿podremos explicar de la misma manera en qué consiste pensar? **René Descartes** llega a este problema buscando una verdad de la que pueda estar completamente seguro.
-
-Los sentidos a veces nos engañan. Además, mientras soñamos podemos creer que estamos despiertos y que hacemos cosas que en realidad no hacemos. Descartes lleva la **duda metódica** hasta imaginar que alguien pudiera engañarlo incluso cuando realiza las operaciones matemáticas más sencillas.
-
-Tras aplicar esta duda radical, **Descartes** descubre que hay algo de lo que no puede dudar: el hecho mismo de estar dudando. Si dudo, pienso; si pienso, existo. La formulación latina es célebre: “_**Cogito**, ergo sum_”, “**pienso, luego existo**”. Esta es la primera verdad indudable, captada por intuición de manera clara y distinta. Lo que define mi existencia no es mi cuerpo, que sigue sujeto a la duda, sino mi pensamiento. Por el momento solo sé que soy una cosa que piensa.
-
-Hay que distinguir dos pasos. El primero establece que puedo tener la certeza de que pienso aunque todavía dude de la existencia de mi cuerpo. El segundo, que exige otros argumentos, consiste en afirmar que el pensamiento y el cuerpo son realmente distintos. Descartes llama **sustancia pensante** a la mente y **sustancia extensa** a la realidad corporal, cuya propiedad fundamental es ocupar espacio.
-
-Este dualismo plantea una dificultad. Cuando decido levantar el brazo, el brazo se mueve. Si me quemo la mano, siento dolor. ¿Cómo puede actuar sobre un cuerpo algo que carece de extensión? **Spinoza** replanteó la cuestión al considerar que pensamiento y extensión son atributos de una misma realidad. La decisión y el movimiento pueden entenderse entonces como un mismo acontecimiento considerado de dos maneras.
-
-### Hume y el problema de la identidad
-
-Un siglo después, **David Hume** propone que busquemos en nuestra experiencia la impresión de la que procede la idea del yo. Si en este momento dirijo la atención hacia mí mismo, encuentro sensaciones de frío o de calor, imágenes, deseos y recuerdos. Cuando vuelvo a hacerlo, las percepciones han cambiado. ¿Dónde está la impresión constante del sujeto al que supuestamente pertenecen todas ellas?
-
-Hume compara la mente con una sucesión de percepciones relacionadas entre sí. La memoria nos permite reconocer semejanzas y conexiones entre experiencias pasadas y presentes. Tendemos a atribuir identidad a esa sucesión. Que podamos contar nuestra vida como una historia continua no demuestra que hayamos percibido una sustancia sencilla e invariable que permanezca idéntica durante toda ella.
-
-**Kant** advierte que para comparar dos recuerdos tengo que poder reconocerlos como míos. Esa unidad de la conciencia es una condición para tener una experiencia organizada. Sin embargo, de ahí tampoco podemos deducir que el alma sea inmortal. La cuestión de la libertad adquiere para Kant otro sentido cuando, en lugar de explicar lo que ha sucedido, nos preguntamos qué debemos hacer.
-
-## 6. ¿Hasta qué punto podemos decidir quiénes somos?
-
-### Marx y el trabajo
-
-En el siglo XVIII, **Jean-Jacques Rousseau** había observado que, al vivir en sociedad, aprendemos a juzgarnos por la opinión de los demás. También **Mary Wollstonecraft** advirtió que educar a las niñas para agradar y depender del juicio ajeno producía precisamente la dependencia que después se presentaba como natural. En el siglo XIX, la industrialización permitió observar hasta qué punto la organización del trabajo modifica la vida de las personas.
-
-Para **Karl Marx**, una característica de los seres humanos es que podemos transformar conscientemente la naturaleza para satisfacer nuestras necesidades. Al hacerlo, transformamos también nuestras capacidades y las relaciones que mantenemos con otras personas.
-
-Conviene distinguir el **trabajo** del empleo asalariado. Quien imagina una mesa, escoge la madera y la trabaja hasta darle la forma que había pensado puede reconocer en el resultado una idea suya. Además, al fabricar la mesa aprende a manejar las herramientas. Esta actividad transformadora es un ejemplo de lo que Marx llama **_praxis_**.
-
-¿Qué ocurre cuando el trabajador pasa la jornada realizando la misma operación sobre piezas de un objeto que quizá nunca llegue a ver terminado? En los _Manuscritos de 1844_, Marx llama **alienación** al proceso por el que la propia actividad humana se vuelve extraña a quien la realiza.
-
-El producto pertenece al empresario, que decide también cómo se organiza el trabajo. El obrero puede acabar viviendo su actividad como una obligación que soporta para obtener un salario. Se distancia así del producto, de su propia actividad y de la posibilidad de realizarse mediante ella. La relación con los demás se altera también cuando, por ejemplo, otro trabajador aparece ante él como un competidor por un puesto.
-
-### Nietzsche y la posibilidad de superarse
-
-**Friedrich Nietzsche** se pregunta qué valoración de la vida se esconde detrás de la imagen del ser humano que hemos heredado. Si identificamos lo mejor de nosotros con un alma racional e inmortal y consideramos el cuerpo un obstáculo, acabaremos juzgando negativamente muchos de los deseos, afectos e impulsos que nos mueven a actuar.
-
-Para Nietzsche, incluso aquello que llamamos yo encierra una pluralidad de fuerzas e impulsos que a veces entran en conflicto. La **voluntad de poder** se manifiesta, entre otras cosas, en la capacidad de dar forma a esas fuerzas, superar resistencias y crear. Podemos preguntarnos entonces de dónde proceden los valores con los que juzgamos nuestra vida y si somos capaces de transformarlos.
-
-Nietzsche llama **superhombre** a la figura que representa esa posibilidad de superación y creación de valores. La dificultad consiste en que dejar de obedecer lo que otros nos han mandado todavía no nos dice qué queremos hacer con nuestra libertad. Para poder decidirlo hace falta también aprender a valorar por cuenta propia.
-
-### Freud y los límites del conocimiento de uno mismo
-
-Cuando añoro a un amigo al que hace tiempo que no veo, me doy cuenta de lo que siento. A esta capacidad de advertir mis estados mentales la llamamos **conciencia**. Al mismo tiempo me reconozco como la persona que echa de menos a ese amigo. Esta conciencia de mí mismo recibe el nombre de **autoconciencia**. Pero ¿conocer lo que siento equivale a saber por qué lo siento?
-
-A finales del siglo XIX, **Sigmund Freud** empezó a elaborar una teoría según la cual intervienen en nuestra conducta deseos y conflictos **inconscientes**. Llamó **represión** al mecanismo que mantiene fuera de la conciencia ciertas representaciones que nos resultan inaceptables. En la **sublimación**, una pulsión encuentra satisfacción orientándose hacia un fin socialmente valorado, como la creación artística.
-
-En _El malestar en la cultura_, Freud señala una paradoja. Para protegernos de la violencia necesitamos limitar la agresividad de los demás. Esa misma convivencia exige que renunciemos a satisfacer algunos de nuestros propios impulsos. La cultura que nos protege se convierte también en una fuente de insatisfacción.
-
-### Simone de Beauvoir y la libertad situada
-
-En 1949, **Simone de Beauvoir** publicó **_El segundo sexo_**. En muchos países las mujeres habían conseguido ya derechos que durante siglos se les habían negado. ¿Por qué seguía pareciendo natural que su vida se organizase en función de las necesidades y proyectos de los demás?
-
-La pregunta que abre la obra —¿**qué es una mujer**?— puede parecer trivial. Beauvoir demuestra que no lo es. Su argumento central es que el concepto de mujer no describe una esencia natural, sino una construcción sociológica, moral y profesional. La sociedad toma determinadas características biológicas como punto de partida y sobre ellas edifica todo un sistema de expectativas, roles, limitaciones y significados que moldean la vida de los seres humanos clasificados como mujeres. El resultado de ese proceso queda expresado en la frase más conocida del libro: **no se nace mujer**, **se llega a serlo**.
-
-Esta distinción entre biología y construcción cultural anticipa lo que el **feminismo** de los años setenta llamará la diferencia entre **sexo** y **género**. El sexo refiere a las características biológicas; el género, a la construcción cultural que cada sociedad elabora sobre esas diferencias. Beauvoir no utiliza el término género —no existía aún en ese sentido—, pero la distinción está implícita en todo su análisis.
-
-### La libertad y la mirada de los demás
-
-Para entender el argumento de Beauvoir es necesario situarlo en su contexto filosófico. Beauvoir es una pensadora **existencialista**, corriente que sostiene que el ser humano no posee una esencia fija que determine lo que debe ser. Cada persona se constituye a través de sus propias decisiones y proyectos. La **libertad** no es una capacidad opcional, sino una condición de la existencia humana: **lo que somos depende de lo que hacemos**.
-
-Desde esta perspectiva, la **situación** de las mujeres resulta filosóficamente problemática. Si la **libertad** es constitutiva de la condición humana, impedirla no es solo una injusticia social: es una forma de degradación existencial. Beauvoir lo formula en términos de **trascendencia** e **inmanencia**. Trascendencia es la capacidad de proyectarse hacia el futuro, de construir la propia vida más allá de las circunstancias dadas. Inmanencia es quedar atrapada en lo dado, reducida a la repetición de lo mismo. Tanto las mujeres como los hombres son capaces de trascendencia. La sociedad patriarcal, sin embargo, condena a las mujeres a la inmanencia al reservarles las tareas repetitivas que sostienen la vida de otros y negarles la posibilidad de desarrollar proyectos propios.
-
-Beauvoir introduce además el concepto de **alteridad** para describir la posición que la mujer ocupa en la cultura. La mujer es **la Otra**, el polo negativo en relación al cual se define el **sujeto** masculino. Esta asimetría es fundamental: mientras el varón se define a sí mismo, la mujer es definida en relación a él. No son categorías simétricas.
-
-Para explicarlo, Beauvoir parte de una idea de **Hegel**: cada conciencia se afirma como sujeto al oponerse a otra. Lo habitual es que esa oposición sea recíproca. Cuando dos pueblos se llaman extranjeros, cada uno lo es para el otro. Entre los sexos falta esa **reciprocidad**, porque el varón se presenta como representante de toda la humanidad y la mujer aparece como un caso particular. Esta **situación** no surge de la naturaleza, sino de condiciones históricas concretas: la maternidad no elegida, las servidumbres reproductivas, y la progresiva consolidación de mitos y códigos que naturalizaban la subordinación femenina.
-
-Volvamos a la relación entre naturaleza y cultura. Un niño puede aprender muchas lenguas, pero para hablar una necesita que otros le hablen. Algo semejante ocurre con la libertad. Una muchacha puede tener reconocido el derecho a estudiar y, al mismo tiempo, tener que abandonar los estudios para cuidar a sus hermanos. Si nos limitamos a señalar que podía matricularse, dejamos sin explicar por qué esa posibilidad apenas estaba a su alcance.
-
-La pregunta por lo que somos nos ha llevado así a preguntarnos por lo que podemos llegar a ser. Para responder tenemos que conocer las capacidades propias de un ser humano, la manera en que las desarrolla y las condiciones en que vive. ¿Cómo distinguiríamos una incapacidad de la falta de oportunidades para desarrollar una capacidad?
+La técnica permite, por último, modificar nuestro propio cuerpo. El **transhumanismo** propone utilizarla para superar los límites biológicos, como la enfermedad o el envejecimiento. Sus críticos advierten que estas mejoras podrían aumentar la desigualdad y que no todo lo que puede hacerse es deseable. La antigua pregunta por lo que somos se une así a otra más reciente, la de qué queremos llegar a ser.

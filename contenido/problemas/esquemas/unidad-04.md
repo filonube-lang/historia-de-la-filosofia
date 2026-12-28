@@ -1,68 +1,67 @@
 # Antropología
-## 1. ¿Qué es el ser humano?
-- Estudio del ser humano
-  - Biología y evolución
-  - Formas de vida aprendidas
-  - Reflexión sobre la condición humana
-- Aprendizaje social
-  - Dependencia infantil
-  - Tradiciones animales de Koshima
-  - Lenguaje simbólico y cultura acumulativa
-- Diversidad cultural
-  - Etnocentrismo
-  - Comprender una práctica y juzgarla
-## 2. Sócrates y el conocimiento de uno mismo
-- Giro antropológico
-  - Participación ciudadana en Atenas
-  - Naturaleza y convención
+## 1. ¿Qué es la antropología filosófica?
+- Objeto
+  - Qué es el ser humano
+  - Qué lo distingue
+- Naturaleza y cultura
+  - Lo heredado
+  - Lo aprendido
+- Problemas
+  - Alma y cuerpo
+  - Razón, voluntad y libertad
+## 2. El alma y el cuerpo en la filosofía griega
 - Sócrates
-  - Reconocer la ignorancia
-  - Examinar creencias mediante el diálogo
-  - Cuidar el alma y orientar la conducta
-## 3. Platón y la relación entre el alma y el cuerpo
-- Dualismo
-  - Cuerpo sensible y mortal
-  - Alma capaz de conocer las Ideas
-- Conocimiento
-  - Igualdad perfecta y ejemplos sensibles
-  - Reminiscencia y preexistencia
-- Carro alado
-  - Auriga y razón
-  - Ánimo y apetitos
-  - Justicia como armonía
-## 4. Aristóteles y el ser humano como ser vivo
-- Hilemorfismo
-  - Materia y forma
+  - Giro antropológico
+  - Cuidado del alma
+- Platón
+  - Dualismo
+  - Inmortalidad del alma
+  - Partes racional, irascible y apetitiva
+  - Carro alado
+- Aristóteles
+  - Unión sustancial
   - Alma como principio vital
-- Desarrollo
-  - Potencia y acto
-  - Finalidad
-- Funciones
-  - Vegetativa y sensitiva
-  - Razón y abstracción
-  - Logos y convivencia
-## 5. ¿Qué descubro cuando me examino a mí mismo?
-- Agustín
-  - Interioridad
-  - Voluntad y amor
+  - Funciones vegetativa, sensitiva y racional
+  - Logos
+## 3. El ser humano en el cristianismo
+- Alma y cuerpo
+  - Imagen de Dios
+  - Cuerpo bueno
+- Facultades
+  - Memoria, entendimiento y voluntad
+- Libertad
+  - Primacía de la voluntad
+  - Libre albedrío y gracia
+## 4. La mente, la libertad y la sociedad en la filosofía moderna
+- Renacimiento
+  - Antropocentrismo
 - Descartes
-  - Duda y certeza de pensar
-  - Mente y extensión
+  - Mente y cuerpo
+  - Cuerpo como máquina
 - Spinoza
-  - Dos atributos de una realidad
-- Identidad personal
-  - Hume y las percepciones
-  - Kant y la unidad de la conciencia
-## 6. ¿Hasta qué punto podemos decidir quiénes somos?
+  - Dos aspectos de una realidad
+  - Determinismo
+- Influencia social
+  - Rousseau y la bondad natural
+  - Wollstonecraft y la educación
+## 5. La crítica del ser humano racional
 - Marx
-  - Trabajo creador
+  - Trabajo y praxis
   - Alienación
 - Nietzsche
-  - Valores heredados
-  - Superación y creación
+  - Voluntad de poder
+  - Camello, león y niño
 - Freud
-  - Inconsciente y represión
-  - Sublimación y cultura
+  - Inconsciente
+  - Represión
 - Beauvoir
-  - Alteridad
-  - Libertad situada y proyectos
+  - No se nace mujer
+  - Trascendencia e inmanencia
+## 6. El ser humano en la actualidad
+- Evolución
+  - Relación con los animales
+- Cerebro
+  - Mente y conciencia
+- Técnica
+  - Inteligencia artificial
+  - Transhumanismo

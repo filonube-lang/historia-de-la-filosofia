@@ -1,127 +1,121 @@
 # Antropología
 
 Tema: UNIDAD 4   /   PROBLEMAS FILOSÓFICOS
-Resumen: Qué tenemos en común, cómo nos conocemos y hasta dónde podemos elegir quiénes somos.
+Resumen: Qué es el ser humano, cómo se relacionan el alma y el cuerpo y hasta qué punto somos libres.
 
-## 1. ¿Qué es el ser humano?
+## 1. ¿Qué es la antropología filosófica?
 
-### ¿Qué nos hace humanos?
+### La pregunta por el ser humano
 
-- Nuestro nombre y nuestros recuerdos indican **quiénes somos**.
-- ¿Qué compartimos con quienes vivieron en otra época y aprendieron costumbres muy distintas?
+- La **antropología filosófica** se pregunta qué es el ser humano y qué lo distingue de los demás seres.
+- Tiene en cuenta la antropología biológica y la cultural, pero plantea problemas que no resuelve solo la observación.
 
-### Tres maneras de estudiar al ser humano
+### Naturaleza y cultura
 
-- La **antropología biológica** investiga el origen y la evolución de nuestra especie.
-- La **antropología cultural** estudia las formas de vida aprendidas.
-- La **filosofía** pregunta qué nos dicen esos conocimientos sobre nuestra condición.
+- La **naturaleza** comprende lo que heredamos. La **cultura**, lo que aprendemos en sociedad.
+- La capacidad de hablar es natural, pero la lengua que hablamos es cultural.
 
-### Aprender de los demás
+### Los grandes problemas
 
-- En Koshima, una joven macaca empezó a lavar los boniatos para quitarles la arena. Otros adquirieron esa costumbre.
-- Si llamamos **cultura** a lo aprendido socialmente, también encontramos tradiciones en otros animales.
+- Se discute si el **alma** y el **cuerpo** son realidades distintas.
+- También, si lo que nos caracteriza es la **razón**, la **voluntad**, el trabajo o la **libertad**.
 
-### ¿Cómo llega hasta nosotros una receta antigua?
+## 2. El alma y el cuerpo en la filosofía griega
 
-- El **lenguaje simbólico** permite describir una técnica sin tener que realizarla delante del aprendiz.
-- Podemos recuperar una receta, modificarla y transmitirla. Así se acumula la cultura.
+### El giro antropológico
 
-## 2. Sócrates y el conocimiento de uno mismo
+- En el siglo V a. C., la filosofía se ocupa de la educación, la moral y la política.
+- Al hablar del ser humano se pensaba casi siempre en el varón libre.
 
-### Las costumbres de la ciudad
+### Sócrates y el cuidado del alma
 
-- En la Atenas democrática, los ciudadanos debían defender sus propuestas ante la asamblea.
-- Los **sofistas** distinguieron la naturaleza, _phýsis_, de las normas establecidas por las personas, _nómos_.
+- Lo más importante del ser humano es su **alma racional**.
+- «**Conócete a ti mismo**» invita a examinar las ideas que dirigen nuestra vida.
 
-### ¿Basta con saber convencer?
+### Platón y el dualismo
 
-- Una persona elocuente puede defender una injusticia.
-- **Sócrates** pregunta qué necesita aprender para juzgar si aquello que defiende merece ser defendido.
+- El ser humano se compone de un cuerpo mortal y un alma inmaterial, que es su verdadero yo.
+- El alma es **inmortal**, existía antes de nacer y puede reencarnarse.
 
-### Conócete a ti mismo
+### Las partes del alma
 
-- El diálogo permite descubrir contradicciones en nuestras opiniones.
-- **Reconocer la ignorancia** es el primer paso para examinar cómo vivimos y cuidar el alma.
+- Platón distingue las partes **racional**, **irascible** y **apetitiva**.
+- En el mito del **carro alado**, el auriga representa la razón, que debe coordinar los dos caballos.
 
-## 3. Platón y la relación entre el alma y el cuerpo
+### Aristóteles y el principio vital
 
-### Dos líneas casi iguales
-
-- Para advertir que dos líneas son casi iguales, debemos comprender qué sería una igualdad perfecta.
-- **Platón** distingue los objetos sensibles, que cambian, de las **Ideas**, que sirven de criterio estable.
-
-### El cuerpo y el alma
-
-- El **cuerpo** pertenece al mundo sensible. El **alma** puede conocer las Ideas.
-- Platón llama **reminiscencia** al recuerdo de lo conocido por el alma antes de unirse al cuerpo.
-
-### El carro alado
-
-- El auriga representa la **razón**. Los caballos representan el ánimo y los apetitos.
-- La justicia interior exige coordinar esas fuerzas. ¿Qué ocurre cuando deseamos algo que sabemos que nos perjudica?
-
-## 4. Aristóteles y el ser humano como ser vivo
-
-### ¿Qué distingue a un cuerpo vivo?
-
-- Para **Aristóteles**, comprender un organismo exige atender a su materia y a su forma. Esta doctrina se llama **hilemorfismo**.
-- El alma es la forma que organiza el cuerpo y hace posibles sus funciones vitales.
-
-### ¿Sabe leer quien está dormido?
-
-- Una niña que todavía puede aprender a leer posee esa capacidad en **potencia**.
-- Quien ya aprendió conserva su saber mientras duerme, aunque en ese momento no lo ejercite.
+- El cuerpo es la materia y el alma, la forma que lo organiza. Constituyen una sola sustancia.
+- El alma es el **principio vital**, aquello que hace que un cuerpo esté vivo.
 
 ### Las funciones del alma
 
-- La **vegetativa** permite nutrirse y crecer. La **sensitiva** permite percibir.
-- La **racional** permite comprender lo universal a partir de casos concretos y deliberar sobre lo justo.
+- La función **vegetativa** es común a todos los seres vivos y la **sensitiva**, a los animales y al ser humano.
+- La función **racional** es propia del ser humano, que posee **_logos_**.
 
-### Platón y Aristóteles ante el conocimiento
+## 3. El ser humano en el cristianismo
 
-- Para **Platón**, los ejemplos sensibles despiertan el recuerdo de las Ideas.
-- Para **Aristóteles**, el entendimiento reconoce lo común en los individuos mediante la **abstracción**.
+### Agustín y la imagen de Dios
 
-## 5. ¿Qué descubro cuando me examino a mí mismo?
+- El cuerpo es bueno y el alma ha sido creada por Dios. No existía antes que el cuerpo.
+- El alma es **imagen de Dios** por su memoria, su entendimiento y su voluntad.
 
-### Agustín y la voluntad
+### La primacía de la voluntad
 
-- Sé que debería pedir perdón, pero aplazo la conversación para evitar la vergüenza.
-- **Agustín** invita a examinar qué prefiero cuando entran en conflicto el orgullo y la amistad.
+- Lo que somos depende de lo que amamos más que de lo que sabemos.
+- Poseemos **libre albedrío**, pero necesitamos la **gracia** para querer el bien y realizarlo.
 
-### Descartes y la duda
+## 4. La mente, la libertad y la sociedad en la filosofía moderna
 
-- Puedo dudar de si estoy soñando. Para dudar tengo que pensar y, mientras pienso, existo.
-- **Descartes** distingue la mente pensante del cuerpo que ocupa espacio. ¿Cómo consigue una decisión mover mi brazo?
+### Descartes y la máquina del cuerpo
 
-### Una realidad o dos
+- La mente piensa y no ocupa espacio. El cuerpo ocupa espacio y funciona como una **máquina**.
+- Queda abierto el problema de cómo se influyen la **mente** y el **cuerpo**.
 
-- El dualismo cartesiano plantea cómo interactúan la mente y el cuerpo.
-- Para **Spinoza**, pensamiento y extensión son atributos de una misma realidad.
+### Spinoza y el determinismo
 
-### ¿Soy el mismo que ayer?
+- La mente y el cuerpo son la misma realidad vista desde dos aspectos.
+- Nos creemos libres porque ignoramos las causas de nuestros deseos. Somos más libres cuando las comprendemos.
 
-- **Hume** encuentra percepciones cambiantes cuando busca una impresión permanente del yo.
-- **Kant** sostiene que debo poder reconocer esas experiencias como mías para compararlas. Eso no demuestra que mi alma sea inmortal.
+### La influencia de la sociedad
 
-## 6. ¿Hasta qué punto podemos decidir quiénes somos?
+- Para **Rousseau**, el ser humano es bueno por naturaleza y la vida social lo corrompe.
+- Para **Wollstonecraft**, la supuesta debilidad femenina es resultado de la educación.
+
+## 5. La crítica del ser humano racional
+
+### Los filósofos de la sospecha
+
+- **Marx**, **Nietzsche** y **Freud** dudan de que seamos plenamente conscientes y racionales.
+- Detrás de lo que pensamos actúan la economía, los impulsos o el inconsciente.
 
 ### Marx y el trabajo
 
-- Al construir una mesa, transformamos la madera y desarrollamos nuestra destreza.
-- **Marx** habla de **alienación** cuando el producto y la propia actividad se vuelven extraños a quien trabaja.
+- El ser humano transforma la realidad de manera consciente y creativa mediante el **trabajo**.
+- La **alienación** convierte en algo ajeno el producto, la actividad y la propia condición humana.
 
 ### Nietzsche y la superación
 
-- ¿Quién decidió qué deseos debíamos admirar y cuáles debíamos censurar?
-- Para **Nietzsche**, cuestionar los valores heredados deja pendiente la tarea de crear otros y orientar nuestra vida.
+- La **voluntad de poder** es el impulso de superarse, crear y vivir con más intensidad.
+- El espíritu pasa por tres figuras: el **camello** obedece, el **león** se rebela y el **niño** crea.
 
-### Freud y lo inconsciente
+### Freud y el inconsciente
 
-- Puedo reconocer lo que siento e ignorar por qué lo siento.
-- Según **Freud**, la **represión** mantiene contenidos fuera de la conciencia. La **sublimación** orienta una pulsión hacia una actividad valorada socialmente.
+- La mayor parte de la mente es **inconsciente** e influye en nuestra conducta.
+- La **represión** aparta de la conciencia lo que resulta doloroso o inaceptable.
 
-### Beauvoir y las oportunidades
+### Beauvoir y la libertad
 
-- **Simone de Beauvoir** estudia cómo las expectativas sociales condicionan los proyectos que podemos emprender.
-- Una alumna tiene derecho a matricularse, pero debe cuidar a sus hermanos. ¿Cómo distinguir una falta de capacidad de una falta de oportunidades?
+- El ser humano no tiene una esencia fijada. Se hace mediante sus decisiones y **proyectos**.
+- «**No se nace mujer, se llega a serlo**»: la sociedad construye expectativas sobre las diferencias corporales.
+
+## 6. El ser humano en la actualidad
+
+### Los animales y el cerebro
+
+- La **teoría de la evolución** muestra que formamos parte de la naturaleza.
+- El estudio del cerebro replantea la relación entre la mente y el cuerpo y el problema de la **conciencia**.
+
+### Las máquinas y el futuro
+
+- La **inteligencia artificial** realiza tareas que se consideraban propias de la razón humana.
+- El **transhumanismo** propone superar los límites biológicos. Hay que decidir qué queremos llegar a ser.

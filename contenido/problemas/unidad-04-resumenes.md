@@ -1,11 +1,11 @@
-La **antropología filosófica** relaciona los conocimientos sobre nuestra evolución y nuestras formas de vida para preguntarse qué nos hace humanos. Dependemos de los cuidados y del aprendizaje social. El lenguaje simbólico permite transmitir y revisar experiencias de generaciones anteriores.
+La **antropología filosófica** se pregunta qué es el ser humano. Estudia la relación entre naturaleza y cultura, entre alma y cuerpo, y el papel de la razón, la voluntad y la libertad.
 
-En la Atenas democrática, los sofistas enseñan a argumentar y distinguen naturaleza y convención. **Sócrates** propone examinar mediante el diálogo lo que creemos saber para orientar nuestra vida.
+**Sócrates** propone cuidar el alma. **Platón** la considera inmortal y distinta del cuerpo, y distingue en ella tres partes. Para **Aristóteles**, el alma es la forma que da vida al cuerpo, y lo propio del ser humano es el _logos_.
 
-**Platón** distingue el cuerpo mortal del alma capaz de conocer las Ideas. La reminiscencia explica cómo reconocemos lo universal. La justicia interior exige coordinar razón, ánimo y apetitos.
+**Agustín** afirma que el cuerpo es bueno y que el alma, creada a imagen de Dios, posee memoria, entendimiento y voluntad. La voluntad tiene la primacía, pero necesita la gracia.
 
-Para **Aristóteles**, el alma es la forma del cuerpo vivo. La función racional permite abstraer lo universal a partir de la experiencia y deliberar en comunidad.
+**Descartes** separa la mente del cuerpo, que concibe como una máquina. **Spinoza** los une y defiende el determinismo. **Rousseau** y **Wollstonecraft** destacan la influencia de la sociedad y de la educación.
 
-**Agustín** examina la voluntad y el amor. **Descartes** encuentra en la duda la certeza de existir. **Hume** observa percepciones cambiantes y **Kant** distingue la unidad de la experiencia de la prueba de un alma inmortal.
+**Marx** define al ser humano por el trabajo, **Nietzsche** por la voluntad de poder y **Freud** por sus impulsos inconscientes. **Beauvoir** afirma que nos hacemos mediante nuestros proyectos y que ser mujer no es un destino biológico.
 
-**Marx** estudia cómo nos transforma el trabajo. **Nietzsche** pregunta si podemos crear valores. **Freud** examina los conflictos inconscientes y **Beauvoir** explica cómo las condiciones sociales amplían o restringen nuestros proyectos.
+La evolución, el estudio del cerebro, la **inteligencia artificial** y el **transhumanismo** plantean de nuevo qué nos distingue de los animales y de las máquinas.
