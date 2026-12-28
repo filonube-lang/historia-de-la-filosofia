@@ -402,7 +402,7 @@ def navegacion(destino, prefijo=""):
         enlaces.append(f'<a class="action guia" href="{guia}">{titulo}</a>')
     secciones = SECCIONES_PRIMERO if destino.startswith("problemas-") else SECCIONES
     if destino == "linea-del-tiempo.html":
-        secciones = (*SECCIONES, ("esquemas.html#tema-1", "Esquemas"))
+        enlaces.append(f'<a class="action guia" href="{prefijo}esquemas.html#tema-1">Esquemas · T1</a>')
     for ruta, nombre in secciones:
         atributo = ' aria-current="page"' if ruta == destino else ''
         enlaces.append(f'<a class="action" href="{prefijo}{ruta}"{atributo}>{nombre}</a>')
