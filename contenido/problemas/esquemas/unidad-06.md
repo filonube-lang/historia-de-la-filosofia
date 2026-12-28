@@ -1,75 +1,72 @@
 # Política
-## 1. ¿Por qué tenemos que obedecer?
-- Convivencia
-  - Cooperación y conflicto
-  - Bien común
-- Autoridad
-  - Poder efectivo
-  - Justificación y límites
+## 1. ¿Qué es la filosofía política?
+- Objeto
+  - Vida en común
+  - Sociedad justa
+- Poder
+  - Capacidad de influir
+  - Legitimidad
 - Estado
   - Instituciones estables
   - Gobierno temporal
-  - Uso legítimo de la fuerza
-## 2. ¿Quién debe gobernar la ciudad?
+- Ideas para valorarlo
+  - Justicia y bien común
+  - Libertad e igualdad
+## 2. La política en la Grecia clásica
 - Atenas
-  - Asamblea y ciudadanía restringida
-  - Protágoras y sentido de la justicia
+  - Democracia directa
+  - Ciudadanía restringida
+- Sofistas
+  - Physis y nomos
+  - Leyes como acuerdos
 - Platón
-  - Conocimiento del Bien
-  - Gobierno de los filósofos
-- Funciones
-  - Productores
-  - Auxiliares
-  - Gobernantes
-- Educación
-  - Dialéctica y experiencia
-  - Obligación de gobernar
-## 3. El bien común y los límites del poder
-- Animal político
-  - Logos y deliberación
-  - Vivir bien en comunidad
-- Regímenes
-  - Número de gobernantes
-  - Interés común o particular
-- Equilibrio
-  - Politeia y clase media
-  - Primacía de la ley
+  - Filósofo-gobernante
+  - Justicia como armonía
+  - Educación de los guardianes
+- Aristóteles
+  - Animal político
+  - Gobiernos rectos y desviados
+  - Politeia, clase media y ley
+## 3. El poder político en el cristianismo
 - Agustín
-  - Dos amores y dos ciudades
-  - Paz terrenal
-## 4. El contrato social. ¿Podemos ser libres y obedecer las leyes?
+  - Ciudad de Dios y ciudad terrena
+  - Paz terrena
+- Tomás de Aquino
+  - Poder natural
+  - Ley natural y ley justa
+## 4. El contrato social
 - Estado de naturaleza
-  - Hipótesis para justificar el poder
+  - Libertad e igualdad
+  - Consentimiento
 - Hobbes
-  - Desconfianza y guerra
-  - Seguridad y soberanía indivisible
+  - Guerra de todos contra todos
+  - Soberano absoluto
 - Locke
   - Vida, libertad y propiedad
-  - Gobierno limitado y resistencia
+  - Gobierno limitado y rebelión
 - Rousseau
-  - Igualdad en el pacto
+  - Propiedad y desigualdad
   - Voluntad general
-  - Soberanía popular
-## 5. ¿A quién se reconoce como ciudadano?
-- Derechos universales
-  - De Gouges y participación
-  - Wollstonecraft y educación
+  - Soberanía del pueblo
+## 5. La igualdad y la crítica del poder
+- Derechos de las mujeres
+  - De Gouges y la participación
+  - Wollstonecraft y la educación
 - Marx
-  - Medios de producción y clases
-  - Ideología y alienación política
-- Ciudadanía efectiva
-  - Seneca Falls y sufragio
-  - Sojourner Truth y esclavitud
-  - Beauvoir y condiciones de participación
-## 6. ¿Qué límites debe respetar una mayoría?
-- Estado de derecho
-  - Constitución
-  - División de poderes
-  - Garantías judiciales
+  - Burguesía y proletariado
+  - Estado y clase dominante
+  - Sociedad sin clases
+- Igualdad real
+  - Sufragismo
+  - Beauvoir
+## 6. La política en la actualidad
 - Democracia
-  - Participación directa
   - Representación
   - Derechos de las minorías
-- Ciudadanía
-  - Nacionalidad y pluralidad cultural
-  - Responsabilidad cosmopolita
+- Estado de derecho
+  - Separación de poderes
+  - Derechos humanos
+- Justicia económica
+  - Rawls
+- Problemas mundiales
+  - Clima y migraciones

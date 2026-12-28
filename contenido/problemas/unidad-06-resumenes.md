@@ -1,11 +1,11 @@
-La **filosofía política** pregunta quién puede tomar decisiones obligatorias y con qué límites. La capacidad de imponer una decisión no demuestra por sí misma el derecho a hacerlo. Justificar el Estado exige explicar cómo protege la convivencia y el bien común.
+La **filosofía política** se pregunta cómo debe organizarse una sociedad justa y qué hace legítimo el poder. Para responder recurre a ideas como la justicia, la libertad, la igualdad y el bien común.
 
-La democracia ateniense permitió la participación directa de una parte de la población. **Platón** desconfía de que persuadir equivalga a saber gobernar. Propone educar a quienes dirigirán la ciudad para que conozcan el bien común.
+**Platón** defiende el gobierno de los filósofos y entiende la justicia como armonía entre los grupos de la ciudad. **Aristóteles** considera al ser humano un animal político y juzga los gobiernos según busquen o no el bien común.
 
-**Aristóteles** juzga los regímenes atendiendo a quienes se benefician de ellos. La ley y una amplia clase media pueden moderar los conflictos. **Agustín** distingue la paz civil de la salvación.
+**Agustín** distingue dos ciudades y limita la tarea del Estado a mantener la paz terrena. **Tomás de Aquino** considera natural el poder político y exige que las leyes respeten la ley natural y el bien común.
 
-Los **contractualistas** justifican el poder pensando qué aceptaríamos sin una autoridad común. Hobbes busca seguridad, Locke protege derechos previos y Rousseau explica cómo obedecer leyes de las que somos autores.
+El poder legítimo procede de un **contrato social**. **Hobbes** lo justifica por la seguridad, **Locke** por la protección de los derechos naturales y **Rousseau** por la voluntad general de un pueblo soberano.
 
-La proclamación de derechos universales permitió denunciar la exclusión femenina. **Marx** estudió la desigualdad económica. El sufragismo y **Beauvoir** mostraron por qué hay que atender tanto a los derechos como a las condiciones para ejercerlos.
+**De Gouges** y **Wollstonecraft** reclaman para las mujeres los derechos proclamados como universales. **Marx** critica la desigualdad económica que la ley oculta y **Beauvoir** muestra que el voto no basta para alcanzar la igualdad real.
 
-El **Estado de derecho** limita a los gobernantes mediante leyes y garantías. En democracia la soberanía pertenece al pueblo. La ciudadanía cosmopolita invita a considerar a quienes sufren decisiones tomadas fuera de sus fronteras.
+Las democracias actuales unen la soberanía popular con el **Estado de derecho** y la protección de las minorías. Siguen abiertos el problema de la justicia económica, planteado por **Rawls**, y el de las decisiones que superan las fronteras.

@@ -1,146 +1,146 @@
 # Política
 
 Tema: UNIDAD 6   /   PROBLEMAS FILOSÓFICOS
-Resumen: Quién tiene derecho a decidir, qué hace legítimo un gobierno y cómo se limita su poder.
+Resumen: Qué es la filosofía política, quién debe gobernar y qué hace legítimo el poder.
 
-## 1. ¿Por qué tenemos que obedecer?
+## 1. ¿Qué es la filosofía política?
 
-### ¿De quién es el agua del río?
+### El problema político
 
-- Los vecinos de un pueblo votan desviar agua para el riego. En verano, al pueblo de abajo apenas le queda agua para beber.
-- La votación fue unánime. ¿Quién tenía **derecho a decidir**?
+- La **filosofía política** se pregunta cómo debe organizarse una sociedad para que sea justa.
+- Necesitamos a los demás, pero no siempre queremos lo mismo. La convivencia exige decisiones que obliguen a todos.
 
-### Los hechos y la justicia
+### El poder y la legitimidad
 
-- Podemos medir el caudal del río y averiguar cuántos vecinos apoyan el desvío.
-- La **filosofía política** pregunta qué reparto es justo y por qué deberían aceptarlo los afectados.
-
-### Poder, autoridad y legitimidad
-
-- Un entrenador tiene **poder** para influir en sus jugadores. Le reconocen **autoridad** para decidir la alineación.
-- ¿Podría elegir sus amistades? La **legitimidad** exige justificar quién manda y hasta dónde puede hacerlo.
+- El **poder** es la capacidad de influir en la conducta de los demás.
+- Tiene **legitimidad** cuando existen razones que justifican la obediencia. Lo legal no siempre es justo.
 
 ### El Estado y el gobierno
 
-- El **Estado** organiza el poder en un territorio mediante instituciones estables. El **gobierno** dirige temporalmente la acción política.
-- Si el Estado puede emplear la fuerza para evitar abusos, ¿quién nos protege de los abusos del Estado?
+- El **Estado** organiza el poder en un territorio mediante instituciones estables.
+- El **gobierno** lo dirige durante un tiempo determinado.
 
-## 2. ¿Quién debe gobernar la ciudad?
+### Las ideas políticas
+
+- La **justicia**, la **libertad**, la **igualdad** y el **bien común** permiten valorar una organización política.
+- Pueden entrar en conflicto, como ocurre a veces con la libertad y la seguridad.
+
+## 2. La política en la Grecia clásica
 
 ### La democracia ateniense
 
-- Los ciudadanos participaban directamente en la asamblea. Quedaban excluidos las mujeres, los esclavos y los extranjeros residentes.
-- En el relato de **Protágoras**, todos necesitan cierto sentido de la justicia para poder convivir.
+- En la **democracia directa**, los ciudadanos participaban personalmente en la asamblea.
+- Las mujeres, los esclavos y los extranjeros residentes quedaban excluidos.
 
-### Platón y el gobierno del saber
+### Los sofistas y Sócrates
 
-- Un orador puede convencer a sus conciudadanos y conducirlos a una decisión perjudicial.
-- **Platón** propone que gobiernen quienes han aprendido a distinguir el bien de la ciudad de sus propios intereses.
+- Los **sofistas** distinguen entre la naturaleza y la ley. Muchos consideran que las leyes son acuerdos humanos.
+- **Sócrates** desconfía de la opinión de la mayoría cuando no se apoya en el conocimiento.
+
+### Platón y el gobierno de los filósofos
+
+- El problema es la separación entre el poder y el **saber**.
+- Deben gobernar los filósofos, porque conocen la **Idea de Bien**.
 
 ### La ciudad justa
 
-- Los **productores** satisfacen las necesidades materiales. Los **auxiliares** defienden la ciudad.
-- Los **gobernantes** orientan las decisiones. La justicia exige que cada grupo cumpla su función.
+- La ciudad se compone de gobernantes, guardianes auxiliares y productores.
+- Hay **justicia** cuando cada grupo cumple su función y el conjunto está en armonía.
 
-### La educación de los guardianes
+### La educación y la corrupción del poder
 
-- Música y gimnasia educan el carácter. Matemáticas y dialéctica preparan para comprender la **Idea de Bien**.
-- Quien ha recibido esa formación debe gobernar cuando le corresponda, aunque prefiera dedicarse al estudio.
-
-### ¿Cómo evitar la corrupción?
-
-- Platón propone que los guardianes compartan bienes y vida familiar para limitar los intereses privados.
-- ¿Qué libertad personal estaríamos dispuestos a sacrificar para impedir que el poder se use en beneficio propio?
-
-## 3. El bien común y los límites del poder
+- La educación descubre las capacidades. Los guardianes no tienen propiedades ni familia privada.
+- El régimen ideal degenera en **timocracia**, **oligarquía**, **democracia** y **tiranía**.
 
 ### Aristóteles y el animal político
 
-- Mediante el **logos**, razón y lenguaje, podemos discutir qué es justo.
-- Para **Aristóteles**, la ciudad surge para satisfacer necesidades y permite desarrollar una vida buena en común.
+- El ser humano es un **animal político**, porque posee _logos_ y puede deliberar sobre lo justo.
+- La ciudad nace para vivir, pero su finalidad es vivir bien.
 
-### ¿Cuántos gobiernan y para quién?
+### Las formas de gobierno
 
-- Si buscan el **bien común**, puede gobernar uno, unos pocos o muchos. Son la monarquía, la aristocracia y la _politeia_.
-- Cuando gobiernan en beneficio propio aparecen la tiranía, la oligarquía y lo que Aristóteles llama democracia en esta clasificación.
+- Son rectas la **monarquía**, la **aristocracia** y la **república**, porque buscan el bien común.
+- Sus desviaciones son la **tiranía**, la **oligarquía** y la **democracia**, que atienden solo al interés de quienes gobiernan.
 
-### ¿Cómo evitar el dominio de un grupo?
+### La ley y la clase media
 
-- La **politeia** combina elementos democráticos y oligárquicos.
-- Una clase media amplia reduce la polarización. La primacía de la ley limita las decisiones arbitrarias.
+- La _politeia_ combina elementos de la oligarquía y de la democracia, y la favorece una **clase media** numerosa.
+- Es preferible que gobierne la **ley**, porque las personas pueden dejarse llevar por la ira o el favoritismo.
+
+## 3. El poder político en el cristianismo
 
 ### Agustín y las dos ciudades
 
-- Para **Agustín**, los amores que orientan la voluntad distinguen la ciudad terrena de la ciudad de Dios.
-- Personas que discrepan sobre el sentido último de la vida pueden compartir el interés por la **paz civil**.
+- La **ciudad de Dios** ama a Dios por encima de sí misma. La **ciudad terrena** se ama a sí misma hasta despreciar a Dios.
+- No equivalen a la Iglesia y al Estado. El Estado asegura la paz, pero no la justicia perfecta.
 
-## 4. El contrato social. ¿Podemos ser libres y obedecer las leyes?
+### Tomás de Aquino y la ley justa
 
-### ¿Aceptaríamos una autoridad común?
+- El poder político es natural y su finalidad es el **bien común**.
+- Una ley que contradice la **ley natural** no obliga en conciencia.
 
-- Los **contractualistas** imaginan cómo viviríamos sin un poder común. Llaman a esa situación **estado de naturaleza**.
-- El contrato social permite razonar en qué condiciones sería legítimo exigir obediencia.
+## 4. El contrato social
 
-### Hobbes y la desconfianza
+### El estado de naturaleza
 
-- Cada pueblo almacena agua por miedo a que el otro lo haga primero. La precaución de uno aumenta la inseguridad del otro.
-- **Hobbes** propone autorizar a un soberano capaz de garantizar el cumplimiento de los pactos.
+- Si todos somos libres e iguales, el poder necesita el **consentimiento** de los gobernados.
+- El **estado de naturaleza** es la situación sin leyes ni gobierno.
+
+### Hobbes y la seguridad
+
+- Sin un poder común hay una **guerra de todos contra todos**.
+- Los individuos entregan su poder a un **soberano** absoluto a cambio de seguridad.
 
 ### Locke y los derechos naturales
 
-- Para **Locke**, la vida, la libertad y la propiedad son derechos anteriores al gobierno.
-- Necesitamos un juez imparcial. Si el gobierno vulnera los derechos que debía proteger, podemos retirarle la autoridad.
+- La vida, la libertad y la propiedad son **derechos naturales**, anteriores al Estado.
+- El gobierno debe protegerlos. Si los viola, los ciudadanos pueden rebelarse.
+
+### La separación de poderes
+
+- **Locke** separa el poder legislativo del ejecutivo para evitar abusos.
+- **Montesquieu** añade el poder judicial.
 
 ### Rousseau y la voluntad general
 
-- La **voluntad de todos** reúne preferencias particulares. La **voluntad general** se dirige al interés común.
-- ¿Qué regla de reparto del agua aceptarías tanto si vivieras río arriba como si vivieras río abajo?
+- La **propiedad privada** introdujo la desigualdad. El nuevo contrato entrega la soberanía al pueblo.
+- La **voluntad general** busca el bien común. La voluntad de todos es la suma de los intereses particulares.
 
-### Tres razones para obedecer
+## 5. La igualdad y la crítica del poder
 
-- **Hobbes** busca seguridad y **Locke**, garantías para los derechos.
-- **Rousseau** pregunta cómo obedecer una ley sin depender de la voluntad de otro. Su respuesta exige que el pueblo conserve la soberanía.
+### Los derechos de las mujeres
 
-## 5. ¿A quién se reconoce como ciudadano?
+- **Olympe de Gouges** reclama que quienes pagan impuestos y responden ante la ley participen en su elaboración.
+- **Mary Wollstonecraft** sostiene que la desigualdad procede de la educación y no de la naturaleza.
 
-### La promesa de igualdad
+### Marx y el poder económico
 
-- La Revolución francesa cuestionó los privilegios de nacimiento, pero las mujeres siguieron excluidas de la participación política.
-- **Olympe de Gouges** pregunta por qué quienes pagan impuestos no pueden decidir sobre ellos.
+- La **burguesía** posee los medios de producción y el **proletariado** solo tiene su fuerza de trabajo.
+- El Estado suele defender los intereses de la clase dominante.
 
-### ¿Dependencia natural o aprendida?
+### La sociedad sin clases
 
-- **Mary Wollstonecraft** denuncia que se eduque a las niñas para obedecer y después se use su dependencia para excluirlas.
-- ¿Qué oportunidades hacen falta para desarrollar un juicio propio?
+- La historia avanza mediante la **lucha de clases**.
+- En el **comunismo**, los medios de producción serían de todos y desaparecerían las clases.
 
-### Marx y la libertad de contratar
+### Del voto a la igualdad real
 
-- El empresario puede esperar una oferta mejor. El obrero necesita un salario para comer hoy.
-- Para **Marx**, la propiedad de los medios de producción permite entender la desigualdad que puede ocultar un contrato formalmente libre.
+- El **sufragismo** reclamó los derechos políticos de las mujeres.
+- **Simone de Beauvoir** muestra que también hacen falta educación igualitaria e independencia económica.
 
-### Del sufragio a la participación efectiva
+## 6. La política en la actualidad
 
-- El **sufragismo** exige el derecho al voto. **Beauvoir** examina las condiciones que permiten ejercer la libertad.
-- Si todas las reuniones coinciden con las horas de cuidado, ¿quién puede participar realmente?
+### La democracia y el Estado de derecho
 
-## 6. ¿Qué límites debe respetar una mayoría?
+- En la **democracia representativa**, los ciudadanos eligen a quienes deciden en su nombre.
+- En un **Estado de derecho**, los gobernantes están sometidos a la ley y se respetan los derechos de las minorías.
 
-### El Estado de derecho
+### La justicia económica
 
-- En un **Estado de derecho**, las autoridades también están sometidas a la ley.
-- La Constitución fija límites y un tribunal independiente puede revisar las decisiones de la administración.
+- **John Rawls** propone elegir los principios de la sociedad sin saber qué lugar ocuparemos en ella.
+- Las desigualdades económicas solo son justas si benefician a los menos favorecidos.
 
-### Democracia directa y representativa
+### Los problemas mundiales
 
-- En un **referéndum vinculante**, los ciudadanos deciden sobre una propuesta.
-- En las **elecciones representativas**, eligen a quienes deliberarán y decidirán en su nombre.
-
-### ¿Puede la mayoría silenciar a la minoría?
-
-- La libertad de expresión permite defender alternativas y ganar apoyos.
-- Una mayoría que impide esas libertades elimina la posibilidad de que la minoría llegue a gobernar.
-
-### Volvamos al río
-
-- La decisión de un pueblo afecta a quienes viven fuera de sus límites. ¿Cómo podrían estar representados ambos en el reparto?
-- La **ciudadanía cosmopolita** plantea una pregunta semejante cuando las consecuencias atraviesan las fronteras de los Estados.
+- El cambio climático o las migraciones superan las fronteras de los Estados.
+- Hay que decidir quién tiene autoridad para afrontarlos y cómo se controla su poder.
