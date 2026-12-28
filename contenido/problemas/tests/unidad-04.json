@@ -1,0 +1,332 @@
+[
+  {
+    "q": "¿Qué pregunta es propia de la antropología filosófica?",
+    "o": [
+      "¿Cuándo apareció un determinado fósil?",
+      "¿Qué parentesco genético tienen dos poblaciones?",
+      "¿Qué significa ser libre si aprendemos a elegir?",
+      "¿Cómo se distribuyen las tareas en una aldea?"
+    ],
+    "a": 2,
+    "e": "La primera cuestión pide interpretar qué implica el aprendizaje para la libertad humana."
+  },
+  {
+    "q": "¿Qué muestra la difusión del lavado de boniatos en Koshima?",
+    "o": [
+      "El lavado se hereda genéticamente.",
+      "Una conducta puede extenderse socialmente.",
+      "Los macacos transmiten recetas escritas.",
+      "Todos los individuos aprenden al mismo tiempo."
+    ],
+    "a": 1,
+    "e": "La innovación de Imo se fue extendiendo entre los miembros del grupo."
+  },
+  {
+    "q": "¿Qué permite una receta escrita hace dos siglos?",
+    "o": [
+      "Aprender de alguien a quien nunca conoceremos.",
+      "Evitar el uso de símbolos.",
+      "Demostrar que el gusto es innato.",
+      "Conservar intactas todas las costumbres."
+    ],
+    "a": 0,
+    "e": "El lenguaje hace posible la transmisión sin contacto directo entre generaciones."
+  },
+  {
+    "q": "¿Qué actitud muestra quien llama atrasada a otra cultura solo porque difiere de la suya?",
+    "o": [
+      "Relativismo metodológico",
+      "Dualismo",
+      "Introspección",
+      "Etnocentrismo"
+    ],
+    "a": 3,
+    "e": "Usa su propia cultura como medida de todas las demás."
+  },
+  {
+    "q": "Comprender una costumbre en su contexto implica…",
+    "o": [
+      "Aceptar que es justa por ser tradicional.",
+      "Investigar qué sentido tiene para el grupo.",
+      "Renunciar a examinar sus consecuencias.",
+      "Explicarla solo por la herencia biológica."
+    ],
+    "a": 1,
+    "e": "La comprensión de una práctica y su justificación moral son tareas distintas."
+  },
+  {
+    "q": "¿Qué favoreció el giro antropológico en Atenas?",
+    "o": [
+      "La necesidad de deliberar en público.",
+      "La desaparición de los tribunales.",
+      "La prohibición de discutir las leyes.",
+      "La sustitución de la asamblea por una monarquía."
+    ],
+    "a": 0,
+    "e": "Las decisiones colectivas dieron importancia a la educación del ciudadano."
+  },
+  {
+    "q": "¿Qué ejemplo se ajusta al concepto de nómos?",
+    "o": [
+      "La necesidad de alimentarse.",
+      "El envejecimiento del cuerpo.",
+      "La necesidad de dormir.",
+      "La edad legal para votar."
+    ],
+    "a": 3,
+    "e": "La edad electoral se establece por acuerdo y puede cambiar entre sociedades."
+  },
+  {
+    "q": "¿Qué objeción haría Sócrates a identificar éxito y buena vida?",
+    "o": [
+      "La riqueza impide adquirir conocimientos.",
+      "El éxito demuestra que se conoce el bien.",
+      "El poder puede emplearse injustamente.",
+      "Solo el prestigio permite obrar justamente."
+    ],
+    "a": 2,
+    "e": "El valor de esos bienes depende del uso que hagamos de ellos."
+  },
+  {
+    "q": "¿Para qué examina Sócrates las contradicciones de su interlocutor?",
+    "o": [
+      "Para que acepte la costumbre vigente.",
+      "Para que revise lo que creía saber.",
+      "Para memorizar un discurso persuasivo.",
+      "Para evitar buscar una definición común."
+    ],
+    "a": 1,
+    "e": "Reconocer la propia ignorancia permite empezar a investigar."
+  },
+  {
+    "q": "¿Qué conducta ilustra el cuidado socrático del alma?",
+    "o": [
+      "Adaptar las opiniones al auditorio.",
+      "Acumular reconocimientos públicos.",
+      "Delegar el propio juicio en la mayoría.",
+      "Preguntarse si el beneficio buscado es justo."
+    ],
+    "a": 3,
+    "e": "Examinar los fines de la propia conducta ayuda a vivir bien."
+  },
+  {
+    "q": "¿Qué distingue el dualismo antropológico platónico?",
+    "o": [
+      "Materia y forma de una planta",
+      "Potencia y acto",
+      "Alma y cuerpo",
+      "Costumbre y ley escrita"
+    ],
+    "a": 2,
+    "e": "Platón distingue el cuerpo material del alma capaz de conocer lo inteligible."
+  },
+  {
+    "q": "¿Qué permite juzgar que dos líneas son casi iguales para Platón?",
+    "o": [
+      "La Idea de igualdad",
+      "La aprobación de la mayoría",
+      "El apetito de conocer",
+      "La costumbre de dibujar"
+    ],
+    "a": 0,
+    "e": "Para reconocer la imperfección usamos un criterio de igualdad perfecta."
+  },
+  {
+    "q": "¿Qué supone la reminiscencia platónica?",
+    "o": [
+      "Las Ideas se crean al hablar.",
+      "La memoria conserva solo imágenes corporales.",
+      "El alma conocía las Ideas antes de nacer.",
+      "Aprendemos las Ideas por votación."
+    ],
+    "a": 2,
+    "e": "La experiencia sensible despierta un conocimiento anterior del alma."
+  },
+  {
+    "q": "¿Por qué la preexistencia del alma requiere otro argumento para probar su inmortalidad futura?",
+    "o": [
+      "La memoria elimina el pasado.",
+      "Existir antes de nacer no garantiza sobrevivir a la muerte.",
+      "Las Ideas envejecen con el cuerpo.",
+      "El cuerpo es necesariamente inmortal."
+    ],
+    "a": 1,
+    "e": "Platón recurre también a la afinidad del alma con lo simple e indestructible."
+  },
+  {
+    "q": "¿Qué representa el auriga del carro alado?",
+    "o": [
+      "La razón que dirige",
+      "El apetito corporal",
+      "El deseo de reconocimiento",
+      "La percepción sensible"
+    ],
+    "a": 0,
+    "e": "El auriga ha de coordinar fuerzas que pueden tirar en direcciones distintas."
+  },
+  {
+    "q": "¿Qué es el alma para Aristóteles?",
+    "o": [
+      "Una sustancia que recuerda otras vidas.",
+      "La figura externa del organismo.",
+      "Una colección de sensaciones aisladas.",
+      "La forma del cuerpo vivo."
+    ],
+    "a": 3,
+    "e": "La forma organiza la materia y hace posibles las funciones vitales."
+  },
+  {
+    "q": "Una niña todavía no sabe leer, pero puede aprender. ¿Qué concepto expresa esa capacidad?",
+    "o": [
+      "Accidente ya realizado",
+      "Potencia",
+      "Reminiscencia",
+      "Sustancia extensa"
+    ],
+    "a": 1,
+    "e": "La potencia es la posibilidad real de desarrollar una capacidad."
+  },
+  {
+    "q": "¿Qué conserva una persona dormida según el ejemplo del acto primero?",
+    "o": [
+      "La capacidad de razonar aunque no la ejerza.",
+      "Un razonamiento consciente permanente.",
+      "Solo las funciones de una planta.",
+      "El recuerdo de todas sus percepciones."
+    ],
+    "a": 0,
+    "e": "Poseer una capacidad es distinto de ejercerla en cada instante."
+  },
+  {
+    "q": "¿Qué función comparten un árbol y un ser humano?",
+    "o": [
+      "La deliberación",
+      "La percepción visual",
+      "La argumentación",
+      "La nutrición"
+    ],
+    "a": 3,
+    "e": "La función vegetativa corresponde también a las plantas."
+  },
+  {
+    "q": "¿Cómo conoce Aristóteles lo universal a partir de casos concretos?",
+    "o": [
+      "Por reminiscencia",
+      "Por duda metódica",
+      "Por abstracción",
+      "Por represión"
+    ],
+    "a": 2,
+    "e": "El entendimiento reconoce en los individuos rasgos comunes."
+  },
+  {
+    "q": "Sé que debería disculparme, pero lo aplazo por orgullo. ¿Qué examinaría Agustín?",
+    "o": [
+      "Qué extensión ocupa la mente.",
+      "Qué bien prefiero al decidir.",
+      "Cómo abstraigo una forma.",
+      "Qué información genética he recibido."
+    ],
+    "a": 1,
+    "e": "La voluntad revela qué amamos más cuando entran en conflicto distintos bienes."
+  },
+  {
+    "q": "¿Qué certeza permanece mientras Descartes duda?",
+    "o": [
+      "Mi cuerpo tiene la apariencia que percibo.",
+      "Estoy despierto.",
+      "Todos mis recuerdos son fieles.",
+      "Existo mientras pienso."
+    ],
+    "a": 3,
+    "e": "Incluso para equivocarme tengo que estar pensando."
+  },
+  {
+    "q": "¿Qué dificultad plantea el dualismo cartesiano?",
+    "o": [
+      "Por qué la materia ocupa espacio.",
+      "Cómo se transmite una costumbre.",
+      "Cómo interactúan la mente y el cuerpo.",
+      "Por qué varían las leyes."
+    ],
+    "a": 2,
+    "e": "Una decisión parece mover el brazo aunque el pensamiento carezca de extensión."
+  },
+  {
+    "q": "¿Qué encuentra Hume al buscar una impresión permanente del yo?",
+    "o": [
+      "Percepciones que van cambiando.",
+      "Una sustancia simple visible.",
+      "La Idea de igualdad perfecta.",
+      "Una voluntad idéntica en cada instante."
+    ],
+    "a": 0,
+    "e": "Podemos enlazar recuerdos sin percibir un soporte invariable."
+  },
+  {
+    "q": "¿Qué exige para Kant comparar dos recuerdos propios?",
+    "o": [
+      "Probar la eternidad del alma.",
+      "Recordar todas mis experiencias.",
+      "Poder reconocerlos como míos.",
+      "Demostrar que el cuerpo es ilusorio."
+    ],
+    "a": 2,
+    "e": "La unidad de la conciencia permite relacionar experiencias distintas."
+  },
+  {
+    "q": "¿Qué ejemplo expresa la alienación en Marx?",
+    "o": [
+      "Un artesano reconoce su idea en una mesa.",
+      "Una obrera vive su actividad como algo ajeno.",
+      "Una alumna desarrolla una destreza.",
+      "Un grupo decide cómo organizar su trabajo."
+    ],
+    "a": 1,
+    "e": "El trabajador puede perder el control del proceso y del producto."
+  },
+  {
+    "q": "¿Qué exige la superación de uno mismo en Nietzsche?",
+    "o": [
+      "Crear valores propios tras examinar los heredados.",
+      "Obedecer cualquier impulso inmediato.",
+      "Recuperar intactas las normas tradicionales.",
+      "Renunciar a todo criterio de valoración."
+    ],
+    "a": 0,
+    "e": "Rechazar órdenes ajenas todavía deja abierta la tarea de decidir qué valorar."
+  },
+  {
+    "q": "¿Qué llama Freud sublimación?",
+    "o": [
+      "Mantener una representación fuera de la conciencia.",
+      "Reconocer que un recuerdo es mío.",
+      "Clasificar una conducta como innata.",
+      "Orientar una pulsión hacia una actividad cultural."
+    ],
+    "a": 3,
+    "e": "Una pulsión puede encontrar satisfacción en una actividad como la creación artística."
+  },
+  {
+    "q": "¿Por qué la cultura puede causar malestar según Freud?",
+    "o": [
+      "La convivencia elimina todos los deseos.",
+      "La protección mutua exige limitar impulsos.",
+      "La cultura impide cualquier cooperación.",
+      "Toda norma se aprende de forma consciente."
+    ],
+    "a": 1,
+    "e": "La misma limitación que protege frente a otros exige renuncias propias."
+  },
+  {
+    "q": "¿Qué ilustra la libertad situada en Beauvoir?",
+    "o": [
+      "Poder matricularse y carecer de tiempo para estudiar por las tareas de cuidado.",
+      "Poseer un destino fijado al nacer.",
+      "Elegir al margen de toda circunstancia.",
+      "Tener los mismos proyectos por compartir un derecho."
+    ],
+    "a": 0,
+    "e": "Las condiciones concretas influyen en las posibilidades reales de realizar un proyecto."
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "q": "¿Qué pregunta es propia de la filosofía política?",
+    "o": [
+      "¿Qué justifica obedecer a la mayoría?",
+      "¿Cuántos votantes acudieron ayer?",
+      "¿Qué edades predominan en el censo?",
+      "¿Qué partido obtuvo más votos?"
+    ],
+    "a": 0,
+    "e": "La legitimidad requiere razones que los datos electorales por sí solos no ofrecen."
+  },
+  {
+    "q": "Un entrenador decide la alineación. ¿Por qué no puede decidir las amistades del equipo?",
+    "o": [
+      "Toda decisión deportiva exige unanimidad.",
+      "Carece de poder para influir en alguien.",
+      "La autoridad supone emplear la fuerza.",
+      "Su autoridad tiene un ámbito limitado."
+    ],
+    "a": 3,
+    "e": "Reconocer una competencia concreta no concede poder legítimo sobre toda la vida de alguien."
+  },
+  {
+    "q": "¿Qué diferencia al Estado del gobierno?",
+    "o": [
+      "El gobierno incluye a todos los habitantes.",
+      "Las instituciones estatales pueden continuar al cambiar el gobierno.",
+      "El Estado cambia con cada ministro.",
+      "El gobierno es el territorio nacional."
+    ],
+    "a": 1,
+    "e": "El gobierno dirige temporalmente la acción de una organización política más duradera."
+  },
+  {
+    "q": "¿Qué monopolio reclama el Estado moderno según Weber?",
+    "o": [
+      "El uso legítimo de la fuerza física.",
+      "La posesión de todos los bienes.",
+      "La formación de cualquier asociación.",
+      "La elaboración de toda norma moral."
+    ],
+    "a": 0,
+    "e": "El Estado reclama autoridad para regular el uso legítimo de la fuerza en su territorio."
+  },
+  {
+    "q": "¿Qué cuestiona el anarquismo en la discusión sobre el bien común?",
+    "o": [
+      "Que las personas puedan colaborar.",
+      "Que existan conflictos humanos.",
+      "Que sea posible organizar asociaciones.",
+      "Que cooperar exija necesariamente un Estado."
+    ],
+    "a": 3,
+    "e": "La propuesta anarquista explora cómo coordinarse mediante asociaciones voluntarias."
+  },
+  {
+    "q": "¿Por qué era restringida la democracia ateniense?",
+    "o": [
+      "Los ciudadanos delegaban siempre su voto.",
+      "La asamblea estaba abierta solo a filósofos.",
+      "Excluía a mujeres, esclavos y extranjeros residentes.",
+      "Los comerciantes eran los únicos ciudadanos."
+    ],
+    "a": 2,
+    "e": "Participación directa describe cómo decidían los ciudadanos, no cuántos habitantes tenían ese derecho."
+  },
+  {
+    "q": "¿Por qué reparte Zeus el sentido de la justicia entre todos en el relato de Protágoras?",
+    "o": [
+      "Cada oficio exige conocimientos idénticos.",
+      "La convivencia requiere una capacidad compartida.",
+      "La justicia corresponde a una élite militar.",
+      "La deliberación hace innecesaria la educación."
+    ],
+    "a": 1,
+    "e": "Una ciudad puede contar con pocos médicos, pero necesita respeto mutuo entre sus miembros."
+  },
+  {
+    "q": "¿Qué problema pretende resolver el filósofo gobernante de Platón?",
+    "o": [
+      "La falta de riqueza de los productores.",
+      "La escasez de cargos hereditarios.",
+      "El exceso de formación de los ciudadanos.",
+      "La separación entre saber y poder."
+    ],
+    "a": 3,
+    "e": "Convencer a la asamblea no garantiza conocer lo que beneficia a la comunidad."
+  },
+  {
+    "q": "¿Qué función corresponde a los guardianes auxiliares?",
+    "o": [
+      "Producir todos los alimentos.",
+      "Designar a sus hijos como sucesores.",
+      "Defender la ciudad y sostener el orden.",
+      "Administrar sus fortunas familiares."
+    ],
+    "a": 2,
+    "e": "En la división platónica los auxiliares apoyan las decisiones de los gobernantes."
+  },
+  {
+    "q": "¿Por qué debe regresar el filósofo a la caverna?",
+    "o": [
+      "Debe poner su educación al servicio de la ciudad.",
+      "Necesita olvidar lo que ha conocido.",
+      "Busca enriquecerse ejerciendo el poder.",
+      "Debe evitar toda experiencia política."
+    ],
+    "a": 0,
+    "e": "La ciudad ha hecho posible su formación y puede exigirle que gobierne."
+  },
+  {
+    "q": "¿Qué aporta el logos a la vida política según Aristóteles?",
+    "o": [
+      "Elimina todos los desacuerdos.",
+      "Hace naturales todas las leyes.",
+      "Permite discutir lo justo y lo injusto.",
+      "Convierte en gobernante a quien habla más."
+    ],
+    "a": 2,
+    "e": "La razón y el lenguaje permiten deliberar sobre los fines de la comunidad."
+  },
+  {
+    "q": "¿Qué objeta Aristóteles a una unidad política excesiva?",
+    "o": [
+      "Multiplica necesariamente los oficios.",
+      "Puede destruir la pluralidad propia de la ciudad.",
+      "Impide que los gobernantes posean conocimientos.",
+      "Garantiza el predominio de los pobres."
+    ],
+    "a": 1,
+    "e": "Una ciudad reúne elementos diversos que deben cooperar."
+  },
+  {
+    "q": "¿Cómo distinguiría Aristóteles una monarquía recta de una tiranía?",
+    "o": [
+      "Por el interés al que sirve el gobernante.",
+      "Por el número de gobernantes.",
+      "Por la extensión del territorio.",
+      "Por la edad del gobernante."
+    ],
+    "a": 0,
+    "e": "En ambas manda uno, pero solo la monarquía recta se orienta al bien común."
+  },
+  {
+    "q": "¿Qué busca la politeia como régimen mixto?",
+    "o": [
+      "Entregar todo el poder a los ricos.",
+      "Eliminar la ley a favor del gobernante.",
+      "Reservar el gobierno a los filósofos.",
+      "Equilibrar elementos democráticos y oligárquicos."
+    ],
+    "a": 3,
+    "e": "La combinación limita el dominio exclusivo de un grupo sobre los demás."
+  },
+  {
+    "q": "¿Cómo se distinguen las dos ciudades de Agustín?",
+    "o": [
+      "Por las fronteras entre dos imperios.",
+      "Por el amor que orienta la voluntad.",
+      "Por la pertenencia formal a Iglesia o Estado.",
+      "Por la riqueza de sus ciudadanos."
+    ],
+    "a": 1,
+    "e": "En una misma institución pueden convivir personas orientadas hacia fines últimos diferentes."
+  },
+  {
+    "q": "¿Qué función cumple el estado de naturaleza?",
+    "o": [
+      "Imaginar la vida sin autoridad política común.",
+      "Fechar el primer parlamento.",
+      "Identificar el primer contrato conservado.",
+      "Describir una constitución vigente."
+    ],
+    "a": 0,
+    "e": "Es una hipótesis para examinar por qué resultaría razonable aceptar un poder común."
+  },
+  {
+    "q": "¿Por qué podrían enfrentarse dos pueblos pacíficos según Hobbes?",
+    "o": [
+      "Ambos conocen con certeza las intenciones ajenas.",
+      "Ya existe una garantía eficaz de cumplimiento.",
+      "El conflicto exige odio previo.",
+      "Cada uno teme que el otro se adelante."
+    ],
+    "a": 3,
+    "e": "La desconfianza puede impulsar una acción preventiva que agrava la inseguridad."
+  },
+  {
+    "q": "¿Qué conserva una persona incluso ante el soberano de Hobbes?",
+    "o": [
+      "La facultad de vetar cualquier ley.",
+      "El derecho a elegir cada sentencia.",
+      "La posibilidad de defender su vida.",
+      "La soberanía individual sobre el territorio."
+    ],
+    "a": 2,
+    "e": "Nadie puede obligarse a renunciar a la defensa de su propia vida."
+  },
+  {
+    "q": "¿Qué justifica retirar la autoridad a un gobierno según Locke?",
+    "o": [
+      "Que resuelva conflictos mediante jueces.",
+      "Que vulnere los derechos que debía proteger.",
+      "Que exista propiedad antes del pacto.",
+      "Que los ciudadanos discrepen entre sí."
+    ],
+    "a": 1,
+    "e": "El mandato recibido está condicionado por la protección de los derechos naturales."
+  },
+  {
+    "q": "¿Qué distingue la voluntad general de la voluntad de todos?",
+    "o": [
+      "La suma de peticiones privadas.",
+      "La unanimidad de cualquier grupo.",
+      "La opinión personal del gobernante.",
+      "Su orientación al interés común."
+    ],
+    "a": 3,
+    "e": "Una votación puede agregar intereses particulares sin atender al bien compartido."
+  },
+  {
+    "q": "¿Qué razonamiento utiliza Olympe de Gouges?",
+    "o": [
+      "Quien posee tierras debe gobernar en exclusiva.",
+      "La familia representa políticamente a las mujeres.",
+      "Quien paga impuestos debe intervenir en su aprobación.",
+      "El voto depende de la fuerza militar."
+    ],
+    "a": 2,
+    "e": "Señala la contradicción entre exigir obligaciones y negar participación."
+  },
+  {
+    "q": "¿Qué error denuncia Wollstonecraft?",
+    "o": [
+      "Presentar como innata una dependencia aprendida.",
+      "Permitir que las mujeres formen su propio juicio.",
+      "Distinguir entre la educación y el nacimiento.",
+      "Reconocer que la educación influye en la conducta."
+    ],
+    "a": 0,
+    "e": "Una educación orientada a la obediencia puede producir la dependencia que se usa como excusa."
+  },
+  {
+    "q": "¿Por qué dos firmantes libres pueden negociar en condiciones desiguales según Marx?",
+    "o": [
+      "Toda firma supone idéntico poder económico.",
+      "Ambos controlan los mismos recursos.",
+      "Uno puede esperar y el otro necesita comer hoy.",
+      "El salario elimina la dependencia material."
+    ],
+    "a": 2,
+    "e": "La igualdad jurídica puede coexistir con una gran desigualdad de recursos."
+  },
+  {
+    "q": "¿Qué es la infraestructura en el materialismo histórico?",
+    "o": [
+      "El conjunto de creencias religiosas.",
+      "La organización económica de la producción.",
+      "La composición del parlamento.",
+      "El sistema de tribunales."
+    ],
+    "a": 1,
+    "e": "Las relaciones y fuerzas productivas ayudan a explicar la organización jurídica y política."
+  },
+  {
+    "q": "¿Qué cuestionó Sojourner Truth al hablar del trabajo de las esclavizadas?",
+    "o": [
+      "La supuesta fragilidad de todas las mujeres.",
+      "La necesidad de luchar contra la esclavitud.",
+      "La posibilidad de reconocer derechos civiles.",
+      "La existencia del trabajo físico."
+    ],
+    "a": 0,
+    "e": "Su experiencia mostraba qué mujeres quedaban fuera de esa generalización."
+  },
+  {
+    "q": "¿Qué indica que existe un control efectivo del poder público?",
+    "o": [
+      "El gobierno redacta muchas normas.",
+      "La oposición necesita permiso para criticar.",
+      "La autoridad juzga todas las reclamaciones contra sí misma.",
+      "Un tribunal independiente puede revisar sus decisiones."
+    ],
+    "a": 3,
+    "e": "La revisión independiente permite defender derechos frente a la administración."
+  },
+  {
+    "q": "¿Por qué importa proteger la expresión de las minorías?",
+    "o": [
+      "Deben poder anular cualquier votación.",
+      "Pueden defender alternativas y convertirse en mayoría.",
+      "Sus propuestas son siempre más justas.",
+      "Solo las minorías representan al pueblo."
+    ],
+    "a": 1,
+    "e": "Eliminar la oposición destruye una condición de la competencia democrática."
+  },
+  {
+    "q": "¿Qué ejemplo corresponde a una decisión democrática directa?",
+    "o": [
+      "Votar una propuesta en un referéndum vinculante.",
+      "Elegir representantes parlamentarios.",
+      "Delegar una decisión en el gobierno.",
+      "Nombrar a un portavoz para negociar."
+    ],
+    "a": 0,
+    "e": "Los ciudadanos resuelven por sí mismos la cuestión planteada."
+  },
+  {
+    "q": "¿Qué permite una iniciativa legislativa popular?",
+    "o": [
+      "Aprobar por sí sola una ley.",
+      "Revocar cualquier sentencia judicial.",
+      "Sustituir todas las elecciones.",
+      "Promover una propuesta de ley."
+    ],
+    "a": 3,
+    "e": "Presentar una propuesta y decidir su aprobación son actos diferentes."
+  },
+  {
+    "q": "¿Qué problema ilustra el río compartido desde una perspectiva cosmopolita?",
+    "o": [
+      "Cada frontera detiene los efectos ambientales.",
+      "La unanimidad local garantiza justicia global.",
+      "Las decisiones afectan a personas sin voto en la comunidad que decide.",
+      "La nacionalidad exige compartir costumbres."
+    ],
+    "a": 2,
+    "e": "El alcance de las consecuencias puede superar los límites de la comunidad política."
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "q": "¿Qué pregunta pertenece a la ética?",
+    "o": [
+      "¿Cuántas personas la cumplen?",
+      "¿Qué razones justifican esta norma?",
+      "¿Cuándo se publicó?",
+      "¿Quién la redactó?"
+    ],
+    "a": 1,
+    "e": "La ética examina la justificación de las normas que orientan la conducta."
+  },
+  {
+    "q": "¿Qué relación hay entre sinceridad y decir la verdad?",
+    "o": [
+      "Un valor orienta una norma concreta.",
+      "Una sanción origina una costumbre.",
+      "Dos leyes regulan la misma acción.",
+      "Un hábito sustituye la deliberación."
+    ],
+    "a": 0,
+    "e": "La sinceridad expresa lo deseable y la norma indica cómo actuar."
+  },
+  {
+    "q": "¿Qué caracteriza un dilema moral?",
+    "o": [
+      "Se desconoce una fecha importante.",
+      "Solo existe una alternativa posible.",
+      "No interesa ningún valor en juego.",
+      "Hay obligaciones defendibles que entran en conflicto."
+    ],
+    "a": 3,
+    "e": "La dificultad consiste en justificar qué obligación debe prevalecer."
+  },
+  {
+    "q": "¿Cómo se amplían las opciones ante el secreto de un amigo en peligro?",
+    "o": [
+      "Identificando ayuda y divulgación pública.",
+      "Proponiendo acompañarlo a pedir ayuda.",
+      "Dando por hecho que solo cabe callar.",
+      "Decidiendo sin preguntar qué teme."
+    ],
+    "a": 1,
+    "e": "Proteger la intimidad puede ser compatible con buscar ayuda de confianza."
+  },
+  {
+    "q": "Alguien devuelve una cartera solo para evitar un castigo. ¿Qué nivel de Kohlberg ilustra?",
+    "o": [
+      "Preconvencional",
+      "Convencional",
+      "Posconvencional",
+      "Autonomía kantiana"
+    ],
+    "a": 0,
+    "e": "La motivación se centra en las consecuencias para uno mismo."
+  },
+  {
+    "q": "¿Qué ignora el gobernante corrupto según Sócrates?",
+    "o": [
+      "Que existe una ley.",
+      "Cómo conseguir dinero.",
+      "Qué opinión tienen sus aliados.",
+      "En qué consiste su verdadero bien."
+    ],
+    "a": 3,
+    "e": "Puede conocer la prohibición y equivocarse al creer que la injusticia mejora su vida."
+  },
+  {
+    "q": "¿Qué pone a prueba el anillo de Giges?",
+    "o": [
+      "Si podemos conocer el futuro.",
+      "Si la riqueza garantiza buenos hábitos.",
+      "Si hay razones para ser justos sin temor al castigo.",
+      "Si la ley depende de la escritura."
+    ],
+    "a": 2,
+    "e": "La invisibilidad elimina la sanción externa, pero deja abierta la cuestión de la justicia interior."
+  },
+  {
+    "q": "¿Qué virtud permite sostener una decisión justa ante el miedo en Platón?",
+    "o": [
+      "Sabiduría",
+      "Fortaleza",
+      "Moderación",
+      "Prudencia aristotélica"
+    ],
+    "a": 1,
+    "e": "El ánimo sostiene lo que la razón ha juzgado correcto."
+  },
+  {
+    "q": "¿Por qué es la felicidad un fin último para Aristóteles?",
+    "o": [
+      "Es un medio para ganar prestigio.",
+      "Coincide con cualquier placer.",
+      "Depende de una acción aislada.",
+      "La buscamos por sí misma."
+    ],
+    "a": 3,
+    "e": "Otros fines pueden servir para vivir bien sin que necesitemos justificar para qué queremos vivir bien."
+  },
+  {
+    "q": "¿Cómo encuentra una persona valiente el término medio?",
+    "o": [
+      "Calcula la media de dos opiniones.",
+      "Evita siempre el peligro.",
+      "Valora el riesgo concreto con prudencia.",
+      "Se expone sin sentir miedo."
+    ],
+    "a": 2,
+    "e": "La respuesta adecuada depende de las circunstancias y evita temeridad y cobardía."
+  },
+  {
+    "q": "¿Por qué podría Epicuro renunciar a un placer?",
+    "o": [
+      "Porque puede producir un dolor mayor.",
+      "Porque todo placer es injusto.",
+      "Porque la felicidad exige fama.",
+      "Porque ningún deseo es natural."
+    ],
+    "a": 0,
+    "e": "La prudencia considera cómo afecta la elección a la tranquilidad futura."
+  },
+  {
+    "q": "¿Qué depende más directamente de un corredor según los estoicos?",
+    "o": [
+      "La velocidad de sus rivales.",
+      "El clima del día de la prueba.",
+      "Cómo afronta la preparación.",
+      "La clasificación definitiva."
+    ],
+    "a": 2,
+    "e": "Su juicio y su esfuerzo están más a su alcance que el resultado."
+  },
+  {
+    "q": "¿Qué expresa el desorden del amor en Agustín?",
+    "o": [
+      "Amar a la familia en cualquier circunstancia.",
+      "Anteponer una ventaja familiar a la justicia.",
+      "Distinguir entre bienes diferentes.",
+      "Elegir libremente ayudar a alguien."
+    ],
+    "a": 1,
+    "e": "El problema es el lugar que se concede a cada bien al decidir."
+  },
+  {
+    "q": "¿Qué permite la simpatía en Hume?",
+    "o": [
+      "Participar de los sentimientos ajenos.",
+      "Deducir deberes de cifras aisladas.",
+      "Eliminar toda emoción del juicio.",
+      "Evitar conocer lo ocurrido."
+    ],
+    "a": 0,
+    "e": "El sufrimiento de otra persona puede movernos a intervenir porque nos afecta."
+  },
+  {
+    "q": "¿Qué disposición considera Rousseau anterior a la reflexión?",
+    "o": [
+      "El deseo de prestigio social.",
+      "La competencia por los honores.",
+      "El respeto a un contrato escrito.",
+      "La piedad ante el sufrimiento."
+    ],
+    "a": 3,
+    "e": "La comparación social puede debilitar esa sensibilidad inicial."
+  },
+  {
+    "q": "El comerciante cobra lo justo solo para conservar su clientela. ¿Cómo actúa según Kant?",
+    "o": [
+      "Por deber exclusivamente.",
+      "Conforme al deber por interés.",
+      "Contra el deber por obtener beneficios.",
+      "Sin seguir ninguna máxima."
+    ],
+    "a": 1,
+    "e": "Cumple lo exigido, pero su motivo es conservar la clientela."
+  },
+  {
+    "q": "¿Qué es una máxima en Kant?",
+    "o": [
+      "El principio por el que decido actuar.",
+      "El resultado visible de la acción.",
+      "Una emoción compartida por todos.",
+      "El castigo previsto por la ley."
+    ],
+    "a": 0,
+    "e": "La máxima expresa la regla subjetiva que guía mi decisión."
+  },
+  {
+    "q": "¿Qué mandato es hipotético?",
+    "o": [
+      "Respeta a toda persona como fin.",
+      "Actúa según máximas universalizables.",
+      "Cumple tu deber por respeto a la ley moral.",
+      "Si quieres aprobar, estudia."
+    ],
+    "a": 3,
+    "e": "La obligación de estudiar depende aquí de un fin elegido."
+  },
+  {
+    "q": "¿Por qué falla la máxima de prometer en falso para conseguir un préstamo?",
+    "o": [
+      "Todos los préstamos son injustos.",
+      "Una promesa exige siempre un testigo.",
+      "Generalizarla destruiría la confianza que presupone.",
+      "El engaño nunca produce beneficios."
+    ],
+    "a": 2,
+    "e": "El engaño requiere que el otro crea en una práctica que la regla generalizada haría inviable."
+  },
+  {
+    "q": "¿Cuándo trato a alguien solamente como medio?",
+    "o": [
+      "Cuando le pido ayuda explicando el propósito.",
+      "Cuando le oculto mi propósito para impedir que decida.",
+      "Cuando acepto su negativa.",
+      "Cuando acordamos colaborar libremente."
+    ],
+    "a": 1,
+    "e": "El engaño impide que la otra persona haga suyo o rechace el fin propuesto."
+  },
+  {
+    "q": "Al repartir un presupuesto, ¿qué debe considerar un utilitarista además del número de beneficiarios?",
+    "o": [
+      "Solo la intención del alcalde.",
+      "La antigüedad de cada petición.",
+      "El prestigio de los solicitantes.",
+      "La importancia y duración de cada beneficio."
+    ],
+    "a": 3,
+    "e": "Contar personas puede ocultar diferencias decisivas en el bienestar que está en juego."
+  },
+  {
+    "q": "¿Qué investigaría Marx ante el elogio de la obediencia obrera?",
+    "o": [
+      "Si obedecer proporciona ataraxia.",
+      "Si existe una Idea eterna de fábrica.",
+      "Qué intereses favorece ese ideal.",
+      "Cómo recordar una norma innata."
+    ],
+    "a": 2,
+    "e": "Una exigencia presentada como universal puede favorecer a quienes controlan la producción."
+  },
+  {
+    "q": "¿Qué busca la genealogía de Nietzsche?",
+    "o": [
+      "Cómo surgieron y se impusieron los valores.",
+      "Una ley eterna independiente de la historia.",
+      "Una suma de placeres individuales.",
+      "Un contrato entre todos los ciudadanos."
+    ],
+    "a": 0,
+    "e": "La genealogía estudia las circunstancias y fuerzas que explican una valoración."
+  },
+  {
+    "q": "¿Qué contradicción señala Wollstonecraft?",
+    "o": [
+      "Ofrecer educación y promover independencia.",
+      "Reconocer derechos y facilitar su ejercicio.",
+      "Educar para depender y exigir juicio autónomo.",
+      "Discutir una norma antes de aceptarla."
+    ],
+    "a": 2,
+    "e": "La educación recibida puede impedir desarrollar las capacidades que después se exigen."
+  },
+  {
+    "q": "¿Por qué una votación unánime bajo amenaza no justifica la norma?",
+    "o": [
+      "Falta una minoría que vote en contra.",
+      "La coacción impide un diálogo libre.",
+      "Se necesita que nadie cambie de opinión.",
+      "Toda decisión colectiva es inválida."
+    ],
+    "a": 1,
+    "e": "El acuerdo de hecho puede proceder del miedo en lugar de buenas razones."
+  },
+  {
+    "q": "¿Qué dificultad presenta un relativismo que identifica lo justo con lo aceptado?",
+    "o": [
+      "Cuesta criticar una injusticia socialmente admitida.",
+      "Impide conocer otras costumbres.",
+      "Obliga a imponer un principio universal.",
+      "Elimina todos los desacuerdos de hecho."
+    ],
+    "a": 0,
+    "e": "Con ese criterio la aprobación social bastaría para justificar incluso la esclavitud."
+  },
+  {
+    "q": "¿Qué pretende el universalismo moral?",
+    "o": [
+      "Uniformar todas las costumbres.",
+      "Aceptar cada tradición por su antigüedad.",
+      "Dar prioridad a los valores del grupo propio.",
+      "Justificar principios válidos para cualquier persona."
+    ],
+    "a": 3,
+    "e": "Un mínimo común de protección admite distintas formas de vida."
+  },
+  {
+    "q": "¿Qué pregunta añade la ética del cuidado a un reparto igual de horas entre hermanos?",
+    "o": [
+      "¿Quién ganaría una votación pública?",
+      "¿Qué cargas reales y necesidades tiene cada persona?",
+      "¿Qué costumbre es más antigua?",
+      "¿Cómo evitar escuchar al familiar cuidado?"
+    ],
+    "a": 1,
+    "e": "Dos horas de desplazamiento pueden convertir una igualdad formal en una carga desigual."
+  },
+  {
+    "q": "¿Qué dato vuelve moralmente relevante el trato a otros animales en la unidad?",
+    "o": [
+      "Su capacidad de sufrir.",
+      "Su capacidad de votar.",
+      "Su parecido físico con nosotros.",
+      "El precio de cada especie."
+    ],
+    "a": 0,
+    "e": "La capacidad de verse perjudicado puede importar aunque no se participe en una deliberación."
+  },
+  {
+    "q": "¿Qué diferencia hay entre divulgar un secreto y pedir ayuda confidencial?",
+    "o": [
+      "Ambas acciones exponen públicamente al amigo.",
+      "Solo importa el número de palabras empleadas.",
+      "Pedir ayuda elimina toda obligación de explicar la decisión.",
+      "Cambian el destinatario, la finalidad y la información compartida."
+    ],
+    "a": 3,
+    "e": "Deliberar permite distinguir medios para proteger al amigo respetando su intimidad."
+  }
+]

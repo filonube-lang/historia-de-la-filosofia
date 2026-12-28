@@ -1,0 +1,75 @@
+# Política
+## 1. ¿Por qué tenemos que obedecer?
+- Convivencia
+  - Cooperación y conflicto
+  - Bien común
+- Autoridad
+  - Poder efectivo
+  - Justificación y límites
+- Estado
+  - Instituciones estables
+  - Gobierno temporal
+  - Uso legítimo de la fuerza
+## 2. ¿Quién debe gobernar la ciudad?
+- Atenas
+  - Asamblea y ciudadanía restringida
+  - Protágoras y sentido de la justicia
+- Platón
+  - Conocimiento del Bien
+  - Gobierno de los filósofos
+- Funciones
+  - Productores
+  - Auxiliares
+  - Gobernantes
+- Educación
+  - Dialéctica y experiencia
+  - Obligación de gobernar
+## 3. El bien común y los límites del poder
+- Animal político
+  - Logos y deliberación
+  - Vivir bien en comunidad
+- Regímenes
+  - Número de gobernantes
+  - Interés común o particular
+- Equilibrio
+  - Politeia y clase media
+  - Primacía de la ley
+- Agustín
+  - Dos amores y dos ciudades
+  - Paz terrenal
+## 4. El contrato social. ¿Podemos ser libres y obedecer las leyes?
+- Estado de naturaleza
+  - Hipótesis para justificar el poder
+- Hobbes
+  - Desconfianza y guerra
+  - Seguridad y soberanía indivisible
+- Locke
+  - Vida, libertad y propiedad
+  - Gobierno limitado y resistencia
+- Rousseau
+  - Igualdad en el pacto
+  - Voluntad general
+  - Soberanía popular
+## 5. ¿A quién se reconoce como ciudadano?
+- Derechos universales
+  - De Gouges y participación
+  - Wollstonecraft y educación
+- Marx
+  - Medios de producción y clases
+  - Ideología y alienación política
+- Ciudadanía efectiva
+  - Seneca Falls y sufragio
+  - Sojourner Truth y esclavitud
+  - Beauvoir y condiciones de participación
+## 6. ¿Qué límites debe respetar una mayoría?
+- Estado de derecho
+  - Constitución
+  - División de poderes
+  - Garantías judiciales
+- Democracia
+  - Participación directa
+  - Representación
+  - Derechos de las minorías
+- Ciudadanía
+  - Nacionalidad y pluralidad cultural
+  - Responsabilidad cosmopolita

@@ -1,0 +1,72 @@
+# Ética
+## 1. ¿Por qué somos morales?
+- Socialización
+  - Valores que orientan
+  - Normas que concretan
+- Tipos de normas
+  - Morales
+  - Jurídicas
+  - Trato social
+- Dilema
+  - Hechos y alternativas
+  - Intención, medios y consecuencias
+- Kohlberg
+  - Interés propio
+  - Aprobación y orden social
+  - Principios justificables
+## 2. ¿Se puede aprender a vivir bien?
+- Sócrates
+  - Bien e ignorancia
+- Platón
+  - Sabiduría, fortaleza y moderación
+  - Justicia interior
+- Aristóteles
+  - Felicidad como fin último
+  - Hábito y prudencia
+  - Término medio y bienes exteriores
+## 3. ¿De qué depende que seamos buenos?
+- Helenismo
+  - Epicuro y la ataraxia
+  - Estoicos y control del juicio
+- Agustín
+  - Orden del amor
+  - Libre albedrío y gracia
+- Sentimientos
+  - Simpatía en Hume
+  - Piedad en Rousseau
+## 4. ¿Qué debo hacer?
+- Motivo
+  - Conforme al deber
+  - Por deber
+- Imperativos
+  - Hipotético y condicionado
+  - Categórico y universal
+- Dignidad
+  - Personas como fines
+  - Autonomía
+- Responsabilidad
+  - Libertad práctica
+  - Problema del determinismo
+## 5. ¿Cómo podemos justificar nuestros valores?
+- Utilitarismo
+  - Bienestar de todos
+  - Calidad de los placeres
+- Crítica de los valores
+  - Marx e ideología
+  - Nietzsche y genealogía
+- Autonomía
+  - Wollstonecraft y educación
+  - Beauvoir y situación
+- Ética del discurso
+  - Participación de los afectados
+  - Diálogo sin coacción
+## 6. ¿Hay obligaciones que tenemos con cualquier persona?
+- Diversidad moral
+  - Etnocentrismo
+  - Relativismo y universalismo
+- Aplicaciones
+  - Pobreza, guerra y ambiente
+  - Sufrimiento animal
+- Cuidado
+  - Vulnerabilidad y vínculos
+  - Escuchar a la persona afectada
