@@ -9,6 +9,7 @@
 <title>{{TITULO}}</title>
 <style>
 {{ESTILOS_BASE}}
+{{ESTILOS_MANUAL}}
 button, input, select { font:inherit; color:inherit; }
 button { cursor:pointer; }
 button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline:3px solid #337c65; outline-offset:3px; }
@@ -163,7 +164,8 @@ const searchText = entry => normalize([entry.title, ...entry.paragraphs, (data.n
 const searchable = new Map(entries.map(entry => [entry.id, searchText(entry)]));
 const link = entry => '#e-' + encodeURIComponent(entry.id);
 
-let topic = 1;
+const topicsWithContent = data.topics.map((_, i) => i + 1).filter(n => entriesOfTopic(n).length);
+let topic = topicsWithContent[0] || 1;
 let selected = null;
 let visible = [];
 
@@ -303,6 +305,24 @@ function buildOutline(body) {
   topicIndex.scrollTop = 0;
 }
 
+function renderTopicLinks() {
+  const position = topicsWithContent.indexOf(topic);
+  const nav = element('nav', '', 'pie-manual');
+  nav.setAttribute('aria-label', 'Temas de los apuntes');
+  for (const [rel, label, n] of [
+    ['prev', '← Anterior', topicsWithContent[position - 1]],
+    ['next', 'Siguiente →', topicsWithContent[position + 1]]
+  ]) {
+    if (!n) continue;
+    const item = element('a', n + '. ' + data.topics[n - 1]);
+    item.prepend(element('span', label));
+    item.rel = rel;
+    item.href = '#tema-' + n;
+    nav.append(item);
+  }
+  if (nav.childElementCount) reader.append(nav);
+}
+
 function renderNotes() {
   const parts = entriesOfTopic(topic);
   if (!parts.length) topicIndex.hidden = true;
@@ -327,6 +347,7 @@ function renderNotes() {
   }
   reader.append(body);
   buildOutline(body);
+  renderTopicLinks();
 }
 
 function renderReader() {
@@ -518,9 +539,9 @@ function applyAddress() {
     openQuiz(topic);
     return;
   }
-  const asTopic = hash.match(/^tema-(\d+)$/);
-  if (asTopic && data.topics[Number(asTopic[1]) - 1]) {
-    topic = Number(asTopic[1]);
+  const asTopic = notes && !hash ? topicsWithContent[0] : Number(hash.match(/^tema-(\d+)$/)?.[1]);
+  if (data.topics[asTopic - 1]) {
+    topic = asTopic;
     query.value = '';
     selected = null;
   } else if (hash.startsWith('e-')) {
@@ -550,9 +571,6 @@ topicSelect.addEventListener('change', () => {
 });
 window.addEventListener('hashchange', applyAddress);
 
-// Al abrir sin dirección concreta, se empieza por el primer tema que tenga contenido.
-const firstWithContent = data.topics.findIndex((_, index) => entriesOfTopic(index + 1).length);
-if (firstWithContent >= 0) topic = firstWithContent + 1;
 applyAddress();
 </script>
 </body>
