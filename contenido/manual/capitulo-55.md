@@ -1,6 +1,6 @@
 # Simone Weil
 
-## Vida y obras
+## Biografía y obras
 
 **Simone Weil** nació en París en 1909, en una familia judía no practicante. Su hermano André fue uno de los grandes matemáticos del siglo. Ella estudió con el filósofo Alain y en la Escuela Normal Superior, y fue profesora de instituto. Desde muy joven sintió como propio el sufrimiento de los demás, y quiso conocerlo de cerca.
 

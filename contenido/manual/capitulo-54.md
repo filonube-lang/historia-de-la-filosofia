@@ -1,6 +1,6 @@
 # Hannah Arendt
 
-## Vida y obras
+## Biografía y obras
 
 **Hannah Arendt** nació en 1906 cerca de Hannover, en Alemania, en una familia judía. Estudió Filosofía en Marburgo con Heidegger, con quien tuvo una relación amorosa, y se doctoró en Heidelberg con Jaspers, que fue su amigo durante toda la vida. Su tesis trataba del amor en Agustín de Hipona.
 

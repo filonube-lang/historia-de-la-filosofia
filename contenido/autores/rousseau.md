@@ -1,6 +1,6 @@
 # Jean-Jacques Rousseau
 
-## Vida y obras
+## Biografía y obras
 
 Jean-Jacques Rousseau nació en 1712 en Ginebra, que entonces era una república independiente y calvinista. Su madre murió a los nueve días del parto, y lo educó su padre, que era relojero, hasta los diez años. A los dieciséis abandonó la ciudad y encontró la protección de la baronesa de Warens, bajo cuya influencia se convirtió al catolicismo.
 

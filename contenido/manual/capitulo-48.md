@@ -1,6 +1,6 @@
 # María Zambrano
 
-## Vida y obras
+## Biografía y obras
 
 **María Zambrano** nació en Vélez-Málaga en 1904. Su padre, Blas Zambrano, era maestro, y la familia vivió en Segovia antes de trasladarse a Madrid. Allí estudió Filosofía con Ortega y Gasset, Zubiri y García Morente, y fue profesora en la universidad. Defendió la Segunda República y participó en las Misiones Pedagógicas, que llevaban la cultura a los pueblos.
 

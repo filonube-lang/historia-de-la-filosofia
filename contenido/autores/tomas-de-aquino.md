@@ -1,6 +1,6 @@
 # Tomás de Aquino
 
-## Vida y obras
+## Biografía y obras
 
 Tomás de Aquino nació hacia 1225 en el castillo de Roccasecca, entre Roma y Nápoles. Su familia era noble y tenía al menos nueve hijos, de los que él era el menor. A los cinco años lo llevaron al monasterio benedictino de Montecassino, donde sus padres esperaban que llegara a ser abad.
 

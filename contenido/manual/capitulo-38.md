@@ -1,6 +1,6 @@
 # Freud y la sospecha
 
-## Vida y obras
+## Biografía y obras
 
 **Sigmund Freud** (1856-1939) nació en Freiberg, una ciudad que hoy pertenece a la República Checa, y vivió en Viena desde niño. Era médico y se especializó en las enfermedades nerviosas. Al tratar a pacientes con síntomas que no tenían una causa física, como parálisis o cegueras, llegó a la conclusión de que procedían de recuerdos y deseos que ellos mismos ignoraban. De ese trabajo nació el **psicoanálisis**, que es a la vez un método de tratamiento y una teoría del ser humano.
 

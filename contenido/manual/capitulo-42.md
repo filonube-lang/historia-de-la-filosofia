@@ -1,6 +1,6 @@
 # Martin Heidegger
 
-## Vida y obras
+## Biografía y obras
 
 **Martin Heidegger** nació en 1889 en Messkirch, un pueblo católico del sur de Alemania. Empezó los estudios de Teología y los dejó por la filosofía. Fue ayudante de Husserl en Friburgo, enseñó después en Marburgo y en 1928 ocupó la cátedra de su maestro. Entre sus alumnos estuvieron Hannah Arendt, Hans-Georg Gadamer y Herbert Marcuse.
 

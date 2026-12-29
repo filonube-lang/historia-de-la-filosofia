@@ -1,6 +1,6 @@
 # Georg Wilhelm Friedrich Hegel
 
-## Vida y obras
+## Biografía y obras
 
 **Georg Wilhelm Friedrich Hegel** nació en Stuttgart en 1770. Estudió Teología en Tubinga, donde fue compañero de Schelling y de Hölderlin, y los tres celebraron con entusiasmo la Revolución francesa. Trabajó después como profesor particular y, desde 1801, enseñó en la Universidad de Jena.
 

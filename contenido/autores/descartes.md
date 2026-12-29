@@ -1,6 +1,6 @@
 # René Descartes
 
-## Vida y obras
+## Biografía y obras
 
 René Descartes nació el 31 de marzo de 1596 en La Haye, una localidad francesa que hoy lleva su nombre. Su padre era consejero del Parlamento de Bretaña, que era entonces un tribunal de justicia, y su madre murió cuando él tenía poco más de un año.
 

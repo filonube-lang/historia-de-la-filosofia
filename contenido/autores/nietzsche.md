@@ -1,6 +1,6 @@
 # Friedrich Nietzsche
 
-## Vida y obras
+## Biografía y obras
 
 Friedrich Nietzsche nació en 1844 en Röcken, un pueblo de Prusia cercano a Leipzig. Su padre, que era pastor luterano, murió cuando él tenía cuatro años, y creció en Naumburgo con su madre, su hermana Elisabeth, su abuela y dos tías. Estudió filología clásica, es decir, la lengua y la literatura de Grecia y Roma, y con solo veinticuatro años obtuvo un puesto de profesor en la Universidad de Basilea, en Suiza.
 

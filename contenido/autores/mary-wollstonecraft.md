@@ -1,6 +1,6 @@
 # Mary Wollstonecraft
 
-## Vida y obras
+## Biografía y obras
 
 Mary Wollstonecraft nació en Londres en 1759 y fue la segunda de siete hermanos. Su padre era violento y malgastó la herencia familiar, así que creció en una casa cada vez más pobre. Solo uno de sus hermanos recibió una educación completa, y ella se formó en gran parte por su cuenta, gracias a sus lecturas y a la ayuda de algunos amigos.
 

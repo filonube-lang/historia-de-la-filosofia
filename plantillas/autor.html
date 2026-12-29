@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="{{NOMBRE}}: vida, pensamiento e influencia.{{DESCRIPCION}}">
+<meta name="description" content="{{NOMBRE}}: biografía, pensamiento e influencia.{{DESCRIPCION}}">
 <title>{{NOMBRE}} · Historia de la Filosofía</title>
 {{FAVICON}}
 <style>
@@ -55,9 +55,8 @@ const indice=document.querySelector('#indice'), lectura=document.querySelector('
 texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
  const [titulo,...lineas]=bloque.trim().split('\n');
  const s=add(lectura,'section','');s.id=ids[i];
- const n=String(i).padStart(2,'0');
+ const n=i+1;
  add(indice,'a',n+' · '+titulo).href='#'+s.id;
- if(i===0)add(s,'small','Introducción');
  add(s,'h2',n+'. '+titulo);
  for(const l of lineas){
   if(l.startsWith('- ')){

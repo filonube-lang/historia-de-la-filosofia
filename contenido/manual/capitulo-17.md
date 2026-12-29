@@ -1,6 +1,6 @@
 # Maquiavelo
 
-## Vida y obras
+## Biografía y obras
 
 **Nicolás Maquiavelo** nació en Florencia en 1469. Italia estaba dividida entonces en pequeños Estados que competían entre sí, y Francia y España aprovechaban esa debilidad para intervenir en ella. Florencia había sido gobernada durante décadas por los Médici, una familia de banqueros, hasta que fueron expulsados en 1494 y se restauró la república.
 

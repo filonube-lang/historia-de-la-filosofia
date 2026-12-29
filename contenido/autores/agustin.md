@@ -1,6 +1,6 @@
 # Agustín de Hipona
 
-## Vida y obras
+## Biografía y obras
 
 Agustín nació en el año 354 en Tagaste, una ciudad del norte de África que hoy pertenece a Argelia y que entonces formaba parte del Imperio romano. Su padre, Patricio, era pagano, y su madre, Mónica, era cristiana. Estudió retórica en Cartago, donde vivió con una mujer con la que tuvo un hijo, Adeodato.
 

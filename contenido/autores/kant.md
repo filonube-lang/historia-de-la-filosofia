@@ -1,6 +1,6 @@
 # Immanuel Kant
 
-## Vida y obras
+## Biografía y obras
 
 Immanuel Kant nació el 22 de abril de 1724 en Königsberg, la capital de Prusia Oriental, que hoy se llama Kaliningrado y pertenece a Rusia. Su padre era un artesano que fabricaba correas y arneses. La familia, modesta, seguía el pietismo, una corriente del luteranismo que daba mucha importancia a la devoción personal y a la conducta.
 

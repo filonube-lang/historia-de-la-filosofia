@@ -1,6 +1,6 @@
 # Guillermo de Ockham
 
-## Vida y obras
+## Biografía y obras
 
 Guillermo de Ockham nació hacia 1287, probablemente en el pueblo de Ockham, cerca de Londres. Ingresó muy joven en la orden franciscana y estudió teología en Oxford. Nunca llegó a ocupar una cátedra, aunque cumplió los requisitos para obtenerla.
 

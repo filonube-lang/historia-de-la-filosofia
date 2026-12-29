@@ -18,7 +18,7 @@ Sus conclusiones fueron dos. El llamado pensamiento salvaje no es inferior al nu
 
 > El estructuralismo explica la conducta humana por sistemas de relaciones que actúan sin que lo advirtamos. Saussure los estudió en la lengua, y Lévi-Strauss, en el parentesco y en los mitos.
 
-## Michel Foucault: vida y obras
+## Michel Foucault: biografía y obras
 
 **Michel Foucault** nació en Poitiers en 1926, en una familia de médicos. Estudió Filosofía y Psicología en París, y desde 1970 fue profesor en el Collège de France. Participó en campañas a favor de los presos, los enfermos mentales y los homosexuales, un grupo al que pertenecía. Murió en 1984, a causa del sida.
 

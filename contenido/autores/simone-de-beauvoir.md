@@ -1,6 +1,6 @@
 # Simone de Beauvoir
 
-## Vida y obras
+## Biografía y obras
 
 Simone de Beauvoir nació en París en 1908, en una familia burguesa que perdió buena parte de su fortuna después de la Primera Guerra Mundial. Su madre era muy religiosa y la llevó a un colegio católico para niñas, donde conoció a su gran amiga Zaza. En la adolescencia perdió la fe, y decidió dedicarse a estudiar y a escribir en lugar de prepararse para el matrimonio.
 

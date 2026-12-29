@@ -1,6 +1,6 @@
 # George Berkeley
 
-## Vida y obras
+## Biografía y obras
 
 **George Berkeley** nació en 1685 cerca de Kilkenny, en Irlanda. Estudió en el Trinity College de Dublín, donde fue después profesor, y se ordenó sacerdote de la Iglesia anglicana. Antes de cumplir los treinta años ya había publicado sus obras más importantes, el **_Tratado sobre los principios del conocimiento humano_** (1710) y los **_Tres diálogos entre Hilas y Filonús_** (1713).
 

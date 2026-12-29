@@ -6,7 +6,7 @@ import re
 
 
 def rotulo_manual(numero, epoca):
-    return escape(f"Capítulo {numero:02} · {epoca}")
+    return escape(f"Capítulo {numero} · {epoca}")
 
 
 def capitulos_publicados(epocas):
@@ -68,7 +68,7 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                     error(carpeta / "portadas.json", None, f"Capítulo {n}: revisa los números de «temas»")
                     relacionados = []
                 temas_por_capitulo[clave] = relacionados
-                apuntes = "".join(f'<a href="apuntes.html#tema-{t}">{t:02} · {escape(temas[t-1])}</a>'
+                apuntes = "".join(f'<a href="apuntes.html#tema-{t}">{t} · {escape(temas[t-1])}</a>'
                                   for t in relacionados)
                 if apuntes:
                     apuntes = "<small>Apuntes relacionados</small>" + apuntes
@@ -98,14 +98,14 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                     if not linea or linea.startswith("Referencia |"):
                         continue
                     if linea.startswith("## "):
-                        numero = len(indice)
-                        ancla = f"apartado-{numero}"
+                        # Las direcciones publicadas empiezan por #apartado-0.
+                        ancla = f"apartado-{len(indice)}"
+                        numero = len(indice) + 1
                         titulo_bloque = formato(linea[3:])
-                        introduccion = "<small>Introducción</small>" if numero == 0 else ""
-                        if numero:
+                        if indice:
                             cuerpo.append("</section>")
-                        indice.append(f'<a href="#{ancla}">{numero:02} · {titulo_bloque}</a>')
-                        cuerpo.append(f'<section id="{ancla}">{introduccion}<h2>{numero:02}. {titulo_bloque}</h2>')
+                        indice.append(f'<a href="#{ancla}">{numero} · {titulo_bloque}</a>')
+                        cuerpo.append(f'<section id="{ancla}"><h2>{numero}. {titulo_bloque}</h2>')
                     elif linea.startswith("### "):
                         cuerpo.append(f"<h3>{formato(linea[4:])}</h3>")
                     elif linea.startswith("> "):
@@ -125,7 +125,7 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                     "NAV": nav(destino),
                     "PIE_MANUAL": pies.get(clave, ""),
                     "ROBOTS": "" if enlace else '<meta name="robots" content="noindex">',
-                    "RETRATOS": "".join(imagenes) or f"<span>{n:02}</span>",
+                    "RETRATOS": "".join(imagenes) or f"<span>{n}</span>",
                     "ROTULO": rotulo_manual(n, epoca),
                     "FECHAS": f'<span class="fechas">{escape(fechas)}</span>' if fechas else "",
                     "LECTURA": ('<div class="layout"><aside><small>En esta página</small>'

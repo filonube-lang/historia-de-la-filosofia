@@ -1,6 +1,6 @@
 # David Hume
 
-## Vida y obras
+## Biografía y obras
 
 David Hume nació en Edimburgo, la capital de Escocia, el 26 de abril de 1711, según el calendario que se usaba entonces en Gran Bretaña. Su familia era de buena posición, pero no rica. Su padre murió cuando él era muy pequeño, y fue su madre quien se ocupó de educarlo. A los once años empezó a asistir a la Universidad de Edimburgo.
 

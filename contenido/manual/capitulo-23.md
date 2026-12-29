@@ -1,6 +1,6 @@
 # John Locke
 
-## Vida y obras
+## Biografía y obras
 
 **John Locke** nació en 1632 en Wrington, un pueblo del suroeste de Inglaterra. Su padre luchó en la guerra civil del lado del Parlamento. Estudió en Oxford, donde le aburrió la filosofía escolástica y se interesó por la medicina y por la nueva ciencia experimental. Allí trató a Robert Boyle, uno de los fundadores de la química moderna, y años más tarde fue amigo de Newton.
 

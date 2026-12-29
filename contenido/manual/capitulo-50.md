@@ -1,6 +1,6 @@
 # Ludwig Wittgenstein
 
-## Vida y obras
+## Biografía y obras
 
 **Ludwig Wittgenstein** nació en Viena en 1889, en una de las familias más ricas de Austria. Estudió ingeniería, y los cálculos lo llevaron a interesarse por los fundamentos de las matemáticas. En 1911 llegó a Cambridge para aprender lógica con Bertrand Russell, que pronto lo consideró un genio.
 

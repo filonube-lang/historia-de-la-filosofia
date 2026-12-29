@@ -1,6 +1,6 @@
 # José Ortega y Gasset
 
-## Vida y obras
+## Biografía y obras
 
 **José Ortega y Gasset** nació en Madrid en 1883, en una familia dedicada al periodismo y a la política. Estudió Filosofía en Madrid y amplió sus estudios en Alemania, sobre todo en Marburgo, donde se enseñaba la filosofía de Kant. En 1910 obtuvo la cátedra de Metafísica de la Universidad de Madrid.
 

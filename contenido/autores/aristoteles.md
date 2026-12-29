@@ -1,6 +1,6 @@
 # Aristóteles
 
-## Vida y obras
+## Biografía y obras
 
 Aristóteles nació en el año 384 a. C. en Estagira, una ciudad griega situada al norte, cerca del reino de Macedonia, y por eso se le llama también «el Estagirita». Su padre, Nicómaco, era médico del rey macedonio Amintas, y es probable que en su familia naciera el interés por los seres vivos que Aristóteles conservó toda la vida.
 

@@ -1116,7 +1116,7 @@ def construir_autores(cronologia, temas, pies, manual):
         temas_por_autor[clave] = autor["temas"]
         relacionados = []
         for n in autor["temas"]:
-            relacionados.append(f'<a href="apuntes.html#tema-{n}">{n:02} · {escape(temas[n-1])}</a>')
+            relacionados.append(f'<a href="apuntes.html#tema-{n}">{n} · {escape(temas[n-1])}</a>')
         a, b = autor["nacimiento"], autor["muerte"]
         fechas = ("c. " if autor["aproximada"] else "") + f"{abs(a)}–{abs(b)}" + (" a. C." if b < 0 else "")
         datos = {"texto": "\n".join(textos), "ids": ids, "resumenes": resumenes}

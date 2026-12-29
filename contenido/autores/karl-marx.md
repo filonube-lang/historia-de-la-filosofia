@@ -1,6 +1,6 @@
 # Karl Marx
 
-## Vida y obras
+## Biografía y obras
 
 Karl Marx nació en 1818 en Tréveris, una ciudad que pertenecía entonces a Prusia. Su familia era de origen judío, y su padre, abogado, se convirtió al protestantismo para poder seguir ejerciendo. Estudió Derecho en Bonn y en Berlín, donde se unió a los jóvenes hegelianos, un grupo de seguidores de Hegel críticos con la religión y con el Estado prusiano. Se doctoró en 1841 con una tesis sobre Demócrito y Epicuro.
 

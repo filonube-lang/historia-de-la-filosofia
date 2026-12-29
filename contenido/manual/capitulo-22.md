@@ -1,6 +1,6 @@
 # Thomas Hobbes
 
-## Vida y obras
+## Biografía y obras
 
 **Thomas Hobbes** nació en 1588 en Malmesbury, al suroeste de Inglaterra. Contaba que su madre había dado a luz antes de tiempo, asustada por la noticia de que se acercaba la Armada española, y que por eso el miedo y él eran hermanos gemelos. El miedo ocupará, en efecto, un lugar central en su filosofía.
 

@@ -1,6 +1,6 @@
 # Baruch Spinoza
 
-## Vida y obras
+## Biografía y obras
 
 **Baruch Spinoza** nació en Ámsterdam en 1632, en una familia de comerciantes judíos de origen portugués. Sus antepasados, que habían huido de la Inquisición, habían encontrado en Holanda una tolerancia poco común en la Europa de la época. Estudió hebreo y la _Biblia_ en la escuela de su comunidad, pero dejó pronto los estudios para trabajar en el negocio familiar.
 

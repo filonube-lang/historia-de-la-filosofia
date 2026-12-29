@@ -1,6 +1,6 @@
 # Gottfried Wilhelm Leibniz
 
-## Vida y obras
+## Biografía y obras
 
 **Gottfried Wilhelm Leibniz** nació en Leipzig en 1646. Su padre, que era profesor de la universidad, murió cuando él tenía seis años y le dejó una gran biblioteca, en la que aprendió por su cuenta buena parte de lo que sabía. Estudió filosofía y derecho, y pronto entró al servicio de los príncipes alemanes como consejero y diplomático.
 

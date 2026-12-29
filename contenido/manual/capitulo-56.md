@@ -1,6 +1,6 @@
 # Habermas y la ética del diálogo
 
-## Vida y obras
+## Biografía y obras
 
 **Jürgen Habermas** nació en Düsseldorf, en Alemania, en 1929. Era un adolescente cuando terminó la guerra, y el descubrimiento de los crímenes nazis marcó toda su obra. En los años cincuenta fue ayudante de Adorno en el Instituto de Investigación Social, por lo que se le considera el principal representante de la segunda generación de la **Escuela de Fráncfort**. Enseñó en esa ciudad durante muchos años, e intervino con frecuencia en los periódicos sobre la política alemana, la unidad europea o la biotecnología. Murió en 2026.
 

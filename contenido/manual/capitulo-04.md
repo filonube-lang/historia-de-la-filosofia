@@ -1,6 +1,6 @@
 # Sócrates
 
-## Vida
+## Biografía
 
 Sócrates nació en Atenas hacia el 470 a. C. Su padre, Sofronisco, trabajaba la piedra, y su madre, Fenáreta, era comadrona. La familia no era rica ni noble, pero él era ciudadano y recibió la educación habitual. Combatió como soldado en la guerra del Peloponeso, que enfrentó a Atenas con Esparta, y se casó con Jantipa, con la que tuvo tres hijos.
 
