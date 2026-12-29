@@ -159,8 +159,8 @@ texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
  const s=add(lectura,'section','');s.id=ids[i];
  const n=String(i).padStart(2,'0');
  add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'small',i?'Capítulo '+n:'Introducción');
- add(s,'h2',titulo);
+ if(i===0)add(s,'small','Introducción');
+ add(s,'h2',n+'. '+titulo);
  for(const l of lineas){
   if(l.startsWith('- ')){
    const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
