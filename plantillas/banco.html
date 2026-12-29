@@ -68,11 +68,15 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 .notes .kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.75rem; }
 .resources { border-top:1px solid var(--line); padding-top:5px; }
 .test-link { display:block; padding:4px 0; font-size:.94rem; font-weight:600; color:var(--green); text-decoration:none; }
-.topic-index { border-top:1px solid var(--line); min-height:0; overflow:auto; scrollbar-width:thin; }
+.topic-index { border-top:1px solid var(--line); min-height:44px; overflow:auto; scrollbar-width:thin; scroll-padding-top:44px; }
 .topic-index summary { position:sticky; top:0; background:var(--paper); cursor:pointer; padding:10px 0; color:var(--green); font-size:.9rem; font-weight:650; }
 .topic-index a { display:block; padding:5px 6px 5px 0; font-size:.86rem; line-height:1.4; text-decoration:none; overflow-wrap:anywhere; }
 .topic-index a:hover, .topic-index a:focus-visible { text-decoration:underline; text-underline-offset:3px; color:var(--green); }
 .topic-index :focus-visible { outline-offset:-2px; }
+#manual a { text-wrap:pretty; }
+@media screen and (min-width:701px) and (min-height:651px) {
+  #manual { flex-shrink:0; max-height:30dvh; }
+}
 .notes .fragment h4 { scroll-margin-top:2rem; }
 @media (max-width:700px) { .topic-index { max-height:40dvh; } }
 @media screen and (min-width:701px) and (max-height:650px) { .notes .controls { position:static; max-height:none; } .topic-index { max-height:55vh; } }
@@ -116,6 +120,10 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
       <nav id="outline" aria-label="Índice del tema"></nav>
     </details>
     <div class="resources" id="resources" hidden></div>
+    <details class="topic-index" id="manual" hidden>
+      <summary>Capítulos del manual</summary>
+      <nav aria-label="Capítulos del manual"></nav>
+    </details>
     <form class="field" role="search" id="search-form">
       <label for="query">Buscar en todo el banco</label>
       <input id="query" type="search" placeholder="{{PLACEHOLDER}}" autocomplete="off">
@@ -218,6 +226,18 @@ function resourceLink(label, url) {
   return item;
 }
 
+function renderManual() {
+  const manual = byId('manual');
+  const chapters = data.capitulos[topic] || [];
+  manual.hidden = !chapters.length;
+  if (manual.dataset.topic === String(topic)) return;
+  manual.dataset.topic = String(topic);
+  manual.open = chapters.length <= 3;
+  manual.querySelector('summary').textContent = 'Capítulos del manual (' + chapters.length + ')';
+  manual.querySelector('nav').replaceChildren(...chapters.map(([title, url]) => resourceLink(title, url)));
+  manual.scrollTop = 0;
+}
+
 function renderList(searching) {
   list.replaceChildren();
   const count = byId('result-count');
@@ -236,9 +256,7 @@ function renderList(searching) {
     }
     recursos.push(videos, resourceLink('Esquemas', 'esquemas.html#tema-' + topic));
     resources.replaceChildren(...recursos);
-    for (const [nombre, destino] of data.autores[topic] || []) {
-      resources.append(resourceLink('Filosofía de ' + nombre, destino));
-    }
+    renderManual();
     byId('topic-index').hidden = searching;
     if (entriesOfTopic(topic).length) {
       const file = 'tema-' + String(topic).padStart(2, '0') + '.docx';
@@ -399,6 +417,7 @@ function setQuizVisible(active) {
   reader.hidden = active;
   if (notes) {
     byId('resources').hidden = active;
+    byId('manual').hidden = active || !data.capitulos[topic]?.length;
     topicIndex.hidden = active || !!query.value.trim();
   }
 }

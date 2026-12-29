@@ -9,10 +9,22 @@ def rotulo_manual(numero, epoca):
     return escape(f"Capítulo {numero:02} · {epoca}")
 
 
+def capitulos_publicados(epocas):
+    return [(n, titulo, archivo) for _, bloques in epocas
+            for _, capitulos in bloques for n, titulo, archivo in capitulos if archivo]
+
+
+def enlaces_por_tema(epocas, temas_por_capitulo):
+    """Invierte los enlaces a Apuntes respetando el orden y los títulos del manual."""
+    enlaces = {}
+    for _, titulo, archivo in capitulos_publicados(epocas):
+        for tema in temas_por_capitulo[archivo]:
+            enlaces.setdefault(tema, []).append([titulo, archivo + ".html"])
+    return enlaces
+
+
 def pies_manual(epocas):
-    publicados = [(n, titulo, archivo) for _, bloques in epocas
-                  for _, capitulos in bloques for n, titulo, archivo in capitulos if archivo]
-    return pies_lectura(publicados, "Capítulos del manual")
+    return pies_lectura(capitulos_publicados(epocas), "Capítulos del manual")
 
 
 def pies_lectura(publicados, etiqueta_nav):
@@ -32,6 +44,7 @@ def pies_lectura(publicados, etiqueta_nav):
 def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error, temas):
     portadas = json.loads((carpeta / "portadas.json").read_text(encoding="utf-8"))
     paginas = {}
+    temas_por_capitulo = {}
     for epoca, bloques in epocas:
         for _, capitulos in bloques:
             for n, titulo_indice, enlace in capitulos:
@@ -54,6 +67,7 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                 if any(t not in range(1, len(temas) + 1) for t in relacionados):
                     error(carpeta / "portadas.json", None, f"Capítulo {n}: revisa los números de «temas»")
                     relacionados = []
+                temas_por_capitulo[clave] = relacionados
                 apuntes = "".join(f'<a href="apuntes.html#tema-{t}">{t:02} · {escape(temas[t-1])}</a>'
                                   for t in relacionados)
                 if apuntes:
@@ -121,4 +135,4 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                                 + "</article></div>") if enlace else '<p class="estado">Capítulo en preparación.</p>',
                 }
                 paginas[destino] = re.sub(r"\{\{(\w+)\}\}", lambda m: marcas[m[1]], plantilla)
-    return paginas
+    return paginas, temas_por_capitulo

@@ -1092,7 +1092,7 @@ def construir_autores(cronologia, temas, pies, manual):
                for epoca, bloques in manual for _, capitulos in bloques
                for n, _, archivo in capitulos if archivo}
     from html import escape
-    enlaces = {}
+    temas_por_autor = {}
     for autor in cronologia["autores"]:
         clave = autor["id"]
         ruta = CONTENIDO / "autores" / (clave + ".md")
@@ -1113,9 +1113,9 @@ def construir_autores(cronologia, temas, pies, manual):
         ids = [anclas.get(t.splitlines()[0][3:], k) for t, k in zip(textos, ids)]
         destino = clave + ".html"
         autor["pagina"] = destino
+        temas_por_autor[clave] = autor["temas"]
         relacionados = []
         for n in autor["temas"]:
-            enlaces.setdefault(n, []).append([nombre, destino])
             relacionados.append(f'<a href="apuntes.html#tema-{n}">{n:02} · {escape(temas[n-1])}</a>')
         a, b = autor["nacimiento"], autor["muerte"]
         fechas = ("c. " if autor["aproximada"] else "") + f"{abs(a)}–{abs(b)}" + (" a. C." if b < 0 else "")
@@ -1129,7 +1129,7 @@ def construir_autores(cronologia, temas, pies, manual):
                   "TEMA": str(autor["temas"][0])}
         if not escribir_app("autor.html", destino, datos, marcas):
             raise ValueError(f"No se pudo generar {destino}")
-    return enlaces
+    return temas_por_autor
 
 
 def main():
@@ -1164,7 +1164,7 @@ def main():
     manual = leer_manual()
     cronologia = leer_cronologia(temas, manual)
     pies = manual_capitulos.pies_manual(manual)
-    paginas_manual = manual_capitulos.preparar(
+    paginas_manual, temas_por_capitulo = manual_capitulos.preparar(
         manual, pies, CONTENIDO / "manual", RAIZ / "apps" / "word", leer_plantilla("capitulo.html"), navegacion, con_formato, error, temas)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
@@ -1199,11 +1199,12 @@ def main():
         "TITULO": "Redacción y actualidad PAU",
         "PLACEHOLDER": "Título, tema o palabra clave",
     }) and ok
+    temas_por_capitulo.update(construir_autores(cronologia, temas, pies, manual))
     ok = escribir_app("banco.html", "apuntes.html", {
         "topics": temas,
         "kinds": [{"id": "apunte", "singular": "Apuntes", "plural": "Apuntes"}],
         "vacio": "Todavía no hay apuntes publicados.",
-        "autores": construir_autores(cronologia, temas, pies, manual),
+        "capitulos": manual_capitulos.enlaces_por_tema(manual, temas_por_capitulo),
         "entries": apuntes,
         "tests": tests,
         **enlaces,

@@ -119,6 +119,9 @@ Al guardar cambios en los apuntes, GitHub genera el Word de cada tema y el temar
 
 El índice lateral recoge solo los bloques principales marcados con `##`. Para mantener un índice breve, agrupa el tema en cuatro a seis bloques y usa `###` para los subtítulos internos. Los subtítulos se ven en la lectura continua y se pueden buscar.
 
+«Capítulos del manual» enlaza a los capítulos publicados en el orden de `manual/indice.md`.
+La relación funciona en ambos sentidos. Para cambiarla, edita `temas` en `manual/portadas.json` o, si es una ficha de autor, en `linea-del-tiempo/autores.json`. Por ejemplo, el tema 3 enlaza a «Los sofistas» y «Sócrates» porque ambos capítulos incluyen el 3 en `temas`.
+
 ```
 ## Del mito al logos
 
