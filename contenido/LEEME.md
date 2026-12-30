@@ -119,8 +119,8 @@ Al guardar cambios en los apuntes, GitHub genera el Word de cada tema y el temar
 
 El índice lateral recoge solo los bloques principales marcados con `##`. Para mantener un índice breve, agrupa el tema en cuatro a seis bloques y usa `###` para los subtítulos internos. Los subtítulos se ven en la lectura continua y se pueden buscar.
 
-«Capítulos del manual» enlaza a los capítulos publicados en el orden de `manual/indice.md`.
-La relación funciona en ambos sentidos. Para cambiarla, edita `temas` en `manual/portadas.json` o, si es una ficha de autor, en `linea-del-tiempo/autores.json`. Por ejemplo, el tema 3 enlaza a «Los sofistas» y «Sócrates» porque ambos capítulos incluyen el 3 en `temas`.
+«Ampliación» enlaza a los capítulos publicados en el orden de `manual/indice.md`.
+La relación funciona en ambos sentidos. Para cambiarla, edita `temas` en `manual/portadas.json`. Por ejemplo, el tema 3 enlaza a «Los sofistas» y «Sócrates» porque ambos capítulos incluyen el 3 en `temas`.
 
 ```
 ## Del mito al logos
@@ -164,7 +164,7 @@ El enlace aparece automáticamente en el tema. Para compartir el test directamen
 
 ## Problemas filosóficos (1.º de Bachillerato)
 
-- `problemas/unidades.md` tiene la lista de unidades: `1. Nombre | Descripción`. Las que no tienen archivo salen como «Próximamente».
+- `problemas/unidades.md` tiene la lista de unidades: `1. Nombre | Descripción | 1, 2`. Los números del final son los capítulos del manual que se enlazan en «Ampliación», bajo los recursos de la unidad. El título sale de `manual/indice.md`; si se omiten, no aparece el bloque. Las que no tienen archivo salen como «Próximamente».
 - `problemas/unidad-NN.md` es el texto de cada unidad. `##` abre un apartado del índice y `###`, un subtítulo. Cada línea es un párrafo, y las que empiezan por `- ` forman una lista. `**concepto**` es negrita, `_obra_` es cursiva y `**_logos_**`, las dos. El Word de la unidad se genera con ese texto.
 - `problemas/tests/unidad-NN.json` es su test, con el mismo formato que los de los temas. La explicación (`e`) es opcional.
 - `problemas/esquemas/unidad-NN/` guarda las láminas (PNG, JPG, JPEG, WebP o SVG propio revisado). Salen por orden alfabético. La pestaña usa el nombre del archivo o el título interno del SVG. `problemas/esquemas/unidad-NN.md` es el esquema interactivo, con el mismo formato que los de los temas. El visor es el mismo que en Apuntes de 2.º.
@@ -180,7 +180,7 @@ El enlace aparece automáticamente en el tema. Para compartir el test directamen
 
 ## Índice del manual: `manual/indice.md`
 
-Un capítulo por línea, con su número. Para enlazarlo, añade una barra y el nombre de su archivo de `autores/` sin `.md`: `5. Platón | platon`.
+Un capítulo por línea, con su número. El número identifica el Markdown. El nombre tras la barra fija la dirección pública. Por ejemplo, `5. Platón | platon` convierte `manual/capitulo-05.md` en `apps/platon.html`. Conserva este nombre al cambiar un título.
 Sin barra, el capítulo enlaza a su portada en preparación. `##` es una época y `###`, un bloque.
 
 ## Exámenes de años anteriores
@@ -258,21 +258,35 @@ Al guardar en main se ejecuta la construcción habitual. En local ejecuta `pytho
 
 El visor autónomo se construye con `plantillas/esquema.html`, `esquema.js`, `notas-esquema.css` y las bibliotecas locales del generador en `markmap.json` (Markmap, D3, KaTeX, resaltado de código y DOMPurify). Mantén el editor personal fuera de la web.
 
-## Páginas de autores
+## Capítulos del manual
 
-Edita el archivo de cada autor en `contenido/autores/`. Su nombre coincide con el identificador de `contenido/linea-del-tiempo/autores.json`, donde se indican retrato, fechas y números de tema. Apuntes y la línea del tiempo enlazan al inicio de la página completa.
+Los 61 capítulos se editan en `contenido/manual/capitulo-NN.md`, con dos dígitos. La cabecera, los retratos, las fechas y los temas relacionados se configuran en `contenido/manual/portadas.json`. Todos usan `plantillas/capitulo.html` y los estilos de `plantillas/lectura-manual.css`.
 
-La primera línea lleva `# Nombre` y puede ir seguida de una pregunta inicial opcional. Cada `## Apartado` admite párrafos, subtítulos con `###` y un resumen final en una línea que empieza por `> `. El último renglón `Referencia | identificador` enlaza a la entrada correspondiente de la Stanford Encyclopedia of Philosophy.
+El capítulo de Aristóteles se edita en `capitulo-06.md` y conserva las direcciones `apps/aristoteles.html` y `apps/word/aristoteles.docx`. El buscador, la línea del tiempo y Apuntes usan los nombres públicos de `indice.md`.
+
+Cada apartado admite párrafos, listas con `- `, subtítulos y un resumen desplegable. La línea opcional `Referencia | identificador` se conserva en el Markdown y se omite de la lectura y del Word.
+
+Formato del texto en el manual:
+
+| Se escribe | Se ve |
+|---|---|
+| `**texto**` | Negrita |
+| `_texto_` o `*texto*` | Cursiva |
+| `==texto==` | Resaltado verde en una frase |
+| `::: verde` … `:::` | Recuadro verde pastel |
+
+Las marcas del recuadro van solas en su línea, antes y después de los párrafos o de la lista. Cierra el recuadro antes del resumen (`> `) o del apartado siguiente. Las listas sin recuadro no llevan fondo y el beige queda para los resúmenes. Los dos resaltados se ven solo en la web: en el Word sale el texto normal, sin fondo ni marcas. El de frase sirve además en las unidades de 1.º. Por ejemplo:
+
+```
+::: verde
+- **Lógica.** Los tratados del _Órganon_.
+- **Naturaleza.** La _Física_ y otros tratados.
+:::
+```
 
 Las citas entre comillas son breves y llevan la obra y el lugar entre paréntesis. Si reproducen una edición, se indica el traductor. Las demás son versiones en castellano preparadas para esta web.
 
-Los textos de autor se editan por separado de los apuntes temáticos. Para probarlos ejecuta `python scripts/construir.py` y abre el HTML de ese autor en `apps/`.
-
-## Capítulos del manual
-
-Las doce fichas existentes siguen en `contenido/autores/`. Los demás capítulos parten de un título en
-`contenido/manual/capitulo-NN.md` y de su cabecera en `contenido/manual/portadas.json`. El generador
-crea `apps/capitulo-NN.html` con aviso de preparación y `noindex` mientras no se marque como aprobado en el índice.
+El generador crea `apps/capitulo-NN.html` con aviso de preparación y `noindex` mientras no se marque como aprobado en el índice.
 El repositorio y las direcciones directas son públicos. Mantén fuera de él todos los borradores.
 
 Cuando se apruebe, por ejemplo, el capítulo 4, incorpora el texto a `capitulo-04.md` y cambia la línea
@@ -281,7 +295,7 @@ apartado seguido de sus párrafos, `###` para subtítulos y `> ` para resúmenes
 la lectura y el regreso al manual. Los HTML se regeneran con `python scripts/construir.py`.
 
 En `portadas.json`, `temas` indica los apuntes de la PAU relacionados con el capítulo, por ejemplo
-`"temas": [8, 10]`. Salen en la columna lateral, como en las fichas de autor. Pon solo los temas que tratan
+`"temas": [8, 10]`. Salen en la columna lateral. Pon solo los temas que tratan
 el autor o el problema del capítulo. Sin `temas`, el bloque no aparece.
 
 Las imágenes PNG de `manual/retratos/` son ilustraciones generadas con IA. Las láminas reúnen nueve

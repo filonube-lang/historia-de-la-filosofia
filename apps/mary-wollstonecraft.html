@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Mary Wollstonecraft: biografía, pensamiento e influencia.">
-<title>Mary Wollstonecraft · Historia de la Filosofía</title>
+
+<meta name="description" content="Mary Wollstonecraft · Manual de Historia de la filosofía">
+<title>Mary Wollstonecraft · Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Mary Wollstonecraft · Historia de la Filosofía">
-<meta property="og:description" content="Mary Wollstonecraft: biografía, pensamiento e influencia.">
+<meta property="og:title" content="Mary Wollstonecraft · Historia de la filosofía">
+<meta property="og:description" content="Mary Wollstonecraft · Manual de Historia de la filosofía">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/mary-wollstonecraft.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
 <meta property="og:image:width" content="1200">
@@ -41,16 +42,22 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
-small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:32%}
+.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+.retratos span{grid-template:100% / 100%}
 small{letter-spacing:.09em;text-transform:uppercase}
-h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
-.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.hero>div:last-child{min-width:0}
+h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
 aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
@@ -60,25 +67,61 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
  .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
- .hero img{max-width:146px}
- .hero>div{min-width:0;overflow-wrap:anywhere}
+ .retratos{flex-basis:min(22%,146px)}
+ .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -95,20 +138,149 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links"><a class="action" href="apuntes.html">Apuntes</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><img src="data:image/webp;base64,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" alt="Retrato de Mary Wollstonecraft"><div><small>Capítulo 29 · III. Filosofía moderna</small><h1>Mary Wollstonecraft</h1><span class="fechas">1759–1797</span></div></div>
-<div class="layout"><aside>
-<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
-<small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-10">10 · El proyecto ilustrado</a>
-<a href="apuntes.html#tema-12">12 · Simone de Beauvoir</a>
-<a class="word" href="word/mary-wollstonecraft.docx" download>Descargar en Word ↓</a></aside>
-<article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-28.html"><span>← Anterior</span>28. Las filósofas modernas y los derechos de las mujeres</a><a rel="next" href="kant.html"><span>Siguiente →</span>30. Kant</a></nav>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">29. Mary Wollstonecraft</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/mary-wollstonecraft.webp" alt="Mary Wollstonecraft"></span></div><div><small>Capítulo 29 · III. Filosofía moderna</small><h1>Mary Wollstonecraft</h1><span class="fechas">1759–1797</span></div></div>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · La razón y los derechos</a><a href="#apartado-2">3 · Antropología</a><a href="#apartado-3">4 · Ética</a><a href="#apartado-4">5 · Educación</a><a href="#apartado-5">6 · Política</a><a href="#apartado-6">7 · Valoración e influencia</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-10">10 · El proyecto ilustrado</a><a href="apuntes.html#tema-12">12 · Simone de Beauvoir</a><a class="word" href="word/mary-wollstonecraft.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
+<p>Mary Wollstonecraft nació en Londres en 1759 y fue la segunda de siete hermanos. Su padre era violento y malgastó la herencia familiar, así que creció en una casa cada vez más pobre. Solo uno de sus hermanos recibió una educación completa, y ella se formó en gran parte por su cuenta, gracias a sus lecturas y a la ayuda de algunos amigos.</p>
+<p>Para ganarse la vida ejerció los pocos trabajos que se consideraban adecuados para una mujer de su condición. Fue dama de compañía, maestra e institutriz, y abrió una escuela con dos de sus hermanas y su amiga Fanny Blood. Cuando la escuela fracasó, el editor Joseph Johnson le encargó traducciones y reseñas, y desde 1787 pudo vivir de su trabajo como escritora.</p>
+<p>En 1790 defendió la Revolución francesa frente a las críticas de Edmund Burke, y dos años más tarde publicó la obra que la hizo célebre, la <em>Vindicación de los derechos de la mujer</em>. A finales de 1792 viajó a París, donde conoció de cerca la Revolución y tuvo una hija con el estadounidense Gilbert Imlay, que acabó abandonándola.</p>
+<p>De vuelta en Londres, se casó en 1797 con el filósofo William Godwin. Murió ese mismo año, a los treinta y ocho, once días después de dar a luz a su segunda hija, Mary Shelley, que sería la autora de <em>Frankenstein</em>.</p>
+<p>Estas son sus obras principales:</p>
+<ul>
+<li><em>Reflexiones sobre la educación de las hijas</em> (1787). Es su primer libro y trata de la formación de las niñas.</li>
+</ul>
+<ul>
+<li><em>Vindicación de los derechos del hombre</em> (1790). Responde a Burke y rechaza los privilegios heredados.</li>
+</ul>
+<ul>
+<li><em>Vindicación de los derechos de la mujer</em> (1792). Reclama para las mujeres la educación y los derechos que se reconocen a los varones.</li>
+</ul>
+<ul>
+<li><em>María o los agravios de la mujer</em>. Es una novela inacabada sobre la opresión de las mujeres en el matrimonio.</li>
+</ul>
+<details><summary>Biografía y obras</summary><p>Wollstonecraft nació en Londres en 1759, se formó por su cuenta y logró vivir de la escritura. En la <em>Vindicación de los derechos de la mujer</em>, de 1792, exigió que los principios de la Ilustración se aplicaran también a las mujeres.</p></details>
+</section>
+<section id="apartado-1"><h2>2. La razón y los derechos</h2>
+<p>Los ilustrados afirmaban que todos los seres humanos tienen razón y que de ella proceden sus derechos. Sin embargo, casi todos consideraban natural que las mujeres quedaran fuera de la educación, de las profesiones y de la política. Wollstonecraft no rechaza la Ilustración, sino que le exige coherencia. A eso se refiere la palabra <strong>vindicación</strong>, que significa reclamar lo que a uno le pertenece.</p>
+<h3>Contra la tradición</h3>
+<p>Burke había defendido las instituciones heredadas porque el tiempo demuestra su valor. Wollstonecraft le contesta que la antigüedad de una costumbre no la hace justa, ya que con ese argumento tampoco se habría podido abolir nunca el comercio de esclavos. Un derecho no se apoya en la historia, sino en la razón.</p>
+<p>La misma crítica se aplica a la familia. Si se ha rechazado el derecho divino de los reyes, debe rechazarse igualmente el <strong>derecho divino de los maridos</strong> (<em>Vindicación de los derechos de la mujer</em>, cap. 3). Todo poder de una persona sobre otra tiene que justificarse con razones, sea cual sea el lugar en que se ejerza.</p>
+<h3>El argumento de la igualdad</h3>
+<p>Su razonamiento principal tiene tres pasos:</p>
+<ul>
+<li>Los seres humanos tienen derechos naturales porque poseen razón.</li>
+</ul>
+<ul>
+<li>Las mujeres poseen razón, igual que los varones.</li>
+</ul>
+<ul>
+<li>Por tanto, las mujeres tienen los mismos derechos naturales.</li>
+</ul>
+<p>Quien quiera excluirlas debe probar que carecen de razón, y mientras no lo haga estará actuando como un tirano. A este argumento añade otro de carácter religioso: Dios ha dado a hombres y mujeres un alma inmortal y la capacidad de perfeccionarla, y sería absurdo que hubiera creado a la mitad de la humanidad solo para agradar a la otra mitad.</p>
+<details><summary>La razón y los derechos</summary><p>Los derechos se fundan en la razón, que es común a mujeres y hombres. La tradición no justifica el poder de los maridos, del mismo modo que no justificaba el poder absoluto de los reyes.</p></details>
+</section>
+<section id="apartado-2"><h2>3. Antropología</h2>
+<p>Sus adversarios podían responder que muchas mujeres de la época parecían superficiales y poco instruidas. Wollstonecraft admite el hecho, sobre todo en las clases acomodadas, pero niega que proceda de la naturaleza. Su causa es la <strong>educación</strong>.</p>
+<h3>Una feminidad aprendida</h3>
+<p>Desde pequeñas, las niñas aprenden que su principal tarea es gustar a los hombres y conseguir un buen matrimonio. Se las anima a cuidar su aspecto, a mostrarse débiles y a obtener con astucia lo que no pueden pedir abiertamente, y se descuida, en cambio, la formación de su cuerpo y de su inteligencia. La mente acaba adaptándose a esas condiciones y se conforma con adornar su prisión, que es una «jaula dorada» (cap. 3).</p>
+<p>Para demostrarlo compara a las mujeres con los oficiales jóvenes del ejército. También ellos recibían una formación superficial, se preocupaban por la ropa y la galantería y obedecían sin preguntar, y por eso mostraban los mismos defectos. Si esos rasgos aparecen en varones educados de forma parecida, no pueden servir de prueba de una inferioridad natural de las mujeres.</p>
+<p>Quienes defienden esa inferioridad razonan, en realidad, en círculo, porque impiden a las mujeres desarrollar la razón y después presentan el resultado como una prueba de que no la tienen. Para conocer sus verdaderas capacidades habría que ofrecerles antes las mismas oportunidades.</p>
+<p>Wollstonecraft reconoce que los varones suelen tener más fuerza física. De esa diferencia no se sigue, sin embargo, que sean superiores en inteligencia o en virtud, ni que tengan derecho a mandar.</p>
+<h3>La crítica a Rousseau</h3>
+<p>Rousseau había mostrado que la desigualdad entre los seres humanos es obra de la sociedad, y quería que Emilio aprendiera a juzgar por sí mismo. A Sofía, en cambio, la educaba para agradar a su marido y obedecerlo, como si en este caso la desigualdad fuera natural.</p>
+<p>Wollstonecraft admira a Rousseau, y precisamente por eso le reprocha que no sea fiel a sus principios. También se aparta de él en otro punto, porque Rousseau pensaba que la civilización había corrompido al ser humano, mientras que ella confía en que el desarrollo de la razón pueda mejorarlo.</p>
+<p>Rousseau advertía, además, que las mujeres perderían su poder sobre los hombres si se educaban como ellos. La respuesta de Wollstonecraft resume todo su pensamiento: «No quiero que tengan poder sobre los hombres, sino sobre sí mismas» (cap. 4).</p>
+<details><summary>Antropología</summary><p>Los defectos que se atribuyen a las mujeres proceden de su educación y no de su naturaleza. Wollstonecraft reprocha a Rousseau que reserve a los varones la educación para la libertad y prepare a las mujeres para obedecer.</p></details>
+</section>
+<section id="apartado-3"><h2>4. Ética</h2>
+<p>Si hombres y mujeres comparten la misma naturaleza racional, también debe ser la misma su moral. En el siglo XVIII se esperaban del varón el valor y la firmeza, y de la mujer, la dulzura y la obediencia. Wollstonecraft sostiene que la <strong>virtud</strong> no depende del sexo.</p>
+<h3>La virtud y la razón</h3>
+<p>Una acción es virtuosa cuando comprendemos por qué es buena y la realizamos por decisión propia. Quien se limita a obedecer puede comportarse correctamente, pero no por ello es virtuoso. A las mujeres se les exigía, por tanto, algo contradictorio: debían ser buenas sin desarrollar la capacidad que permite serlo.</p>
+<h3>La independencia</h3>
+<p>La condición de toda virtud es la <strong>independencia</strong>, que consiste en poder guiarse por la propia razón sin estar sometido a la voluntad arbitraria de otro. La dependencia corrompe a las dos partes, porque quien está sometido aprende a engañar y a adular, y quien manda sin límites se vuelve caprichoso y tirano.</p>
+<p>Por esta razón critica también la galantería. Las atenciones que reciben las mujeres parecen un privilegio, pero ocultan que se las trata como a menores de edad en todo lo importante.</p>
+<h3>El matrimonio</h3>
+<p>Wollstonecraft no rechaza el matrimonio, aunque cree que debe cambiar. La pasión es pasajera por naturaleza, y una unión basada solo en ella termina en indiferencia o en celos. Propone como fundamento la <strong>amistad</strong> entre dos personas iguales, que se apoya en el respeto y crece con el tiempo.</p>
+<details><summary>Ética</summary><p>La virtud es la misma para todos los seres racionales y exige actuar por convicción propia. Sin independencia no hay virtud, y por eso la sumisión de las mujeres perjudica tanto a quien obedece como a quien manda.</p></details>
+</section>
+<section id="apartado-4"><h2>5. Educación</h2>
+<p>Si una mala educación ha causado el problema, una educación distinta tiene que formar parte de la solución. En el capítulo 12 de la <em>Vindicación</em> propone un sistema nacional de enseñanza con estas características:</p>
+<ul>
+<li><strong>Pública.</strong> La establece el Estado, y entre los cinco y los nueve años es gratuita y reúne a ricos y pobres.</li>
+</ul>
+<ul>
+<li><strong>Mixta.</strong> Niños y niñas estudian y juegan juntos, y aprenden así a tratarse como iguales.</li>
+</ul>
+<ul>
+<li><strong>Diurna.</strong> Los alumnos vuelven a casa cada día, de modo que la escuela no los separa de la familia.</li>
+</ul>
+<ul>
+<li><strong>Completa.</strong> Incluye el ejercicio físico, las ciencias y las humanidades, y sobre todo el hábito de pensar por uno mismo.</li>
+</ul>
+<p>Su finalidad no es adquirir adornos para lucirse en sociedad, sino fortalecer el cuerpo y la mente para alcanzar la independencia.</p>
+<p>La propuesta era muy avanzada, pero conserva algunas desigualdades de su tiempo. A partir de los nueve años, quienes fueran a trabajar en un oficio recibirían una enseñanza distinta de la de los alumnos con más capacidad o más recursos. Las niñas del primer grupo dedicarían además las tardes a la costura y a otras labores.</p>
+<details><summary>Educación</summary><p>Wollstonecraft propone una enseñanza nacional, pública y mixta que forme personas independientes. Su proyecto es gratuito y común hasta los nueve años, y mantiene después diferencias según la clase social y el sexo.</p></details>
+</section>
+<section id="apartado-5"><h2>6. Política</h2>
+<p>La educación no basta si las leyes y la economía obligan a las mujeres a depender de un marido. Una mujer sin medios para vivir tiene que casarse, y Wollstonecraft llega a llamar «prostitución legal» al matrimonio contraído solo por necesidad (cap. 9). La igualdad exige, por ello, tres reformas:</p>
+<ul>
+<li><strong>Independencia económica.</strong> Las mujeres deben poder ejercer profesiones como la medicina, dirigir una granja o llevar un comercio.</li>
+</ul>
+<ul>
+<li><strong>Reconocimiento legal.</strong> En Inglaterra, la personalidad jurídica de la mujer casada quedaba absorbida por la de su marido. Wollstonecraft exige que tenga una existencia propia ante la ley, tanto casada como soltera.</li>
+</ul>
+<ul>
+<li><strong>Participación política.</strong> Plantea que las mujeres tengan representantes, en lugar de ser gobernadas sin ninguna voz en las decisiones. Sabe que la idea puede provocar risas, y anuncia que la desarrollará más adelante, pero no llegó a hacerlo.</li>
+</ul>
+<p>La familia y el Estado están relacionados. Una casa en la que uno manda y otra obedece no puede formar ciudadanos libres, y por eso sostiene que las mujeres independientes serán también mejores madres y ciudadanas.</p>
+<p>Su crítica alcanza a todas las formas de poder arbitrario. Se opone a la esclavitud, a los títulos hereditarios y a los ejércitos permanentes, porque en todos esos casos unas personas quedan sometidas a la voluntad de otras.</p>
+<details><summary>Política</summary><p>La igualdad necesita independencia económica, reconocimiento legal y participación política. La dominación en la familia es tan injusta como la del Estado, y una sociedad de ciudadanos libres no puede apoyarse en la obediencia de las mujeres.</p></details>
+</section>
+<section id="apartado-6"><h2>7. Valoración e influencia</h2>
+<p>Wollstonecraft es una de las fundadoras del <strong>feminismo</strong>, el movimiento que defiende la igualdad de derechos entre mujeres y hombres. Su aportación principal consiste en haber mostrado que lo que se presenta como natural puede ser el resultado de la educación y de la dependencia.</p>
+<p>Después de su muerte, Godwin publicó una biografía en la que contaba con sinceridad sus relaciones amorosas. El escándalo perjudicó durante mucho tiempo su reputación, y se habló más de su vida que de sus ideas. El movimiento sufragista y el feminismo del siglo XX volvieron a leerla.</p>
+<p>Se le han señalado varios límites:</p>
+<ul>
+<li><strong>La clase social.</strong> Se dirige sobre todo a las mujeres de clase media, y su plan de estudios separa a los alumnos según su futuro.</li>
+</ul>
+<ul>
+<li><strong>El modelo de ser humano.</strong> Algunas filósofas consideran que propone como ideal unas cualidades asociadas tradicionalmente a los varones y que concede poco valor a los sentimientos.</li>
+</ul>
+<ul>
+<li><strong>La justificación de los derechos.</strong> A veces los defiende por sus ventajas para la familia, cuando su propio argumento muestra que pertenecen a las mujeres por ser racionales.</li>
+</ul>
+<p>La comparación con otros autores ayuda a situarla:</p>
+<ul>
+<li><strong>Rousseau.</strong> Ambos relacionan la desigualdad con la sociedad y confían en la educación, pero Rousseau excluye a las mujeres de la libertad que defiende.</li>
+</ul>
+<ul>
+<li><strong>Kant.</strong> Definió la Ilustración como la salida de la minoría de edad, y negó a las mujeres la ciudadanía activa. Wollstonecraft exige que nadie quede fuera de ese ideal.</li>
+</ul>
+<ul>
+<li><strong>Olympe de Gouges.</strong> En su <em>Declaración de los derechos de la mujer y de la ciudadana</em>, de 1791, reclama ante todo derechos políticos. Wollstonecraft insiste más en la educación que permite ejercerlos.</li>
+</ul>
+<ul>
+<li><strong>Simone de Beauvoir.</strong> Sostendrá también que la feminidad se aprende, y ampliará el análisis al trabajo, a los mitos y al conjunto de la situación de las mujeres.</li>
+</ul>
+<details><summary>Valoración e influencia</summary><p>Wollstonecraft aplicó los principios ilustrados a quienes habían quedado excluidas de ellos. Su idea de que la feminidad se aprende anticipa a Beauvoir, aunque su propuesta conserva diferencias de clase propias de su tiempo.</p></details>
+</section></article></div>
+<nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-28.html"><span>← Anterior</span>28. Las filósofas modernas y los derechos de las mujeres</a><a rel="next" href="kant.html"><span>Siguiente →</span>30. Kant</a></nav>
 </main>
 <script>
 // Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
@@ -130,45 +302,8 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-// Se admite _cursiva_ dentro de **negrita** y a la inversa.
-const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
-function styled(node, value, plain = (target, text) => target.append(text)) {
-  let start = 0;
-  for (const match of value.matchAll(inlineFormat)) {
-    if (match.index > start) plain(node, value.slice(start, match.index));
-    const mark = document.createElement(match[1] ? 'strong' : 'em');
-    if (match[1]) styled(mark, match[1], plain);
-    else styled(mark, match[2] || match[3]);
-    node.append(mark);
-    start = match.index + match[0].length;
-  }
-  if (start < value.length) plain(node, value.slice(start));
-  return node;
-}
-function unstyled(value) {
-  return value.replace(inlineFormat, (_, bold, italic, nested) => unstyled(bold || italic || nested));
-}
-
-const {texto,ids,resumenes}={"texto":"## Biografía y obras\n\nMary Wollstonecraft nació en Londres en 1759 y fue la segunda de siete hermanos. Su padre era violento y malgastó la herencia familiar, así que creció en una casa cada vez más pobre. Solo uno de sus hermanos recibió una educación completa, y ella se formó en gran parte por su cuenta, gracias a sus lecturas y a la ayuda de algunos amigos.\n\nPara ganarse la vida ejerció los pocos trabajos que se consideraban adecuados para una mujer de su condición. Fue dama de compañía, maestra e institutriz, y abrió una escuela con dos de sus hermanas y su amiga Fanny Blood. Cuando la escuela fracasó, el editor Joseph Johnson le encargó traducciones y reseñas, y desde 1787 pudo vivir de su trabajo como escritora.\n\nEn 1790 defendió la Revolución francesa frente a las críticas de Edmund Burke, y dos años más tarde publicó la obra que la hizo célebre, la _Vindicación de los derechos de la mujer_. A finales de 1792 viajó a París, donde conoció de cerca la Revolución y tuvo una hija con el estadounidense Gilbert Imlay, que acabó abandonándola.\n\nDe vuelta en Londres, se casó en 1797 con el filósofo William Godwin. Murió ese mismo año, a los treinta y ocho, once días después de dar a luz a su segunda hija, Mary Shelley, que sería la autora de _Frankenstein_.\n\nEstas son sus obras principales:\n\n- _Reflexiones sobre la educación de las hijas_ (1787). Es su primer libro y trata de la formación de las niñas.\n\n- _Vindicación de los derechos del hombre_ (1790). Responde a Burke y rechaza los privilegios heredados.\n\n- _Vindicación de los derechos de la mujer_ (1792). Reclama para las mujeres la educación y los derechos que se reconocen a los varones.\n\n- _María o los agravios de la mujer_. Es una novela inacabada sobre la opresión de las mujeres en el matrimonio.\n## La razón y los derechos\n\nLos ilustrados afirmaban que todos los seres humanos tienen razón y que de ella proceden sus derechos. Sin embargo, casi todos consideraban natural que las mujeres quedaran fuera de la educación, de las profesiones y de la política. Wollstonecraft no rechaza la Ilustración, sino que le exige coherencia. A eso se refiere la palabra **vindicación**, que significa reclamar lo que a uno le pertenece.\n\n### Contra la tradición\n\nBurke había defendido las instituciones heredadas porque el tiempo demuestra su valor. Wollstonecraft le contesta que la antigüedad de una costumbre no la hace justa, ya que con ese argumento tampoco se habría podido abolir nunca el comercio de esclavos. Un derecho no se apoya en la historia, sino en la razón.\n\nLa misma crítica se aplica a la familia. Si se ha rechazado el derecho divino de los reyes, debe rechazarse igualmente el **derecho divino de los maridos** (_Vindicación de los derechos de la mujer_, cap. 3). Todo poder de una persona sobre otra tiene que justificarse con razones, sea cual sea el lugar en que se ejerza.\n\n### El argumento de la igualdad\n\nSu razonamiento principal tiene tres pasos:\n\n- Los seres humanos tienen derechos naturales porque poseen razón.\n\n- Las mujeres poseen razón, igual que los varones.\n\n- Por tanto, las mujeres tienen los mismos derechos naturales.\n\nQuien quiera excluirlas debe probar que carecen de razón, y mientras no lo haga estará actuando como un tirano. A este argumento añade otro de carácter religioso: Dios ha dado a hombres y mujeres un alma inmortal y la capacidad de perfeccionarla, y sería absurdo que hubiera creado a la mitad de la humanidad solo para agradar a la otra mitad.\n## Antropología\n\nSus adversarios podían responder que muchas mujeres de la época parecían superficiales y poco instruidas. Wollstonecraft admite el hecho, sobre todo en las clases acomodadas, pero niega que proceda de la naturaleza. Su causa es la **educación**.\n\n### Una feminidad aprendida\n\nDesde pequeñas, las niñas aprenden que su principal tarea es gustar a los hombres y conseguir un buen matrimonio. Se las anima a cuidar su aspecto, a mostrarse débiles y a obtener con astucia lo que no pueden pedir abiertamente, y se descuida, en cambio, la formación de su cuerpo y de su inteligencia. La mente acaba adaptándose a esas condiciones y se conforma con adornar su prisión, que es una «jaula dorada» (cap. 3).\n\nPara demostrarlo compara a las mujeres con los oficiales jóvenes del ejército. También ellos recibían una formación superficial, se preocupaban por la ropa y la galantería y obedecían sin preguntar, y por eso mostraban los mismos defectos. Si esos rasgos aparecen en varones educados de forma parecida, no pueden servir de prueba de una inferioridad natural de las mujeres.\n\nQuienes defienden esa inferioridad razonan, en realidad, en círculo, porque impiden a las mujeres desarrollar la razón y después presentan el resultado como una prueba de que no la tienen. Para conocer sus verdaderas capacidades habría que ofrecerles antes las mismas oportunidades.\n\nWollstonecraft reconoce que los varones suelen tener más fuerza física. De esa diferencia no se sigue, sin embargo, que sean superiores en inteligencia o en virtud, ni que tengan derecho a mandar.\n\n### La crítica a Rousseau\n\nRousseau había mostrado que la desigualdad entre los seres humanos es obra de la sociedad, y quería que Emilio aprendiera a juzgar por sí mismo. A Sofía, en cambio, la educaba para agradar a su marido y obedecerlo, como si en este caso la desigualdad fuera natural.\n\nWollstonecraft admira a Rousseau, y precisamente por eso le reprocha que no sea fiel a sus principios. También se aparta de él en otro punto, porque Rousseau pensaba que la civilización había corrompido al ser humano, mientras que ella confía en que el desarrollo de la razón pueda mejorarlo.\n\nRousseau advertía, además, que las mujeres perderían su poder sobre los hombres si se educaban como ellos. La respuesta de Wollstonecraft resume todo su pensamiento: «No quiero que tengan poder sobre los hombres, sino sobre sí mismas» (cap. 4).\n## Ética\n\nSi hombres y mujeres comparten la misma naturaleza racional, también debe ser la misma su moral. En el siglo XVIII se esperaban del varón el valor y la firmeza, y de la mujer, la dulzura y la obediencia. Wollstonecraft sostiene que la **virtud** no depende del sexo.\n\n### La virtud y la razón\n\nUna acción es virtuosa cuando comprendemos por qué es buena y la realizamos por decisión propia. Quien se limita a obedecer puede comportarse correctamente, pero no por ello es virtuoso. A las mujeres se les exigía, por tanto, algo contradictorio: debían ser buenas sin desarrollar la capacidad que permite serlo.\n\n### La independencia\n\nLa condición de toda virtud es la **independencia**, que consiste en poder guiarse por la propia razón sin estar sometido a la voluntad arbitraria de otro. La dependencia corrompe a las dos partes, porque quien está sometido aprende a engañar y a adular, y quien manda sin límites se vuelve caprichoso y tirano.\n\nPor esta razón critica también la galantería. Las atenciones que reciben las mujeres parecen un privilegio, pero ocultan que se las trata como a menores de edad en todo lo importante.\n\n### El matrimonio\n\nWollstonecraft no rechaza el matrimonio, aunque cree que debe cambiar. La pasión es pasajera por naturaleza, y una unión basada solo en ella termina en indiferencia o en celos. Propone como fundamento la **amistad** entre dos personas iguales, que se apoya en el respeto y crece con el tiempo.\n## Educación\n\nSi una mala educación ha causado el problema, una educación distinta tiene que formar parte de la solución. En el capítulo 12 de la _Vindicación_ propone un sistema nacional de enseñanza con estas características:\n\n- **Pública.** La establece el Estado, y entre los cinco y los nueve años es gratuita y reúne a ricos y pobres.\n\n- **Mixta.** Niños y niñas estudian y juegan juntos, y aprenden así a tratarse como iguales.\n\n- **Diurna.** Los alumnos vuelven a casa cada día, de modo que la escuela no los separa de la familia.\n\n- **Completa.** Incluye el ejercicio físico, las ciencias y las humanidades, y sobre todo el hábito de pensar por uno mismo.\n\nSu finalidad no es adquirir adornos para lucirse en sociedad, sino fortalecer el cuerpo y la mente para alcanzar la independencia.\n\nLa propuesta era muy avanzada, pero conserva algunas desigualdades de su tiempo. A partir de los nueve años, quienes fueran a trabajar en un oficio recibirían una enseñanza distinta de la de los alumnos con más capacidad o más recursos. Las niñas del primer grupo dedicarían además las tardes a la costura y a otras labores.\n## Política\n\nLa educación no basta si las leyes y la economía obligan a las mujeres a depender de un marido. Una mujer sin medios para vivir tiene que casarse, y Wollstonecraft llega a llamar «prostitución legal» al matrimonio contraído solo por necesidad (cap. 9). La igualdad exige, por ello, tres reformas:\n\n- **Independencia económica.** Las mujeres deben poder ejercer profesiones como la medicina, dirigir una granja o llevar un comercio.\n\n- **Reconocimiento legal.** En Inglaterra, la personalidad jurídica de la mujer casada quedaba absorbida por la de su marido. Wollstonecraft exige que tenga una existencia propia ante la ley, tanto casada como soltera.\n\n- **Participación política.** Plantea que las mujeres tengan representantes, en lugar de ser gobernadas sin ninguna voz en las decisiones. Sabe que la idea puede provocar risas, y anuncia que la desarrollará más adelante, pero no llegó a hacerlo.\n\nLa familia y el Estado están relacionados. Una casa en la que uno manda y otra obedece no puede formar ciudadanos libres, y por eso sostiene que las mujeres independientes serán también mejores madres y ciudadanas.\n\nSu crítica alcanza a todas las formas de poder arbitrario. Se opone a la esclavitud, a los títulos hereditarios y a los ejércitos permanentes, porque en todos esos casos unas personas quedan sometidas a la voluntad de otras.\n## Valoración e influencia\n\nWollstonecraft es una de las fundadoras del **feminismo**, el movimiento que defiende la igualdad de derechos entre mujeres y hombres. Su aportación principal consiste en haber mostrado que lo que se presenta como natural puede ser el resultado de la educación y de la dependencia.\n\nDespués de su muerte, Godwin publicó una biografía en la que contaba con sinceridad sus relaciones amorosas. El escándalo perjudicó durante mucho tiempo su reputación, y se habló más de su vida que de sus ideas. El movimiento sufragista y el feminismo del siglo XX volvieron a leerla.\n\nSe le han señalado varios límites:\n\n- **La clase social.** Se dirige sobre todo a las mujeres de clase media, y su plan de estudios separa a los alumnos según su futuro.\n\n- **El modelo de ser humano.** Algunas filósofas consideran que propone como ideal unas cualidades asociadas tradicionalmente a los varones y que concede poco valor a los sentimientos.\n\n- **La justificación de los derechos.** A veces los defiende por sus ventajas para la familia, cuando su propio argumento muestra que pertenecen a las mujeres por ser racionales.\n\nLa comparación con otros autores ayuda a situarla:\n\n- **Rousseau.** Ambos relacionan la desigualdad con la sociedad y confían en la educación, pero Rousseau excluye a las mujeres de la libertad que defiende.\n\n- **Kant.** Definió la Ilustración como la salida de la minoría de edad, y negó a las mujeres la ciudadanía activa. Wollstonecraft exige que nadie quede fuera de ese ideal.\n\n- **Olympe de Gouges.** En su _Declaración de los derechos de la mujer y de la ciudadana_, de 1791, reclama ante todo derechos políticos. Wollstonecraft insiste más en la educación que permite ejercerlos.\n\n- **Simone de Beauvoir.** Sostendrá también que la feminidad se aprende, y ampliará el análisis al trabajo, a los mitos y al conjunto de la situación de las mujeres.","ids":["apartado-0","apartado-1","apartado-2","apartado-3","apartado-4","apartado-5","apartado-6"],"resumenes":["Wollstonecraft nació en Londres en 1759, se formó por su cuenta y logró vivir de la escritura. En la _Vindicación de los derechos de la mujer_, de 1792, exigió que los principios de la Ilustración se aplicaran también a las mujeres.","Los derechos se fundan en la razón, que es común a mujeres y hombres. La tradición no justifica el poder de los maridos, del mismo modo que no justificaba el poder absoluto de los reyes.","Los defectos que se atribuyen a las mujeres proceden de su educación y no de su naturaleza. Wollstonecraft reprocha a Rousseau que reserve a los varones la educación para la libertad y prepare a las mujeres para obedecer.","La virtud es la misma para todos los seres racionales y exige actuar por convicción propia. Sin independencia no hay virtud, y por eso la sumisión de las mujeres perjudica tanto a quien obedece como a quien manda.","Wollstonecraft propone una enseñanza nacional, pública y mixta que forme personas independientes. Su proyecto es gratuito y común hasta los nueve años, y mantiene después diferencias según la clase social y el sexo.","La igualdad necesita independencia económica, reconocimiento legal y participación política. La dominación en la familia es tan injusta como la del Estado, y una sociedad de ciudadanos libres no puede apoyarse en la obediencia de las mujeres.","Wollstonecraft aplicó los principios ilustrados a quienes habían quedado excluidas de ellos. Su idea de que la feminidad se aprende anticipa a Beauvoir, aunque su propuesta conserva diferencias de clase propias de su tiempo."]};
-function add(parent,tag,value){
- const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
-}
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
- const [titulo,...lineas]=bloque.trim().split('\n');
- const s=add(lectura,'section','');s.id=ids[i];
- const n=i+1;
- add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'h2',n+'. '+titulo);
- for(const l of lineas){
-  if(l.startsWith('- ')){
-   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
-   add(ul,'li',l.slice(2));
-  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
-  else if(l.trim())add(s,'p',l);
- }
- const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
-});
+if(lectura){
 function actualizar(){
  let i=0;
  Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
@@ -184,4 +319,42 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

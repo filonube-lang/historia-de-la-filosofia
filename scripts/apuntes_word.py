@@ -87,7 +87,8 @@ def texto(valor, negrita=False, cursiva=False):
 
 
 def parrafo(valor, clase="Normal", salto=False, destino=None, enlace=None, unir=False, entero=False):
-    contenido = texto(valor)
+    # El resaltado verde es solo para la web: aquí queda el texto sin marcas.
+    contenido = texto(re.sub(r"==([^=\n]+)==", r"\1", valor))
     if enlace:
         contenido = f'<w:hyperlink w:anchor="Tema{enlace}">{contenido}</w:hyperlink>'
     if destino:
@@ -171,6 +172,8 @@ def exportar_autor(ruta, nombre, pregunta, apartados):
         cuerpo.append(parrafo(pregunta, unir=True))
     for apartado in apartados:
         for linea in apartado.splitlines():
+            if linea.strip().startswith(":::"):
+                continue
             if linea.startswith("## "):
                 cuerpo.append(parrafo(linea[3:], "Heading2"))
             elif linea.startswith("### "):

@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Friedrich Nietzsche: biografía, pensamiento e influencia.">
-<title>Friedrich Nietzsche · Historia de la Filosofía</title>
+
+<meta name="description" content="Friedrich Nietzsche · Manual de Historia de la filosofía">
+<title>Friedrich Nietzsche · Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Friedrich Nietzsche · Historia de la Filosofía">
-<meta property="og:description" content="Friedrich Nietzsche: biografía, pensamiento e influencia.">
+<meta property="og:title" content="Friedrich Nietzsche · Historia de la filosofía">
+<meta property="og:description" content="Friedrich Nietzsche · Manual de Historia de la filosofía">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/nietzsche.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
 <meta property="og:image:width" content="1200">
@@ -41,16 +42,22 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
-small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:32%}
+.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+.retratos span{grid-template:100% / 100%}
 small{letter-spacing:.09em;text-transform:uppercase}
-h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
-.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.hero>div:last-child{min-width:0}
+h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
 aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
@@ -60,25 +67,61 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
  .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
- .hero img{max-width:146px}
- .hero>div{min-width:0;overflow-wrap:anywhere}
+ .retratos{flex-basis:min(22%,146px)}
+ .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -95,19 +138,176 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links"><a class="action" href="apuntes.html">Apuntes</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><img src="data:image/webp;base64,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" alt="Retrato de Friedrich Nietzsche"><div><small>Capítulo 37 · IV. Filosofía contemporánea</small><h1>Friedrich Nietzsche</h1><span class="fechas">1844–1900</span></div></div>
-<div class="layout"><aside>
-<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
-<small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-11">11 · Filosofía de la sospecha</a>
-<a class="word" href="word/nietzsche.docx" download>Descargar en Word ↓</a></aside>
-<article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="karl-marx.html"><span>← Anterior</span>36. Karl Marx</a><a rel="next" href="capitulo-38.html"><span>Siguiente →</span>38. Freud y la sospecha</a></nav>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">37. Friedrich Nietzsche</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/nietzsche.webp" alt="Friedrich Nietzsche"></span></div><div><small>Capítulo 37 · IV. Filosofía contemporánea</small><h1>Friedrich Nietzsche</h1><span class="fechas">1844–1900</span></div></div>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · El punto de partida: la vida y la tragedia griega</a><a href="#apartado-2">3 · La crítica de la metafísica</a><a href="#apartado-3">4 · El conocimiento</a><a href="#apartado-4">5 · La crítica de la moral</a><a href="#apartado-5">6 · La muerte de Dios y el nihilismo</a><a href="#apartado-6">7 · La afirmación de la vida</a><a href="#apartado-7">8 · Valoración e influencia</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-11">11 · Filosofía de la sospecha</a><a class="word" href="word/nietzsche.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
+<p>Friedrich Nietzsche nació en 1844 en Röcken, un pueblo de Prusia cercano a Leipzig. Su padre, que era pastor luterano, murió cuando él tenía cuatro años, y creció en Naumburgo con su madre, su hermana Elisabeth, su abuela y dos tías. Estudió filología clásica, es decir, la lengua y la literatura de Grecia y Roma, y con solo veinticuatro años obtuvo un puesto de profesor en la Universidad de Basilea, en Suiza.</p>
+<p>En su juventud influyeron en él dos figuras. Del filósofo Arthur Schopenhauer tomó la idea de que la realidad no es racional, sino una voluntad ciega que nos condena a desear y a sufrir. El músico Richard Wagner, de quien fue amigo, le hizo confiar en que el arte podía renovar la cultura europea. Más tarde se apartó de los dos, porque vio en ellos signos de cansancio ante la vida.</p>
+<p>La mala salud lo obligó a dejar la enseñanza en 1879. Durante los diez años siguientes vivió de una pensión, casi siempre solo, en pueblos y ciudades de Suiza, Italia y Francia, y escribió la mayor parte de su obra. En enero de 1889 sufrió en Turín un hundimiento mental del que no se recuperó. Lo cuidaron primero su madre y después su hermana, en cuya casa de Weimar murió en 1900.</p>
+<p>Estas son sus obras principales:</p>
+<ul>
+<li><em>El nacimiento de la tragedia</em> (1872). Estudia la cultura griega y el origen de la decadencia de Occidente.</li>
+</ul>
+<ul>
+<li><em>La gaya ciencia</em> (1882). Anuncia la muerte de Dios y presenta la idea del eterno retorno.</li>
+</ul>
+<ul>
+<li><em>Así habló Zaratustra</em> (1883-1885). Expone con un lenguaje poético la doctrina del superhombre.</li>
+</ul>
+<ul>
+<li><em>Más allá del bien y del mal</em> (1886). Critica a los filósofos anteriores y la moral de su tiempo.</li>
+</ul>
+<ul>
+<li><em>La genealogía de la moral</em> (1887). Investiga el origen de los valores morales.</li>
+</ul>
+<ul>
+<li><em>El crepúsculo de los ídolos</em> (escrita en 1888). Resume su crítica de la metafísica y de la moral.</li>
+</ul>
+<p>Muchos de estos libros están formados por <strong>aforismos</strong>, textos breves que presentan una idea sin desarrollarla del todo. Nietzsche los prefiere al tratado porque desconfía de los sistemas que pretenden explicarlo todo.</p>
+<details><summary>Biografía y obras</summary><p>Nietzsche nació en Prusia en 1844 y fue profesor de filología en Basilea hasta que la enfermedad lo apartó de la enseñanza. Escribió casi toda su obra en soledad, antes de perder la razón en 1889.</p></details>
+</section>
+<section id="apartado-1"><h2>2. El punto de partida: la vida y la tragedia griega</h2>
+<p>En la segunda mitad del siglo XIX, Europa confiaba en la ciencia y en el progreso. Nietzsche piensa, por el contrario, que su cultura está enferma, porque lleva siglos despreciando el cuerpo, los instintos y las pasiones. Su filosofía es un <strong>vitalismo</strong>, porque considera la vida como la realidad fundamental y como el criterio para juzgar las ideas y los valores. De cada uno de ellos pregunta si fortalece la vida o la debilita.</p>
+<h3>Lo apolíneo y lo dionisíaco</h3>
+<p>Para averiguar cuándo empezó la enfermedad se dirige a Grecia. En <em>El nacimiento de la tragedia</em> distingue dos impulsos que actúan en el arte y en la cultura:</p>
+<ul>
+<li><strong>Lo apolíneo.</strong> Toma su nombre de Apolo, dios de la luz. Representa la forma, la medida, el orden y la individualidad.</li>
+</ul>
+<ul>
+<li><strong>Lo dionisíaco.</strong> Toma su nombre de Dioniso, dios del vino. Representa la música, la embriaguez, el exceso y la unión con el conjunto de la vida.</li>
+</ul>
+<p>La tragedia de Esquilo y de Sófocles los reunía. El coro expresaba con su música el sufrimiento de la existencia, y los personajes y la acción le daban una forma que podía contemplarse. Gracias a esa unión, los griegos miraban de frente el dolor sin renunciar por ello a la vida.</p>
+<h3>Sócrates y el comienzo de la decadencia</h3>
+<p>El equilibrio se rompió con Eurípides, que quiso que todo lo que ocurría en escena pudiera comprenderse racionalmente. Nietzsche ve en él la influencia de Sócrates, para quien basta conocer el bien para ser virtuoso y feliz. Al imponerse esa confianza en la razón, los instintos se volvieron sospechosos.</p>
+<p>No se trata, por tanto, de una victoria de Apolo sobre Dioniso, porque la tragedia necesitaba a ambos. Lo que triunfa es un tercer elemento, el racionalismo, que Platón convertirá en una teoría sobre la realidad.</p>
+<details><summary>El punto de partida: la vida y la tragedia griega</summary><p>La vida es para Nietzsche el criterio de todos los valores. La tragedia griega supo afirmarla al unir lo apolíneo y lo dionisíaco, y la decadencia de Occidente empezó cuando Sócrates sometió los instintos a la razón.</p></details>
+</section>
+<section id="apartado-2"><h2>3. La crítica de la metafísica</h2>
+<p>Platón había dividido la realidad en dos mundos: el verdadero era el de las Ideas, eterno e inmutable, mientras que el mundo de los sentidos, en el que todo nace y muere, quedaba reducido a una copia imperfecta. Nietzsche considera que este <strong>dualismo</strong> es el gran error de la filosofía.</p>
+<p>El llamado mundo verdadero es una invención. Solo existe la realidad que muestran los sentidos, y esa realidad es <strong>devenir</strong>, un cambio continuo sin nada permanente por debajo. Por eso elogia a Heráclito, aunque le reprocha que también desconfiara de los sentidos.</p>
+<p>La invención tiene una causa psicológica. El cambio, el dolor y la muerte nos asustan, y nos tranquiliza imaginar otra realidad donde no existan. Quien inventa ese mundo está juzgando este, porque lo considera insuficiente. Por eso, detrás de la metafísica hay un rechazo de la vida.</p>
+<p>Influye además el lenguaje. Como decimos «yo pienso» o «el rayo brilla», creemos que detrás de cada acción hay una cosa estable que la realiza, y trasladamos a la realidad lo que solo es una regla de la gramática. En <em>El crepúsculo de los ídolos</em> llega a decir que no nos libraremos de Dios mientras sigamos creyendo en la gramática.</p>
+<p>El dualismo sobrevivió a Platón. El cristianismo, que Nietzsche llama «platonismo para el pueblo» (<em>Más allá del bien y del mal</em>, prólogo), puso el cielo en el lugar de las Ideas. Kant volvió a dividir la realidad al distinguir entre el fenómeno, que podemos conocer, y la cosa en sí, que queda fuera de nuestro alcance.</p>
+<details><summary>La crítica de la metafísica</summary><p>La metafísica inventa un mundo verdadero para huir del devenir, y al hacerlo desprecia el único que existe. El cristianismo y Kant mantienen, con otras palabras, la división que Platón había establecido.</p></details>
+</section>
+<section id="apartado-3"><h2>4. El conocimiento</h2>
+<p>Si la realidad cambia sin cesar, los conceptos no pueden reflejarla tal como es. La tradición había definido la verdad como la correspondencia entre el pensamiento y las cosas, y Nietzsche pone en duda que esa correspondencia sea posible.</p>
+<h3>Los conceptos como metáforas</h3>
+<p>Un concepto se forma cuando pasamos por alto las diferencias entre las cosas. No hay dos hojas iguales, pero usamos la misma palabra para todas y acabamos por creer que existe una hoja perfecta de la que las demás son copias.</p>
+<p>El lenguaje es, en su origen, una creación de <strong>metáforas</strong>. Una experiencia se convierte en imagen, la imagen en sonido y el sonido en concepto, sin que ninguno de estos pasos sea una copia del anterior. Las verdades son «ilusiones de las que se ha olvidado que lo son» (<em>Sobre verdad y mentira en sentido extramoral</em>), metáforas gastadas por el uso.</p>
+<p>Esto no significa que los conceptos sean inútiles. Los necesitamos para orientarnos, comunicarnos y vivir en sociedad. El error aparece cuando una simplificación útil se toma por una verdad absoluta, y en él caen también los científicos que creen limitarse a describir hechos sin interpretarlos.</p>
+<h3>El perspectivismo</h3>
+<p>El <strong>perspectivismo</strong> es la tesis de que todo conocimiento se realiza desde una perspectiva, que depende de nuestros instintos, necesidades y forma de vida. Un conocimiento desde ningún lugar sería tan absurdo como un ojo que no mirase en ninguna dirección.</p>
+<p>De aquí no se sigue que todas las opiniones valgan lo mismo. En <em>La genealogía de la moral</em>, Nietzsche sostiene que comprendemos mejor un asunto cuantos más ojos utilizamos para verlo. Unas perspectivas son, por ello, más amplias que otras, y pueden compararse también según favorezcan o debiliten la vida.</p>
+<details><summary>El conocimiento</summary><p>Los conceptos son metáforas útiles que hemos tomado por verdades absolutas. Todo conocimiento depende de una perspectiva, aunque no todas valen igual, ya que unas son más amplias y favorecen la vida más que otras.</p></details>
+</section>
+<section id="apartado-4"><h2>5. La crítica de la moral</h2>
+<p>También los valores morales se han presentado como verdades eternas. Los filósofos anteriores habían tratado de fundamentarlos, pero ninguno se había preguntado, según Nietzsche, cuál es el valor de esos valores.</p>
+<p>Para responder utiliza la <strong>genealogía</strong>, el método que investiga el origen histórico y psicológico de los valores. Busca quién los creó, en qué circunstancias y para qué, y se ayuda del estudio de las palabras y de su cambio de significado.</p>
+<h3>La moral de señores y la moral de esclavos</h3>
+<p>La genealogía descubre dos formas opuestas de valorar:</p>
+<ul>
+<li><strong>Moral de señores.</strong> Nace de quienes se sienten fuertes. Llaman bueno a lo que encuentran en sí mismos, como la nobleza, el valor y la fuerza, y malo a lo vulgar y débil. Es la moral de los héroes de Homero.</li>
+</ul>
+<ul>
+<li><strong>Moral de esclavos.</strong> Nace de quienes padecen el poder de los fuertes. Llaman malvado al poderoso y, por contraste, bueno al humilde, al paciente y al que sufre.</li>
+</ul>
+<p>La primera comienza por una afirmación y la segunda por una negación. Su origen es el <strong>resentimiento</strong>, el odio de quien no puede vengarse con actos y lo hace mediante los valores. Nietzsche lo explica con una comparación: los corderos consideran malvadas a las aves de presa y se creen buenos por no ser como ellas, y así presentan como un mérito lo que es incapacidad.</p>
+<p>Esta inversión comenzó, a su juicio, con el judaísmo y triunfó con el cristianismo, que convirtió en virtudes la humildad, la obediencia y la compasión, y en pecados el orgullo y los instintos.</p>
+<h3>La mala conciencia</h3>
+<p>El ser humano no solo condena a otros, sino que se atormenta a sí mismo. Cuando empezó a vivir en sociedades organizadas dejó de poder descargar hacia fuera algunos de sus impulsos, como la agresividad, y los volvió contra sí. Ese es el origen de la <strong>mala conciencia</strong>, muy anterior al cristianismo. La religión la hizo después más dolorosa al interpretarla como una culpa ante Dios que nunca puede pagarse del todo.</p>
+<h3>La moral del rebaño</h3>
+<p>Nietzsche cree que la moral de esclavos sigue dominando Europa, incluso entre quienes ya no son creyentes. La democracia y el socialismo son para él herederos del cristianismo, porque defienden la igualdad y desconfían de quien destaca. A este modo de valorar, que prefiere la seguridad y la semejanza a la grandeza, lo llama moral del <strong>rebaño</strong>.</p>
+<details><summary>La crítica de la moral</summary><p>La genealogía muestra que los valores tienen una historia. La moral de señores afirma la propia fuerza, mientras que la de esclavos nace del resentimiento y se ha impuesto en Europa a través del cristianismo y de las ideas igualitarias.</p></details>
+</section>
+<section id="apartado-5"><h2>6. La muerte de Dios y el nihilismo</h2>
+<p>Los valores de Occidente se apoyaban en la fe en Dios, y Nietzsche advierte que esa fe está desapareciendo. En <em>La gaya ciencia</em> (§ 125), un hombre loco busca a Dios en la plaza con una linterna encendida en pleno día y termina por anunciar: «¡Dios ha muerto! ¡Dios sigue muerto! ¡Y nosotros lo hemos matado!». Quienes se ríen de él tampoco creen en Dios, pero no comprenden lo que han perdido.</p>
+<p>La <strong>muerte de Dios</strong> no es un argumento contra su existencia, sino un diagnóstico sobre la cultura europea, en la que Dios ha dejado de servir de fundamento a la verdad, a la moral y al sentido de la vida. La ciencia y la crítica ilustrada han hecho increíble esa creencia y, sin embargo, se pretende conservar los valores que dependían de ella.</p>
+<h3>El nihilismo</h3>
+<p>La consecuencia es el <strong>nihilismo</strong>, la situación en que los valores supremos pierden su valor y nada parece tener sentido. Había comenzado, en realidad, mucho antes, porque situar lo valioso en otro mundo ya era una forma de negar el valor de este. Al desaparecer ese otro mundo, no queda nada.</p>
+<p>Caben dos respuestas:</p>
+<ul>
+<li><strong>Nihilismo pasivo.</strong> Es el de quien se resigna y busca solo no sufrir. Se parece a él el «último hombre» de <em>Así habló Zaratustra</em>, que se conforma con una vida cómoda y ya no aspira a nada.</li>
+</ul>
+<ul>
+<li><strong>Nihilismo activo.</strong> Es el de quien destruye los valores agotados y prepara así el camino a otros nuevos.</li>
+</ul>
+<p>El nihilismo es, por tanto, un peligro y una oportunidad. Nietzsche no quiere quedarse en él, sino superarlo.</p>
+<details><summary>La muerte de Dios y el nihilismo</summary><p>La muerte de Dios significa que los valores occidentales han perdido su fundamento. El nihilismo que resulta de ella puede conducir a la resignación, pero también ofrece la ocasión de crear valores nuevos.</p></details>
+</section>
+<section id="apartado-6"><h2>7. La afirmación de la vida</h2>
+<p>Destruir los viejos valores solo es la mitad de la tarea. La otra mitad consiste en encontrar una forma de vivir que no necesite otro mundo para tener sentido, y a ella se refieren los conceptos más conocidos de Nietzsche.</p>
+<h3>La voluntad de poder</h3>
+<p>Los seres vivos no buscan solo conservarse, como suele creerse, sino que quieren crecer, vencer resistencias y dar forma a lo que los rodea, y a ese impulso lo llama Nietzsche <strong>voluntad de poder</strong>. Schopenhauer había hablado también de una voluntad que lo mueve todo, pero proponía apagarla para dejar de sufrir, mientras que Nietzsche propone afirmarla.</p>
+<p>No equivale al simple deseo de dominar a otros. Una de sus formas más altas es el dominio de uno mismo, y otra, la creación del artista. Tampoco sería fiel a los textos presentarla como algo inofensivo, porque Nietzsche incluye en ella la lucha y la jerarquía. Los especialistas discuten si se trata de una teoría sobre toda la realidad o solo sobre la vida y la psicología.</p>
+<p>Con este criterio propone una <strong>transvaloración de los valores</strong>. Hay que revisar todo lo que se ha considerado bueno y malo, y dar valor a lo que hace crecer la vida.</p>
+<h3>El superhombre</h3>
+<p>Quien crea esos nuevos valores es el <strong>superhombre</strong> (<em>Übermensch</em>). Ha aceptado la muerte de Dios, no espera recompensas en otra vida y permanece «fiel a la tierra». No es una raza superior ni un ser con poderes extraordinarios, sino una meta que todavía no se ha alcanzado. El ser humano actual es solo «un puente y no una meta» (<em>Así habló Zaratustra</em>, prólogo, 4).</p>
+<p>El camino hacia él se describe con tres transformaciones del espíritu:</p>
+<ul>
+<li><strong>El camello</strong> carga con los deberes que otros le han impuesto. Representa la obediencia a la moral tradicional.</li>
+</ul>
+<ul>
+<li><strong>El león</strong> se rebela y sustituye el «tú debes» por el «yo quiero». Conquista su libertad, pero todavía no crea nada con ella.</li>
+</ul>
+<ul>
+<li><strong>El niño</strong> juega, olvida y vuelve a empezar. Como no actúa contra nadie, es capaz de crear valores.</li>
+</ul>
+<p>El paso del león al niño es el más importante. Decir que no a un mandato nos libera de él, pero no nos indica qué queremos hacer con esa libertad.</p>
+<h3>El eterno retorno</h3>
+<p>El <strong>eterno retorno</strong> es la idea de que todo lo que ocurre se repetirá infinitas veces y exactamente igual. Nietzsche la presenta en <em>La gaya ciencia</em> (§ 341) con una suposición. Un demonio nos anuncia que tendremos que vivir de nuevo nuestra vida, con cada dolor y cada alegría, sin nada distinto, y pregunta si lo maldeciríamos o lo recibiríamos como una buena noticia.</p>
+<p>En algunas notas exploró esta idea como una teoría sobre el universo, pero en sus libros funciona sobre todo como una prueba. Solo quien ama su vida puede desear que se repita. El eterno retorno se opone, además, al tiempo lineal del cristianismo, que espera al final de la historia una salvación que dé sentido a lo anterior. En él, en cambio, cada momento vale por sí mismo.</p>
+<p>A esa aceptación completa la llama <strong><em>amor fati</em></strong>, amor al destino. No es una resignación ante lo inevitable, sino la capacidad de querer la propia vida tal como ha sido, con sus sufrimientos.</p>
+<details><summary>La afirmación de la vida</summary><p>La vida es voluntad de poder, un impulso a crecer y a crear. El superhombre crea valores sin apoyarse en otro mundo, y muestra que ama la vida cuando es capaz de querer su eterno retorno.</p></details>
+</section>
+<section id="apartado-7"><h2>8. Valoración e influencia</h2>
+<p>Paul Ricoeur incluyó a Nietzsche, junto con Marx y Freud, entre los <strong>maestros de la sospecha</strong>, porque enseñó a buscar lo que se oculta bajo los valores más respetados. Después de él resulta difícil defender una moral sin preguntarse de dónde procede.</p>
+<h3>El uso político de su obra</h3>
+<p>Mientras estuvo enfermo, su hermana Elisabeth se hizo con el control de sus escritos. Era nacionalista y antisemita, y promovió la publicación de <em>La voluntad de poder</em>, una selección de notas que Nietzsche no había preparado como libro. Más tarde los nazis lo presentaron como un precursor.</p>
+<p>Él había criticado con dureza el nacionalismo alemán y a los antisemitas de su tiempo. Esto no elimina todos los problemas, pues hay en su obra expresiones ofensivas sobre los judíos y las mujeres, además de un rechazo claro de la igualdad.</p>
+<h3>Las críticas</h3>
+<ul>
+<li><strong>La compasión.</strong> Puede dudarse de que proceda siempre del resentimiento. También el fuerte es capaz de ayudar a otro sin despreciar la vida.</li>
+</ul>
+<ul>
+<li><strong>La igualdad.</strong> Que un valor tenga un origen dudoso no demuestra que sea falso. La igualdad de derechos puede defenderse con razones, aunque la historia de esa idea sea la que cuenta Nietzsche.</li>
+</ul>
+<ul>
+<li><strong>La creación de valores.</strong> Si cada uno crea los suyos, falta un criterio para condenar a quien decide hacer daño.</li>
+</ul>
+<ul>
+<li><strong>La verdad.</strong> Si todo conocimiento es una perspectiva, hay que explicar qué valor tiene la teoría del propio Nietzsche.</li>
+</ul>
+<h3>Comparación con otros autores</h3>
+<ul>
+<li><strong>Platón.</strong> Defiende que el mundo verdadero es el inteligible. Para Nietzsche solo existe el mundo cambiante de los sentidos.</li>
+</ul>
+<ul>
+<li><strong>Kant.</strong> Funda la moral en una ley universal de la razón. Nietzsche ve en ella un resto del cristianismo.</li>
+</ul>
+<ul>
+<li><strong>Marx.</strong> Ambos sospechan de la moral y de la religión. Marx las explica por los intereses de clase y busca una sociedad igualitaria, mientras que Nietzsche las explica por los instintos y considera la igualdad un síntoma de decadencia.</li>
+</ul>
+<p>Su influencia ha sido muy amplia. El existencialismo heredó el problema de vivir en un mundo sin un sentido dado, Michel Foucault adoptó el método genealógico, y el pensamiento posmoderno comparte su desconfianza hacia las verdades absolutas.</p>
+<details><summary>Valoración e influencia</summary><p>Nietzsche mostró que los valores tienen un origen humano y que pueden revisarse. Su crítica no justifica el uso que el nazismo hizo de él, aunque su rechazo de la igualdad y su idea de crear valores siguen siendo discutibles.</p></details>
+</section></article></div>
+<nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="karl-marx.html"><span>← Anterior</span>36. Karl Marx</a><a rel="next" href="capitulo-38.html"><span>Siguiente →</span>38. Freud y la sospecha</a></nav>
 </main>
 <script>
 // Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
@@ -129,45 +329,8 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-// Se admite _cursiva_ dentro de **negrita** y a la inversa.
-const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
-function styled(node, value, plain = (target, text) => target.append(text)) {
-  let start = 0;
-  for (const match of value.matchAll(inlineFormat)) {
-    if (match.index > start) plain(node, value.slice(start, match.index));
-    const mark = document.createElement(match[1] ? 'strong' : 'em');
-    if (match[1]) styled(mark, match[1], plain);
-    else styled(mark, match[2] || match[3]);
-    node.append(mark);
-    start = match.index + match[0].length;
-  }
-  if (start < value.length) plain(node, value.slice(start));
-  return node;
-}
-function unstyled(value) {
-  return value.replace(inlineFormat, (_, bold, italic, nested) => unstyled(bold || italic || nested));
-}
-
-const {texto,ids,resumenes}={"texto":"## Biografía y obras\n\nFriedrich Nietzsche nació en 1844 en Röcken, un pueblo de Prusia cercano a Leipzig. Su padre, que era pastor luterano, murió cuando él tenía cuatro años, y creció en Naumburgo con su madre, su hermana Elisabeth, su abuela y dos tías. Estudió filología clásica, es decir, la lengua y la literatura de Grecia y Roma, y con solo veinticuatro años obtuvo un puesto de profesor en la Universidad de Basilea, en Suiza.\n\nEn su juventud influyeron en él dos figuras. Del filósofo Arthur Schopenhauer tomó la idea de que la realidad no es racional, sino una voluntad ciega que nos condena a desear y a sufrir. El músico Richard Wagner, de quien fue amigo, le hizo confiar en que el arte podía renovar la cultura europea. Más tarde se apartó de los dos, porque vio en ellos signos de cansancio ante la vida.\n\nLa mala salud lo obligó a dejar la enseñanza en 1879. Durante los diez años siguientes vivió de una pensión, casi siempre solo, en pueblos y ciudades de Suiza, Italia y Francia, y escribió la mayor parte de su obra. En enero de 1889 sufrió en Turín un hundimiento mental del que no se recuperó. Lo cuidaron primero su madre y después su hermana, en cuya casa de Weimar murió en 1900.\n\nEstas son sus obras principales:\n\n- _El nacimiento de la tragedia_ (1872). Estudia la cultura griega y el origen de la decadencia de Occidente.\n\n- _La gaya ciencia_ (1882). Anuncia la muerte de Dios y presenta la idea del eterno retorno.\n\n- _Así habló Zaratustra_ (1883-1885). Expone con un lenguaje poético la doctrina del superhombre.\n\n- _Más allá del bien y del mal_ (1886). Critica a los filósofos anteriores y la moral de su tiempo.\n\n- _La genealogía de la moral_ (1887). Investiga el origen de los valores morales.\n\n- _El crepúsculo de los ídolos_ (escrita en 1888). Resume su crítica de la metafísica y de la moral.\n\nMuchos de estos libros están formados por **aforismos**, textos breves que presentan una idea sin desarrollarla del todo. Nietzsche los prefiere al tratado porque desconfía de los sistemas que pretenden explicarlo todo.\n## El punto de partida: la vida y la tragedia griega\n\nEn la segunda mitad del siglo XIX, Europa confiaba en la ciencia y en el progreso. Nietzsche piensa, por el contrario, que su cultura está enferma, porque lleva siglos despreciando el cuerpo, los instintos y las pasiones. Su filosofía es un **vitalismo**, porque considera la vida como la realidad fundamental y como el criterio para juzgar las ideas y los valores. De cada uno de ellos pregunta si fortalece la vida o la debilita.\n\n### Lo apolíneo y lo dionisíaco\n\nPara averiguar cuándo empezó la enfermedad se dirige a Grecia. En _El nacimiento de la tragedia_ distingue dos impulsos que actúan en el arte y en la cultura:\n\n- **Lo apolíneo.** Toma su nombre de Apolo, dios de la luz. Representa la forma, la medida, el orden y la individualidad.\n\n- **Lo dionisíaco.** Toma su nombre de Dioniso, dios del vino. Representa la música, la embriaguez, el exceso y la unión con el conjunto de la vida.\n\nLa tragedia de Esquilo y de Sófocles los reunía. El coro expresaba con su música el sufrimiento de la existencia, y los personajes y la acción le daban una forma que podía contemplarse. Gracias a esa unión, los griegos miraban de frente el dolor sin renunciar por ello a la vida.\n\n### Sócrates y el comienzo de la decadencia\n\nEl equilibrio se rompió con Eurípides, que quiso que todo lo que ocurría en escena pudiera comprenderse racionalmente. Nietzsche ve en él la influencia de Sócrates, para quien basta conocer el bien para ser virtuoso y feliz. Al imponerse esa confianza en la razón, los instintos se volvieron sospechosos.\n\nNo se trata, por tanto, de una victoria de Apolo sobre Dioniso, porque la tragedia necesitaba a ambos. Lo que triunfa es un tercer elemento, el racionalismo, que Platón convertirá en una teoría sobre la realidad.\n## La crítica de la metafísica\n\nPlatón había dividido la realidad en dos mundos: el verdadero era el de las Ideas, eterno e inmutable, mientras que el mundo de los sentidos, en el que todo nace y muere, quedaba reducido a una copia imperfecta. Nietzsche considera que este **dualismo** es el gran error de la filosofía.\n\nEl llamado mundo verdadero es una invención. Solo existe la realidad que muestran los sentidos, y esa realidad es **devenir**, un cambio continuo sin nada permanente por debajo. Por eso elogia a Heráclito, aunque le reprocha que también desconfiara de los sentidos.\n\nLa invención tiene una causa psicológica. El cambio, el dolor y la muerte nos asustan, y nos tranquiliza imaginar otra realidad donde no existan. Quien inventa ese mundo está juzgando este, porque lo considera insuficiente. Por eso, detrás de la metafísica hay un rechazo de la vida.\n\nInfluye además el lenguaje. Como decimos «yo pienso» o «el rayo brilla», creemos que detrás de cada acción hay una cosa estable que la realiza, y trasladamos a la realidad lo que solo es una regla de la gramática. En _El crepúsculo de los ídolos_ llega a decir que no nos libraremos de Dios mientras sigamos creyendo en la gramática.\n\nEl dualismo sobrevivió a Platón. El cristianismo, que Nietzsche llama «platonismo para el pueblo» (_Más allá del bien y del mal_, prólogo), puso el cielo en el lugar de las Ideas. Kant volvió a dividir la realidad al distinguir entre el fenómeno, que podemos conocer, y la cosa en sí, que queda fuera de nuestro alcance.\n## El conocimiento\n\nSi la realidad cambia sin cesar, los conceptos no pueden reflejarla tal como es. La tradición había definido la verdad como la correspondencia entre el pensamiento y las cosas, y Nietzsche pone en duda que esa correspondencia sea posible.\n\n### Los conceptos como metáforas\n\nUn concepto se forma cuando pasamos por alto las diferencias entre las cosas. No hay dos hojas iguales, pero usamos la misma palabra para todas y acabamos por creer que existe una hoja perfecta de la que las demás son copias.\n\nEl lenguaje es, en su origen, una creación de **metáforas**. Una experiencia se convierte en imagen, la imagen en sonido y el sonido en concepto, sin que ninguno de estos pasos sea una copia del anterior. Las verdades son «ilusiones de las que se ha olvidado que lo son» (_Sobre verdad y mentira en sentido extramoral_), metáforas gastadas por el uso.\n\nEsto no significa que los conceptos sean inútiles. Los necesitamos para orientarnos, comunicarnos y vivir en sociedad. El error aparece cuando una simplificación útil se toma por una verdad absoluta, y en él caen también los científicos que creen limitarse a describir hechos sin interpretarlos.\n\n### El perspectivismo\n\nEl **perspectivismo** es la tesis de que todo conocimiento se realiza desde una perspectiva, que depende de nuestros instintos, necesidades y forma de vida. Un conocimiento desde ningún lugar sería tan absurdo como un ojo que no mirase en ninguna dirección.\n\nDe aquí no se sigue que todas las opiniones valgan lo mismo. En _La genealogía de la moral_, Nietzsche sostiene que comprendemos mejor un asunto cuantos más ojos utilizamos para verlo. Unas perspectivas son, por ello, más amplias que otras, y pueden compararse también según favorezcan o debiliten la vida.\n## La crítica de la moral\n\nTambién los valores morales se han presentado como verdades eternas. Los filósofos anteriores habían tratado de fundamentarlos, pero ninguno se había preguntado, según Nietzsche, cuál es el valor de esos valores.\n\nPara responder utiliza la **genealogía**, el método que investiga el origen histórico y psicológico de los valores. Busca quién los creó, en qué circunstancias y para qué, y se ayuda del estudio de las palabras y de su cambio de significado.\n\n### La moral de señores y la moral de esclavos\n\nLa genealogía descubre dos formas opuestas de valorar:\n\n- **Moral de señores.** Nace de quienes se sienten fuertes. Llaman bueno a lo que encuentran en sí mismos, como la nobleza, el valor y la fuerza, y malo a lo vulgar y débil. Es la moral de los héroes de Homero.\n\n- **Moral de esclavos.** Nace de quienes padecen el poder de los fuertes. Llaman malvado al poderoso y, por contraste, bueno al humilde, al paciente y al que sufre.\n\nLa primera comienza por una afirmación y la segunda por una negación. Su origen es el **resentimiento**, el odio de quien no puede vengarse con actos y lo hace mediante los valores. Nietzsche lo explica con una comparación: los corderos consideran malvadas a las aves de presa y se creen buenos por no ser como ellas, y así presentan como un mérito lo que es incapacidad.\n\nEsta inversión comenzó, a su juicio, con el judaísmo y triunfó con el cristianismo, que convirtió en virtudes la humildad, la obediencia y la compasión, y en pecados el orgullo y los instintos.\n\n### La mala conciencia\n\nEl ser humano no solo condena a otros, sino que se atormenta a sí mismo. Cuando empezó a vivir en sociedades organizadas dejó de poder descargar hacia fuera algunos de sus impulsos, como la agresividad, y los volvió contra sí. Ese es el origen de la **mala conciencia**, muy anterior al cristianismo. La religión la hizo después más dolorosa al interpretarla como una culpa ante Dios que nunca puede pagarse del todo.\n\n### La moral del rebaño\n\nNietzsche cree que la moral de esclavos sigue dominando Europa, incluso entre quienes ya no son creyentes. La democracia y el socialismo son para él herederos del cristianismo, porque defienden la igualdad y desconfían de quien destaca. A este modo de valorar, que prefiere la seguridad y la semejanza a la grandeza, lo llama moral del **rebaño**.\n## La muerte de Dios y el nihilismo\n\nLos valores de Occidente se apoyaban en la fe en Dios, y Nietzsche advierte que esa fe está desapareciendo. En _La gaya ciencia_ (§ 125), un hombre loco busca a Dios en la plaza con una linterna encendida en pleno día y termina por anunciar: «¡Dios ha muerto! ¡Dios sigue muerto! ¡Y nosotros lo hemos matado!». Quienes se ríen de él tampoco creen en Dios, pero no comprenden lo que han perdido.\n\nLa **muerte de Dios** no es un argumento contra su existencia, sino un diagnóstico sobre la cultura europea, en la que Dios ha dejado de servir de fundamento a la verdad, a la moral y al sentido de la vida. La ciencia y la crítica ilustrada han hecho increíble esa creencia y, sin embargo, se pretende conservar los valores que dependían de ella.\n\n### El nihilismo\n\nLa consecuencia es el **nihilismo**, la situación en que los valores supremos pierden su valor y nada parece tener sentido. Había comenzado, en realidad, mucho antes, porque situar lo valioso en otro mundo ya era una forma de negar el valor de este. Al desaparecer ese otro mundo, no queda nada.\n\nCaben dos respuestas:\n\n- **Nihilismo pasivo.** Es el de quien se resigna y busca solo no sufrir. Se parece a él el «último hombre» de _Así habló Zaratustra_, que se conforma con una vida cómoda y ya no aspira a nada.\n\n- **Nihilismo activo.** Es el de quien destruye los valores agotados y prepara así el camino a otros nuevos.\n\nEl nihilismo es, por tanto, un peligro y una oportunidad. Nietzsche no quiere quedarse en él, sino superarlo.\n## La afirmación de la vida\n\nDestruir los viejos valores solo es la mitad de la tarea. La otra mitad consiste en encontrar una forma de vivir que no necesite otro mundo para tener sentido, y a ella se refieren los conceptos más conocidos de Nietzsche.\n\n### La voluntad de poder\n\nLos seres vivos no buscan solo conservarse, como suele creerse, sino que quieren crecer, vencer resistencias y dar forma a lo que los rodea, y a ese impulso lo llama Nietzsche **voluntad de poder**. Schopenhauer había hablado también de una voluntad que lo mueve todo, pero proponía apagarla para dejar de sufrir, mientras que Nietzsche propone afirmarla.\n\nNo equivale al simple deseo de dominar a otros. Una de sus formas más altas es el dominio de uno mismo, y otra, la creación del artista. Tampoco sería fiel a los textos presentarla como algo inofensivo, porque Nietzsche incluye en ella la lucha y la jerarquía. Los especialistas discuten si se trata de una teoría sobre toda la realidad o solo sobre la vida y la psicología.\n\nCon este criterio propone una **transvaloración de los valores**. Hay que revisar todo lo que se ha considerado bueno y malo, y dar valor a lo que hace crecer la vida.\n\n### El superhombre\n\nQuien crea esos nuevos valores es el **superhombre** (_Übermensch_). Ha aceptado la muerte de Dios, no espera recompensas en otra vida y permanece «fiel a la tierra». No es una raza superior ni un ser con poderes extraordinarios, sino una meta que todavía no se ha alcanzado. El ser humano actual es solo «un puente y no una meta» (_Así habló Zaratustra_, prólogo, 4).\n\nEl camino hacia él se describe con tres transformaciones del espíritu:\n\n- **El camello** carga con los deberes que otros le han impuesto. Representa la obediencia a la moral tradicional.\n\n- **El león** se rebela y sustituye el «tú debes» por el «yo quiero». Conquista su libertad, pero todavía no crea nada con ella.\n\n- **El niño** juega, olvida y vuelve a empezar. Como no actúa contra nadie, es capaz de crear valores.\n\nEl paso del león al niño es el más importante. Decir que no a un mandato nos libera de él, pero no nos indica qué queremos hacer con esa libertad.\n\n### El eterno retorno\n\nEl **eterno retorno** es la idea de que todo lo que ocurre se repetirá infinitas veces y exactamente igual. Nietzsche la presenta en _La gaya ciencia_ (§ 341) con una suposición. Un demonio nos anuncia que tendremos que vivir de nuevo nuestra vida, con cada dolor y cada alegría, sin nada distinto, y pregunta si lo maldeciríamos o lo recibiríamos como una buena noticia.\n\nEn algunas notas exploró esta idea como una teoría sobre el universo, pero en sus libros funciona sobre todo como una prueba. Solo quien ama su vida puede desear que se repita. El eterno retorno se opone, además, al tiempo lineal del cristianismo, que espera al final de la historia una salvación que dé sentido a lo anterior. En él, en cambio, cada momento vale por sí mismo.\n\nA esa aceptación completa la llama **_amor fati_**, amor al destino. No es una resignación ante lo inevitable, sino la capacidad de querer la propia vida tal como ha sido, con sus sufrimientos.\n## Valoración e influencia\n\nPaul Ricoeur incluyó a Nietzsche, junto con Marx y Freud, entre los **maestros de la sospecha**, porque enseñó a buscar lo que se oculta bajo los valores más respetados. Después de él resulta difícil defender una moral sin preguntarse de dónde procede.\n\n### El uso político de su obra\n\nMientras estuvo enfermo, su hermana Elisabeth se hizo con el control de sus escritos. Era nacionalista y antisemita, y promovió la publicación de _La voluntad de poder_, una selección de notas que Nietzsche no había preparado como libro. Más tarde los nazis lo presentaron como un precursor.\n\nÉl había criticado con dureza el nacionalismo alemán y a los antisemitas de su tiempo. Esto no elimina todos los problemas, pues hay en su obra expresiones ofensivas sobre los judíos y las mujeres, además de un rechazo claro de la igualdad.\n\n### Las críticas\n\n- **La compasión.** Puede dudarse de que proceda siempre del resentimiento. También el fuerte es capaz de ayudar a otro sin despreciar la vida.\n\n- **La igualdad.** Que un valor tenga un origen dudoso no demuestra que sea falso. La igualdad de derechos puede defenderse con razones, aunque la historia de esa idea sea la que cuenta Nietzsche.\n\n- **La creación de valores.** Si cada uno crea los suyos, falta un criterio para condenar a quien decide hacer daño.\n\n- **La verdad.** Si todo conocimiento es una perspectiva, hay que explicar qué valor tiene la teoría del propio Nietzsche.\n\n### Comparación con otros autores\n\n- **Platón.** Defiende que el mundo verdadero es el inteligible. Para Nietzsche solo existe el mundo cambiante de los sentidos.\n\n- **Kant.** Funda la moral en una ley universal de la razón. Nietzsche ve en ella un resto del cristianismo.\n\n- **Marx.** Ambos sospechan de la moral y de la religión. Marx las explica por los intereses de clase y busca una sociedad igualitaria, mientras que Nietzsche las explica por los instintos y considera la igualdad un síntoma de decadencia.\n\nSu influencia ha sido muy amplia. El existencialismo heredó el problema de vivir en un mundo sin un sentido dado, Michel Foucault adoptó el método genealógico, y el pensamiento posmoderno comparte su desconfianza hacia las verdades absolutas.","ids":["apartado-0","apartado-1","apartado-2","apartado-3","apartado-4","apartado-5","apartado-6","apartado-7"],"resumenes":["Nietzsche nació en Prusia en 1844 y fue profesor de filología en Basilea hasta que la enfermedad lo apartó de la enseñanza. Escribió casi toda su obra en soledad, antes de perder la razón en 1889.","La vida es para Nietzsche el criterio de todos los valores. La tragedia griega supo afirmarla al unir lo apolíneo y lo dionisíaco, y la decadencia de Occidente empezó cuando Sócrates sometió los instintos a la razón.","La metafísica inventa un mundo verdadero para huir del devenir, y al hacerlo desprecia el único que existe. El cristianismo y Kant mantienen, con otras palabras, la división que Platón había establecido.","Los conceptos son metáforas útiles que hemos tomado por verdades absolutas. Todo conocimiento depende de una perspectiva, aunque no todas valen igual, ya que unas son más amplias y favorecen la vida más que otras.","La genealogía muestra que los valores tienen una historia. La moral de señores afirma la propia fuerza, mientras que la de esclavos nace del resentimiento y se ha impuesto en Europa a través del cristianismo y de las ideas igualitarias.","La muerte de Dios significa que los valores occidentales han perdido su fundamento. El nihilismo que resulta de ella puede conducir a la resignación, pero también ofrece la ocasión de crear valores nuevos.","La vida es voluntad de poder, un impulso a crecer y a crear. El superhombre crea valores sin apoyarse en otro mundo, y muestra que ama la vida cuando es capaz de querer su eterno retorno.","Nietzsche mostró que los valores tienen un origen humano y que pueden revisarse. Su crítica no justifica el uso que el nazismo hizo de él, aunque su rechazo de la igualdad y su idea de crear valores siguen siendo discutibles."]};
-function add(parent,tag,value){
- const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
-}
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
- const [titulo,...lineas]=bloque.trim().split('\n');
- const s=add(lectura,'section','');s.id=ids[i];
- const n=i+1;
- add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'h2',n+'. '+titulo);
- for(const l of lineas){
-  if(l.startsWith('- ')){
-   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
-   add(ul,'li',l.slice(2));
-  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
-  else if(l.trim())add(s,'p',l);
- }
- const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
-});
+if(lectura){
 function actualizar(){
  let i=0;
  Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
@@ -183,4 +346,42 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

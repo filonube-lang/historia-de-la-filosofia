@@ -43,7 +43,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
-.back,small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
 .retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
@@ -67,13 +67,16 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
-#lectura ul{background:transparent;padding:0 0 0 .6em;margin:.6em 0}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
@@ -86,7 +89,39 @@ details{background:#f4ecd9;margin:16px 0}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
 @media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
-@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -107,8 +142,19 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">38. Freud y la sospecha</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
 <div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/sigmund-freud.webp" alt="Sigmund Freud"></span></div><div><small>Capítulo 38 · IV. Filosofía contemporánea</small><h1>Freud y la sospecha</h1><span class="fechas">1856–1939</span></div></div>
 <div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · El inconsciente</a><a href="#apartado-2">3 · La cultura y la religión</a><a href="#apartado-3">4 · Los maestros de la sospecha</a><a href="#apartado-4">5 · Importancia y límites</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-11">11 · Filosofía de la sospecha</a><a class="word" href="word/capitulo-38.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
 <p><strong>Sigmund Freud</strong> (1856-1939) nació en Freiberg, una ciudad que hoy pertenece a la República Checa, y vivió en Viena desde niño. Era médico y se especializó en las enfermedades nerviosas. Al tratar a pacientes con síntomas que no tenían una causa física, como parálisis o cegueras, llegó a la conclusión de que procedían de recuerdos y deseos que ellos mismos ignoraban. De ese trabajo nació el <strong>psicoanálisis</strong>, que es a la vez un método de tratamiento y una teoría del ser humano.</p>
@@ -193,4 +239,41 @@ let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
 }
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

@@ -4,7 +4,7 @@ import re
 
 
 def _sin_marcas(texto):
-    texto = texto.replace("**", "")
+    texto = texto.replace("**", "").replace("==", "")
     return re.sub(r"\*([^*]+)\*|(?<!\w)_([^_]+)_(?!\w)", lambda m: m[1] or m[2], texto)
 
 
@@ -17,7 +17,7 @@ def _apartados(texto, anclas):
         subtitulos, negritas, parrafos = [], [], []
         for linea in map(str.strip, lineas):
             # Los resúmenes repiten el texto y están plegados: no se buscan.
-            if not linea or linea.startswith(("> ", "Referencia |")):
+            if not linea or linea.startswith(("> ", ":::", "Referencia |")):
                 continue
             if linea.startswith("### "):
                 subtitulos.append(_sin_marcas(linea[4:]))
@@ -36,8 +36,7 @@ def datos(epocas, contenido, anclas):
             for n, titulo, archivo in lista:
                 if not archivo:
                     continue
-                carpeta = "manual" if archivo.startswith("capitulo-") else "autores"
-                texto = (contenido / carpeta / f"{archivo}.md").read_text(encoding="utf-8")
+                texto = (contenido / "manual" / f"capitulo-{n:02}.md").read_text(encoding="utf-8")
                 capitulos.append([n, titulo, archivo, _apartados(texto, anclas.get(archivo, {}))])
     filas = ",\n".join(json.dumps(c, ensure_ascii=False, separators=(",", ":")) for c in capitulos)
     return f"window.TEXTO_MANUAL=[\n{filas}\n];\n"

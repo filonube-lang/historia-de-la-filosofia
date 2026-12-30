@@ -14,7 +14,7 @@ Web pública: <https://filonube-lang.github.io/historia-de-la-filosofia/>
 - `apps/comentario-texto-pau.html`: práctica de comentario de texto PAU (preguntas 1.1, 1.2 y 1.3).
 - `apps/vocabulario-filosofia-pau.html`: vocabulario de filosofía por temas, autores y corrientes.
 - `apps/platon.html`, `apps/kant.html` y otras diez fichas de autor: vida, pensamiento y valoración de los doce autores
-  de la PAU. Se abren desde Apuntes y desde el manual. Sus textos están en `contenido/autores/`.
+  de la PAU. Se abren desde Apuntes y desde el manual. Sus textos están en `contenido/manual/`.
 - `apps/redacciones.html`: redacciones modelo de cada tema y cuestiones de actualidad con su respuesta.
 - `apps/simulador.html`: simulador de examen PAU con temporizador opcional.
 - `apps/examenes.html`: exámenes de la PAU de años anteriores en PDF (los archivos están en `contenido/examenes/`).
@@ -38,8 +38,8 @@ Web pública: <https://filonube-lang.github.io/historia-de-la-filosofia/>
 
 ### Manual de Historia de la Filosofía
 
-- `apps/manual.html`: índice por épocas, con buscador. Enlaza los 61 capítulos: las doce fichas de autor y los otros 49,
-  que están en `apps/capitulo-NN.html` y cuyos textos se guardan en `contenido/manual/`.
+- `apps/manual.html`: índice por épocas, con buscador. Los 61 capítulos se editan en `contenido/manual/capitulo-NN.md` y usan una misma plantilla.
+  Las doce páginas de autor conservan sus direcciones originales.
   El índice se edita en `contenido/manual/indice.md`.
 
 ## Cómo se edita

@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Platón: biografía, pensamiento e influencia.">
-<title>Platón · Historia de la Filosofía</title>
+
+<meta name="description" content="Platón · Manual de Historia de la filosofía">
+<title>Platón · Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Platón · Historia de la Filosofía">
-<meta property="og:description" content="Platón: biografía, pensamiento e influencia.">
+<meta property="og:title" content="Platón · Historia de la filosofía">
+<meta property="og:description" content="Platón · Manual de Historia de la filosofía">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/platon.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
 <meta property="og:image:width" content="1200">
@@ -41,16 +42,22 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
-small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:32%}
+.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+.retratos span{grid-template:100% / 100%}
 small{letter-spacing:.09em;text-transform:uppercase}
-h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
-.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.hero>div:last-child{min-width:0}
+h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
 aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
@@ -60,25 +67,61 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
  .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
- .hero img{max-width:146px}
- .hero>div{min-width:0;overflow-wrap:anywhere}
+ .retratos{flex-basis:min(22%,146px)}
+ .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -95,21 +138,133 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links"><a class="action" href="apuntes.html">Apuntes</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><img src="data:image/webp;base64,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" alt="Retrato de Platón"><div><small>Capítulo 5 · I. Filosofía antigua</small><h1>Platón</h1><span class="fechas">427–347 a. C.</span></div></div>
-<div class="layout"><aside>
-<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
-<small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-4">4 · La antropología clásica</a>
-<a href="apuntes.html#tema-5">5 · La ética clásica</a>
-<a href="apuntes.html#tema-6">6 · La política clásica</a>
-<a class="word" href="word/platon.docx" download>Descargar en Word ↓</a></aside>
-<article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-04.html"><span>← Anterior</span>4. Sócrates</a><a rel="next" href="aristoteles.html"><span>Siguiente →</span>6. Aristóteles</a></nav>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">5. Platón</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/platon.webp" alt="Platón"></span></div><div><small>Capítulo 5 · I. Filosofía antigua</small><h1>Platón</h1><span class="fechas">427–347 a. C.</span></div></div>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#socrates">1 · Biografía de Platón</a><a href="#politica">2 · Política</a><a href="#antropologia">3 · Antropología</a><a href="#epistemologia">4 · Epistemología</a><a href="#metafisica">5 · Metafísica y ontología</a><a href="#pedagogia">6 · Pedagogía</a><a href="#etica">7 · Ética</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-4">4 · La antropología clásica</a><a href="apuntes.html#tema-5">5 · La ética clásica</a><a href="apuntes.html#tema-6">6 · La política clásica</a><a class="word" href="word/platon.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="socrates"><h2>1. Biografía de Platón</h2>
+<p>Platón nació hacia el 427 a. C. en el seno de una familia aristocrática ateniense. Creció mientras Atenas y Esparta se disputaban la hegemonía sobre el mundo griego en la guerra del Peloponeso. Como muchos jóvenes de su condición, aspiraba a participar en el gobierno de su ciudad.</p>
+<p>En su juventud conoció a Sócrates y se unió al grupo de jóvenes que lo acompañaban en sus conversaciones por Atenas. Años después, al escribir sus diálogos, Platón hizo de su maestro el protagonista de muchos de ellos. Gracias a esas obras podemos hacernos una idea de lo que suponía conversar con Sócrates. Quien se creía capaz de gobernar la ciudad podía acabar reconociendo que ni siquiera sabía explicar qué era la justicia.</p>
+<p>Cuando Atenas perdió la guerra en el 404 a. C., algunos parientes de Platón participaron en el gobierno de los Treinta Tiranos y lo invitaron a colaborar con ellos. Pronto se desengañó, porque los Treinta llegaron a ordenar a Sócrates que detuviera a un ciudadano inocente, León de Salamina, para darle muerte. Sócrates se negó a obedecer. Pocos años después, en el 399 a. C., un tribunal de la democracia restaurada condenó a muerte a su maestro.</p>
+<p>Hacia los cuarenta años, Platón viajó al sur de Italia y a Sicilia. En Siracusa trabó amistad con Dión, un joven emparentado con el tirano que gobernaba la ciudad. A su regreso a Atenas fundó, hacia el 387 a. C., una escuela de filosofía conocida como la Academia. Allí se formó, entre otros, Aristóteles.</p>
+<p>Platón tenía ya unos sesenta años cuando Dión lo animó a volver a Siracusa para encargarse de la educación del nuevo gobernante, Dionisio II. ¿Qué mejor ocasión para averiguar si la filosofía podía ayudar a alguien a gobernar con justicia? Platón volvió a Sicilia en dos ocasiones, pero sus intentos de educar al tirano fracasaron. Pasó sus últimos años en Atenas, donde murió hacia el 347 a. C.</p>
+<details><summary>Biografía de Platón</summary><p>Desde sus primeras experiencias en Atenas hasta sus viajes a Siracusa, a Platón le preocupó cómo formar a quienes habían de gobernar la ciudad.</p></details>
+</section>
+<section id="politica"><h2>2. Política</h2>
+<p>¿Cómo convivir justamente? Platón había conocido tanto la oligarquía como la democracia. En la primera, quienes poseen la riqueza pueden gobernar en beneficio propio. En la segunda, el orador más persuasivo puede hacer triunfar su propuesta en la asamblea sin saber si es la más justa. ¿Qué tendría que saber quien dirige la ciudad para procurar el bien común?</p>
+<p>¿Cómo averiguar en qué consiste ese Estado o sociedad ideal? Lo mejor es empezar por aclarar qué es una sociedad, porque, de otra forma, ¿cómo podríamos organizarla adecuadamente?</p>
+<p>Los sofistas discutieron la relación entre la naturaleza (phýsis) y la ley o convención (nómos). Si una misma conducta está permitida en una ciudad y prohibida en otra, ¿depende lo justo de lo que acuerden los ciudadanos? Sus respuestas fueron diversas. En el diálogo que lleva su nombre, Protágoras defiende que todos han de participar del sentido de la justicia para que la ciudad pueda subsistir.</p>
+<p>Para Platón, el ser humano necesita vivir en sociedad. Cada uno por su cuenta sería incapaz de producir todo lo que le hace falta. ¿Nos convendría que cada uno se hiciera su propia casa, tejiera su ropa y cultivara su trigo? Parece más razonable que cada uno se especialice en aquello para lo que está mejor dotado.</p>
+<p>La ciudad debe, además, proteger lo que se produce, y esta sería una segunda función. Pero ninguna de las dos podría cumplirse bien sin una organización que permitiese tomar decisiones. Podemos distinguir así tres funciones en la sociedad (producir, proteger y gobernar) y, por tanto, tres grupos sociales.</p>
+<ul>
+<li>Productores. Agricultores, artesanos, comerciantes, etc. Son los encargados de producir los bienes necesarios para la vida de toda la población.</li>
+</ul>
+<ul>
+<li>Guardianes auxiliares. Son los encargados de defender a los ciudadanos de sus enemigos.</li>
+</ul>
+<ul>
+<li>Gobernantes. Son los encargados de dirigir a los ciudadanos hacia la consecución del bien común.</li>
+</ul>
+<p>Una sociedad solo será justa, y permitirá que lo sea el individuo, en la medida en que cada grupo cumpla adecuadamente su función. Cuando los tres viven en armonía, sin inmiscuirse en el campo de los demás, se da el equilibrio social y es posible la justicia.</p>
+<p>La ciudad es sabia cuando sus gobernantes saben deliberar sobre el bien del conjunto y valiente cuando sus defensores conservan, incluso ante el peligro, el juicio que la educación les ha dado sobre lo que se debe temer. ¿Y la moderación? La encontramos en el acuerdo de todos acerca de quién debe gobernar.</p>
+<p>Para conseguirlo, la función de cada persona ha de elegirse teniendo en cuenta sus capacidades y el desarrollo que alcanzan gracias a la educación. Pertenecer a una determinada familia no garantiza que se tengan aptitudes para gobernar.</p>
+<p>¿Quién debería gobernar entonces? En la República, Platón propone que los filósofos gobiernen o que quienes gobiernan lleguen a filosofar de verdad. Solo quien conoce el bien podrá orientar hacia él las decisiones de la ciudad.</p>
+<p>Para averiguar a qué clase social debería pertenecer cada persona tendremos que descubrir su modo de ser y sus virtudes. Por eso, el problema político conduce en Platón a la antropología o estudio del ser humano. De preguntarnos «¿cómo es posible una sociedad justa?» pasamos a la cuestión de «¿cómo nos distinguimos los seres humanos?».</p>
+<details><summary>Política</summary><p>La ciudad necesita productores, defensores y gobernantes. La justicia consiste en que cada grupo cumpla su función al servicio del bien común. La educación permite descubrir y desarrollar las aptitudes de cada persona.</p></details>
+</section>
+<section id="antropologia"><h2>3. Antropología</h2>
+<p>Para Platón, conocer al ser humano exige conocer su alma. En el Fedón, Sócrates, a punto de morir, sostiene que el alma puede sobrevivir a la separación del cuerpo. Mientras vivimos, las necesidades corporales y los sentidos pueden distraernos de la búsqueda de la verdad. De ahí que filosofar sea para él una preparación para la muerte.</p>
+<p>En la República la pregunta es otra. ¿Cómo es posible que, teniendo sed, alguien se niegue a beber porque sabe que el agua está contaminada? En el mismo instante, algo lo impulsa a beber y algo lo frena, y si acaba bebiendo, puede incluso enfadarse consigo mismo. ¿De dónde procede esa indignación? Platón distingue tres partes en el alma:</p>
+<ul>
+<li>La parte apetitiva o concupiscible es la fuente de deseos como el hambre y la sed.</li>
+</ul>
+<ul>
+<li>La parte irascible se manifiesta en el ánimo, la indignación y el afán de reconocimiento. Puede aliarse con la razón para resistir un deseo.</li>
+</ul>
+<ul>
+<li>La parte racional delibera sobre lo que conviene al conjunto de la persona.</li>
+</ul>
+<p>La armonía o justicia personal es semejante a la social, pues consiste en que cada parte del alma haga lo que le corresponde. Todos tenemos las tres partes, aunque en cada uno puede predominar una tendencia distinta. La educación tendrá que formar tanto nuestra capacidad de juzgar como nuestros deseos.</p>
+<p>Si la razón debe dirigir nuestra vida y los gobernantes la de la ciudad, ¿qué tendrán que conocer para hacerlo bien? La cuestión antropológica nos conduce así a la epistemología. ¿Qué podemos conocer? ¿Qué tipos de conocimiento existen?</p>
+<details><summary>Antropología</summary><p>Platón distingue en el alma la razón, el ánimo y los apetitos. La razón debe orientar la vida entera con la ayuda del ánimo. La armonía del alma se corresponde con la de la ciudad.</p></details>
+</section>
+<section id="epistemologia"><h2>4. Epistemología</h2>
+<p>Platón distingue dos tipos o estadios de conocimiento: la opinión (conocimiento sensible) y la ciencia (conocimiento inteligible). La primera se obtiene mediante los sentidos, y la segunda, con la inteligencia.</p>
+<p>En el libro VI de la República, Platón nos pide que imaginemos una línea dividida en dos segmentos desiguales y que volvamos a dividir cada uno en la misma proporción. Obtenemos así cuatro grados de conocimiento.</p>
+<ul>
+<li>Conjetura (eikasía). Conocemos una ciudad solamente por su imagen en una fotografía. En el ejemplo de Platón vemos sombras y reflejos.</li>
+</ul>
+<ul>
+<li>Creencia (pístis). Visitamos la ciudad y vemos directamente sus calles y edificios. Seguimos en el ámbito de la opinión o dóxa.</li>
+</ul>
+<ul>
+<li>Pensamiento discursivo (diánoia). El geómetra dibuja un triángulo y demuestra una propiedad que vale para todos los triángulos, aunque su dibujo sea imperfecto. Parte de supuestos que admite sin justificarlos en esa demostración.</li>
+</ul>
+<ul>
+<li>Inteligencia (nóesis). La dialéctica se pregunta por el fundamento de los propios supuestos y busca dar razón de ellos hasta alcanzar un principio que ya no dependa de otra hipótesis.</li>
+</ul>
+<p>¿Puede una opinión ser verdadera? En el Menón, Sócrates imagina a dos guías que conducen a unos viajeros a Larisa. Uno conoce el camino, y el otro, sin haberlo recorrido, tiene una opinión acertada. Si ambos llegan, ¿qué ventaja tiene entonces el saber? La de que la opinión verdadera puede escapársenos si no somos capaces de explicar por qué es verdadera.</p>
+<p>Al gobernante tampoco le bastaría con haber acertado al juzgar algunos casos. Necesita comprender qué es la justicia en sí. Ahora bien, si los actos que juzgamos son distintos y cambiantes, ¿qué es eso idéntico que reconocemos en todos los actos justos? La pregunta por el conocimiento nos lleva a preguntarnos por lo que existe.</p>
+<details><summary>Epistemología</summary><p>La opinión se ocupa de imágenes y cosas sensibles. El saber inteligible comprende el razonamiento matemático y la dialéctica. Una opinión puede ser verdadera aunque quien la sostenga no sepa justificarla.</p></details>
+</section>
+<section id="metafisica"><h2>5. Metafísica y ontología</h2>
+<p>Si el ser humano puede tener conocimientos necesarios, universales e inmutables, es porque existen objetos reales que también lo son. En caso contrario, el conocimiento científico carecería de valor, porque no habría ningún objeto al que correspondiera.</p>
+<p>Por eso Platón distingue el mundo sensible, compuesto de objetos particulares, contingentes y en continuo cambio, del mundo inteligible, cuyos objetos son necesarios, universales e inmutables. Piensa que hay que admitir la existencia real de las Ideas para que el razonamiento universal tenga un objeto y no esté vacío.</p>
+<p>Las cosas sensibles son realidades individuales y cambiantes. Para explicar que podamos reconocer en ellas una misma esencia, Platón habla de su participación en las Ideas. Dos acciones muy distintas pueden ser justas porque ambas participan de la Justicia. ¿Qué características tienen las Ideas?</p>
+<ul>
+<li>Son objetivas. No son pensamientos ni contenidos del pensamiento, sino entidades sin cuya existencia sería imposible el conocimiento científico. Son auténticas realidades ideales y arquetipos de todo lo sensible.</li>
+</ul>
+<ul>
+<li>Son universales, mientras que las cosas sensibles son individuales. La relación entre unas y otras es, entre otras cosas, la de lo particular con lo universal.</li>
+</ul>
+<ul>
+<li>Son inmutables e indivisibles, a diferencia de las cosas del mundo sensible, que cambian continuamente y pueden dividirse.</li>
+</ul>
+<ul>
+<li>Son eternas e ingénitas. Trascienden el tiempo y no están en el espacio, al contrario que las cosas sensibles, que comienzan a existir, están en el tiempo y ocupan un lugar en el espacio.</li>
+</ul>
+<p>Las Ideas están jerarquizadas. Para explicar el lugar que ocupa el Bien, Platón compara su función con la del Sol. Aunque tengamos ojos y ante nosotros haya objetos de colores, no podremos verlos a oscuras. El Sol hace posible la visión y, además, contribuye al crecimiento de los seres vivos. De modo semejante, el Bien hace inteligibles las Ideas y les confiere su ser. Por eso Platón sitúa el Bien incluso más allá del ser en dignidad y poder.</p>
+<h3>¿Cómo se explica el orden del mundo sensible?</h3>
+<p>En el Timeo, Platón presenta el relato del demiurgo, un artesano divino que ordena lo que se encontraba en desorden tomando como modelo las realidades eternas.</p>
+<p>El demiurgo introdujo un orden en la materia informe y caótica, que existía desde siempre, e hizo así del mundo un cosmos. Tomó como modelo las Ideas, que también existían desde siempre, y las proyectó sobre la materia, igual que un escultor proyecta en el mármol o en la madera la imagen de lo que quiere representar. De este modo se pasó del caos primitivo a un cosmos organizado. Si es imperfecto, no se debe a la voluntad del demiurgo, sino a que la materia es esencialmente limitada y cambiante, y solo puede recibir perfecciones en grado limitado.</p>
+<p>Las Ideas, por tanto, son «modelos», «arquetipos ideales», mientras que las cosas sensibles son «copias», «sombras», «imágenes». Platón establece entre unas y otras una relación de causalidad, que expresa como imitación o copia.</p>
+<details><summary>Metafísica y ontología</summary><p>Las cosas sensibles cambian y participan de Ideas universales e inmutables. La Idea de Bien hace posible comprender las demás. En el Timeo, el demiurgo ordena el cosmos tomando las Ideas como modelo.</p></details>
+</section>
+<section id="pedagogia"><h2>6. Pedagogía</h2>
+<p>Ahora bien, si las ideas están en otro mundo diferente a aquel en el que vive el ser humano, ¿cómo es posible que este las conozca? La cuestión del conocimiento nos lleva, de esta forma, al tema pedagógico: ¿cómo conocer y cómo educar?</p>
+<p>Platón afirma en el Menón y en el Fedón que aprender es recordar. Enseñar equivale, en este sentido, a «ayudar a recordar lo olvidado». La teoría de la reminiscencia o anámnesis supone que el alma conoció las Ideas antes de unirse al cuerpo. Pensemos en dos palos que nos parecen iguales. Al mirarlos más de cerca advertimos pequeñas diferencias. ¿De dónde procede la medida de igualdad perfecta con la que los comparamos? Para Platón, la percepción despierta el recuerdo de lo Igual en sí.</p>
+<p>En el Menón, Sócrates guía con preguntas a un muchacho para que descubra cómo construir un cuadrado de superficie doble. Al principio cree que basta con duplicar el lado, pero al dibujarlo descubre que ha cuadruplicado la superficie. Reconocer su ignorancia es lo que le permite empezar a investigar.</p>
+<h3>La caverna y la educación</h3>
+<p>Imaginemos unos prisioneros encadenados desde niños, obligados a mirar la pared del fondo de una caverna. A sus espaldas arde un fuego. Entre el fuego y los prisioneros pasan personas que transportan objetos. ¿Qué tomarán por real quienes solo han visto las sombras proyectadas en la pared?</p>
+<p>Liberar a uno de ellos y hacerle volver la cabeza le causaría dolor. Al salir, tendría que acostumbrarse poco a poco a la luz, mirando primero las sombras y los reflejos, después las cosas mismas y, finalmente, el Sol. Educar consiste en orientar el alma entera hacia aquello que merece ser conocido. También los deseos y las costumbres pueden mantenernos mirando en la dirección equivocada.</p>
+<p>La formación de los futuros gobernantes comienza con la música y la gimnasia. Después, las matemáticas los preparan para pensar más allá de lo sensible, y la dialéctica les permite examinar los supuestos de los que partían y ascender hasta el principio que los fundamenta, la Idea de Bien. Desde ese principio pueden descender, siguiendo las relaciones entre las Ideas, para comprender las consecuencias que se derivan de él.</p>
+<p>Una vez que se ha contemplado el Sol, ¿qué hacer con los que todavía se encuentran encadenados? La dialéctica tiene también una dimensión educativa. Saber y conocer es buscar la verdad y liberarse de las opiniones y los prejuicios. Pero ¿es justo obligar al filósofo a regresar? La ciudad ha hecho posible su educación y le pide que comparta con los demás el fruto de lo aprendido.</p>
+<p>Por este motivo, quienes han ascendido al mundo de las Ideas y han contemplado la Idea de Bien deben regresar a la caverna a «liberar» a los demás prisioneros de sus prejuicios. No les resultará fácil. Sentirán la tentación de quedarse en el mundo de la luz y desentenderse de los asuntos humanos, y al bajar a la oscuridad se verán al principio torpes y ridículos. Los que siguen encadenados se reirán de ellos cuando les cuenten lo que han visto, e incluso pueden sentirse tentados de matarlos. Es difícil no recordar aquí la muerte de Sócrates.</p>
+<details><summary>Pedagogía</summary><p>La reminiscencia explica el aprendizaje como recuerdo. La caverna representa la educación como una reorientación del alma hacia el Bien. Quien lo conoce debe volver a la ciudad y poner su saber al servicio de los demás.</p></details>
+</section>
+<section id="etica"><h2>7. Ética</h2>
+<p>Volvamos a la pregunta que nos hacíamos al principio. Si una ciudad es justa cuando cada grupo cumple su función, ¿qué significa que una persona sea justa? Hemos visto que también en el alma puede haber orden o desorden. Pero ¿por qué habría de interesarnos ser justos si pudiéramos cometer una injusticia sin que nadie lo supiera?</p>
+<p>En la República, Glaucón cuenta la historia de Giges, un pastor que encuentra un anillo capaz de hacerlo invisible. Imaginemos que tuviéramos ese anillo. Si nos apropiásemos de lo ajeno, podríamos evitar el castigo y conservar nuestra buena reputación. ¿Qué perderíamos entonces?</p>
+<p>Para Platón, la justicia es al alma lo que la salud es al cuerpo. De poco nos serviría que todos nos creyeran sanos si estuviéramos enfermos. Del mismo modo, quien pone su inteligencia al servicio de cualquier deseo puede engañar a los demás, pero cada vez es menos dueño de sí mismo. De ahí que la justicia sea necesaria para la felicidad.</p>
+<p>Platón comparte con Sócrates la convicción de que, para obrar bien, debemos conocer el bien. Ahora bien, podemos reconocer que una venganza es injusta y seguir deseándola. Por eso la educación ha de enseñarnos también a orientar nuestros deseos y a encontrar placer en lo que consideramos bueno.</p>
+<p>Se comprende así por qué Sócrates prefería padecer una injusticia a cometerla. La condena de los atenienses podía quitarle la vida, pero ¿podía convertirlo en un hombre injusto?</p>
+<details><summary>Ética</summary><p>La justicia es la salud del alma y una condición de la felicidad. Para obrar bien necesitamos conocer el bien y educar nuestros deseos. Cometer una injusticia daña a quien la comete incluso si queda impune.</p></details>
+</section></article></div>
+<nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-04.html"><span>← Anterior</span>4. Sócrates</a><a rel="next" href="aristoteles.html"><span>Siguiente →</span>6. Aristóteles</a></nav>
 </main>
 <script>
 // Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
@@ -131,45 +286,8 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-// Se admite _cursiva_ dentro de **negrita** y a la inversa.
-const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
-function styled(node, value, plain = (target, text) => target.append(text)) {
-  let start = 0;
-  for (const match of value.matchAll(inlineFormat)) {
-    if (match.index > start) plain(node, value.slice(start, match.index));
-    const mark = document.createElement(match[1] ? 'strong' : 'em');
-    if (match[1]) styled(mark, match[1], plain);
-    else styled(mark, match[2] || match[3]);
-    node.append(mark);
-    start = match.index + match[0].length;
-  }
-  if (start < value.length) plain(node, value.slice(start));
-  return node;
-}
-function unstyled(value) {
-  return value.replace(inlineFormat, (_, bold, italic, nested) => unstyled(bold || italic || nested));
-}
-
-const {texto,ids,resumenes}={"texto":"## Biografía de Platón\n\nPlatón nació hacia el 427 a. C. en el seno de una familia aristocrática ateniense. Creció mientras Atenas y Esparta se disputaban la hegemonía sobre el mundo griego en la guerra del Peloponeso. Como muchos jóvenes de su condición, aspiraba a participar en el gobierno de su ciudad.\n\nEn su juventud conoció a Sócrates y se unió al grupo de jóvenes que lo acompañaban en sus conversaciones por Atenas. Años después, al escribir sus diálogos, Platón hizo de su maestro el protagonista de muchos de ellos. Gracias a esas obras podemos hacernos una idea de lo que suponía conversar con Sócrates. Quien se creía capaz de gobernar la ciudad podía acabar reconociendo que ni siquiera sabía explicar qué era la justicia.\n\nCuando Atenas perdió la guerra en el 404 a. C., algunos parientes de Platón participaron en el gobierno de los Treinta Tiranos y lo invitaron a colaborar con ellos. Pronto se desengañó, porque los Treinta llegaron a ordenar a Sócrates que detuviera a un ciudadano inocente, León de Salamina, para darle muerte. Sócrates se negó a obedecer. Pocos años después, en el 399 a. C., un tribunal de la democracia restaurada condenó a muerte a su maestro.\n\nHacia los cuarenta años, Platón viajó al sur de Italia y a Sicilia. En Siracusa trabó amistad con Dión, un joven emparentado con el tirano que gobernaba la ciudad. A su regreso a Atenas fundó, hacia el 387 a. C., una escuela de filosofía conocida como la Academia. Allí se formó, entre otros, Aristóteles.\n\nPlatón tenía ya unos sesenta años cuando Dión lo animó a volver a Siracusa para encargarse de la educación del nuevo gobernante, Dionisio II. ¿Qué mejor ocasión para averiguar si la filosofía podía ayudar a alguien a gobernar con justicia? Platón volvió a Sicilia en dos ocasiones, pero sus intentos de educar al tirano fracasaron. Pasó sus últimos años en Atenas, donde murió hacia el 347 a. C.\n## Política\n\n¿Cómo convivir justamente? Platón había conocido tanto la oligarquía como la democracia. En la primera, quienes poseen la riqueza pueden gobernar en beneficio propio. En la segunda, el orador más persuasivo puede hacer triunfar su propuesta en la asamblea sin saber si es la más justa. ¿Qué tendría que saber quien dirige la ciudad para procurar el bien común?\n\n¿Cómo averiguar en qué consiste ese Estado o sociedad ideal? Lo mejor es empezar por aclarar qué es una sociedad, porque, de otra forma, ¿cómo podríamos organizarla adecuadamente?\n\nLos sofistas discutieron la relación entre la naturaleza (phýsis) y la ley o convención (nómos). Si una misma conducta está permitida en una ciudad y prohibida en otra, ¿depende lo justo de lo que acuerden los ciudadanos? Sus respuestas fueron diversas. En el diálogo que lleva su nombre, Protágoras defiende que todos han de participar del sentido de la justicia para que la ciudad pueda subsistir.\n\nPara Platón, el ser humano necesita vivir en sociedad. Cada uno por su cuenta sería incapaz de producir todo lo que le hace falta. ¿Nos convendría que cada uno se hiciera su propia casa, tejiera su ropa y cultivara su trigo? Parece más razonable que cada uno se especialice en aquello para lo que está mejor dotado.\n\nLa ciudad debe, además, proteger lo que se produce, y esta sería una segunda función. Pero ninguna de las dos podría cumplirse bien sin una organización que permitiese tomar decisiones. Podemos distinguir así tres funciones en la sociedad (producir, proteger y gobernar) y, por tanto, tres grupos sociales.\n\n- Productores. Agricultores, artesanos, comerciantes, etc. Son los encargados de producir los bienes necesarios para la vida de toda la población.\n\n- Guardianes auxiliares. Son los encargados de defender a los ciudadanos de sus enemigos.\n\n- Gobernantes. Son los encargados de dirigir a los ciudadanos hacia la consecución del bien común.\n\nUna sociedad solo será justa, y permitirá que lo sea el individuo, en la medida en que cada grupo cumpla adecuadamente su función. Cuando los tres viven en armonía, sin inmiscuirse en el campo de los demás, se da el equilibrio social y es posible la justicia.\n\nLa ciudad es sabia cuando sus gobernantes saben deliberar sobre el bien del conjunto y valiente cuando sus defensores conservan, incluso ante el peligro, el juicio que la educación les ha dado sobre lo que se debe temer. ¿Y la moderación? La encontramos en el acuerdo de todos acerca de quién debe gobernar.\n\nPara conseguirlo, la función de cada persona ha de elegirse teniendo en cuenta sus capacidades y el desarrollo que alcanzan gracias a la educación. Pertenecer a una determinada familia no garantiza que se tengan aptitudes para gobernar.\n\n¿Quién debería gobernar entonces? En la República, Platón propone que los filósofos gobiernen o que quienes gobiernan lleguen a filosofar de verdad. Solo quien conoce el bien podrá orientar hacia él las decisiones de la ciudad.\n\nPara averiguar a qué clase social debería pertenecer cada persona tendremos que descubrir su modo de ser y sus virtudes. Por eso, el problema político conduce en Platón a la antropología o estudio del ser humano. De preguntarnos «¿cómo es posible una sociedad justa?» pasamos a la cuestión de «¿cómo nos distinguimos los seres humanos?».\n## Antropología\n\nPara Platón, conocer al ser humano exige conocer su alma. En el Fedón, Sócrates, a punto de morir, sostiene que el alma puede sobrevivir a la separación del cuerpo. Mientras vivimos, las necesidades corporales y los sentidos pueden distraernos de la búsqueda de la verdad. De ahí que filosofar sea para él una preparación para la muerte.\n\nEn la República la pregunta es otra. ¿Cómo es posible que, teniendo sed, alguien se niegue a beber porque sabe que el agua está contaminada? En el mismo instante, algo lo impulsa a beber y algo lo frena, y si acaba bebiendo, puede incluso enfadarse consigo mismo. ¿De dónde procede esa indignación? Platón distingue tres partes en el alma:\n\n- La parte apetitiva o concupiscible es la fuente de deseos como el hambre y la sed.\n\n- La parte irascible se manifiesta en el ánimo, la indignación y el afán de reconocimiento. Puede aliarse con la razón para resistir un deseo.\n\n- La parte racional delibera sobre lo que conviene al conjunto de la persona.\n\nLa armonía o justicia personal es semejante a la social, pues consiste en que cada parte del alma haga lo que le corresponde. Todos tenemos las tres partes, aunque en cada uno puede predominar una tendencia distinta. La educación tendrá que formar tanto nuestra capacidad de juzgar como nuestros deseos.\n\nSi la razón debe dirigir nuestra vida y los gobernantes la de la ciudad, ¿qué tendrán que conocer para hacerlo bien? La cuestión antropológica nos conduce así a la epistemología. ¿Qué podemos conocer? ¿Qué tipos de conocimiento existen?\n## Epistemología\n\nPlatón distingue dos tipos o estadios de conocimiento: la opinión (conocimiento sensible) y la ciencia (conocimiento inteligible). La primera se obtiene mediante los sentidos, y la segunda, con la inteligencia.\n\nEn el libro VI de la República, Platón nos pide que imaginemos una línea dividida en dos segmentos desiguales y que volvamos a dividir cada uno en la misma proporción. Obtenemos así cuatro grados de conocimiento.\n\n- Conjetura (eikasía). Conocemos una ciudad solamente por su imagen en una fotografía. En el ejemplo de Platón vemos sombras y reflejos.\n\n- Creencia (pístis). Visitamos la ciudad y vemos directamente sus calles y edificios. Seguimos en el ámbito de la opinión o dóxa.\n\n- Pensamiento discursivo (diánoia). El geómetra dibuja un triángulo y demuestra una propiedad que vale para todos los triángulos, aunque su dibujo sea imperfecto. Parte de supuestos que admite sin justificarlos en esa demostración.\n\n- Inteligencia (nóesis). La dialéctica se pregunta por el fundamento de los propios supuestos y busca dar razón de ellos hasta alcanzar un principio que ya no dependa de otra hipótesis.\n\n¿Puede una opinión ser verdadera? En el Menón, Sócrates imagina a dos guías que conducen a unos viajeros a Larisa. Uno conoce el camino, y el otro, sin haberlo recorrido, tiene una opinión acertada. Si ambos llegan, ¿qué ventaja tiene entonces el saber? La de que la opinión verdadera puede escapársenos si no somos capaces de explicar por qué es verdadera.\n\nAl gobernante tampoco le bastaría con haber acertado al juzgar algunos casos. Necesita comprender qué es la justicia en sí. Ahora bien, si los actos que juzgamos son distintos y cambiantes, ¿qué es eso idéntico que reconocemos en todos los actos justos? La pregunta por el conocimiento nos lleva a preguntarnos por lo que existe.\n## Metafísica y ontología\n\nSi el ser humano puede tener conocimientos necesarios, universales e inmutables, es porque existen objetos reales que también lo son. En caso contrario, el conocimiento científico carecería de valor, porque no habría ningún objeto al que correspondiera.\n\nPor eso Platón distingue el mundo sensible, compuesto de objetos particulares, contingentes y en continuo cambio, del mundo inteligible, cuyos objetos son necesarios, universales e inmutables. Piensa que hay que admitir la existencia real de las Ideas para que el razonamiento universal tenga un objeto y no esté vacío.\n\nLas cosas sensibles son realidades individuales y cambiantes. Para explicar que podamos reconocer en ellas una misma esencia, Platón habla de su participación en las Ideas. Dos acciones muy distintas pueden ser justas porque ambas participan de la Justicia. ¿Qué características tienen las Ideas?\n\n- Son objetivas. No son pensamientos ni contenidos del pensamiento, sino entidades sin cuya existencia sería imposible el conocimiento científico. Son auténticas realidades ideales y arquetipos de todo lo sensible.\n\n- Son universales, mientras que las cosas sensibles son individuales. La relación entre unas y otras es, entre otras cosas, la de lo particular con lo universal.\n\n- Son inmutables e indivisibles, a diferencia de las cosas del mundo sensible, que cambian continuamente y pueden dividirse.\n\n- Son eternas e ingénitas. Trascienden el tiempo y no están en el espacio, al contrario que las cosas sensibles, que comienzan a existir, están en el tiempo y ocupan un lugar en el espacio.\n\nLas Ideas están jerarquizadas. Para explicar el lugar que ocupa el Bien, Platón compara su función con la del Sol. Aunque tengamos ojos y ante nosotros haya objetos de colores, no podremos verlos a oscuras. El Sol hace posible la visión y, además, contribuye al crecimiento de los seres vivos. De modo semejante, el Bien hace inteligibles las Ideas y les confiere su ser. Por eso Platón sitúa el Bien incluso más allá del ser en dignidad y poder.\n\n### ¿Cómo se explica el orden del mundo sensible?\n\nEn el Timeo, Platón presenta el relato del demiurgo, un artesano divino que ordena lo que se encontraba en desorden tomando como modelo las realidades eternas.\n\nEl demiurgo introdujo un orden en la materia informe y caótica, que existía desde siempre, e hizo así del mundo un cosmos. Tomó como modelo las Ideas, que también existían desde siempre, y las proyectó sobre la materia, igual que un escultor proyecta en el mármol o en la madera la imagen de lo que quiere representar. De este modo se pasó del caos primitivo a un cosmos organizado. Si es imperfecto, no se debe a la voluntad del demiurgo, sino a que la materia es esencialmente limitada y cambiante, y solo puede recibir perfecciones en grado limitado.\n\nLas Ideas, por tanto, son «modelos», «arquetipos ideales», mientras que las cosas sensibles son «copias», «sombras», «imágenes». Platón establece entre unas y otras una relación de causalidad, que expresa como imitación o copia.\n## Pedagogía\n\nAhora bien, si las ideas están en otro mundo diferente a aquel en el que vive el ser humano, ¿cómo es posible que este las conozca? La cuestión del conocimiento nos lleva, de esta forma, al tema pedagógico: ¿cómo conocer y cómo educar?\n\nPlatón afirma en el Menón y en el Fedón que aprender es recordar. Enseñar equivale, en este sentido, a «ayudar a recordar lo olvidado». La teoría de la reminiscencia o anámnesis supone que el alma conoció las Ideas antes de unirse al cuerpo. Pensemos en dos palos que nos parecen iguales. Al mirarlos más de cerca advertimos pequeñas diferencias. ¿De dónde procede la medida de igualdad perfecta con la que los comparamos? Para Platón, la percepción despierta el recuerdo de lo Igual en sí.\n\nEn el Menón, Sócrates guía con preguntas a un muchacho para que descubra cómo construir un cuadrado de superficie doble. Al principio cree que basta con duplicar el lado, pero al dibujarlo descubre que ha cuadruplicado la superficie. Reconocer su ignorancia es lo que le permite empezar a investigar.\n\n### La caverna y la educación\n\nImaginemos unos prisioneros encadenados desde niños, obligados a mirar la pared del fondo de una caverna. A sus espaldas arde un fuego. Entre el fuego y los prisioneros pasan personas que transportan objetos. ¿Qué tomarán por real quienes solo han visto las sombras proyectadas en la pared?\n\nLiberar a uno de ellos y hacerle volver la cabeza le causaría dolor. Al salir, tendría que acostumbrarse poco a poco a la luz, mirando primero las sombras y los reflejos, después las cosas mismas y, finalmente, el Sol. Educar consiste en orientar el alma entera hacia aquello que merece ser conocido. También los deseos y las costumbres pueden mantenernos mirando en la dirección equivocada.\n\nLa formación de los futuros gobernantes comienza con la música y la gimnasia. Después, las matemáticas los preparan para pensar más allá de lo sensible, y la dialéctica les permite examinar los supuestos de los que partían y ascender hasta el principio que los fundamenta, la Idea de Bien. Desde ese principio pueden descender, siguiendo las relaciones entre las Ideas, para comprender las consecuencias que se derivan de él.\n\nUna vez que se ha contemplado el Sol, ¿qué hacer con los que todavía se encuentran encadenados? La dialéctica tiene también una dimensión educativa. Saber y conocer es buscar la verdad y liberarse de las opiniones y los prejuicios. Pero ¿es justo obligar al filósofo a regresar? La ciudad ha hecho posible su educación y le pide que comparta con los demás el fruto de lo aprendido.\n\nPor este motivo, quienes han ascendido al mundo de las Ideas y han contemplado la Idea de Bien deben regresar a la caverna a «liberar» a los demás prisioneros de sus prejuicios. No les resultará fácil. Sentirán la tentación de quedarse en el mundo de la luz y desentenderse de los asuntos humanos, y al bajar a la oscuridad se verán al principio torpes y ridículos. Los que siguen encadenados se reirán de ellos cuando les cuenten lo que han visto, e incluso pueden sentirse tentados de matarlos. Es difícil no recordar aquí la muerte de Sócrates.\n## Ética\n\nVolvamos a la pregunta que nos hacíamos al principio. Si una ciudad es justa cuando cada grupo cumple su función, ¿qué significa que una persona sea justa? Hemos visto que también en el alma puede haber orden o desorden. Pero ¿por qué habría de interesarnos ser justos si pudiéramos cometer una injusticia sin que nadie lo supiera?\n\nEn la República, Glaucón cuenta la historia de Giges, un pastor que encuentra un anillo capaz de hacerlo invisible. Imaginemos que tuviéramos ese anillo. Si nos apropiásemos de lo ajeno, podríamos evitar el castigo y conservar nuestra buena reputación. ¿Qué perderíamos entonces?\n\nPara Platón, la justicia es al alma lo que la salud es al cuerpo. De poco nos serviría que todos nos creyeran sanos si estuviéramos enfermos. Del mismo modo, quien pone su inteligencia al servicio de cualquier deseo puede engañar a los demás, pero cada vez es menos dueño de sí mismo. De ahí que la justicia sea necesaria para la felicidad.\n\nPlatón comparte con Sócrates la convicción de que, para obrar bien, debemos conocer el bien. Ahora bien, podemos reconocer que una venganza es injusta y seguir deseándola. Por eso la educación ha de enseñarnos también a orientar nuestros deseos y a encontrar placer en lo que consideramos bueno.\n\nSe comprende así por qué Sócrates prefería padecer una injusticia a cometerla. La condena de los atenienses podía quitarle la vida, pero ¿podía convertirlo en un hombre injusto?","ids":["socrates","politica","antropologia","epistemologia","metafisica","pedagogia","etica"],"resumenes":["Desde sus primeras experiencias en Atenas hasta sus viajes a Siracusa, a Platón le preocupó cómo formar a quienes habían de gobernar la ciudad.","La ciudad necesita productores, defensores y gobernantes. La justicia consiste en que cada grupo cumpla su función al servicio del bien común. La educación permite descubrir y desarrollar las aptitudes de cada persona.","Platón distingue en el alma la razón, el ánimo y los apetitos. La razón debe orientar la vida entera con la ayuda del ánimo. La armonía del alma se corresponde con la de la ciudad.","La opinión se ocupa de imágenes y cosas sensibles. El saber inteligible comprende el razonamiento matemático y la dialéctica. Una opinión puede ser verdadera aunque quien la sostenga no sepa justificarla.","Las cosas sensibles cambian y participan de Ideas universales e inmutables. La Idea de Bien hace posible comprender las demás. En el Timeo, el demiurgo ordena el cosmos tomando las Ideas como modelo.","La reminiscencia explica el aprendizaje como recuerdo. La caverna representa la educación como una reorientación del alma hacia el Bien. Quien lo conoce debe volver a la ciudad y poner su saber al servicio de los demás.","La justicia es la salud del alma y una condición de la felicidad. Para obrar bien necesitamos conocer el bien y educar nuestros deseos. Cometer una injusticia daña a quien la comete incluso si queda impune."]};
-function add(parent,tag,value){
- const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
-}
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
- const [titulo,...lineas]=bloque.trim().split('\n');
- const s=add(lectura,'section','');s.id=ids[i];
- const n=i+1;
- add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'h2',n+'. '+titulo);
- for(const l of lineas){
-  if(l.startsWith('- ')){
-   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
-   add(ul,'li',l.slice(2));
-  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
-  else if(l.trim())add(s,'p',l);
- }
- const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
-});
+if(lectura){
 function actualizar(){
  let i=0;
  Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
@@ -185,4 +303,42 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

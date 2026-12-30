@@ -1,6 +1,6 @@
 # Índice del manual de Historia de la Filosofía
 
-Un capítulo por línea, con su número. Tras la barra va el identificador de la ficha de autor o del capítulo aprobado, sin extensión.
+Un capítulo por línea, con su número. Tras la barra va el nombre público del capítulo aprobado, sin extensión.
 Los capítulos sin barra enlazan a su portada en preparación. `##` es una época y `###`, un bloque.
 
 ## I. Filosofía antigua

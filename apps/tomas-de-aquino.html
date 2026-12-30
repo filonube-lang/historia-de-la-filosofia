@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Tomás de Aquino: biografía, pensamiento e influencia.">
-<title>Tomás de Aquino · Historia de la Filosofía</title>
+
+<meta name="description" content="Tomás de Aquino · Manual de Historia de la filosofía">
+<title>Tomás de Aquino · Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Tomás de Aquino · Historia de la Filosofía">
-<meta property="og:description" content="Tomás de Aquino: biografía, pensamiento e influencia.">
+<meta property="og:title" content="Tomás de Aquino · Historia de la filosofía">
+<meta property="og:description" content="Tomás de Aquino · Manual de Historia de la filosofía">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/tomas-de-aquino.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
 <meta property="og:image:width" content="1200">
@@ -41,16 +42,22 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
-small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:32%}
+.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+.retratos span{grid-template:100% / 100%}
 small{letter-spacing:.09em;text-transform:uppercase}
-h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
-.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.hero>div:last-child{min-width:0}
+h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
 aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
@@ -60,25 +67,61 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
  .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
- .hero img{max-width:146px}
- .hero>div{min-width:0;overflow-wrap:anywhere}
+ .retratos{flex-basis:min(22%,146px)}
+ .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -95,19 +138,234 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links"><a class="action" href="apuntes.html">Apuntes</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><img src="data:image/webp;base64,UklGRgojAABXRUJQVlA4IP4iAABwfwCdASoJAQkBPl0qkUYjoqGhJ3TLIHALiWlu3WAZqB+KvpG8WPsv5Vegv4z9F/Wfya/sPuGaL+wD/S9Cv5B9ifwf9u/cP/EfvL91/53/O/2r8M/UP4q/4XqC/iH8d/t/9l/aL+4/uR9YEF3TP/n+oF7PfSv81/f/3r/xPpv/0voX9iP9n7gP6z/6Hjb/RPYB/p39y/5n+G/L76YP57/vf5P/R/ur7Wf0D/E/93/Mf6v5CP5d/Wv+D/fP8v/8/8r/////98/sl/cP////j4Z/3D//5pSQ8+OeMsxZoTcAs385AhTW+3jiSBz82IcisvtkAOtjwFi3+/vBX9vuzf6bd1scpXgTVJWHYL9+Wxk9ZBpf7o+g5VFZizQfHmGuh2ya/Zs1MLfx301UMs1GW334sjRtpx0Y6yR7sG+CTIQoRYQHC09ZqXKcGWYYcO7L7qBlxC31MWHNhNtORqBq/r3AoLp7SiPrPBHprqZx0vXzRnXR7jy9z0d6dNTxX18078bDh3ZQFQ8DhwDvRYI4jRPCH+Tms5oyG9NptExni7b/UHAIBeYQoO+W2QMGX9+7Ovxs7XauWUpT9HHLRHf4nf/5OQklT57dWSrvmA+J+LHYO5RP5POaxEnWgf2pFUHlH4Js4v0OuFOfEPqJJj4Kj6tLKoX4xgc2C0YKS36cicZBw2Mc5MFODJiHs/qg1KyuIAVd9fIye3CK02SSA/0ON20KQdBNpWq7mdp5Ew62LHzIiyA2BTZN5OInaxJQwzHqI4zwLuKriXoQoYm6uNXXYp6Hm9UkEGoqLxZgMh3cVrzVxt0AEQC0bAEffcJXiqAjHuWN9DUDQqehuRFsi91XW0YsYHzskRgONh25yZ5zCr7vU0exGsRZTO5dPQxJUbEUK8kMkhj/FbPVzCqAHOeujWDsxhkQ2Bmr2a6Ue9An9DD25AXBAkDMdjDp44Ta+I0UT6NsP9uUXWsKA8/+Gzk2H1wqZNEq/xmpl7KKdSjym267LNVyrQiNMmVHsx29SlVtfkEX99hmbRyqx7/y9lafi1TwMyUTZhXOHNXMaVXJ8WRbH5UsMhL/O4/vi3iEhrZXGo9EFtCNHZvnPkJtNUm87YqjoiWnQq35a5E39CKe7XYyb4C8maMO6iXVMAuP3GYu0dHcA63ReN9BMf7W5WJXBVAozC1CFo7nf8Oem3C90kf2Y8H/7HZzH9sOzCOranrUn+1Z5Fv8q4GuZ/ro6wpM/aIja2Ce4ejm9HDUSnZPreko+2j6G/M9uWydxq+Ym98GHrNvw0benojM7vYQ43a6DQwjEAURENAC+rtoHsleHu/CfffyV2Ot7QnJbTyku+BDYPB1UZtuVHKzXaDpfC+FxfY2b0lhAAD+/SugEo+Uru6tei2kOeXt56sln+6sqt4YRB5Ik188kHiLJttBPp1WEKZ3FzZ/f+C+gI3t/I5jI33NShcIaD0KMbmFyJoEI/kqvYFeUeJn247ZRAVwVU7q7ys0zoEya9gI1IFUQoJugGtAd3Iy2VVVN2rruBCKbPxxYtU66CUlfwvs7UPpwNV4JUKF2+ywvT5cl8A/2c/jAChG24zxjMI1O+sMJfupgET9+Sinto0WwEB4U989YMXe15tI/DV/3z2gguQOqdEq3QkRt7therKwlCjJdyMHRkULwVjFMJUTg4Edq2YjaciKZV80J2abmpOWTk7bnqsW7cHoZlYP725BemZsMe/cDmTVc6dUU449XmrJxUsG3NYhu9hKKkqtR0OKc4PtJwr8CZxQmmIA4gYwHuNLYrERGd5gkdUGFLNgCtRiQIWaeeViHpxI9syt1usENH5WI/bxuCBG8JbgmhIFB58f9Atim/6ZhfERRLvRd5MS4swQHkFSrBZEd+RZ3hiIH6Xtn3Uw3BHNhCSIHwHoVaBYjr/4cJU/rDXMn+RE4sVIqrQ0lBuWN44LhYICJCS9uZySrZ1q6LCbUNmPROC/CUwsudNvD+4wnakO6WpSAhbK0csw9KGwbwkgkSQ9W5OYbLtJpibhWuHCPQvkypmHIka6Cl56I7uAnl7Vc+bvwQXMOZ8zc2sd23aMTWJ0vrHIZcj5NDy661uTRXKhM3D6u+K06RbkwCTgANrCicaJUus8Cre6o6Qyh2+AWn8zgWZW4UFHyFUNn6vZU7rXQLr6N6nTSg6EuPE2ji7PjbgNeIhcyHcNGvwH7eMz7loQV3sluBX7cwPgDsc2ZRc3l5Med+KPr7B42c7p8W6FRPs19drpGfG6gZ55Ly7t2QN2KsYZ0mZc6d8K4eyPY6LwFkmM7cQMsOibdk6RuFzx2cD85piFXUzM8LnrhyMbR8ZaSrKB7yol7UQ9guHe/dJw6ivlSgjZ+gO3+O/CP9/Egk+/8MmZNMYKUHTGqrCcXFZ4as4yu5zIfpcKM2ZoRmO8pGllgNSl4Phh9Y3t1UVvxWhKwH9N5aj7j5dvw7y3y2IHGl7oxgt1CiYAFUdXzh1tPmDSrzfWmyZEU7A2r7Z3vDyjl0CmhTJ+IO+HtgAHBfxAoe//3PlS2uSX8AJf+sBu4Q3KeZJxXytkUSCIZJhTveDzXdGVDiLwCJsiQCsuis+J9ViEZdG4Eq/VNn0cQHhLk5jlXQwRF/lGVFSGcOKdC4p1YFWpp8wTzy/yD4KXW5cUEvqUiKHCt5z82qcMKNH+LULlyG0zVJFtG6OUxODDbi3v2RqfJ8QeJ94qjlXh9+K2uS4LvGyeeu0DJvRfiwOYEnAlgXFYAXqQ2DnayfoIocvs1CA7NeSiyDHGoNjXbr/PorjaxrMC1ZGy8kbETB3PKHg8tPitzvokth3/lAg884IdoB+q0lh0gE/W7LzyYfnYPppwoQJxKKXmttpkoC3R/jJTkjCDB+FykUMF0zBExeIXVhYo1SJo8LUYQrZB+rOXI23lObohX5/NTdkzOtSpFEAP5Sq0LS0fn1BYWRSzeRdJHkfvLNtGb3/TS62COsHmmkS7/uWUeZjtVccAA1I/7LJTHV7ki8OFRbx+PFffJEMpVySjZN5KBrGZhi5TxnMUyXoVmnVerXz0daN3sDDj2zK84pq5wHU/JTPQVRzmP6NIB+i8OK+oZ2K7LIEP5gCWVzCyLIoRRNOfNmJzSymI06ZGfEORJCTfF/djCjqYX3ajF7m3QbvBO444DjWvrJSOKlDtBZd6zNRDWCYy4WmCFebAMtUt+u2giqSyJ+wZ011GpEBBLw7ebY+hXMl5f0JTJAbqVSWsNGmIL+jvMSwshgW/0+yzsgwsF0AREoqkeMVt+KlfXBDlh9I41U57WFCLtvFIoWdnBrNpxDAi9Gp/Ke+3edhsPp+ADuVY1clWz2URTGn/NhA0wTOu3fgafoc5hxK0W990gJjiCpGgFLrzAbjweiwi4fvXw8noXNapdc4nUv/xk2xbLEMn5EF/LcOY3Dqo3gQuF8tHwkZqtnob4pKOuOiTmPaKO+j8AmCxqkP/B5LOjGlVYk1GK+G0BxYTXWkhDr64pPLdvJ2diomz3hJBq4Ee2q/kyI+UuBYJoDuXzRY3jSWewvPLKWKbGN34NwenNrYx4exX1/vEsQc0m3A7YkEVjDoasUnca0ETjfa6BRBU0FZbH/wYBHxlqxC4fhpPBJEtxy3VqJqkDf/P5/woIZisbE/OUzxIRAjJF5PcVc0IrHCXya5EGCdexzLU7BUDkrCEUaDYHeXlHpH4q/iX7Ez2V0ULlzCBhK677y8AfjgpAUA3n6zAotktj6xiRKoNoCuDDvnWoahp1760JzMjn0jtrREHYSEyskf413KG+b8CeqcDkOFex71wcnf6oY5Jt3pvzjZmmA8k2cSSlOCEeQbNa+AMDndhevX+hFGDDbMQlAanZ5KtlVIjxc/5GPvu7PteDl2xvImwHE+usgex2M4gka8lBgasGZLqrPWmbt+TOYrGooj9wgfXLfFFdIKIZKSZ7DC2ORRoV9E5Ph/UvJSgejm/A31o7b0xjDH+VnC2MDQhhRDizoEOpbGOcwjnqYSFJxJo3Y8OQ9Ga+VK3OhgC5B2NKKmdTCXuq4aXxOgQuH76K6F5Kp0aNqMmtFG2R1z38PutXszcZq9lf2TEJwG8s/wPPk7tlK3V3LJS2qSL4naOf5dyL+iq3Px3yiPWloYB+ntkHqSkmzc8mG7bvvudKe4uXcWHbQyocbfZM8DsQ0vlOO/l2KHsEtqSm6WgO2/+74oM606kP1+7K48gBD9KVCcn2LjCrIFGAdGcJMbYYDp9jcVdVXcqx3QzGF8GiKocdZW4utWQlrwGYmEMtezi1erypPZVC3UJLA6eV5zr1uWJ9dFOrpqygeZjo7Jiw+LSircwt8QZesFxNMGapKdEpyf+xa95TsCWkJ3uKZP0eOo6qzZcrdsLHAXCl4oDeuteFnYVRkafklsqOts8jvvvsZ+6Awy6T6b2waV3YoieYvY861nAB3zAlpJLEZb/V5WQq9F/FIU3PJcZMpCQ1SkddsgzB+ZoBNqEQKhhJh5Z2Pah6gH1WNIU8HotzV7TWZiBqG3bu97GyCw2C7kG3gcoenfO2/DPQTHDwuFsDOi+psp/jh1/JWjz2ldmqbJMu1GaYXWC+cRWZmefVdylwblXsOtb1k/L5JfW58+aNL3+pKMcBxew9tZQLjp4W7FzBKxs+A+udc1+Ccyb6+fBDgJ6Iq7UQ4RWJSQPxze8tjLFG9wkYmc+N3EuVq9rPet2+ScgOMwX1lLChg2XtVagsF0kD0JSOR0j4SMhjR3KumuzXkkjujnDvi+dqhHB/pOh7MAkIXV7aane6Gsp9gvHElZ4KtMVqHZg/Coi7Wisf9ypM6WrASKUJIlzNG5O6qzvS6bklbY26+UYziKYRDJmAuIOX7HRWgSbVOip3YU2DL2YfAS6/X4J0IgBpGu9zhvp+xpfLMqZ/ywKgNyFXZXR/hTHYRjudVLyLPYc7fgIewQNUpNMMtkpEXu4ms5EMjeI4qjXJkGF63hx/Y23bbhgu8S2Mgax87dhVpj9N+QjSzbLN4v8XpzX87Hnyk1ZbfmjjfZZ1Qrbm+K0RqatK53ncTJnua6yqAB9wEtoVq6ST9UfgnkQ3iRLdAyH59XP5qXOBmiSp9hD4KfyBmLsuSzJSZX5uDKrC5oEk+UzFhnOOQFZIyoeghsZjSsAoByNkIqqa0kIYy56cbGvR/mBx+spBGf+eWYXPWnNgIKNbQR4pXbbw32fuYStASRieQLLIDxLLUuu6GDchr69GVZKsb6MFCaTwQf+i112beo9Go1ZCO5HYf571gxkttUUgriqgYCXZGc7c+uOAPITrLH0y48CUsu0gCrmCmp8Q7G8cgtq2MkeghWJQG1eAIEXbqT9yNHuK4/q49Cjdn3m+fjzDznkymPDCzP67hmkAtBkdixw7D/y36bkHVqHKRfXTiJH7UiISD8/r4uL00fOcG4xLnNHD8rLGwH2nV1xpxgf/Xi24OPRdZh+Lppib/rZZFUr1zay5vZBl82BZHpW3RiRTuG4B5ZdGvp7+f+JiIS1B+74pif0dN4f3XVzWCHykLS30NizZsfSihpG0HhZgNZKWoqtO0+CntVowIDJczv31aDP1E7xA87eAA2H23v5dvZvCNyeyXy2aY952RlIp66oqZfojVpB+3/LgSG89Vks+zGRMWVDU5JxT4WbF3B+AVRNYDP1uwFbmzCY6jkWfcUv5tH3p4CnJwK19iH07PLOIq+dds+/QXdrXeNYx33RSjuuuE9zxeMOkzDfzSqOGWh/EWYkObFzgcpCW/R2QD4PnvmSGAU3Iqjfmy5fCTvTn6rmchqyiiIxZCU0Eg4SCS3PX30vaQIex0xkfMHem0oB3B24Fx1W4QrahMmjqGX7ymM/Jf6zpAobtvBQZ32+yncR7Fg6Cs9Sa+NTTXPz9/5n6V/Xrji4Ftp4lA0mHYBrAEttP2k5glDH/N/lUYJJ70iVxQs1YctqBpgV6tS5hOJJiWS/00ksfWkE+sfeER5zOTfaJTzQX0ZDhswLXST1dU9nNwPGNqXbYJB17r7OUbHSw26MTrC8TAXfNlq3T+kiW79Wc/29JU+iwC4JPxT8qaJV6mb4Y1bU3izg3lrA8NeVZbHNSVB9hE7/kLqAreUtMv2duok8lB9oamy3gH0i3Qk7x43riwoyOkGOzUJ5gVspKoqUmh2YWFnqyqMc65RnMbUSnQCyavhRfnXd1F2yFPU6/6J/D+9NhVYG+issD06nVKEcorenxsqzM2kTnLeEQaL5vxPjWgAbcGZr7Xzj46KAupdaTk+ksWY7xmzD5Devm4/DyxWq3/kuNWQ+ti4I1/Hvoq+H4NrGoXMw+HMPX+1FIGvhoNSql9dMmS9vMipuIKUXvLidB37i83nVDOv1lRD9DAiipBa066JeOFOmJvSYyZMd54LlevCIY71eWfNHXYKmjQ8YNeOFnHOiEdRWTEUXhGkTmWEVOMJXgOM8YM9Rua9kSVpIeeOjAtvJUifGuS/OS1S2YXm8cceAIK9TrJJknSXdY2nFtrHl45tWl7sxjKEJ8vswh64zHnNFu/wQ7zMs1GoeM8Z2V1CQrgqwJ1zH+aJoPTbn0gGPf8C5ja08CKS8aXxj3QnqQTjtWUDY0Jnmrmfvor9/HvX+C4dWJ2kzc1B7p/z+Fo19FsGWXUy80TjhBkABFMNnREDwtK3Cmw6PmB8w6hgTfafidZ5UQVDudJRPQnkge9pVEdzL632//lvQ5KADRoZ6pTjy0+WSSMOLlJxnU2RwU1feECxDXD3JO5zTOzDp6MrVsoTevgtvN0yLgIrmDQhlz5kRxyzngow8Mw+98F1li4VW/df3Th+26jl6tgErebuu4zLWytUk5wQzmr1mJJb67Klyx3GUjOh3vM4q9qHDAOtne+X4n9y9NBTRmV+NhfytK8iJN6k4oehiHPj38NDUQERbBMEBjHTUNGRquCoVjkF/ONUT1rpADt+0nZCrcykthWjhUbZ1FjsfTzPKVC8Mc5b5zxuiqA/fo3d3thJ9Kryp1MDHw55SOiNFRCTkv9BeWHpkPCVXVFKwbOXwNVmec5ku3JjSP2qsggWlYhUL5lX4kITSjRzpUpDSIhjjo6ekDWmVjtDPoOAHk922amV6B47GimJl7rRejfpmThSU1Fzq4UQ7s91ubBvNEpEoCGanjE6r1YpHsdS+kkuov0BOHneSsGQLY7e1CSSf6NE40Ypoet7s9ciIex/XTZytn6lYIgYkdw/fokcXvBsoVFgjoxdMxZwf5qBaAOUeWoizGjzX/aWXkHCYlfje9lKzdL5QzKLQNiuhsDWhcZwd8B/3YN8ZuD3qunTwJ5VlnvOzjg30oaOaigKSG8j1v5mQeY3NI3z5LEQmw4+6qW2D3T+YZs1wsf451cfbb0b9O85+zp6QtRiE6VaOBN/cBSnZlIauyDmpTG+SzZTnx9DrsJG6joiItJ6+uLAgVbxKiU4m/vxf0MnkV5Dd7L1uOO753NwlPtIhVPeIzwmgkdigS4f5L2kgmsyD8ECFy0/vmP54AwasXp8/HQh1M3o7Map3P5gRMcyY6vBm6C2woo9brzLyONqlwVGdofwjym668lDjxxFLwxp1o3T13fx7cVT90T7rjKGsR7iEwjegt1Z4eYr/AmZCY1j/r43QXfEisdynuv9zkrPt+0MbkMuW5w2vnHD+v1azXxBw8NHtHxz9mQmyZ4YuKvsvKZsgMYTIHLfnAyL5D0Tz8qbjaKu6y8AQMs+wbQhaOMsqPhERHLdZ7Mx3nklL/MX7S7pmUxdBXj6IpaQ75/2QN7+flgnUHdDSV8Y1qnZ0VxVJhlRybD1x4X4v3hwo3a+fTUHakfmU1dl6QB0fWcyw1m3kUExwkXQ892WxdSFZr2IfLgIxdYx2yh5sKSSqfIhh5KHQS1nk5yOGyDVw2ZbFPhYjmA/9Pb3FiWzrCMHP20n8tJC7LITuGdr8KHbKKOnTtmOg8YNN8JF5g3boFpQLN1vmQ8vn2KK6Y+rk2tlVgtn/9Lx53+uEKfZ2DxuNQvoydm3Cu3csKsOlqPxhRnDQsR1wbllWfI64rUhM1wcQXnxcaT4ALf1FIbFNqfZSouTIBrgu7ap1vyuUbOd2EuIRapCKtDoqc5ozLz4RBJkmsLXMtDAK3XK41FB59od8ZjpOTozfO13kzWcPRfALpZbeNfjs6QtU9RG6RCBTHY4PzeN0Lv4vzOWYtv1bNvpfeZWuFmPiqwzagRuzw150otEcfK9PeDm4j577vIxxzzGCbXeupGTNZeQFrLDNbMt7BWjuXrgA0tTSNUNiNOsbUKM3N2siXo9X+OtJIB2tPjKCZlU3NCueZZfESDkcHnkDu8K0povQAlA/kfwtToLsxfxPn/cOpleTahrPlvji2xzPpsJxpywHQlWyyrUIU6Plx3VFhBtkI7g9Kj6pAi+hw+FBGyTxPLFgbtjYGyXQdzKhfaC21c/l0uKIhjy3EQvvkNS3UWDgtEgv2LQcrEW08zRoSsMBBG9WmxYURIR7WxFmitrfwl3mD9jpdj5IQ2ovX0+bYxGGMF8WoInNNTwwu6p8Qxq4SejEwYGMpVNjjcJiBwK51yPIhAUzh4cWtPO+TSE54b7p9VpPUMOXmlXj/Lg6yjIyFql3LNmp68puvDhhu2txEmkVcEVjRj+aTBYYzCbvQoHz5VwLmxUarEZ6wMfd+BLILb/EAv+Hj+uHssOfqYHKQK9mGOvCIg7w3jyyAAca0pa96z+2lFxVELQl9QcM1x118cow0U9xoNFj1xKULvTOYmsWgA/zAxyndMTBoTWpO92AGbks/eCej/bP0rgNAY/I2HQsRlphBi6UqSj8ioybBD20fYZo1H/fToLip8bDmHnTgClRgS6MQhAy1eW24PJPzqOuWIgyIbPep9yNe2+u9B0rIFEnYCAWBwEr4ZiRoVakX2GkB0gKhx8Y9Z2AAYKMrWI1GG1aIp1BmlRpBo8ZH89JC390tuNDD/0vtSnhmzLmBX5bNf82TaXbG0RtH7iU0q15sqLJmfCcKJ2kcSElCjLjSYghTRUxLDC35ogZ72s3DzKXAxF87D7u9Xy4s2ILMIapSa1Qim47yMtednPeG13ZNS020xDTAnAYTUiAVEi9CQgvL9lEDlp8tCDrE1MT0hjkkE3QHiZB9szPUn59m/Wk2/NVoAKCrrYOHINcanRdmqtaydI0NwH7OahU5cWqo/SxLysL66FluYZHTTf9XxsV2OmCJzUhEM1E+TNelaO+rzUuse+apWG41aPhI0hUr6Ldc/GRVJ4MUjQYYyEYHOiLp/eL1eCrLKSyACRWYfDIp9DLDRqAl14Q+eN22IFFNwJXBhMeF790vjIzC+2rDx35JlYpm94EUmNpgK+ZX8BkN3YKJm7Zzen2v3E+XNKyuhftm/FMFuGmb3BcB7Ersh+oa72Z8jrSJjrFkqTr74AATixiv6EthiS+Y8gya4uBZLJJi8hym9znoXLovpPCwRikV57PqxBiwWplb9s0cP1v4IDaA0aj+aWNYk1uz4x/TyoApVVGbRHNbP3trAMXBL2+qQA8BtegkLc0kTieadJy9Sy/6r95eyldCkQQdfp+Q7OQKEZvfsxJOFTNeM37r/qc4LgRCkY+D6VOC9I5YVP/x4XySiYjd8zJ2b1pyrjCGceh/QX+72cbE5cdLsjmkSYcwlljLXGpaRj865bovy7Jj3hYzGZebyvfXHg6IgdAO+TIM6Bt4HfSOeA1MJO8ZOPcadwLa8gM6FVPd4uKjSLGTq92dJGtnApFDAgvtAiy+xCng/bsaaydtX/CwfeZSnx8aXzKNYlJOYtateb3YWiVzWutE04USeck4rPkXgNM3lmjY+y5EkKsqvLlHgGxPjJtUpy51po4uAqUZWefrDnE2OyNGk9nmm12aR7Oz7u8o2uP12rhNr3GCQe67ySgbhJ3xkX0LkLxezx4PgVvT1KpnUBazkYLtGoa+TSHsFRHh1PoUb0b7vZ6DHSuDssnl8FecZoZ3zZzC0ejt4a2LbJEPo0QNjLqsLzYsCNxqNEGHqCoQcv+XJ2iQaZaseYG7qicEO1nkhsf3NosYdgF2u+/uZIuh7W9TjZ2aIp+AmyEEZgbwqpmR5D+Cq8vGnYrl7lSX1er0GrDoW12qQRjrXBNBKrEJIzx2/4TAxkQSsaQE81/w7zFFmd14aDRd2/7SlSTlenvV0SKnEPeZk7oOFlsZtCTyJPZoFxoXaESFT3EN5lN7XObGQitff7HegGLV7eeneI9hElulR/bh2SltTtsjAGYwWZ3iMWt6bQfpDyeY3O06OxOi3GsYaPSrIrX09PeNVPSaEXH/NW+uuIo1y5BkPQJQOIjxhOckjdayOoHiYTp6gI1v3GcwjHhRSitu+GX56qbesbFCx0mWBJX4GK53qJ6qxwNWpfFdzRcK9ayj0ZZoSVea06L5n+bahCy3HoHx79K90tK4zIkTST5/EFQ2bY0J8dHPohGz/iOgARSFHQZ3lDLYTThpXKKqIBIQ8PZ1anyAK9V14s8JQpwa2QukAyF6EmSRb3eKYt9WlRhzRtP3+HDoj5UUq2SbPlyc9vbL4M+6759z4mumJ37aeQvQm1QFRncbCVU6g3pRu7PraFFKlxgdHCPalhwDhci6eUYlKnt0JZkC1kRNCruXPyxY6wVnQUv0qe3bDsT93WEMVCxKHvyrjQnpaKmIZr2l563gSNQy/E90H4q2asjfIHtA6qIXXj/wZ9shpck/TP6lwBngg0kri8Re/RJZhnKf4ohtqOwbxfYWOOJDsJVlMWzTiZcMiytD4y54p7RXSJ59DDSPvFVmi8SDI0U6S7Phg0eWbH6YNjjHDV+IV5cGu3luyNW2Mlvg3OpGqJiysNm1oGfvsn4l5sOrq2TiD0K6d0N/dNd985Wsc+s8OVH95JBmmpRhJFzrcphy05ob3u7jz+BjC5JId08M8J2FCPcHi15jACSYKxBWGna/K5WpDotBcFMCB0FklyMhf2bhLh48Of4TD68KJ6rAOVy1qvBdU7VR2lEWoGlbwLszUeqBZ60S/t78pdbOZBwNFkPQeyBqFB2blcy7/tVeH1YaFmlCrnrf9cKCr3pL71gidAAKRmEKjJ6g7rJoWqkkG2NRHil26d/AYc/kYcZpmdPNLVMZZ0SqDOqBsxE4/cfSXoxJfkGehAM03ghUlROuHQruCHlqXLLrannE2tH4siPvlthnz8GatOQwy5ryTgS7LwthoCn5iPBXep0a2wXfxe5PGoxthMlCufyxVX3tTbcTQmyt9+iy8VnEGcb0xJN72ttwWMAUCKphU7Uu+SH2xVE/jpOLJuQchtyFo+2LTvCQtmVGOXC5Iqtk+//haxygTvBh9/qOgNuYcUsBOHuHfrCXPZr94YtHnofq7DE0/xj7mFx4BdZF1pad/BHuLFOQylJX3Q2rqbpgN3Ii2ZojWI/1HSgKK6mDv6/Shzq2HXCMM3VfSpeQp+3+Q+CCib10mCNJ0EKW6vcC4pbgBrEEqkACRVkCmvpGdntRqm5QiKqvdxbrH3ccGPyy9/LQEk986vUdfkIpdadxvxex1tAbDvBjKkGSejPtmoSKrqWYzjYeyWqklJgTNt+jpmAIn4piZ+fSILQ++6vYtDvjfllg1wTqr01GVFx7d2F9kQBiTGygTcf+y4tptgEThkOgWbfZa7ZFJe6V4OXEHjpr+OMvzZh+9nUXVgknd+3Fifn2i7YacQbp2/IIWuNnh5cxRrC9URTDV9GMHUhwx1/6F+JMWp1zx/EJ/RAxDXTkMY/ronZWanNwhLcQ9ABxlIqa36CVyBGllRf9OmFbJqEfoJbVa5eKnAqRPU6+r5WAHfXOoRij3/Rg+ZDu8aRvvU6qQ+6p2hYXodtF9+/9JaRZwVhWk8Y2Hx+Ab9NXaISf4QFhFtH5B7OJpMTmSa0/55rhPbgAAARX1j9LdJC7gobe+IJumViyomt9b93NIrlzbUwAAA=" alt="Retrato de Tomás de Aquino"><div><small>Capítulo 13 · II. Filosofía medieval</small><h1>Tomás de Aquino</h1><span class="fechas">c. 1225–1274</span></div></div>
-<div class="layout"><aside>
-<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
-<small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-7">7 · Fe y razón en la Edad Media</a>
-<a class="word" href="word/tomas-de-aquino.docx" download>Descargar en Word ↓</a></aside>
-<article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-12.html"><span>← Anterior</span>12. La filosofía islámica y judía</a><a rel="next" href="capitulo-14.html"><span>Siguiente →</span>14. Buenaventura, Llull y Duns Escoto</a></nav>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">13. Tomás de Aquino</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/tomas-de-aquino.webp" alt="Tomás de Aquino"></span></div><div><small>Capítulo 13 · II. Filosofía medieval</small><h1>Tomás de Aquino</h1><span class="fechas">c. 1225–1274</span></div></div>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · Fe y razón</a><a href="#apartado-2">3 · Metafísica</a><a href="#apartado-3">4 · La existencia de Dios</a><a href="#apartado-4">5 · Teoría del conocimiento</a><a href="#apartado-5">6 · Antropología</a><a href="#apartado-6">7 · Ética</a><a href="#apartado-7">8 · Política</a><a href="#apartado-8">9 · Valoración e influencia</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-7">7 · Fe y razón en la Edad Media</a><a class="word" href="word/tomas-de-aquino.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
+<p>Tomás de Aquino nació hacia 1225 en el castillo de Roccasecca, entre Roma y Nápoles. Su familia era noble y tenía al menos nueve hijos, de los que él era el menor. A los cinco años lo llevaron al monasterio benedictino de Montecassino, donde sus padres esperaban que llegara a ser abad.</p>
+<p>Continuó sus estudios en Nápoles, donde conoció a los dominicos, una orden recién fundada que se dedicaba a la predicación y al estudio. Cuando decidió unirse a ellos, a los diecinueve años, su familia se opuso y lo retuvo alrededor de un año, hasta que cedió y Tomás pudo marcharse a París.</p>
+<p>Estudió después en Colonia con <strong>Alberto Magno</strong>, uno de los primeros filósofos cristianos que utilizaron a fondo la obra de Aristóteles. En 1252 volvió a París, donde se doctoró y fue profesor de teología. Pasó casi toda la década siguiente en Italia, y en 1268 regresó a París en medio de un fuerte debate sobre Aristóteles.</p>
+<p>En 1273 dejó de escribir. Según el testimonio de sus compañeros, dijo que todo lo que había escrito le parecía paja en comparación con lo que se le había revelado. Murió el 7 de marzo de 1274, con unos cuarenta y nueve años, y la Iglesia lo canonizó en 1323.</p>
+<p>Sus obras más importantes son estas:</p>
+<ul>
+<li><em>El ser y la esencia</em>. Tratado breve de juventud, en el que expone los conceptos principales de su metafísica.</li>
+</ul>
+<ul>
+<li><em>Suma contra los gentiles</em>. Defiende las verdades cristianas, en su mayor parte con argumentos que puede aceptar también quien no comparte la fe.</li>
+</ul>
+<ul>
+<li><em>Suma de teología</em>. Es su obra principal, que quedó sin terminar, y ordena toda la teología para quienes empiezan a estudiarla.</li>
+</ul>
+<ul>
+<li>Comentarios a Aristóteles, entre ellos los de <em>Acerca del alma</em>, la <em>Metafísica</em> y la <em>Ética a Nicómaco</em>.</li>
+</ul>
+<details><summary>Biografía y obras</summary><p>Tomás de Aquino, dominico y discípulo de Alberto Magno, enseñó teología en París y en Italia durante el siglo XIII. Su obra principal, la <em>Suma de teología</em>, quedó sin terminar cuando murió, en 1274.</p></details>
+</section>
+<section id="apartado-1"><h2>2. Fe y razón</h2>
+<p>En los siglos XII y XIII se tradujeron al latín casi todas las obras de Aristóteles, que el Occidente cristiano había perdido, junto con los comentarios de Avicena y de Averroes. Ofrecían una explicación completa del mundo basada solo en la razón, pero algunas de sus tesis chocaban con la fe, porque Aristóteles afirmaba que el mundo es eterno, y su Dios no lo había creado ni se ocupaba de él.</p>
+<p>Ante esta dificultad hubo dos posturas extremas. Algunos teólogos, fieles a la tradición de Agustín, desconfiaban de Aristóteles, y ya en 1210 se había prohibido en París enseñar su filosofía de la naturaleza. Los llamados <strong>averroístas latinos</strong>, en cambio, lo seguían también en los puntos que parecían contrarios a la fe. Tomás pensaba que se podía aceptar lo que Aristóteles había demostrado sin dejar de ser cristiano, pero para ello había que aclarar qué relación tienen la fe y la razón.</p>
+<h3>Dos fuentes de conocimiento</h3>
+<p>La <strong>razón</strong> parte de lo que conocemos por los sentidos y avanza mediante demostraciones, mientras que la <strong>fe</strong> acepta lo que Dios ha revelado, aunque no pueda demostrarse. La filosofía se sirve solo de la primera y la teología parte de la segunda, así que son saberes distintos, aunque tienen algunas verdades en común, y por eso Tomás distingue tres clases:</p>
+<ul>
+<li><strong>Verdades de razón.</strong> Se conocen solo con la razón, como las que estudian las ciencias de la naturaleza.</li>
+</ul>
+<ul>
+<li><strong>Artículos de la fe.</strong> Superan nuestra razón y solo se conocen por la revelación, como que Dios es a la vez uno y trino.</li>
+</ul>
+<ul>
+<li><strong>Preámbulos de la fe.</strong> Forman parte de lo que cree un cristiano, pero también pueden demostrarse, como la existencia de Dios.</li>
+</ul>
+<p>Aunque los preámbulos estén al alcance de la razón, Tomás considera conveniente que se revelaran. De otro modo los habrían conocido muy pocos, después de mucho tiempo y con errores (<em>Suma de teología</em>, I, q. 1, a. 1).</p>
+<h3>Una sola verdad</h3>
+<p>La fe y la razón no pueden contradecirse, porque las dos proceden de Dios y la verdad es una sola. Cuando parece que se oponen, o bien hay un error en el razonamiento, o bien se ha interpretado mal lo revelado.</p>
+<p>Además, se ayudan: la fe advierte a la razón de que puede haberse equivocado, y la razón ofrece a la teología orden, argumentos y respuestas a las objeciones. Tomás expresa esta relación con una frase muy conocida: «la gracia no destruye la naturaleza, sino que la perfecciona» (I, q. 1, a. 8).</p>
+<p>El método con el que trabaja es el de la <strong>escolástica</strong>, la filosofía que se enseñaba en las escuelas y universidades medievales. Cada artículo de la <em>Suma</em> plantea una pregunta, expone las razones contrarias, da una solución y contesta una por una a las objeciones.</p>
+<details><summary>Fe y razón</summary><p>La fe y la razón son dos fuentes de conocimiento distintas que no pueden contradecirse, porque ambas proceden de Dios. Comparten los preámbulos de la fe, verdades reveladas que la razón también puede demostrar.</p></details>
+</section>
+<section id="apartado-2"><h2>3. Metafísica</h2>
+<p>Si la razón tiene un campo propio, puede estudiar la realidad con sus propios medios. Tomás utiliza los conceptos de Aristóteles, como sustancia y accidentes, materia y forma, potencia y acto. Necesita, sin embargo, explicar algo que Aristóteles no se había planteado: que el mundo ha sido creado y podría no haber existido.</p>
+<h3>Esencia y existencia</h3>
+<p>La solución está en distinguir dos aspectos de cada cosa, una idea que ya había desarrollado Avicena:</p>
+<ul>
+<li>La <strong>esencia</strong> es aquello que una cosa es y que expresamos al definirla.</li>
+</ul>
+<ul>
+<li>La <strong>existencia</strong> o acto de ser es lo que hace que esa cosa sea real.</li>
+</ul>
+<p>Podemos saber qué es el ave fénix sin saber si existe alguna, según un ejemplo de <em>El ser y la esencia</em>. En las criaturas, por tanto, la esencia no incluye la existencia. Aplicando los conceptos de Aristóteles, Tomás dice que la esencia es como una potencia y que la existencia es el acto que la hace real.</p>
+<p>De esta distinción se siguen dos maneras de existir. Las criaturas son <strong>contingentes</strong>, porque han recibido el ser de otro y podrían no existir. Dios, en cambio, es <strong>necesario</strong>, ya que en él la esencia y la existencia son lo mismo: las criaturas tienen ser, y él es el ser.</p>
+<h3>La creación</h3>
+<p><strong>Crear</strong> es dar el ser sin partir de ninguna materia anterior. Se distingue así del cambio que había estudiado Aristóteles, en el que siempre hay algo que se transforma. Además, las criaturas no dependen de Dios solo en su comienzo, sino mientras existen, y desaparecerían si él dejara de darles el ser (I, q. 104, a. 1).</p>
+<p>Tomás deduce de aquí que la razón puede demostrar que el mundo depende de Dios, pero no que haya tenido un principio en el tiempo. Como un mundo eterno también podría haber recibido siempre su ser de Dios, solo por la fe sabemos que comenzó (I, q. 46, a. 2).</p>
+<h3>Los grados del ser</h3>
+<p>Las criaturas se parecen a Dios en distinta medida, y forman una escala según su perfección:</p>
+<ul>
+<li><strong>Dios</strong>, acto puro, en quien no hay ninguna composición.</li>
+</ul>
+<ul>
+<li><strong>Los ángeles</strong>, que son formas sin materia, pero reciben de Dios la existencia.</li>
+</ul>
+<ul>
+<li><strong>Los seres humanos</strong>, compuestos de cuerpo y de un alma espiritual.</li>
+</ul>
+<ul>
+<li><strong>Los animales, las plantas y los seres inertes</strong>, compuestos de materia y forma.</li>
+</ul>
+<h3>El lenguaje sobre Dios</h3>
+<p>Como Dios supera todo lo que conocemos, podemos dudar de que nuestras palabras se refieran realmente a él. Tomás responde a esta dificultad con la teoría de la <strong>analogía</strong> (I, q. 13, a. 5). Al decir que una persona es buena y que Dios es bueno, no usamos la palabra con el mismo significado, pero tampoco con dos significados sin relación. Hay una semejanza, porque la bondad de las criaturas procede de la de Dios, aunque en él se da de un modo infinitamente superior.</p>
+<details><summary>Metafísica</summary><p>En las criaturas la esencia es distinta de la existencia, que reciben de Dios en cada momento, mientras que en Dios las dos coinciden. La razón puede demostrar que el mundo depende de él, pero no que tuviera un comienzo.</p></details>
+</section>
+<section id="apartado-3"><h2>4. La existencia de Dios</h2>
+<p>Toda esta metafísica supone que Dios existe, y Tomás considera que la razón puede demostrarlo. Pero antes hay que decidir qué clase de demostración sirve.</p>
+<h3>El punto de partida</h3>
+<p>Anselmo de Canterbury había propuesto en el siglo XI el argumento que después se llamó ontológico. Si entendemos por Dios aquello mayor que lo cual nada puede pensarse, tiene que existir, porque, si existiera solo en el pensamiento, podríamos pensar algo mayor. Tomás rechaza este argumento, porque de que tengamos esa idea se sigue que Dios existe en nuestra mente, pero no que exista en la realidad (I, q. 2, a. 1).</p>
+<p>La demostración tiene que ser <strong><em>a posteriori</em></strong>, es decir, partir de los efectos que conocemos por los sentidos y llegar desde ellos a su causa.</p>
+<h3>Las cinco vías</h3>
+<p>Tomás expone cinco argumentos, que se conocen como las <strong>cinco vías</strong> (I, q. 2, a. 3). Cada una parte de un hecho observable y busca lo que lo explica:</p>
+<ul>
+<li><strong>Por el movimiento.</strong> Lo que se mueve es movido por otro, y este por otro. Como la serie no puede ser infinita, hay un primer motor que no es movido por nada.</li>
+</ul>
+<ul>
+<li><strong>Por la causa eficiente.</strong> Nada puede ser causa de sí mismo. Si en la serie de las causas no hubiera una primera, tampoco habría las demás, y por eso existe una causa que no ha sido causada.</li>
+</ul>
+<ul>
+<li><strong>Por la contingencia.</strong> Muchos seres empiezan a existir y dejan de hacerlo. Si todos fueran así, en algún momento no habría habido nada, y nada existiría ahora. Tiene que haber un ser necesario por sí mismo.</li>
+</ul>
+<ul>
+<li><strong>Por los grados de perfección.</strong> Unas cosas son mejores, más verdaderas o más nobles que otras. Estos grados se miden por su cercanía a un máximo, que es la causa de todas las perfecciones.</li>
+</ul>
+<ul>
+<li><strong>Por el orden.</strong> Los seres sin inteligencia actúan de manera regular para alcanzar un fin, igual que la flecha llega al blanco porque la dirige el arquero. Existe, por tanto, una inteligencia que los ordena.</li>
+</ul>
+<p>Las tres primeras se apoyan en que una serie de causas no puede prolongarse hasta el infinito. Tomás no retrocede en el tiempo hasta un primer suceso, sino que busca aquello de lo que el mundo depende ahora, igual que el bastón mueve la piedra solo mientras la mano lo mueve a él.</p>
+<p>En las vías se reconocen distintas influencias. La del movimiento procede de Aristóteles, la de la contingencia recoge ideas de Avicena y de Maimónides, y la de los grados se inspira en la tradición platónica.</p>
+<details><summary>La existencia de Dios</summary><p>Tomás rechaza demostrar la existencia de Dios a partir de su idea y parte de sus efectos. Las cinco vías comienzan por el movimiento, la causalidad, la contingencia, los grados de perfección y el orden de la naturaleza.</p></details>
+</section>
+<section id="apartado-4"><h2>5. Teoría del conocimiento</h2>
+<p>Las vías empiezan por la experiencia porque, según Tomás, todo nuestro conocimiento empieza en ella. No admite que tengamos ideas innatas y, como Aristóteles, compara el entendimiento con una tablilla en la que todavía no hay nada escrito.</p>
+<h3>La abstracción</h3>
+<p>Los sentidos solo captan cosas particulares, mientras que la ciencia trata de lo universal. El paso de lo uno a lo otro se llama <strong>abstracción</strong>, y tiene varios momentos:</p>
+<ul>
+<li>Los <strong>sentidos</strong> perciben un objeto concreto, por ejemplo un perro.</li>
+</ul>
+<ul>
+<li>La <strong>imaginación</strong> forma y conserva una imagen de ese objeto.</li>
+</ul>
+<ul>
+<li>El <strong>entendimiento agente</strong> prescinde de los rasgos individuales de la imagen, como el tamaño o el color, y descubre la esencia.</li>
+</ul>
+<ul>
+<li>El <strong>entendimiento posible</strong> recibe esa esencia y forma el concepto universal de perro.</li>
+</ul>
+<p>Agustín había explicado el conocimiento de las verdades necesarias mediante una iluminación de Dios. Tomás reconoce que nuestra capacidad de entender procede de él, pero sostiene que el entendimiento agente es una facultad de cada persona y que necesita las imágenes de los sentidos (I, q. 84, a. 5 y 6).</p>
+<h3>Los universales y la verdad</h3>
+<p>En la Edad Media se discutía si los <strong>universales</strong>, es decir, los conceptos generales como «perro» o «ser humano», corresponden a algo real. Tomás defiende un <strong>realismo moderado</strong>. Los universales existen en la mente de Dios, como modelos de lo creado, y en las cosas, como su esencia. En nuestra mente existen como conceptos, que obtenemos por abstracción.</p>
+<p>Si nuestros conceptos proceden de las cosas, el conocimiento consiste en ajustarse a ellas. Por eso define la <strong>verdad</strong> como la adecuación entre el entendimiento y la cosa (I, q. 16, a. 1). Un juicio es verdadero cuando afirma que es lo que es, y falso cuando se aparta de la realidad.</p>
+<details><summary>Teoría del conocimiento</summary><p>El conocimiento empieza en los sentidos y llega a lo universal por abstracción, gracias al entendimiento agente. Como los conceptos proceden de las cosas, la verdad consiste en la adecuación entre el entendimiento y la realidad.</p></details>
+</section>
+<section id="apartado-5"><h2>6. Antropología</h2>
+<p>El conocimiento muestra que el ser humano pertenece a dos mundos, porque necesita el cuerpo para percibir, pero es capaz de pensar lo universal, que no es material. Tomás tiene que explicar cómo se unen en él ambas cosas.</p>
+<h3>La unión de alma y cuerpo</h3>
+<p>Tomás acepta la solución de Aristóteles, para quien el alma es la forma del cuerpo y los dos constituyen una sola sustancia. Rechaza así la concepción platónica, en la que el alma utiliza el cuerpo desde fuera. Es la persona entera quien siente, piensa y actúa, y por eso no puede decirse que el ser humano sea solo su alma (I, q. 75, a. 4).</p>
+<p>Cada persona tiene una única alma, que realiza todas las funciones de la vida, desde la nutrición hasta el pensamiento. En este punto se apartaba de otros teólogos, que admitían varias formas en un mismo cuerpo.</p>
+<h3>La inmortalidad del alma</h3>
+<p>Si el alma es la forma del cuerpo, parece que debería desaparecer con él, como ocurre en los animales. Tomás piensa que el alma humana es una excepción, porque puede entender lo universal y esta actividad no la realiza ningún órgano corporal. Si actúa sin depender del cuerpo, también puede existir sin él y es, por tanto, <strong>inmortal</strong> (I, q. 75, a. 6).</p>
+<p>El alma separada del cuerpo no es, sin embargo, una persona completa. La filosofía llega hasta aquí, y la fe añade la esperanza en la resurrección, en la que el alma volverá a unirse a su cuerpo.</p>
+<p>Esta doctrina lo enfrentó a los averroístas, que defendían la existencia de un solo entendimiento para toda la humanidad. Tomás responde que entonces no sería cada uno de nosotros quien piensa, ni podría haber inmortalidad personal o responsabilidad por los propios actos.</p>
+<h3>La libertad</h3>
+<p>El ser humano tiene <strong>libre albedrío</strong>, porque su voluntad sigue a la razón (I, q. 83, a. 1). La oveja huye del lobo por instinto, mientras que nosotros podemos comparar varias posibilidades y elegir entre ellas. Queremos necesariamente la felicidad, pero ningún bien concreto nos obliga a elegirlo, porque en todos encontramos alguna limitación.</p>
+<details><summary>Antropología</summary><p>El ser humano es una sola sustancia, compuesta de alma y cuerpo. Su alma es inmortal porque puede entender sin ningún órgano corporal, y su voluntad es libre porque la razón le permite comparar y elegir.</p></details>
+</section>
+<section id="apartado-6"><h2>7. Ética</h2>
+<p>Como el ser humano es libre, tiene que saber hacia dónde dirigir sus actos. La ética de Tomás une la de Aristóteles con la idea cristiana de que la vida humana no termina en este mundo.</p>
+<h3>La felicidad</h3>
+<p>Tomás acepta que todas las acciones se dirigen a un fin y que el fin último es la felicidad. Sin embargo, ningún bien creado puede colmarla, porque nuestro deseo de conocer y de amar siempre va más allá. Distingue, por ello, dos clases:</p>
+<ul>
+<li><strong>Felicidad imperfecta.</strong> Es la que podemos alcanzar en esta vida mediante la virtud y el conocimiento.</li>
+</ul>
+<ul>
+<li><strong>Felicidad perfecta.</strong> Consiste en la contemplación de Dios después de la muerte, y no puede lograrse sin su ayuda.</li>
+</ul>
+<h3>Las virtudes</h3>
+<p>Las <strong>virtudes</strong> son hábitos que nos disponen a obrar bien. Tomás recoge las de Aristóteles, y entre las morales destaca las cuatro <strong>cardinales</strong>: prudencia, justicia, fortaleza y templanza. A ellas añade las tres <strong>teologales</strong>, que son la fe, la esperanza y la caridad. Mientras que las primeras se adquieren con la práctica, estas nos orientan a Dios y solo él puede darlas.</p>
+<h3>La ley natural</h3>
+<p>Las virtudes nos disponen a obrar bien, pero hace falta un criterio para saber qué está bien, y Tomás lo encuentra en la idea de ley. El universo está gobernado por la <strong>ley eterna</strong>, que es la sabiduría de Dios en cuanto dirige todas las cosas a su fin. Los demás seres la cumplen sin saberlo, mientras que el ser humano participa en ella con su razón, de manera consciente y libre. Esta participación es la <strong>ley natural</strong> (I-II, q. 91, a. 2).</p>
+<p>Su primer precepto, del que dependen todos los demás, es que «el bien ha de hacerse y buscarse, y el mal ha de evitarse» (I-II, q. 94, a. 2). El resto se descubre atendiendo a las inclinaciones de nuestra naturaleza:</p>
+<ul>
+<li><strong>Como todos los seres</strong>, tendemos a conservar la existencia, y de ahí el deber de cuidar la vida.</li>
+</ul>
+<ul>
+<li><strong>Como los animales</strong>, tendemos a reproducirnos y a criar a los hijos.</li>
+</ul>
+<ul>
+<li><strong>Como seres racionales</strong>, tendemos a conocer la verdad y a vivir en sociedad, y de ahí el deber de buscar esa verdad y de no dañar a los demás.</li>
+</ul>
+<p>La ley natural es la misma para todos en sus principios generales, sea cual sea su religión, porque todos tenemos la misma naturaleza y la misma razón. Las aplicaciones a casos concretos son menos seguras. Hay que devolver lo que otro nos ha confiado, por ejemplo, pero no si lo reclama para atacar a la propia patria (I-II, q. 94, a. 4).</p>
+<details><summary>Ética</summary><p>El fin último es la felicidad, que solo será perfecta en la contemplación de Dios. La ley natural es la participación de nuestra razón en la ley eterna, y su primer precepto manda hacer el bien y evitar el mal.</p></details>
+</section>
+<section id="apartado-7"><h2>8. Política</h2>
+<p>La ley natural manda vivir en sociedad, pero sus principios son demasiado generales para organizarla. Hacen falta leyes más precisas y alguien que las establezca, y de ello se ocupa la política.</p>
+<h3>El Estado y el bien común</h3>
+<p>Agustín había relacionado el poder político con las consecuencias del pecado. Tomás, que sigue a Aristóteles, considera que el ser humano es social por naturaleza y que habría necesitado un gobierno aunque no hubiera pecado (I, q. 96, a. 4). El Estado tiene, por tanto, un valor propio, y su finalidad es el <strong>bien común</strong>, las condiciones que permiten a todos vivir bien.</p>
+<h3>La ley humana</h3>
+<p>La <strong>ley humana</strong> o positiva es la que establecen los gobernantes. Concreta la ley natural, que nos manda, por ejemplo, proteger la vida, pero no dice a qué velocidad pueden circular los vehículos. Es <strong>justa</strong> cuando busca el bien común, la dicta una autoridad competente y reparte las cargas de forma proporcionada (I-II, q. 96, a. 4).</p>
+<p>Si contradice la ley natural, deja de ser propiamente una ley y se convierte en «corrupción de la ley» (I-II, q. 95, a. 2). Entonces no obliga en conciencia, aunque a veces convenga cumplirla para evitar un mal mayor. Lo que nunca debe obedecerse es una ley que mande actuar contra la ley divina.</p>
+<h3>Las formas de gobierno</h3>
+<p>Tomás recoge la clasificación de Aristóteles y prefiere la monarquía, porque el gobierno de uno asegura mejor la unidad. Para evitar que se convierta en tiranía, propone un <strong>régimen mixto</strong>, en el que el rey gobierne con la ayuda de los mejores y el pueblo participe en la elección (I-II, q. 105, a. 1). Frente a un tirano admite la resistencia, siempre que no cause más daño que la propia tiranía (II-II, q. 42, a. 2).</p>
+<p>El Estado es autónomo en los asuntos de este mundo, pero debe subordinarse a la Iglesia en lo que se refiere a la salvación, porque el fin último del ser humano está más allá de la vida política.</p>
+<details><summary>Política</summary><p>El Estado es natural y tiene como finalidad el bien común. La ley humana concreta la ley natural y, si la contradice, no obliga en conciencia. Tomás prefiere una monarquía moderada por la participación de los mejores y del pueblo.</p></details>
+</section>
+<section id="apartado-8"><h2>9. Valoración e influencia</h2>
+<p>Tomás logró unir el pensamiento de Aristóteles y el cristianismo sin confundir la filosofía con la teología. Al reconocer que la razón puede conocer el mundo por sí misma, dio a la filosofía un campo propio. Aun así, la teología sigue estando por encima, porque en caso de conflicto es la razón la que tiene que revisar sus argumentos.</p>
+<p>Al principio sus ideas encontraron mucha resistencia. En 1277, tres años después de su muerte, el obispo de París condenó 219 tesis, y varias de ellas afectaban a la filosofía de Tomás. Con el tiempo se convirtió en el autor principal del pensamiento católico, y su influencia continúa en el <strong>tomismo</strong>.</p>
+<p>Estas son las principales críticas que ha recibido:</p>
+<ul>
+<li><strong>Sobre las vías.</strong> Guillermo de Ockham limitó lo que la razón puede demostrar acerca de Dios. Hume objetó que solo relacionamos causas y efectos cuando los hemos observado juntos, y Kant, que la causalidad no puede aplicarse más allá de la experiencia.</li>
+</ul>
+<ul>
+<li><strong>Sobre el orden de la naturaleza.</strong> La teoría de la evolución explica la adaptación de los seres vivos sin recurrir a una inteligencia que los dirija. Los tomistas responden que la quinta vía se refiere a la regularidad de toda la naturaleza.</li>
+</ul>
+<ul>
+<li><strong>Sobre la ley natural.</strong> De que tengamos una inclinación no parece seguirse que debamos cumplirla, de acuerdo con la distinción de Hume entre el ser y el deber ser. Tampoco hay acuerdo sobre qué es propio de la naturaleza humana.</li>
+</ul>
+<ul>
+<li><strong>Sobre sus prejuicios.</strong> Consideró natural que la mujer estuviera sometida al varón (I, q. 92, a. 1) y justificó que el poder civil condenara a muerte a los herejes (II-II, q. 11, a. 3).</li>
+</ul>
+<p>La idea de una ley superior a la del Estado, que permite juzgar si sus normas son justas, se considera un antecedente de los derechos humanos.</p>
+<p>La comparación con Agustín y con Aristóteles resume su posición:</p>
+<ul>
+<li><strong>Fe y razón.</strong> Agustín no las separa y busca comprender lo que cree. Tomás las distingue, aunque cree que llevan a la misma verdad.</li>
+</ul>
+<ul>
+<li><strong>Conocimiento.</strong> Agustín parte del interior del alma y de la iluminación. Tomás, como Aristóteles, parte de los sentidos.</li>
+</ul>
+<ul>
+<li><strong>Dios.</strong> El Dios de Aristóteles mueve un mundo eterno que no ha creado. El de Tomás le da el ser y se ocupa de él.</li>
+</ul>
+<ul>
+<li><strong>Alma.</strong> En Aristóteles la inmortalidad personal es dudosa. Tomás la defiende con argumentos filosóficos.</li>
+</ul>
+<ul>
+<li><strong>Política.</strong> Agustín relaciona el poder con el pecado, mientras que Tomás y Aristóteles lo consideran natural.</li>
+</ul>
+<details><summary>Valoración e influencia</summary><p>Tomás integró la filosofía de Aristóteles en el cristianismo y reconoció a la razón un campo propio. Se discuten sus pruebas de la existencia de Dios y su idea de ley natural, que influyó en la reflexión posterior sobre los derechos humanos.</p></details>
+</section></article></div>
+<nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-12.html"><span>← Anterior</span>12. La filosofía islámica y judía</a><a rel="next" href="capitulo-14.html"><span>Siguiente →</span>14. Buenaventura, Llull y Duns Escoto</a></nav>
 </main>
 <script>
 // Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
@@ -129,45 +387,8 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-// Se admite _cursiva_ dentro de **negrita** y a la inversa.
-const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
-function styled(node, value, plain = (target, text) => target.append(text)) {
-  let start = 0;
-  for (const match of value.matchAll(inlineFormat)) {
-    if (match.index > start) plain(node, value.slice(start, match.index));
-    const mark = document.createElement(match[1] ? 'strong' : 'em');
-    if (match[1]) styled(mark, match[1], plain);
-    else styled(mark, match[2] || match[3]);
-    node.append(mark);
-    start = match.index + match[0].length;
-  }
-  if (start < value.length) plain(node, value.slice(start));
-  return node;
-}
-function unstyled(value) {
-  return value.replace(inlineFormat, (_, bold, italic, nested) => unstyled(bold || italic || nested));
-}
-
-const {texto,ids,resumenes}={"texto":"## Biografía y obras\n\nTomás de Aquino nació hacia 1225 en el castillo de Roccasecca, entre Roma y Nápoles. Su familia era noble y tenía al menos nueve hijos, de los que él era el menor. A los cinco años lo llevaron al monasterio benedictino de Montecassino, donde sus padres esperaban que llegara a ser abad.\n\nContinuó sus estudios en Nápoles, donde conoció a los dominicos, una orden recién fundada que se dedicaba a la predicación y al estudio. Cuando decidió unirse a ellos, a los diecinueve años, su familia se opuso y lo retuvo alrededor de un año, hasta que cedió y Tomás pudo marcharse a París.\n\nEstudió después en Colonia con **Alberto Magno**, uno de los primeros filósofos cristianos que utilizaron a fondo la obra de Aristóteles. En 1252 volvió a París, donde se doctoró y fue profesor de teología. Pasó casi toda la década siguiente en Italia, y en 1268 regresó a París en medio de un fuerte debate sobre Aristóteles.\n\nEn 1273 dejó de escribir. Según el testimonio de sus compañeros, dijo que todo lo que había escrito le parecía paja en comparación con lo que se le había revelado. Murió el 7 de marzo de 1274, con unos cuarenta y nueve años, y la Iglesia lo canonizó en 1323.\n\nSus obras más importantes son estas:\n\n- _El ser y la esencia_. Tratado breve de juventud, en el que expone los conceptos principales de su metafísica.\n\n- _Suma contra los gentiles_. Defiende las verdades cristianas, en su mayor parte con argumentos que puede aceptar también quien no comparte la fe.\n\n- _Suma de teología_. Es su obra principal, que quedó sin terminar, y ordena toda la teología para quienes empiezan a estudiarla.\n\n- Comentarios a Aristóteles, entre ellos los de _Acerca del alma_, la _Metafísica_ y la _Ética a Nicómaco_.\n## Fe y razón\n\nEn los siglos XII y XIII se tradujeron al latín casi todas las obras de Aristóteles, que el Occidente cristiano había perdido, junto con los comentarios de Avicena y de Averroes. Ofrecían una explicación completa del mundo basada solo en la razón, pero algunas de sus tesis chocaban con la fe, porque Aristóteles afirmaba que el mundo es eterno, y su Dios no lo había creado ni se ocupaba de él.\n\nAnte esta dificultad hubo dos posturas extremas. Algunos teólogos, fieles a la tradición de Agustín, desconfiaban de Aristóteles, y ya en 1210 se había prohibido en París enseñar su filosofía de la naturaleza. Los llamados **averroístas latinos**, en cambio, lo seguían también en los puntos que parecían contrarios a la fe. Tomás pensaba que se podía aceptar lo que Aristóteles había demostrado sin dejar de ser cristiano, pero para ello había que aclarar qué relación tienen la fe y la razón.\n\n### Dos fuentes de conocimiento\n\nLa **razón** parte de lo que conocemos por los sentidos y avanza mediante demostraciones, mientras que la **fe** acepta lo que Dios ha revelado, aunque no pueda demostrarse. La filosofía se sirve solo de la primera y la teología parte de la segunda, así que son saberes distintos, aunque tienen algunas verdades en común, y por eso Tomás distingue tres clases:\n\n- **Verdades de razón.** Se conocen solo con la razón, como las que estudian las ciencias de la naturaleza.\n\n- **Artículos de la fe.** Superan nuestra razón y solo se conocen por la revelación, como que Dios es a la vez uno y trino.\n\n- **Preámbulos de la fe.** Forman parte de lo que cree un cristiano, pero también pueden demostrarse, como la existencia de Dios.\n\nAunque los preámbulos estén al alcance de la razón, Tomás considera conveniente que se revelaran. De otro modo los habrían conocido muy pocos, después de mucho tiempo y con errores (_Suma de teología_, I, q. 1, a. 1).\n\n### Una sola verdad\n\nLa fe y la razón no pueden contradecirse, porque las dos proceden de Dios y la verdad es una sola. Cuando parece que se oponen, o bien hay un error en el razonamiento, o bien se ha interpretado mal lo revelado.\n\nAdemás, se ayudan: la fe advierte a la razón de que puede haberse equivocado, y la razón ofrece a la teología orden, argumentos y respuestas a las objeciones. Tomás expresa esta relación con una frase muy conocida: «la gracia no destruye la naturaleza, sino que la perfecciona» (I, q. 1, a. 8).\n\nEl método con el que trabaja es el de la **escolástica**, la filosofía que se enseñaba en las escuelas y universidades medievales. Cada artículo de la _Suma_ plantea una pregunta, expone las razones contrarias, da una solución y contesta una por una a las objeciones.\n## Metafísica\n\nSi la razón tiene un campo propio, puede estudiar la realidad con sus propios medios. Tomás utiliza los conceptos de Aristóteles, como sustancia y accidentes, materia y forma, potencia y acto. Necesita, sin embargo, explicar algo que Aristóteles no se había planteado: que el mundo ha sido creado y podría no haber existido.\n\n### Esencia y existencia\n\nLa solución está en distinguir dos aspectos de cada cosa, una idea que ya había desarrollado Avicena:\n\n- La **esencia** es aquello que una cosa es y que expresamos al definirla.\n\n- La **existencia** o acto de ser es lo que hace que esa cosa sea real.\n\nPodemos saber qué es el ave fénix sin saber si existe alguna, según un ejemplo de _El ser y la esencia_. En las criaturas, por tanto, la esencia no incluye la existencia. Aplicando los conceptos de Aristóteles, Tomás dice que la esencia es como una potencia y que la existencia es el acto que la hace real.\n\nDe esta distinción se siguen dos maneras de existir. Las criaturas son **contingentes**, porque han recibido el ser de otro y podrían no existir. Dios, en cambio, es **necesario**, ya que en él la esencia y la existencia son lo mismo: las criaturas tienen ser, y él es el ser.\n\n### La creación\n\n**Crear** es dar el ser sin partir de ninguna materia anterior. Se distingue así del cambio que había estudiado Aristóteles, en el que siempre hay algo que se transforma. Además, las criaturas no dependen de Dios solo en su comienzo, sino mientras existen, y desaparecerían si él dejara de darles el ser (I, q. 104, a. 1).\n\nTomás deduce de aquí que la razón puede demostrar que el mundo depende de Dios, pero no que haya tenido un principio en el tiempo. Como un mundo eterno también podría haber recibido siempre su ser de Dios, solo por la fe sabemos que comenzó (I, q. 46, a. 2).\n\n### Los grados del ser\n\nLas criaturas se parecen a Dios en distinta medida, y forman una escala según su perfección:\n\n- **Dios**, acto puro, en quien no hay ninguna composición.\n\n- **Los ángeles**, que son formas sin materia, pero reciben de Dios la existencia.\n\n- **Los seres humanos**, compuestos de cuerpo y de un alma espiritual.\n\n- **Los animales, las plantas y los seres inertes**, compuestos de materia y forma.\n\n### El lenguaje sobre Dios\n\nComo Dios supera todo lo que conocemos, podemos dudar de que nuestras palabras se refieran realmente a él. Tomás responde a esta dificultad con la teoría de la **analogía** (I, q. 13, a. 5). Al decir que una persona es buena y que Dios es bueno, no usamos la palabra con el mismo significado, pero tampoco con dos significados sin relación. Hay una semejanza, porque la bondad de las criaturas procede de la de Dios, aunque en él se da de un modo infinitamente superior.\n## La existencia de Dios\n\nToda esta metafísica supone que Dios existe, y Tomás considera que la razón puede demostrarlo. Pero antes hay que decidir qué clase de demostración sirve.\n\n### El punto de partida\n\nAnselmo de Canterbury había propuesto en el siglo XI el argumento que después se llamó ontológico. Si entendemos por Dios aquello mayor que lo cual nada puede pensarse, tiene que existir, porque, si existiera solo en el pensamiento, podríamos pensar algo mayor. Tomás rechaza este argumento, porque de que tengamos esa idea se sigue que Dios existe en nuestra mente, pero no que exista en la realidad (I, q. 2, a. 1).\n\nLa demostración tiene que ser **_a posteriori_**, es decir, partir de los efectos que conocemos por los sentidos y llegar desde ellos a su causa.\n\n### Las cinco vías\n\nTomás expone cinco argumentos, que se conocen como las **cinco vías** (I, q. 2, a. 3). Cada una parte de un hecho observable y busca lo que lo explica:\n\n- **Por el movimiento.** Lo que se mueve es movido por otro, y este por otro. Como la serie no puede ser infinita, hay un primer motor que no es movido por nada.\n\n- **Por la causa eficiente.** Nada puede ser causa de sí mismo. Si en la serie de las causas no hubiera una primera, tampoco habría las demás, y por eso existe una causa que no ha sido causada.\n\n- **Por la contingencia.** Muchos seres empiezan a existir y dejan de hacerlo. Si todos fueran así, en algún momento no habría habido nada, y nada existiría ahora. Tiene que haber un ser necesario por sí mismo.\n\n- **Por los grados de perfección.** Unas cosas son mejores, más verdaderas o más nobles que otras. Estos grados se miden por su cercanía a un máximo, que es la causa de todas las perfecciones.\n\n- **Por el orden.** Los seres sin inteligencia actúan de manera regular para alcanzar un fin, igual que la flecha llega al blanco porque la dirige el arquero. Existe, por tanto, una inteligencia que los ordena.\n\nLas tres primeras se apoyan en que una serie de causas no puede prolongarse hasta el infinito. Tomás no retrocede en el tiempo hasta un primer suceso, sino que busca aquello de lo que el mundo depende ahora, igual que el bastón mueve la piedra solo mientras la mano lo mueve a él.\n\nEn las vías se reconocen distintas influencias. La del movimiento procede de Aristóteles, la de la contingencia recoge ideas de Avicena y de Maimónides, y la de los grados se inspira en la tradición platónica.\n## Teoría del conocimiento\n\nLas vías empiezan por la experiencia porque, según Tomás, todo nuestro conocimiento empieza en ella. No admite que tengamos ideas innatas y, como Aristóteles, compara el entendimiento con una tablilla en la que todavía no hay nada escrito.\n\n### La abstracción\n\nLos sentidos solo captan cosas particulares, mientras que la ciencia trata de lo universal. El paso de lo uno a lo otro se llama **abstracción**, y tiene varios momentos:\n\n- Los **sentidos** perciben un objeto concreto, por ejemplo un perro.\n\n- La **imaginación** forma y conserva una imagen de ese objeto.\n\n- El **entendimiento agente** prescinde de los rasgos individuales de la imagen, como el tamaño o el color, y descubre la esencia.\n\n- El **entendimiento posible** recibe esa esencia y forma el concepto universal de perro.\n\nAgustín había explicado el conocimiento de las verdades necesarias mediante una iluminación de Dios. Tomás reconoce que nuestra capacidad de entender procede de él, pero sostiene que el entendimiento agente es una facultad de cada persona y que necesita las imágenes de los sentidos (I, q. 84, a. 5 y 6).\n\n### Los universales y la verdad\n\nEn la Edad Media se discutía si los **universales**, es decir, los conceptos generales como «perro» o «ser humano», corresponden a algo real. Tomás defiende un **realismo moderado**. Los universales existen en la mente de Dios, como modelos de lo creado, y en las cosas, como su esencia. En nuestra mente existen como conceptos, que obtenemos por abstracción.\n\nSi nuestros conceptos proceden de las cosas, el conocimiento consiste en ajustarse a ellas. Por eso define la **verdad** como la adecuación entre el entendimiento y la cosa (I, q. 16, a. 1). Un juicio es verdadero cuando afirma que es lo que es, y falso cuando se aparta de la realidad.\n## Antropología\n\nEl conocimiento muestra que el ser humano pertenece a dos mundos, porque necesita el cuerpo para percibir, pero es capaz de pensar lo universal, que no es material. Tomás tiene que explicar cómo se unen en él ambas cosas.\n\n### La unión de alma y cuerpo\n\nTomás acepta la solución de Aristóteles, para quien el alma es la forma del cuerpo y los dos constituyen una sola sustancia. Rechaza así la concepción platónica, en la que el alma utiliza el cuerpo desde fuera. Es la persona entera quien siente, piensa y actúa, y por eso no puede decirse que el ser humano sea solo su alma (I, q. 75, a. 4).\n\nCada persona tiene una única alma, que realiza todas las funciones de la vida, desde la nutrición hasta el pensamiento. En este punto se apartaba de otros teólogos, que admitían varias formas en un mismo cuerpo.\n\n### La inmortalidad del alma\n\nSi el alma es la forma del cuerpo, parece que debería desaparecer con él, como ocurre en los animales. Tomás piensa que el alma humana es una excepción, porque puede entender lo universal y esta actividad no la realiza ningún órgano corporal. Si actúa sin depender del cuerpo, también puede existir sin él y es, por tanto, **inmortal** (I, q. 75, a. 6).\n\nEl alma separada del cuerpo no es, sin embargo, una persona completa. La filosofía llega hasta aquí, y la fe añade la esperanza en la resurrección, en la que el alma volverá a unirse a su cuerpo.\n\nEsta doctrina lo enfrentó a los averroístas, que defendían la existencia de un solo entendimiento para toda la humanidad. Tomás responde que entonces no sería cada uno de nosotros quien piensa, ni podría haber inmortalidad personal o responsabilidad por los propios actos.\n\n### La libertad\n\nEl ser humano tiene **libre albedrío**, porque su voluntad sigue a la razón (I, q. 83, a. 1). La oveja huye del lobo por instinto, mientras que nosotros podemos comparar varias posibilidades y elegir entre ellas. Queremos necesariamente la felicidad, pero ningún bien concreto nos obliga a elegirlo, porque en todos encontramos alguna limitación.\n## Ética\n\nComo el ser humano es libre, tiene que saber hacia dónde dirigir sus actos. La ética de Tomás une la de Aristóteles con la idea cristiana de que la vida humana no termina en este mundo.\n\n### La felicidad\n\nTomás acepta que todas las acciones se dirigen a un fin y que el fin último es la felicidad. Sin embargo, ningún bien creado puede colmarla, porque nuestro deseo de conocer y de amar siempre va más allá. Distingue, por ello, dos clases:\n\n- **Felicidad imperfecta.** Es la que podemos alcanzar en esta vida mediante la virtud y el conocimiento.\n\n- **Felicidad perfecta.** Consiste en la contemplación de Dios después de la muerte, y no puede lograrse sin su ayuda.\n\n### Las virtudes\n\nLas **virtudes** son hábitos que nos disponen a obrar bien. Tomás recoge las de Aristóteles, y entre las morales destaca las cuatro **cardinales**: prudencia, justicia, fortaleza y templanza. A ellas añade las tres **teologales**, que son la fe, la esperanza y la caridad. Mientras que las primeras se adquieren con la práctica, estas nos orientan a Dios y solo él puede darlas.\n\n### La ley natural\n\nLas virtudes nos disponen a obrar bien, pero hace falta un criterio para saber qué está bien, y Tomás lo encuentra en la idea de ley. El universo está gobernado por la **ley eterna**, que es la sabiduría de Dios en cuanto dirige todas las cosas a su fin. Los demás seres la cumplen sin saberlo, mientras que el ser humano participa en ella con su razón, de manera consciente y libre. Esta participación es la **ley natural** (I-II, q. 91, a. 2).\n\nSu primer precepto, del que dependen todos los demás, es que «el bien ha de hacerse y buscarse, y el mal ha de evitarse» (I-II, q. 94, a. 2). El resto se descubre atendiendo a las inclinaciones de nuestra naturaleza:\n\n- **Como todos los seres**, tendemos a conservar la existencia, y de ahí el deber de cuidar la vida.\n\n- **Como los animales**, tendemos a reproducirnos y a criar a los hijos.\n\n- **Como seres racionales**, tendemos a conocer la verdad y a vivir en sociedad, y de ahí el deber de buscar esa verdad y de no dañar a los demás.\n\nLa ley natural es la misma para todos en sus principios generales, sea cual sea su religión, porque todos tenemos la misma naturaleza y la misma razón. Las aplicaciones a casos concretos son menos seguras. Hay que devolver lo que otro nos ha confiado, por ejemplo, pero no si lo reclama para atacar a la propia patria (I-II, q. 94, a. 4).\n## Política\n\nLa ley natural manda vivir en sociedad, pero sus principios son demasiado generales para organizarla. Hacen falta leyes más precisas y alguien que las establezca, y de ello se ocupa la política.\n\n### El Estado y el bien común\n\nAgustín había relacionado el poder político con las consecuencias del pecado. Tomás, que sigue a Aristóteles, considera que el ser humano es social por naturaleza y que habría necesitado un gobierno aunque no hubiera pecado (I, q. 96, a. 4). El Estado tiene, por tanto, un valor propio, y su finalidad es el **bien común**, las condiciones que permiten a todos vivir bien.\n\n### La ley humana\n\nLa **ley humana** o positiva es la que establecen los gobernantes. Concreta la ley natural, que nos manda, por ejemplo, proteger la vida, pero no dice a qué velocidad pueden circular los vehículos. Es **justa** cuando busca el bien común, la dicta una autoridad competente y reparte las cargas de forma proporcionada (I-II, q. 96, a. 4).\n\nSi contradice la ley natural, deja de ser propiamente una ley y se convierte en «corrupción de la ley» (I-II, q. 95, a. 2). Entonces no obliga en conciencia, aunque a veces convenga cumplirla para evitar un mal mayor. Lo que nunca debe obedecerse es una ley que mande actuar contra la ley divina.\n\n### Las formas de gobierno\n\nTomás recoge la clasificación de Aristóteles y prefiere la monarquía, porque el gobierno de uno asegura mejor la unidad. Para evitar que se convierta en tiranía, propone un **régimen mixto**, en el que el rey gobierne con la ayuda de los mejores y el pueblo participe en la elección (I-II, q. 105, a. 1). Frente a un tirano admite la resistencia, siempre que no cause más daño que la propia tiranía (II-II, q. 42, a. 2).\n\nEl Estado es autónomo en los asuntos de este mundo, pero debe subordinarse a la Iglesia en lo que se refiere a la salvación, porque el fin último del ser humano está más allá de la vida política.\n## Valoración e influencia\n\nTomás logró unir el pensamiento de Aristóteles y el cristianismo sin confundir la filosofía con la teología. Al reconocer que la razón puede conocer el mundo por sí misma, dio a la filosofía un campo propio. Aun así, la teología sigue estando por encima, porque en caso de conflicto es la razón la que tiene que revisar sus argumentos.\n\nAl principio sus ideas encontraron mucha resistencia. En 1277, tres años después de su muerte, el obispo de París condenó 219 tesis, y varias de ellas afectaban a la filosofía de Tomás. Con el tiempo se convirtió en el autor principal del pensamiento católico, y su influencia continúa en el **tomismo**.\n\nEstas son las principales críticas que ha recibido:\n\n- **Sobre las vías.** Guillermo de Ockham limitó lo que la razón puede demostrar acerca de Dios. Hume objetó que solo relacionamos causas y efectos cuando los hemos observado juntos, y Kant, que la causalidad no puede aplicarse más allá de la experiencia.\n\n- **Sobre el orden de la naturaleza.** La teoría de la evolución explica la adaptación de los seres vivos sin recurrir a una inteligencia que los dirija. Los tomistas responden que la quinta vía se refiere a la regularidad de toda la naturaleza.\n\n- **Sobre la ley natural.** De que tengamos una inclinación no parece seguirse que debamos cumplirla, de acuerdo con la distinción de Hume entre el ser y el deber ser. Tampoco hay acuerdo sobre qué es propio de la naturaleza humana.\n\n- **Sobre sus prejuicios.** Consideró natural que la mujer estuviera sometida al varón (I, q. 92, a. 1) y justificó que el poder civil condenara a muerte a los herejes (II-II, q. 11, a. 3).\n\nLa idea de una ley superior a la del Estado, que permite juzgar si sus normas son justas, se considera un antecedente de los derechos humanos.\n\nLa comparación con Agustín y con Aristóteles resume su posición:\n\n- **Fe y razón.** Agustín no las separa y busca comprender lo que cree. Tomás las distingue, aunque cree que llevan a la misma verdad.\n\n- **Conocimiento.** Agustín parte del interior del alma y de la iluminación. Tomás, como Aristóteles, parte de los sentidos.\n\n- **Dios.** El Dios de Aristóteles mueve un mundo eterno que no ha creado. El de Tomás le da el ser y se ocupa de él.\n\n- **Alma.** En Aristóteles la inmortalidad personal es dudosa. Tomás la defiende con argumentos filosóficos.\n\n- **Política.** Agustín relaciona el poder con el pecado, mientras que Tomás y Aristóteles lo consideran natural.","ids":["apartado-0","apartado-1","apartado-2","apartado-3","apartado-4","apartado-5","apartado-6","apartado-7","apartado-8"],"resumenes":["Tomás de Aquino, dominico y discípulo de Alberto Magno, enseñó teología en París y en Italia durante el siglo XIII. Su obra principal, la _Suma de teología_, quedó sin terminar cuando murió, en 1274.","La fe y la razón son dos fuentes de conocimiento distintas que no pueden contradecirse, porque ambas proceden de Dios. Comparten los preámbulos de la fe, verdades reveladas que la razón también puede demostrar.","En las criaturas la esencia es distinta de la existencia, que reciben de Dios en cada momento, mientras que en Dios las dos coinciden. La razón puede demostrar que el mundo depende de él, pero no que tuviera un comienzo.","Tomás rechaza demostrar la existencia de Dios a partir de su idea y parte de sus efectos. Las cinco vías comienzan por el movimiento, la causalidad, la contingencia, los grados de perfección y el orden de la naturaleza.","El conocimiento empieza en los sentidos y llega a lo universal por abstracción, gracias al entendimiento agente. Como los conceptos proceden de las cosas, la verdad consiste en la adecuación entre el entendimiento y la realidad.","El ser humano es una sola sustancia, compuesta de alma y cuerpo. Su alma es inmortal porque puede entender sin ningún órgano corporal, y su voluntad es libre porque la razón le permite comparar y elegir.","El fin último es la felicidad, que solo será perfecta en la contemplación de Dios. La ley natural es la participación de nuestra razón en la ley eterna, y su primer precepto manda hacer el bien y evitar el mal.","El Estado es natural y tiene como finalidad el bien común. La ley humana concreta la ley natural y, si la contradice, no obliga en conciencia. Tomás prefiere una monarquía moderada por la participación de los mejores y del pueblo.","Tomás integró la filosofía de Aristóteles en el cristianismo y reconoció a la razón un campo propio. Se discuten sus pruebas de la existencia de Dios y su idea de ley natural, que influyó en la reflexión posterior sobre los derechos humanos."]};
-function add(parent,tag,value){
- const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
-}
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
- const [titulo,...lineas]=bloque.trim().split('\n');
- const s=add(lectura,'section','');s.id=ids[i];
- const n=i+1;
- add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'h2',n+'. '+titulo);
- for(const l of lineas){
-  if(l.startsWith('- ')){
-   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
-   add(ul,'li',l.slice(2));
-  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
-  else if(l.trim())add(s,'p',l);
- }
- const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
-});
+if(lectura){
 function actualizar(){
  let i=0;
  Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
@@ -183,4 +404,42 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

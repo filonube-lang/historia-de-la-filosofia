@@ -14,6 +14,8 @@ Cuando Alejandro murió, en el 323 a. C., creció en Atenas la hostilidad hacia 
 
 Los diálogos que escribió para el público se han perdido, salvo algunos fragmentos. Las obras que conservamos proceden de sus cursos en la escuela y fueron ordenadas siglos después por Andrónico de Rodas, lo que explica que su estilo sea seco y a veces difícil. Las principales son estas:
 
+::: verde
+
 - **Lógica.** Los tratados reunidos con el nombre de _Órganon_, que significa «instrumento».
 
 - **Metafísica.** Los catorce libros de la _Metafísica_. El título, que no es suyo, significa «lo que va después de la física» y se debe al lugar que ocupaban en la colección.
@@ -23,6 +25,8 @@ Los diálogos que escribió para el público se han perdido, salvo algunos fragm
 - **Ética y política.** La _Ética a Nicómaco_, la _Ética a Eudemo_ y la _Política_.
 
 - **Arte y lenguaje.** La _Poética_ y la _Retórica_.
+
+:::
 
 > Aristóteles se formó durante veinte años en la Academia de Platón, fue preceptor de Alejandro Magno y fundó el Liceo en Atenas. Conservamos sobre todo los textos de sus cursos, que abarcan casi todos los saberes de su época.
 

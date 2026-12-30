@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Jean-Jacques Rousseau: biografía, pensamiento e influencia.">
-<title>Jean-Jacques Rousseau · Historia de la Filosofía</title>
+
+<meta name="description" content="Jean-Jacques Rousseau · Manual de Historia de la filosofía">
+<title>Jean-Jacques Rousseau · Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Jean-Jacques Rousseau · Historia de la Filosofía">
-<meta property="og:description" content="Jean-Jacques Rousseau: biografía, pensamiento e influencia.">
+<meta property="og:title" content="Jean-Jacques Rousseau · Historia de la filosofía">
+<meta property="og:description" content="Jean-Jacques Rousseau · Manual de Historia de la filosofía">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/rousseau.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
 <meta property="og:image:width" content="1200">
@@ -41,16 +42,22 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
-small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:32%}
+.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+.retratos span{grid-template:100% / 100%}
 small{letter-spacing:.09em;text-transform:uppercase}
-h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
-.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.hero>div:last-child{min-width:0}
+h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
 aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
@@ -60,25 +67,61 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
  .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
- .hero img{max-width:146px}
- .hero>div{min-width:0;overflow-wrap:anywhere}
+ .retratos{flex-basis:min(22%,146px)}
+ .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -95,19 +138,197 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links"><a class="action" href="apuntes.html">Apuntes</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><img src="data:image/webp;base64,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" alt="Retrato de Jean-Jacques Rousseau"><div><small>Capítulo 27 · III. Filosofía moderna</small><h1>Jean-Jacques Rousseau</h1><span class="fechas">1712–1778</span></div></div>
-<div class="layout"><aside>
-<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
-<small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-10">10 · El proyecto ilustrado</a>
-<a class="word" href="word/rousseau.docx" download>Descargar en Word ↓</a></aside>
-<article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-26.html"><span>← Anterior</span>26. La Ilustración</a><a rel="next" href="capitulo-28.html"><span>Siguiente →</span>28. Las filósofas modernas y los derechos de las mujeres</a></nav>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">27. Jean-Jacques Rousseau</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/rousseau.webp" alt="Jean-Jacques Rousseau"></span></div><div><small>Capítulo 27 · III. Filosofía moderna</small><h1>Jean-Jacques Rousseau</h1><span class="fechas">1712–1778</span></div></div>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · Un ilustrado crítico con la Ilustración</a><a href="#apartado-2">3 · Antropología</a><a href="#apartado-3">4 · El origen de la desigualdad</a><a href="#apartado-4">5 · Política</a><a href="#apartado-5">6 · Ética y religión</a><a href="#apartado-6">7 · Educación</a><a href="#apartado-7">8 · Valoración e influencia</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-10">10 · El proyecto ilustrado</a><a class="word" href="word/rousseau.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
+<p>Jean-Jacques Rousseau nació en 1712 en Ginebra, que entonces era una república independiente y calvinista. Su madre murió a los nueve días del parto, y lo educó su padre, que era relojero, hasta los diez años. A los dieciséis abandonó la ciudad y encontró la protección de la baronesa de Warens, bajo cuya influencia se convirtió al catolicismo.</p>
+<p>Vivió de oficios muy distintos, entre ellos los de criado, profesor de música y secretario de un embajador, y en la década de 1740 se estableció en París. Allí fue amigo de Diderot y escribió para la <em>Enciclopedia</em> artículos sobre música. Con Thérèse Levasseur, una lavandera que más tarde fue su esposa, tuvo cinco hijos, y según su propio relato los entregó todos a un hospicio.</p>
+<p>La fama le llegó en 1750, cuando ganó un concurso de la Academia de Dijon con un escrito contra el progreso de las ciencias y las artes. En 1762 publicó sus dos libros más importantes, <em>El contrato social</em> y <em>Emilio</em>. Las autoridades de París condenaron el segundo, y las de Ginebra, los dos, sobre todo por sus ideas religiosas, y tuvo que huir para no ser detenido.</p>
+<p>Pasó un tiempo en Suiza y después en Inglaterra, invitado por Hume, con quien rompió porque creía que conspiraba contra él. Regresó a Francia y murió en 1778. Dieciséis años más tarde, los revolucionarios franceses trasladaron sus restos al Panteón.</p>
+<p>Estas son sus obras principales:</p>
+<ul>
+<li><em>Discurso sobre las ciencias y las artes</em> (1750). Sostiene que el progreso no ha mejorado las costumbres.</li>
+</ul>
+<ul>
+<li><em>Discurso sobre el origen de la desigualdad</em> (1755). Explica cómo la sociedad ha corrompido al ser humano.</li>
+</ul>
+<ul>
+<li><em>El contrato social</em> (1762). Estudia qué hace legítimo el poder político.</li>
+</ul>
+<ul>
+<li><em>Emilio</em> (1762). Expone su teoría de la educación.</li>
+</ul>
+<ul>
+<li><em>Confesiones</em>. Es su autobiografía, publicada después de su muerte.</li>
+</ul>
+<details><summary>Biografía y obras</summary><p>Rousseau nació en Ginebra en 1712 y se dio a conocer con una crítica del progreso. <em>El contrato social</em> y <em>Emilio</em>, publicados en 1762, fueron condenados y lo obligaron a huir. Murió en 1778, once años antes de la Revolución francesa.</p></details>
+</section>
+<section id="apartado-1"><h2>2. Un ilustrado crítico con la Ilustración</h2>
+<p>La mayoría de los ilustrados confiaba en que la razón y las ciencias harían a los seres humanos mejores y más felices. Rousseau comparte con ellos la defensa de la libertad y de la igualdad, así como el rechazo de los privilegios, pero no esa confianza en el progreso.</p>
+<p>En su primer <em>Discurso</em> afirma que las ciencias y las artes nos han hecho más refinados, pero no más virtuosos. La vida social premia la buena apariencia, de modo que aprendemos a <strong>parecer</strong> buenos sin serlo. El lujo aumenta la desigualdad, y el deseo de brillar sustituye al de cumplir con el deber.</p>
+<p>Rousseau no propone destruir los libros ni cerrar las academias, sino que critica que el saber y la técnica avancen sin que mejoren a la vez la moral y la política. Para explicar cómo hemos llegado a esta situación, compara al ser humano actual con el que habría existido antes de la sociedad.</p>
+<details><summary>Un ilustrado crítico con la Ilustración</summary><p>Rousseau defiende la libertad y la igualdad, como los demás ilustrados, pero no cree que el progreso de las ciencias nos haga mejores. La sociedad nos ha enseñado a parecer virtuosos más que a serlo.</p></details>
+</section>
+<section id="apartado-2"><h2>3. Antropología</h2>
+<p>La idea central de su pensamiento es que el ser humano es bueno por naturaleza y que la sociedad lo corrompe. Para distinguir lo que debemos a la naturaleza de lo que debemos a la vida social, Rousseau recurre al <strong>estado de naturaleza</strong>. Se trata de una hipótesis que sirve para comprender nuestra condición, y no de la descripción de un periodo histórico.</p>
+<h3>El ser humano natural</h3>
+<p>En ese estado viviríamos dispersos, con pocas necesidades y sin depender de nadie. Todos serían libres e iguales, y actuarían movidos por dos sentimientos anteriores a la razón:</p>
+<ul>
+<li><strong>Amor de sí.</strong> Es el impulso que nos lleva a conservar la vida.</li>
+</ul>
+<ul>
+<li><strong>Piedad.</strong> Es el rechazo natural a ver sufrir a otro ser. Modera el amor de sí y ocupa el lugar que después tendrán las leyes y las virtudes.</li>
+</ul>
+<p>Este ser humano no conoce aún el bien ni el mal morales. Es bueno en el sentido de que no tiene motivos para hacer daño. La tradición lo ha llamado <strong>buen salvaje</strong>, aunque Rousseau no dio ese nombre a su teoría.</p>
+<p>Para Hobbes, en cambio, el estado de naturaleza era una guerra de todos contra todos, causada por la competencia, la desconfianza y el deseo de gloria. Rousseau responde que esas pasiones nacen de la vida en sociedad, y que Hobbes las atribuyó por error a la naturaleza.</p>
+<h3>Libertad y perfectibilidad</h3>
+<p>Dos rasgos nos separan de los demás animales. Mientras que ellos siguen siempre su instinto, nosotros podemos resistirnos a él, y en eso consiste nuestra <strong>libertad</strong>. Además, tenemos la capacidad de aprender y de adquirir facultades nuevas, que Rousseau llama <strong>perfectibilidad</strong>.</p>
+<p>Gracias a la perfectibilidad han nacido el lenguaje, la razón y la moral. De ella proceden también nuestros vicios, porque lo que nos permite mejorar nos permite igualmente corrompernos.</p>
+<details><summary>Antropología</summary><p>El ser humano es bueno por naturaleza y se guía por el amor de sí y la piedad. El estado de naturaleza es una hipótesis que permite distinguir lo natural de lo que ha añadido la sociedad, para bien o para mal.</p></details>
+</section>
+<section id="apartado-3"><h2>4. El origen de la desigualdad</h2>
+<p>Si por naturaleza somos libres e iguales, hay que explicar de dónde proceden las diferencias entre ricos y pobres o entre señores y siervos. Rousseau distingue dos clases:</p>
+<ul>
+<li><strong>Desigualdad natural o física.</strong> Depende de la edad, la salud, la fuerza o el talento.</li>
+</ul>
+<ul>
+<li><strong>Desigualdad moral o política.</strong> Depende de un acuerdo entre los seres humanos y consiste en privilegios, como ser más rico o más poderoso.</li>
+</ul>
+<p>La primera no justifica la segunda, porque los que mandan no son siempre los más fuertes ni los más sabios. La desigualdad política tiene, por tanto, una historia, que Rousseau reconstruye en tres pasos.</p>
+<h3>El amor propio</h3>
+<p>Al formarse las familias y las primeras aldeas, los seres humanos empezaron a compararse. Nació así el <strong>amor propio</strong>, que es el deseo de ser considerado superior a los demás. No debe confundirse con el amor de sí, porque quien solo busca conservarse queda satisfecho cuando cubre sus necesidades, mientras que quien busca la admiración depende siempre de la opinión ajena.</p>
+<h3>La propiedad privada</h3>
+<p>La agricultura y la metalurgia trajeron la división del trabajo, y con ella la <strong>propiedad privada</strong>. Según Rousseau, el verdadero fundador de la sociedad fue el primero que cercó un terreno, dijo que era suyo y encontró gente que lo creyera. Desde entonces crecieron la dependencia, la ambición y los conflictos.</p>
+<p>Para Locke, la propiedad era un derecho natural, anterior a la sociedad. Rousseau la considera, en cambio, una institución humana. No pide que se suprima, pero cree que la ley debe impedir las grandes diferencias de riqueza.</p>
+<h3>El pacto de los ricos</h3>
+<p>Los ricos, que eran los que más podían perder, propusieron unirse bajo unas leyes que protegieran a todos. Los pobres aceptaron porque creían asegurar su libertad, pero aquel pacto convirtió la desigualdad en un derecho. La sociedad que conocemos se apoya, según esta reconstrucción, en un engaño.</p>
+<details><summary>El origen de la desigualdad</summary><p>La desigualdad política no procede de la naturaleza. Surge cuando el amor propio nos lleva a compararnos, la propiedad separa a ricos y pobres, y un pacto injusto convierte esa separación en ley.</p></details>
+</section>
+<section id="apartado-4"><h2>5. Política</h2>
+<p>No es posible volver al estado de naturaleza, porque no podemos olvidar lo que hemos aprendido. Queda, sin embargo, otra salida: organizar la sociedad de manera justa. De ello trata <em>El contrato social</em>, que comienza con una frase célebre: «El hombre ha nacido libre, y por todas partes se encuentra encadenado» (I, 1).</p>
+<h3>El contrato social</h3>
+<p>Rousseau no explica en esta obra cómo surgió el poder, sino qué puede hacerlo legítimo. La fuerza no basta, porque ceder ante ella es una necesidad y no un deber. Tampoco basta la naturaleza, ya que nadie nace con derecho a mandar sobre otro. Solo un acuerdo libre puede crear una autoridad legítima.</p>
+<p>El acuerdo tiene que resolver un problema difícil, porque debe proteger a cada persona con la fuerza de todos y lograr, al mismo tiempo, que cada una siga siendo tan libre como antes. La solución es el <strong>contrato social</strong>, por el que cada individuo se entrega con todos sus derechos a la comunidad entera (I, 6). Como la condición es igual para todos, nadie tiene interés en hacerla dura, y quien se entrega a todos no se somete a ninguno en particular.</p>
+<h3>La voluntad general</h3>
+<p>Al unirse, los individuos forman un cuerpo político con una voluntad propia. Rousseau distingue tres conceptos:</p>
+<ul>
+<li><strong>Voluntad particular.</strong> Es la de cada persona cuando busca su propio interés.</li>
+</ul>
+<ul>
+<li><strong>Voluntad de todos.</strong> Es la suma de las voluntades particulares.</li>
+</ul>
+<ul>
+<li><strong>Voluntad general.</strong> Es la que busca el bien común.</li>
+</ul>
+<p>Si los vecinos de un pueblo votan un impuesto pensando cada uno en lo que va a pagar, el resultado será la voluntad de todos. La voluntad general aparece, en cambio, cuando se preguntan qué impuesto conviene al pueblo en su conjunto. Puede ocurrir, por tanto, que la mayoría se equivoque sobre el bien común.</p>
+<p>Para que una votación exprese la voluntad general hacen falta ciertas condiciones. Los ciudadanos deben estar informados y juzgar por sí mismos, sin seguir los intereses de un grupo. También hay que evitar las grandes desigualdades, de manera que nadie sea tan rico como para comprar a otro ni tan pobre como para tener que venderse (II, 11).</p>
+<h3>La soberanía popular</h3>
+<p>La <strong>soberanía</strong> es el poder supremo de hacer las leyes, y pertenece al pueblo. Tiene dos características:</p>
+<ul>
+<li><strong>Inalienable.</strong> El pueblo no puede cederla ni ser representado en ella. Por eso Rousseau dice que los ingleses solo son libres mientras eligen a su Parlamento, y que dejan de serlo en cuanto lo han elegido (III, 15).</li>
+</ul>
+<ul>
+<li><strong>Indivisible.</strong> La voluntad es general o no lo es, y no puede repartirse entre varios poderes.</li>
+</ul>
+<p>El <strong>gobierno</strong> es distinto del soberano, porque no hace las leyes, sino que las aplica. Puede ser democrático, aristocrático o monárquico, según el número de personas que lo formen. Una democracia en la que todos ejecutaran las leyes le parece propia de un pueblo de dioses, y prefiere en general la <strong>aristocracia electiva</strong>, el gobierno de unos pocos elegidos por los ciudadanos. En todos los casos el pueblo conserva la soberanía y puede cambiar a quienes gobiernan.</p>
+<h3>Comparación con Hobbes y Locke</h3>
+<p>Los tres autores justifican el poder mediante un pacto, pero lo entienden de manera distinta:</p>
+<ul>
+<li><strong>Hobbes.</strong> Los individuos se someten a un soberano absoluto para obtener seguridad.</li>
+</ul>
+<ul>
+<li><strong>Locke.</strong> Crean un gobierno limitado que proteja sus derechos naturales a la vida, la libertad y la propiedad.</li>
+</ul>
+<ul>
+<li><strong>Rousseau.</strong> Forman un cuerpo político en el que el soberano es el propio pueblo.</li>
+</ul>
+<details><summary>Política</summary><p>El poder solo es legítimo si nace de un contrato en el que todos se entregan por igual a la comunidad. La voluntad general busca el bien común, y la soberanía pertenece al pueblo, que no puede cederla ni dividirla.</p></details>
+</section>
+<section id="apartado-5"><h2>6. Ética y religión</h2>
+<p>El contrato no solo cambia la organización política, sino también a las personas. En la sociedad justa, la justicia ocupa el lugar del instinto, y nuestras acciones adquieren un valor moral que antes no tenían.</p>
+<h3>Las formas de la libertad</h3>
+<p>Quien participa en la voluntad general es a la vez <strong>ciudadano</strong>, porque hace las leyes, y <strong>súbdito</strong>, porque las cumple. Al obedecerlas se obedece a sí mismo, y de esta manera Rousseau hace compatibles la autoridad y la libertad. Distingue tres formas (I, 8):</p>
+<ul>
+<li><strong>Natural.</strong> Permite hacer todo aquello que alcanzan nuestras fuerzas, y se pierde con el contrato.</li>
+</ul>
+<ul>
+<li><strong>Civil.</strong> Está limitada por la voluntad general y protegida por la ley.</li>
+</ul>
+<ul>
+<li><strong>Moral.</strong> Consiste en obedecer la ley que uno se ha dado a sí mismo. Nos hace dueños de nosotros, mientras que seguir solo el deseo es una forma de esclavitud.</li>
+</ul>
+<p>A quien se niegue a cumplir la voluntad general se le «obligará a ser libre» (I, 7). Rousseau quiere decir que una ley igual para todos impide que unos dependan del capricho de otros. La expresión es, sin embargo, muy discutida, porque puede servir para imponer una decisión a quien no está de acuerdo.</p>
+<h3>La conciencia</h3>
+<p>La razón no basta para obrar bien. En <em>Emilio</em>, un sacerdote saboyano explica que nos ayuda a conocer el bien, pero que es la <strong>conciencia</strong>, un sentimiento innato, la que nos lleva a amarlo. Con este valor concedido al sentimiento, Rousseau se aleja de otros ilustrados y anticipa el Romanticismo.</p>
+<p>El mismo personaje defiende una <strong>religión natural</strong>, que se apoya en la conciencia y en el orden del mundo y no necesita milagros ni autoridades. Esta parte del libro fue la que más escandalizó. En <em>El contrato social</em> añade una <strong>religión civil</strong>, con unas pocas creencias que favorecen la convivencia, como la existencia de Dios, la vida futura y el respeto a las leyes. Prohíbe la intolerancia, pero permite expulsar a quien no acepte esas creencias (IV, 8).</p>
+<details><summary>Ética y religión</summary><p>La libertad moral consiste en obedecer la ley que uno mismo se da, y por eso el ciudadano sigue siendo libre al cumplir la voluntad general. La razón conoce el bien, pero es la conciencia la que nos mueve a amarlo.</p></details>
+</section>
+<section id="apartado-6"><h2>7. Educación</h2>
+<p>Una sociedad justa necesita personas capaces de juzgar por sí mismas. En <em>Emilio</em>, Rousseau imagina la educación de un niño desde que nace hasta que se casa. Parte de la misma idea que guía el resto de su obra, la de que la naturaleza es buena y la sociedad la estropea.</p>
+<p>La enseñanza de su época llenaba al niño de conocimientos que no comprendía y lo acostumbraba a obedecer. Frente a ella propone estos principios:</p>
+<ul>
+<li><strong>Respetar las etapas.</strong> El niño no es un adulto pequeño, sino que tiene su propia manera de ver, de pensar y de sentir.</li>
+</ul>
+<ul>
+<li><strong>Empezar por una educación negativa.</strong> Al principio no hay que enseñar la virtud ni la verdad, sino proteger al niño del vicio y del error.</li>
+</ul>
+<ul>
+<li><strong>Aprender por la experiencia.</strong> Si rompe la ventana de su cuarto, sentir el frío le enseñará más que un sermón.</li>
+</ul>
+<ul>
+<li><strong>Retrasar la razón y la moral.</strong> Los libros, la moral y la religión llegan cuando está preparado para entenderlos.</li>
+</ul>
+<p>El objetivo es formar a una persona libre, que no dependa de la opinión de los demás. Este ideal, sin embargo, no alcanza a las mujeres, pues a Sofía, la futura esposa de Emilio, se la educa para agradar a su marido y cuidar de él. Mary Wollstonecraft denunciará la contradicción, porque, si la razón y la libertad son propias del ser humano, deben cultivarse en ambos sexos.</p>
+<details><summary>Educación</summary><p>La educación debe respetar el desarrollo natural del niño y enseñarle a pensar por sí mismo mediante la experiencia. Rousseau reservó este ideal a los hombres y propuso para las mujeres una educación subordinada a ellos.</p></details>
+</section>
+<section id="apartado-7"><h2>8. Valoración e influencia</h2>
+<p>Rousseau planteó un problema que sigue abierto, el de cómo vivir en sociedad sin perder la libertad. Su respuesta, según la cual solo es legítima la ley que el pueblo se da a sí mismo, está en la base de la idea moderna de democracia.</p>
+<p>Influyó en ámbitos muy distintos:</p>
+<ul>
+<li><strong>En la Revolución francesa.</strong> La Declaración de 1789 afirma que la ley es la expresión de la voluntad general.</li>
+</ul>
+<ul>
+<li><strong>En Kant.</strong> La idea de obedecer la ley que uno mismo se da prepara su concepto de autonomía.</li>
+</ul>
+<ul>
+<li><strong>En Marx.</strong> Continúa la crítica de la propiedad y de la desigualdad, aunque propone abolir la propiedad privada de los medios de producción.</li>
+</ul>
+<ul>
+<li><strong>En la pedagogía.</strong> Muchos educadores posteriores han defendido, como él, que el niño aprenda de manera activa y según su edad.</li>
+</ul>
+<p>También ha recibido críticas importantes:</p>
+<ul>
+<li><strong>Sobre la voluntad general.</strong> No es fácil saber cuándo una decisión busca de verdad el bien común. Quien afirme conocerla puede imponerse en su nombre, y el individuo queda menos protegido que con los derechos naturales de Locke.</li>
+</ul>
+<ul>
+<li><strong>Sobre la participación directa.</strong> Exigir que el pueblo apruebe por sí mismo las leyes parece posible en una ciudad pequeña, pero difícil en un Estado grande.</li>
+</ul>
+<ul>
+<li><strong>Sobre el estado de naturaleza.</strong> Si es una hipótesis, no demuestra que la sociedad sea la causa de todos nuestros males.</li>
+</ul>
+<ul>
+<li><strong>Sobre las mujeres.</strong> Las dejó fuera de la ciudadanía y de la educación para la libertad que defendía para los hombres.</li>
+</ul>
+<p>La comparación con Hobbes resume su posición. Hobbes piensa que las pasiones humanas llevan al conflicto y que solo un poder fuerte puede contenerlas. Rousseau considera que el conflicto nace de una sociedad mal organizada, y por eso confía en que otra política y otra educación puedan mejorarnos.</p>
+<details><summary>Valoración e influencia</summary><p>Rousseau influyó en la Revolución francesa, en Kant y en la pedagogía. Se discute si la voluntad general fortalece la democracia o deja sin protección a quien discrepa, y es evidente la contradicción de excluir a las mujeres.</p></details>
+</section></article></div>
+<nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-26.html"><span>← Anterior</span>26. La Ilustración</a><a rel="next" href="capitulo-28.html"><span>Siguiente →</span>28. Las filósofas modernas y los derechos de las mujeres</a></nav>
 </main>
 <script>
 // Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
@@ -129,45 +350,8 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-// Se admite _cursiva_ dentro de **negrita** y a la inversa.
-const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
-function styled(node, value, plain = (target, text) => target.append(text)) {
-  let start = 0;
-  for (const match of value.matchAll(inlineFormat)) {
-    if (match.index > start) plain(node, value.slice(start, match.index));
-    const mark = document.createElement(match[1] ? 'strong' : 'em');
-    if (match[1]) styled(mark, match[1], plain);
-    else styled(mark, match[2] || match[3]);
-    node.append(mark);
-    start = match.index + match[0].length;
-  }
-  if (start < value.length) plain(node, value.slice(start));
-  return node;
-}
-function unstyled(value) {
-  return value.replace(inlineFormat, (_, bold, italic, nested) => unstyled(bold || italic || nested));
-}
-
-const {texto,ids,resumenes}={"texto":"## Biografía y obras\n\nJean-Jacques Rousseau nació en 1712 en Ginebra, que entonces era una república independiente y calvinista. Su madre murió a los nueve días del parto, y lo educó su padre, que era relojero, hasta los diez años. A los dieciséis abandonó la ciudad y encontró la protección de la baronesa de Warens, bajo cuya influencia se convirtió al catolicismo.\n\nVivió de oficios muy distintos, entre ellos los de criado, profesor de música y secretario de un embajador, y en la década de 1740 se estableció en París. Allí fue amigo de Diderot y escribió para la _Enciclopedia_ artículos sobre música. Con Thérèse Levasseur, una lavandera que más tarde fue su esposa, tuvo cinco hijos, y según su propio relato los entregó todos a un hospicio.\n\nLa fama le llegó en 1750, cuando ganó un concurso de la Academia de Dijon con un escrito contra el progreso de las ciencias y las artes. En 1762 publicó sus dos libros más importantes, _El contrato social_ y _Emilio_. Las autoridades de París condenaron el segundo, y las de Ginebra, los dos, sobre todo por sus ideas religiosas, y tuvo que huir para no ser detenido.\n\nPasó un tiempo en Suiza y después en Inglaterra, invitado por Hume, con quien rompió porque creía que conspiraba contra él. Regresó a Francia y murió en 1778. Dieciséis años más tarde, los revolucionarios franceses trasladaron sus restos al Panteón.\n\nEstas son sus obras principales:\n\n- _Discurso sobre las ciencias y las artes_ (1750). Sostiene que el progreso no ha mejorado las costumbres.\n\n- _Discurso sobre el origen de la desigualdad_ (1755). Explica cómo la sociedad ha corrompido al ser humano.\n\n- _El contrato social_ (1762). Estudia qué hace legítimo el poder político.\n\n- _Emilio_ (1762). Expone su teoría de la educación.\n\n- _Confesiones_. Es su autobiografía, publicada después de su muerte.\n## Un ilustrado crítico con la Ilustración\n\nLa mayoría de los ilustrados confiaba en que la razón y las ciencias harían a los seres humanos mejores y más felices. Rousseau comparte con ellos la defensa de la libertad y de la igualdad, así como el rechazo de los privilegios, pero no esa confianza en el progreso.\n\nEn su primer _Discurso_ afirma que las ciencias y las artes nos han hecho más refinados, pero no más virtuosos. La vida social premia la buena apariencia, de modo que aprendemos a **parecer** buenos sin serlo. El lujo aumenta la desigualdad, y el deseo de brillar sustituye al de cumplir con el deber.\n\nRousseau no propone destruir los libros ni cerrar las academias, sino que critica que el saber y la técnica avancen sin que mejoren a la vez la moral y la política. Para explicar cómo hemos llegado a esta situación, compara al ser humano actual con el que habría existido antes de la sociedad.\n## Antropología\n\nLa idea central de su pensamiento es que el ser humano es bueno por naturaleza y que la sociedad lo corrompe. Para distinguir lo que debemos a la naturaleza de lo que debemos a la vida social, Rousseau recurre al **estado de naturaleza**. Se trata de una hipótesis que sirve para comprender nuestra condición, y no de la descripción de un periodo histórico.\n\n### El ser humano natural\n\nEn ese estado viviríamos dispersos, con pocas necesidades y sin depender de nadie. Todos serían libres e iguales, y actuarían movidos por dos sentimientos anteriores a la razón:\n\n- **Amor de sí.** Es el impulso que nos lleva a conservar la vida.\n\n- **Piedad.** Es el rechazo natural a ver sufrir a otro ser. Modera el amor de sí y ocupa el lugar que después tendrán las leyes y las virtudes.\n\nEste ser humano no conoce aún el bien ni el mal morales. Es bueno en el sentido de que no tiene motivos para hacer daño. La tradición lo ha llamado **buen salvaje**, aunque Rousseau no dio ese nombre a su teoría.\n\nPara Hobbes, en cambio, el estado de naturaleza era una guerra de todos contra todos, causada por la competencia, la desconfianza y el deseo de gloria. Rousseau responde que esas pasiones nacen de la vida en sociedad, y que Hobbes las atribuyó por error a la naturaleza.\n\n### Libertad y perfectibilidad\n\nDos rasgos nos separan de los demás animales. Mientras que ellos siguen siempre su instinto, nosotros podemos resistirnos a él, y en eso consiste nuestra **libertad**. Además, tenemos la capacidad de aprender y de adquirir facultades nuevas, que Rousseau llama **perfectibilidad**.\n\nGracias a la perfectibilidad han nacido el lenguaje, la razón y la moral. De ella proceden también nuestros vicios, porque lo que nos permite mejorar nos permite igualmente corrompernos.\n## El origen de la desigualdad\n\nSi por naturaleza somos libres e iguales, hay que explicar de dónde proceden las diferencias entre ricos y pobres o entre señores y siervos. Rousseau distingue dos clases:\n\n- **Desigualdad natural o física.** Depende de la edad, la salud, la fuerza o el talento.\n\n- **Desigualdad moral o política.** Depende de un acuerdo entre los seres humanos y consiste en privilegios, como ser más rico o más poderoso.\n\nLa primera no justifica la segunda, porque los que mandan no son siempre los más fuertes ni los más sabios. La desigualdad política tiene, por tanto, una historia, que Rousseau reconstruye en tres pasos.\n\n### El amor propio\n\nAl formarse las familias y las primeras aldeas, los seres humanos empezaron a compararse. Nació así el **amor propio**, que es el deseo de ser considerado superior a los demás. No debe confundirse con el amor de sí, porque quien solo busca conservarse queda satisfecho cuando cubre sus necesidades, mientras que quien busca la admiración depende siempre de la opinión ajena.\n\n### La propiedad privada\n\nLa agricultura y la metalurgia trajeron la división del trabajo, y con ella la **propiedad privada**. Según Rousseau, el verdadero fundador de la sociedad fue el primero que cercó un terreno, dijo que era suyo y encontró gente que lo creyera. Desde entonces crecieron la dependencia, la ambición y los conflictos.\n\nPara Locke, la propiedad era un derecho natural, anterior a la sociedad. Rousseau la considera, en cambio, una institución humana. No pide que se suprima, pero cree que la ley debe impedir las grandes diferencias de riqueza.\n\n### El pacto de los ricos\n\nLos ricos, que eran los que más podían perder, propusieron unirse bajo unas leyes que protegieran a todos. Los pobres aceptaron porque creían asegurar su libertad, pero aquel pacto convirtió la desigualdad en un derecho. La sociedad que conocemos se apoya, según esta reconstrucción, en un engaño.\n## Política\n\nNo es posible volver al estado de naturaleza, porque no podemos olvidar lo que hemos aprendido. Queda, sin embargo, otra salida: organizar la sociedad de manera justa. De ello trata _El contrato social_, que comienza con una frase célebre: «El hombre ha nacido libre, y por todas partes se encuentra encadenado» (I, 1).\n\n### El contrato social\n\nRousseau no explica en esta obra cómo surgió el poder, sino qué puede hacerlo legítimo. La fuerza no basta, porque ceder ante ella es una necesidad y no un deber. Tampoco basta la naturaleza, ya que nadie nace con derecho a mandar sobre otro. Solo un acuerdo libre puede crear una autoridad legítima.\n\nEl acuerdo tiene que resolver un problema difícil, porque debe proteger a cada persona con la fuerza de todos y lograr, al mismo tiempo, que cada una siga siendo tan libre como antes. La solución es el **contrato social**, por el que cada individuo se entrega con todos sus derechos a la comunidad entera (I, 6). Como la condición es igual para todos, nadie tiene interés en hacerla dura, y quien se entrega a todos no se somete a ninguno en particular.\n\n### La voluntad general\n\nAl unirse, los individuos forman un cuerpo político con una voluntad propia. Rousseau distingue tres conceptos:\n\n- **Voluntad particular.** Es la de cada persona cuando busca su propio interés.\n\n- **Voluntad de todos.** Es la suma de las voluntades particulares.\n\n- **Voluntad general.** Es la que busca el bien común.\n\nSi los vecinos de un pueblo votan un impuesto pensando cada uno en lo que va a pagar, el resultado será la voluntad de todos. La voluntad general aparece, en cambio, cuando se preguntan qué impuesto conviene al pueblo en su conjunto. Puede ocurrir, por tanto, que la mayoría se equivoque sobre el bien común.\n\nPara que una votación exprese la voluntad general hacen falta ciertas condiciones. Los ciudadanos deben estar informados y juzgar por sí mismos, sin seguir los intereses de un grupo. También hay que evitar las grandes desigualdades, de manera que nadie sea tan rico como para comprar a otro ni tan pobre como para tener que venderse (II, 11).\n\n### La soberanía popular\n\nLa **soberanía** es el poder supremo de hacer las leyes, y pertenece al pueblo. Tiene dos características:\n\n- **Inalienable.** El pueblo no puede cederla ni ser representado en ella. Por eso Rousseau dice que los ingleses solo son libres mientras eligen a su Parlamento, y que dejan de serlo en cuanto lo han elegido (III, 15).\n\n- **Indivisible.** La voluntad es general o no lo es, y no puede repartirse entre varios poderes.\n\nEl **gobierno** es distinto del soberano, porque no hace las leyes, sino que las aplica. Puede ser democrático, aristocrático o monárquico, según el número de personas que lo formen. Una democracia en la que todos ejecutaran las leyes le parece propia de un pueblo de dioses, y prefiere en general la **aristocracia electiva**, el gobierno de unos pocos elegidos por los ciudadanos. En todos los casos el pueblo conserva la soberanía y puede cambiar a quienes gobiernan.\n\n### Comparación con Hobbes y Locke\n\nLos tres autores justifican el poder mediante un pacto, pero lo entienden de manera distinta:\n\n- **Hobbes.** Los individuos se someten a un soberano absoluto para obtener seguridad.\n\n- **Locke.** Crean un gobierno limitado que proteja sus derechos naturales a la vida, la libertad y la propiedad.\n\n- **Rousseau.** Forman un cuerpo político en el que el soberano es el propio pueblo.\n## Ética y religión\n\nEl contrato no solo cambia la organización política, sino también a las personas. En la sociedad justa, la justicia ocupa el lugar del instinto, y nuestras acciones adquieren un valor moral que antes no tenían.\n\n### Las formas de la libertad\n\nQuien participa en la voluntad general es a la vez **ciudadano**, porque hace las leyes, y **súbdito**, porque las cumple. Al obedecerlas se obedece a sí mismo, y de esta manera Rousseau hace compatibles la autoridad y la libertad. Distingue tres formas (I, 8):\n\n- **Natural.** Permite hacer todo aquello que alcanzan nuestras fuerzas, y se pierde con el contrato.\n\n- **Civil.** Está limitada por la voluntad general y protegida por la ley.\n\n- **Moral.** Consiste en obedecer la ley que uno se ha dado a sí mismo. Nos hace dueños de nosotros, mientras que seguir solo el deseo es una forma de esclavitud.\n\nA quien se niegue a cumplir la voluntad general se le «obligará a ser libre» (I, 7). Rousseau quiere decir que una ley igual para todos impide que unos dependan del capricho de otros. La expresión es, sin embargo, muy discutida, porque puede servir para imponer una decisión a quien no está de acuerdo.\n\n### La conciencia\n\nLa razón no basta para obrar bien. En _Emilio_, un sacerdote saboyano explica que nos ayuda a conocer el bien, pero que es la **conciencia**, un sentimiento innato, la que nos lleva a amarlo. Con este valor concedido al sentimiento, Rousseau se aleja de otros ilustrados y anticipa el Romanticismo.\n\nEl mismo personaje defiende una **religión natural**, que se apoya en la conciencia y en el orden del mundo y no necesita milagros ni autoridades. Esta parte del libro fue la que más escandalizó. En _El contrato social_ añade una **religión civil**, con unas pocas creencias que favorecen la convivencia, como la existencia de Dios, la vida futura y el respeto a las leyes. Prohíbe la intolerancia, pero permite expulsar a quien no acepte esas creencias (IV, 8).\n## Educación\n\nUna sociedad justa necesita personas capaces de juzgar por sí mismas. En _Emilio_, Rousseau imagina la educación de un niño desde que nace hasta que se casa. Parte de la misma idea que guía el resto de su obra, la de que la naturaleza es buena y la sociedad la estropea.\n\nLa enseñanza de su época llenaba al niño de conocimientos que no comprendía y lo acostumbraba a obedecer. Frente a ella propone estos principios:\n\n- **Respetar las etapas.** El niño no es un adulto pequeño, sino que tiene su propia manera de ver, de pensar y de sentir.\n\n- **Empezar por una educación negativa.** Al principio no hay que enseñar la virtud ni la verdad, sino proteger al niño del vicio y del error.\n\n- **Aprender por la experiencia.** Si rompe la ventana de su cuarto, sentir el frío le enseñará más que un sermón.\n\n- **Retrasar la razón y la moral.** Los libros, la moral y la religión llegan cuando está preparado para entenderlos.\n\nEl objetivo es formar a una persona libre, que no dependa de la opinión de los demás. Este ideal, sin embargo, no alcanza a las mujeres, pues a Sofía, la futura esposa de Emilio, se la educa para agradar a su marido y cuidar de él. Mary Wollstonecraft denunciará la contradicción, porque, si la razón y la libertad son propias del ser humano, deben cultivarse en ambos sexos.\n## Valoración e influencia\n\nRousseau planteó un problema que sigue abierto, el de cómo vivir en sociedad sin perder la libertad. Su respuesta, según la cual solo es legítima la ley que el pueblo se da a sí mismo, está en la base de la idea moderna de democracia.\n\nInfluyó en ámbitos muy distintos:\n\n- **En la Revolución francesa.** La Declaración de 1789 afirma que la ley es la expresión de la voluntad general.\n\n- **En Kant.** La idea de obedecer la ley que uno mismo se da prepara su concepto de autonomía.\n\n- **En Marx.** Continúa la crítica de la propiedad y de la desigualdad, aunque propone abolir la propiedad privada de los medios de producción.\n\n- **En la pedagogía.** Muchos educadores posteriores han defendido, como él, que el niño aprenda de manera activa y según su edad.\n\nTambién ha recibido críticas importantes:\n\n- **Sobre la voluntad general.** No es fácil saber cuándo una decisión busca de verdad el bien común. Quien afirme conocerla puede imponerse en su nombre, y el individuo queda menos protegido que con los derechos naturales de Locke.\n\n- **Sobre la participación directa.** Exigir que el pueblo apruebe por sí mismo las leyes parece posible en una ciudad pequeña, pero difícil en un Estado grande.\n\n- **Sobre el estado de naturaleza.** Si es una hipótesis, no demuestra que la sociedad sea la causa de todos nuestros males.\n\n- **Sobre las mujeres.** Las dejó fuera de la ciudadanía y de la educación para la libertad que defendía para los hombres.\n\nLa comparación con Hobbes resume su posición. Hobbes piensa que las pasiones humanas llevan al conflicto y que solo un poder fuerte puede contenerlas. Rousseau considera que el conflicto nace de una sociedad mal organizada, y por eso confía en que otra política y otra educación puedan mejorarnos.","ids":["apartado-0","apartado-1","apartado-2","apartado-3","apartado-4","apartado-5","apartado-6","apartado-7"],"resumenes":["Rousseau nació en Ginebra en 1712 y se dio a conocer con una crítica del progreso. _El contrato social_ y _Emilio_, publicados en 1762, fueron condenados y lo obligaron a huir. Murió en 1778, once años antes de la Revolución francesa.","Rousseau defiende la libertad y la igualdad, como los demás ilustrados, pero no cree que el progreso de las ciencias nos haga mejores. La sociedad nos ha enseñado a parecer virtuosos más que a serlo.","El ser humano es bueno por naturaleza y se guía por el amor de sí y la piedad. El estado de naturaleza es una hipótesis que permite distinguir lo natural de lo que ha añadido la sociedad, para bien o para mal.","La desigualdad política no procede de la naturaleza. Surge cuando el amor propio nos lleva a compararnos, la propiedad separa a ricos y pobres, y un pacto injusto convierte esa separación en ley.","El poder solo es legítimo si nace de un contrato en el que todos se entregan por igual a la comunidad. La voluntad general busca el bien común, y la soberanía pertenece al pueblo, que no puede cederla ni dividirla.","La libertad moral consiste en obedecer la ley que uno mismo se da, y por eso el ciudadano sigue siendo libre al cumplir la voluntad general. La razón conoce el bien, pero es la conciencia la que nos mueve a amarlo.","La educación debe respetar el desarrollo natural del niño y enseñarle a pensar por sí mismo mediante la experiencia. Rousseau reservó este ideal a los hombres y propuso para las mujeres una educación subordinada a ellos.","Rousseau influyó en la Revolución francesa, en Kant y en la pedagogía. Se discute si la voluntad general fortalece la democracia o deja sin protección a quien discrepa, y es evidente la contradicción de excluir a las mujeres."]};
-function add(parent,tag,value){
- const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
-}
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
- const [titulo,...lineas]=bloque.trim().split('\n');
- const s=add(lectura,'section','');s.id=ids[i];
- const n=i+1;
- add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'h2',n+'. '+titulo);
- for(const l of lineas){
-  if(l.startsWith('- ')){
-   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
-   add(ul,'li',l.slice(2));
-  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
-  else if(l.trim())add(s,'p',l);
- }
- const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
-});
+if(lectura){
 function actualizar(){
  let i=0;
  Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
@@ -183,4 +367,42 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

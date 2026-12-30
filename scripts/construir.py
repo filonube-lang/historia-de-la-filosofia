@@ -41,7 +41,7 @@ from urllib.parse import quote, urlsplit
 import buscador
 import capitulos as manual_capitulos
 from validaciones import comprobar_enlaces, comprobar_recursos
-from apuntes_word import exportar, exportar_autor, exportar_unidad
+from apuntes_word import exportar, exportar_unidad
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONTENIDO = RAIZ / "contenido"
@@ -408,15 +408,35 @@ def navegacion(destino, prefijo=""):
         enlaces.append(f'<a class="action" href="{prefijo}{ruta}"{atributo}>{nombre}</a>')
     if destino == "index.html":
         enlaces.append('<a class="action" href="index.html" aria-current="page">← Inicio</a>')
+    elif destino.startswith("problemas-"):
+        enlaces.append('<a class="action" href="problemas.html">← Inicio</a>')
     else:
         enlaces.append('<a class="action" href="../index.html">← Inicio</a>')
     return "\n      ".join(enlaces)
+
+
+def insertar_pizarra(texto, actual=None, inicio="../index.html", seccion=None):
+    """Solo las páginas de lectura llevan controles de proyección y ruta."""
+    carpeta = RAIZ / "plantillas"
+    partes = {"PIZARRA_CSS": "pizarra.css", "BOTON_PIZARRA": "boton-pizarra.html",
+              "RUTA_PIZARRA": "ruta-pizarra.html", "PIZARRA_JS": "pizarra.js"}
+    for marca, archivo in partes.items():
+        valor = leer(carpeta / archivo) if actual is not None else ""
+        if marca == "RUTA_PIZARRA" and valor:
+            medio = (f'<a href="{seccion[0]}">{seccion[1]}</a><span aria-hidden="true">›</span>'
+                     if seccion else "")
+            valor = valor.replace("{{INICIO}}", inicio).replace("{{SECCION_RUTA}}", medio)
+            valor = valor.replace("{{ACTUAL}}", actual)
+        texto = texto.replace("{{" + marca + "}}", valor)
+    return texto
 
 
 def leer_plantilla(nombre):
     carpeta = RAIZ / "plantillas"
     texto = leer(carpeta / nombre)
     texto = texto.replace("{{FAVICON}}", leer(carpeta / "favicon.html").strip())
+    if nombre == "capitulo.html":
+        texto = insertar_pizarra(texto, "{{NUMERO}}. {{TITULO}}", seccion=("manual.html", "Manual"))
     if "{{LECTURA_CSS}}" in texto:
         texto = texto.replace("{{TITULO_MANUAL_JS}}", leer(carpeta / "titulo-manual.js").strip())
         texto = texto.replace("{{LECTURA_CSS}}", leer(carpeta / "lectura-manual.css").strip())
@@ -439,6 +459,7 @@ def escribir_app(plantilla, destino, datos, extra=None):
     cargado = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     texto = texto.replace("{{NAV}}", navegacion(destino))
     if plantilla == "banco.html":
+        texto = insertar_pizarra(texto, "" if destino == "apuntes.html" else None, seccion=("apuntes.html", "Apuntes"))
         texto = texto.replace("{{CABECERA}}", titulo_cabecera(extra["TITULO"]))
     if plantilla in ("comentario-texto-pau.html", "vocabulario-filosofia-pau.html"):
         primero = destino.startswith("problemas-")
@@ -471,14 +492,15 @@ def leer_problemas():
     ruta = CONTENIDO / "problemas" / "unidades.md"
     unidades = []
     for i, linea in enumerate(leer(ruta).splitlines(), 1):
-        m = re.match(r"(\d+)\. ([^|]+?) \| (.+)$", linea.strip())
+        m = re.match(r"(\d+)\. ([^|]+?) \| ([^|]+?)(?: \| (\d+(?:, *\d+)*))?$", linea.strip())
         if not m:
             if re.match(r"\d", linea):
-                error(ruta, i, "Escribe «1. Nombre | Descripción»")
+                error(ruta, i, "Escribe «1. Nombre | Descripción | 1, 2», con los números de los capítulos del manual")
             continue
         if int(m[1]) != len(unidades) + 1:
             error(ruta, i, "los números de las unidades deben ir seguidos")
-        unidades.append({"n": int(m[1]), "nombre": m[2], "descripcion": m[3], "apartados": []})
+        unidades.append({"n": int(m[1]), "nombre": m[2], "descripcion": m[3], "apartados": [],
+                         "manual": [int(n) for n in (m[4] or "").split(",") if n]})
     for u in unidades:
         ruta = CONTENIDO / "problemas" / f"unidad-{u['n']:02d}.md"
         if not ruta.is_file():
@@ -503,17 +525,29 @@ def leer_problemas():
 
 
 def con_formato(texto):
-    """Escapa el texto y convierte **negrita**, *cursiva* y _cursiva_."""
+    """Escapa el texto y convierte **negrita**, *cursiva*, _cursiva_ y ==resaltado verde==."""
     texto = html.escape(texto, quote=False)
+    texto = re.sub(r"==([^=\n]+)==", r"<mark>\1</mark>", texto)
     texto = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", texto)
     return re.sub(r"\*([^*]+)\*|(?<!\w)_([^_]+)_(?!\w)", lambda m: f"<em>{m[1] or m[2]}</em>", texto)
 
 
-def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo, estilos=""):
+def enlazar_unidades(unidades, publicados):
+    """Cambia los números de capítulo de cada unidad por sus títulos y páginas, en el orden del manual."""
+    numeros = {n for n, _, _ in publicados}
+    for u in unidades:
+        for n in u["manual"]:
+            if n not in numeros:
+                error(CONTENIDO / "problemas" / "unidades.md", None,
+                      f"Unidad {u['n']}: el capítulo {n} del manual no existe o no está publicado")
+        u["manual"] = [(titulo, archivo + ".html") for n, titulo, archivo in publicados if n in u["manual"]]
+
+
+def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo, estilos="", ruta_unidad=None):
     """Página de lectura con índice lateral. La usan Problemas filosóficos y el manual."""
     nav = navegacion(destino) if enlaces is None else "".join(f'<a class="action" href="{h}"' + (' aria-current="page"' if h == destino else "")
                   + f">{t}</a>" for h, t in enlaces)
-    texto = leer_plantilla("lectura.html")
+    texto = insertar_pizarra(leer_plantilla("lectura.html"), ruta_unidad, "problemas.html")
     descripcion = ("Índice del manual de Historia de la Filosofía, por épocas y autores." if destino == "manual.html" else
                    f"{titulo.partition(' · ')[0]}. Materiales de Filosofía para 1.º de Bachillerato.")
     for marca, valor in {"TITULO": html.escape(titulo), "DESCRIPCION": html.escape(descripcion), "ROTULO": rotulo, "SECCION": seccion, "NAV": nav,
@@ -528,6 +562,7 @@ def leer_manual():
     """Índice del manual: épocas (##), bloques (###) y capítulos, con enlace si ya tienen página."""
     ruta = CONTENIDO / "manual" / "indice.md"
     epocas, siguiente = [], 1
+    destinos = set()
     for i, linea in enumerate(leer(ruta).splitlines(), 1):
         linea = linea.strip()
         m = re.match(r"(\d+)\. ([^|]+?)(?: \| ([\w-]+))?$", linea)
@@ -539,8 +574,10 @@ def leer_manual():
             if int(m[1]) != siguiente:
                 error(ruta, i, f"se esperaba el capítulo {siguiente}")
             siguiente = int(m[1]) + 1
-            if m[3] and m[3] != f"capitulo-{int(m[1]):02}" and not (CONTENIDO / "autores" / f"{m[3]}.md").is_file():
-                error(ruta, i, f"no existe contenido/autores/{m[3]}.md")
+            destino = m[3] or f"capitulo-{int(m[1]):02}"
+            if destino.casefold() in destinos:
+                error(ruta, i, f"Destino repetido en el manual: {destino}")
+            destinos.add(destino.casefold())
             if not epocas[-1][1]:
                 epocas[-1][1].append(("", []))
             epocas[-1][1][-1][1].append((int(m[1]), m[2], m[3]))
@@ -682,7 +719,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
     busqueda = []
     for unidad in unidades:
         for k, (titulo, bloques) in enumerate(unidad["apartados"], 1):
-            texto = " ".join(x for _, x in bloques).replace("*", "").replace("_", "")
+            texto = " ".join(x for _, x in bloques).replace("*", "").replace("_", "").replace("==", "")
             busqueda.append([unidad["n"], unidad["nombre"], k, titulo, texto])
     guardar(RAIZ / "apps" / "problemas-buscador.js",
             "const apartadosPrimero = " + json.dumps(busqueda, ensure_ascii=False) + ";\n"
@@ -694,7 +731,8 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                    for ruta, nombre in SECCIONES_PRIMERO]
         escribir_lectura(destino, f"{titulo} · Problemas de filosofía", rotulo,
                          html.escape(seccion) if rotulo else titulo_cabecera(seccion),
-                         [*enlaces, ("../index.html", "← Inicio")], cuerpo, css)
+                         [*enlaces, ("problemas.html", "← Inicio")], cuerpo, css,
+                         f"Unidad {int(unidad[1])}. {html.escape(titulo)}" if unidad and not rotulo else None)
 
     escribir_portada_problemas(unidades)
 
@@ -744,6 +782,11 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
             + ('<a id="test-link" href="#test">' if test else '<a aria-disabled="true">')
             + 'Test de autoevaluación →</a><div id="notas"></div>'
             '</div>')
+        capitulos = u["manual"]
+        enlaces_manual = (f'<details class="temario" id="manual"{" open" if len(capitulos) <= 3 else ""}>'
+            f'<summary>Ampliación ({len(capitulos)})</summary><nav aria-label="Ampliación">'
+            + "".join(f'<a href="{h}">{html.escape(t)} →</a>' for t, h in capitulos)
+            + '</nav></details>') if capitulos else ""
         resumen = ""
         if general or resumenes:
             parrafos = "\n".join(f'<p>{con_formato(p.strip())}</p>' for p in general.splitlines() if p.strip()) if general else "".join(
@@ -764,7 +807,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                '<div class="layout"><aside><label for="selector">Unidad</label>'
                f'<select id="selector">{opciones}</select>'
                '<details class="temario" open><summary>Índice de la unidad</summary>'
-               f'<nav id="indice" aria-label="Contenido">{"".join(indice)}</nav></details>{recursos}'
+               f'<nav id="indice" aria-label="Contenido">{"".join(indice)}</nav></details>{recursos}{enlaces_manual}'
                '<div role="search"><label for="buscar">Buscar en los apuntes</label>'
                '<input id="buscar" type="search" placeholder="Unidad, autor o palabra clave">'
                '<div role="status" id="cuenta"></div><div id="resultados"></div></div>'
@@ -945,13 +988,16 @@ def leer_cronologia(temas, manual):
         portadas = json.loads(leer(CONTENIDO / "manual" / "portadas.json"))
         # El mismo WebP identifica al autor en la cronología y su capítulo publicado.
         capitulos = {}
-        for _, bloques in manual:
-            for _, lista in bloques:
-                for n, _, enlace in lista:
-                    if enlace:
-                        for _, archivo, *_ in portadas.get(str(n), {}).get("retratos", []):
-                            if archivo not in capitulos or len(portadas[str(n)]["retratos"]) == 1:
-                                capitulos[archivo] = enlace + ".html"
+        publicados = set()
+        for n, _, enlace in manual_capitulos.capitulos_publicados(manual):
+            if enlace != f"capitulo-{n:02}" and enlace not in fichas:
+                error(CONTENIDO / "manual" / "indice.md", None,
+                      f"Capítulo {n}: usa capitulo-{n:02} o el identificador de un autor de la línea del tiempo")
+            publicados.add(enlace)
+            retratos = portadas.get(str(n), {}).get("retratos", [])
+            for _, archivo, *_ in retratos:
+                if archivo not in capitulos or len(retratos) == 1:
+                    capitulos[archivo] = enlace + ".html"
         indices = {}
         autores = []
         for clave, ficha in fichas.items():
@@ -968,7 +1014,9 @@ def leer_cronologia(temas, manual):
             if ficha["color"] not in range(14) or not isinstance(ficha["aproximada"], bool):
                 raise ValueError(f"{clave}: revisa el color o la indicación de fecha aproximada")
             imagen = ficha["retrato"]
-            if imagen in capitulos:
+            if clave in publicados:
+                ficha["pagina"] = clave + ".html"
+            elif imagen in capitulos:
                 ficha["pagina"] = capitulos[imagen]
             if imagen:
                 if not re.fullmatch(r"[a-z0-9-]+[.]webp", imagen):
@@ -1087,51 +1135,6 @@ def generar_esquemas_interactivos(mapas, prefijo="tema"):
         guardar(destino / f"{prefijo}-{n:02d}.html", plantilla.replace("{{FUENTE}}", datos))
 
 
-def construir_autores(cronologia, temas, pies, manual):
-    rotulos = {archivo: manual_capitulos.rotulo_manual(n, epoca)
-               for epoca, bloques in manual for _, capitulos in bloques
-               for n, _, archivo in capitulos if archivo}
-    from html import escape
-    temas_por_autor = {}
-    for autor in cronologia["autores"]:
-        clave = autor["id"]
-        ruta = CONTENIDO / "autores" / (clave + ".md")
-        if not ruta.exists():
-            continue
-        cabecera, *bloques = re.split(r"^## ", leer(ruta), flags=re.M)
-        nombre, _, pregunta = cabecera.strip().partition("\n")
-        pregunta = pregunta.strip()
-        nombre = nombre.removeprefix("# ")
-        bloques[-1], _ = bloques[-1].rsplit("Referencia | ", 1)
-        ids, textos, resumenes = [], [], []
-        for i, bloque in enumerate(bloques):
-            cuerpo, resumen = bloque.strip().rsplit("\n> ", 1)
-            ids.append("apartado-" + str(i))
-            textos.append("## " + cuerpo.strip())
-            resumenes.append(resumen.strip())
-        anclas = ANCLAS.get(clave, {})
-        ids = [anclas.get(t.splitlines()[0][3:], k) for t, k in zip(textos, ids)]
-        destino = clave + ".html"
-        autor["pagina"] = destino
-        temas_por_autor[clave] = autor["temas"]
-        relacionados = []
-        for n in autor["temas"]:
-            relacionados.append(f'<a href="apuntes.html#tema-{n}">{n} · {escape(temas[n-1])}</a>')
-        a, b = autor["nacimiento"], autor["muerte"]
-        fechas = ("c. " if autor["aproximada"] else "") + f"{abs(a)}–{abs(b)}" + (" a. C." if b < 0 else "")
-        datos = {"texto": "\n".join(textos), "ids": ids, "resumenes": resumenes}
-        archivo = clave + ".docx"
-        exportar_autor(RAIZ / "apps" / "word" / archivo, nombre, pregunta, textos)
-        marcas = {"PIE_MANUAL": pies.get(clave, ""), "WORD": archivo, "NOMBRE": escape(nombre), "PREGUNTA": f"<p>{escape(pregunta)}</p>" if pregunta else "",
-                  "DESCRIPCION": (" " + escape(pregunta)) if pregunta else "", "FECHAS": fechas,
-                  "ROTULO_MANUAL": rotulos.get(clave, ""),
-                  "RETRATO": autor["retrato"], "RELACIONADOS": "\n".join(relacionados),
-                  "TEMA": str(autor["temas"][0])}
-        if not escribir_app("autor.html", destino, datos, marcas):
-            raise ValueError(f"No se pudo generar {destino}")
-    return temas_por_autor
-
-
 def main():
     temas = leer_temas()
     titulos_multimedia, videos = leer_videos(temas)
@@ -1162,10 +1165,11 @@ def main():
     presentaciones_problemas = leer_presentaciones(problemas, "problemas/presentaciones", "unidad")
     mapas_problemas = leer_esquemas_interactivos(problemas, "problemas/esquemas", "unidad")
     manual = leer_manual()
+    enlazar_unidades(problemas, manual_capitulos.capitulos_publicados(manual))
     cronologia = leer_cronologia(temas, manual)
     pies = manual_capitulos.pies_manual(manual)
     paginas_manual, temas_por_capitulo = manual_capitulos.preparar(
-        manual, pies, CONTENIDO / "manual", RAIZ / "apps" / "word", leer_plantilla("capitulo.html"), navegacion, con_formato, error, temas)
+        manual, pies, CONTENIDO / "manual", RAIZ / "apps" / "word", leer_plantilla("capitulo.html"), navegacion, con_formato, error, temas, ANCLAS)
     comprobar_ids(redacciones + actualidad, "redacciones y actualidad")
     if errores:
         print("No se ha cambiado nada. Hay que corregir esto:\n", file=sys.stderr)
@@ -1199,7 +1203,6 @@ def main():
         "TITULO": "Redacción y actualidad PAU",
         "PLACEHOLDER": "Título, tema o palabra clave",
     }) and ok
-    temas_por_capitulo.update(construir_autores(cronologia, temas, pies, manual))
     ok = escribir_app("banco.html", "apuntes.html", {
         "topics": temas,
         "kinds": [{"id": "apunte", "singular": "Apuntes", "plural": "Apuntes"}],

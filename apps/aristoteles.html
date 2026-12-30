@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Aristóteles: biografía, pensamiento e influencia.">
-<title>Aristóteles · Historia de la Filosofía</title>
+
+<meta name="description" content="Aristóteles · Manual de Historia de la filosofía">
+<title>Aristóteles · Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Aristóteles · Historia de la Filosofía">
-<meta property="og:description" content="Aristóteles: biografía, pensamiento e influencia.">
+<meta property="og:title" content="Aristóteles · Historia de la filosofía">
+<meta property="og:description" content="Aristóteles · Manual de Historia de la filosofía">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/aristoteles.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
 <meta property="og:image:width" content="1200">
@@ -41,16 +42,22 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
-small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:32%}
+.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+.retratos span{grid-template:100% / 100%}
 small{letter-spacing:.09em;text-transform:uppercase}
-h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
-.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.hero>div:last-child{min-width:0}
+h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
 aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
@@ -60,25 +67,61 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
  .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
- .hero img{max-width:146px}
- .hero>div{min-width:0;overflow-wrap:anywhere}
+ .retratos{flex-basis:min(22%,146px)}
+ .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -95,21 +138,301 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links"><a class="action" href="apuntes.html">Apuntes</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><img src="data:image/webp;base64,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" alt="Retrato de Aristóteles"><div><small>Capítulo 6 · I. Filosofía antigua</small><h1>Aristóteles</h1><span class="fechas">384–322 a. C.</span></div></div>
-<div class="layout"><aside>
-<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
-<small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-4">4 · La antropología clásica</a>
-<a href="apuntes.html#tema-5">5 · La ética clásica</a>
-<a href="apuntes.html#tema-6">6 · La política clásica</a>
-<a class="word" href="word/aristoteles.docx" download>Descargar en Word ↓</a></aside>
-<article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="platon.html"><span>← Anterior</span>5. Platón</a><a rel="next" href="capitulo-07.html"><span>Siguiente →</span>7. Las escuelas helenísticas</a></nav>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">6. Aristóteles</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/aristoteles.webp" alt="Aristóteles"></span></div><div><small>Capítulo 6 · I. Filosofía antigua</small><h1>Aristóteles</h1><span class="fechas">384–322 a. C.</span></div></div>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · La crítica a Platón</a><a href="#apartado-2">3 · Metafísica</a><a href="#apartado-3">4 · Física</a><a href="#apartado-4">5 · Teoría del conocimiento</a><a href="#apartado-5">6 · Antropología</a><a href="#apartado-6">7 · Ética</a><a href="#apartado-7">8 · Política</a><a href="#apartado-8">9 · Valoración e influencia</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-4">4 · La antropología clásica</a><a href="apuntes.html#tema-5">5 · La ética clásica</a><a href="apuntes.html#tema-6">6 · La política clásica</a><a class="word" href="word/aristoteles.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
+<p>Aristóteles nació en el año 384 a. C. en Estagira, una ciudad griega situada al norte, cerca del reino de Macedonia, y por eso se le llama también «el Estagirita». Su padre, Nicómaco, era médico del rey macedonio Amintas, y es probable que en su familia naciera el interés por los seres vivos que Aristóteles conservó toda la vida.</p>
+<p>A los diecisiete años se trasladó a Atenas para estudiar en la Academia de Platón. Permaneció allí veinte años, primero como alumno y después también como investigador y profesor. Cuando Platón murió, hacia el 347 a. C., la dirección de la escuela pasó a su sobrino Espeusipo y Aristóteles dejó la ciudad.</p>
+<p>Se instaló en Aso, en la costa de Asia Menor, donde gobernaba su amigo Hermias, y allí se casó con Pitias, pariente de este. Vivió después en la isla de Lesbos y dedicó buena parte de esos años a estudiar los animales. Hacia el 343 a. C. el rey Filipo de Macedonia lo llamó a su corte para que educara a su hijo Alejandro, que tenía trece años y sería conocido más tarde como Alejandro Magno.</p>
+<p>En el 335 a. C. regresó a Atenas y fundó su propia escuela, el <strong>Liceo</strong>, llamada así por estar junto a un recinto dedicado a Apolo Licio. A sus miembros se los conoció como <strong>peripatéticos</strong>, nombre relacionado con el paseo cubierto donde se reunían. Allí se enseñaba y se investigaba sobre casi todas las materias, desde la lógica hasta la biología, y aquella fue la etapa más productiva de su vida.</p>
+<p>Cuando Alejandro murió, en el 323 a. C., creció en Atenas la hostilidad hacia los macedonios. Aristóteles, que era extranjero y había estado muy unido a esa corte, fue acusado de impiedad y se marchó a Calcis, en la isla de Eubea. Se cuenta que lo hizo para que los atenienses no pecaran por segunda vez contra la filosofía, en alusión a la muerte de Sócrates. Murió en el 322 a. C., a los sesenta y dos años.</p>
+<p>Los diálogos que escribió para el público se han perdido, salvo algunos fragmentos. Las obras que conservamos proceden de sus cursos en la escuela y fueron ordenadas siglos después por Andrónico de Rodas, lo que explica que su estilo sea seco y a veces difícil. Las principales son estas:</p>
+<div class="verde">
+<ul>
+<li><strong>Lógica.</strong> Los tratados reunidos con el nombre de <em>Órganon</em>, que significa «instrumento».</li>
+</ul>
+<ul>
+<li><strong>Metafísica.</strong> Los catorce libros de la <em>Metafísica</em>. El título, que no es suyo, significa «lo que va después de la física» y se debe al lugar que ocupaban en la colección.</li>
+</ul>
+<ul>
+<li><strong>Naturaleza.</strong> La <em>Física</em>, <em>Acerca del cielo</em>, <em>Acerca del alma</em> y varios tratados sobre los animales.</li>
+</ul>
+<ul>
+<li><strong>Ética y política.</strong> La <em>Ética a Nicómaco</em>, la <em>Ética a Eudemo</em> y la <em>Política</em>.</li>
+</ul>
+<ul>
+<li><strong>Arte y lenguaje.</strong> La <em>Poética</em> y la <em>Retórica</em>.</li>
+</ul>
+</div>
+<details><summary>Biografía y obras</summary><p>Aristóteles se formó durante veinte años en la Academia de Platón, fue preceptor de Alejandro Magno y fundó el Liceo en Atenas. Conservamos sobre todo los textos de sus cursos, que abarcan casi todos los saberes de su época.</p></details>
+</section>
+<section id="apartado-1"><h2>2. La crítica a Platón</h2>
+<p>Aristóteles parte de la filosofía de su maestro y coincide con él en que la ciencia busca lo universal, es decir, lo que tienen en común todas las cosas de una misma clase. Los dos piensan también que cada cosa tiene una esencia, aquello que la hace ser lo que es. El desacuerdo aparece al preguntar dónde está esa esencia.</p>
+<p>Platón la había situado en las Ideas, realidades eternas que existen separadas de las cosas sensibles. Aristóteles rechaza esa separación y reúne en la <em>Metafísica</em> (I, 9) varias objeciones:</p>
+<ul>
+<li><strong>Las Ideas duplican el problema.</strong> Para explicar las cosas de este mundo, Platón añade otras tantas realidades que también habría que explicar. Aristóteles lo compara con alguien que no consigue contar unos objetos y, para hacerlo mejor, aumenta su número.</li>
+</ul>
+<ul>
+<li><strong>La participación no explica nada.</strong> Platón afirma que las cosas participan de las Ideas o las imitan, pero no aclara en qué consiste esa relación. Para Aristóteles son «palabras vacías y metáforas poéticas» (I, 9, 991a).</li>
+</ul>
+<ul>
+<li><strong>No explican el cambio.</strong> Las cosas sensibles nacen, se mueven y mueren, mientras que las Ideas son inmutables y no pueden ser la causa de esos cambios.</li>
+</ul>
+<ul>
+<li><strong>La esencia no puede estar separada.</strong> Si la Idea de ser humano es lo que hace que Sócrates sea humano, debe encontrarse en Sócrates y no fuera de él.</li>
+</ul>
+<ul>
+<li><strong>Llevan a una serie infinita.</strong> Según Platón, los seres humanos se parecen entre sí porque participan de la Idea de ser humano. Como también se parecen a esa Idea, para explicar este segundo parecido haría falta otra, y después otra, sin fin. Es el argumento conocido como el <strong>tercer hombre</strong> (I, 9, 990b). El propio Platón había examinado una dificultad semejante en el <em>Parménides</em> (132a).</li>
+</ul>
+<p>La tradición resumió su actitud en una frase, «Soy amigo de Platón, pero más amigo de la verdad», que no aparece así en sus obras, aunque recoge una idea de la <em>Ética a Nicómaco</em> (I, 6, 1096a).</p>
+<p>Aristóteles conserva, por tanto, las esencias, pero las devuelve a las cosas. La esencia, que en Platón era <strong>trascendente</strong> porque estaba más allá de los individuos, pasa a ser <strong>inmanente</strong>, porque está en cada uno de ellos. De este modo, el mundo que percibimos deja de ser una copia de otro y se convierte en la realidad que la filosofía tiene que explicar.</p>
+<details><summary>La crítica a Platón</summary><p>Aristóteles comparte con Platón la búsqueda de lo universal, pero sitúa la esencia en cada individuo. Rechaza las Ideas separadas porque duplican la realidad y no explican ni el cambio ni su relación con el mundo sensible.</p></details>
+</section>
+<section id="apartado-2"><h2>3. Metafísica</h2>
+<p>Si las Ideas separadas no existen, hay que volver a preguntar qué es lo real. De ello se ocupa la <strong>filosofía primera</strong>, que hoy llamamos metafísica. Las demás ciencias estudian una parte de la realidad, como hace la biología con los seres vivos. La filosofía primera, en cambio, estudia «el ser en cuanto ser» (<em>Metafísica</em>, IV, 1), es decir, lo que corresponde a todas las cosas por el hecho de existir.</p>
+<h3>La sustancia y los accidentes</h3>
+<p>Aristóteles observa que «el ser se dice de muchas maneras» (<em>Metafísica</em>, IV, 2). La palabra «ser» no significa lo mismo cuando decimos que Sócrates es un hombre, que es bajo o que está en la plaza. Todos esos sentidos tienen, sin embargo, algo en común, porque se refieren a una misma realidad, que es Sócrates.</p>
+<p>La <strong>sustancia</strong> (<em>ousía</em>) es aquello que existe por sí mismo y no en otra cosa. En sentido principal son sustancias los individuos concretos, como Sócrates, este caballo o aquel árbol, a los que Aristóteles llama sustancias primeras. En un sentido secundario lo son también la especie y el género a los que pertenecen, como «ser humano» o «animal», que dicen qué es cada individuo y reciben el nombre de sustancias segundas.</p>
+<p>Los <strong>accidentes</strong> son las características que solo pueden existir en una sustancia, ya que no hay color, estatura o posición que no sea de algo. Pueden cambiar mientras la sustancia permanece, y por eso Sócrates envejece o se pone en pie y sigue siendo Sócrates.</p>
+<p>Los modos generales de ser reciben el nombre de <strong>categorías</strong>. La primera es la sustancia y las otras nueve son accidentes: cantidad, cualidad, relación, lugar, tiempo, posición, estado, acción y pasión, que consiste en recibir la acción de otro.</p>
+<h3>Materia y forma</h3>
+<p>Las sustancias que percibimos plantean una cuestión que ya preocupaba a Platón. Sócrates y Calias son seres humanos los dos y, sin embargo, son individuos distintos, así que hay que explicar en qué coinciden y en qué se diferencian.</p>
+<p>Aristóteles responde con el <strong>hilemorfismo</strong>, la teoría según la cual toda sustancia sensible está compuesta de materia y forma.</p>
+<ul>
+<li>La <strong>materia</strong> (<em>hýle</em>) es aquello de lo que está hecha una cosa.</li>
+</ul>
+<ul>
+<li>La <strong>forma</strong> (<em>morphé</em>) es la esencia, lo que hace que esa materia sea una cosa determinada.</li>
+</ul>
+<p>En una estatua, la materia es el bronce y la forma es la estructura que lo convierte en la imagen de un dios. En los seres vivos la forma es mucho más que la figura exterior, porque incluye la organización que les permite vivir. Aristóteles señala que la mano de una estatua solo se llama mano por su aspecto, ya que no puede realizar la función de una mano.</p>
+<p>La forma es común a todos los individuos de la misma especie, mientras que la materia es distinta en cada uno. Sócrates y Calias tienen la misma forma en «estas carnes y estos huesos» (<em>Metafísica</em>, VII, 8), que no son los mismos.</p>
+<p>Podemos separar materia y forma con el pensamiento, pero en las cosas sensibles se dan siempre unidas. Si quitáramos con la mente todas las formas, llegaríamos a lo que la tradición llama <strong>materia prima</strong>, una materia sin ninguna determinación, que nunca se encuentra sola en la naturaleza. Hoy se discute si Aristóteles llegó a admitirla.</p>
+<h3>Las cuatro causas</h3>
+<p>Para Aristóteles, conocer una cosa es saber por qué es como es. A todo lo que responde a esa pregunta lo llama <strong>causa</strong>, una palabra que tiene aquí un sentido más amplio que el nuestro, y distingue cuatro:</p>
+<ul>
+<li><strong>Causa material.</strong> Aquello de lo que está hecha la cosa. En una casa, los ladrillos y la madera.</li>
+</ul>
+<ul>
+<li><strong>Causa formal.</strong> Lo que la cosa es, su esencia. En una casa, la estructura que sirve de refugio.</li>
+</ul>
+<ul>
+<li><strong>Causa eficiente.</strong> Lo que la produce o la pone en movimiento. En una casa, el constructor.</li>
+</ul>
+<ul>
+<li><strong>Causa final.</strong> Aquello para lo que existe. En una casa, proteger a las personas y sus bienes.</li>
+</ul>
+<p>La causa final es la más característica de su filosofía. Aristóteles cree que también hay fines en la naturaleza, porque el ojo sirve para ver y las raíces, para alimentar a la planta. Su concepción es, por eso, <strong>teleológica</strong> (de <em>télos</em>, fin). No hace falta que alguien haya pensado esos fines, ya que los seres vivos tienden por sí mismos a desarrollarse por completo. Aristóteles admite, no obstante, que existen el azar y las coincidencias.</p>
+<details><summary>Metafísica</summary><p>Lo real son las sustancias individuales, en las que existen los accidentes. Como las sustancias sensibles están compuestas de materia y forma, conocerlas por completo exige explicar sus causas material, formal, eficiente y final.</p></details>
+</section>
+<section id="apartado-3"><h2>4. Física</h2>
+<p>La materia y la forma explican de qué se componen las cosas sensibles, pero no por qué cambian. Del cambio, que es su rasgo más visible, se ocupa la física, la ciencia que estudia la naturaleza.</p>
+<p>Los <strong>seres naturales</strong> tienen en sí mismos el principio de su movimiento y de su reposo. Un árbol crece por sí mismo, mientras que los objetos artificiales, como una cama, necesitan que alguien los fabrique.</p>
+<h3>El cambio: potencia y acto</h3>
+<p>Parménides había considerado imposible el cambio porque, según su razonamiento, lo que es ya es, y de lo que no es no puede surgir nada. Aristóteles piensa que ese razonamiento olvida una distinción: entre el no ser absoluto y el ser completo hay un modo intermedio de ser.</p>
+<ul>
+<li>El <strong>acto</strong> (<em>enérgeia</em>) es lo que una cosa ya es.</li>
+</ul>
+<ul>
+<li>La <strong>potencia</strong> (<em>dýnamis</em>) es la capacidad real que tiene una cosa de llegar a ser algo que todavía no es.</li>
+</ul>
+<p>Un grano de trigo es grano en acto y espiga en potencia, mientras que una piedra no tiene esa capacidad. No todo puede convertirse en todo, porque la potencia depende de la naturaleza de cada cosa.</p>
+<p>El <strong>cambio</strong> es el paso de la potencia al acto. No surge de la nada, porque parte de algo que ya tenía la capacidad de cambiar. Para que se produzca tiene que actuar, además, algo que esté en acto: el agua fría solo se calienta si hay algo caliente que le dé calor.</p>
+<p>Hay dos clases de cambio:</p>
+<ul>
+<li><strong>Cambio sustancial.</strong> Aparece o desaparece una sustancia, como ocurre en el nacimiento y en la muerte.</li>
+</ul>
+<ul>
+<li><strong>Cambio accidental.</strong> La sustancia permanece y cambian sus accidentes. Puede ser de cantidad (crecer), de cualidad (calentarse) o de lugar (desplazarse).</li>
+</ul>
+<p>Estos conceptos completan los de materia y forma. La materia es potencia, porque puede recibir distintas formas, y la forma es acto, porque hace que la cosa sea ya algo determinado. Cuando un ser vivo alcanza su pleno desarrollo, ha realizado su forma y también su fin.</p>
+<h3>El universo</h3>
+<p>El universo de Aristóteles es eterno, finito y esférico, y tiene la Tierra inmóvil en el centro. Está dividido en dos regiones:</p>
+<ul>
+<li>El <strong>mundo sublunar</strong>, desde la Tierra hasta la Luna. Todo está hecho de tierra, agua, aire y fuego, y por eso nace, cambia y se destruye. Cada elemento tiende a su lugar natural, la tierra hacia abajo y el fuego hacia arriba.</li>
+</ul>
+<ul>
+<li>El <strong>mundo supralunar</strong>, a partir de la Luna. Los astros están hechos de éter, un quinto elemento que no se corrompe, y solo se mueven en círculos, de manera regular y eterna.</li>
+</ul>
+<h3>El motor inmóvil</h3>
+<p>El movimiento eterno de los cielos necesita una causa. Todo lo que se mueve es movido por otro, y ese otro puede ser movido, a su vez, por un tercero. La serie no puede ser infinita, porque entonces nada explicaría el movimiento. Tiene que existir, por tanto, un primer motor que mueva sin ser movido, el <strong>motor inmóvil</strong>.</p>
+<p>Este motor es <strong>acto puro</strong>, ya que, si tuviera alguna potencia, podría cambiar y necesitaría otra causa. Tampoco tiene materia, porque la materia es potencia, de modo que es una sustancia que no está compuesta de materia y forma.</p>
+<p>El motor inmóvil mueve el universo sin empujarlo, como causa final, del mismo modo que lo amado atrae a quien lo ama (<em>Metafísica</em>, XII, 7). Aristóteles lo llama Dios y dice que su actividad es pensar. Como no puede pensar en nada inferior a él, se piensa a sí mismo. Este Dios no ha creado el mundo, que ha existido siempre, ni interviene en la vida humana.</p>
+<details><summary>Física</summary><p>El cambio, sustancial o accidental, es el paso de la potencia al acto. Como el movimiento del universo es eterno y necesita una causa primera, Aristóteles admite un motor inmóvil, que es acto puro y mueve como causa final.</p></details>
+</section>
+<section id="apartado-4"><h2>5. Teoría del conocimiento</h2>
+<p>Platón pensaba que conocer es recordar las Ideas que el alma contempló antes de nacer. Aristóteles no puede aceptar esta reminiscencia, porque para él las esencias están en las cosas. Aprendemos, por tanto, de las cosas mismas y a partir de los sentidos.</p>
+<h3>De la sensación al concepto</h3>
+<p>El conocimiento sensible capta lo particular, por ejemplo este caballo con su tamaño y su color. La ciencia, en cambio, trata de lo universal, es decir, de lo que es ser caballo. El paso de lo uno a lo otro se produce en varios momentos:</p>
+<ul>
+<li>La <strong>sensación</strong> recibe las cualidades de las cosas concretas.</li>
+</ul>
+<ul>
+<li>La <strong>imaginación</strong> y la <strong>memoria</strong> forman imágenes de lo percibido y las conservan.</li>
+</ul>
+<ul>
+<li>La <strong>experiencia</strong> nace de muchos recuerdos de una misma cosa. Permite saber que algo ocurre, aunque no por qué ocurre.</li>
+</ul>
+<ul>
+<li>El <strong>entendimiento</strong> capta en las imágenes la forma común y obtiene el concepto universal.</li>
+</ul>
+<p>La tradición aristotélica llama <strong>abstracción</strong> a esta última operación, que consiste en considerar la esencia y dejar aparte los rasgos particulares. El concepto existe en nuestro entendimiento, pero tiene su fundamento en la forma que comparten las cosas. Por eso Aristóteles puede defender a la vez que solo existen individuos y que hay conocimiento universal.</p>
+<p>El entendimiento cumple aquí dos funciones, que Aristóteles distingue en un capítulo muy breve de <em>Acerca del alma</em> (III, 5). El <strong>entendimiento paciente</strong> puede recibir todas las formas, y el <strong>entendimiento agente</strong> hace que sean entendidas, igual que la luz hace visibles los colores.</p>
+<h3>La ciencia y sus clases</h3>
+<p>La <strong>ciencia</strong> (<em>epistéme</em>) es un conocimiento demostrado, que explica las causas y por qué las cosas no pueden ser de otra manera. Quien tiene experiencia sabe que un remedio curó a varios enfermos, pero solo quien tiene ciencia sabe por qué los curó.</p>
+<p>Aristóteles divide los saberes según su finalidad:</p>
+<ul>
+<li><strong>Saberes teóricos.</strong> Buscan el conocimiento por sí mismo. Son la física, las matemáticas y la filosofía primera.</li>
+</ul>
+<ul>
+<li><strong>Saberes prácticos.</strong> Orientan la conducta. Son la ética y la política.</li>
+</ul>
+<ul>
+<li><strong>Saberes productivos.</strong> Enseñan a hacer algo, como la medicina, la arquitectura o la poesía.</li>
+</ul>
+<p>Cada materia pide un grado de precisión distinto. Los saberes prácticos no tienen la exactitud de las matemáticas, porque tratan de acciones que pueden ser de muchas maneras.</p>
+<h3>La lógica</h3>
+<p>La <strong>lógica</strong> estudia cómo debemos razonar para llegar a conclusiones correctas. Aristóteles, que fue el primero en exponerla de forma sistemática, no la incluye entre las ciencias, porque es un instrumento que todas necesitan.</p>
+<p>Su aportación principal es la teoría del <strong>silogismo</strong>, un razonamiento en el que de unas premisas se sigue necesariamente una conclusión. Por ejemplo:</p>
+<ul>
+<li>Todos los seres humanos son mortales.</li>
+</ul>
+<ul>
+<li>Todos los griegos son seres humanos.</li>
+</ul>
+<ul>
+<li>Por tanto, todos los griegos son mortales.</li>
+</ul>
+<p>El silogismo garantiza que la conclusión se sigue de las premisas, pero para que haya ciencia las premisas deben ser además verdaderas. Podríamos demostrarlas con otros silogismos, pero no de forma indefinida, y por eso tiene que haber unos <strong>primeros principios</strong> que no se demuestran. Llegamos a ellos por <strong>inducción</strong>, que va de los casos particulares a lo universal, y es la inteligencia (<em>noûs</em>) la que los capta.</p>
+<p>El más seguro de todos es el <strong>principio de no contradicción</strong> (<em>Metafísica</em>, IV, 3), según el cual una misma cosa no puede tener y no tener la misma propiedad a la vez y en el mismo sentido. No se puede demostrar, porque toda demostración lo da por supuesto. Quien intenta negarlo ya lo utiliza, pues pretende decir una cosa y no la contraria.</p>
+<details><summary>Teoría del conocimiento</summary><p>El conocimiento empieza en los sentidos y llega a lo universal cuando el entendimiento capta la forma común de las cosas. La ciencia demuestra mediante silogismos, a partir de primeros principios que se alcanzan por inducción y no se demuestran.</p></details>
+</section>
+<section id="apartado-5"><h2>6. Antropología</h2>
+<p>Las plantas no perciben y los animales no razonan, pero el ser humano hace las dos cosas. Para explicar cómo se unen en él el cuerpo y el entendimiento, Aristóteles recurre de nuevo a la materia y la forma.</p>
+<h3>La unión de alma y cuerpo</h3>
+<p>El <strong>alma</strong> (<em>psyché</em>) es el principio de la vida, lo que distingue a un ser vivo de uno que no lo es. Aristóteles la define como la forma de un cuerpo natural que tiene la vida en potencia (<em>Acerca del alma</em>, II, 1). Como el cuerpo es la materia y el alma es la forma, los dos constituyen una sola sustancia.</p>
+<p>Esta concepción se opone al dualismo que Platón defiende en el <em>Fedón</em>, donde el alma puede vivir separada y el cuerpo es un obstáculo para ella. Para Aristóteles, el alma es la organización y la actividad de un cuerpo vivo, de modo que no puede estar encerrada en él como en una cárcel. Lo aclara con una comparación: si el ojo fuera un animal, la vista sería su alma (II, 1, 412b).</p>
+<h3>Las funciones del alma</h3>
+<p>Si el alma es el principio de la vida, la tienen todos los seres vivos y no solo los humanos, aunque se distinguen por las funciones que pueden realizar:</p>
+<ul>
+<li><strong>Función vegetativa.</strong> Permite alimentarse, crecer y reproducirse. Es la única que tienen las plantas.</li>
+</ul>
+<ul>
+<li><strong>Función sensitiva.</strong> Permite percibir, desear y, en la mayoría de los casos, desplazarse. La tienen los animales, además de la anterior.</li>
+</ul>
+<ul>
+<li><strong>Función racional.</strong> Permite pensar y deliberar. Es propia del ser humano, que posee también las otras dos.</li>
+</ul>
+<p>El ser humano tiene una sola alma, que realiza las tres funciones. Como la razón es lo que lo diferencia del resto de los animales, la tradición lo ha definido como <strong>animal racional</strong>.</p>
+<h3>El problema de la inmortalidad</h3>
+<p>Si el alma es la forma del cuerpo, lo lógico es que desaparezca con la muerte. No obstante, Aristóteles afirma que el entendimiento agente es separable del cuerpo, inmortal y eterno (<em>Acerca del alma</em>, III, 5). No aclara si pertenece a cada persona o si es algo divino y común a todos, y los especialistas siguen discutiéndolo. En cualquier caso, el texto dice que ese entendimiento no conserva recuerdos, de modo que resulta difícil encontrar en él la inmortalidad personal que defendía Platón.</p>
+<details><summary>Antropología</summary><p>El alma es el principio de la vida y la forma del cuerpo, con el que constituye una sola sustancia. En el ser humano realiza funciones vegetativas, sensitivas y racionales, y la razón es la que lo distingue de los demás seres vivos.</p></details>
+</section>
+<section id="apartado-6"><h2>7. Ética</h2>
+<p>Todo ser natural tiende a desarrollar lo que le es propio, y también el ser humano, aunque en su caso el resultado depende de sus decisiones. La ética estudia cómo debe actuar para vivir bien. Su finalidad es práctica, porque no basta con saber qué es la virtud si no llegamos a ser buenos.</p>
+<h3>La felicidad</h3>
+<p>Todas nuestras acciones buscan un fin que consideramos bueno. Unos fines sirven para alcanzar otros, como el dinero, que queremos por lo que podemos conseguir con él. Tiene que haber, sin embargo, un bien último que se quiera por sí mismo, porque de lo contrario nuestros deseos no tendrían sentido. Ese bien es la <strong>felicidad</strong> (<em>eudaimonía</em>), y de ahí que su ética se llame <strong>eudemonista</strong>.</p>
+<p>Casi todos están de acuerdo en el nombre, pero no en su contenido, y algunos la identifican con el placer, con la riqueza o con los honores. Aristóteles descarta que sean el bien último, porque la riqueza es solo un medio y los honores dependen más de quien los concede que de quien los recibe. El placer, por su parte, acompaña a la vida buena, pero no la define.</p>
+<p>Para averiguar en qué consiste, busca la <strong>función propia</strong> del ser humano. Igual que es un buen músico quien realiza bien la función del músico, vivirá bien quien realice bien la función humana. Esta función no puede ser alimentarse ni sentir, que compartimos con otros seres vivos, de modo que tiene que ser la actividad de la razón. La felicidad es, entonces, una actividad del alma conforme a la virtud durante una vida completa (<em>Ética a Nicómaco</em>, I, 7).</p>
+<p>Entendida así, la felicidad es una forma de vivir, más estable que un estado de ánimo pasajero, y requiere también algunos <strong>bienes exteriores</strong>, como la salud, unos recursos suficientes y los amigos. Aristóteles da mucha importancia a la amistad y afirma que nadie querría vivir sin amigos, aunque tuviera todos los demás bienes (VIII, 1).</p>
+<h3>Las clases de virtud</h3>
+<p>La <strong>virtud</strong> (<em>areté</em>) es la excelencia con que se realiza una función. En el alma humana hay una parte que razona y otra, la de los deseos, que puede obedecer a la razón. A cada una le corresponde una clase de virtud:</p>
+<ul>
+<li>Las <strong>virtudes éticas</strong> perfeccionan el carácter, ordenan los deseos y se adquieren por hábito. Son, por ejemplo, la valentía, la moderación, la generosidad y la justicia.</li>
+</ul>
+<ul>
+<li>Las <strong>virtudes dianoéticas</strong> perfeccionan la razón y se adquieren sobre todo por la enseñanza. Son la ciencia, la técnica, la prudencia, la inteligencia y la sabiduría.</li>
+</ul>
+<p>Nadie nace con virtudes éticas, aunque sí con la capacidad de adquirirlas, que desarrollamos al actuar. Nos hacemos justos realizando acciones justas, igual que se aprende a tocar la lira tocándola (II, 1). De ahí la importancia de la educación desde la infancia, porque el <strong>hábito</strong> forma un carácter estable.</p>
+<p>Aristóteles se aparta aquí del <strong>intelectualismo moral</strong> de Sócrates, para quien obra mal quien ignora el bien. La experiencia muestra que muchas veces sabemos lo que está bien y hacemos lo contrario, arrastrados por un deseo. Esta debilidad, a la que llama <em>akrasía</em> o incontinencia, muestra que no basta con conocer el bien y que también hay que educar los deseos.</p>
+<h3>El término medio y la prudencia</h3>
+<p>La virtud ética es un hábito de elegir el <strong>término medio</strong> entre dos extremos, uno por exceso y otro por defecto (II, 6). Algunos ejemplos son estos:</p>
+<ul>
+<li>La valentía está entre la cobardía y la temeridad.</li>
+</ul>
+<ul>
+<li>La generosidad está entre la tacañería y el derroche.</li>
+</ul>
+<ul>
+<li>La moderación está entre el desenfreno y la insensibilidad ante los placeres.</li>
+</ul>
+<p>A diferencia de lo que ocurre en las matemáticas, el término medio no se calcula. Depende de cada persona y de cada situación, igual que un atleta no necesita la misma cantidad de alimento que un principiante. Tampoco significa actuar con mediocridad, porque acertar con lo adecuado es lo mejor y también lo más difícil. Hay acciones, como el robo o el asesinato, que son malas en sí mismas y no admiten un término medio.</p>
+<p>La <strong>prudencia</strong> (<em>phrónesis</em>) es la virtud dianoética que permite encontrarlo, y consiste en deliberar bien sobre lo que conviene hacer en cada caso concreto. Las dos clases de virtud se necesitan, porque sin prudencia no acertamos con la acción buena y sin virtudes éticas la razón acaba al servicio de los malos deseos.</p>
+<h3>La justicia</h3>
+<p>Aristóteles dedica a la <strong>justicia</strong> todo el libro V de la <em>Ética a Nicómaco</em>. En sentido general equivale a la virtud completa en nuestra relación con los demás. En sentido particular se refiere a lo que corresponde a cada uno, y tiene dos formas:</p>
+<ul>
+<li><strong>Justicia distributiva.</strong> Reparte los honores, los cargos o los bienes comunes en proporción al mérito, porque tratar por igual a quienes no son iguales sería injusto.</li>
+</ul>
+<ul>
+<li><strong>Justicia correctiva.</strong> Restablece la igualdad entre dos personas, tanto en los tratos que han aceptado, como una venta, como en los daños que una causa a otra, como un robo o una agresión. Quien ha causado un daño debe compensarlo, sea quien sea (V, 2-4).</li>
+</ul>
+<p>Como la ley es general y no puede prever todos los casos, la <strong>equidad</strong> la corrige cuando aplicarla al pie de la letra resultaría injusto.</p>
+<h3>La vida contemplativa</h3>
+<p>La actividad más alta de la razón es la <strong>contemplación</strong> (<em>theoría</em>), el conocimiento de la verdad por sí misma. Aristóteles sitúa en ella la felicidad más perfecta (X, 7), porque es la que menos depende de otras cosas y la que más nos acerca a lo divino. En segundo lugar coloca la vida guiada por las virtudes éticas, que es la más propia de nuestra condición humana (X, 8). Se discute cómo se combinan las dos, aunque nadie puede dedicarse solo a contemplar, porque todos necesitamos bienes materiales y vivimos con otras personas.</p>
+<details><summary>Ética</summary><p>La felicidad es la actividad racional conforme a la virtud a lo largo de la vida, y su forma más alta es la contemplación. Las virtudes éticas se adquieren por hábito y buscan un término medio que determina la prudencia.</p></details>
+</section>
+<section id="apartado-7"><h2>8. Política</h2>
+<p>Los hábitos que nos hacen virtuosos se forman en una comunidad, con una educación y unas leyes. Por eso Aristóteles considera que la ética y la política pertenecen a un mismo saber, el que se ocupa del bien humano.</p>
+<h3>El ser humano, animal político</h3>
+<p>El ser humano es por naturaleza un <strong>animal político</strong> (<em>zôon politikón</em>), es decir, un ser que vive en una <em>polis</em> (<em>Política</em>, I, 2). Algunos sofistas habían sostenido que la ciudad es un simple acuerdo para protegerse. Para Aristóteles es la comunidad en la que se desarrollan plenamente nuestras capacidades, y quien no necesita vivir en ella es una bestia o un dios.</p>
+<p>La prueba está en el lenguaje. Otros animales tienen voz para expresar el dolor y el placer, pero solo el ser humano posee <strong><em>lógos</em></strong>, que significa a la vez palabra y razón. Con él puede hablar con otros de lo conveniente y lo perjudicial, de lo justo y lo injusto.</p>
+<p>La ciudad es el final de un proceso natural. Primero aparece la <strong>familia</strong>, que atiende las necesidades diarias, y de la unión de varias familias surge la <strong>aldea</strong>. La <strong>ciudad</strong> agrupa varias aldeas y es la primera comunidad que se basta a sí misma. Nace para hacer posible la vida, pero existe para vivir bien.</p>
+<h3>La crítica a la ciudad de Platón</h3>
+<p>En la <em>República</em>, Platón había propuesto que los guardianes no tuvieran familia ni propiedades privadas, para que la ciudad estuviera unida. Aristóteles rechaza esa medida (<em>Política</em>, II), porque cada uno se preocupa sobre todo de lo suyo y lo que es de todos recibe menos cuidado. Además, una ciudad está formada por personas diferentes que se complementan, y perdería su naturaleza si se intentara convertirla en una sola familia.</p>
+<p>Su método también es distinto. Platón diseñó una ciudad ideal, mientras que Aristóteles, aunque se pregunta por la mejor ciudad, estudia sobre todo las que existen. En el Liceo se reunió información sobre las constituciones de 158 ciudades.</p>
+<h3>Las formas de gobierno</h3>
+<p>Aristóteles clasifica los regímenes con dos criterios (<em>Política</em>, III, 7): cuántos gobiernan y si buscan el bien común o su propio interés.</p>
+<ul>
+<li><strong>Regímenes rectos.</strong> Buscan el bien común. Son la monarquía, si gobierna uno; la aristocracia, si gobiernan unos pocos, los mejores; y la república o <em>politeía</em>, si gobiernan muchos.</li>
+</ul>
+<ul>
+<li><strong>Regímenes desviados.</strong> Buscan el interés de quienes gobiernan. Son la tiranía, en favor de uno; la oligarquía, en favor de los ricos; y la democracia, en favor de los pobres.</li>
+</ul>
+<p>La palabra «democracia» tiene aquí un sentido diferente del actual. Aristóteles distingue, además, varias clases, porque en algunas gobierna la ley y en otras los demagogos consiguen que las decisiones de la asamblea estén por encima de ella (IV, 4).</p>
+<p>No hay un régimen que convenga a todas las ciudades, porque depende de las características de cada una. Para la mayoría recomienda la <strong><em>politeía</em></strong>, que combina elementos de la oligarquía y de la democracia, con una <strong>clase media</strong> numerosa. Los que no son ni muy ricos ni muy pobres obedecen mejor a la razón, y donde son mayoría hay menos enfrentamientos (IV, 11). El término medio también es una guía en la política.</p>
+<h3>Los límites de la ciudadanía</h3>
+<p>El <strong>ciudadano</strong> es quien puede participar en las decisiones públicas y en los tribunales (III, 1). En esta definición no caben todos los habitantes de la ciudad, ya que Aristóteles excluye a los esclavos y a las mujeres.</p>
+<p>Sostiene que algunas personas son esclavas por naturaleza, porque no tienen capacidad de deliberar. De las mujeres dice que tienen esa capacidad, pero sin autoridad (I, 13), y por eso deben estar bajo el mando del varón. Conocía la opinión de quienes consideraban la esclavitud contraria a la naturaleza y fruto de la fuerza (I, 3), pero la discutió y no la aceptó.</p>
+<details><summary>Política</summary><p>Como el ser humano es un animal político, solo alcanza la vida buena en la ciudad. Los regímenes son rectos cuando buscan el bien común, y para la mayoría de las ciudades Aristóteles recomienda la <em>politeía</em>, apoyada en la clase media.</p></details>
+</section>
+<section id="apartado-8"><h2>9. Valoración e influencia</h2>
+<p>La filosofía de Aristóteles forma un conjunto en el que los mismos conceptos sirven para explicar la naturaleza, el ser humano y la ciudad. Su límite más claro está en lo que consideró natural, porque defendió como un hecho de la naturaleza la esclavitud y la subordinación de las mujeres, que dependían de la organización de su sociedad. Platón, en cambio, había admitido ya en la <em>República</em> que las mujeres capacitadas pudieran gobernar.</p>
+<p>Su física dominó durante siglos y fue abandonada en la época moderna, cuando se comprobó que la Tierra no ocupa el centro del universo y que un cuerpo puede seguir moviéndose sin que nada lo empuje. La ciencia moderna dejó también de explicar el movimiento de los cuerpos por sus fines.</p>
+<p>En la Edad Media lo estudiaron filósofos musulmanes, como Avicena y Averroes, y judíos, como Maimónides. Tomás de Aquino utilizó sus conceptos para explicar racionalmente el cristianismo, aunque tuvo que modificar algunos, porque el Dios cristiano crea el mundo y se ocupa de él. En la actualidad su ética sigue presente en la <strong>ética de las virtudes</strong>, que se pregunta qué normas debemos cumplir, pero también qué clase de persona queremos ser.</p>
+<p>La comparación con Platón resume las diferencias principales:</p>
+<ul>
+<li><strong>Realidad.</strong> Para Platón, las esencias están en un mundo separado. Para Aristóteles, en las propias cosas.</li>
+</ul>
+<ul>
+<li><strong>Conocimiento.</strong> Para Platón, conocer es recordar. Para Aristóteles, el conocimiento empieza en los sentidos.</li>
+</ul>
+<ul>
+<li><strong>Ser humano.</strong> En el <em>Fedón</em>, el alma puede vivir sin el cuerpo. Para Aristóteles, los dos forman una sola sustancia.</li>
+</ul>
+<ul>
+<li><strong>Ética.</strong> Platón busca la Idea del Bien. Aristóteles busca el bien que podemos realizar con nuestras acciones.</li>
+</ul>
+<ul>
+<li><strong>Política.</strong> Platón propone una ciudad gobernada por filósofos. Aristóteles busca el régimen más conveniente para cada ciudad.</li>
+</ul>
+<details><summary>Valoración e influencia</summary><p>Aristóteles consideró naturales desigualdades que dependían de su sociedad, y su física fue superada. Siguió influyendo, sin embargo, mucho después de su época por sus conceptos de sustancia, potencia y acto, su lógica y su ética de las virtudes.</p></details>
+</section></article></div>
+<nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="platon.html"><span>← Anterior</span>5. Platón</a><a rel="next" href="capitulo-07.html"><span>Siguiente →</span>7. Las escuelas helenísticas</a></nav>
 </main>
 <script>
 // Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
@@ -131,45 +454,8 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-// Se admite _cursiva_ dentro de **negrita** y a la inversa.
-const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
-function styled(node, value, plain = (target, text) => target.append(text)) {
-  let start = 0;
-  for (const match of value.matchAll(inlineFormat)) {
-    if (match.index > start) plain(node, value.slice(start, match.index));
-    const mark = document.createElement(match[1] ? 'strong' : 'em');
-    if (match[1]) styled(mark, match[1], plain);
-    else styled(mark, match[2] || match[3]);
-    node.append(mark);
-    start = match.index + match[0].length;
-  }
-  if (start < value.length) plain(node, value.slice(start));
-  return node;
-}
-function unstyled(value) {
-  return value.replace(inlineFormat, (_, bold, italic, nested) => unstyled(bold || italic || nested));
-}
-
-const {texto,ids,resumenes}={"texto":"## Biografía y obras\n\nAristóteles nació en el año 384 a. C. en Estagira, una ciudad griega situada al norte, cerca del reino de Macedonia, y por eso se le llama también «el Estagirita». Su padre, Nicómaco, era médico del rey macedonio Amintas, y es probable que en su familia naciera el interés por los seres vivos que Aristóteles conservó toda la vida.\n\nA los diecisiete años se trasladó a Atenas para estudiar en la Academia de Platón. Permaneció allí veinte años, primero como alumno y después también como investigador y profesor. Cuando Platón murió, hacia el 347 a. C., la dirección de la escuela pasó a su sobrino Espeusipo y Aristóteles dejó la ciudad.\n\nSe instaló en Aso, en la costa de Asia Menor, donde gobernaba su amigo Hermias, y allí se casó con Pitias, pariente de este. Vivió después en la isla de Lesbos y dedicó buena parte de esos años a estudiar los animales. Hacia el 343 a. C. el rey Filipo de Macedonia lo llamó a su corte para que educara a su hijo Alejandro, que tenía trece años y sería conocido más tarde como Alejandro Magno.\n\nEn el 335 a. C. regresó a Atenas y fundó su propia escuela, el **Liceo**, llamada así por estar junto a un recinto dedicado a Apolo Licio. A sus miembros se los conoció como **peripatéticos**, nombre relacionado con el paseo cubierto donde se reunían. Allí se enseñaba y se investigaba sobre casi todas las materias, desde la lógica hasta la biología, y aquella fue la etapa más productiva de su vida.\n\nCuando Alejandro murió, en el 323 a. C., creció en Atenas la hostilidad hacia los macedonios. Aristóteles, que era extranjero y había estado muy unido a esa corte, fue acusado de impiedad y se marchó a Calcis, en la isla de Eubea. Se cuenta que lo hizo para que los atenienses no pecaran por segunda vez contra la filosofía, en alusión a la muerte de Sócrates. Murió en el 322 a. C., a los sesenta y dos años.\n\nLos diálogos que escribió para el público se han perdido, salvo algunos fragmentos. Las obras que conservamos proceden de sus cursos en la escuela y fueron ordenadas siglos después por Andrónico de Rodas, lo que explica que su estilo sea seco y a veces difícil. Las principales son estas:\n\n- **Lógica.** Los tratados reunidos con el nombre de _Órganon_, que significa «instrumento».\n\n- **Metafísica.** Los catorce libros de la _Metafísica_. El título, que no es suyo, significa «lo que va después de la física» y se debe al lugar que ocupaban en la colección.\n\n- **Naturaleza.** La _Física_, _Acerca del cielo_, _Acerca del alma_ y varios tratados sobre los animales.\n\n- **Ética y política.** La _Ética a Nicómaco_, la _Ética a Eudemo_ y la _Política_.\n\n- **Arte y lenguaje.** La _Poética_ y la _Retórica_.\n## La crítica a Platón\n\nAristóteles parte de la filosofía de su maestro y coincide con él en que la ciencia busca lo universal, es decir, lo que tienen en común todas las cosas de una misma clase. Los dos piensan también que cada cosa tiene una esencia, aquello que la hace ser lo que es. El desacuerdo aparece al preguntar dónde está esa esencia.\n\nPlatón la había situado en las Ideas, realidades eternas que existen separadas de las cosas sensibles. Aristóteles rechaza esa separación y reúne en la _Metafísica_ (I, 9) varias objeciones:\n\n- **Las Ideas duplican el problema.** Para explicar las cosas de este mundo, Platón añade otras tantas realidades que también habría que explicar. Aristóteles lo compara con alguien que no consigue contar unos objetos y, para hacerlo mejor, aumenta su número.\n\n- **La participación no explica nada.** Platón afirma que las cosas participan de las Ideas o las imitan, pero no aclara en qué consiste esa relación. Para Aristóteles son «palabras vacías y metáforas poéticas» (I, 9, 991a).\n\n- **No explican el cambio.** Las cosas sensibles nacen, se mueven y mueren, mientras que las Ideas son inmutables y no pueden ser la causa de esos cambios.\n\n- **La esencia no puede estar separada.** Si la Idea de ser humano es lo que hace que Sócrates sea humano, debe encontrarse en Sócrates y no fuera de él.\n\n- **Llevan a una serie infinita.** Según Platón, los seres humanos se parecen entre sí porque participan de la Idea de ser humano. Como también se parecen a esa Idea, para explicar este segundo parecido haría falta otra, y después otra, sin fin. Es el argumento conocido como el **tercer hombre** (I, 9, 990b). El propio Platón había examinado una dificultad semejante en el _Parménides_ (132a).\n\nLa tradición resumió su actitud en una frase, «Soy amigo de Platón, pero más amigo de la verdad», que no aparece así en sus obras, aunque recoge una idea de la _Ética a Nicómaco_ (I, 6, 1096a).\n\nAristóteles conserva, por tanto, las esencias, pero las devuelve a las cosas. La esencia, que en Platón era **trascendente** porque estaba más allá de los individuos, pasa a ser **inmanente**, porque está en cada uno de ellos. De este modo, el mundo que percibimos deja de ser una copia de otro y se convierte en la realidad que la filosofía tiene que explicar.\n## Metafísica\n\nSi las Ideas separadas no existen, hay que volver a preguntar qué es lo real. De ello se ocupa la **filosofía primera**, que hoy llamamos metafísica. Las demás ciencias estudian una parte de la realidad, como hace la biología con los seres vivos. La filosofía primera, en cambio, estudia «el ser en cuanto ser» (_Metafísica_, IV, 1), es decir, lo que corresponde a todas las cosas por el hecho de existir.\n\n### La sustancia y los accidentes\n\nAristóteles observa que «el ser se dice de muchas maneras» (_Metafísica_, IV, 2). La palabra «ser» no significa lo mismo cuando decimos que Sócrates es un hombre, que es bajo o que está en la plaza. Todos esos sentidos tienen, sin embargo, algo en común, porque se refieren a una misma realidad, que es Sócrates.\n\nLa **sustancia** (_ousía_) es aquello que existe por sí mismo y no en otra cosa. En sentido principal son sustancias los individuos concretos, como Sócrates, este caballo o aquel árbol, a los que Aristóteles llama sustancias primeras. En un sentido secundario lo son también la especie y el género a los que pertenecen, como «ser humano» o «animal», que dicen qué es cada individuo y reciben el nombre de sustancias segundas.\n\nLos **accidentes** son las características que solo pueden existir en una sustancia, ya que no hay color, estatura o posición que no sea de algo. Pueden cambiar mientras la sustancia permanece, y por eso Sócrates envejece o se pone en pie y sigue siendo Sócrates.\n\nLos modos generales de ser reciben el nombre de **categorías**. La primera es la sustancia y las otras nueve son accidentes: cantidad, cualidad, relación, lugar, tiempo, posición, estado, acción y pasión, que consiste en recibir la acción de otro.\n\n### Materia y forma\n\nLas sustancias que percibimos plantean una cuestión que ya preocupaba a Platón. Sócrates y Calias son seres humanos los dos y, sin embargo, son individuos distintos, así que hay que explicar en qué coinciden y en qué se diferencian.\n\nAristóteles responde con el **hilemorfismo**, la teoría según la cual toda sustancia sensible está compuesta de materia y forma.\n\n- La **materia** (_hýle_) es aquello de lo que está hecha una cosa.\n\n- La **forma** (_morphé_) es la esencia, lo que hace que esa materia sea una cosa determinada.\n\nEn una estatua, la materia es el bronce y la forma es la estructura que lo convierte en la imagen de un dios. En los seres vivos la forma es mucho más que la figura exterior, porque incluye la organización que les permite vivir. Aristóteles señala que la mano de una estatua solo se llama mano por su aspecto, ya que no puede realizar la función de una mano.\n\nLa forma es común a todos los individuos de la misma especie, mientras que la materia es distinta en cada uno. Sócrates y Calias tienen la misma forma en «estas carnes y estos huesos» (_Metafísica_, VII, 8), que no son los mismos.\n\nPodemos separar materia y forma con el pensamiento, pero en las cosas sensibles se dan siempre unidas. Si quitáramos con la mente todas las formas, llegaríamos a lo que la tradición llama **materia prima**, una materia sin ninguna determinación, que nunca se encuentra sola en la naturaleza. Hoy se discute si Aristóteles llegó a admitirla.\n\n### Las cuatro causas\n\nPara Aristóteles, conocer una cosa es saber por qué es como es. A todo lo que responde a esa pregunta lo llama **causa**, una palabra que tiene aquí un sentido más amplio que el nuestro, y distingue cuatro:\n\n- **Causa material.** Aquello de lo que está hecha la cosa. En una casa, los ladrillos y la madera.\n\n- **Causa formal.** Lo que la cosa es, su esencia. En una casa, la estructura que sirve de refugio.\n\n- **Causa eficiente.** Lo que la produce o la pone en movimiento. En una casa, el constructor.\n\n- **Causa final.** Aquello para lo que existe. En una casa, proteger a las personas y sus bienes.\n\nLa causa final es la más característica de su filosofía. Aristóteles cree que también hay fines en la naturaleza, porque el ojo sirve para ver y las raíces, para alimentar a la planta. Su concepción es, por eso, **teleológica** (de _télos_, fin). No hace falta que alguien haya pensado esos fines, ya que los seres vivos tienden por sí mismos a desarrollarse por completo. Aristóteles admite, no obstante, que existen el azar y las coincidencias.\n## Física\n\nLa materia y la forma explican de qué se componen las cosas sensibles, pero no por qué cambian. Del cambio, que es su rasgo más visible, se ocupa la física, la ciencia que estudia la naturaleza.\n\nLos **seres naturales** tienen en sí mismos el principio de su movimiento y de su reposo. Un árbol crece por sí mismo, mientras que los objetos artificiales, como una cama, necesitan que alguien los fabrique.\n\n### El cambio: potencia y acto\n\nParménides había considerado imposible el cambio porque, según su razonamiento, lo que es ya es, y de lo que no es no puede surgir nada. Aristóteles piensa que ese razonamiento olvida una distinción: entre el no ser absoluto y el ser completo hay un modo intermedio de ser.\n\n- El **acto** (_enérgeia_) es lo que una cosa ya es.\n\n- La **potencia** (_dýnamis_) es la capacidad real que tiene una cosa de llegar a ser algo que todavía no es.\n\nUn grano de trigo es grano en acto y espiga en potencia, mientras que una piedra no tiene esa capacidad. No todo puede convertirse en todo, porque la potencia depende de la naturaleza de cada cosa.\n\nEl **cambio** es el paso de la potencia al acto. No surge de la nada, porque parte de algo que ya tenía la capacidad de cambiar. Para que se produzca tiene que actuar, además, algo que esté en acto: el agua fría solo se calienta si hay algo caliente que le dé calor.\n\nHay dos clases de cambio:\n\n- **Cambio sustancial.** Aparece o desaparece una sustancia, como ocurre en el nacimiento y en la muerte.\n\n- **Cambio accidental.** La sustancia permanece y cambian sus accidentes. Puede ser de cantidad (crecer), de cualidad (calentarse) o de lugar (desplazarse).\n\nEstos conceptos completan los de materia y forma. La materia es potencia, porque puede recibir distintas formas, y la forma es acto, porque hace que la cosa sea ya algo determinado. Cuando un ser vivo alcanza su pleno desarrollo, ha realizado su forma y también su fin.\n\n### El universo\n\nEl universo de Aristóteles es eterno, finito y esférico, y tiene la Tierra inmóvil en el centro. Está dividido en dos regiones:\n\n- El **mundo sublunar**, desde la Tierra hasta la Luna. Todo está hecho de tierra, agua, aire y fuego, y por eso nace, cambia y se destruye. Cada elemento tiende a su lugar natural, la tierra hacia abajo y el fuego hacia arriba.\n\n- El **mundo supralunar**, a partir de la Luna. Los astros están hechos de éter, un quinto elemento que no se corrompe, y solo se mueven en círculos, de manera regular y eterna.\n\n### El motor inmóvil\n\nEl movimiento eterno de los cielos necesita una causa. Todo lo que se mueve es movido por otro, y ese otro puede ser movido, a su vez, por un tercero. La serie no puede ser infinita, porque entonces nada explicaría el movimiento. Tiene que existir, por tanto, un primer motor que mueva sin ser movido, el **motor inmóvil**.\n\nEste motor es **acto puro**, ya que, si tuviera alguna potencia, podría cambiar y necesitaría otra causa. Tampoco tiene materia, porque la materia es potencia, de modo que es una sustancia que no está compuesta de materia y forma.\n\nEl motor inmóvil mueve el universo sin empujarlo, como causa final, del mismo modo que lo amado atrae a quien lo ama (_Metafísica_, XII, 7). Aristóteles lo llama Dios y dice que su actividad es pensar. Como no puede pensar en nada inferior a él, se piensa a sí mismo. Este Dios no ha creado el mundo, que ha existido siempre, ni interviene en la vida humana.\n## Teoría del conocimiento\n\nPlatón pensaba que conocer es recordar las Ideas que el alma contempló antes de nacer. Aristóteles no puede aceptar esta reminiscencia, porque para él las esencias están en las cosas. Aprendemos, por tanto, de las cosas mismas y a partir de los sentidos.\n\n### De la sensación al concepto\n\nEl conocimiento sensible capta lo particular, por ejemplo este caballo con su tamaño y su color. La ciencia, en cambio, trata de lo universal, es decir, de lo que es ser caballo. El paso de lo uno a lo otro se produce en varios momentos:\n\n- La **sensación** recibe las cualidades de las cosas concretas.\n\n- La **imaginación** y la **memoria** forman imágenes de lo percibido y las conservan.\n\n- La **experiencia** nace de muchos recuerdos de una misma cosa. Permite saber que algo ocurre, aunque no por qué ocurre.\n\n- El **entendimiento** capta en las imágenes la forma común y obtiene el concepto universal.\n\nLa tradición aristotélica llama **abstracción** a esta última operación, que consiste en considerar la esencia y dejar aparte los rasgos particulares. El concepto existe en nuestro entendimiento, pero tiene su fundamento en la forma que comparten las cosas. Por eso Aristóteles puede defender a la vez que solo existen individuos y que hay conocimiento universal.\n\nEl entendimiento cumple aquí dos funciones, que Aristóteles distingue en un capítulo muy breve de _Acerca del alma_ (III, 5). El **entendimiento paciente** puede recibir todas las formas, y el **entendimiento agente** hace que sean entendidas, igual que la luz hace visibles los colores.\n\n### La ciencia y sus clases\n\nLa **ciencia** (_epistéme_) es un conocimiento demostrado, que explica las causas y por qué las cosas no pueden ser de otra manera. Quien tiene experiencia sabe que un remedio curó a varios enfermos, pero solo quien tiene ciencia sabe por qué los curó.\n\nAristóteles divide los saberes según su finalidad:\n\n- **Saberes teóricos.** Buscan el conocimiento por sí mismo. Son la física, las matemáticas y la filosofía primera.\n\n- **Saberes prácticos.** Orientan la conducta. Son la ética y la política.\n\n- **Saberes productivos.** Enseñan a hacer algo, como la medicina, la arquitectura o la poesía.\n\nCada materia pide un grado de precisión distinto. Los saberes prácticos no tienen la exactitud de las matemáticas, porque tratan de acciones que pueden ser de muchas maneras.\n\n### La lógica\n\nLa **lógica** estudia cómo debemos razonar para llegar a conclusiones correctas. Aristóteles, que fue el primero en exponerla de forma sistemática, no la incluye entre las ciencias, porque es un instrumento que todas necesitan.\n\nSu aportación principal es la teoría del **silogismo**, un razonamiento en el que de unas premisas se sigue necesariamente una conclusión. Por ejemplo:\n\n- Todos los seres humanos son mortales.\n\n- Todos los griegos son seres humanos.\n\n- Por tanto, todos los griegos son mortales.\n\nEl silogismo garantiza que la conclusión se sigue de las premisas, pero para que haya ciencia las premisas deben ser además verdaderas. Podríamos demostrarlas con otros silogismos, pero no de forma indefinida, y por eso tiene que haber unos **primeros principios** que no se demuestran. Llegamos a ellos por **inducción**, que va de los casos particulares a lo universal, y es la inteligencia (_noûs_) la que los capta.\n\nEl más seguro de todos es el **principio de no contradicción** (_Metafísica_, IV, 3), según el cual una misma cosa no puede tener y no tener la misma propiedad a la vez y en el mismo sentido. No se puede demostrar, porque toda demostración lo da por supuesto. Quien intenta negarlo ya lo utiliza, pues pretende decir una cosa y no la contraria.\n## Antropología\n\nLas plantas no perciben y los animales no razonan, pero el ser humano hace las dos cosas. Para explicar cómo se unen en él el cuerpo y el entendimiento, Aristóteles recurre de nuevo a la materia y la forma.\n\n### La unión de alma y cuerpo\n\nEl **alma** (_psyché_) es el principio de la vida, lo que distingue a un ser vivo de uno que no lo es. Aristóteles la define como la forma de un cuerpo natural que tiene la vida en potencia (_Acerca del alma_, II, 1). Como el cuerpo es la materia y el alma es la forma, los dos constituyen una sola sustancia.\n\nEsta concepción se opone al dualismo que Platón defiende en el _Fedón_, donde el alma puede vivir separada y el cuerpo es un obstáculo para ella. Para Aristóteles, el alma es la organización y la actividad de un cuerpo vivo, de modo que no puede estar encerrada en él como en una cárcel. Lo aclara con una comparación: si el ojo fuera un animal, la vista sería su alma (II, 1, 412b).\n\n### Las funciones del alma\n\nSi el alma es el principio de la vida, la tienen todos los seres vivos y no solo los humanos, aunque se distinguen por las funciones que pueden realizar:\n\n- **Función vegetativa.** Permite alimentarse, crecer y reproducirse. Es la única que tienen las plantas.\n\n- **Función sensitiva.** Permite percibir, desear y, en la mayoría de los casos, desplazarse. La tienen los animales, además de la anterior.\n\n- **Función racional.** Permite pensar y deliberar. Es propia del ser humano, que posee también las otras dos.\n\nEl ser humano tiene una sola alma, que realiza las tres funciones. Como la razón es lo que lo diferencia del resto de los animales, la tradición lo ha definido como **animal racional**.\n\n### El problema de la inmortalidad\n\nSi el alma es la forma del cuerpo, lo lógico es que desaparezca con la muerte. No obstante, Aristóteles afirma que el entendimiento agente es separable del cuerpo, inmortal y eterno (_Acerca del alma_, III, 5). No aclara si pertenece a cada persona o si es algo divino y común a todos, y los especialistas siguen discutiéndolo. En cualquier caso, el texto dice que ese entendimiento no conserva recuerdos, de modo que resulta difícil encontrar en él la inmortalidad personal que defendía Platón.\n## Ética\n\nTodo ser natural tiende a desarrollar lo que le es propio, y también el ser humano, aunque en su caso el resultado depende de sus decisiones. La ética estudia cómo debe actuar para vivir bien. Su finalidad es práctica, porque no basta con saber qué es la virtud si no llegamos a ser buenos.\n\n### La felicidad\n\nTodas nuestras acciones buscan un fin que consideramos bueno. Unos fines sirven para alcanzar otros, como el dinero, que queremos por lo que podemos conseguir con él. Tiene que haber, sin embargo, un bien último que se quiera por sí mismo, porque de lo contrario nuestros deseos no tendrían sentido. Ese bien es la **felicidad** (_eudaimonía_), y de ahí que su ética se llame **eudemonista**.\n\nCasi todos están de acuerdo en el nombre, pero no en su contenido, y algunos la identifican con el placer, con la riqueza o con los honores. Aristóteles descarta que sean el bien último, porque la riqueza es solo un medio y los honores dependen más de quien los concede que de quien los recibe. El placer, por su parte, acompaña a la vida buena, pero no la define.\n\nPara averiguar en qué consiste, busca la **función propia** del ser humano. Igual que es un buen músico quien realiza bien la función del músico, vivirá bien quien realice bien la función humana. Esta función no puede ser alimentarse ni sentir, que compartimos con otros seres vivos, de modo que tiene que ser la actividad de la razón. La felicidad es, entonces, una actividad del alma conforme a la virtud durante una vida completa (_Ética a Nicómaco_, I, 7).\n\nEntendida así, la felicidad es una forma de vivir, más estable que un estado de ánimo pasajero, y requiere también algunos **bienes exteriores**, como la salud, unos recursos suficientes y los amigos. Aristóteles da mucha importancia a la amistad y afirma que nadie querría vivir sin amigos, aunque tuviera todos los demás bienes (VIII, 1).\n\n### Las clases de virtud\n\nLa **virtud** (_areté_) es la excelencia con que se realiza una función. En el alma humana hay una parte que razona y otra, la de los deseos, que puede obedecer a la razón. A cada una le corresponde una clase de virtud:\n\n- Las **virtudes éticas** perfeccionan el carácter, ordenan los deseos y se adquieren por hábito. Son, por ejemplo, la valentía, la moderación, la generosidad y la justicia.\n\n- Las **virtudes dianoéticas** perfeccionan la razón y se adquieren sobre todo por la enseñanza. Son la ciencia, la técnica, la prudencia, la inteligencia y la sabiduría.\n\nNadie nace con virtudes éticas, aunque sí con la capacidad de adquirirlas, que desarrollamos al actuar. Nos hacemos justos realizando acciones justas, igual que se aprende a tocar la lira tocándola (II, 1). De ahí la importancia de la educación desde la infancia, porque el **hábito** forma un carácter estable.\n\nAristóteles se aparta aquí del **intelectualismo moral** de Sócrates, para quien obra mal quien ignora el bien. La experiencia muestra que muchas veces sabemos lo que está bien y hacemos lo contrario, arrastrados por un deseo. Esta debilidad, a la que llama _akrasía_ o incontinencia, muestra que no basta con conocer el bien y que también hay que educar los deseos.\n\n### El término medio y la prudencia\n\nLa virtud ética es un hábito de elegir el **término medio** entre dos extremos, uno por exceso y otro por defecto (II, 6). Algunos ejemplos son estos:\n\n- La valentía está entre la cobardía y la temeridad.\n\n- La generosidad está entre la tacañería y el derroche.\n\n- La moderación está entre el desenfreno y la insensibilidad ante los placeres.\n\nA diferencia de lo que ocurre en las matemáticas, el término medio no se calcula. Depende de cada persona y de cada situación, igual que un atleta no necesita la misma cantidad de alimento que un principiante. Tampoco significa actuar con mediocridad, porque acertar con lo adecuado es lo mejor y también lo más difícil. Hay acciones, como el robo o el asesinato, que son malas en sí mismas y no admiten un término medio.\n\nLa **prudencia** (_phrónesis_) es la virtud dianoética que permite encontrarlo, y consiste en deliberar bien sobre lo que conviene hacer en cada caso concreto. Las dos clases de virtud se necesitan, porque sin prudencia no acertamos con la acción buena y sin virtudes éticas la razón acaba al servicio de los malos deseos.\n\n### La justicia\n\nAristóteles dedica a la **justicia** todo el libro V de la _Ética a Nicómaco_. En sentido general equivale a la virtud completa en nuestra relación con los demás. En sentido particular se refiere a lo que corresponde a cada uno, y tiene dos formas:\n\n- **Justicia distributiva.** Reparte los honores, los cargos o los bienes comunes en proporción al mérito, porque tratar por igual a quienes no son iguales sería injusto.\n\n- **Justicia correctiva.** Restablece la igualdad entre dos personas, tanto en los tratos que han aceptado, como una venta, como en los daños que una causa a otra, como un robo o una agresión. Quien ha causado un daño debe compensarlo, sea quien sea (V, 2-4).\n\nComo la ley es general y no puede prever todos los casos, la **equidad** la corrige cuando aplicarla al pie de la letra resultaría injusto.\n\n### La vida contemplativa\n\nLa actividad más alta de la razón es la **contemplación** (_theoría_), el conocimiento de la verdad por sí misma. Aristóteles sitúa en ella la felicidad más perfecta (X, 7), porque es la que menos depende de otras cosas y la que más nos acerca a lo divino. En segundo lugar coloca la vida guiada por las virtudes éticas, que es la más propia de nuestra condición humana (X, 8). Se discute cómo se combinan las dos, aunque nadie puede dedicarse solo a contemplar, porque todos necesitamos bienes materiales y vivimos con otras personas.\n## Política\n\nLos hábitos que nos hacen virtuosos se forman en una comunidad, con una educación y unas leyes. Por eso Aristóteles considera que la ética y la política pertenecen a un mismo saber, el que se ocupa del bien humano.\n\n### El ser humano, animal político\n\nEl ser humano es por naturaleza un **animal político** (_zôon politikón_), es decir, un ser que vive en una _polis_ (_Política_, I, 2). Algunos sofistas habían sostenido que la ciudad es un simple acuerdo para protegerse. Para Aristóteles es la comunidad en la que se desarrollan plenamente nuestras capacidades, y quien no necesita vivir en ella es una bestia o un dios.\n\nLa prueba está en el lenguaje. Otros animales tienen voz para expresar el dolor y el placer, pero solo el ser humano posee **_lógos_**, que significa a la vez palabra y razón. Con él puede hablar con otros de lo conveniente y lo perjudicial, de lo justo y lo injusto.\n\nLa ciudad es el final de un proceso natural. Primero aparece la **familia**, que atiende las necesidades diarias, y de la unión de varias familias surge la **aldea**. La **ciudad** agrupa varias aldeas y es la primera comunidad que se basta a sí misma. Nace para hacer posible la vida, pero existe para vivir bien.\n\n### La crítica a la ciudad de Platón\n\nEn la _República_, Platón había propuesto que los guardianes no tuvieran familia ni propiedades privadas, para que la ciudad estuviera unida. Aristóteles rechaza esa medida (_Política_, II), porque cada uno se preocupa sobre todo de lo suyo y lo que es de todos recibe menos cuidado. Además, una ciudad está formada por personas diferentes que se complementan, y perdería su naturaleza si se intentara convertirla en una sola familia.\n\nSu método también es distinto. Platón diseñó una ciudad ideal, mientras que Aristóteles, aunque se pregunta por la mejor ciudad, estudia sobre todo las que existen. En el Liceo se reunió información sobre las constituciones de 158 ciudades.\n\n### Las formas de gobierno\n\nAristóteles clasifica los regímenes con dos criterios (_Política_, III, 7): cuántos gobiernan y si buscan el bien común o su propio interés.\n\n- **Regímenes rectos.** Buscan el bien común. Son la monarquía, si gobierna uno; la aristocracia, si gobiernan unos pocos, los mejores; y la república o _politeía_, si gobiernan muchos.\n\n- **Regímenes desviados.** Buscan el interés de quienes gobiernan. Son la tiranía, en favor de uno; la oligarquía, en favor de los ricos; y la democracia, en favor de los pobres.\n\nLa palabra «democracia» tiene aquí un sentido diferente del actual. Aristóteles distingue, además, varias clases, porque en algunas gobierna la ley y en otras los demagogos consiguen que las decisiones de la asamblea estén por encima de ella (IV, 4).\n\nNo hay un régimen que convenga a todas las ciudades, porque depende de las características de cada una. Para la mayoría recomienda la **_politeía_**, que combina elementos de la oligarquía y de la democracia, con una **clase media** numerosa. Los que no son ni muy ricos ni muy pobres obedecen mejor a la razón, y donde son mayoría hay menos enfrentamientos (IV, 11). El término medio también es una guía en la política.\n\n### Los límites de la ciudadanía\n\nEl **ciudadano** es quien puede participar en las decisiones públicas y en los tribunales (III, 1). En esta definición no caben todos los habitantes de la ciudad, ya que Aristóteles excluye a los esclavos y a las mujeres.\n\nSostiene que algunas personas son esclavas por naturaleza, porque no tienen capacidad de deliberar. De las mujeres dice que tienen esa capacidad, pero sin autoridad (I, 13), y por eso deben estar bajo el mando del varón. Conocía la opinión de quienes consideraban la esclavitud contraria a la naturaleza y fruto de la fuerza (I, 3), pero la discutió y no la aceptó.\n## Valoración e influencia\n\nLa filosofía de Aristóteles forma un conjunto en el que los mismos conceptos sirven para explicar la naturaleza, el ser humano y la ciudad. Su límite más claro está en lo que consideró natural, porque defendió como un hecho de la naturaleza la esclavitud y la subordinación de las mujeres, que dependían de la organización de su sociedad. Platón, en cambio, había admitido ya en la _República_ que las mujeres capacitadas pudieran gobernar.\n\nSu física dominó durante siglos y fue abandonada en la época moderna, cuando se comprobó que la Tierra no ocupa el centro del universo y que un cuerpo puede seguir moviéndose sin que nada lo empuje. La ciencia moderna dejó también de explicar el movimiento de los cuerpos por sus fines.\n\nEn la Edad Media lo estudiaron filósofos musulmanes, como Avicena y Averroes, y judíos, como Maimónides. Tomás de Aquino utilizó sus conceptos para explicar racionalmente el cristianismo, aunque tuvo que modificar algunos, porque el Dios cristiano crea el mundo y se ocupa de él. En la actualidad su ética sigue presente en la **ética de las virtudes**, que se pregunta qué normas debemos cumplir, pero también qué clase de persona queremos ser.\n\nLa comparación con Platón resume las diferencias principales:\n\n- **Realidad.** Para Platón, las esencias están en un mundo separado. Para Aristóteles, en las propias cosas.\n\n- **Conocimiento.** Para Platón, conocer es recordar. Para Aristóteles, el conocimiento empieza en los sentidos.\n\n- **Ser humano.** En el _Fedón_, el alma puede vivir sin el cuerpo. Para Aristóteles, los dos forman una sola sustancia.\n\n- **Ética.** Platón busca la Idea del Bien. Aristóteles busca el bien que podemos realizar con nuestras acciones.\n\n- **Política.** Platón propone una ciudad gobernada por filósofos. Aristóteles busca el régimen más conveniente para cada ciudad.","ids":["apartado-0","apartado-1","apartado-2","apartado-3","apartado-4","apartado-5","apartado-6","apartado-7","apartado-8"],"resumenes":["Aristóteles se formó durante veinte años en la Academia de Platón, fue preceptor de Alejandro Magno y fundó el Liceo en Atenas. Conservamos sobre todo los textos de sus cursos, que abarcan casi todos los saberes de su época.","Aristóteles comparte con Platón la búsqueda de lo universal, pero sitúa la esencia en cada individuo. Rechaza las Ideas separadas porque duplican la realidad y no explican ni el cambio ni su relación con el mundo sensible.","Lo real son las sustancias individuales, en las que existen los accidentes. Como las sustancias sensibles están compuestas de materia y forma, conocerlas por completo exige explicar sus causas material, formal, eficiente y final.","El cambio, sustancial o accidental, es el paso de la potencia al acto. Como el movimiento del universo es eterno y necesita una causa primera, Aristóteles admite un motor inmóvil, que es acto puro y mueve como causa final.","El conocimiento empieza en los sentidos y llega a lo universal cuando el entendimiento capta la forma común de las cosas. La ciencia demuestra mediante silogismos, a partir de primeros principios que se alcanzan por inducción y no se demuestran.","El alma es el principio de la vida y la forma del cuerpo, con el que constituye una sola sustancia. En el ser humano realiza funciones vegetativas, sensitivas y racionales, y la razón es la que lo distingue de los demás seres vivos.","La felicidad es la actividad racional conforme a la virtud a lo largo de la vida, y su forma más alta es la contemplación. Las virtudes éticas se adquieren por hábito y buscan un término medio que determina la prudencia.","Como el ser humano es un animal político, solo alcanza la vida buena en la ciudad. Los regímenes son rectos cuando buscan el bien común, y para la mayoría de las ciudades Aristóteles recomienda la _politeía_, apoyada en la clase media.","Aristóteles consideró naturales desigualdades que dependían de su sociedad, y su física fue superada. Siguió influyendo, sin embargo, mucho después de su época por sus conceptos de sustancia, potencia y acto, su lógica y su ética de las virtudes."]};
-function add(parent,tag,value){
- const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
-}
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
- const [titulo,...lineas]=bloque.trim().split('\n');
- const s=add(lectura,'section','');s.id=ids[i];
- const n=i+1;
- add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'h2',n+'. '+titulo);
- for(const l of lineas){
-  if(l.startsWith('- ')){
-   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
-   add(ul,'li',l.slice(2));
-  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
-  else if(l.trim())add(s,'p',l);
- }
- const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
-});
+if(lectura){
 function actualizar(){
  let i=0;
  Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
@@ -185,4 +471,42 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

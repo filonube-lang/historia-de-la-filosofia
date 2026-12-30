@@ -10,7 +10,7 @@
 {{ESTILOS_MANUAL}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
-.back,small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
 .retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
@@ -26,7 +26,6 @@ h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow
 #progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 {{LECTURA_CSS}}
-#lectura ul{background:transparent;padding:0 0 0 .6em;margin:.6em 0}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
@@ -39,11 +38,11 @@ h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
  .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
 @media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
-@media print{header,.back,aside,#progreso{display:none}.layout{display:block}}
-</style></head>
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+{{PIZARRA_CSS}}</style></head>
 <body><div id="progreso"></div>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación">{{NAV}}</nav></div></header>
-<main><a class="back" href="manual.html">← Índice del manual</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación">{{NAV}}</nav>{{BOTON_PIZARRA}}</div></header>{{RUTA_PIZARRA}}
+<main>
 <div class="hero"><div class="retratos">{{RETRATOS}}</div><div><small>{{ROTULO}}</small><h1>{{TITULO}}</h1>{{FECHAS}}</div></div>
 {{LECTURA}}
 {{PIE_MANUAL}}
@@ -54,4 +53,4 @@ const indice=document.querySelector('#indice'), lectura=document.querySelector('
 if(lectura){
 {{LECTURA_JS}}
 }
-</script></body></html>
+{{PIZARRA_JS}}</script></body></html>

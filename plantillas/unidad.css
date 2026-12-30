@@ -16,9 +16,12 @@ aside input{font-size:1rem}
 .temario{margin:0;padding:0;border-top:1px solid var(--line);border-radius:0;background:none}
 .temario summary{padding:10px 0;font-size:.9rem}
 #indice{margin-bottom:12px}
-#indice a{padding:5px 0;font-size:.86rem;line-height:1.4;color:var(--ink)}
+#indice a,#manual a{padding:5px 0;font-size:.86rem;line-height:1.4}
+#indice a{color:var(--ink)}
+#manual a{font-weight:600}
 #indice [aria-current]{background:none}
-#indice a:hover,#resultados a:hover{text-decoration:underline}
+#manual a:hover{background:none}
+#indice a:hover,#manual a:hover,#resultados a:hover{text-decoration:underline}
 .recursos{padding:6px 0 14px}
 .recursos a{padding:5px 0;font-size:.92rem}
 .recursos a:hover,.recursos [aria-current]{background:none;text-decoration:underline;text-underline-offset:3px}

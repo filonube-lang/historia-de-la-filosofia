@@ -48,6 +48,26 @@
     ],
     "fechas": "470–399 a. C."
   },
+  "5": {
+    "temas": [4, 5, 6],
+    "retratos": [
+      [
+        "Platón",
+        "platon.webp"
+      ]
+    ],
+    "fechas": "427–347 a. C."
+  },
+  "6": {
+    "temas": [4, 5, 6],
+    "retratos": [
+      [
+        "Aristóteles",
+        "aristoteles.webp"
+      ]
+    ],
+    "fechas": "384–322 a. C."
+  },
   "7": {
     "temas": [7],
     "titulo_del_indice": true,
@@ -96,6 +116,16 @@
       ]
     ]
   },
+  "10": {
+    "temas": [7],
+    "retratos": [
+      [
+        "Agustín de Hipona",
+        "agustin.webp"
+      ]
+    ],
+    "fechas": "354–430"
+  },
   "11": {
     "temas": [7],
     "retratos": [
@@ -125,6 +155,16 @@
         "averroes.webp"
       ]
     ]
+  },
+  "13": {
+    "temas": [7],
+    "retratos": [
+      [
+        "Tomás de Aquino",
+        "tomas-de-aquino.webp"
+      ]
+    ],
+    "fechas": "c. 1225–1274"
   },
   "14": {
     "temas": [7],
@@ -183,6 +223,16 @@
       ]
     ]
   },
+  "19": {
+    "temas": [8],
+    "retratos": [
+      [
+        "René Descartes",
+        "descartes.webp"
+      ]
+    ],
+    "fechas": "1596–1650"
+  },
   "20": {
     "temas": [8],
     "retratos": [
@@ -233,9 +283,29 @@
     ],
     "fechas": "1685–1753"
   },
+  "25": {
+    "temas": [8, 9],
+    "retratos": [
+      [
+        "David Hume",
+        "hume.webp"
+      ]
+    ],
+    "fechas": "1711–1776"
+  },
   "26": {
     "temas": [10],
     "retratos": []
+  },
+  "27": {
+    "temas": [10],
+    "retratos": [
+      [
+        "Jean-Jacques Rousseau",
+        "rousseau.webp"
+      ]
+    ],
+    "fechas": "1712–1778"
   },
   "28": {
     "temas": [10, 12],
@@ -245,6 +315,26 @@
         "olympe-de-gouges.webp"
       ]
     ]
+  },
+  "29": {
+    "temas": [10, 12],
+    "retratos": [
+      [
+        "Mary Wollstonecraft",
+        "mary-wollstonecraft.webp"
+      ]
+    ],
+    "fechas": "1759–1797"
+  },
+  "30": {
+    "temas": [9],
+    "retratos": [
+      [
+        "Immanuel Kant",
+        "kant.webp"
+      ]
+    ],
+    "fechas": "1724–1804"
   },
   "31": {
     "temas": [11],
@@ -301,6 +391,26 @@
       ]
     ]
   },
+  "36": {
+    "temas": [11],
+    "retratos": [
+      [
+        "Karl Marx",
+        "karl-marx.webp"
+      ]
+    ],
+    "fechas": "1818–1883"
+  },
+  "37": {
+    "temas": [11],
+    "retratos": [
+      [
+        "Friedrich Nietzsche",
+        "nietzsche.webp"
+      ]
+    ],
+    "fechas": "1844–1900"
+  },
   "38": {
     "temas": [11],
     "retratos": [
@@ -347,6 +457,16 @@
         "camus.webp"
       ]
     ]
+  },
+  "44": {
+    "temas": [12],
+    "retratos": [
+      [
+        "Simone de Beauvoir",
+        "simone-de-beauvoir.webp"
+      ]
+    ],
+    "fechas": "1908–1986"
   },
   "45": {
     "temas": [12],

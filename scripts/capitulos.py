@@ -1,4 +1,4 @@
-"""Capítulos adicionales del manual, independientes de los bancos de la PAU."""
+"""Generación de todos los capítulos del manual."""
 from html import escape
 from apuntes_word import exportar_autor
 import json
@@ -41,17 +41,16 @@ def pies_lectura(publicados, etiqueta_nav):
     return pies
 
 
-def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error, temas):
+def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error, temas, anclas):
     portadas = json.loads((carpeta / "portadas.json").read_text(encoding="utf-8"))
     paginas = {}
     temas_por_capitulo = {}
     for epoca, bloques in epocas:
         for _, capitulos in bloques:
             for n, titulo_indice, enlace in capitulos:
-                clave = f"capitulo-{n:02}"
-                if enlace and enlace != clave:
-                    continue
-                ruta = carpeta / (clave + ".md")
+                archivo = f"capitulo-{n:02}"
+                clave = enlace or archivo
+                ruta = carpeta / (archivo + ".md")
                 if not ruta.is_file() or str(n) not in portadas:
                     error(ruta, None, "Falta el capítulo o su entrada en portadas.json")
                     continue
@@ -82,9 +81,10 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                         estilo = f' style="width:300%;transform:translate({-x*100/3:.5f}%,{-y*100/3:.5f}%)"'
                     imagenes.append(f'<span><img src="{escape(src)}" alt="{escape(nombre)}"{estilo}></span>')
                 fechas = portada.get("fechas")
+                ids = anclas.get(clave, {})
                 cuerpo, indice = [], []
-                en_lista = False
-                for linea in [*texto.splitlines(), ""]:
+                en_lista = en_verde = False
+                for i, linea in enumerate([*texto.splitlines(), ""], 2):
                     linea = linea.strip()
                     if linea.startswith("- "):
                         if not en_lista:
@@ -97,9 +97,20 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                         en_lista = False
                     if not linea or linea.startswith("Referencia |"):
                         continue
+                    if linea.startswith(":::"):
+                        marca = " ".join(linea[3:].split())
+                        if marca != ("" if en_verde else "verde"):
+                            error(ruta, i, "El recuadro verde se abre con «::: verde» y se cierra con «:::»")
+                            continue
+                        cuerpo.append("</div>" if en_verde else '<div class="verde">')
+                        en_verde = not en_verde
+                        continue
+                    if en_verde and linea.startswith(("## ", "> ")):
+                        error(ruta, i, "Cierra el recuadro verde con «:::» antes del título o del resumen")
+                        en_verde = False
                     if linea.startswith("## "):
                         # Las direcciones publicadas empiezan por #apartado-0.
-                        ancla = f"apartado-{len(indice)}"
+                        ancla = ids.get(linea[3:], f"apartado-{len(indice)}")
                         numero = len(indice) + 1
                         titulo_bloque = formato(linea[3:])
                         if indice:
@@ -112,16 +123,18 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                         cuerpo.append(f"<details><summary>{titulo_bloque}</summary><p>{formato(linea[2:])}</p></details>")
                     else:
                         cuerpo.append(f"<p>{formato(linea)}</p>")
+                if en_verde:
+                    error(ruta, None, "Falta «:::» para cerrar el último recuadro verde")
                 nombre = titulo_indice if portada.get("titulo_del_indice") else titulo[2:].strip()
                 if enlace and indice:
                     cuerpo.append("</section>")
-                    # Como en las fichas de autor, el Word incluye la lectura sin los desplegables.
+                    # El Word incluye la lectura sin los desplegables.
                     lectura = "\n".join(l for l in texto.splitlines()
                                         if not l.strip().startswith(("> ", "Referencia |")))
                     exportar_autor(carpeta_word / f"{clave}.docx", nombre, "", [lectura])
                 destino = clave + ".html"
                 marcas = {
-                    "TITULO": escape(nombre),
+                    "TITULO": escape(nombre), "NUMERO": str(n),
                     "NAV": nav(destino),
                     "PIE_MANUAL": pies.get(clave, ""),
                     "ROBOTS": "" if enlace else '<meta name="robots" content="noindex">',

@@ -75,6 +75,7 @@ button:focus-visible{outline:3px solid #337c65;outline-offset:3px}
 .revision p{font:1rem/1.72 Georgia,serif;margin:.55em 0 0}
 article{font:1rem/1.72 Georgia,serif;min-width:0}
 article p{margin:0 0 1.05em}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 section[id^=apartado]>ul{margin:0 0 1.05em;padding:14px 22px 14px 38px;background:var(--soft);border-radius:12px}
 section[id^=apartado]>ul li{margin:5px 0}
 details{background:#f4ecd9;margin:16px 0;padding:16px 22px;border-radius:12px}
@@ -125,6 +126,38 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 main{max-width:none;padding:clamp(18px,3vw,48px) clamp(14px,3vw,44px) 50px}
 .layout{grid-template-columns:clamp(215px,22vw,280px) minmax(0,1fr);gap:clamp(15px,2.5vw,32px)}
 article{padding:12px clamp(4px,2vw,28px)}
@@ -143,9 +176,12 @@ aside input{font-size:1rem}
 .temario{margin:0;padding:0;border-top:1px solid var(--line);border-radius:0;background:none}
 .temario summary{padding:10px 0;font-size:.9rem}
 #indice{margin-bottom:12px}
-#indice a{padding:5px 0;font-size:.86rem;line-height:1.4;color:var(--ink)}
+#indice a,#manual a{padding:5px 0;font-size:.86rem;line-height:1.4}
+#indice a{color:var(--ink)}
+#manual a{font-weight:600}
 #indice [aria-current]{background:none}
-#indice a:hover,#resultados a:hover{text-decoration:underline}
+#manual a:hover{background:none}
+#indice a:hover,#manual a:hover,#resultados a:hover{text-decoration:underline}
 .recursos{padding:6px 0 14px}
 .recursos a{padding:5px 0;font-size:.92rem}
 .recursos a:hover,.recursos [aria-current]{background:none;text-decoration:underline;text-underline-offset:3px}
@@ -181,9 +217,20 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong><span></span>Problemas de <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Apuntes</a><a class="action" href="problemas-comentario.html#unidad-3">Comentario</a><a class="action" href="problemas-vocabulario.html#unidad-3">Vocabulario</a><a class="action" href="../index.html">← Inicio</a></nav></div></header>
+<header><div class="masthead"><strong><span></span>Problemas de <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="problemas.html">Apuntes</a><a class="action" href="problemas-comentario.html#unidad-3">Comentario</a><a class="action" href="problemas-vocabulario.html#unidad-3">Vocabulario</a><a class="action" href="problemas.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="problemas.html">Inicio</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">Unidad 3. Lógica y filosofía de la ciencia</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
 <main id="contenido-principal" tabindex="-1">
-<div class="layout"><aside><label for="selector">Unidad</label><select id="selector"><option value="problemas-01.html">1. Qué es la filosofía</option><option value="problemas-02.html">2. Metafísica y epistemología</option><option value="problemas-03.html" selected>3. Lógica y filosofía de la ciencia</option><option value="problemas-04.html">4. Antropología</option><option value="problemas-05.html">5. Ética</option><option value="problemas-06.html">6. Política</option></select><details class="temario" open><summary>Índice de la unidad</summary><nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Por qué confiamos en la ciencia?</a><a href="#apartado-2">2. Las cosmovisiones científicas</a><a href="#apartado-3">3. La lógica y la argumentación</a><a href="#apartado-4">4. El método científico</a><a href="#apartado-5">5. ¿Qué razones tenemos para confiar en la ciencia?</a></nav></details><div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="word/problemas-03.docx" download="Problemas-filosoficos-unidad-03.docx">Descargar unidad 3 en Word ↓</a><a href="#resumen">Resumen →</a><a href="problemas-03-esquemas.html#presentacion">Presentación →</a><a href="problemas-03-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div></div><div role="search"><label for="buscar">Buscar en los apuntes</label><input id="buscar" type="search" placeholder="Unidad, autor o palabra clave"><div role="status" id="cuenta"></div><div id="resultados"></div></div></aside><script defer src="problemas-buscador.js"></script><article><p class="unidad">Unidad 3</p><h1>Lógica y filosofía de la ciencia</h1><div id="resumen"><p>Desde el patio vemos al Sol recorrer el cielo. Para explicar esa apariencia podemos imaginar que el Sol se mueve alrededor de la Tierra o que la Tierra gira sobre su eje. La <strong>filosofía de la ciencia</strong> pregunta cómo decidir entre explicaciones que coinciden en algunas predicciones. La respuesta depende del tipo de problema. Una demostración geométrica exige razones distintas de las que permiten determinar el movimiento de un planeta. Las <strong>ciencias formales</strong> demuestran conclusiones a partir de premisas mediante reglas lógicas. Las <strong>ciencias empíricas</strong> contrastan sus explicaciones con observaciones o experimentos.</p>
+<div class="layout"><aside><label for="selector">Unidad</label><select id="selector"><option value="problemas-01.html">1. Qué es la filosofía</option><option value="problemas-02.html">2. Metafísica y epistemología</option><option value="problemas-03.html" selected>3. Lógica y filosofía de la ciencia</option><option value="problemas-04.html">4. Antropología</option><option value="problemas-05.html">5. Ética</option><option value="problemas-06.html">6. Política</option></select><details class="temario" open><summary>Índice de la unidad</summary><nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Por qué confiamos en la ciencia?</a><a href="#apartado-2">2. Las cosmovisiones científicas</a><a href="#apartado-3">3. La lógica y la argumentación</a><a href="#apartado-4">4. El método científico</a><a href="#apartado-5">5. ¿Qué razones tenemos para confiar en la ciencia?</a></nav></details><div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="word/problemas-03.docx" download="Problemas-filosoficos-unidad-03.docx">Descargar unidad 3 en Word ↓</a><a href="#resumen">Resumen →</a><a href="problemas-03-esquemas.html#presentacion">Presentación →</a><a href="problemas-03-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div></div><details class="temario" id="manual"><summary>Ampliación (4)</summary><nav aria-label="Ampliación"><a href="aristoteles.html">Aristóteles →</a><a href="capitulo-18.html">La revolución científica →</a><a href="hume.html">Hume →</a><a href="capitulo-51.html">La filosofía de la ciencia →</a></nav></details><div role="search"><label for="buscar">Buscar en los apuntes</label><input id="buscar" type="search" placeholder="Unidad, autor o palabra clave"><div role="status" id="cuenta"></div><div id="resultados"></div></div></aside><script defer src="problemas-buscador.js"></script><article><p class="unidad">Unidad 3</p><h1>Lógica y filosofía de la ciencia</h1><div id="resumen"><p>Desde el patio vemos al Sol recorrer el cielo. Para explicar esa apariencia podemos imaginar que el Sol se mueve alrededor de la Tierra o que la Tierra gira sobre su eje. La <strong>filosofía de la ciencia</strong> pregunta cómo decidir entre explicaciones que coinciden en algunas predicciones. La respuesta depende del tipo de problema. Una demostración geométrica exige razones distintas de las que permiten determinar el movimiento de un planeta. Las <strong>ciencias formales</strong> demuestran conclusiones a partir de premisas mediante reglas lógicas. Las <strong>ciencias empíricas</strong> contrastan sus explicaciones con observaciones o experimentos.</p>
 <p>Una <strong>cosmovisión</strong> reúne ideas sobre la estructura del universo y las leyes que lo rigen. Aristóteles distinguía el mundo terrestre, sometido a cambios, del cielo, donde los astros describían movimientos circulares uniformes. Copérnico atribuyó a la Tierra una rotación diaria y una vuelta anual alrededor del Sol. Tycho Brahe conservó la Tierra inmóvil y situó a los demás planetas en órbita alrededor del Sol. Las fases de Venus observadas por Galileo eran compatibles con ambas propuestas. <strong>Newton</strong> explicó con la misma ley la caída de los cuerpos y las órbitas. La <strong>relatividad</strong> revisó las ideas de espacio, tiempo y gravedad. La física cuántica introdujo límites a la predicción de resultados individuales.</p>
 <p>Una proposición afirma algo que puede ser verdadero o falso. En un <strong>argumento</strong>, unas proposiciones sirven de razones para aceptar otra. Para comprobar la validez de una deducción intentamos imaginar una situación en la que las premisas sean verdaderas y la conclusión falsa. Si encontramos un solo caso así, hemos probado que la forma del razonamiento permite equivocarse aunque se parta de verdades. La <strong>validez</strong> depende de la relación entre premisas y conclusión. Las tablas de verdad permiten detectar fallos formales. Otras falacias requieren examinar el contexto. El sesgo de confirmación afecta a cómo seleccionamos las pruebas.</p>
 <p>Una profesora sospecha que el cierre temprano explica la escasa asistencia a la biblioteca. De esa hipótesis deduce una predicción y amplía el horario para contrastarla. Si aumenta la asistencia, todavía hay que averiguar si se acercaban los exámenes. Una hipótesis gana apoyo cuando supera pruebas capaces de ponerla en dificultades y cuando se descartan otras explicaciones del resultado. <strong>Hume</strong> cuestiona el paso de casos observados a una ley universal. <strong>Popper</strong> exige predicciones que puedan fallar. <strong>Kuhn</strong> estudia cómo las comunidades científicas trabajan dentro de paradigmas y en qué condiciones los cambian.</p>
@@ -410,4 +457,41 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

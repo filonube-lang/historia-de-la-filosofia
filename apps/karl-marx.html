@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Karl Marx: biografía, pensamiento e influencia.">
-<title>Karl Marx · Historia de la Filosofía</title>
+
+<meta name="description" content="Karl Marx · Manual de Historia de la filosofía">
+<title>Karl Marx · Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Karl Marx · Historia de la Filosofía">
-<meta property="og:description" content="Karl Marx: biografía, pensamiento e influencia.">
+<meta property="og:title" content="Karl Marx · Historia de la filosofía">
+<meta property="og:description" content="Karl Marx · Manual de Historia de la filosofía">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/karl-marx.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
 <meta property="og:image:width" content="1200">
@@ -41,16 +42,22 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
-small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:32%}
+.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+.retratos span{grid-template:100% / 100%}
 small{letter-spacing:.09em;text-transform:uppercase}
-h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
-.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.hero>div:last-child{min-width:0}
+h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
 aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
@@ -60,25 +67,61 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
  .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
- .hero img{max-width:146px}
- .hero>div{min-width:0;overflow-wrap:anywhere}
+ .retratos{flex-basis:min(22%,146px)}
+ .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -95,19 +138,218 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links"><a class="action" href="apuntes.html">Apuntes</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><img src="data:image/webp;base64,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" alt="Retrato de Karl Marx"><div><small>Capítulo 36 · IV. Filosofía contemporánea</small><h1>Karl Marx</h1><span class="fechas">1818–1883</span></div></div>
-<div class="layout"><aside>
-<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
-<small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-11">11 · Filosofía de la sospecha</a>
-<a class="word" href="word/karl-marx.docx" download>Descargar en Word ↓</a></aside>
-<article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-35.html"><span>← Anterior</span>35. Schopenhauer y Kierkegaard</a><a rel="next" href="nietzsche.html"><span>Siguiente →</span>37. Nietzsche</a></nav>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">36. Karl Marx</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/karl-marx.webp" alt="Karl Marx"></span></div><div><small>Capítulo 36 · IV. Filosofía contemporánea</small><h1>Karl Marx</h1><span class="fechas">1818–1883</span></div></div>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · El punto de partida</a><a href="#apartado-2">3 · Antropología</a><a href="#apartado-3">4 · El materialismo histórico</a><a href="#apartado-4">5 · La ideología</a><a href="#apartado-5">6 · La crítica del capitalismo</a><a href="#apartado-6">7 · Política</a><a href="#apartado-7">8 · Valoración e influencia</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-11">11 · Filosofía de la sospecha</a><a class="word" href="word/karl-marx.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
+<p>Karl Marx nació en 1818 en Tréveris, una ciudad que pertenecía entonces a Prusia. Su familia era de origen judío, y su padre, abogado, se convirtió al protestantismo para poder seguir ejerciendo. Estudió Derecho en Bonn y en Berlín, donde se unió a los jóvenes hegelianos, un grupo de seguidores de Hegel críticos con la religión y con el Estado prusiano. Se doctoró en 1841 con una tesis sobre Demócrito y Epicuro.</p>
+<p>Como sus ideas le cerraron el acceso a la universidad, se dedicó al periodismo. Dirigió en Colonia la <em>Gaceta Renana</em> hasta que las autoridades la prohibieron en 1843. Ese año se casó con Jenny von Westphalen y se trasladó a París, donde estudió economía, conoció las organizaciones obreras e inició su amistad con Friedrich Engels, con quien colaboró toda la vida.</p>
+<p>Expulsado de Francia en 1845, vivió en Bruselas y participó en la revolución alemana de 1848. Después de su fracaso se instaló en Londres, donde permaneció hasta su muerte. Allí pasó años de gran pobreza, en los que perdió a varios de sus hijos, pero pudo continuar sus estudios gracias al dinero que le enviaba Engels. En 1864 participó en la fundación de la Primera Internacional, que reunía a organizaciones obreras de distintos países. Murió en 1883.</p>
+<p>Estas son sus obras principales:</p>
+<ul>
+<li><em>Manuscritos de economía y filosofía</em> (1844). Analizan la alienación del trabajador. No se publicaron hasta el siglo XX.</li>
+</ul>
+<ul>
+<li><em>Tesis sobre Feuerbach</em> (1845). Son once notas breves sobre la relación entre la teoría y la acción.</li>
+</ul>
+<ul>
+<li><em>La ideología alemana</em> (1845-1846), escrita con Engels. Expone por primera vez su concepción de la historia.</li>
+</ul>
+<ul>
+<li><em>Manifiesto comunista</em> (1848), también con Engels. Es el programa político de la Liga de los Comunistas.</li>
+</ul>
+<ul>
+<li><em>Contribución a la crítica de la economía política</em> (1859). Su prólogo resume el materialismo histórico.</li>
+</ul>
+<ul>
+<li><em>El capital</em>. Estudia el funcionamiento del capitalismo. Marx publicó el primer libro en 1867, y Engels editó los otros dos después de su muerte.</li>
+</ul>
+<details><summary>Biografía y obras</summary><p>Marx nació en Tréveris en 1818 y vivió exiliado buena parte de su vida, sobre todo en Londres. Trabajó con Engels, participó en el movimiento obrero y dedicó su obra principal, <em>El capital</em>, al estudio de la economía capitalista.</p></details>
+</section>
+<section id="apartado-1"><h2>2. El punto de partida</h2>
+<p>La Revolución Industrial había multiplicado la riqueza, pero quienes la producían trabajaban doce horas o más al día y vivían en la miseria. Marx quiso explicar por qué crecían a la vez la riqueza y la pobreza. Para ello utilizó la filosofía alemana, la economía de Adam Smith y David Ricardo y las ideas de los socialistas franceses. A estos últimos los llamó <strong>utópicos</strong>, porque imaginaban sociedades mejores sin estudiar las causas de la injusticia ni los medios para acabar con ella.</p>
+<h3>La herencia de Hegel</h3>
+<p>Hegel había interpretado la historia como un proceso racional en el que se desarrolla el Espíritu. Ese proceso es <strong>dialéctico</strong>, es decir, avanza mediante contradicciones: cada época contiene fuerzas opuestas cuya tensión termina por transformarla y da lugar a una época nueva.</p>
+<p>Marx conserva la dialéctica y abandona el idealismo. Quienes hacen la historia son seres humanos concretos, que antes de pensar o de filosofar tienen que comer, vestirse y protegerse. Por esta razón, la explicación debe comenzar por la vida material y no por las ideas.</p>
+<h3>La crítica de la religión</h3>
+<p>Feuerbach había dado ya un paso en esta dirección. Según él, Dios no ha creado al ser humano, sino que el ser humano ha creado a Dios, al proyectar en un ser imaginario sus mejores cualidades. Después se somete a él como si fuera un poder superior.</p>
+<p>Marx acepta esta explicación, pero la considera incompleta, porque no aclara para qué necesitamos esa ilusión. La religión es «el suspiro de la criatura oprimida» y «el opio del pueblo» (<em>Introducción a la crítica de la filosofía del derecho de Hegel</em>). Expresa un sufrimiento real y lo alivia, aunque no elimina su causa. De poco sirve entonces criticar las creencias religiosas si no se cambian las condiciones de vida que las hacen necesarias.</p>
+<h3>La praxis</h3>
+<p>De esta crítica nace una nueva idea de la filosofía. «Los filósofos se han limitado a interpretar el mundo de distintos modos; de lo que se trata es de transformarlo» (<em>Tesis sobre Feuerbach</em>, 11). Marx llama <strong>praxis</strong> a la actividad consciente y social con la que los seres humanos transforman la realidad y, al hacerlo, se transforman a sí mismos. La teoría forma parte de esa actividad, porque solo puede cambiarse bien lo que se comprende.</p>
+<details><summary>El punto de partida</summary><p>Marx toma de Hegel la dialéctica, pero la aplica a la vida material de los seres humanos. De Feuerbach acepta la crítica de la religión, y añade que es preciso transformar las condiciones sociales que la producen.</p></details>
+</section>
+<section id="apartado-2"><h2>3. Antropología</h2>
+<p>Para saber qué debe transformarse hay que saber antes qué es el ser humano. Marx rechaza que exista una esencia humana igual en todos los tiempos y separada de la sociedad. Lo que somos depende de lo que hacemos y de las relaciones que mantenemos con los demás.</p>
+<h3>El trabajo</h3>
+<p>El <strong>trabajo</strong> es la actividad consciente con la que el ser humano transforma la naturaleza para satisfacer sus necesidades. No equivale, por tanto, al empleo por el que se cobra un sueldo. También trabaja, en este sentido, quien pinta un cuadro o cultiva su huerto.</p>
+<p>Los animales modifican igualmente su entorno, pero lo hacen por instinto. Una abeja construye celdas que avergonzarían a muchos arquitectos, pero hasta el peor arquitecto la supera en algo, porque ha imaginado la casa antes de levantarla (<em>El capital</em>, libro I). Mediante el trabajo desarrollamos nuestras capacidades, colaboramos con otros y podemos reconocernos en lo que hemos hecho.</p>
+<h3>La alienación</h3>
+<p>En la sociedad capitalista, el trabajo produce el efecto contrario. La <strong>alienación</strong> es la situación en la que algo que procede del ser humano se vuelve ajeno a él y lo domina. Feuerbach la había descubierto en la religión, y Marx la encuentra en la vida económica. En los <em>Manuscritos</em> distingue cuatro aspectos:</p>
+<ul>
+<li><strong>Respecto al producto.</strong> Lo que fabrica el obrero pertenece a otro. Cuanto más produce, mayor es el poder de quien lo domina.</li>
+</ul>
+<ul>
+<li><strong>Respecto a la actividad.</strong> El trabajador no decide qué hace ni cómo lo hace. Vive su tarea como algo forzado, de lo que huye en cuanto puede.</li>
+</ul>
+<ul>
+<li><strong>Respecto a la esencia humana.</strong> La capacidad de crear libremente, que nos distingue de los animales, queda reducida a un medio para sobrevivir.</li>
+</ul>
+<ul>
+<li><strong>Respecto a los demás.</strong> El propietario se presenta como un enemigo, y los compañeros, como competidores.</li>
+</ul>
+<p>La alienación no es solo un sentimiento de malestar, porque también está alienado quien se siente satisfecho con su empleo. Tampoco desaparece con un salario más alto, ya que el trabajador seguiría sin controlar su actividad ni su resultado.</p>
+<p>Marx la relaciona con la <strong>propiedad privada de los medios de producción</strong>, es decir, de las fábricas, las máquinas y las tierras. En los <em>Manuscritos</em> explica que esa propiedad es el resultado del trabajo alienado y que, una vez establecida, lo mantiene, porque quien no posee medios para producir tiene que trabajar para quien los posee.</p>
+<p>De esta alienación económica dependen las demás. El Estado y la religión son también creaciones humanas que se han vuelto ajenas a quienes las crearon, y no desaparecerán mientras no cambie la organización del trabajo.</p>
+<details><summary>Antropología</summary><p>El ser humano se realiza mediante el trabajo, que en el capitalismo está alienado respecto al producto, la actividad, la esencia humana y los demás. La propiedad privada de los medios de producción nace de esa alienación y la mantiene.</p></details>
+</section>
+<section id="apartado-3"><h2>4. El materialismo histórico</h2>
+<p>La alienación no ha existido siempre de la misma forma, y para comprenderla hay que estudiar cómo se han organizado las sociedades. El <strong>materialismo histórico</strong> es la teoría que explica la historia a partir del modo en que los seres humanos producen lo que necesitan para vivir.</p>
+<h3>La estructura de la sociedad</h3>
+<p>En toda sociedad pueden distinguirse dos niveles:</p>
+<ul>
+<li><strong>Infraestructura.</strong> Es la base económica, el modo en que una sociedad organiza la producción.</li>
+</ul>
+<ul>
+<li><strong>Superestructura.</strong> Comprende las instituciones jurídicas y políticas y las formas de pensamiento, como la religión, la moral, el arte o la filosofía.</li>
+</ul>
+<p>La infraestructura está formada, a su vez, por dos elementos:</p>
+<ul>
+<li><strong>Fuerzas productivas.</strong> Son los trabajadores, sus conocimientos y los medios que utilizan, como la tierra, las herramientas y las máquinas.</li>
+</ul>
+<ul>
+<li><strong>Relaciones de producción.</strong> Son las que se establecen entre las personas al producir. Dependen sobre todo de quién posee los medios de producción y quién trabaja.</li>
+</ul>
+<p>La infraestructura condiciona la superestructura. «No es la conciencia de los hombres la que determina su ser, sino, por el contrario, su ser social el que determina su conciencia» (prólogo de la <em>Contribución a la crítica de la economía política</em>). Lo que pensamos depende, en gran medida, de la sociedad en que vivimos y del lugar que ocupamos en ella.</p>
+<p>Esto no quiere decir que las ideas carezcan de importancia, pues una ley o una creencia religiosa pueden influir en la economía. Engels aclaró, después de la muerte de Marx, que la producción es el factor decisivo solo en última instancia, y que considerarla el único factor es deformar la teoría.</p>
+<h3>La lucha de clases</h3>
+<p>Las relaciones de producción dividen la sociedad en <strong>clases sociales</strong>, grupos que se distinguen por su relación con los medios de producción y que tienen intereses opuestos. De ahí la conocida afirmación del <em>Manifiesto comunista</em> según la cual toda la historia ha sido, hasta ahora, una historia de lucha de clases.</p>
+<p>Cada forma de unir fuerzas y relaciones de producción constituye un <strong>modo de producción</strong>. Suelen distinguirse los siguientes:</p>
+<ul>
+<li><strong>Comunismo primitivo.</strong> Los bienes son comunes y no hay clases.</li>
+</ul>
+<ul>
+<li><strong>Modo de producción asiático.</strong> El Estado controla la tierra y somete a las comunidades campesinas, como en algunos grandes imperios antiguos.</li>
+</ul>
+<ul>
+<li><strong>Esclavismo.</strong> En Grecia y Roma se enfrentan los amos y los esclavos.</li>
+</ul>
+<ul>
+<li><strong>Feudalismo.</strong> En la Edad Media se enfrentan los señores y los siervos.</li>
+</ul>
+<ul>
+<li><strong>Capitalismo.</strong> Se enfrentan la burguesía, dueña de los medios de producción, y el proletariado, que solo posee su capacidad de trabajar.</li>
+</ul>
+<h3>El cambio histórico</h3>
+<p>El paso de un modo de producción a otro nace de una contradicción. Las fuerzas productivas se desarrollan con los avances técnicos, mientras que las relaciones de producción tienden a mantenerse porque benefician a la clase dominante. Llega un momento en que esas relaciones frenan el desarrollo que antes favorecían, y comienza entonces una época de revolución social.</p>
+<p>Así ocurrió al final del feudalismo. El comercio y la industria necesitaban trabajadores libres y mercados abiertos, y chocaban con los privilegios de la nobleza. La burguesía acabó con ellos, y por eso Marx reconoce que tuvo un papel revolucionario. En el capitalismo se está formando, a su juicio, una contradicción semejante.</p>
+<details><summary>El materialismo histórico</summary><p>La base económica condiciona las instituciones y las ideas de cada sociedad. La historia cambia cuando las relaciones de producción frenan el desarrollo de las fuerzas productivas, un conflicto que se manifiesta en la lucha de clases.</p></details>
+</section>
+<section id="apartado-4"><h2>5. La ideología</h2>
+<p>Si la mayoría sale perjudicada, hay que explicar por qué acepta esa situación. La fuerza no basta para mantener una sociedad durante siglos, y Marx encuentra otra razón en las ideas.</p>
+<p>La <strong>ideología</strong> es el conjunto de ideas que da una imagen deformada de la sociedad y justifica el dominio de una clase. Presenta como natural y beneficioso para todos lo que es histórico y favorece a unos pocos. Como la clase que controla la producción material dispone también de los medios para difundir el pensamiento, «las ideas de la clase dominante son las ideas dominantes en cada época» (<em>La ideología alemana</em>).</p>
+<p>Aristóteles, por ejemplo, sostuvo que algunas personas eran esclavas por naturaleza. No pretendía engañar a nadie, sino que tomaba por natural lo que era propio de la sociedad en que vivía. La ideología se diferencia de la mentira en que es una deformación que comparten incluso los perjudicados. A menudo se la llama <strong>falsa conciencia</strong>, una expresión que procede de Engels.</p>
+<p>En el capitalismo, el contrato de trabajo aparece como un acuerdo entre dos personas libres e iguales. Desde el punto de vista legal es cierto, pero el trabajador necesita el salario para vivir y no tiene otra cosa que vender. Descubrir lo que oculta esa igualdad exige analizar la economía.</p>
+<details><summary>La ideología</summary><p>La ideología presenta como natural y universal un orden histórico que beneficia a la clase dominante. Los propios dominados pueden compartirla sin que nadie los engañe a propósito, y eso ayuda a que ese orden se mantenga.</p></details>
+</section>
+<section id="apartado-5"><h2>6. La crítica del capitalismo</h2>
+<p>En <em>El capital</em>, Marx quiere mostrar de dónde procede la ganancia del capitalista. Empieza por el elemento más sencillo de esta economía, la <strong>mercancía</strong>, que es todo producto destinado a la venta.</p>
+<h3>El valor de las mercancías</h3>
+<p>Toda mercancía tiene dos aspectos:</p>
+<ul>
+<li><strong>Valor de uso.</strong> Es su utilidad para satisfacer una necesidad.</li>
+</ul>
+<ul>
+<li><strong>Valor de cambio.</strong> Es la proporción en que se intercambia por otras mercancías.</li>
+</ul>
+<p>Dos objetos muy distintos pueden intercambiarse porque tienen algo en común: ambos son producto del trabajo. El valor de una mercancía depende, según Marx, del tiempo de trabajo <strong>socialmente necesario</strong> para producirla, es decir, del que se requiere con la técnica y la habilidad normales en una sociedad. Un trabajador lento no crea, por tanto, más valor que los demás.</p>
+<h3>La plusvalía</h3>
+<p>El trabajador vende al capitalista una mercancía especial, su <strong>fuerza de trabajo</strong>, que es su capacidad de trabajar durante un tiempo. El valor de esa capacidad equivale al de los bienes que necesitan él y su familia para vivir, y varía según la época y la sociedad. El salario es su precio.</p>
+<p>La fuerza de trabajo tiene, sin embargo, una propiedad que no posee ninguna otra mercancía: al usarla crea más valor del que cuesta. La <strong>plusvalía</strong> es la diferencia entre el valor nuevo que crea el trabajador y el valor de su fuerza de trabajo. De ella se apropia el capitalista.</p>
+<p>Supongamos que un obrero crea en cuatro horas un valor equivalente a su salario diario, pero que su jornada es de ocho. Durante las cuatro restantes sigue creando valor sin recibir nada a cambio. Esta apropiación del trabajo ajeno es la <strong>explotación</strong>, y se produce aunque el empresario pague lo pactado y no engañe a nadie. Su origen no está en la maldad de algunos patronos, sino en el funcionamiento del sistema.</p>
+<h3>El fetichismo y las crisis</h3>
+<p>En el mercado solo vemos cosas con un precio, y olvidamos las relaciones entre las personas que las han producido. Marx llama <strong>fetichismo de la mercancía</strong> a esta apariencia por la que el valor parece una propiedad natural de los objetos. Es algo parecido a lo que ocurre en la religión, donde las creaciones de la mente humana parecen tener vida propia.</p>
+<p>El capitalismo genera, además, sus propias contradicciones. La competencia obliga a las empresas a invertir en máquinas y a reducir los costes, y las más débiles desaparecen. La riqueza se concentra en pocas manos, se produce más de lo que puede venderse y se suceden las crisis.</p>
+<p>Al mismo tiempo, la industria reúne en las fábricas a un gran número de obreros, que pueden descubrir sus intereses comunes y organizarse. Cuando lo hacen adquieren <strong>conciencia de clase</strong>. Por eso afirma el <em>Manifiesto comunista</em> que la burguesía produce a sus propios sepultureros.</p>
+<details><summary>La crítica del capitalismo</summary><p>La ganancia del capitalista procede de la plusvalía, el valor que crea el trabajador por encima del valor de su fuerza de trabajo. El sistema produce crisis y, al reunir a los obreros, forma también a la clase que puede superarlo.</p></details>
+</section>
+<section id="apartado-6"><h2>7. Política</h2>
+<p>El análisis de la economía conduce a una propuesta política. Los liberales presentaban el Estado como un árbitro que protege por igual los derechos de todos. Para Marx, en cambio, forma parte de la superestructura y defiende, por lo general, los intereses de la clase dominante.</p>
+<p>La igualdad ante la ley es un avance frente a los privilegios feudales, pero resulta insuficiente. Dos personas con los mismos derechos no son igual de libres si una posee las fábricas y la otra depende de que la contraten. La emancipación completa exige cambiar la economía.</p>
+<h3>La revolución y la sociedad comunista</h3>
+<p>El proletariado debe conquistar el poder y convertir los medios de producción en propiedad común. Marx no propone suprimir los objetos de uso personal, sino la propiedad que permite apropiarse del trabajo ajeno. En la <em>Crítica del programa de Gotha</em>, de 1875, distingue varias etapas:</p>
+<ul>
+<li><strong>Dictadura del proletariado.</strong> Es un periodo de transición en el que los trabajadores utilizan el poder del Estado para transformar la sociedad.</li>
+</ul>
+<ul>
+<li><strong>Primera fase de la sociedad comunista.</strong> Los medios de producción son comunes. Tras descontar lo necesario para reponerlos y para atender las necesidades colectivas, cada uno recibe según el trabajo que aporta. Más tarde se la llamó socialismo.</li>
+</ul>
+<ul>
+<li><strong>Fase superior.</strong> El trabajo deja de ser una carga y la producción es abundante. Se aplica entonces el principio «de cada cual según su capacidad, a cada cual según sus necesidades».</li>
+</ul>
+<p>Sin clases sociales deja de ser necesario un Estado que asegure el dominio de una sobre otra. Marx dio pocos detalles sobre esa sociedad futura, porque no quería hacer lo mismo que reprochaba a los utópicos. La describió como una asociación en la que «el libre desarrollo de cada uno será la condición del libre desarrollo de todos» (<em>Manifiesto comunista</em>, II). En ella el trabajo volvería a ser una actividad con la que realizarse.</p>
+<details><summary>Política</summary><p>El Estado protege los intereses de la clase dominante, y la igualdad legal no basta para ser libre. La revolución debe hacer comunes los medios de producción y conducir a una sociedad sin clases ni alienación.</p></details>
+</section>
+<section id="apartado-7"><h2>8. Valoración e influencia</h2>
+<p>Marx mostró que las ideas y las instituciones no pueden entenderse separadas de las condiciones en que viven las personas. Paul Ricoeur lo incluyó, con Nietzsche y Freud, entre los <strong>maestros de la sospecha</strong>, los pensadores que buscan bajo las creencias aparentes unos motivos ocultos. Marx los encuentra en los intereses de clase.</p>
+<h3>El marxismo posterior</h3>
+<p>Su pensamiento dio lugar a corrientes muy distintas:</p>
+<ul>
+<li><strong>Friedrich Engels</strong> ordenó y difundió la teoría, y la extendió al estudio de la naturaleza.</li>
+</ul>
+<ul>
+<li><strong>Lenin</strong> defendió que la revolución necesita un partido muy organizado que dirija a los trabajadores. Encabezó la Revolución rusa de octubre de 1917.</li>
+</ul>
+<ul>
+<li><strong>Rosa Luxemburgo</strong> confió más en la acción de los propios trabajadores y criticó a Lenin por limitar la democracia después de la revolución.</li>
+</ul>
+<ul>
+<li><strong>La Escuela de Fráncfort</strong> aplicó la crítica de la ideología a la cultura y a la sociedad de consumo del siglo XX.</li>
+</ul>
+<h3>Las críticas</h3>
+<p>Las objeciones principales son de cuatro tipos:</p>
+<ul>
+<li><strong>Económicas.</strong> La mayoría de los economistas actuales no acepta que el valor dependa del trabajo, y explica los precios por la oferta y la demanda.</li>
+</ul>
+<ul>
+<li><strong>Históricas.</strong> En los países industrializados, los sindicatos, el sufragio y las leyes sociales mejoraron la vida de los trabajadores. Las revoluciones triunfaron, en cambio, en países sobre todo agrarios, como Rusia y China.</li>
+</ul>
+<ul>
+<li><strong>Filosóficas.</strong> Karl Popper le reprochó creer que la historia sigue leyes que permiten predecir el futuro. Otros autores consideran excesivo el peso que concede a la economía.</li>
+</ul>
+<ul>
+<li><strong>Políticas.</strong> Los regímenes que se declararon marxistas suprimieron libertades y causaron millones de víctimas. Se discute si ese resultado procede de sus ideas o de su deformación.</li>
+</ul>
+<h3>Comparación con otros autores</h3>
+<ul>
+<li><strong>Rousseau.</strong> También relaciona la propiedad con la desigualdad, pero confía en un contrato que haga legítimo el poder, mientras que Marx exige transformar la economía.</li>
+</ul>
+<ul>
+<li><strong>Kant.</strong> Pide que no tratemos a nadie solo como un medio. Marx sostiene que el capitalismo lo hace de manera sistemática, y que no basta la buena voluntad para evitarlo.</li>
+</ul>
+<ul>
+<li><strong>Nietzsche.</strong> Ambos sospechan de la moral de su tiempo. Marx busca su origen en los intereses de clase y defiende la igualdad, que Nietzsche considera un valor de los débiles.</li>
+</ul>
+<ul>
+<li><strong>Simone de Beauvoir.</strong> Reconoce la importancia de la economía, pero niega que explique por sí sola la opresión de las mujeres.</li>
+</ul>
+<details><summary>Valoración e influencia</summary><p>Marx enseñó a relacionar las ideas con las condiciones materiales y con los intereses de clase. Se discuten su teoría del valor, sus predicciones y las consecuencias políticas de su obra, aunque sus análisis de la alienación y de la ideología siguen utilizándose.</p></details>
+</section></article></div>
+<nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-35.html"><span>← Anterior</span>35. Schopenhauer y Kierkegaard</a><a rel="next" href="nietzsche.html"><span>Siguiente →</span>37. Nietzsche</a></nav>
 </main>
 <script>
 // Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
@@ -129,45 +371,8 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-// Se admite _cursiva_ dentro de **negrita** y a la inversa.
-const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
-function styled(node, value, plain = (target, text) => target.append(text)) {
-  let start = 0;
-  for (const match of value.matchAll(inlineFormat)) {
-    if (match.index > start) plain(node, value.slice(start, match.index));
-    const mark = document.createElement(match[1] ? 'strong' : 'em');
-    if (match[1]) styled(mark, match[1], plain);
-    else styled(mark, match[2] || match[3]);
-    node.append(mark);
-    start = match.index + match[0].length;
-  }
-  if (start < value.length) plain(node, value.slice(start));
-  return node;
-}
-function unstyled(value) {
-  return value.replace(inlineFormat, (_, bold, italic, nested) => unstyled(bold || italic || nested));
-}
-
-const {texto,ids,resumenes}={"texto":"## Biografía y obras\n\nKarl Marx nació en 1818 en Tréveris, una ciudad que pertenecía entonces a Prusia. Su familia era de origen judío, y su padre, abogado, se convirtió al protestantismo para poder seguir ejerciendo. Estudió Derecho en Bonn y en Berlín, donde se unió a los jóvenes hegelianos, un grupo de seguidores de Hegel críticos con la religión y con el Estado prusiano. Se doctoró en 1841 con una tesis sobre Demócrito y Epicuro.\n\nComo sus ideas le cerraron el acceso a la universidad, se dedicó al periodismo. Dirigió en Colonia la _Gaceta Renana_ hasta que las autoridades la prohibieron en 1843. Ese año se casó con Jenny von Westphalen y se trasladó a París, donde estudió economía, conoció las organizaciones obreras e inició su amistad con Friedrich Engels, con quien colaboró toda la vida.\n\nExpulsado de Francia en 1845, vivió en Bruselas y participó en la revolución alemana de 1848. Después de su fracaso se instaló en Londres, donde permaneció hasta su muerte. Allí pasó años de gran pobreza, en los que perdió a varios de sus hijos, pero pudo continuar sus estudios gracias al dinero que le enviaba Engels. En 1864 participó en la fundación de la Primera Internacional, que reunía a organizaciones obreras de distintos países. Murió en 1883.\n\nEstas son sus obras principales:\n\n- _Manuscritos de economía y filosofía_ (1844). Analizan la alienación del trabajador. No se publicaron hasta el siglo XX.\n\n- _Tesis sobre Feuerbach_ (1845). Son once notas breves sobre la relación entre la teoría y la acción.\n\n- _La ideología alemana_ (1845-1846), escrita con Engels. Expone por primera vez su concepción de la historia.\n\n- _Manifiesto comunista_ (1848), también con Engels. Es el programa político de la Liga de los Comunistas.\n\n- _Contribución a la crítica de la economía política_ (1859). Su prólogo resume el materialismo histórico.\n\n- _El capital_. Estudia el funcionamiento del capitalismo. Marx publicó el primer libro en 1867, y Engels editó los otros dos después de su muerte.\n## El punto de partida\n\nLa Revolución Industrial había multiplicado la riqueza, pero quienes la producían trabajaban doce horas o más al día y vivían en la miseria. Marx quiso explicar por qué crecían a la vez la riqueza y la pobreza. Para ello utilizó la filosofía alemana, la economía de Adam Smith y David Ricardo y las ideas de los socialistas franceses. A estos últimos los llamó **utópicos**, porque imaginaban sociedades mejores sin estudiar las causas de la injusticia ni los medios para acabar con ella.\n\n### La herencia de Hegel\n\nHegel había interpretado la historia como un proceso racional en el que se desarrolla el Espíritu. Ese proceso es **dialéctico**, es decir, avanza mediante contradicciones: cada época contiene fuerzas opuestas cuya tensión termina por transformarla y da lugar a una época nueva.\n\nMarx conserva la dialéctica y abandona el idealismo. Quienes hacen la historia son seres humanos concretos, que antes de pensar o de filosofar tienen que comer, vestirse y protegerse. Por esta razón, la explicación debe comenzar por la vida material y no por las ideas.\n\n### La crítica de la religión\n\nFeuerbach había dado ya un paso en esta dirección. Según él, Dios no ha creado al ser humano, sino que el ser humano ha creado a Dios, al proyectar en un ser imaginario sus mejores cualidades. Después se somete a él como si fuera un poder superior.\n\nMarx acepta esta explicación, pero la considera incompleta, porque no aclara para qué necesitamos esa ilusión. La religión es «el suspiro de la criatura oprimida» y «el opio del pueblo» (_Introducción a la crítica de la filosofía del derecho de Hegel_). Expresa un sufrimiento real y lo alivia, aunque no elimina su causa. De poco sirve entonces criticar las creencias religiosas si no se cambian las condiciones de vida que las hacen necesarias.\n\n### La praxis\n\nDe esta crítica nace una nueva idea de la filosofía. «Los filósofos se han limitado a interpretar el mundo de distintos modos; de lo que se trata es de transformarlo» (_Tesis sobre Feuerbach_, 11). Marx llama **praxis** a la actividad consciente y social con la que los seres humanos transforman la realidad y, al hacerlo, se transforman a sí mismos. La teoría forma parte de esa actividad, porque solo puede cambiarse bien lo que se comprende.\n## Antropología\n\nPara saber qué debe transformarse hay que saber antes qué es el ser humano. Marx rechaza que exista una esencia humana igual en todos los tiempos y separada de la sociedad. Lo que somos depende de lo que hacemos y de las relaciones que mantenemos con los demás.\n\n### El trabajo\n\nEl **trabajo** es la actividad consciente con la que el ser humano transforma la naturaleza para satisfacer sus necesidades. No equivale, por tanto, al empleo por el que se cobra un sueldo. También trabaja, en este sentido, quien pinta un cuadro o cultiva su huerto.\n\nLos animales modifican igualmente su entorno, pero lo hacen por instinto. Una abeja construye celdas que avergonzarían a muchos arquitectos, pero hasta el peor arquitecto la supera en algo, porque ha imaginado la casa antes de levantarla (_El capital_, libro I). Mediante el trabajo desarrollamos nuestras capacidades, colaboramos con otros y podemos reconocernos en lo que hemos hecho.\n\n### La alienación\n\nEn la sociedad capitalista, el trabajo produce el efecto contrario. La **alienación** es la situación en la que algo que procede del ser humano se vuelve ajeno a él y lo domina. Feuerbach la había descubierto en la religión, y Marx la encuentra en la vida económica. En los _Manuscritos_ distingue cuatro aspectos:\n\n- **Respecto al producto.** Lo que fabrica el obrero pertenece a otro. Cuanto más produce, mayor es el poder de quien lo domina.\n\n- **Respecto a la actividad.** El trabajador no decide qué hace ni cómo lo hace. Vive su tarea como algo forzado, de lo que huye en cuanto puede.\n\n- **Respecto a la esencia humana.** La capacidad de crear libremente, que nos distingue de los animales, queda reducida a un medio para sobrevivir.\n\n- **Respecto a los demás.** El propietario se presenta como un enemigo, y los compañeros, como competidores.\n\nLa alienación no es solo un sentimiento de malestar, porque también está alienado quien se siente satisfecho con su empleo. Tampoco desaparece con un salario más alto, ya que el trabajador seguiría sin controlar su actividad ni su resultado.\n\nMarx la relaciona con la **propiedad privada de los medios de producción**, es decir, de las fábricas, las máquinas y las tierras. En los _Manuscritos_ explica que esa propiedad es el resultado del trabajo alienado y que, una vez establecida, lo mantiene, porque quien no posee medios para producir tiene que trabajar para quien los posee.\n\nDe esta alienación económica dependen las demás. El Estado y la religión son también creaciones humanas que se han vuelto ajenas a quienes las crearon, y no desaparecerán mientras no cambie la organización del trabajo.\n## El materialismo histórico\n\nLa alienación no ha existido siempre de la misma forma, y para comprenderla hay que estudiar cómo se han organizado las sociedades. El **materialismo histórico** es la teoría que explica la historia a partir del modo en que los seres humanos producen lo que necesitan para vivir.\n\n### La estructura de la sociedad\n\nEn toda sociedad pueden distinguirse dos niveles:\n\n- **Infraestructura.** Es la base económica, el modo en que una sociedad organiza la producción.\n\n- **Superestructura.** Comprende las instituciones jurídicas y políticas y las formas de pensamiento, como la religión, la moral, el arte o la filosofía.\n\nLa infraestructura está formada, a su vez, por dos elementos:\n\n- **Fuerzas productivas.** Son los trabajadores, sus conocimientos y los medios que utilizan, como la tierra, las herramientas y las máquinas.\n\n- **Relaciones de producción.** Son las que se establecen entre las personas al producir. Dependen sobre todo de quién posee los medios de producción y quién trabaja.\n\nLa infraestructura condiciona la superestructura. «No es la conciencia de los hombres la que determina su ser, sino, por el contrario, su ser social el que determina su conciencia» (prólogo de la _Contribución a la crítica de la economía política_). Lo que pensamos depende, en gran medida, de la sociedad en que vivimos y del lugar que ocupamos en ella.\n\nEsto no quiere decir que las ideas carezcan de importancia, pues una ley o una creencia religiosa pueden influir en la economía. Engels aclaró, después de la muerte de Marx, que la producción es el factor decisivo solo en última instancia, y que considerarla el único factor es deformar la teoría.\n\n### La lucha de clases\n\nLas relaciones de producción dividen la sociedad en **clases sociales**, grupos que se distinguen por su relación con los medios de producción y que tienen intereses opuestos. De ahí la conocida afirmación del _Manifiesto comunista_ según la cual toda la historia ha sido, hasta ahora, una historia de lucha de clases.\n\nCada forma de unir fuerzas y relaciones de producción constituye un **modo de producción**. Suelen distinguirse los siguientes:\n\n- **Comunismo primitivo.** Los bienes son comunes y no hay clases.\n\n- **Modo de producción asiático.** El Estado controla la tierra y somete a las comunidades campesinas, como en algunos grandes imperios antiguos.\n\n- **Esclavismo.** En Grecia y Roma se enfrentan los amos y los esclavos.\n\n- **Feudalismo.** En la Edad Media se enfrentan los señores y los siervos.\n\n- **Capitalismo.** Se enfrentan la burguesía, dueña de los medios de producción, y el proletariado, que solo posee su capacidad de trabajar.\n\n### El cambio histórico\n\nEl paso de un modo de producción a otro nace de una contradicción. Las fuerzas productivas se desarrollan con los avances técnicos, mientras que las relaciones de producción tienden a mantenerse porque benefician a la clase dominante. Llega un momento en que esas relaciones frenan el desarrollo que antes favorecían, y comienza entonces una época de revolución social.\n\nAsí ocurrió al final del feudalismo. El comercio y la industria necesitaban trabajadores libres y mercados abiertos, y chocaban con los privilegios de la nobleza. La burguesía acabó con ellos, y por eso Marx reconoce que tuvo un papel revolucionario. En el capitalismo se está formando, a su juicio, una contradicción semejante.\n## La ideología\n\nSi la mayoría sale perjudicada, hay que explicar por qué acepta esa situación. La fuerza no basta para mantener una sociedad durante siglos, y Marx encuentra otra razón en las ideas.\n\nLa **ideología** es el conjunto de ideas que da una imagen deformada de la sociedad y justifica el dominio de una clase. Presenta como natural y beneficioso para todos lo que es histórico y favorece a unos pocos. Como la clase que controla la producción material dispone también de los medios para difundir el pensamiento, «las ideas de la clase dominante son las ideas dominantes en cada época» (_La ideología alemana_).\n\nAristóteles, por ejemplo, sostuvo que algunas personas eran esclavas por naturaleza. No pretendía engañar a nadie, sino que tomaba por natural lo que era propio de la sociedad en que vivía. La ideología se diferencia de la mentira en que es una deformación que comparten incluso los perjudicados. A menudo se la llama **falsa conciencia**, una expresión que procede de Engels.\n\nEn el capitalismo, el contrato de trabajo aparece como un acuerdo entre dos personas libres e iguales. Desde el punto de vista legal es cierto, pero el trabajador necesita el salario para vivir y no tiene otra cosa que vender. Descubrir lo que oculta esa igualdad exige analizar la economía.\n## La crítica del capitalismo\n\nEn _El capital_, Marx quiere mostrar de dónde procede la ganancia del capitalista. Empieza por el elemento más sencillo de esta economía, la **mercancía**, que es todo producto destinado a la venta.\n\n### El valor de las mercancías\n\nToda mercancía tiene dos aspectos:\n\n- **Valor de uso.** Es su utilidad para satisfacer una necesidad.\n\n- **Valor de cambio.** Es la proporción en que se intercambia por otras mercancías.\n\nDos objetos muy distintos pueden intercambiarse porque tienen algo en común: ambos son producto del trabajo. El valor de una mercancía depende, según Marx, del tiempo de trabajo **socialmente necesario** para producirla, es decir, del que se requiere con la técnica y la habilidad normales en una sociedad. Un trabajador lento no crea, por tanto, más valor que los demás.\n\n### La plusvalía\n\nEl trabajador vende al capitalista una mercancía especial, su **fuerza de trabajo**, que es su capacidad de trabajar durante un tiempo. El valor de esa capacidad equivale al de los bienes que necesitan él y su familia para vivir, y varía según la época y la sociedad. El salario es su precio.\n\nLa fuerza de trabajo tiene, sin embargo, una propiedad que no posee ninguna otra mercancía: al usarla crea más valor del que cuesta. La **plusvalía** es la diferencia entre el valor nuevo que crea el trabajador y el valor de su fuerza de trabajo. De ella se apropia el capitalista.\n\nSupongamos que un obrero crea en cuatro horas un valor equivalente a su salario diario, pero que su jornada es de ocho. Durante las cuatro restantes sigue creando valor sin recibir nada a cambio. Esta apropiación del trabajo ajeno es la **explotación**, y se produce aunque el empresario pague lo pactado y no engañe a nadie. Su origen no está en la maldad de algunos patronos, sino en el funcionamiento del sistema.\n\n### El fetichismo y las crisis\n\nEn el mercado solo vemos cosas con un precio, y olvidamos las relaciones entre las personas que las han producido. Marx llama **fetichismo de la mercancía** a esta apariencia por la que el valor parece una propiedad natural de los objetos. Es algo parecido a lo que ocurre en la religión, donde las creaciones de la mente humana parecen tener vida propia.\n\nEl capitalismo genera, además, sus propias contradicciones. La competencia obliga a las empresas a invertir en máquinas y a reducir los costes, y las más débiles desaparecen. La riqueza se concentra en pocas manos, se produce más de lo que puede venderse y se suceden las crisis.\n\nAl mismo tiempo, la industria reúne en las fábricas a un gran número de obreros, que pueden descubrir sus intereses comunes y organizarse. Cuando lo hacen adquieren **conciencia de clase**. Por eso afirma el _Manifiesto comunista_ que la burguesía produce a sus propios sepultureros.\n## Política\n\nEl análisis de la economía conduce a una propuesta política. Los liberales presentaban el Estado como un árbitro que protege por igual los derechos de todos. Para Marx, en cambio, forma parte de la superestructura y defiende, por lo general, los intereses de la clase dominante.\n\nLa igualdad ante la ley es un avance frente a los privilegios feudales, pero resulta insuficiente. Dos personas con los mismos derechos no son igual de libres si una posee las fábricas y la otra depende de que la contraten. La emancipación completa exige cambiar la economía.\n\n### La revolución y la sociedad comunista\n\nEl proletariado debe conquistar el poder y convertir los medios de producción en propiedad común. Marx no propone suprimir los objetos de uso personal, sino la propiedad que permite apropiarse del trabajo ajeno. En la _Crítica del programa de Gotha_, de 1875, distingue varias etapas:\n\n- **Dictadura del proletariado.** Es un periodo de transición en el que los trabajadores utilizan el poder del Estado para transformar la sociedad.\n\n- **Primera fase de la sociedad comunista.** Los medios de producción son comunes. Tras descontar lo necesario para reponerlos y para atender las necesidades colectivas, cada uno recibe según el trabajo que aporta. Más tarde se la llamó socialismo.\n\n- **Fase superior.** El trabajo deja de ser una carga y la producción es abundante. Se aplica entonces el principio «de cada cual según su capacidad, a cada cual según sus necesidades».\n\nSin clases sociales deja de ser necesario un Estado que asegure el dominio de una sobre otra. Marx dio pocos detalles sobre esa sociedad futura, porque no quería hacer lo mismo que reprochaba a los utópicos. La describió como una asociación en la que «el libre desarrollo de cada uno será la condición del libre desarrollo de todos» (_Manifiesto comunista_, II). En ella el trabajo volvería a ser una actividad con la que realizarse.\n## Valoración e influencia\n\nMarx mostró que las ideas y las instituciones no pueden entenderse separadas de las condiciones en que viven las personas. Paul Ricoeur lo incluyó, con Nietzsche y Freud, entre los **maestros de la sospecha**, los pensadores que buscan bajo las creencias aparentes unos motivos ocultos. Marx los encuentra en los intereses de clase.\n\n### El marxismo posterior\n\nSu pensamiento dio lugar a corrientes muy distintas:\n\n- **Friedrich Engels** ordenó y difundió la teoría, y la extendió al estudio de la naturaleza.\n\n- **Lenin** defendió que la revolución necesita un partido muy organizado que dirija a los trabajadores. Encabezó la Revolución rusa de octubre de 1917.\n\n- **Rosa Luxemburgo** confió más en la acción de los propios trabajadores y criticó a Lenin por limitar la democracia después de la revolución.\n\n- **La Escuela de Fráncfort** aplicó la crítica de la ideología a la cultura y a la sociedad de consumo del siglo XX.\n\n### Las críticas\n\nLas objeciones principales son de cuatro tipos:\n\n- **Económicas.** La mayoría de los economistas actuales no acepta que el valor dependa del trabajo, y explica los precios por la oferta y la demanda.\n\n- **Históricas.** En los países industrializados, los sindicatos, el sufragio y las leyes sociales mejoraron la vida de los trabajadores. Las revoluciones triunfaron, en cambio, en países sobre todo agrarios, como Rusia y China.\n\n- **Filosóficas.** Karl Popper le reprochó creer que la historia sigue leyes que permiten predecir el futuro. Otros autores consideran excesivo el peso que concede a la economía.\n\n- **Políticas.** Los regímenes que se declararon marxistas suprimieron libertades y causaron millones de víctimas. Se discute si ese resultado procede de sus ideas o de su deformación.\n\n### Comparación con otros autores\n\n- **Rousseau.** También relaciona la propiedad con la desigualdad, pero confía en un contrato que haga legítimo el poder, mientras que Marx exige transformar la economía.\n\n- **Kant.** Pide que no tratemos a nadie solo como un medio. Marx sostiene que el capitalismo lo hace de manera sistemática, y que no basta la buena voluntad para evitarlo.\n\n- **Nietzsche.** Ambos sospechan de la moral de su tiempo. Marx busca su origen en los intereses de clase y defiende la igualdad, que Nietzsche considera un valor de los débiles.\n\n- **Simone de Beauvoir.** Reconoce la importancia de la economía, pero niega que explique por sí sola la opresión de las mujeres.","ids":["apartado-0","apartado-1","apartado-2","apartado-3","apartado-4","apartado-5","apartado-6","apartado-7"],"resumenes":["Marx nació en Tréveris en 1818 y vivió exiliado buena parte de su vida, sobre todo en Londres. Trabajó con Engels, participó en el movimiento obrero y dedicó su obra principal, _El capital_, al estudio de la economía capitalista.","Marx toma de Hegel la dialéctica, pero la aplica a la vida material de los seres humanos. De Feuerbach acepta la crítica de la religión, y añade que es preciso transformar las condiciones sociales que la producen.","El ser humano se realiza mediante el trabajo, que en el capitalismo está alienado respecto al producto, la actividad, la esencia humana y los demás. La propiedad privada de los medios de producción nace de esa alienación y la mantiene.","La base económica condiciona las instituciones y las ideas de cada sociedad. La historia cambia cuando las relaciones de producción frenan el desarrollo de las fuerzas productivas, un conflicto que se manifiesta en la lucha de clases.","La ideología presenta como natural y universal un orden histórico que beneficia a la clase dominante. Los propios dominados pueden compartirla sin que nadie los engañe a propósito, y eso ayuda a que ese orden se mantenga.","La ganancia del capitalista procede de la plusvalía, el valor que crea el trabajador por encima del valor de su fuerza de trabajo. El sistema produce crisis y, al reunir a los obreros, forma también a la clase que puede superarlo.","El Estado protege los intereses de la clase dominante, y la igualdad legal no basta para ser libre. La revolución debe hacer comunes los medios de producción y conducir a una sociedad sin clases ni alienación.","Marx enseñó a relacionar las ideas con las condiciones materiales y con los intereses de clase. Se discuten su teoría del valor, sus predicciones y las consecuencias políticas de su obra, aunque sus análisis de la alienación y de la ideología siguen utilizándose."]};
-function add(parent,tag,value){
- const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
-}
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
- const [titulo,...lineas]=bloque.trim().split('\n');
- const s=add(lectura,'section','');s.id=ids[i];
- const n=i+1;
- add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'h2',n+'. '+titulo);
- for(const l of lineas){
-  if(l.startsWith('- ')){
-   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
-   add(ul,'li',l.slice(2));
-  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
-  else if(l.trim())add(s,'p',l);
- }
- const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
-});
+if(lectura){
 function actualizar(){
  let i=0;
  Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
@@ -183,4 +388,42 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>

@@ -48,6 +48,7 @@ button:focus-visible{outline:3px solid #337c65;outline-offset:3px}
 .revision p{font:1rem/1.72 Georgia,serif;margin:.55em 0 0}
 article{font:1rem/1.72 Georgia,serif;min-width:0}
 article p{margin:0 0 1.05em}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 section[id^=apartado]>ul{margin:0 0 1.05em;padding:14px 22px 14px 38px;background:var(--soft);border-radius:12px}
 section[id^=apartado]>ul li{margin:5px 0}
 details{background:#f4ecd9;margin:16px 0;padding:16px 22px;border-radius:12px}
@@ -98,9 +99,9 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
-</style></head>
+{{PIZARRA_CSS}}</style></head>
 <body><div id="progreso"></div>
-<header><div class="masthead"><strong><span>{{ROTULO}}</span>{{SECCION}}</strong><nav class="nav-links" aria-label="Navegación">{{NAV}}</nav></div></header>
+<header><div class="masthead"><strong><span>{{ROTULO}}</span>{{SECCION}}</strong><nav class="nav-links" aria-label="Navegación">{{NAV}}</nav>{{BOTON_PIZARRA}}</div></header>{{RUTA_PIZARRA}}
 <main>
 {{CUERPO}}
 </main>
@@ -121,4 +122,4 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
-</script></body></html>
+{{PIZARRA_JS}}</script></body></html>

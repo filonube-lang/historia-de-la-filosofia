@@ -117,7 +117,6 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 .quiz-history { font-size:var(--small); color:var(--muted); line-height:1.55; margin:2px 0 6px; }
 .quiz-history .action { font-size:.8125rem; font-weight:400; color:inherit; }
 .test-link[href]:hover { text-decoration:underline; }
-@media screen { .notes main { padding-top:clamp(18px,3vw,48px); } }
 #quiz { min-width:0; padding:0 clamp(4px,2vw,28px); scroll-margin-top:12px; }
 .quiz-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 12px; padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--line); }
 .quiz-bar strong { font:normal clamp(1.45rem,2.4vw,2rem)/1.2 Georgia,serif; color:var(--green); }
@@ -173,8 +172,8 @@ main#contenido-principal:focus { outline:none; }
     </details>
     <div class="resources" id="resources" hidden></div>
     <details class="topic-index" id="manual" hidden>
-      <summary>Capítulos del manual</summary>
-      <nav aria-label="Capítulos del manual"></nav>
+      <summary>Ampliación</summary>
+      <nav aria-label="Ampliación"></nav>
     </details>
     <form class="field" role="search" id="search-form">
       <label for="query">Buscar en todo el banco</label>
@@ -303,7 +302,7 @@ function renderManual() {
   if (manual.dataset.topic === String(topic)) return;
   manual.dataset.topic = String(topic);
   manual.open = chapters.length <= 3;
-  manual.querySelector('summary').textContent = 'Capítulos del manual (' + chapters.length + ')';
+  manual.querySelector('summary').textContent = 'Ampliación (' + chapters.length + ')';
   manual.querySelector('nav').replaceChildren(...chapters.map(([title, url]) => resourceLink(title, url)));
   manual.scrollTop = 0;
 }
@@ -412,6 +411,7 @@ function renderTopicLinks() {
 }
 
 function renderNotes() {
+  byId('trail-topic').textContent = topic + '. ' + data.topics[topic - 1];
   const parts = entriesOfTopic(topic);
   if (!parts.length) topicIndex.hidden = true;
   if (!parts.length) {
@@ -659,6 +659,7 @@ topicSelect.addEventListener('change', () => {
   else location.hash = target;
 });
 window.addEventListener('hashchange', applyAddress);
+
 
 applyAddress();
 </script>

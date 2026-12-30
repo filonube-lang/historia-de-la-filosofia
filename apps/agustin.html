@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Agustín de Hipona: biografía, pensamiento e influencia.">
-<title>Agustín de Hipona · Historia de la Filosofía</title>
+
+<meta name="description" content="Agustín de Hipona · Manual de Historia de la filosofía">
+<title>Agustín de Hipona · Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Agustín de Hipona · Historia de la Filosofía">
-<meta property="og:description" content="Agustín de Hipona: biografía, pensamiento e influencia.">
+<meta property="og:title" content="Agustín de Hipona · Historia de la filosofía">
+<meta property="og:description" content="Agustín de Hipona · Manual de Historia de la filosofía">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/agustin.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
 <meta property="og:image:width" content="1200">
@@ -41,16 +42,22 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
 .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
 main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
 .fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
 .hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-img{width:24%;max-width:186px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px #fff9}
-small,summary,.back,aside a{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
+.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:32%}
+.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+.retratos span{grid-template:100% / 100%}
 small{letter-spacing:.09em;text-transform:uppercase}
-h1,h2,h3,.hero p{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-h1{font-size:clamp(3rem,5.2vw,4.5rem);margin:6px 0}
-.hero p{font-size:clamp(1.2rem,2.4vw,1.8rem);margin:10px 0}
+.hero>div:last-child{min-width:0}
+h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.estado{color:var(--muted)}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
 .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
 aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
 aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
@@ -60,25 +67,61 @@ article{font:1rem/1.72 Georgia,serif;min-width:0}
 section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
 h2{font-size:1.9rem;margin:6px 0 18px}
 h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
-ul,details{padding:16px 22px;background:var(--soft);border-radius:12px}
+#lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
+.verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
+.verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
+#lectura .verde ul{padding-left:0}
+article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
 summary{cursor:pointer}
-details{background:#f4ecd9;margin:16px 0}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
 #indice{margin-bottom:20px}
 @media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
 @media screen and (min-width:761px){
  main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
  .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .hero p{font-size:clamp(1rem,1.6vw,1.25rem);margin:4px 0 0;text-wrap:balance}
+ .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
  .hero>div:last-child{flex:1;text-align:left}
  .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
  .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
  article{max-width:840px}
- .hero img{max-width:146px}
- .hero>div{min-width:0;overflow-wrap:anywhere}
+ .retratos{flex-basis:min(22%,146px)}
+ .retratos:has(span+span){flex-basis:min(30%,310px)}
 }
-@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}.hero{padding:20px 12px}.hero small{font-size:.68rem}h1{font-size:clamp(1.6rem,7.1vw,2.6rem)}.hero>div{min-width:0;overflow-wrap:anywhere}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}aside small{display:none}}
-@media print{header,aside,.back,#progreso{display:none}.layout{display:block}main{padding:0}.hero{margin:0 0 16px}img{width:90px}h2,h3,summary{break-after:avoid}li{break-inside:avoid}body{background:white}}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{header,aside,#progreso{display:none}.layout{display:block}}
+@media screen {
+  body:not(.projecting) main { padding-top:12px; }
+  .masthead { position:relative; }
+  .nav-links { margin-right:40px; }
+  .masthead:has(#board[hidden]) .nav-links { margin-right:0; }
+  #board, #board-tools button { cursor:pointer; font:1rem "Segoe UI",sans-serif; }
+  #board, #board-tools button { border:none; background:none; color:inherit; width:34px; height:34px; padding:0; border-radius:5px; }
+  #board { position:absolute; right:clamp(18px,4vw,60px); top:calc(50% - 17px); color:#e1ebe4; }
+  #board svg { vertical-align:middle; }
+  #board:hover { background:#ffffff18; color:#f1ce96; }
+  #trail { text-align:right; color:var(--muted); font-size:.79rem; padding:10px clamp(18px,4vw,60px) 0; }
+  #trail a { text-decoration:none; }
+  #trail a:hover { text-decoration:underline; }
+  #trail span { margin-inline:.55em; }
+  #board-tools { position:fixed; z-index:5; right:12px; top:10px; padding:2px; background:var(--paper); color:var(--green); border:1px solid var(--line); border-radius:8px; }
+  #board-tools button:hover { background:var(--soft); }
+  #board-tools button:disabled { opacity:.4; cursor:default; }
+  .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
+  .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
+  .projecting .layout { display:block; }
+  .projecting article { max-width:none; }
+  .projecting article h3 { font-size:1.2em; }
+  .projecting article h2 { font-size:1.4em; }
+  .projecting article:not(.reader), .projecting .reader .fragment { font-size:var(--board-size,1.55rem); line-height:1.55; }
+  html:fullscreen { overflow:auto; background:var(--paper); }
+}
+@media screen and (max-width:900px) {
+  .nav-links { margin-right:0; width:100%; }
+  .masthead > :is(h1,strong) { padding-right:38px; }
+  #board { top:15px; }
+}
+@media print { #trail, #board-tools { display:none; } }
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -95,19 +138,209 @@ main#contenido-principal:focus { outline:none; }
 </style></head>
 <body><div id="progreso"></div>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links"><a class="action" href="apuntes.html">Apuntes</a>
+<header><div class="masthead"><strong>Historia de la <em style="color:#f1ce96">filosofía</em></strong><nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
       <a class="action" href="redacciones.html">Redacción</a>
-      <a class="action" href="../index.html">← Inicio</a></nav></div></header>
-<main id="contenido-principal" tabindex="-1"><a class="back" href="manual.html">← Índice del manual</a>
-<div class="hero"><img src="data:image/webp;base64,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" alt="Retrato de Agustín de Hipona"><div><small>Capítulo 10 · II. Filosofía medieval</small><h1>Agustín de Hipona</h1><span class="fechas">354–430</span></div></div>
-<div class="layout"><aside>
-<small>En esta página</small><nav id="indice" aria-label="Contenido"></nav>
-<small>Apuntes relacionados</small>
-<a href="apuntes.html#tema-7">7 · Fe y razón en la Edad Media</a>
-<a class="word" href="word/agustin.docx" download>Descargar en Word ↓</a></aside>
-<article id="lectura"></article></div><nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-09.html"><span>← Anterior</span>9. El cristianismo y la filosofía griega</a><a rel="next" href="capitulo-11.html"><span>Siguiente →</span>11. La filosofía cristiana entre los siglos V y XII</a></nav>
+      <a class="action" href="../index.html">← Inicio</a></nav>    <button hidden id="board" title="Modo pizarra" aria-label="Modo pizarra">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0h8M6 14h5"/>
+      </svg>
+    </button>
+</div></header><nav hidden id="trail" aria-label="Ruta de navegación"><a href="../index.html">Inicio</a><span aria-hidden="true">›</span><a href="manual.html">Manual</a><span aria-hidden="true">›</span><bdi id="trail-topic" aria-current="page">10. Agustín de Hipona</bdi></nav>
+<div hidden id="board-tools" role="group" aria-label="Modo pizarra">
+  <button id="smaller" aria-label="Reducir letra" title="Reducir letra">A−</button>
+  <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
+  <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
+</div>
+
+<main id="contenido-principal" tabindex="-1">
+<div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/agustin.webp" alt="Agustín de Hipona"></span></div><div><small>Capítulo 10 · II. Filosofía medieval</small><h1>Agustín de Hipona</h1><span class="fechas">354–430</span></div></div>
+<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · Fe y razón</a><a href="#apartado-2">3 · Teoría del conocimiento</a><a href="#apartado-3">4 · Metafísica</a><a href="#apartado-4">5 · Antropología</a><a href="#apartado-5">6 · Ética</a><a href="#apartado-6">7 · Historia y política</a><a href="#apartado-7">8 · Valoración e influencia</a></nav><small>Apuntes relacionados</small><a href="apuntes.html#tema-7">7 · Fe y razón en la Edad Media</a><a class="word" href="word/agustin.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
+<p>Agustín nació en el año 354 en Tagaste, una ciudad del norte de África que hoy pertenece a Argelia y que entonces formaba parte del Imperio romano. Su padre, Patricio, era pagano, y su madre, Mónica, era cristiana. Estudió retórica en Cartago, donde vivió con una mujer con la que tuvo un hijo, Adeodato.</p>
+<p>A los dieciocho años leyó el <em>Hortensio</em>, una obra de Cicerón hoy perdida, que despertó en él el deseo de alcanzar la sabiduría. La buscó primero en el <strong>maniqueísmo</strong>, una religión que explicaba el mundo como la lucha entre dos principios, el bien y el mal. Después de nueve años lo abandonó, porque no resolvía sus dudas, y se acercó al escepticismo de la Academia.</p>
+<p>Hacia 384 llegó a Milán como profesor de retórica. Allí escuchó los sermones del obispo Ambrosio y leyó a los neoplatónicos, que le enseñaron a concebir una realidad que no fuera material. Se convirtió al cristianismo en 386 y recibió el bautismo al año siguiente.</p>
+<p>De vuelta en África, fue ordenado sacerdote en 391 y obispo de Hipona hacia el 395. El resto de su vida lo dedicó a gobernar su diócesis, a predicar y a discutir con quienes defendían otras doctrinas. Murió en el 430, mientras los vándalos asediaban la ciudad.</p>
+<p>Entre sus numerosas obras destacan estas:</p>
+<ul>
+<li><em>Contra los académicos</em>. Responde a los escépticos y defiende que la verdad puede conocerse.</li>
+</ul>
+<ul>
+<li><em>El libre albedrío</em>. Estudia el origen del mal y la responsabilidad humana.</li>
+</ul>
+<ul>
+<li><em>Confesiones</em>. Cuenta su vida hasta la conversión, dirigiéndose a Dios, y reflexiona sobre la memoria y el tiempo.</li>
+</ul>
+<ul>
+<li><em>La Trinidad</em>. Busca en el alma humana una imagen de Dios.</li>
+</ul>
+<ul>
+<li><em>La ciudad de Dios</em>. Expone su visión de la historia y de la política.</li>
+</ul>
+<details><summary>Biografía y obras</summary><p>Agustín pasó por el maniqueísmo, el escepticismo y el neoplatonismo antes de convertirse al cristianismo en 386. Fue obispo de Hipona y escribió, entre otras obras, las <em>Confesiones</em> y <em>La ciudad de Dios</em>.</p></details>
+</section>
+<section id="apartado-1"><h2>2. Fe y razón</h2>
+<p>Agustín es el autor más influyente de la <strong>patrística</strong>, el pensamiento de los Padres de la Iglesia, que en los primeros siglos explicaron y defendieron la doctrina cristiana. Muchos utilizaron para ello la filosofía griega, y él recurrió sobre todo a la tradición de Platón, que conocía a través de Plotino y de Porfirio.</p>
+<p>No separa la filosofía de la teología, porque entiende las dos como una misma búsqueda de la sabiduría. Quien ama la sabiduría quiere conocer la verdad y ser feliz, y para un cristiano ambas cosas se encuentran en Dios. La cuestión es qué aporta la <strong>razón</strong> a esa búsqueda y qué aporta la <strong>fe</strong>, es decir, la confianza en lo que Dios ha revelado.</p>
+<h3>La colaboración entre las dos</h3>
+<p>Agustín resume su respuesta en una doble fórmula: «comprende para creer, cree para comprender» (<em>Sermón</em> 43). La relación tiene, por tanto, tres momentos:</p>
+<ul>
+<li><strong>La razón prepara la fe</strong>, porque antes de creer hay que examinar si quien nos habla merece confianza.</li>
+</ul>
+<ul>
+<li><strong>La fe orienta a la razón</strong>, ya que le muestra verdades que no habría alcanzado por sí sola.</li>
+</ul>
+<ul>
+<li><strong>La razón aclara la fe</strong>, cuando el creyente se esfuerza por comprender aquello que ya ha aceptado.</li>
+</ul>
+<p>Creer no es, además, algo exclusivo de la religión. Sabemos quiénes son nuestros padres por lo que nos han dicho, y sin esa confianza en el testimonio de otros la vida en común sería imposible (<em>La utilidad de creer</em>, 12, 26).</p>
+<h3>Su lugar en el debate medieval</h3>
+<p>Tertuliano había pensado que la filosofía griega no conduce a la verdad que salva. Agustín está de acuerdo en que la salvación depende de la fe, pero considera que la razón ayuda a entenderla. Será Tomás de Aquino, ya en el siglo XIII, quien separe con claridad lo que puede demostrarse de lo que solo se conoce por la revelación.</p>
+<details><summary>Fe y razón</summary><p>La fe y la razón colaboran en una misma búsqueda de la sabiduría. La razón examina si conviene creer, la fe le señala la dirección y la razón se esfuerza después por comprender lo creído.</p></details>
+</section>
+<section id="apartado-2"><h2>3. Teoría del conocimiento</h2>
+<p>Para que esa búsqueda tenga sentido, la verdad tiene que poder encontrarse. Los escépticos de la Academia lo negaban, y Agustín, que había compartido sus dudas, empieza por responderles.</p>
+<h3>La primera certeza</h3>
+<p>El escéptico sostiene que podemos engañarnos en todo. Agustín contesta que, aun en ese caso, hay algo seguro: «si me equivoco, existo» (<em>La ciudad de Dios</em>, XI, 26). Quien no existe no puede equivocarse, de modo que el propio error demuestra la existencia de quien lo comete. Con la misma seguridad sabemos que pensamos, que recordamos y que queremos.</p>
+<p>Doce siglos más tarde, Descartes utilizará un argumento parecido con una finalidad distinta. Descartes busca un fundamento para las ciencias, y Agustín quiere mostrar que la verdad no está fuera de nosotros. Este camino hacia dentro se llama <strong>interioridad</strong>: «No vayas fuera, vuelve a ti mismo. En el interior del ser humano habita la verdad» (<em>La verdadera religión</em>, 39, 72).</p>
+<h3>Los grados del conocimiento</h3>
+<p>Al examinar la mente, Agustín distingue tres grados:</p>
+<ul>
+<li><strong>Conocimiento sensible.</strong> Procede de los sentidos y trata de cosas que cambian. Es útil para vivir, pero no ofrece una verdad necesaria.</li>
+</ul>
+<ul>
+<li><strong>Ciencia.</strong> Es obra de la razón inferior, que juzga las cosas temporales y dirige nuestras acciones.</li>
+</ul>
+<ul>
+<li><strong>Sabiduría.</strong> Es obra de la razón superior, que contempla las verdades eternas, como las de las matemáticas, y a Dios mismo.</li>
+</ul>
+<p>La razón inferior y la superior son dos usos de una sola mente. La primera basta para la vida cotidiana, pero debe someterse a la segunda, que conoce lo más alto.</p>
+<h3>La iluminación</h3>
+<p>Las verdades eternas plantean un problema. Siete y tres serán siempre diez, aunque nadie haga la suma. Nuestra mente, en cambio, cambia, olvida y se corrige. Si la mente juzga según esas verdades, no puede ser ella quien las ha creado, y hay que explicar cómo llega a conocerlas.</p>
+<p>Platón había respondido con la reminiscencia, según la cual el alma recuerda las Ideas que contempló antes de unirse al cuerpo. Como Agustín no acepta esa vida anterior, la sustituye por la <strong>iluminación</strong>. Igual que los ojos necesitan la luz del Sol para ver los objetos, la inteligencia necesita la luz de Dios para reconocer lo eterno. No se trata de la fe, porque esta ayuda permite conocer también a quien no es creyente.</p>
+<p>La iluminación ofrece, además, un camino hacia Dios. Si en la mente hay verdades inmutables que la superan, tienen que fundarse en una Verdad eterna, y esa Verdad es Dios. El recorrido va, por tanto, de lo exterior a lo interior y de lo interior a lo superior.</p>
+<details><summary>Teoría del conocimiento</summary><p>El propio error demuestra que existimos, y con esa certeza Agustín supera el escepticismo. En el interior de la mente hay verdades eternas, que conocemos gracias a la iluminación divina y que tienen su fundamento en Dios.</p></details>
+</section>
+<section id="apartado-3"><h2>4. Metafísica</h2>
+<p>El estudio del conocimiento ha llevado hasta Dios, y Agustín explica desde él toda la realidad. Conserva la distinción platónica entre lo eterno y lo cambiante, pero la modifica para que sea compatible con la idea cristiana de creación.</p>
+<h3>Dios y las Ideas</h3>
+<p>Dios es el ser supremo, eterno e inmutable. A diferencia de la Idea de Bien, es un ser personal, que conoce y ama lo que ha hecho. Tampoco se parece al demiurgo del <em>Timeo</em>, que ordenaba una materia ya existente, porque Dios crea libremente y <strong><em>ex nihilo</em></strong>, es decir, a partir de la nada.</p>
+<p>Las Ideas dejan de formar un mundo independiente y pasan a estar en la mente de Dios, que las toma como modelos o ejemplares al crear. Por eso esta doctrina se llama <strong>ejemplarismo</strong>. Cada criatura es lo que es porque participa de su modelo, aunque lo imita de manera imperfecta.</p>
+<p>No todos los seres aparecieron a la vez. Agustín recoge de los estoicos la noción de <strong>razones seminales</strong>, unas semillas que Dios puso en la materia al crearla y que se desarrollan cuando se dan las condiciones adecuadas.</p>
+<h3>El tiempo</h3>
+<p>Algunos preguntaban qué hacía Dios antes de crear el mundo. Agustín responde que no hubo ningún «antes», porque el tiempo comenzó con las criaturas, que son las que cambian. La <strong>eternidad</strong> de Dios no es una duración muy larga, sino un presente en el que nada pasa.</p>
+<p>Queda por explicar qué es el tiempo, y Agustín reconoce la dificultad: «Si nadie me lo pregunta, lo sé; si quiero explicárselo a quien me lo pregunta, no lo sé» (<em>Confesiones</em>, XI, 14). El pasado ya no existe, el futuro no existe todavía y el presente desaparece enseguida. Concluye que medimos el tiempo en el alma, que recuerda lo pasado, atiende a lo presente y espera lo futuro.</p>
+<h3>El problema del mal</h3>
+<p>La existencia del mal parece incompatible con un Dios bueno que lo ha creado todo. Los maniqueos evitaban la dificultad suponiendo un principio malo, opuesto a Dios. Agustín, apoyándose en Plotino, sostiene que el <strong>mal</strong> no es una sustancia, sino la privación de un bien.</p>
+<p>Una privación no es una simple falta. A una piedra no le corresponde ver, y nada malo le ocurre por no hacerlo, mientras que en un ser humano la ceguera sí es un mal, porque le falta algo propio de su naturaleza. Todo lo que existe es bueno en la medida en que existe, aunque sea limitado.</p>
+<p>Hay, además, dos clases de mal:</p>
+<ul>
+<li><strong>Mal físico.</strong> Es el que se padece, como la enfermedad, que es una pérdida de la salud.</li>
+</ul>
+<ul>
+<li><strong>Mal moral</strong> o pecado. Es el que se comete cuando la voluntad prefiere un bien inferior a otro superior, como quien engaña para ganar dinero.</li>
+</ul>
+<p>El dinero no es malo en sí mismo. Lo malo es el desorden de quien lo antepone a la justicia, y por eso el responsable del mal moral es el ser humano y no Dios.</p>
+<details><summary>Metafísica</summary><p>Dios crea el mundo de la nada, con las Ideas de su mente como modelo, y el tiempo comienza con las criaturas. El mal no es una sustancia, sino la privación de un bien, y el mal moral procede de la voluntad.</p></details>
+</section>
+<section id="apartado-4"><h2>5. Antropología</h2>
+<p>Si el mal moral nace de la voluntad, hay que estudiar al ser que la posee. También aquí parte Agustín de Platón, aunque lo corrige en varios puntos.</p>
+<h3>El alma y el cuerpo</h3>
+<p>El ser humano está formado por un cuerpo y un alma racional que lo gobierna. El alma es inmaterial e inmortal, y ocupa el lugar más alto. Hasta aquí coincide con Platón, pero se separa de él en tres ideas:</p>
+<ul>
+<li><strong>El origen del alma.</strong> Ha sido creada por Dios, no existía antes de esta vida ni pasa de un cuerpo a otro.</li>
+</ul>
+<ul>
+<li><strong>El valor del cuerpo.</strong> Es bueno, porque forma parte de la creación, y resucitará al final de los tiempos.</li>
+</ul>
+<ul>
+<li><strong>La causa del pecado.</strong> No está en el cuerpo, sino en el alma, cuya voluntad se aparta del bien (<em>La ciudad de Dios</em>, XIV, 3).</li>
+</ul>
+<h3>La imagen de Dios</h3>
+<p>La Biblia afirma que el ser humano fue creado a imagen de Dios, y Agustín busca esa imagen en el alma. Encuentra en ella tres facultades, la <strong>memoria</strong>, el <strong>entendimiento</strong> y la <strong>voluntad</strong>, que son distintas, pero forman una sola mente. Por eso reflejan de algún modo la Trinidad, en la que tres personas son un único Dios (<em>La Trinidad</em>, X, 11).</p>
+<p>La voluntad es la que más influye en nuestra vida, porque dirige a las demás hacia aquello que amamos. En las <em>Confesiones</em> Agustín recuerda que de joven robó unas peras con sus amigos sin tener hambre, por el gusto de hacer lo prohibido. Frente a Sócrates y Platón, que habían defendido que quien obra mal lo hace por ignorancia, Agustín sostiene que podemos conocer el bien y no quererlo, e incluso querer y no querer algo a la vez.</p>
+<details><summary>Antropología</summary><p>El alma, creada por Dios e inmortal, gobierna un cuerpo que también es bueno. Sus tres facultades, memoria, entendimiento y voluntad, son una imagen de la Trinidad. El pecado nace de la voluntad, y no de la ignorancia ni del cuerpo.</p></details>
+</section>
+<section id="apartado-5"><h2>6. Ética</h2>
+<p>Como conocer el bien no garantiza practicarlo, la ética de Agustín se ocupa sobre todo de lo que amamos y de cómo puede sanar nuestra voluntad.</p>
+<h3>La felicidad y el orden del amor</h3>
+<p>Agustín comparte con los griegos que todos deseamos ser felices. Ningún bien limitado satisface por completo ese deseo, y solo Dios, que es el bien supremo, puede hacerlo: «Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti» (<em>Confesiones</em>, I, 1). La felicidad plena no se alcanza, por tanto, en esta vida.</p>
+<p>De aquí nace una distinción entre dos maneras de amar:</p>
+<ul>
+<li><strong>Gozar</strong> (<em>frui</em>) es amar algo por sí mismo. Solo Dios merece este amor.</li>
+</ul>
+<ul>
+<li><strong>Usar</strong> (<em>uti</em>) es servirse de algo para alcanzar otra cosa. Así debemos tratar los bienes de este mundo.</li>
+</ul>
+<p>La <strong>virtud</strong> es el orden del amor, que consiste en amar cada cosa según su valor (<em>La ciudad de Dios</em>, XV, 22). El vicio aparece cuando convertimos en fin último la riqueza, el poder o el placer. El amor a Dios y al prójimo, que Agustín llama <strong>caridad</strong>, es el que ordena todos los demás.</p>
+<h3>Libertad y gracia</h3>
+<p>Agustín distingue dos conceptos que solemos confundir:</p>
+<ul>
+<li><strong>Libre albedrío.</strong> Es la capacidad de elegir, y por ella somos responsables de nuestros actos.</li>
+</ul>
+<ul>
+<li><strong>Libertad.</strong> Es la capacidad de querer el bien y de realizarlo, y consiste en usar bien el libre albedrío.</li>
+</ul>
+<p>Una persona adicta elige cada día, pero no consigue hacer lo que sabe que le conviene, de modo que tiene libre albedrío y le falta libertad. Según Agustín, todos nos encontramos en una situación semejante desde el <strong>pecado original</strong>, la falta de Adán, que ha dejado nuestra voluntad debilitada e inclinada al mal. Para recuperar la libertad necesitamos la <strong>gracia</strong>, una ayuda que Dios concede sin que la hayamos merecido.</p>
+<p>Esta doctrina se desarrolló en la polémica con el monje Pelagio, que confiaba en que el ser humano puede evitar el pecado con sus propias fuerzas. Agustín temía que, si eso fuera cierto, Cristo resultara innecesario. En sus últimas obras defendió también la <strong>predestinación</strong>, según la cual Dios ha elegido desde la eternidad a quienes recibirán la gracia que salva.</p>
+<details><summary>Ética</summary><p>La felicidad plena solo está en Dios, y la virtud consiste en amar cada bien según su valor. Tras el pecado original conservamos el libre albedrío, pero necesitamos la gracia para querer el bien y realizarlo.</p></details>
+</section>
+<section id="apartado-6"><h2>7. Historia y política</h2>
+<p>El amor orienta la vida de cada persona y une también a quienes aman lo mismo. Con esta idea interpreta Agustín la historia entera en <em>La ciudad de Dios</em>, que empezó a escribir después de que los visigodos saquearan Roma en el año 410. Muchos paganos culpaban del desastre a los cristianos, por haber abandonado a los dioses antiguos.</p>
+<h3>Las dos ciudades</h3>
+<p>La humanidad se divide en dos comunidades, según lo que cada una ama por encima de todo (XIV, 28):</p>
+<ul>
+<li><strong>La ciudad terrena</strong> está formada por quienes se aman a sí mismos hasta despreciar a Dios.</li>
+</ul>
+<ul>
+<li><strong>La ciudad de Dios</strong> está formada por quienes aman a Dios hasta despreciarse a sí mismos.</li>
+</ul>
+<p>No equivalen al Estado y a la Iglesia, porque en las dos instituciones hay personas de una y otra ciudad. Ambas viven mezcladas a lo largo de la historia, y solo quedarán separadas en el juicio final.</p>
+<h3>El sentido de la historia</h3>
+<p>Entre los griegos era frecuente pensar que el tiempo se repite en ciclos. Agustín rechaza esa idea, porque Cristo murió una sola vez, y propone una <strong>concepción lineal de la historia</strong>, que comienza en la creación, tiene su centro en Cristo y avanza hacia un final. Como incluye a todos los pueblos, suele considerarse la primera gran filosofía de la historia.</p>
+<h3>El Estado</h3>
+<p>Por naturaleza, ningún ser humano debía dominar a otro. El pecado introdujo la discordia, y desde entonces hace falta una autoridad que mantenga el orden. El fin del <strong>Estado</strong> es la paz terrena, que Agustín considera un bien verdadero, aunque limitado. Los miembros de las dos ciudades la necesitan, y por eso pueden colaborar en ella aunque busquen fines distintos (XIX, 17).</p>
+<p>Ningún Estado puede realizar la justicia perfecta que Platón había imaginado para su ciudad ideal. Esto no significa que la justicia sea indiferente, pues sin ella los reinos no son más que «grandes bandas de ladrones» (IV, 4).</p>
+<details><summary>Historia y política</summary><p>Dos amores dan origen a dos ciudades, que permanecen mezcladas hasta el final de una historia lineal. El Estado asegura la paz terrena, que es un bien necesario, pero no puede dar la salvación ni una justicia perfecta.</p></details>
+</section>
+<section id="apartado-7"><h2>8. Valoración e influencia</h2>
+<p>Agustín unió la filosofía platónica y el cristianismo en una obra que dominó el pensamiento occidental hasta el siglo XIII. Anselmo de Canterbury y Buenaventura continuaron su camino, y Tomás de Aquino, aunque prefirió a Aristóteles, lo citó constantemente. Su doctrina de la gracia influyó después en Lutero y en Calvino.</p>
+<p>También fue nueva la atención que prestó a la vida interior. Su análisis de la memoria, del tiempo y de la voluntad dividida ha interesado a filósofos muy posteriores, entre ellos Husserl y Heidegger, que no compartían su punto de partida religioso.</p>
+<p>Estas son las principales dificultades de su pensamiento:</p>
+<ul>
+<li><strong>Sobre la gracia.</strong> Si solo podemos obrar bien con una ayuda que Dios no concede a todos, resulta difícil explicar en qué sentido somos responsables. Tampoco parece justo heredar una culpa ajena.</li>
+</ul>
+<ul>
+<li><strong>Sobre el mal.</strong> Definirlo como privación evita atribuirlo a Dios, pero no explica por qué permite el sufrimiento de los inocentes.</li>
+</ul>
+<ul>
+<li><strong>Sobre la iluminación.</strong> Agustín la describe con una imagen y no precisa cómo actúa. Tomás explicará el conocimiento de lo universal por la abstracción a partir de los sentidos.</li>
+</ul>
+<ul>
+<li><strong>Sobre la tolerancia.</strong> Justificó que el Imperio obligara por la fuerza a los donatistas, unos cristianos separados de la Iglesia, a volver a ella (<em>Carta</em> 93).</li>
+</ul>
+<ul>
+<li><strong>Sobre la desigualdad.</strong> Consideró la esclavitud contraria a la naturaleza, pero la aceptó como consecuencia del pecado (<em>La ciudad de Dios</em>, XIX, 15). Admitió igualmente que la mujer estuviera sometida al marido.</li>
+</ul>
+<p>La comparación con Platón y con Tomás de Aquino resume su posición:</p>
+<ul>
+<li><strong>Realidad.</strong> Platón sitúa las Ideas en un mundo propio, y Agustín en la mente de un Dios creador.</li>
+</ul>
+<ul>
+<li><strong>Conocimiento.</strong> Lo que Platón atribuye al recuerdo, Agustín lo explica por la iluminación, y Tomás por la abstracción.</li>
+</ul>
+<ul>
+<li><strong>Fe y razón.</strong> Agustín las une en una sola búsqueda. Tomás las distingue y reconoce a la razón un campo propio.</li>
+</ul>
+<ul>
+<li><strong>Ética.</strong> Para Platón es decisivo conocer el bien, y para Agustín, amarlo.</li>
+</ul>
+<ul>
+<li><strong>Política.</strong> Tomás considera natural el poder político, que Agustín relaciona con el pecado. Platón confiaba en una ciudad justa que Agustín no espera en este mundo.</li>
+</ul>
+<details><summary>Valoración e influencia</summary><p>Agustín adaptó el platonismo al cristianismo y dio a la voluntad y al amor un papel que no tenían en la filosofía griega. Su doctrina de la gracia y su defensa de la coacción religiosa son los puntos más discutidos.</p></details>
+</section></article></div>
+<nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-09.html"><span>← Anterior</span>9. El cristianismo y la filosofía griega</a><a rel="next" href="capitulo-11.html"><span>Siguiente →</span>11. La filosofía cristiana entre los siglos V y XII</a></nav>
 </main>
 <script>
 // Mantener el tamaño original si harían falta dos líneas incluso a 2 rem.
@@ -129,45 +362,8 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-// Se admite _cursiva_ dentro de **negrita** y a la inversa.
-const inlineFormat = /\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<![\p{L}\p{N}])_([^_\n]+)_(?![\p{L}\p{N}])/gu;
-function styled(node, value, plain = (target, text) => target.append(text)) {
-  let start = 0;
-  for (const match of value.matchAll(inlineFormat)) {
-    if (match.index > start) plain(node, value.slice(start, match.index));
-    const mark = document.createElement(match[1] ? 'strong' : 'em');
-    if (match[1]) styled(mark, match[1], plain);
-    else styled(mark, match[2] || match[3]);
-    node.append(mark);
-    start = match.index + match[0].length;
-  }
-  if (start < value.length) plain(node, value.slice(start));
-  return node;
-}
-function unstyled(value) {
-  return value.replace(inlineFormat, (_, bold, italic, nested) => unstyled(bold || italic || nested));
-}
-
-const {texto,ids,resumenes}={"texto":"## Biografía y obras\n\nAgustín nació en el año 354 en Tagaste, una ciudad del norte de África que hoy pertenece a Argelia y que entonces formaba parte del Imperio romano. Su padre, Patricio, era pagano, y su madre, Mónica, era cristiana. Estudió retórica en Cartago, donde vivió con una mujer con la que tuvo un hijo, Adeodato.\n\nA los dieciocho años leyó el _Hortensio_, una obra de Cicerón hoy perdida, que despertó en él el deseo de alcanzar la sabiduría. La buscó primero en el **maniqueísmo**, una religión que explicaba el mundo como la lucha entre dos principios, el bien y el mal. Después de nueve años lo abandonó, porque no resolvía sus dudas, y se acercó al escepticismo de la Academia.\n\nHacia 384 llegó a Milán como profesor de retórica. Allí escuchó los sermones del obispo Ambrosio y leyó a los neoplatónicos, que le enseñaron a concebir una realidad que no fuera material. Se convirtió al cristianismo en 386 y recibió el bautismo al año siguiente.\n\nDe vuelta en África, fue ordenado sacerdote en 391 y obispo de Hipona hacia el 395. El resto de su vida lo dedicó a gobernar su diócesis, a predicar y a discutir con quienes defendían otras doctrinas. Murió en el 430, mientras los vándalos asediaban la ciudad.\n\nEntre sus numerosas obras destacan estas:\n\n- _Contra los académicos_. Responde a los escépticos y defiende que la verdad puede conocerse.\n\n- _El libre albedrío_. Estudia el origen del mal y la responsabilidad humana.\n\n- _Confesiones_. Cuenta su vida hasta la conversión, dirigiéndose a Dios, y reflexiona sobre la memoria y el tiempo.\n\n- _La Trinidad_. Busca en el alma humana una imagen de Dios.\n\n- _La ciudad de Dios_. Expone su visión de la historia y de la política.\n## Fe y razón\n\nAgustín es el autor más influyente de la **patrística**, el pensamiento de los Padres de la Iglesia, que en los primeros siglos explicaron y defendieron la doctrina cristiana. Muchos utilizaron para ello la filosofía griega, y él recurrió sobre todo a la tradición de Platón, que conocía a través de Plotino y de Porfirio.\n\nNo separa la filosofía de la teología, porque entiende las dos como una misma búsqueda de la sabiduría. Quien ama la sabiduría quiere conocer la verdad y ser feliz, y para un cristiano ambas cosas se encuentran en Dios. La cuestión es qué aporta la **razón** a esa búsqueda y qué aporta la **fe**, es decir, la confianza en lo que Dios ha revelado.\n\n### La colaboración entre las dos\n\nAgustín resume su respuesta en una doble fórmula: «comprende para creer, cree para comprender» (_Sermón_ 43). La relación tiene, por tanto, tres momentos:\n\n- **La razón prepara la fe**, porque antes de creer hay que examinar si quien nos habla merece confianza.\n\n- **La fe orienta a la razón**, ya que le muestra verdades que no habría alcanzado por sí sola.\n\n- **La razón aclara la fe**, cuando el creyente se esfuerza por comprender aquello que ya ha aceptado.\n\nCreer no es, además, algo exclusivo de la religión. Sabemos quiénes son nuestros padres por lo que nos han dicho, y sin esa confianza en el testimonio de otros la vida en común sería imposible (_La utilidad de creer_, 12, 26).\n\n### Su lugar en el debate medieval\n\nTertuliano había pensado que la filosofía griega no conduce a la verdad que salva. Agustín está de acuerdo en que la salvación depende de la fe, pero considera que la razón ayuda a entenderla. Será Tomás de Aquino, ya en el siglo XIII, quien separe con claridad lo que puede demostrarse de lo que solo se conoce por la revelación.\n## Teoría del conocimiento\n\nPara que esa búsqueda tenga sentido, la verdad tiene que poder encontrarse. Los escépticos de la Academia lo negaban, y Agustín, que había compartido sus dudas, empieza por responderles.\n\n### La primera certeza\n\nEl escéptico sostiene que podemos engañarnos en todo. Agustín contesta que, aun en ese caso, hay algo seguro: «si me equivoco, existo» (_La ciudad de Dios_, XI, 26). Quien no existe no puede equivocarse, de modo que el propio error demuestra la existencia de quien lo comete. Con la misma seguridad sabemos que pensamos, que recordamos y que queremos.\n\nDoce siglos más tarde, Descartes utilizará un argumento parecido con una finalidad distinta. Descartes busca un fundamento para las ciencias, y Agustín quiere mostrar que la verdad no está fuera de nosotros. Este camino hacia dentro se llama **interioridad**: «No vayas fuera, vuelve a ti mismo. En el interior del ser humano habita la verdad» (_La verdadera religión_, 39, 72).\n\n### Los grados del conocimiento\n\nAl examinar la mente, Agustín distingue tres grados:\n\n- **Conocimiento sensible.** Procede de los sentidos y trata de cosas que cambian. Es útil para vivir, pero no ofrece una verdad necesaria.\n\n- **Ciencia.** Es obra de la razón inferior, que juzga las cosas temporales y dirige nuestras acciones.\n\n- **Sabiduría.** Es obra de la razón superior, que contempla las verdades eternas, como las de las matemáticas, y a Dios mismo.\n\nLa razón inferior y la superior son dos usos de una sola mente. La primera basta para la vida cotidiana, pero debe someterse a la segunda, que conoce lo más alto.\n\n### La iluminación\n\nLas verdades eternas plantean un problema. Siete y tres serán siempre diez, aunque nadie haga la suma. Nuestra mente, en cambio, cambia, olvida y se corrige. Si la mente juzga según esas verdades, no puede ser ella quien las ha creado, y hay que explicar cómo llega a conocerlas.\n\nPlatón había respondido con la reminiscencia, según la cual el alma recuerda las Ideas que contempló antes de unirse al cuerpo. Como Agustín no acepta esa vida anterior, la sustituye por la **iluminación**. Igual que los ojos necesitan la luz del Sol para ver los objetos, la inteligencia necesita la luz de Dios para reconocer lo eterno. No se trata de la fe, porque esta ayuda permite conocer también a quien no es creyente.\n\nLa iluminación ofrece, además, un camino hacia Dios. Si en la mente hay verdades inmutables que la superan, tienen que fundarse en una Verdad eterna, y esa Verdad es Dios. El recorrido va, por tanto, de lo exterior a lo interior y de lo interior a lo superior.\n## Metafísica\n\nEl estudio del conocimiento ha llevado hasta Dios, y Agustín explica desde él toda la realidad. Conserva la distinción platónica entre lo eterno y lo cambiante, pero la modifica para que sea compatible con la idea cristiana de creación.\n\n### Dios y las Ideas\n\nDios es el ser supremo, eterno e inmutable. A diferencia de la Idea de Bien, es un ser personal, que conoce y ama lo que ha hecho. Tampoco se parece al demiurgo del _Timeo_, que ordenaba una materia ya existente, porque Dios crea libremente y **_ex nihilo_**, es decir, a partir de la nada.\n\nLas Ideas dejan de formar un mundo independiente y pasan a estar en la mente de Dios, que las toma como modelos o ejemplares al crear. Por eso esta doctrina se llama **ejemplarismo**. Cada criatura es lo que es porque participa de su modelo, aunque lo imita de manera imperfecta.\n\nNo todos los seres aparecieron a la vez. Agustín recoge de los estoicos la noción de **razones seminales**, unas semillas que Dios puso en la materia al crearla y que se desarrollan cuando se dan las condiciones adecuadas.\n\n### El tiempo\n\nAlgunos preguntaban qué hacía Dios antes de crear el mundo. Agustín responde que no hubo ningún «antes», porque el tiempo comenzó con las criaturas, que son las que cambian. La **eternidad** de Dios no es una duración muy larga, sino un presente en el que nada pasa.\n\nQueda por explicar qué es el tiempo, y Agustín reconoce la dificultad: «Si nadie me lo pregunta, lo sé; si quiero explicárselo a quien me lo pregunta, no lo sé» (_Confesiones_, XI, 14). El pasado ya no existe, el futuro no existe todavía y el presente desaparece enseguida. Concluye que medimos el tiempo en el alma, que recuerda lo pasado, atiende a lo presente y espera lo futuro.\n\n### El problema del mal\n\nLa existencia del mal parece incompatible con un Dios bueno que lo ha creado todo. Los maniqueos evitaban la dificultad suponiendo un principio malo, opuesto a Dios. Agustín, apoyándose en Plotino, sostiene que el **mal** no es una sustancia, sino la privación de un bien.\n\nUna privación no es una simple falta. A una piedra no le corresponde ver, y nada malo le ocurre por no hacerlo, mientras que en un ser humano la ceguera sí es un mal, porque le falta algo propio de su naturaleza. Todo lo que existe es bueno en la medida en que existe, aunque sea limitado.\n\nHay, además, dos clases de mal:\n\n- **Mal físico.** Es el que se padece, como la enfermedad, que es una pérdida de la salud.\n\n- **Mal moral** o pecado. Es el que se comete cuando la voluntad prefiere un bien inferior a otro superior, como quien engaña para ganar dinero.\n\nEl dinero no es malo en sí mismo. Lo malo es el desorden de quien lo antepone a la justicia, y por eso el responsable del mal moral es el ser humano y no Dios.\n## Antropología\n\nSi el mal moral nace de la voluntad, hay que estudiar al ser que la posee. También aquí parte Agustín de Platón, aunque lo corrige en varios puntos.\n\n### El alma y el cuerpo\n\nEl ser humano está formado por un cuerpo y un alma racional que lo gobierna. El alma es inmaterial e inmortal, y ocupa el lugar más alto. Hasta aquí coincide con Platón, pero se separa de él en tres ideas:\n\n- **El origen del alma.** Ha sido creada por Dios, no existía antes de esta vida ni pasa de un cuerpo a otro.\n\n- **El valor del cuerpo.** Es bueno, porque forma parte de la creación, y resucitará al final de los tiempos.\n\n- **La causa del pecado.** No está en el cuerpo, sino en el alma, cuya voluntad se aparta del bien (_La ciudad de Dios_, XIV, 3).\n\n### La imagen de Dios\n\nLa Biblia afirma que el ser humano fue creado a imagen de Dios, y Agustín busca esa imagen en el alma. Encuentra en ella tres facultades, la **memoria**, el **entendimiento** y la **voluntad**, que son distintas, pero forman una sola mente. Por eso reflejan de algún modo la Trinidad, en la que tres personas son un único Dios (_La Trinidad_, X, 11).\n\nLa voluntad es la que más influye en nuestra vida, porque dirige a las demás hacia aquello que amamos. En las _Confesiones_ Agustín recuerda que de joven robó unas peras con sus amigos sin tener hambre, por el gusto de hacer lo prohibido. Frente a Sócrates y Platón, que habían defendido que quien obra mal lo hace por ignorancia, Agustín sostiene que podemos conocer el bien y no quererlo, e incluso querer y no querer algo a la vez.\n## Ética\n\nComo conocer el bien no garantiza practicarlo, la ética de Agustín se ocupa sobre todo de lo que amamos y de cómo puede sanar nuestra voluntad.\n\n### La felicidad y el orden del amor\n\nAgustín comparte con los griegos que todos deseamos ser felices. Ningún bien limitado satisface por completo ese deseo, y solo Dios, que es el bien supremo, puede hacerlo: «Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti» (_Confesiones_, I, 1). La felicidad plena no se alcanza, por tanto, en esta vida.\n\nDe aquí nace una distinción entre dos maneras de amar:\n\n- **Gozar** (_frui_) es amar algo por sí mismo. Solo Dios merece este amor.\n\n- **Usar** (_uti_) es servirse de algo para alcanzar otra cosa. Así debemos tratar los bienes de este mundo.\n\nLa **virtud** es el orden del amor, que consiste en amar cada cosa según su valor (_La ciudad de Dios_, XV, 22). El vicio aparece cuando convertimos en fin último la riqueza, el poder o el placer. El amor a Dios y al prójimo, que Agustín llama **caridad**, es el que ordena todos los demás.\n\n### Libertad y gracia\n\nAgustín distingue dos conceptos que solemos confundir:\n\n- **Libre albedrío.** Es la capacidad de elegir, y por ella somos responsables de nuestros actos.\n\n- **Libertad.** Es la capacidad de querer el bien y de realizarlo, y consiste en usar bien el libre albedrío.\n\nUna persona adicta elige cada día, pero no consigue hacer lo que sabe que le conviene, de modo que tiene libre albedrío y le falta libertad. Según Agustín, todos nos encontramos en una situación semejante desde el **pecado original**, la falta de Adán, que ha dejado nuestra voluntad debilitada e inclinada al mal. Para recuperar la libertad necesitamos la **gracia**, una ayuda que Dios concede sin que la hayamos merecido.\n\nEsta doctrina se desarrolló en la polémica con el monje Pelagio, que confiaba en que el ser humano puede evitar el pecado con sus propias fuerzas. Agustín temía que, si eso fuera cierto, Cristo resultara innecesario. En sus últimas obras defendió también la **predestinación**, según la cual Dios ha elegido desde la eternidad a quienes recibirán la gracia que salva.\n## Historia y política\n\nEl amor orienta la vida de cada persona y une también a quienes aman lo mismo. Con esta idea interpreta Agustín la historia entera en _La ciudad de Dios_, que empezó a escribir después de que los visigodos saquearan Roma en el año 410. Muchos paganos culpaban del desastre a los cristianos, por haber abandonado a los dioses antiguos.\n\n### Las dos ciudades\n\nLa humanidad se divide en dos comunidades, según lo que cada una ama por encima de todo (XIV, 28):\n\n- **La ciudad terrena** está formada por quienes se aman a sí mismos hasta despreciar a Dios.\n\n- **La ciudad de Dios** está formada por quienes aman a Dios hasta despreciarse a sí mismos.\n\nNo equivalen al Estado y a la Iglesia, porque en las dos instituciones hay personas de una y otra ciudad. Ambas viven mezcladas a lo largo de la historia, y solo quedarán separadas en el juicio final.\n\n### El sentido de la historia\n\nEntre los griegos era frecuente pensar que el tiempo se repite en ciclos. Agustín rechaza esa idea, porque Cristo murió una sola vez, y propone una **concepción lineal de la historia**, que comienza en la creación, tiene su centro en Cristo y avanza hacia un final. Como incluye a todos los pueblos, suele considerarse la primera gran filosofía de la historia.\n\n### El Estado\n\nPor naturaleza, ningún ser humano debía dominar a otro. El pecado introdujo la discordia, y desde entonces hace falta una autoridad que mantenga el orden. El fin del **Estado** es la paz terrena, que Agustín considera un bien verdadero, aunque limitado. Los miembros de las dos ciudades la necesitan, y por eso pueden colaborar en ella aunque busquen fines distintos (XIX, 17).\n\nNingún Estado puede realizar la justicia perfecta que Platón había imaginado para su ciudad ideal. Esto no significa que la justicia sea indiferente, pues sin ella los reinos no son más que «grandes bandas de ladrones» (IV, 4).\n## Valoración e influencia\n\nAgustín unió la filosofía platónica y el cristianismo en una obra que dominó el pensamiento occidental hasta el siglo XIII. Anselmo de Canterbury y Buenaventura continuaron su camino, y Tomás de Aquino, aunque prefirió a Aristóteles, lo citó constantemente. Su doctrina de la gracia influyó después en Lutero y en Calvino.\n\nTambién fue nueva la atención que prestó a la vida interior. Su análisis de la memoria, del tiempo y de la voluntad dividida ha interesado a filósofos muy posteriores, entre ellos Husserl y Heidegger, que no compartían su punto de partida religioso.\n\nEstas son las principales dificultades de su pensamiento:\n\n- **Sobre la gracia.** Si solo podemos obrar bien con una ayuda que Dios no concede a todos, resulta difícil explicar en qué sentido somos responsables. Tampoco parece justo heredar una culpa ajena.\n\n- **Sobre el mal.** Definirlo como privación evita atribuirlo a Dios, pero no explica por qué permite el sufrimiento de los inocentes.\n\n- **Sobre la iluminación.** Agustín la describe con una imagen y no precisa cómo actúa. Tomás explicará el conocimiento de lo universal por la abstracción a partir de los sentidos.\n\n- **Sobre la tolerancia.** Justificó que el Imperio obligara por la fuerza a los donatistas, unos cristianos separados de la Iglesia, a volver a ella (_Carta_ 93).\n\n- **Sobre la desigualdad.** Consideró la esclavitud contraria a la naturaleza, pero la aceptó como consecuencia del pecado (_La ciudad de Dios_, XIX, 15). Admitió igualmente que la mujer estuviera sometida al marido.\n\nLa comparación con Platón y con Tomás de Aquino resume su posición:\n\n- **Realidad.** Platón sitúa las Ideas en un mundo propio, y Agustín en la mente de un Dios creador.\n\n- **Conocimiento.** Lo que Platón atribuye al recuerdo, Agustín lo explica por la iluminación, y Tomás por la abstracción.\n\n- **Fe y razón.** Agustín las une en una sola búsqueda. Tomás las distingue y reconoce a la razón un campo propio.\n\n- **Ética.** Para Platón es decisivo conocer el bien, y para Agustín, amarlo.\n\n- **Política.** Tomás considera natural el poder político, que Agustín relaciona con el pecado. Platón confiaba en una ciudad justa que Agustín no espera en este mundo.","ids":["apartado-0","apartado-1","apartado-2","apartado-3","apartado-4","apartado-5","apartado-6","apartado-7"],"resumenes":["Agustín pasó por el maniqueísmo, el escepticismo y el neoplatonismo antes de convertirse al cristianismo en 386. Fue obispo de Hipona y escribió, entre otras obras, las _Confesiones_ y _La ciudad de Dios_.","La fe y la razón colaboran en una misma búsqueda de la sabiduría. La razón examina si conviene creer, la fe le señala la dirección y la razón se esfuerza después por comprender lo creído.","El propio error demuestra que existimos, y con esa certeza Agustín supera el escepticismo. En el interior de la mente hay verdades eternas, que conocemos gracias a la iluminación divina y que tienen su fundamento en Dios.","Dios crea el mundo de la nada, con las Ideas de su mente como modelo, y el tiempo comienza con las criaturas. El mal no es una sustancia, sino la privación de un bien, y el mal moral procede de la voluntad.","El alma, creada por Dios e inmortal, gobierna un cuerpo que también es bueno. Sus tres facultades, memoria, entendimiento y voluntad, son una imagen de la Trinidad. El pecado nace de la voluntad, y no de la ignorancia ni del cuerpo.","La felicidad plena solo está en Dios, y la virtud consiste en amar cada bien según su valor. Tras el pecado original conservamos el libre albedrío, pero necesitamos la gracia para querer el bien y realizarlo.","Dos amores dan origen a dos ciudades, que permanecen mezcladas hasta el final de una historia lineal. El Estado asegura la paz terrena, que es un bien necesario, pero no puede dar la salvación ni una justicia perfecta.","Agustín adaptó el platonismo al cristianismo y dio a la voluntad y al amor un papel que no tenían en la filosofía griega. Su doctrina de la gracia y su defensa de la coacción religiosa son los puntos más discutidos."]};
-function add(parent,tag,value){
- const e=document.createElement(tag);styled(e,value);parent.append(e);return e;
-}
 const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-texto.trim().split(/^## /m).slice(1).forEach((bloque,i)=>{
- const [titulo,...lineas]=bloque.trim().split('\n');
- const s=add(lectura,'section','');s.id=ids[i];
- const n=i+1;
- add(indice,'a',n+' · '+titulo).href='#'+s.id;
- add(s,'h2',n+'. '+titulo);
- for(const l of lineas){
-  if(l.startsWith('- ')){
-   const ul=s.lastElementChild.matches('ul')?s.lastElementChild:add(s,'ul','');
-   add(ul,'li',l.slice(2));
-  }else if(l.startsWith('### '))add(s,'h3',l.slice(4));
-  else if(l.trim())add(s,'p',l);
- }
- const d=add(s,'details','');add(d,'summary',titulo);add(d,'p',resumenes[i]);
-});
+if(lectura){
 function actualizar(){
  let i=0;
  Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
@@ -183,4 +379,42 @@ addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',a
 let cerrados=[];
 addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+}
+(() => {
+  const byId = id => document.getElementById(id);
+  const reader = document.querySelector('article');
+  function syncBoard() {
+    if (reader.hidden) leaveBoard();
+    byId('trail').hidden = byId('board').hidden = reader.hidden;
+  }
+  const boardTools = byId('board-tools');
+  function leaveBoard() {
+    if (boardTools.hidden) return;
+    boardTools.hidden = true;
+    document.body.classList.remove('projecting');
+    if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    if (!reader.hidden) byId('board').focus();
+  }
+  let size = 155;
+  function resizeBoard(delta) {
+    size = Math.max(100, Math.min(250, size + delta));
+    reader.style.setProperty('--board-size', size / 100 + 'rem');
+    byId('smaller').disabled = size === 100;
+    byId('larger').disabled = size === 250;
+  }
+  byId('board').onclick = () => {
+    document.body.classList.add('projecting');
+    boardTools.hidden = false;
+    byId('leave-board').focus();
+    // La vista ampliada también funciona sin permiso de pantalla completa.
+    if (document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(() => {});
+  };
+  byId('smaller').onclick = () => resizeBoard(-10);
+  byId('larger').onclick = () => resizeBoard(10);
+  byId('leave-board').onclick = leaveBoard;
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) leaveBoard(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') leaveBoard(); });
+  new MutationObserver(syncBoard).observe(reader, {attributes:true, attributeFilter:['hidden']});
+  syncBoard();
+})();
 </script></body></html>
