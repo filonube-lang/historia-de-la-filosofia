@@ -1,19 +1,20 @@
-.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
-aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
-aside a:hover,aside [aria-current],.word{background:var(--soft)}
-.word{margin-top:12px}.word:hover{text-decoration:underline}
+/* Capítulos del manual. El lateral y el texto comparten unidad.css con 1.º. */
+.layout{display:grid}
+aside{position:sticky;top:20px;align-self:start;max-height:94vh;overflow:auto;font-size:.9rem}
+aside a{display:block;border-radius:6px;color:var(--green);text-decoration:none}
 article{font:1rem/1.72 Georgia,serif;min-width:0}
-section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
-h2{font-size:1.9rem;margin:6px 0 18px}
-h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+article p{margin:0}
+.recursos{border-top:1px solid var(--line)}
+.recursos a{font-weight:600}
+h1{font-weight:400;letter-spacing:-.03em}
+section{scroll-margin-top:20px}
 #lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
 .verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
 .verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
 #lectura .verde ul{padding-left:0}
 article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
-summary{cursor:pointer}
-details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
-#indice{margin-bottom:20px}
-@media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
+summary{cursor:pointer;color:var(--green);font:600 .88rem/1.5 "Segoe UI",sans-serif}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9}
+details p{margin:12px 0 0}
+[hidden]{display:none!important}

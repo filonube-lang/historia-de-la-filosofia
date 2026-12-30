@@ -23,6 +23,27 @@ def enlaces_por_tema(epocas, temas_por_capitulo):
     return enlaces
 
 
+def desplegable(titulo, enlaces):
+    """Bloque del lateral con enlaces, común a los capítulos y a las unidades de 1.º."""
+    if not enlaces:
+        return ""
+    corta = len(enlaces) <= 3
+    lista = [f'<a href="{escape(h)}">{escape(t)}{" →" if corta else ""}</a>' for t, h in enlaces]
+    return (f'<details class="temario" id="manual" open>'
+            f'<summary>{titulo} ({len(enlaces)})</summary><nav aria-label="{titulo}"'
+            + (">" + "".join(lista) if corta else ' class="seguido">' + " ·</span> ".join("<span>" + e for e in lista) + "</span>") + "</nav></details>")
+
+
+def selector_capitulos(epocas, actual):
+    grupos = []
+    for epoca, bloques in epocas:
+        opciones = "".join(
+            f'<option value="{archivo}.html"{" selected" if archivo == actual else ""}>{n}. {escape(titulo)}</option>'
+            for _, capitulos in bloques for n, titulo, archivo in capitulos if archivo)
+        grupos.append(f'<optgroup label="{escape(epoca)}">{opciones}</optgroup>')
+    return "".join(grupos)
+
+
 def pies_manual(epocas):
     return pies_lectura(capitulos_publicados(epocas), "Capítulos del manual")
 
@@ -67,10 +88,6 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                     error(carpeta / "portadas.json", None, f"Capítulo {n}: revisa los números de «temas»")
                     relacionados = []
                 temas_por_capitulo[clave] = relacionados
-                apuntes = "".join(f'<a href="apuntes.html#tema-{t}">{t} · {escape(temas[t-1])}</a>'
-                                  for t in relacionados)
-                if apuntes:
-                    apuntes = "<small>Apuntes relacionados</small>" + apuntes
                 imagenes = []
                 for nombre, fichero, *celda in portada["retratos"]:
                     base = "manual" if fichero.endswith(".png") else "linea-del-tiempo"
@@ -115,7 +132,7 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                         titulo_bloque = formato(linea[3:])
                         if indice:
                             cuerpo.append("</section>")
-                        indice.append(f'<a href="#{ancla}">{numero} · {titulo_bloque}</a>')
+                        indice.append(f'<a href="#{ancla}">{numero}. {titulo_bloque}</a>')
                         cuerpo.append(f'<section id="{ancla}"><h2>{numero}. {titulo_bloque}</h2>')
                     elif linea.startswith("### "):
                         cuerpo.append(f"<h3>{formato(linea[4:])}</h3>")
@@ -125,6 +142,8 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                         cuerpo.append(f"<p>{formato(linea)}</p>")
                 if en_verde:
                     error(ruta, None, "Falta «:::» para cerrar el último recuadro verde")
+                apuntes = desplegable("Apuntes relacionados", [
+                    (f"{t}. {temas[t-1]}", f"apuntes.html#tema-{t}") for t in relacionados])
                 nombre = titulo_indice if portada.get("titulo_del_indice") else titulo[2:].strip()
                 if enlace and indice:
                     cuerpo.append("</section>")
@@ -141,11 +160,12 @@ def preparar(epocas, pies, carpeta, carpeta_word, plantilla, nav, formato, error
                     "RETRATOS": "".join(imagenes) or f"<span>{n}</span>",
                     "ROTULO": rotulo_manual(n, epoca),
                     "FECHAS": f'<span class="fechas">{escape(fechas)}</span>' if fechas else "",
-                    "LECTURA": ('<div class="layout"><aside><small>En esta página</small>'
-                                '<nav id="indice" aria-label="Índice del capítulo">'
-                                + "".join(indice) + f'</nav>{apuntes}<a class="word" href="word/{clave}.docx" download>'
-                                'Descargar en Word ↓</a></aside><article id="lectura">'  + "\n".join(cuerpo)
-                                + "</article></div>") if enlace else '<p class="estado">Capítulo en preparación.</p>',
+                    "CAPITULOS": selector_capitulos(epocas, clave),
+                    "LATERAL": ('<details class="temario" open><summary>Índice del capítulo</summary>'
+                                '<nav id="indice" aria-label="Índice del capítulo">' + "".join(indice) + '</nav></details>'
+                                f'<div class="recursos"><a href="word/{clave}.docx" download>'
+                                f'Descargar capítulo {n} en Word ↓</a></div>{apuntes}') if enlace else '<nav id="indice"></nav>',
+                    "LECTURA": "\n".join(cuerpo) if enlace else '<p class="estado">Capítulo en preparación.</p>',
                 }
                 paginas[destino] = re.sub(r"\{\{(\w+)\}\}", lambda m: marcas[m[1]], plantilla)
     return paginas, temas_por_capitulo

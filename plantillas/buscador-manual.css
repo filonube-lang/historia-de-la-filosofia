@@ -1,10 +1,6 @@
-.buscador{padding:0 10px}
-.buscador label{display:block;margin-bottom:6px;font-weight:600;color:var(--muted)}
-.buscador input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--white);color:var(--ink);font:1rem/1.4 "Segoe UI",sans-serif}
 .buscador input:focus-visible{outline:3px solid #337c65;outline-offset:2px}
-.buscador p{min-height:1.5em;margin:8px 0 0;padding:0;font-size:.84rem;font-weight:400}
-.buscando article>section{display:none}
-.buscando #indice [aria-current]{background:none}
+.buscador p{min-height:1.5em;margin:0;color:var(--muted);padding:0;font-size:.84rem;font-weight:400}
+.buscando article>:not(#resultados),.buscando .pie-manual{display:none}
 #resultados h2{margin-bottom:10px}
 #resultados ol{list-style:none;margin:0;padding:0}
 #resultados li{border-top:1px solid var(--line)}
@@ -15,4 +11,4 @@
 #resultados li span{display:block;line-height:1.6}
 #resultados mark{padding:0 .1em;border-radius:3px;background:#f3dfb0;color:inherit}
 #resultados .enlace{margin:12px 10px}
-@media(max-width:760px){.buscador{margin-bottom:18px}.buscador p:empty{display:none}}
+@media(max-width:760px){.buscador p:empty{display:none}}

@@ -1,0 +1,16 @@
+/* Portadilla del manual y de las unidades de 1.º: solo encima del texto, nunca del lateral. */
+.hero{display:flex;align-items:center;gap:4%;min-height:182px;padding:18px 4%;margin:0 0 28px;background:linear-gradient(112deg,var(--fondo,#e1ebe0),#f6eedb);border-radius:18px}
+.hero>div:last-child{flex:1;min-width:0}
+.hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
+.hero small{font:600 .88rem/1.5 "Segoe UI",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green)}
+.fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
+.retratos{flex:0 0 min(22%,146px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:min(30%,310px)}
+.retratos span{display:grid;grid-template:100% / 100%;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+/* Dibujo de la unidad, el mismo de su tarjeta en la portada de 1.º. */
+.retratos .dibujo{width:66%;fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}
+.dibujo .disco{fill:var(--acento);stroke:none}
+.dibujo .tinta{fill:var(--ink);stroke:none}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{flex-basis:auto;width:112px}.retratos:has(span+span){width:200px}.hero h1{font-size:clamp(1.7rem,8vw,2.6rem)}}

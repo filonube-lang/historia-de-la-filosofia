@@ -109,7 +109,10 @@ function buscar(){
 campo.addEventListener('focus',cargar);
 campo.addEventListener('input',()=>{clearTimeout(espera);espera=setTimeout(buscar,120)});
 campo.addEventListener('keydown',e=>{if(e.key==='Escape'&&campo.value){e.preventDefault();campo.value='';buscar()}});
-document.querySelector('#indice').addEventListener('click',()=>{if(campo.value){campo.value='';buscar()}});
+const salir=()=>{if(campo.value){campo.value='';buscar()}};
+document.querySelector('#indice').addEventListener('click',salir);
+// Un resultado del capítulo abierto no recarga la página: hay que cerrar la búsqueda.
+zona.addEventListener('click',e=>{if(e.target.closest('a')?.pathname===location.pathname)salir()});
 // Al volver de un capítulo se recupera la búsqueda.
 if(history.state?.buscar){campo.value=history.state.buscar;buscar()}
 })();

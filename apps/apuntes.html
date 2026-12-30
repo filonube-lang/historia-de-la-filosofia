@@ -6,11 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Apuntes y redacciones de Historia de la Filosofía para la PAU de la Comunitat Valenciana, organizados por temas.">
 <link rel="icon" type="image/png" sizes="48x48" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAABgFBMVEUAAAAPERUOEBMOEBMOEBMNERIOFBQOEBMOEBMODhQODhIODxMPDxMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAChRer5AAAAgHRSTlMA+tGMUTIUcK8qSWeSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAt78IwAAAExSURBVHja1VXBlsMgCMwAgib7/9+7WmN122jDqW+9xJcMOgMD2bZ/tcycAYAzgMWHj058glMCexWAfHgFO8CSNsF+F34QIFkCm92JCQTK+RTU9ZGXldNLioCgIT8orOlUACPWJKUIpAV+r58TWBHPei/TW/lsRllDY08LHXYeq2XbjCFz02oW2o1xtLeEmQtloMsdxVNOPPgz9suk6X9vgOFu6gFhmqcBlPfqCsj6tXfSrQAaqjnXYFc0eNqr3I8Kw6mjtNc6PIl3Z/ypzmulu22OHjAv9KMZQtvZO8/LPJ3ufzrDhvxe26/2fjwDbd0/uUj5Dk6t0Dt96tB8R+nmWMQIl2C9MTYK8LHI9O4cPhD3oI456Rh7LfnBF0DuUR99eIH37wZ1Mvrx/m+dF3x5/QL/PwSels/a/QAAAABJRU5ErkJggg==">
-<title>Apuntes de filosofía</title>
+<title>Apuntes de Historia de la filosofía</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Historia de la filosofía">
-<meta property="og:title" content="Apuntes de filosofía">
+<meta property="og:title" content="Apuntes de Historia de la filosofía">
 <meta property="og:description" content="Apuntes y redacciones de Historia de la Filosofía para la PAU de la Comunitat Valenciana, organizados por temas.">
 <meta property="og:url" content="https://filonube-lang.github.io/historia-de-la-filosofia/apps/apuntes.html">
 <meta property="og:image" content="https://filonube-lang.github.io/historia-de-la-filosofia/contenido/vista-previa.png">
@@ -25,8 +25,13 @@ a { color:inherit; }
 header { background:#17372e; color:#f8faf2; }
 .masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
 .nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
-header .nav-links a.action { padding-inline:0; white-space:nowrap; }
-header .nav-links [aria-current="page"] { color:#f1ce96; font-weight:600; }
+/* Título y antetítulo iguales en todas las barras; con antetítulo, la barra no crece. */
+.masthead :is(h1,strong) { font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif; letter-spacing:-.04em; }
+.masthead:has(.topic) { padding-block:12.5px; }
+.masthead :is(h1,strong):has(.topic) { font-size:clamp(1.55rem,2.6vw,2.35rem); line-height:1.15; letter-spacing:-.025em; }
+.masthead .topic { display:block; font:650 .78rem/1.5 "Segoe UI",sans-serif; text-transform:uppercase; letter-spacing:.12em; color:#f1ce96; margin-bottom:6px; }
+header .nav-links a.action { padding-inline:0; white-space:nowrap; font-size:var(--small); }
+header .nav-links [aria-current] { color:#f1ce96; font-weight:600; }
 header .nav-links .guia { color:#f1ce96; }
 @media (max-width:680px) {
   header .masthead { gap:6px; padding-block:14px; }
@@ -49,7 +54,6 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 [hidden] { display:none !important; }
 h1, h2, h3, p { margin:0; }
 h1, h2, .fragment { font-family:Georgia,serif; }
-h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
 h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 .action:disabled { text-decoration:none; opacity:.45; cursor:default; }
@@ -93,7 +97,7 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 .notes .reader > h2 { overflow-wrap:anywhere; font-size:clamp(1.9rem,3.2vw,2.85rem); letter-spacing:-.03em; line-height:1.12; text-wrap:pretty; }
 .notes .fragment { margin-top:1.5em; }
 .notes .fragment h3 {
-  margin:1.75em 0 .55em; color:#205344; font:normal 1.4em/1.22 Georgia,serif;
+  margin:1.75em 0 .55em; color:var(--green); font:normal 1.4em/1.22 Georgia,serif;
   letter-spacing:-.02em; text-wrap:balance; scroll-margin-top:2rem; break-after:avoid;
 }
 .notes .fragment h3:first-child { margin-top:0; }
@@ -104,12 +108,18 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 .topic-index { border-top:1px solid var(--line); min-height:44px; overflow:auto; scrollbar-width:thin; scroll-padding-top:44px; }
 .topic-index summary { position:sticky; top:0; background:var(--paper); cursor:pointer; padding:10px 0; color:var(--green); font-size:.9rem; font-weight:650; }
 .topic-index a { display:block; padding:5px 6px 5px 0; font-size:.86rem; line-height:1.4; text-decoration:none; overflow-wrap:anywhere; }
+.topic-index #outline a { padding-inline:8px; font-size:.9rem; font-weight:600; border-radius:6px; }
+#outline [aria-current] { background:var(--soft); color:var(--green); }
+#manual .seguido { padding-bottom:6px; font-size:.86rem; line-height:1.6; color:var(--muted); }
+#manual .seguido a { display:inline; padding:0; }
 .topic-index a:hover, .topic-index a:focus-visible { text-decoration:underline; text-underline-offset:3px; color:var(--green); }
 .topic-index :focus-visible { outline-offset:-2px; }
-#manual a { text-wrap:pretty; }
+#manual a { text-wrap:pretty; font-weight:500; }
 @media screen and (min-width:701px) and (min-height:681px) {
   .notes .controls { gap:6px; }
-  #topic-index a { padding-block:4px; }
+  #outline { padding-block:4px; }
+  .topic-index #outline a { padding-block:5px; }
+  .junto #topic-index #outline a { padding-block:2px; line-height:1.3; }
   #manual a { padding-block:3px; }
 }
 .notes .fragment h4 { scroll-margin-top:2rem; }
@@ -189,7 +199,7 @@ main#contenido-principal:focus { outline:none; }
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
 <header>
   <div class="masthead">
-    <h1>Apuntes de <em style="color:#f1ce96">filosofía</em></h1>
+    <h1>Apuntes de Hª <em style="color:#f1ce96">filosofía</em></h1>
     <nav class="nav-links" aria-label="Navegación"><a class="action" href="apuntes.html" aria-current="page">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>
@@ -352,12 +362,19 @@ function renderManual() {
   manual.hidden = !chapters.length;
   if (manual.dataset.topic === String(topic)) return;
   manual.dataset.topic = String(topic);
-  const few = chapters.length <= 3;
-  manual.open = few;
-  // Con muchos capítulos no caben los dos desplegables: al abrir uno se cierra el otro.
-  for (const block of [byId('topic-index'), manual]) block.name = few ? '' : 'lateral';
   manual.querySelector('summary').textContent = 'Ampliación (' + chapters.length + ')';
-  manual.querySelector('nav').replaceChildren(...chapters.map(([title, url]) => resourceLink(title, url)));
+  // Las listas largas van seguidas, separadas por puntos.
+  const long = chapters.length > 3;
+  const nav = manual.querySelector('nav');
+  nav.className = long ? 'seguido' : '';
+  nav.replaceChildren(...chapters.flatMap(([title, url], i) => {
+    if (!long) return [resourceLink(title, url)];
+    const item = element('span');
+    const anchor = element('a', title, 'test-link');
+    anchor.href = url;
+    item.append(anchor, i < chapters.length - 1 ? ' ·' : '');
+    return [item, ' '];
+  }));
   manual.scrollTop = 0;
 }
 
@@ -429,6 +446,36 @@ function renderList(searching) {
 
 const compact = matchMedia('(max-width:700px)');
 const topicIndex = byId('topic-index');
+// Común a Apuntes, las unidades de 1.º y el manual.
+// Apartado que se está leyendo: el último cuyo título ha pasado del tercio superior.
+function apartadoActivo(apartados){
+ let i=0;
+ apartados.forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ // Los últimos apartados pueden no llegar arriba: al final de la página cuenta el elegido en el índice o el último.
+ if(scrollY>0&&scrollY+innerHeight>=document.documentElement.scrollHeight-2){
+  const elegido=apartados.findIndex(s=>'#'+s.id===decodeURIComponent(location.hash));
+  const y=elegido<0?-1:apartados[elegido].getBoundingClientRect().top;
+  i=y>=0&&y<innerHeight?elegido:apartados.length-1;
+ }
+ return i;
+}
+// El índice y la lista de enlaces están abiertos a la vez si caben; si no, al abrir uno se cierra el otro.
+function ajustarLateral(indice,lista,cabe,movil){
+ const columna=indice.closest('aside');
+ const revisar=(abierto,otro)=>{
+  columna.classList.remove('junto');
+  if(movil.matches||cabe())return;
+  if(abierto.open&&otro.open)otro.open=false;
+  // Último recurso: juntar las líneas del índice.
+  columna.classList.toggle('junto',!cabe());
+ };
+ indice.addEventListener('toggle',()=>revisar(indice,lista));
+ lista.addEventListener('toggle',()=>revisar(lista,indice));
+ addEventListener('resize',()=>revisar(indice,lista));
+ return(reabrir=true)=>{if(reabrir)indice.open=lista.open=!movil.matches;revisar(indice,lista)};
+}
+const openSidebar = ajustarLateral(topicIndex, byId('manual'),
+  () => [topicIndex, byId('manual')].every(block => block.scrollHeight <= block.clientHeight + 1), compact);
 compact.addEventListener('change', () => { topicIndex.open = !compact.matches; });
 
 function buildOutline(body) {
@@ -436,7 +483,6 @@ function buildOutline(body) {
   if (outline.dataset.topic === String(topic)) return;
   outline.dataset.topic = String(topic);
   outline.replaceChildren();
-  topicIndex.open = !compact.matches;
   for (const heading of body.querySelectorAll('h3')) {
     const item = element('a');
     item.append(...Array.from(heading.childNodes, child => child.cloneNode(true)));
@@ -445,6 +491,15 @@ function buildOutline(body) {
   }
   topicIndex.scrollTop = 0;
 }
+
+function markSection() {
+  const headings = [...reader.querySelectorAll('.fragment h3')];
+  if (!headings.length || reader.hidden) return;
+  const current = apartadoActivo(headings);
+  [...byId('outline').children].forEach((item, i) =>
+    i === current ? item.setAttribute('aria-current', 'location') : item.removeAttribute('aria-current'));
+}
+if (notes) for (const type of ['scroll', 'resize', 'hashchange']) addEventListener(type, markSection, {passive:true});
 
 function renderTopicLinks() {
   const position = topicsWithContent.indexOf(topic);
@@ -530,6 +585,13 @@ function render() {
   renderTopics();
   renderList(searching);
   renderReader();
+  if (notes) {
+    const state = topic + '|' + searching;
+    openSidebar(topicIndex.dataset.state !== state);
+    topicIndex.dataset.state = state;
+    if (searching) byId('manual').open = false;
+    markSection();
+  }
 }
 
 // Cada intento conserva el índice original de las opciones al barajarlas.

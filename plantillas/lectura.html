@@ -6,12 +6,8 @@
 {{FAVICON}}
 <style>
 {{ESTILOS_BASE}}
-.masthead strong:has(span:empty){font-size:clamp(1.85rem,5vw,2.85rem)}
-body:has(.capitulos) .masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-.masthead strong span:empty,#resumen:not(:target),#resumen:target~section{display:none}
+#resumen:not(:target),#resumen:target~section{display:none}
 #resumen h2:not(:first-child){margin-top:30px}
-.masthead strong{font:normal clamp(1.55rem,2.6vw,2.35rem)/1.15 Georgia,serif;letter-spacing:-.025em}
-.masthead strong span{display:block;font:600 .76rem/1.5 "Segoe UI",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#d5e4d9}
 #progreso{position:fixed;inset:0 auto auto 0;height:4px;width:0;background:#d89948;z-index:5}
 main{max-width:1180px;margin:auto;padding:26px clamp(16px,4vw,48px) 60px}
 a:focus-visible{outline:3px solid #337c65;outline-offset:3px}
@@ -26,6 +22,7 @@ aside a{display:block;padding:7px 10px;border-radius:6px;color:var(--green);text
 aside a:hover,aside [aria-current]{background:var(--soft)}
 .recursos{border-top:1px solid var(--line);padding-top:10px}
 .recursos a{padding-block:5px;font-size:.94rem;font-weight:600}
+.esquemas .recursos a{padding-inline:0;text-decoration:underline;text-decoration-color:#8ba89c;text-underline-offset:4px;font-size:var(--small)}
 .recursos a[aria-disabled]{color:var(--muted);font-weight:400;cursor:default;background:none}
 .recursos #notas:not(:empty){padding:2px 10px 6px;font-size:.84rem;line-height:1.55;color:var(--muted)}
 .enlace{display:inline;padding:4px 0;border:0;background:none;color:var(--green);font:500 .875rem/1.5 "Segoe UI",sans-serif;text-decoration:underline;text-decoration-color:#8ba89c;text-underline-offset:4px;cursor:pointer}
@@ -60,7 +57,6 @@ section:last-child{border:0}
 h2{font-size:1.8rem;margin:0 0 18px}
 h3{font-size:1.32rem;color:var(--green);margin:30px 0 12px}
 figure{margin:0}
-body:has(.esquemas) .masthead strong span{color:#f1ce96;font-size:.78rem;letter-spacing:.12em;margin-bottom:6px}
 main:has(.esquemas){max-width:none;padding:clamp(20px,3vw,46px) clamp(18px,4vw,60px)}
 .layout.esquemas{grid-template-columns:clamp(215px,22vw,280px) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
 #pestanas a{font-weight:600;padding:5px 0}
@@ -89,37 +85,32 @@ figure iframe{display:block;width:100%;height:clamp(520px,calc(100dvh - 270px),1
 .capitulos li{display:grid;grid-template-columns:2.2rem 1fr;break-inside:avoid;padding:6px 0;line-height:1.45;color:var(--muted)}
 .capitulos a{color:var(--green);text-underline-offset:4px;text-decoration-color:#98a99e}
 .capitulos a:hover{text-decoration-color:currentColor}
-@media screen and (min-width:761px){
- main:has(.capitulos){max-width:1440px;padding:16px clamp(18px,4vw,60px) 40px}
- main:has(.capitulos) h1{margin:0 0 16px}
- .layout:has(.capitulos){grid-template-columns:clamp(210px,19vw,260px) minmax(0,1fr);gap:3%}
- section:has(.capitulos){margin-bottom:22px;padding-bottom:12px}
- section:has(.capitulos) h2{margin-bottom:10px}
-}
 @media(max-width:960px){.capitulos{columns:1}}
 @media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;margin-bottom:28px;padding-bottom:4px;border-bottom:1px solid var(--line)}aside nav,.recursos{margin-bottom:14px}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}main{padding:0}h2,h3{break-after:avoid}body{background:white}}
 {{PIZARRA_CSS}}</style></head>
 <body><div id="progreso"></div>
-<header><div class="masthead"><strong><span>{{ROTULO}}</span>{{SECCION}}</strong><nav class="nav-links" aria-label="Navegación">{{NAV}}</nav>{{BOTON_PIZARRA}}</div></header>{{RUTA_PIZARRA}}
+<header><div class="masthead"><strong>{{ROTULO}}{{SECCION}}</strong><nav class="nav-links" aria-label="Navegación">{{NAV}}</nav>{{BOTON_PIZARRA}}</div></header>{{RUTA_PIZARRA}}
 <main>
 {{CUERPO}}
 </main>
 <script>
+{{LATERAL_JS}}
 const enlaces=[...document.querySelectorAll('#indice a')],apartados=[...document.querySelectorAll('article>section')];
 function actualizar(){
  if(!apartados.length)return;
  const enlaceResumen=document.querySelector('a[href="#resumen"]');
  const resumenActivo=location.hash==='#resumen';
  if(enlaceResumen)resumenActivo?enlaceResumen.setAttribute('aria-current','location'):enlaceResumen.removeAttribute('aria-current');
- let i=0;
- apartados.forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ const i=apartadoActivo(apartados);
  enlaces.forEach((a,j)=>!resumenActivo&&j===i?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
  document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
 }
 addEventListener('hashchange',actualizar);
 addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+const temarios=document.querySelectorAll('aside .temario'),lateral=document.querySelector('aside');
+if(temarios.length>1)ajustarLateral(temarios[0],temarios[1],()=>lateral.scrollHeight<=lateral.clientHeight+1,matchMedia('(max-width:760px)'))();
 let cerrados=[];
-addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('article details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
 {{PIZARRA_JS}}</script></body></html>

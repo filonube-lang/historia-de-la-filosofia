@@ -16,7 +16,6 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 [hidden] { display:none !important; }
 h1, h2, h3, p { margin:0; }
 h1, h2, .fragment { font-family:Georgia,serif; }
-h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
 h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 .action:disabled { text-decoration:none; opacity:.45; cursor:default; }
@@ -60,7 +59,7 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 .notes .reader > h2 { overflow-wrap:anywhere; font-size:clamp(1.9rem,3.2vw,2.85rem); letter-spacing:-.03em; line-height:1.12; text-wrap:pretty; }
 .notes .fragment { margin-top:1.5em; }
 .notes .fragment h3 {
-  margin:1.75em 0 .55em; color:#205344; font:normal 1.4em/1.22 Georgia,serif;
+  margin:1.75em 0 .55em; color:var(--green); font:normal 1.4em/1.22 Georgia,serif;
   letter-spacing:-.02em; text-wrap:balance; scroll-margin-top:2rem; break-after:avoid;
 }
 .notes .fragment h3:first-child { margin-top:0; }
@@ -71,12 +70,18 @@ select { padding:8px 9px; font-size:var(--small); font-weight:550; }
 .topic-index { border-top:1px solid var(--line); min-height:44px; overflow:auto; scrollbar-width:thin; scroll-padding-top:44px; }
 .topic-index summary { position:sticky; top:0; background:var(--paper); cursor:pointer; padding:10px 0; color:var(--green); font-size:.9rem; font-weight:650; }
 .topic-index a { display:block; padding:5px 6px 5px 0; font-size:.86rem; line-height:1.4; text-decoration:none; overflow-wrap:anywhere; }
+.topic-index #outline a { padding-inline:8px; font-size:.9rem; font-weight:600; border-radius:6px; }
+#outline [aria-current] { background:var(--soft); color:var(--green); }
+#manual .seguido { padding-bottom:6px; font-size:.86rem; line-height:1.6; color:var(--muted); }
+#manual .seguido a { display:inline; padding:0; }
 .topic-index a:hover, .topic-index a:focus-visible { text-decoration:underline; text-underline-offset:3px; color:var(--green); }
 .topic-index :focus-visible { outline-offset:-2px; }
-#manual a { text-wrap:pretty; }
+#manual a { text-wrap:pretty; font-weight:500; }
 @media screen and (min-width:701px) and (min-height:681px) {
   .notes .controls { gap:6px; }
-  #topic-index a { padding-block:4px; }
+  #outline { padding-block:4px; }
+  .topic-index #outline a { padding-block:5px; }
+  .junto #topic-index #outline a { padding-block:2px; line-height:1.3; }
   #manual a { padding-block:3px; }
 }
 .notes .fragment h4 { scroll-margin-top:2rem; }
@@ -232,12 +237,19 @@ function renderManual() {
   manual.hidden = !chapters.length;
   if (manual.dataset.topic === String(topic)) return;
   manual.dataset.topic = String(topic);
-  const few = chapters.length <= 3;
-  manual.open = few;
-  // Con muchos capítulos no caben los dos desplegables: al abrir uno se cierra el otro.
-  for (const block of [byId('topic-index'), manual]) block.name = few ? '' : 'lateral';
   manual.querySelector('summary').textContent = 'Ampliación (' + chapters.length + ')';
-  manual.querySelector('nav').replaceChildren(...chapters.map(([title, url]) => resourceLink(title, url)));
+  // Las listas largas van seguidas, separadas por puntos.
+  const long = chapters.length > 3;
+  const nav = manual.querySelector('nav');
+  nav.className = long ? 'seguido' : '';
+  nav.replaceChildren(...chapters.flatMap(([title, url], i) => {
+    if (!long) return [resourceLink(title, url)];
+    const item = element('span');
+    const anchor = element('a', title, 'test-link');
+    anchor.href = url;
+    item.append(anchor, i < chapters.length - 1 ? ' ·' : '');
+    return [item, ' '];
+  }));
   manual.scrollTop = 0;
 }
 
@@ -309,6 +321,9 @@ function renderList(searching) {
 
 const compact = matchMedia('(max-width:700px)');
 const topicIndex = byId('topic-index');
+{{LATERAL_JS}}
+const openSidebar = ajustarLateral(topicIndex, byId('manual'),
+  () => [topicIndex, byId('manual')].every(block => block.scrollHeight <= block.clientHeight + 1), compact);
 compact.addEventListener('change', () => { topicIndex.open = !compact.matches; });
 
 function buildOutline(body) {
@@ -316,7 +331,6 @@ function buildOutline(body) {
   if (outline.dataset.topic === String(topic)) return;
   outline.dataset.topic = String(topic);
   outline.replaceChildren();
-  topicIndex.open = !compact.matches;
   for (const heading of body.querySelectorAll('h3')) {
     const item = element('a');
     item.append(...Array.from(heading.childNodes, child => child.cloneNode(true)));
@@ -325,6 +339,15 @@ function buildOutline(body) {
   }
   topicIndex.scrollTop = 0;
 }
+
+function markSection() {
+  const headings = [...reader.querySelectorAll('.fragment h3')];
+  if (!headings.length || reader.hidden) return;
+  const current = apartadoActivo(headings);
+  [...byId('outline').children].forEach((item, i) =>
+    i === current ? item.setAttribute('aria-current', 'location') : item.removeAttribute('aria-current'));
+}
+if (notes) for (const type of ['scroll', 'resize', 'hashchange']) addEventListener(type, markSection, {passive:true});
 
 function renderTopicLinks() {
   const position = topicsWithContent.indexOf(topic);
@@ -410,6 +433,13 @@ function render() {
   renderTopics();
   renderList(searching);
   renderReader();
+  if (notes) {
+    const state = topic + '|' + searching;
+    openSidebar(topicIndex.dataset.state !== state);
+    topicIndex.dataset.state = state;
+    if (searching) byId('manual').open = false;
+    markSection();
+  }
 }
 
 // Cada intento conserva el índice original de las opciones al barajarlas.

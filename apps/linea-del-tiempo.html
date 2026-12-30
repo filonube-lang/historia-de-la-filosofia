@@ -18,8 +18,13 @@ a { color:inherit; }
 header { background:#17372e; color:#f8faf2; }
 .masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
 .nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
-header .nav-links a.action { padding-inline:0; white-space:nowrap; }
-header .nav-links [aria-current="page"] { color:#f1ce96; font-weight:600; }
+/* Título y antetítulo iguales en todas las barras; con antetítulo, la barra no crece. */
+.masthead :is(h1,strong) { font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif; letter-spacing:-.04em; }
+.masthead:has(.topic) { padding-block:12.5px; }
+.masthead :is(h1,strong):has(.topic) { font-size:clamp(1.55rem,2.6vw,2.35rem); line-height:1.15; letter-spacing:-.025em; }
+.masthead .topic { display:block; font:650 .78rem/1.5 "Segoe UI",sans-serif; text-transform:uppercase; letter-spacing:.12em; color:#f1ce96; margin-bottom:6px; }
+header .nav-links a.action { padding-inline:0; white-space:nowrap; font-size:var(--small); }
+header .nav-links [aria-current] { color:#f1ce96; font-weight:600; }
 header .nav-links .guia { color:#f1ce96; }
 @media (max-width:680px) {
   header .masthead { gap:6px; padding-block:14px; }
@@ -32,7 +37,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 
 body{margin:0}button,input{font:inherit;color:inherit}button{background:none;border:none;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #bc622f;outline-offset:3px}
 h1,h2,h3,p{margin:0}h1,h2,h3,.name{font-family:Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-.035em}
-h1{font-size:clamp(29px,3vw,48px)}h2{font-size:clamp(30px,3vw,46px)}.k{color:#f3cc8e;font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin-bottom:5px}
+h2{font-size:clamp(30px,3vw,46px)}.k{color:#f3cc8e;font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin-bottom:5px}
 main{width:min(93%,1580px);margin:26px auto 36px}.row,.tools,.links,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.row{justify-content:space-between}.tools{gap:8px}.sub{color:var(--muted);font-size:15px;margin-top:8px}
 .tabs{display:flex;background:#e8ede5;padding:4px;border-radius:8px}.tabs button,.links a{padding:9px 16px;font-weight:600;font-size:15px;border-radius:6px;color:var(--green)}.tabs [aria-pressed=true],.links a:first-child{background:#215542;color:white}.tools input{width:182px;background:var(--white);border:1px solid #bccbbf;border-radius:7px;padding:11px 12px;font-size:15px}
 .sheet{margin-top:22px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:15px 2% 13px}.legend{justify-content:center;gap:10px 24px;font-size:14px;color:#40584f}.legend span:before{content:'';display:inline-block;width:11px;height:11px;border-radius:100%;margin-right:7px;background:var(--c)}
@@ -175,7 +180,7 @@ main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
-<header><div class="masthead"><div><div class="k">Esquemas · Historia de la Filosofía</div><h1>Línea del tiempo</h1></div><nav class="nav-links"><a class="action guia" href="esquemas.html#tema-1">Esquemas · T1</a>
+<header><div class="masthead"><h1><span class="topic">Esquemas · Historia de la Filosofía</span>Línea del tiempo</h1><nav class="nav-links"><a class="action guia" href="esquemas.html#tema-1">Esquemas · T1</a>
       <a class="action" href="apuntes.html">Apuntes</a>
       <a class="action" href="comentario-texto-pau.html">Comentario</a>
       <a class="action" href="vocabulario-filosofia-pau.html">Vocabulario</a>

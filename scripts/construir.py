@@ -404,7 +404,9 @@ def navegacion(destino, prefijo=""):
     if destino == "linea-del-tiempo.html":
         enlaces.append(f'<a class="action guia" href="{prefijo}esquemas.html#tema-1">Esquemas · T1</a>')
     for ruta, nombre in secciones:
-        atributo = ' aria-current="page"' if ruta == destino else ''
+        # Los vídeos y los esquemas pertenecen a Apuntes.
+        seccion = "apuntes.html" if destino in ("videos.html", "esquemas.html") else None
+        atributo = ' aria-current="page"' if ruta == destino else ' aria-current="true"' if ruta == seccion else ''
         enlaces.append(f'<a class="action" href="{prefijo}{ruta}"{atributo}>{nombre}</a>')
     if destino == "index.html":
         enlaces.append('<a class="action" href="index.html" aria-current="page">← Inicio</a>')
@@ -439,10 +441,13 @@ def leer_plantilla(nombre):
         texto = insertar_pizarra(texto, "{{NUMERO}}. {{TITULO}}", seccion=("manual.html", "Manual"))
     if "{{LECTURA_CSS}}" in texto:
         texto = texto.replace("{{TITULO_MANUAL_JS}}", leer(carpeta / "titulo-manual.js").strip())
+        for marca, archivo in (("UNIDAD_CSS", "unidad.css"), ("PORTADILLA_CSS", "portadilla.css"), ("BUSCADOR_CSS", "buscador-manual.css"), ("BUSCADOR_JS", "buscador-manual.js")):
+            texto = texto.replace("{{" + marca + "}}", leer(carpeta / archivo).strip())
         texto = texto.replace("{{LECTURA_CSS}}", leer(carpeta / "lectura-manual.css").strip())
         texto = texto.replace("{{LECTURA_JS}}", leer(carpeta / "lectura-manual.js").strip())
     if "{{ESTILOS_MANUAL}}" in texto:
         texto = texto.replace("{{ESTILOS_MANUAL}}", leer(carpeta / "pie-manual.css").strip())
+    texto = texto.replace("{{LATERAL_JS}}", leer(carpeta / "lateral.js").strip())
     return texto.replace("{{ESTILOS_BASE}}", leer(carpeta / "base.css").strip())
 
 
@@ -460,7 +465,7 @@ def escribir_app(plantilla, destino, datos, extra=None):
     texto = texto.replace("{{NAV}}", navegacion(destino))
     if plantilla == "banco.html":
         texto = insertar_pizarra(texto, "" if destino == "apuntes.html" else None, seccion=("apuntes.html", "Apuntes"))
-        texto = texto.replace("{{CABECERA}}", titulo_cabecera(extra["TITULO"]))
+        texto = texto.replace("{{CABECERA}}", titulo_cabecera(extra.get("CABECERA", extra["TITULO"])))
     if plantilla in ("comentario-texto-pau.html", "vocabulario-filosofia-pau.html"):
         primero = destino.startswith("problemas-")
         comentario = plantilla.startswith("comentario")
@@ -545,12 +550,12 @@ def enlazar_unidades(unidades, publicados):
 
 def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo, estilos="", ruta_unidad=None):
     """Página de lectura con índice lateral. La usan Problemas filosóficos y el manual."""
-    nav = navegacion(destino) if enlaces is None else "".join(f'<a class="action" href="{h}"' + (' aria-current="page"' if h == destino else "")
+    nav = navegacion(destino) if enlaces is None else "".join(f'<a class="action" href="{h}"' + (' aria-current="true"' if t == "Apuntes" else "")
                   + f">{t}</a>" for h, t in enlaces)
     texto = insertar_pizarra(leer_plantilla("lectura.html"), ruta_unidad, "problemas.html")
     descripcion = ("Índice del manual de Historia de la Filosofía, por épocas y autores." if destino == "manual.html" else
                    f"{titulo.partition(' · ')[0]}. Materiales de Filosofía para 1.º de Bachillerato.")
-    for marca, valor in {"TITULO": html.escape(titulo), "DESCRIPCION": html.escape(descripcion), "ROTULO": rotulo, "SECCION": seccion, "NAV": nav,
+    for marca, valor in {"TITULO": html.escape(titulo), "DESCRIPCION": html.escape(descripcion), "ROTULO": f'<span class="topic">{rotulo}</span>' if rotulo else "", "SECCION": seccion, "NAV": nav,
                          "CUERPO": cuerpo}.items():
         texto = texto.replace("{{" + marca + "}}", valor)
     if estilos:
@@ -622,7 +627,7 @@ def escribir_manual(epocas):
                      '<p id="estado" role="status"></p></div>\n</aside>\n<article>\n<div id="resultados" hidden></div>\n'
                      + "\n".join(secciones) + "\n</article></div>\n<script>\n"
                      + leer(RAIZ / "plantillas" / "buscador-manual.js") + "</script>",
-                     leer(RAIZ / "plantillas" / "buscador-manual.css"))
+                     leer(RAIZ / "plantillas" / "buscador-manual.css") + leer(RAIZ / "plantillas" / "indice-manual.css"))
     guardar(RAIZ / "apps" / "manual-buscador.js", buscador.datos(epocas, CONTENIDO, ANCLAS))
 
 
@@ -711,8 +716,20 @@ def escribir_portada_problemas(unidades):
     guardar(RAIZ / "apps" / "problemas.html", portada.replace("{{UNIDADES}}", "\n".join(tarjetas)))
 
 
+def portadilla_unidad(u):
+    """Cabecera de la unidad con el dibujo y los colores de su tarjeta en la portada de 1.º."""
+    portada = leer(RAIZ / "plantillas" / "problemas.html")
+    n = u["n"] if u["n"] <= 6 else 1
+    dibujo = re.search(rf'<g id="unidad-{n:02d}">(.*?)</g>', portada, re.S)[1].strip()
+    colores = re.search(rf'\.unidades li{"" if n == 1 else rf":nth-child\({n}\)"} \{{ (--fondo:[^}}]+?) \}}', portada)[1]
+    return (f'<div class="hero" style="{colores}"><div class="retratos"><span>'
+            f'<svg class="dibujo" viewBox="0 0 72 64" aria-hidden="true">{dibujo}</svg></span></div>'
+            f'<div><small>Unidad {u["n"]}</small><h1>{html.escape(u["nombre"])}</h1>'
+            f'<span class="fechas">{html.escape(u["descripcion"])}</span></div></div>\n')
+
+
 def escribir_problemas(unidades, tests, mapas, presentaciones):
-    estilos = leer(RAIZ / "plantillas" / "unidad.css") + leer(RAIZ / "plantillas" / "pie-manual.css")
+    estilos = leer(RAIZ / "plantillas" / "unidad.css") + leer(RAIZ / "plantillas" / "portadilla.css") + leer(RAIZ / "plantillas" / "pie-manual.css")
     publicadas = [(u["n"], u["nombre"], f'problemas-{u["n"]:02d}') for u in unidades if u["apartados"]]
     pies = manual_capitulos.pies_lectura(publicadas, "Unidades de Problemas filosóficos")
 
@@ -723,7 +740,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
             busqueda.append([unidad["n"], unidad["nombre"], k, titulo, texto])
     guardar(RAIZ / "apps" / "problemas-buscador.js",
             "const apartadosPrimero = " + json.dumps(busqueda, ensure_ascii=False) + ";\n"
-            + leer(RAIZ / "plantillas" / "buscador-unidad.js"))
+            + leer(RAIZ / "plantillas" / "titulo-manual.js") + leer(RAIZ / "plantillas" / "buscador-unidad.js"))
 
     def pagina(destino, titulo, cuerpo, rotulo="", seccion="Problemas de filosofía", css=""):
         unidad = re.match(r"problemas-(\d+)", destino)
@@ -783,10 +800,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
             + 'Test de autoevaluación →</a><div id="notas"></div>'
             '</div>')
         capitulos = u["manual"]
-        enlaces_manual = (f'<details class="temario" id="manual"{" open" if len(capitulos) <= 3 else ""}>'
-            f'<summary>Ampliación ({len(capitulos)})</summary><nav aria-label="Ampliación">'
-            + "".join(f'<a href="{h}">{html.escape(t)} →</a>' for t, h in capitulos)
-            + '</nav></details>') if capitulos else ""
+        enlaces_manual = manual_capitulos.desplegable("Ampliación", capitulos)
         resumen = ""
         if general or resumenes:
             parrafos = "\n".join(f'<p>{con_formato(p.strip())}</p>' for p in general.splitlines() if p.strip()) if general else "".join(
@@ -812,7 +826,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                '<input id="buscar" type="search" placeholder="Unidad, autor o palabra clave">'
                '<div role="status" id="cuenta"></div><div id="resultados"></div></div>'
                '</aside><script defer src="problemas-buscador.js"></script><article>'
-               f'<p class="unidad">Unidad {u["n"]}</p><h1>{html.escape(u["nombre"])}</h1>'
+               + portadilla_unidad(u)
                + resumen + "\n".join(secciones) + f"\n</article>{quiz}</div>" + pies.get(clave, ""), css=estilos)
 
 
@@ -1213,7 +1227,8 @@ def main():
         **enlaces,
         "noteTitles": titulos,
     }, {
-        "TITULO": "Apuntes de filosofía",
+        "TITULO": "Apuntes de Historia de la filosofía",
+        "CABECERA": "Apuntes de Hª filosofía",
         "PLACEHOLDER": "Tema, autor o palabra clave",
     }) and ok
     generar_presentaciones(presentaciones)

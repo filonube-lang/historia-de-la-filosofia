@@ -1,0 +1,14 @@
+/* Página principal del manual: conserva su diseño propio, con letra más grande que el lateral de los capítulos. */
+.buscador{padding:0 10px}
+.buscador label{display:block;margin-bottom:6px;font-weight:600;color:var(--muted)}
+.buscador input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--white);color:var(--ink);font:1rem/1.4 "Segoe UI",sans-serif}
+.buscador p{margin-top:8px}
+.buscando #indice [aria-current]{background:none}
+@media screen and (min-width:761px){
+ main{max-width:1440px;padding:16px clamp(18px,4vw,60px) 40px}
+ main h1{margin:0 0 16px}
+ .layout{grid-template-columns:clamp(210px,19vw,260px) minmax(0,1fr);gap:3%}
+ section{margin-bottom:22px;padding-bottom:12px}
+ section h2{margin-bottom:10px}
+}
+@media(max-width:760px){.buscador{margin-bottom:18px}}

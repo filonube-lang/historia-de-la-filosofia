@@ -35,4 +35,3 @@ campo.addEventListener('keydown', e => {
   if (e.key === 'Enter') lista.firstElementChild?.click();
 });
 addEventListener('pageshow', buscarUnidad);
-if (matchMedia('(max-width:760px)').matches) document.querySelector('.temario').open = false;

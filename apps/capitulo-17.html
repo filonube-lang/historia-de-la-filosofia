@@ -23,8 +23,13 @@ a { color:inherit; }
 header { background:#17372e; color:#f8faf2; }
 .masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
 .nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
-header .nav-links a.action { padding-inline:0; white-space:nowrap; }
-header .nav-links [aria-current="page"] { color:#f1ce96; font-weight:600; }
+/* Título y antetítulo iguales en todas las barras; con antetítulo, la barra no crece. */
+.masthead :is(h1,strong) { font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif; letter-spacing:-.04em; }
+.masthead:has(.topic) { padding-block:12.5px; }
+.masthead :is(h1,strong):has(.topic) { font-size:clamp(1.55rem,2.6vw,2.35rem); line-height:1.15; letter-spacing:-.025em; }
+.masthead .topic { display:block; font:650 .78rem/1.5 "Segoe UI",sans-serif; text-transform:uppercase; letter-spacing:.12em; color:#f1ce96; margin-bottom:6px; }
+header .nav-links a.action { padding-inline:0; white-space:nowrap; font-size:var(--small); }
+header .nav-links [aria-current] { color:#f1ce96; font-weight:600; }
 header .nav-links .guia { color:#f1ce96; }
 @media (max-width:680px) {
   header .masthead { gap:6px; padding-block:14px; }
@@ -41,54 +46,114 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 .pie-manual a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
-.masthead strong{font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif;letter-spacing:-.04em}
-main{max-width:1120px;margin:auto;padding:20px clamp(16px,4vw,48px)}
-small,aside a,summary{font:600 .88rem/1.5 "Segoe UI",sans-serif;color:var(--green)}
-.fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
-.hero{display:flex;align-items:center;gap:5%;padding:28px 5%;margin:18px 0 32px;background:linear-gradient(112deg,#e1ebe0,#f6eedb);border-radius:18px}
-.retratos{flex:0 0 min(24%,186px);display:flex;align-items:center}
-.retratos:has(span+span){flex-basis:32%}
-.retratos span{display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
-.retratos span+span{margin-left:-7%}
-.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
-.retratos span{grid-template:100% / 100%}
-small{letter-spacing:.09em;text-transform:uppercase}
-.hero>div:last-child{min-width:0}
-h1{font:normal clamp(3rem,5.2vw,4.5rem)/1.16 Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
-.estado{color:var(--muted)}
-#progreso{position:fixed;inset:0 auto auto 0;height:4px;background:#d89948;z-index:5}
-h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16}
-.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%}
-aside{position:sticky;top:20px;align-self:start;max-height:92vh;overflow:auto}
-aside a{display:block;text-decoration:none;padding:8px 10px;border-radius:6px}
-aside a:hover,aside [aria-current],.word{background:var(--soft)}
-.word{margin-top:12px}.word:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #337c65;outline-offset:3px}
+#progreso{position:fixed;inset:0 auto auto 0;height:4px;width:0;background:#d89948;z-index:5}
+/* Capítulos del manual. El lateral y el texto comparten unidad.css con 1.º. */
+.layout{display:grid}
+aside{position:sticky;top:20px;align-self:start;max-height:94vh;overflow:auto;font-size:.9rem}
+aside a{display:block;border-radius:6px;color:var(--green);text-decoration:none}
 article{font:1rem/1.72 Georgia,serif;min-width:0}
-section{scroll-margin:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
-h2{font-size:1.9rem;margin:6px 0 18px}
-h3{font-size:1.4rem;margin:28px 0 12px;color:var(--green)}
+article p{margin:0}
+.recursos{border-top:1px solid var(--line)}
+.recursos a{font-weight:600}
+h1{font-weight:400;letter-spacing:-.03em}
+section{scroll-margin-top:20px}
 #lectura ul{padding:0 0 0 .6em;margin:.6em 0}
 li{margin:6px 0 6px 16px}
 .verde{padding:16px 22px;margin:16px 0;border-radius:12px;background:var(--soft);print-color-adjust:exact}
 .verde>:first-child{margin-top:0}.verde>:last-child{margin-bottom:0}
 #lectura .verde ul{padding-left:0}
 article mark{padding:0 .15em;border-radius:3px;background:#d0e2cd;color:inherit;print-color-adjust:exact}
-summary{cursor:pointer}
-details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
-#indice{margin-bottom:20px}
-@media(max-width:760px){aside #indice~small{display:block;margin:0 0 2px 10px;font-size:.78rem}}
-@media screen and (min-width:761px){
- main{max-width:1440px;padding:16px clamp(32px,calc(12vw - 80px),90px)}
- .hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
- .retratos:has(span+span):not(:has(span:nth-child(3))){flex-basis:min(30%,272px)}
- .hero>div:last-child{flex:1;text-align:left}
- .hero{min-height:182px;padding:18px 4%;margin:12px 0 22px;gap:4%}
- .layout{grid-template-columns:clamp(210px,22vw,310px) minmax(0,1fr);gap:clamp(24px,3vw,44px)}
- article{max-width:840px}
- .retratos{flex-basis:min(22%,146px)}
- .retratos:has(span+span){flex-basis:min(30%,310px)}
+summary{cursor:pointer;color:var(--green);font:600 .88rem/1.5 "Segoe UI",sans-serif}
+details{padding:16px 22px;border-radius:12px;background:#f4ecd9}
+details p{margin:12px 0 0}
+[hidden]{display:none!important}
+main{max-width:none;padding:clamp(18px,3vw,48px) clamp(14px,3vw,44px) 50px}
+.layout{grid-template-columns:clamp(215px,22vw,280px) minmax(0,1fr);gap:clamp(15px,2.5vw,32px)}
+article{padding:12px clamp(4px,2vw,28px)}
+article h1{font-size:clamp(1.9rem,3.2vw,2.85rem);line-height:1.12;overflow-wrap:anywhere;text-wrap:pretty;margin:0 0 24px}
+article section{border:0;padding:0;margin:0 0 2.45em}
+article h2{color:var(--green);font:normal 1.4em/1.22 Georgia,serif;letter-spacing:-.02em;margin:0 0 .55em}
+article p{margin-bottom:.55em}
+article details{margin:1.2em 0 0}
+article h3{font:bold 1rem/1.72 Georgia,serif;margin:1.4em 0 .5em}
+aside{min-width:0;scrollbar-width:thin;padding:5px;margin:-5px}
+aside label{display:block;font-weight:650;font-size:.875rem}
+aside select,aside input{width:100%;font:inherit;color:inherit;padding:9px 10px;background:var(--white);border:1px solid #9faf9f;border-radius:5px;margin:4px 0 12px}
+aside select{padding:8px 9px;font-size:var(--small);font-weight:550}
+aside input{font-size:1rem}
+.temario{margin:0;padding:0;border-top:1px solid var(--line);border-radius:0;background:none}
+.temario summary{padding:10px 0;font-size:.9rem;font-weight:650}
+#indice{margin-bottom:12px}
+#indice a,#manual a{padding:5px 0;font-size:.86rem;line-height:1.4}
+#indice a{padding-inline:8px;font-size:.9rem;font-weight:600;color:var(--ink)}
+#indice [aria-current]{background:var(--soft);color:var(--green)}
+#manual a{font-weight:500}
+#manual a:hover{background:none}
+#indice a:hover{background:none}
+#indice a[aria-current]:hover{background:var(--soft)}
+#indice a:hover,#manual a:hover,aside #resultados a:hover{text-decoration:underline}
+.recursos{padding:6px 0 14px}
+.recursos a{padding:5px 0;font-size:.94rem}
+.recursos a:hover,.recursos [aria-current]{background:none;text-decoration:underline;text-underline-offset:3px}
+.temario nav{padding:4px 0}
+#indice a{padding-block:6px}
+/* Las listas largas van seguidas para que el lateral quepa sin barra de desplazamiento. */
+#manual .seguido{padding-bottom:4px;font-size:.86rem;line-height:1.7;color:var(--muted)}
+#manual .seguido a{display:inline;padding:0}
+#cuenta{color:var(--muted)}
+aside #resultados a{border-top:1px solid var(--line);padding:9px 0;font-weight:600;overflow-wrap:anywhere}
+aside #resultados span{display:block;font-weight:400;color:var(--ink)}
+@media(max-width:760px){
+ aside{margin:0 0 12px;padding:4px 4px 0}
+ aside #resultados{max-height:42vh;overflow:auto}
 }
-@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{width:112px}.retratos:has(span+span){width:200px}h1{font-size:clamp(1.7rem,8vw,2.6rem)}.layout{display:block}aside{position:static;max-height:none;margin-bottom:22px}aside small{display:none}#indice{display:flex;overflow:auto;white-space:nowrap}aside> a{display:inline-block;font-size:.84rem;margin:0}}
+@media print{main,article{padding:0}}
+@media screen and (min-width:761px) and (max-height:800px){
+ /* En pantallas bajas se juntan las líneas para evitar la barra del lateral. */
+ #manual a,.recursos a{padding-block:2px}
+ #indice a{padding-block:4.5px;font-size:.86rem}
+ .temario summary{padding:6px 0}
+ .recursos{padding:4px 0 8px}
+ #indice{margin-bottom:6px}
+ aside select,aside input{margin-bottom:8px}
+ #manual .seguido{line-height:1.55}
+}
+@media screen and (min-width:761px) and (max-height:700px){aside{top:10px}}
+/* Solo si el índice no cabe ni con la otra lista cerrada (lo decide lateral.js). */
+@media screen and (min-width:761px){.junto #indice a{padding-block:1px;line-height:1.3}}
+/* Portadilla del manual y de las unidades de 1.º: solo encima del texto, nunca del lateral. */
+.hero{display:flex;align-items:center;gap:4%;min-height:182px;padding:18px 4%;margin:0 0 28px;background:linear-gradient(112deg,var(--fondo,#e1ebe0),#f6eedb);border-radius:18px}
+.hero>div:last-child{flex:1;min-width:0}
+.hero h1{font-size:clamp(2rem,4.4vw,3.125rem);line-height:1.1;margin:4px 0;text-wrap:balance}
+.hero small{font:600 .88rem/1.5 "Segoe UI",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green)}
+.fechas{display:block;color:var(--green);font:500 .92rem/1.35 "Segoe UI",sans-serif}
+.retratos{flex:0 0 min(22%,146px);display:flex;align-items:center}
+.retratos:has(span+span){flex-basis:min(30%,310px)}
+.retratos span{display:grid;grid-template:100% / 100%;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px #fff9;background:white;font:italic clamp(2rem,4vw,4rem) Georgia;color:var(--green)}
+.retratos span+span{margin-left:-7%}
+.retratos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;justify-self:start;align-self:start}
+/* Dibujo de la unidad, el mismo de su tarjeta en la portada de 1.º. */
+.retratos .dibujo{width:66%;fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}
+.dibujo .disco{fill:var(--acento);stroke:none}
+.dibujo .tinta{fill:var(--ink);stroke:none}
+@media(max-width:760px){.hero{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.retratos{flex-basis:auto;width:112px}.retratos:has(span+span){width:200px}.hero h1{font-size:clamp(1.7rem,8vw,2.6rem)}}
+.estado{color:var(--muted)}
+.buscador input:focus-visible{outline:3px solid #337c65;outline-offset:2px}
+.buscador p{min-height:1.5em;margin:0;color:var(--muted);padding:0;font-size:.84rem;font-weight:400}
+.buscando article>:not(#resultados),.buscando .pie-manual{display:none}
+#resultados h2{margin-bottom:10px}
+#resultados ol{list-style:none;margin:0;padding:0}
+#resultados li{border-top:1px solid var(--line)}
+#resultados li a{display:block;padding:14px 10px;color:var(--ink);text-decoration:none}
+#resultados li a:hover{background:var(--soft)}
+#resultados small{display:block;font:600 .8rem/1.5 "Segoe UI",sans-serif;color:var(--muted)}
+#resultados b{display:block;margin:1px 0 4px;font-weight:400;font-size:1.18rem;line-height:1.3;color:var(--green);text-decoration:underline;text-decoration-color:#98a99e;text-underline-offset:4px}
+#resultados li span{display:block;line-height:1.6}
+#resultados mark{padding:0 .1em;border-radius:3px;background:#f3dfb0;color:inherit}
+#resultados .enlace{margin:12px 10px}
+@media(max-width:760px){.buscador p:empty{display:none}}
+@media(max-width:760px){.layout{display:block}aside{position:static;max-height:none;border-bottom:1px solid var(--line)}}
 @media print{header,aside,#progreso{display:none}.layout{display:block}}
 @media screen {
   body:not(.projecting) main { padding-top:12px; }
@@ -163,8 +228,13 @@ main#contenido-principal:focus { outline:none; }
 </div>
 
 <main id="contenido-principal" tabindex="-1">
+<div class="layout"><aside>
+<label for="selector">Capítulo</label><select id="selector"><optgroup label="I. Filosofía antigua"><option value="capitulo-01.html">1. El nacimiento de la filosofía</option><option value="capitulo-02.html">2. Los presocráticos</option><option value="capitulo-03.html">3. Los sofistas</option><option value="capitulo-04.html">4. Sócrates</option><option value="platon.html">5. Platón</option><option value="aristoteles.html">6. Aristóteles</option><option value="capitulo-07.html">7. Las escuelas helenísticas</option><option value="capitulo-08.html">8. El neoplatonismo y la ciencia de Alejandría</option></optgroup><optgroup label="II. Filosofía medieval"><option value="capitulo-09.html">9. El cristianismo y la filosofía griega</option><option value="agustin.html">10. Agustín de Hipona</option><option value="capitulo-11.html">11. La filosofía cristiana entre los siglos V y XII</option><option value="capitulo-12.html">12. La filosofía islámica y judía</option><option value="tomas-de-aquino.html">13. Tomás de Aquino</option><option value="capitulo-14.html">14. Buenaventura, Llull y Duns Escoto</option><option value="capitulo-15.html">15. Guillermo de Ockham</option></optgroup><optgroup label="III. Filosofía moderna"><option value="capitulo-16.html">16. Renacimiento, humanismo y Reforma</option><option value="capitulo-17.html" selected>17. Maquiavelo</option><option value="capitulo-18.html">18. La revolución científica</option><option value="descartes.html">19. Descartes</option><option value="capitulo-20.html">20. Spinoza</option><option value="capitulo-21.html">21. Leibniz</option><option value="capitulo-22.html">22. Hobbes</option><option value="capitulo-23.html">23. Locke</option><option value="capitulo-24.html">24. Berkeley</option><option value="hume.html">25. Hume</option><option value="capitulo-26.html">26. La Ilustración</option><option value="rousseau.html">27. Rousseau</option><option value="capitulo-28.html">28. Las filósofas modernas y los derechos de las mujeres</option><option value="mary-wollstonecraft.html">29. Mary Wollstonecraft</option><option value="kant.html">30. Kant</option></optgroup><optgroup label="IV. Filosofía contemporánea"><option value="capitulo-31.html">31. El siglo XIX y el idealismo alemán</option><option value="capitulo-32.html">32. Hegel</option><option value="capitulo-33.html">33. El utilitarismo</option><option value="capitulo-34.html">34. Comte y el positivismo</option><option value="capitulo-35.html">35. Schopenhauer y Kierkegaard</option><option value="karl-marx.html">36. Karl Marx</option><option value="nietzsche.html">37. Nietzsche</option><option value="capitulo-38.html">38. Freud y la sospecha</option><option value="capitulo-39.html">39. El siglo XX</option><option value="capitulo-40.html">40. Vida, historia y acción</option><option value="capitulo-41.html">41. Husserl y la fenomenología</option><option value="capitulo-42.html">42. Heidegger</option><option value="capitulo-43.html">43. El existencialismo: Sartre y Camus</option><option value="simone-de-beauvoir.html">44. Simone de Beauvoir</option><option value="capitulo-45.html">45. El feminismo contemporáneo</option><option value="capitulo-46.html">46. Unamuno y Zubiri</option><option value="capitulo-47.html">47. Ortega y Gasset</option><option value="capitulo-48.html">48. María Zambrano</option><option value="capitulo-49.html">49. El origen de la filosofía analítica</option><option value="capitulo-50.html">50. Wittgenstein</option><option value="capitulo-51.html">51. La filosofía de la ciencia</option><option value="capitulo-52.html">52. El lenguaje y la mente</option><option value="capitulo-53.html">53. La Escuela de Fráncfort</option><option value="capitulo-54.html">54. Hannah Arendt</option><option value="capitulo-55.html">55. Simone Weil</option><option value="capitulo-56.html">56. Habermas y la ética del diálogo</option><option value="capitulo-57.html">57. Justicia y ética contemporáneas</option><option value="capitulo-58.html">58. La hermenéutica</option><option value="capitulo-59.html">59. Foucault y el estructuralismo</option><option value="capitulo-60.html">60. La posmodernidad</option><option value="capitulo-61.html">61. La filosofía en el siglo XXI</option></optgroup></select>
+<details class="temario" open><summary>Índice del capítulo</summary><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1. Biografía y obras</a><a href="#apartado-1">2. La política como es</a><a href="#apartado-2">3. El príncipe y la moral</a><a href="#apartado-3">4. <em>Virtù</em> y fortuna</a><a href="#apartado-4">5. La república</a><a href="#apartado-5">6. La Escuela de Salamanca</a><a href="#apartado-6">7. Valoración e influencia</a></nav></details><div class="recursos"><a href="word/capitulo-17.docx" download>Descargar capítulo 17 en Word ↓</a></div>
+<div class="buscador" role="search" hidden><label for="buscar">Buscar en el manual</label><input id="buscar" type="search" placeholder="Concepto, autor u obra" autocomplete="off" spellcheck="false"><p id="estado" role="status"></p></div>
+</aside><article id="lectura"><div id="resultados" hidden></div>
 <div class="hero"><div class="retratos"><span><img src="../contenido/linea-del-tiempo/retratos/maquiavelo.webp" alt="Nicolás Maquiavelo"></span></div><div><small>Capítulo 17 · III. Filosofía moderna</small><h1>Maquiavelo</h1><span class="fechas">1469–1527</span></div></div>
-<div class="layout"><aside><small>En esta página</small><nav id="indice" aria-label="Índice del capítulo"><a href="#apartado-0">1 · Biografía y obras</a><a href="#apartado-1">2 · La política como es</a><a href="#apartado-2">3 · El príncipe y la moral</a><a href="#apartado-3">4 · <em>Virtù</em> y fortuna</a><a href="#apartado-4">5 · La república</a><a href="#apartado-5">6 · La Escuela de Salamanca</a><a href="#apartado-6">7 · Valoración e influencia</a></nav><a class="word" href="word/capitulo-17.docx" download>Descargar en Word ↓</a></aside><article id="lectura"><section id="apartado-0"><h2>1. Biografía y obras</h2>
+<section id="apartado-0"><h2>1. Biografía y obras</h2>
 <p><strong>Nicolás Maquiavelo</strong> nació en Florencia en 1469. Italia estaba dividida entonces en pequeños Estados que competían entre sí, y Francia y España aprovechaban esa debilidad para intervenir en ella. Florencia había sido gobernada durante décadas por los Médici, una familia de banqueros, hasta que fueron expulsados en 1494 y se restauró la república.</p>
 <p>Al servicio de esa república trabajó Maquiavelo desde 1498, como secretario y diplomático. Viajó a las cortes de Francia, del emperador y del papa, y conoció a César Borgia, que intentaba formar un Estado propio en el centro de Italia. Estas misiones le permitieron observar de cerca cómo se gana y cómo se pierde el poder.</p>
 <p>En 1512 los Médici recuperaron Florencia con la ayuda de tropas españolas. Maquiavelo perdió su cargo, fue acusado de participar en una conspiración y sufrió cárcel y tortura. Después se retiró a su casa de campo, donde escribió sus obras más importantes. Murió en 1527, sin haber recuperado la posición que había tenido.</p>
@@ -210,7 +280,8 @@ main#contenido-principal:focus { outline:none; }
 <p>Su pensamiento tiene límites. Si se admite que la necesidad justifica el engaño o la violencia, es fácil que el gobernante llame necesidad a su propio interés, y Maquiavelo no ofrece un criterio seguro para distinguirlos. Se le puede objetar también que describir cómo actúan los políticos no basta para saber cómo deben actuar. Kant defenderá, por ejemplo, que la política debe respetar siempre la moral.</p>
 <p>Al separar el poder de la religión, Maquiavelo dejó abierta una pregunta que ocuparía a los filósofos posteriores. Si el gobernante no recibe su autoridad de Dios, hay que explicar por qué debemos obedecerlo. Hobbes, Locke y Rousseau responderán con la teoría del contrato social. Antes, la nueva ciencia aplicaría a la naturaleza una exigencia parecida, la de atender a los hechos por encima de la autoridad.</p>
 <details><summary>Valoración e influencia</summary><p>Maquiavelo inició el estudio moderno de la política al separarla de la moral y de la religión. Su realismo ayuda a entender el poder, pero deja sin resolver cómo limitarlo y qué lo hace legítimo.</p></details>
-</section></article></div>
+</section>
+</article></div>
 <nav class="pie-manual" aria-label="Capítulos del manual"><a rel="prev" href="capitulo-16.html"><span>← Anterior</span>16. Renacimiento, humanismo y Reforma</a><a rel="next" href="capitulo-18.html"><span>Siguiente →</span>18. La revolución científica</a></nav>
 </main>
 <script>
@@ -233,24 +304,168 @@ function ajustarTituloManual(){
 ajustarTituloManual();
 window.addEventListener('resize',ajustarTituloManual);
 document.fonts.ready.then(ajustarTituloManual);
-const indice=document.querySelector('#indice'), lectura=document.querySelector('#lectura');
-if(lectura){
-function actualizar(){
+const selector=document.querySelector('#selector');
+selector.addEventListener('change',()=>location.assign(selector.value));
+addEventListener('pageshow',()=>selector.selectedIndex=[...selector.options].findIndex(o=>o.defaultSelected));
+// Común a Apuntes, las unidades de 1.º y el manual.
+// Apartado que se está leyendo: el último cuyo título ha pasado del tercio superior.
+function apartadoActivo(apartados){
  let i=0;
- Array.from(lectura.children).forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
- const a=indice.children[i];
- if(!a.hasAttribute('aria-current')){
-  indice.querySelector('[aria-current]')?.removeAttribute('aria-current');
-  a.setAttribute('aria-current','location');
-  indice.scrollLeft=a.offsetLeft-indice.offsetLeft;
+ apartados.forEach((s,j)=>{if(s.getBoundingClientRect().top<innerHeight*.28)i=j});
+ // Los últimos apartados pueden no llegar arriba: al final de la página cuenta el elegido en el índice o el último.
+ if(scrollY>0&&scrollY+innerHeight>=document.documentElement.scrollHeight-2){
+  const elegido=apartados.findIndex(s=>'#'+s.id===decodeURIComponent(location.hash));
+  const y=elegido<0?-1:apartados[elegido].getBoundingClientRect().top;
+  i=y>=0&&y<innerHeight?elegido:apartados.length-1;
  }
+ return i;
+}
+// El índice y la lista de enlaces están abiertos a la vez si caben; si no, al abrir uno se cierra el otro.
+function ajustarLateral(indice,lista,cabe,movil){
+ const columna=indice.closest('aside');
+ const revisar=(abierto,otro)=>{
+  columna.classList.remove('junto');
+  if(movil.matches||cabe())return;
+  if(abierto.open&&otro.open)otro.open=false;
+  // Último recurso: juntar las líneas del índice.
+  columna.classList.toggle('junto',!cabe());
+ };
+ indice.addEventListener('toggle',()=>revisar(indice,lista));
+ lista.addEventListener('toggle',()=>revisar(lista,indice));
+ addEventListener('resize',()=>revisar(indice,lista));
+ return(reabrir=true)=>{if(reabrir)indice.open=lista.open=!movil.matches;revisar(indice,lista)};
+}
+const enlaces=[...document.querySelectorAll('#indice a')],apartados=[...document.querySelectorAll('article>section')];
+const temarios=document.querySelectorAll('aside .temario'),lateral=document.querySelector('aside'),movil=matchMedia('(max-width:760px)');
+if(temarios.length>1)ajustarLateral(temarios[0],temarios[1],()=>lateral.scrollHeight<=lateral.clientHeight+1,movil)();
+else if(movil.matches&&temarios.length)temarios[0].open=false;
+function actualizar(){
+ const i=apartadoActivo(apartados);
+ enlaces.forEach((a,j)=>j===i?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
  document.querySelector('#progreso').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%';
 }
-addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
+addEventListener('hashchange',actualizar);addEventListener('scroll',actualizar,{passive:true});addEventListener('resize',actualizar);actualizar();
 let cerrados=[];
-addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)});
+addEventListener('beforeprint',()=>{cerrados=[...document.querySelectorAll('article details:not([open])')];cerrados.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
+(()=>{
+const caja=document.querySelector('.buscador'),campo=document.querySelector('#buscar'),estado=document.querySelector('#estado'),zona=document.querySelector('#resultados');
+const TANDA=20;
+let datos=null,cargando=false,espera;
+caja.hidden=false;
+// Conserva la longitud del texto para poder resaltar sobre el original.
+// La ñ se guarda como «_» para que «año» no encuentre «anomalía».
+const llano=t=>t.replace(/ñ/gi,'_').replace(/[^\x00-\x7f]/g,c=>c.normalize('NFD')[0]).toLowerCase();
+const VACIAS=new Set('a al con de del e el en la las lo los o por que se su un una y'.split(' '));
+const nodo=(etiqueta,texto='')=>{const e=document.createElement(etiqueta);e.textContent=texto;return e};
+const escapar=t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+// Cada palabra se busca desde su comienzo: «ética» no encuentra «estética».
+const patron=(t,entera)=>new RegExp((/^\w/.test(t)?'\\b':'')+escapar(t)+(entera?'(?!\\w)':''));
+function cargar(){
+ if(datos||cargando)return;
+ cargando=true;
+ const s=document.createElement('script');
+ s.src='manual-buscador.js';
+ s.onload=()=>{
+  datos=window.TEXTO_MANUAL.map(([n,titulo,archivo,apartados])=>({n,titulo,archivo,llano:llano(titulo),apartados:apartados.map(([ancla,nombre,subtitulos,negritas,texto])=>
+   ({ancla,nombre,texto,titulos:llano([nombre,...subtitulos].join('\n')),negritas:llano(negritas.join('\n')),llano:llano(texto)}))}));
+  buscar();
+ };
+ s.onerror=()=>{cargando=false;s.remove();if(campo.value.trim())estado.textContent='No se ha podido cargar el buscador. Vuelve a intentarlo.'};
+ document.head.append(s);
 }
+function fragmento(texto,plano,{frase,entera,palabras}){
+ const lineas=plano.split('\n'),originales=texto.split('\n');
+ let mejor=0,puntos=-1;
+ lineas.forEach((l,i)=>{const p=(frase.test(l)?10:0)+(entera.test(l)?5:0)+palabras.filter(r=>r.test(l)).length;if(p>puntos){puntos=p;mejor=i}});
+ const l=lineas[mejor],o=originales[mejor];
+ const donde=(l.match(entera)||l.match(frase)||palabras.map(r=>l.match(r)).find(Boolean)||{index:0}).index;
+ let a=Math.max(0,donde-70),b=Math.min(o.length,a+210);
+ if(a)a=o.indexOf(' ',a)+1;
+ if(b<o.length)b=Math.max(donde+1,o.lastIndexOf(' ',b));
+ return [o.slice(a,b),a>0,b<o.length];
+}
+function resaltar(padre,texto,palabras){
+ const plano=llano(texto),tramos=[];
+ for(const r of palabras)for(const m of plano.matchAll(new RegExp(r.source,'g'))){
+  let fin=m.index+m[0].length;
+  while(/\w/.test(plano[fin]||''))fin++;
+  tramos.push([m.index,fin]);
+ }
+ tramos.sort((x,y)=>x[0]-y[0]);
+ let i=0;
+ for(const [a,b] of tramos){if(a<i)continue;padre.append(texto.slice(i,a),nodo('mark',texto.slice(a,b)));i=b}
+ padre.append(texto.slice(i));
+}
+function encontrar(consulta){
+ const utiles=consulta.split(' ').filter(p=>!VACIAS.has(p));
+ const frase=patron(consulta),entera=patron(consulta,true),palabras=utiles.map(p=>patron(p)),todas=t=>palabras.every(r=>r.test(t));
+ const salida=[];
+ for(const c of datos){
+  const delCapitulo=todas(c.llano);
+  if(delCapitulo)salida.push({c,puntos:1000,texto:c.apartados[0].texto.split('\n')[0]});
+  for(const s of c.apartados){
+   const enTitulo=todas(s.titulos);
+   // Si el capítulo ya aparece por su título, no se repiten todos sus apartados.
+   if(delCapitulo&&!enTitulo)continue;
+   if(!todas(c.llano+'\n'+s.titulos+'\n'+s.llano)||!palabras.some(r=>r.test(s.titulos+'\n'+s.llano)))continue;
+   const veces=[...s.llano.matchAll(new RegExp(frase.source,'g'))].length;
+   const puntos=(enTitulo?400:0)+(s.negritas.split('\n').some(todas)?200:0)+(veces?100:0)+(entera.test(s.llano)?60:0)
+    +(palabras.some(r=>r.test(c.llano))?80:0)+(s.llano.split('\n').some(todas)?40:0)+Math.min(veces,20);
+   salida.push({c,s,puntos});
+  }
+ }
+ salida.sort((x,y)=>y.puntos-x.puntos||x.c.n-y.c.n);
+ return {salida,frase,entera,palabras};
+}
+function pintar(r){
+ const {salida,palabras}=r;
+ const lista=nodo('ol'),mas=nodo('button','Ver más resultados');
+ mas.type='button';mas.className='enlace';
+ let puestos=0;
+ const tanda=()=>{
+  const nuevos=salida.slice(puestos,puestos+TANDA).map(({c,s,texto})=>{
+   const li=nodo('li'),a=nodo('a'),linea=nodo('span'),b=nodo('b');
+   a.href=c.archivo+'.html'+(s?'#'+s.ancla:'');
+   const [trozo,antes,despues]=s?fragmento(s.texto,s.llano,r):fragmento(texto,llano(texto),r);
+   if(antes)linea.append('… ');
+   resaltar(linea,trozo,palabras);
+   if(despues)linea.append(' …');
+   resaltar(b,s?s.nombre:c.titulo,palabras);
+   a.append(nodo('small',s?c.n+' · '+c.titulo:'Capítulo '+c.n),b,linea);
+   li.append(a);return li;
+  });
+  lista.append(...nuevos);puestos+=nuevos.length;
+  mas.hidden=puestos>=salida.length;
+  return nuevos;
+ };
+ mas.onclick=()=>tanda()[0].firstChild.focus();
+ tanda();
+ zona.replaceChildren(nodo('h2','Resultados'),lista,mas);
+}
+function buscar(){
+ const consulta=llano(campo.value.normalize('NFC')).replace(/[«»"“”()¿?¡!.,;:]/g,' ').trim().replace(/\s+/g,' ');
+ history.replaceState({...history.state,buscar:campo.value},'');
+ const activa=consulta.length>1&&consulta.split(' ').some(p=>!VACIAS.has(p));
+ document.body.classList.toggle('buscando',activa&&!!datos);
+ zona.hidden=!activa||!datos;
+ if(document.querySelector('article').getBoundingClientRect().top<0)scrollTo(0,0);
+ if(!activa){zona.replaceChildren();estado.textContent='';dispatchEvent(new Event('scroll'));return}
+ if(!datos){estado.textContent='Cargando…';cargar();return}
+ const r=encontrar(consulta),n=r.salida.length,k=new Set(r.salida.map(x=>x.c.n)).size;
+ estado.textContent=n?`${n} ${n===1?'resultado':'resultados'} en ${k} ${k===1?'capítulo':'capítulos'}`:'No hay resultados. Prueba con otra palabra.';
+ if(n)pintar(r);else zona.replaceChildren(nodo('h2','Sin resultados'));
+}
+campo.addEventListener('focus',cargar);
+campo.addEventListener('input',()=>{clearTimeout(espera);espera=setTimeout(buscar,120)});
+campo.addEventListener('keydown',e=>{if(e.key==='Escape'&&campo.value){e.preventDefault();campo.value='';buscar()}});
+const salir=()=>{if(campo.value){campo.value='';buscar()}};
+document.querySelector('#indice').addEventListener('click',salir);
+// Un resultado del capítulo abierto no recarga la página: hay que cerrar la búsqueda.
+zona.addEventListener('click',e=>{if(e.target.closest('a')?.pathname===location.pathname)salir()});
+// Al volver de un capítulo se recupera la búsqueda.
+if(history.state?.buscar){campo.value=history.state.buscar;buscar()}
+})();
 (() => {
   const byId = id => document.getElementById(id);
   const reader = document.querySelector('article');

@@ -25,8 +25,13 @@ a { color:inherit; }
 header { background:#17372e; color:#f8faf2; }
 .masthead { padding:20px clamp(18px,4vw,60px); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
 .nav-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 clamp(12px,1.4vw,24px); }
-header .nav-links a.action { padding-inline:0; white-space:nowrap; }
-header .nav-links [aria-current="page"] { color:#f1ce96; font-weight:600; }
+/* Título y antetítulo iguales en todas las barras; con antetítulo, la barra no crece. */
+.masthead :is(h1,strong) { font:normal clamp(1.9rem,4vw,3rem)/1.06 Georgia,serif; letter-spacing:-.04em; }
+.masthead:has(.topic) { padding-block:12.5px; }
+.masthead :is(h1,strong):has(.topic) { font-size:clamp(1.55rem,2.6vw,2.35rem); line-height:1.15; letter-spacing:-.025em; }
+.masthead .topic { display:block; font:650 .78rem/1.5 "Segoe UI",sans-serif; text-transform:uppercase; letter-spacing:.12em; color:#f1ce96; margin-bottom:6px; }
+header .nav-links a.action { padding-inline:0; white-space:nowrap; font-size:var(--small); }
+header .nav-links [aria-current] { color:#f1ce96; font-weight:600; }
 header .nav-links .guia { color:#f1ce96; }
 @media (max-width:680px) {
   header .masthead { gap:6px; padding-block:14px; }
@@ -42,7 +47,6 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 [hidden] { display:none !important; }
 h1, h2, h3, p { margin:0; }
 h1, h2, .fragment { font-family:Georgia,serif; }
-h1 { font-size:clamp(1.9rem,4vw,3rem); font-weight:normal; letter-spacing:-.04em; line-height:1.06; }
 h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 main { width:min(940px,94%); margin:24px auto 64px; }
