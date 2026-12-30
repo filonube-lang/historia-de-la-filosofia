@@ -148,7 +148,7 @@ A quien se niegue a cumplir la voluntad general se le «obligará a ser libre» 
 
 ### La conciencia
 
-La razón no basta para obrar bien. En _Emilio_, un sacerdote saboyano explica que nos ayuda a conocer el bien, pero que es la **conciencia**, un sentimiento innato, la que nos lleva a amarlo. Con este valor concedido al sentimiento, Rousseau se aleja de otros ilustrados y anticipa el Romanticismo.
+La razón no basta para obrar bien. En _Emilio_, un vicario saboyano explica que nos ayuda a conocer el bien, pero que es la **conciencia**, un sentimiento innato, la que nos lleva a amarlo. Con este valor concedido al sentimiento, Rousseau se aleja de otros ilustrados y anticipa el Romanticismo.
 
 El mismo personaje defiende una **religión natural**, que se apoya en la conciencia y en el orden del mundo y no necesita milagros ni autoridades. Esta parte del libro fue la que más escandalizó. En _El contrato social_ añade una **religión civil**, con unas pocas creencias que favorecen la convivencia, como la existencia de Dios, la vida futura y el respeto a las leyes. Prohíbe la intolerancia, pero permite expulsar a quien no acepte esas creencias (IV, 8).
 

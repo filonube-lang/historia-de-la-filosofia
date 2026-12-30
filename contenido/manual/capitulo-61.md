@@ -42,7 +42,7 @@ El **cambio climático** y la desaparición de especies han obligado a revisar l
 
 - **La responsabilidad con el futuro.** El alemán **Hans Jonas** propuso en 1979 un nuevo imperativo: debemos actuar de tal manera que los efectos de nuestra acción permitan que siga habiendo una vida humana auténtica en la Tierra. Kant pensó en las personas presentes, y Jonas incluye a las que aún no han nacido.
 
-- **La consideración de los animales.** El australiano **Peter Singer** continúa a Bentham, y sostiene que el sufrimiento de un animal cuenta moralmente. Llama **especismo** al desprecio de sus intereses solo porque no pertenecen a nuestra especie.
+- **La consideración de los animales.** El australiano **Peter Singer** continúa a Bentham, y sostiene que el sufrimiento de un animal cuenta moralmente. Difundió el término **especismo**, creado por Richard Ryder, para nombrar el desprecio de sus intereses solo porque no pertenecen a nuestra especie.
 
 - **El valor de la naturaleza.** La **ecología profunda** considera que los ríos, los bosques y las especies tienen un valor propio, con independencia de su utilidad.
 

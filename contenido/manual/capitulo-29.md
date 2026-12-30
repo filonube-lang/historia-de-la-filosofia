@@ -144,7 +144,7 @@ La comparación con otros autores ayuda a situarla:
 
 - **Kant.** Definió la Ilustración como la salida de la minoría de edad, y negó a las mujeres la ciudadanía activa. Wollstonecraft exige que nadie quede fuera de ese ideal.
 
-- **Olympe de Gouges.** En su _Declaración de los derechos de la mujer y de la ciudadana_, de 1791, reclama ante todo derechos políticos. Wollstonecraft insiste más en la educación que permite ejercerlos.
+- **Olympe de Gouges.** En su _Declaración de los Derechos de la Mujer y de la Ciudadana_, de 1791, reclama ante todo derechos políticos. Wollstonecraft insiste más en la educación que permite ejercerlos.
 
 - **Simone de Beauvoir.** Sostendrá también que la feminidad se aprende, y ampliará el análisis al trabajo, a los mitos y al conjunto de la situación de las mujeres.
 

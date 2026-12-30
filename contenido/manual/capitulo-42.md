@@ -14,7 +14,7 @@ Sus obras principales son las siguientes:
 
 - **_La pregunta por la técnica_** (1954). Reflexiona sobre el sentido de la técnica moderna.
 
-Suelen distinguirse dos etapas en su obra. En la primera llega al ser a través del ser humano. A partir de los años treinta se produce un giro, y lo busca en el lenguaje, el arte y la historia.
+Suelen distinguirse dos etapas en su obra. En la primera intenta llegar al ser a través del ser humano. A partir de los años treinta se produce un giro, y lo busca en el lenguaje, el arte y la historia.
 
 > Heidegger fue discípulo de Husserl y maestro de filósofos muy importantes. Su obra principal es _Ser y tiempo_. En 1933 se afilió al partido nazi y fue rector en Friburgo, un hecho que acompaña a cualquier valoración de su pensamiento.
 

@@ -52,7 +52,7 @@ El **deseo** se ha entendido, desde Platón hasta Freud, como la falta de algo. 
 
 El italiano **Gianni Vattimo** (1936-2023), traductor de Gadamer, llamó **pensamiento débil** a su propuesta. Los pensamientos fuertes afirmaban poseer un fundamento absoluto, y a menudo lo impusieron por la violencia. Después de Nietzsche y de Heidegger ya no se puede mantener esa pretensión.
 
-No considera esta pérdida como una desgracia, porque para él el **nihilismo** es una oportunidad. Sin verdades absolutas, dice, resulta más fácil la tolerancia. La verdad pasa a ser algo que construimos en el diálogo. Vattimo, que era católico y militante de izquierdas, vio incluso un parecido con el cristianismo, en el que Dios renuncia a su poder y se hace débil por amor.
+No considera esta pérdida como una desgracia, porque para él el **nihilismo** es una oportunidad. Sin verdades absolutas, dice, resulta más fácil la tolerancia. La verdad pasa a ser algo que construimos en el diálogo. Vattimo, militante de izquierdas que volvió en su madurez a una fe cristiana muy personal, vio incluso un parecido con el cristianismo, en el que Dios renuncia a su poder y se hace débil por amor.
 
 > Vattimo defiende un pensamiento débil, que renuncia a los fundamentos absolutos. La pérdida de las verdades definitivas es para él una ocasión de reducir la violencia y favorecer la tolerancia.
 

@@ -34,7 +34,7 @@ Se le relacionó con el estructuralismo, aunque él rechazó la etiqueta. Más q
 
 ## El saber
 
-Foucault llamó **arqueología** a su primer método. Igual que el arqueólogo desentierra las capas del suelo, quiso descubrir las reglas ocultas que determinan lo que en una época se puede pensar y decir. A ese conjunto de condiciones lo llama **episteme**. Los sabios del siglo XVI buscaban semejanzas entre las plantas y los astros, y los del XVII ordenaban las cosas en cuadros y clasificaciones. No es que unos fueran más torpes que otros, sino que pensaban desde epistemes distintas.
+Foucault llamó **arqueología** a su primer método. Igual que el arqueólogo desentierra las capas del suelo, quiso descubrir las reglas ocultas que determinan lo que en una época se puede pensar y decir. A ese conjunto de condiciones lo llama **episteme**. Los sabios del siglo XVI buscaban semejanzas entre las plantas y los astros, y los de los siglos XVII y XVIII ordenaban las cosas en cuadros y clasificaciones. No es que unos fueran más torpes que otros, sino que pensaban desde epistemes distintas.
 
 Entre una y otra no hay un progreso continuo, sino **rupturas**. En esto coincide con lo que Kuhn dice de los paradigmas, aunque Foucault se ocupa sobre todo de las ciencias humanas.
 

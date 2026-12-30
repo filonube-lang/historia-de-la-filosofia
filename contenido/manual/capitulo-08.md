@@ -34,7 +34,7 @@ La medicina también progresó, gracias al estudio directo del cuerpo humano. En
 
 En el siglo III d. C., el Imperio romano sufrió guerras, epidemias y una grave crisis económica. Creció entonces el interés por la religión y por la salvación del alma, y la filosofía que mejor respondió a él, el **neoplatonismo**, nació de una nueva lectura de Platón. Se llama así aunque sus autores se consideraban simplemente platónicos.
 
-**Plotino** nació en Egipto hacia el 204. Estudió once años en Alejandría con Amonio Saccas, y después se unió a una expedición contra Persia porque quería conocer la sabiduría de Oriente. Más tarde abrió en Roma una escuela a la que acudían senadores, mujeres y médicos. Murió en el 270, y su discípulo Porfirio ordenó sus escritos en seis grupos de nueve tratados, las _Enéadas_.
+**Plotino** nació en Egipto hacia el 204 d. C. Estudió once años en Alejandría con Amonio Saccas, y después se unió a una expedición contra Persia porque quería conocer la sabiduría de Oriente. Más tarde abrió en Roma una escuela a la que acudían senadores, mujeres y médicos. Murió en el 270, y su discípulo Porfirio ordenó sus escritos en seis grupos de nueve tratados, las _Enéadas_.
 
 ### El Uno y la emanación
 

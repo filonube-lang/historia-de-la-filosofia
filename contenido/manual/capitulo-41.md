@@ -2,9 +2,9 @@
 
 ## El origen de la fenomenología
 
-**Edmund Husserl** (1859-1938) nació en Moravia, que pertenecía entonces al Imperio austriaco, en una familia judía. Se doctoró en Matemáticas y llegó a la filosofía cuando buscaba un fundamento seguro para esa ciencia. Enseñó en Gotinga y en Friburgo, donde tuvo como ayudante a Heidegger. Tras la llegada de Hitler al poder, lo apartaron de la universidad por su origen. Un religioso belga salvó sus manuscritos, unas cuarenta mil páginas, al llevarlos a Lovaina.
+**Edmund Husserl** (1859-1938) nació en Moravia, que pertenecía entonces al Imperio austriaco, en una familia judía. Se doctoró en Matemáticas y llegó a la filosofía cuando buscaba un fundamento seguro para esa ciencia. Enseñó en Gotinga y en Friburgo, donde tuvo como ayudante a Heidegger, que ocupó su cátedra cuando se jubiló en 1928. Tras la llegada de Hitler al poder, perdió por su origen los derechos que conservaba como profesor. Un religioso belga salvó sus manuscritos, unas cuarenta mil páginas, al llevarlos a Lovaina.
 
-Sus obras más importantes son las **_Investigaciones lógicas_** (1900-1901), las **_Ideas para una fenomenología pura_** (1913) y **_La crisis de las ciencias europeas_** (1936).
+Sus obras más importantes son las **_Investigaciones lógicas_** (1900-1901), las **_Ideas para una fenomenología pura_** (1913) y **_La crisis de las ciencias europeas_**, de la que solo publicó una parte, en 1936.
 
 A comienzos del siglo XX, Husserl veía la filosofía amenazada por dos doctrinas. El **psicologismo** decía que las leyes de la lógica solo describen cómo funciona nuestra mente. Si fuera así, dos y dos podrían dejar de ser cuatro cuando el cerebro cambiara. El historicismo, por su parte, reducía toda verdad a la expresión de una época. Las dos conducen al relativismo, y Husserl quería que la filosofía fuera una **ciencia estricta**.
 

@@ -26,7 +26,7 @@ Petrarca, en el siglo XIV, fue uno de los primeros. Después, Marsilio Ficino tr
 
 ### Pico della Mirandola
 
-**Pico** (1463-1494) reunió novecientas tesis de filosofías y religiones distintas para discutirlas en público en Roma, porque creía que todas contenían una parte de la verdad. El papa prohibió el debate, y solo quedó el discurso que debía abrirlo, titulado más tarde _Sobre la dignidad del hombre_.
+**Pico** (1463-1494) reunió novecientas tesis de filosofías y religiones distintas para discutirlas en público en Roma, porque creía que todas contenían una parte de la verdad. El papa prohibió el debate, pero se conservan las tesis, que ya estaban impresas, y el discurso que debía abrirlo, titulado más tarde _Sobre la dignidad del hombre_.
 
 Según cuenta en él, Dios dio a cada criatura una naturaleza fija, salvo al ser humano, que puede elegir la suya. Es capaz de rebajarse hasta vivir como los animales o de elevarse hasta parecerse a los ángeles. En esa libertad para hacerse a sí mismo está su **dignidad**.
 
@@ -62,7 +62,7 @@ Erasmo y Lutero se enfrentaron por la cuestión del **libre albedrío**, la capa
 
 ### Consecuencias
 
-La Iglesia católica respondió en el Concilio de Trento, que corrigió abusos y fijó su doctrina. Europa quedó dividida, y hubo más de un siglo de guerras de religión. Lutero no pretendía defender la libertad de pensamiento tal como la entendemos hoy, pero al apelar a la conciencia de cada creyente debilitó el valor de la autoridad. La convivencia entre distintas confesiones planteó, además, el problema de la **tolerancia**, que ocuparía a los filósofos del siglo XVII.
+La Iglesia católica respondió en el Concilio de Trento (1545-1563), que corrigió abusos y fijó su doctrina. Europa quedó dividida, y hubo más de un siglo de guerras de religión. Lutero no pretendía defender la libertad de pensamiento tal como la entendemos hoy, pero al apelar a la conciencia de cada creyente debilitó el valor de la autoridad. La convivencia entre distintas confesiones planteó, además, el problema de la **tolerancia**, que ocuparía a los filósofos del siglo XVII.
 
 > Lutero defendió que la salvación depende de la fe y que la _Biblia_ está por encima de la Iglesia. La Reforma dividió Europa, debilitó la autoridad tradicional y llevó a plantear el problema de la tolerancia.
 

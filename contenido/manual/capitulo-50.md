@@ -52,7 +52,7 @@ La **ética** queda también fuera del lenguaje. En una conferencia de 1929, Wit
 
 Esto no significa que la ética carezca de importancia. Aunque la ciencia respondiera a todas sus preguntas, «nuestros problemas vitales ni siquiera se habrían rozado» (_Tractatus_, 6.52). El sentido de la vida, el valor y el hecho mismo de que exista un mundo no se pueden decir, pero se muestran. A eso lo llama **lo místico**.
 
-El propio _Tractatus_ no describe hechos, sino la relación entre el lenguaje y el mundo. Según su criterio, tampoco sus frases tienen sentido. Wittgenstein lo reconoce, y las compara con una escalera que hay que tirar después de haber subido por ella. El libro termina con una advertencia: «De lo que no se puede hablar hay que callar» (_Tractatus_, 7).
+El propio _Tractatus_ no describe hechos, sino la relación entre el lenguaje y el mundo. Según su criterio, también sus frases son sinsentidos. Wittgenstein lo reconoce, y las compara con una escalera que hay que tirar después de haber subido por ella. El libro termina con una advertencia: «De lo que no se puede hablar hay que callar» (_Tractatus_, 7).
 
 > Solo tienen sentido las proposiciones que describen hechos posibles, como las de la ciencia. La metafísica produce sinsentidos. La ética y el sentido de la vida no pueden decirse, aunque para Wittgenstein son lo más importante.
 

@@ -12,7 +12,7 @@ Su filosofía tiene una finalidad religiosa. Berkeley creía que la nueva imagen
 
 Berkeley acepta el punto de partida de Locke, según el cual solo percibimos ideas. Locke suponía, además, que detrás de ellas hay una sustancia material que las causa, pero Berkeley pregunta en qué experiencia se basa esa suposición y responde que en ninguna.
 
-Una cereza es roja, blanda, redonda y dulce. Si le quitamos el color, el tacto, la figura y el sabor, no queda una cereza escondida, sino nada. Las cosas son conjuntos de ideas que se presentan unidas y a las que damos un nombre. Como una idea solo puede existir en una mente, el ser de las cosas consiste en ser percibidas. Lo resume con la fórmula latina **_esse est percipi_**, «ser es ser percibido».
+Una cereza es roja, blanda, redonda y dulce. Si le quitamos el color, la blandura, la figura y el sabor, no queda una cereza escondida, sino nada. Las cosas son conjuntos de ideas que se presentan unidas y a las que damos un nombre. Como una idea solo puede existir en una mente, el ser de las cosas consiste en ser percibidas. Lo resume con la fórmula latina **_esse est percipi_**, «ser es ser percibido».
 
 La doctrina recibe el nombre de **inmaterialismo**, porque niega que exista la materia, y es una forma de **idealismo**, ya que reduce las cosas a ideas. Se apoya en tres argumentos principales:
 

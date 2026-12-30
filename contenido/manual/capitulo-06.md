@@ -188,7 +188,7 @@ Su aportación principal es la teoría del **silogismo**, un razonamiento en el 
 
 - Por tanto, todos los griegos son mortales.
 
-El silogismo garantiza que la conclusión se sigue de las premisas, pero para que haya ciencia las premisas deben ser además verdaderas. Podríamos demostrarlas con otros silogismos, pero no de forma indefinida, y por eso tiene que haber unos **primeros principios** que no se demuestran. Llegamos a ellos por **inducción**, que va de los casos particulares a lo universal, y es la inteligencia (_noûs_) la que los capta.
+El silogismo garantiza que la conclusión se sigue de las premisas, pero para que haya ciencia las premisas deben ser además verdaderas. Podríamos demostrarlas con otros silogismos, pero no de forma indefinida, y por eso tiene que haber unos **primeros principios** que no se demuestran. Llegamos a ellos por **inducción**, que va de los casos particulares a lo universal, y es la inteligencia (_nous_) la que los capta.
 
 El más seguro de todos es el **principio de no contradicción** (_Metafísica_, IV, 3), según el cual una misma cosa no puede tener y no tener la misma propiedad a la vez y en el mismo sentido. No se puede demostrar, porque toda demostración lo da por supuesto. Quien intenta negarlo ya lo utiliza, pues pretende decir una cosa y no la contraria.
 
@@ -286,7 +286,7 @@ Los hábitos que nos hacen virtuosos se forman en una comunidad, con una educaci
 
 El ser humano es por naturaleza un **animal político** (_zôon politikón_), es decir, un ser que vive en una _polis_ (_Política_, I, 2). Algunos sofistas habían sostenido que la ciudad es un simple acuerdo para protegerse. Para Aristóteles es la comunidad en la que se desarrollan plenamente nuestras capacidades, y quien no necesita vivir en ella es una bestia o un dios.
 
-La prueba está en el lenguaje. Otros animales tienen voz para expresar el dolor y el placer, pero solo el ser humano posee **_lógos_**, que significa a la vez palabra y razón. Con él puede hablar con otros de lo conveniente y lo perjudicial, de lo justo y lo injusto.
+La prueba está en el lenguaje. Otros animales tienen voz para expresar el dolor y el placer, pero solo el ser humano posee **_logos_**, que significa a la vez palabra y razón. Con él puede hablar con otros de lo conveniente y lo perjudicial, de lo justo y lo injusto.
 
 La ciudad es el final de un proceso natural. Primero aparece la **familia**, que atiende las necesidades diarias, y de la unión de varias familias surge la **aldea**. La **ciudad** agrupa varias aldeas y es la primera comunidad que se basta a sí misma. Nace para hacer posible la vida, pero existe para vivir bien.
 

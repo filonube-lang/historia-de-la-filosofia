@@ -20,7 +20,7 @@ Esa lógica resultó útil también para la filosofía. El lenguaje corriente oc
 
 **Gottlob Frege** (1848-1925) enseñó matemáticas en la Universidad de Jena, casi sin reconocimiento. En la _Conceptografía_ (1879) creó un lenguaje de símbolos que permitía expresar con exactitud razonamientos que la lógica antigua no podía analizar, por ejemplo los que combinan «todos» y «algún». Se considera el comienzo de la lógica moderna.
 
-Quería demostrar que la aritmética es una parte de la lógica, una tesis que recibe el nombre de **logicismo**. Se oponía con ella a Kant, para quien también la aritmética necesita la intuición, y al psicologismo, que los reducía a hechos de la mente. Un número no es una idea que cada uno tenga en su cabeza. Si lo fuera, habría tantos números dos como personas.
+Quería demostrar que la aritmética es una parte de la lógica, una tesis que recibe el nombre de **logicismo**. Se oponía con ella a Kant, para quien también la aritmética necesita la intuición, y al psicologismo, que reducía los números a hechos de la mente. Un número no es una idea que cada uno tenga en su cabeza. Si lo fuera, habría tantos números dos como personas.
 
 ### Sentido y referencia
 

@@ -30,7 +30,7 @@ Beauvoir se pregunta qué es una mujer, pero antes necesita aclarar qué es un s
 
 ### La existencia y la libertad
 
-Sartre resume el punto de partida en una fórmula, «la existencia precede a la esencia» (_El existencialismo es un humanismo_). Un cuchillo se fabrica según una idea previa y para una finalidad. El ser humano, en cambio, no tiene una naturaleza que fije lo que ha de ser. Primero existe y después se va haciendo mediante sus decisiones, y por eso es siempre un **proyecto** sin terminar.
+Sartre resume el punto de partida en una fórmula, «la existencia precede a la esencia» (_El existencialismo es un humanismo_). Un abrecartas se fabrica según una idea previa y para una finalidad. El ser humano, en cambio, no tiene una naturaleza que fije lo que ha de ser. Primero existe y después se va haciendo mediante sus decisiones, y por eso es siempre un **proyecto** sin terminar.
 
 No podemos dejar de elegir, porque también quien se deja llevar por la costumbre ha decidido hacerlo. Esta libertad produce inquietud, y a menudo intentamos ocultárnosla. La **mala fe** es el engaño por el que una persona se convence a sí misma de que no podía actuar de otra manera.
 
@@ -160,7 +160,7 @@ Lo que se ha construido puede cambiarse, aunque no basta para ello el esfuerzo d
 
 - **Acción colectiva.** Las leyes y las costumbres solo cambian si las mujeres actúan juntas.
 
-En 1949 confiaba en que el socialismo traería la igualdad. Con el tiempo comprobó que no era así, y en 1972 se declaró feminista y defendió una lucha propia de las mujeres. Un año antes había firmado el Manifiesto de las 343, en el que otras tantas mujeres declaraban haber abortado cuando hacerlo era un delito en Francia.
+En 1949 confiaba en que el socialismo traería la igualdad. Con el tiempo comprobó que no era así, y en 1972 se declaró públicamente feminista y defendió una lucha propia de las mujeres. Un año antes había firmado el Manifiesto de las 343, en el que otras tantas mujeres declaraban haber abortado cuando hacerlo era un delito en Francia.
 
 La meta no es que las mujeres dominen a los varones ni que desaparezcan todas las diferencias, sino que unos y otras se reconozcan como sujetos libres, también en el amor, que solo es auténtico entre iguales.
 

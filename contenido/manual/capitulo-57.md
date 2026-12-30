@@ -28,9 +28,9 @@ Según Rawls, esas personas elegirían dos principios, ordenados por su importan
 
 - **Principio de libertad.** Cada uno debe tener las mismas libertades básicas, como la de conciencia, la de expresión y el derecho al voto, y las más amplias posibles.
 
-- **Principio de igualdad.** Las desigualdades económicas solo son justas con dos condiciones. Los puestos deben estar abiertos a todos en **igualdad de oportunidades**, y las diferencias tienen que beneficiar a los menos favorecidos. A esta segunda condición la llama **principio de la diferencia**.
+- **Principio sobre las desigualdades.** Las desigualdades económicas solo son justas con dos condiciones. Los puestos deben estar abiertos a todos en **igualdad de oportunidades**, y las diferencias tienen que beneficiar a los menos favorecidos. A esta segunda condición la llama **principio de la diferencia**.
 
-Un médico puede ganar más que otros trabajadores si eso permite que haya buenos médicos también para los pobres. Rawls lo justifica porque nadie merece haber nacido con más talento o en una familia mejor. El primer principio tiene prioridad, de modo que no se pueden suprimir libertades a cambio de riqueza.
+Un médico puede ganar más que otros trabajadores si eso permite que haya buenos médicos también para los pobres. Rawls lo justifica porque nadie merece haber nacido con más talento o en una familia mejor. El primer principio tiene prioridad, de modo que no se pueden suprimir libertades a cambio de riqueza. Dentro del segundo, la igualdad de oportunidades va antes que el principio de la diferencia.
 
 En _El liberalismo político_ (1993) añadió que, en una sociedad con muchas religiones y filosofías, los ciudadanos pueden coincidir en unos principios de justicia por razones distintas. A ese acuerdo lo llamó **consenso entrecruzado**.
 

@@ -64,7 +64,7 @@ Ese poder nace del **contrato social**. Cada uno acuerda con todos los demás en
 
 Quien recibe el poder es el **soberano**. No firma el contrato, porque el acuerdo se hace entre los individuos, y por ello no puede incumplirlo ni ser acusado de injusticia. Su poder es **absoluto**: hace las leyes, juzga, decide la paz y la guerra, y controla las opiniones y el culto que puedan poner en peligro la paz. No debe dividirse, ya que dos poderes enfrentados llevan otra vez a la guerra. Hobbes prefiere la monarquía, aunque admite que el soberano sea una asamblea.
 
-Este poder tiene, con todo, algunos límites. Nadie puede renunciar a defender su vida, porque la hizo un pacto precisamente para conservarla, de modo que un condenado puede resistirse a quien va a matarlo. La obediencia dura solo mientras el soberano sea capaz de proteger a sus súbditos. Y en todo lo que las leyes no regulan, como los negocios, el oficio o la educación de los hijos, cada uno puede hacer lo que quiera.
+Este poder tiene, con todo, algunos límites. Nadie puede renunciar a defender su vida, porque hizo un pacto precisamente para conservarla, de modo que un condenado puede resistirse a quien va a matarlo. La obediencia dura solo mientras el soberano sea capaz de proteger a sus súbditos. Y en todo lo que las leyes no regulan, como los negocios, el oficio o la educación de los hijos, cada uno puede hacer lo que quiera.
 
 Hobbes sabe que un poder así puede cometer abusos, pero cree que cualquier gobierno es mejor que la guerra civil.
 

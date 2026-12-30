@@ -34,7 +34,7 @@ Kepler creía que Dios había creado el mundo según proporciones matemáticas, 
 
 ## Galileo y el nuevo método
 
-**Galileo Galilei** (1564-1642) nació en Pisa y fue profesor de matemáticas. En 1609 construyó un telescopio mejor que los existentes y lo dirigió hacia el cielo. Vio montañas en la Luna, manchas en el Sol, cuatro satélites alrededor de Júpiter y las fases de Venus. Los astros no eran perfectos ni giraban todos en torno a la Tierra, y la separación entre el cielo y nuestro mundo perdía su fundamento.
+**Galileo Galilei** (1564-1642) nació en Pisa y fue profesor de matemáticas. En 1609 construyó un telescopio mejor que los existentes y lo dirigió hacia el cielo. Durante ese año y los siguientes vio montañas en la Luna, manchas en el Sol, cuatro satélites alrededor de Júpiter y las fases de Venus. Los astros no eran perfectos ni giraban todos en torno a la Tierra, y la separación entre el cielo y nuestro mundo perdía su fundamento.
 
 ### Las matemáticas y la experiencia
 

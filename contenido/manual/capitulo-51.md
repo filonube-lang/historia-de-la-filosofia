@@ -28,7 +28,7 @@ Hay, sin embargo, una diferencia importante entre probar y refutar. Mil observac
 
 ### El falsacionismo
 
-De esta diferencia obtiene Popper su criterio. Una teoría es científica si es **falsable**, es decir, si podemos imaginar un hecho que la desmentiría. Einstein había predicho que la luz de las estrellas se desvía al pasar cerca del Sol, y si en el eclipse de 1919 no se hubiera observado esa desviación, su teoría habría quedado en peligro. El psicoanálisis, en cambio, puede interpretar a su favor cualquier conducta. Lo que parece su fuerza es su debilidad, porque una teoría que no prohíbe nada tampoco dice nada.
+De esta diferencia obtiene Popper su criterio. Una teoría es científica si es **falsable**, es decir, si podemos imaginar un hecho que la desmentiría. Einstein había predicho que la luz de las estrellas se desvía al pasar cerca del Sol, y si en el eclipse de 1919 no se hubiera observado esa desviación, su teoría habría quedado refutada. El psicoanálisis, en cambio, puede interpretar a su favor cualquier conducta. Lo que parece su fuerza es su debilidad, porque una teoría que no prohíbe nada tampoco dice nada.
 
 El método de la ciencia es el de las **conjeturas y refutaciones**. El científico se encuentra con un problema, propone una hipótesis audaz y trata de refutarla con las pruebas más duras. Si no lo consigue, la teoría queda **corroborada**, lo que significa que ha resistido hasta ahora, y no que sea verdadera. Si falla, hay que buscar otra mejor. Nos acercamos así a la verdad mediante la eliminación de errores.
 

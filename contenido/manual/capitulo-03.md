@@ -38,7 +38,7 @@ Los nobles creían que la _areté_, la virtud o excelencia, se heredaba con la s
 
 Como viajaban mucho, los sofistas observaron que cada ciudad tenía normas diferentes. Eso los llevó a distinguir dos conceptos que los griegos solían unir:
 
-- **_Phýsis_**, la naturaleza. Es lo que existe por sí mismo y es igual en todas partes, como la necesidad de respirar.
+- **_Physis_**, la naturaleza. Es lo que existe por sí mismo y es igual en todas partes, como la necesidad de respirar.
 
 - **_Nómos_**, la ley o costumbre. Es lo que los seres humanos han establecido y puede cambiar, como la forma de vestir o de enterrar a los muertos.
 

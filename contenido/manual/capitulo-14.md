@@ -50,7 +50,7 @@ La razón conoce, según Escoto, menos cosas de las que creía Tomás. Puede dem
 
 ## Importancia de estos autores
 
-Los tres muestran que la filosofía del siglo XIII fue más variada de lo que parece cuando se estudia solo a Tomás. Sus respuestas al problema de la fe y la razón son muy distintas:
+Los tres muestran que la filosofía de los siglos XIII y XIV fue más variada de lo que parece cuando se estudia solo a Tomás. Sus respuestas al problema de la fe y la razón son muy distintas:
 
 - **Buenaventura.** Piensa que la razón se equivoca si se separa de la fe.
 

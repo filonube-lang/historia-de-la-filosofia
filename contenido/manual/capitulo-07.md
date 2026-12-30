@@ -38,7 +38,7 @@ Los cínicos enseñaban con su forma de vivir más que con teorías. Se cuenta q
 
 Todo conocimiento procede de las **sensaciones**, que son siempre fiables, y el error aparece cuando añadimos a lo que sentimos una opinión que no hemos comprobado.
 
-En física, Epicuro sigue el atomismo de Demócrito. Todo está formado por átomos que se mueven en el vacío, sin que ningún dios los dirija. Lucrecio, su discípulo romano, explica que a veces se desvían un poco de su trayectoria, un movimiento llamado **_clinamen_**. Gracias a él, no todo está determinado y hay lugar para la libertad.
+En física, Epicuro sigue el atomismo de Demócrito. Todo está formado por átomos que se mueven en el vacío, sin que ningún dios los dirija. Lucrecio, su seguidor romano, explica que a veces se desvían un poco de su trayectoria, un movimiento llamado **_clinamen_**. Gracias a él, no todo está determinado y hay lugar para la libertad.
 
 ### Los cuatro remedios
 
@@ -132,7 +132,7 @@ De ellos recogió la idea de una ley natural, igual en Roma y en Atenas, que hac
 
 El estoicismo encajaba con los valores romanos del deber y del dominio de uno mismo. Tres autores muestran que llegó a todos los grupos sociales:
 
-- **Séneca**, nacido en Córdoba, fue consejero del emperador Nerón, que lo obligó a suicidarse en el año 65. En las _Cartas a Lucilio_ enseña a aprovechar el tiempo y a perder el miedo a la muerte, y pide que se trate con humanidad a los esclavos.
+- **Séneca**, nacido en Córdoba, fue consejero del emperador Nerón, que lo obligó a suicidarse en el año 65 d. C. En las _Cartas a Lucilio_ enseña a aprovechar el tiempo y a perder el miedo a la muerte, y pide que se trate con humanidad a los esclavos.
 
 - **Epicteto** fue esclavo y, una vez libre, abrió una escuela. Su discípulo Arriano recogió por escrito sus enseñanzas, según las cuales la verdadera libertad está en el interior, y nadie puede quitárnosla.
 

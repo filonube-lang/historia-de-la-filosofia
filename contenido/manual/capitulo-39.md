@@ -2,7 +2,7 @@
 
 ## Un siglo de guerras y de cambios
 
-El siglo XX fue el de los mayores avances técnicos y el de las mayores matanzas de la historia. La **Primera Guerra Mundial** (1914-1918) causó millones de muertos y acabó con los imperios de Europa central y oriental. En 1917, la Revolución rusa dio lugar al primer Estado que se declaró comunista. La crisis económica de 1929 extendió la pobreza y facilitó el ascenso de los movimientos fascistas.
+El siglo XX fue el de los mayores avances técnicos y el de las mayores matanzas de la historia. La **Primera Guerra Mundial** (1914-1918) causó millones de muertos y acabó con los imperios de Europa central y oriental. En 1917, la Revolución rusa dio lugar al primer Estado socialista, gobernado por un partido comunista. La crisis económica de 1929 extendió la pobreza y facilitó el ascenso de los movimientos fascistas.
 
 Surgió entonces una forma de poder que no se conocía, el **totalitarismo**, que pretendía controlar todos los aspectos de la vida, como hicieron la Alemania de Hitler y la Unión Soviética de Stalin. La **Segunda Guerra Mundial** (1939-1945) terminó con las bombas atómicas de Hiroshima y Nagasaki. Durante ella, los nazis asesinaron en campos de exterminio y en fusilamientos masivos a unos seis millones de judíos, además de gitanos, enfermos, presos políticos y homosexuales.
 

@@ -50,6 +50,8 @@ Los pitagóricos descubrieron que los sonidos que combinan bien dependen de prop
 
 Aristóteles resume su doctrina diciendo que para ellos las cosas son números (_Metafísica_, I, 5). El principio de la realidad es, según esta idea, la proporción matemática que da a cada cosa su forma. Llamaron **armonía** al acuerdo entre elementos opuestos, y la encontraban tanto en la música como en los movimientos de los astros.
 
+Algunos pitagóricos explicaban además las cosas mediante parejas de contrarios, como lo limitado y lo ilimitado o lo impar y lo par (_Metafísica_, I, 5, 986a). Se los incluye entre los monistas porque dieron al número el papel de principio, aunque esta parte de su doctrina se acerca al dualismo.
+
 ### El alma
 
 Pitágoras enseñaba que el alma es inmortal y que, al morir el cuerpo, pasa a otro, humano o animal. Esta doctrina se llama **transmigración de las almas**. Para purificar el alma, sus seguidores llevaban una vida austera, con normas sobre la alimentación, y se dedicaban al estudio. Ambas ideas, la inmortalidad del alma y el valor de las matemáticas, influyeron mucho en Platón.

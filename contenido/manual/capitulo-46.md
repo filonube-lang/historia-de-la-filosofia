@@ -54,7 +54,7 @@ La inteligencia no empieza, por tanto, juzgando ni razonando. Estamos en la real
 
 El ser humano no está encerrado en sus instintos, y tiene que decidir cómo responder a las cosas. Al hacerlo se construye a sí mismo. Es, además, **persona**, porque se pertenece y es dueño de su propio ser.
 
-Para vivir nos apoyamos en la realidad, que nos sostiene y nos empuja a elegir. Zubiri llama **religación** a este vínculo. No es todavía una religión, sino un hecho que comparten el creyente y el ateo. Nos lleva a preguntar por el fundamento de la realidad, y ahí se plantea el problema de Dios, al que unos responden con la fe y otros sin ella.
+Para vivir nos apoyamos en la realidad, que nos sostiene y nos empuja a elegir. Zubiri llama **religación** a este vínculo. No es todavía una religión, sino un hecho que comparten el creyente y el ateo. Nos lleva a preguntar por el fundamento de la realidad, y ahí se plantea el problema de Dios, al que unos responden con la fe y otros con el agnosticismo o el ateísmo.
 
 > Zubiri une el sentir y el inteligir en la inteligencia sentiente, por la que captamos las cosas como reales. El ser humano es un animal de realidades, que se hace a sí mismo apoyado en una realidad que lo sostiene.
 

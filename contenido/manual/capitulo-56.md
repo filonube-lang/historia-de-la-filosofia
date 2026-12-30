@@ -22,7 +22,7 @@ Sus obras más importantes son las siguientes:
 
 Horkheimer y Adorno habían reducido la razón moderna a un instrumento de dominio. Habermas comparte buena parte de su crítica, pero advierte que, si toda razón fuera dominio, no habría ninguna desde la que criticarlo. Piensa que sus maestros olvidaron que usamos la razón de dos maneras distintas:
 
-- **La acción instrumental o estratégica** busca el éxito. Trata las cosas como medios, y a veces también a las personas, por ejemplo cuando un vendedor engaña a un cliente.
+- **La acción instrumental o estratégica** busca el éxito. Es instrumental cuando utiliza las cosas como medios, y estratégica cuando intenta influir en otras personas para conseguir un fin, como el vendedor que engaña a un cliente.
 
 - **La acción comunicativa** busca el entendimiento. Quien participa en ella quiere llegar a un acuerdo con el otro mediante razones, sin forzarlo ni manipularlo.
 
@@ -72,7 +72,7 @@ Supone una **esfera pública**, en la que los ciudadanos se informan y discuten,
 
 Intentó también superar la oposición entre dos tradiciones. El liberalismo, con Locke, destaca los derechos del individuo, mientras que el republicanismo, con Rousseau, da prioridad a la voluntad del pueblo. Para Habermas, los dos se necesitan. No hay debate libre sin derechos, y los derechos solo son legítimos si los ciudadanos pueden considerarse sus autores.
 
-Después del nazismo, un país no podía fundar su unidad en la sangre ni en la grandeza nacional. Por eso propuso un **patriotismo constitucional**, la adhesión a los principios de una constitución democrática, que pueden compartir personas de culturas diferentes.
+Después del nazismo, un país no podía fundar su unidad en la sangre ni en la grandeza nacional. Por eso defendió un **patriotismo constitucional**, una expresión que tomó de Dolf Sternberger. Consiste en la adhesión a los principios de una constitución democrática, que pueden compartir personas de culturas diferentes.
 
 > En la democracia deliberativa, las leyes son legítimas si nacen de un debate público libre. Los derechos individuales y la voluntad popular se necesitan mutuamente, y la unidad de los ciudadanos se basa en los principios constitucionales.
 

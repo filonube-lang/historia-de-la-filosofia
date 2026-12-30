@@ -96,7 +96,7 @@ Durante un siglo fue considerado un ateo peligroso. A finales del siglo XVIII lo
 
 Se le han hecho varias objeciones. Si todo es necesario, no resulta fácil justificar que alguien merezca un castigo o un elogio, ni explicar cómo puede uno decidirse a cambiar de vida. Kant pensará que sin una verdadera libertad de elegir no hay moral. También se ha discutido si un Dios que no ama ni escucha merece ese nombre. Los empiristas negarán, por último, que se pueda conocer la realidad entera a partir de definiciones.
 
-Su democracia tenía, además, un límite propio de la época, porque excluía a las mujeres y a los sirvientes. Aun así, pocos autores de su siglo defendieron con tanta claridad que un Estado es más fuerte cuando sus ciudadanos pueden pensar por sí mismos.
+Su democracia tenía, además, un límite propio de la época, porque excluía a las mujeres y a los sirvientes (_Tratado político_, XI). Aun así, pocos autores de su siglo defendieron con tanta claridad que un Estado es más fuerte cuando sus ciudadanos pueden pensar por sí mismos.
 
 > Spinoza llevó el racionalismo hasta el final con una sola sustancia y un mundo necesario. Su filosofía une el determinismo con la búsqueda de la libertad, y en esa unión se encuentran su originalidad y su mayor dificultad.
 

@@ -24,7 +24,7 @@ Entre sus obras destacan las siguientes:
 
 Zambrano aprendió de Ortega que la razón debe estar unida a la vida, pero pensó que su maestro no había llegado hasta el fondo. La razón vital comprende lo que hacemos y proyectamos, pero deja fuera los sueños, la esperanza, el dolor, el amor y todo lo que sentimos sin poder explicarlo con claridad.
 
-La causa está en el origen de la filosofía. Al principio hay una admiración ante las cosas, pero el filósofo se aparta pronto de ellas, porque quiere reducir su variedad a una unidad que pueda poseer mediante conceptos. Esa conquista tiene un precio: el olvido de lo que cambia y es único. Platón, que había sido poeta, expulsó a los poetas de su ciudad ideal, y la separación se mantuvo desde entonces. El racionalismo moderno la agravó al confiar en una razón que quiere dominarlo todo, y que fracasó en las guerras del siglo XX.
+La causa está en el origen de la filosofía. Al principio hay una admiración ante las cosas, pero el filósofo se aparta pronto de ellas, porque quiere reducir su variedad a una unidad que pueda poseer mediante conceptos. Esa conquista tiene un precio: el olvido de lo que cambia y es único. Platón, que según la tradición había sido poeta, expulsó a los poetas de su ciudad ideal, y la separación se mantuvo desde entonces. El racionalismo moderno la agravó al confiar en una razón que quiere dominarlo todo, y que fracasó en las guerras del siglo XX.
 
 ### Filosofía y poesía
 

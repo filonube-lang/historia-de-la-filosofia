@@ -94,7 +94,7 @@ Aunque existan derechos, en el estado de naturaleza no están seguros. Faltan un
 
 Por eso los individuos acuerdan formar una sociedad y obedecer lo que decida la mayoría. Renuncian sobre todo a castigar por su cuenta, y conservan sus derechos fundamentales. El **contrato** se basa en el **consentimiento**, y el gobierno recibe un poder limitado, que se le confía para proteger la vida, la libertad y los bienes de todos.
 
-Para impedir abusos, el poder debe repartirse. El **poder legislativo** hace las leyes y es el más importante, y el **poder ejecutivo** las aplica. Conviene que no estén en las mismas manos, porque quien pudiera hacer las leyes y ejecutarlas se eximiría de cumplirlas. Someterse a un monarca absoluto, como quería Hobbes, sería tan absurdo como protegerse de los zorros dejándose devorar por leones.
+Para impedir abusos, el poder debe repartirse. El **poder legislativo** hace las leyes y es el más importante, y el **poder ejecutivo** las aplica. Conviene que no estén en las mismas manos, porque quien pudiera hacer las leyes y ejecutarlas se eximiría de cumplirlas. Locke añade el **poder federativo**, que se ocupa de las relaciones con otros Estados y suele corresponder también al ejecutivo. Someterse a un monarca absoluto, como quería Hobbes, sería tan absurdo como protegerse de los zorros dejándose devorar por leones.
 
 Si los gobernantes traicionan la confianza recibida y atacan los derechos que debían proteger, el pueblo recupera su libertad y puede cambiarlos, incluso por la fuerza. Es el **derecho de resistencia**. No se justifica por cualquier error, sino por una larga serie de abusos.
 
