@@ -108,9 +108,9 @@ details{padding:16px 22px;border-radius:12px;background:#f4ecd9;margin:16px 0}
   #board-tools button:hover { background:var(--soft); }
   #board-tools svg { vertical-align:middle; }
   #board-tools [aria-pressed="true"] { background:var(--green); color:var(--paper); }
-  #speak:not([aria-pressed="true"]) .pause, #speak[aria-pressed="true"] .waves { display:none; }
   .projecting.legible article, .projecting.legible article * { font-family:Verdana,"DejaVu Sans",sans-serif; letter-spacing:.02em; }
-  .projecting .speaking { background:var(--soft); box-shadow:0 0 0 .3em var(--soft); border-radius:2px; }
+  .projecting.legible article :is(p,ul) + p { margin-top:1.25em; }
+  .projecting.legible article li + li { margin-top:.6em; }
   #board-tools button:disabled { opacity:.4; cursor:default; }
   .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
   .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
@@ -158,9 +158,6 @@ main#contenido-principal:focus { outline:none; }
   <button id="larger" aria-label="Ampliar letra" title="Ampliar letra">A+</button>
   <button id="legible" aria-pressed="false" aria-label="Letra para dislexia" title="Letra para dislexia (Verdana)">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v13M20 5v13"/><circle cx="7.4" cy="14.6" r="3.4"/><circle cx="16.6" cy="14.6" r="3.4"/></svg>
-  </button>
-  <button id="speak" aria-pressed="false" aria-label="Leer en voz alta" title="Leer en voz alta">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="waves" d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.3a8 8 0 0 1 0 11.4"/><path class="pause" d="M16.5 9v6M20 9v6"/></svg>
   </button>
   <button id="leave-board" aria-label="Salir del modo pizarra" title="Salir del modo pizarra (Esc)">✕</button>
 </div>
@@ -272,7 +269,6 @@ addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
   const boardTools = byId('board-tools');
   function leaveBoard() {
     if (boardTools.hidden) return;
-    stopReading();
     boardTools.hidden = true;
     document.body.classList.remove('projecting');
     if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
@@ -296,75 +292,6 @@ addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false));
     const on = document.body.classList.toggle('legible');
     event.currentTarget.setAttribute('aria-pressed', on);
   };
-
-  // Lectura en voz alta con la voz española más natural que ofrezca el navegador.
-  const synth = window.speechSynthesis;
-  const speakButton = byId('speak');
-  let current = null, reading = 0;
-  speakButton.hidden = !synth;
-  synth?.getVoices(); // Algunos navegadores cargan la lista con retraso: se pide ya.
-  function pickVoice(localOnly) {
-    const score = v => (/natural/i.test(v.name) ? 8 : /google|online|premium|enhanced|mejorada/i.test(v.name) ? 4 : 0)
-      + (/^es[-_]ES/i.test(v.lang) ? 3 : 0);
-    return synth.getVoices().filter(v => /^es\b|^es_/i.test(v.lang) && (!localOnly || v.localService))
-      .sort((a, b) => score(b) - score(a))[0];
-  }
-  function markReading(block) {
-    current?.classList.remove('speaking');
-    if (!block) return;
-    current = block;
-    block.classList.add('speaking');
-    const box = block.getBoundingClientRect();
-    if (box.top < 60 || box.bottom > innerHeight - 40) {
-      const smooth = !matchMedia('(prefers-reduced-motion:reduce)').matches;
-      scrollBy({top:box.top - innerHeight * .2, behavior:smooth ? 'smooth' : 'auto'});
-    }
-  }
-  function stopReading() {
-    reading++;
-    synth?.cancel();
-    markReading(null);
-    speakButton.setAttribute('aria-pressed', false);
-  }
-  // Frases sueltas: algunas voces se cortan con textos largos. «a. C.» no termina frase.
-  const sentences = text => text.replace(/\b([ad])\.\s?C\.(?=(\s+\p{Lu}|\s*$)?)/gu,
-    (_, era, end) => (era === 'a' ? 'antes' : 'después') + ' de Cristo' + (end === undefined ? '' : '.'))
-    .replace(/\s+/g, ' ').trim().split(/(?<=[\p{L}\d)»]{3}[.!?…]»?)\s+(?=[¿¡«\p{Lu}])/u);
-  function startReading() {
-    const blocks = [...reader.querySelectorAll('h1,h2,h3,h4,p,li,td,th')].filter(b => b.getClientRects().length
-      && b.textContent.trim() && !b.closest('nav,details:not([open])') && !b.parentElement.closest('li,td,th'));
-    const visible = b => { const r = b.getBoundingClientRect(); return r.bottom > 60 && r.top < innerHeight; };
-    let i = blocks.includes(current) && visible(current) ? blocks.indexOf(current) : blocks.findIndex(visible);
-    if (i < 0) return;
-    const turn = ++reading;
-    let voice = pickVoice(), queue = [];
-    speakButton.setAttribute('aria-pressed', true);
-    function next() {
-      if (turn !== reading) return;
-      if (!queue.length) {
-        if (i === blocks.length) { stopReading(); current = null; return; }
-        markReading(blocks[i]);
-        queue = sentences(blocks[i++].textContent);
-      }
-      const phrase = new SpeechSynthesisUtterance(queue[0]);
-      if (voice) phrase.voice = voice;
-      phrase.lang = voice?.lang || 'es-ES';
-      phrase.onend = () => { if (turn === reading) { queue.shift(); next(); } };
-      phrase.onerror = () => {
-        if (turn !== reading) return;
-        // Las voces naturales necesitan conexión. Si fallan, sigue la del equipo.
-        const local = voice && !voice.localService && pickVoice(true);
-        if (local) { voice = local; next(); } else stopReading();
-      };
-      startReading.phrase = phrase; // Evita que el navegador la descarte antes de terminar.
-      synth.speak(phrase);
-    }
-    synth.cancel();
-    next();
-  }
-  speakButton.onclick = () => speakButton.getAttribute('aria-pressed') === 'true' ? stopReading() : startReading();
-  addEventListener('pagehide', stopReading);
-  addEventListener('hashchange', stopReading);
 
   byId('smaller').onclick = () => resizeBoard(-10);
   byId('larger').onclick = () => resizeBoard(10);
