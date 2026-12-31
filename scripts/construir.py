@@ -522,11 +522,21 @@ def leer_problemas():
                 u["apartados"][-1][1].append(("h3", linea[4:]))
             elif linea.startswith("- "):
                 u["apartados"][-1][1].append(("li", linea[2:]))
+            elif linea.startswith("|"):
+                u["apartados"][-1][1].append(("tr", linea.strip("|").strip()))
             else:
                 u["apartados"][-1][1].append(("p", linea))
         if not u["apartados"]:
             error(ruta, None, "la unidad no tiene ningún apartado «##»")
     return unidades
+
+
+def tabla_html(m):
+    """Une las filas seguidas («| a | b |») en una tabla. La primera es la cabecera."""
+    filas = [f[4:-5].split("|") for f in m[0].strip().splitlines()]
+    return ('<div class="tabla"><table>\n' + "\n".join(
+        "<tr>" + "".join(f'<th scope="col">{c.strip()}</th>' if i == 0 else f"<td>{c.strip()}</td>" for c in fila) + "</tr>"
+        for i, fila in enumerate(filas)) + "\n</table></div>\n")
 
 
 def con_formato(texto):
@@ -736,7 +746,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
     busqueda = []
     for unidad in unidades:
         for k, (titulo, bloques) in enumerate(unidad["apartados"], 1):
-            texto = " ".join(x for _, x in bloques).replace("*", "").replace("_", "").replace("==", "")
+            texto = " ".join(x for e, x in bloques if e != "tr").replace("*", "").replace("_", "").replace("==", "")
             busqueda.append([unidad["n"], unidad["nombre"], k, titulo, texto])
     guardar(RAIZ / "apps" / "problemas-buscador.js",
             "const apartadosPrimero = " + json.dumps(busqueda, ensure_ascii=False) + ";\n"
@@ -764,6 +774,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
         for k, (titulo, bloques) in enumerate(u["apartados"], 1):
             indice.append(f'<a href="#apartado-{k}">{html.escape(titulo)}</a>')
             contenido = "\n".join(f"<{e}>{con_formato(x)}</{e}>" for e, x in bloques)
+            contenido = re.sub(r"(?:^<tr>.*</tr>\n?)+", tabla_html, contenido, flags=re.M)
             contenido = re.sub(r"(?:^<li>.*</li>\n?)+", lambda m: f"<ul>\n{m[0].rstrip()}\n</ul>\n", contenido, flags=re.M)
             if resumenes:
                 contenido += (f'\n<details><summary>{html.escape(titulo)}</summary>'
@@ -827,7 +838,8 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
                '<div role="status" id="cuenta"></div><div id="resultados"></div></div>'
                '</aside><script defer src="problemas-buscador.js"></script><article>'
                + portadilla_unidad(u)
-               + resumen + "\n".join(secciones) + f"\n</article>{quiz}</div>" + pies.get(clave, ""), css=estilos)
+               + resumen + "\n".join(secciones) + f"\n</article>{quiz}</div>" + pies.get(clave, ""),
+                       css=estilos + (leer(RAIZ / "plantillas" / "tabla.css") if any('class="tabla"' in s for s in secciones) else ""))
 
 
 def leer_videos(temas):

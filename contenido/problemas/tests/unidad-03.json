@@ -1,332 +1,332 @@
 [
   {
-    "q": "¿Qué cuestión corresponde a la filosofía de la ciencia?",
+    "q": "¿De qué se ocupa la lógica?",
     "o": [
-      "¿A qué hora sale hoy el Sol?",
-      "¿Qué diámetro tiene Venus?",
-      "¿Qué prueba permite elegir entre dos teorías?",
-      "¿Cuántas lunas tiene Marte?"
+      "De cómo funciona el cerebro al pensar.",
+      "De qué existe en la realidad.",
+      "De cuándo una conclusión se sigue de unas razones.",
+      "De cómo debemos comportarnos."
     ],
     "a": 2,
-    "e": "Preguntar cómo se justifican las explicaciones es examinar los fundamentos de la investigación científica."
+    "e": "Estudia la corrección de los razonamientos, no su origen psicológico."
   },
   {
-    "q": "¿Qué permitiría establecer una propiedad de todos los triángulos euclídeos?",
+    "q": "¿Cómo justifican sus resultados las ciencias formales?",
     "o": [
-      "Medir cien triángulos",
-      "Una demostración a partir de principios geométricos",
-      "Dibujar uno de cada tamaño conocido",
-      "Calcular la media de muchas mediciones"
-    ],
-    "a": 1,
-    "e": "Una demostración establece por qué la propiedad se sigue de los principios para cualquier caso."
-  },
-  {
-    "q": "¿Qué exige una explicación empírica además de coherencia lógica?",
-    "o": [
-      "Deducirla de definiciones únicamente",
-      "Obtener el acuerdo de todo el mundo",
-      "Evitar las predicciones arriesgadas",
-      "Contrastar sus consecuencias con los hechos"
-    ],
-    "a": 3,
-    "e": "Una explicación coherente puede fallar al compararla con observaciones."
-  },
-  {
-    "q": "¿Qué es una cosmovisión científica?",
-    "o": [
-      "Un registro de las observaciones de una noche",
-      "Una imagen de conjunto del universo y sus leyes",
-      "Una técnica para medir distancias",
-      "Una regla para deducir conclusiones"
-    ],
-    "a": 1,
-    "e": "Una cosmovisión relaciona ideas sobre la estructura del universo y el comportamiento de sus componentes."
-  },
-  {
-    "q": "¿Qué caracteriza al cielo en la física de Aristóteles?",
-    "o": [
-      "La caída natural hacia el centro de los cuatro elementos",
-      "La generación continua de nuevos astros",
-      "Los movimientos circulares uniformes",
-      "Las órbitas elípticas alrededor del Sol"
-    ],
-    "a": 2,
-    "e": "Aristóteles distingue el cielo de éter del mundo sublunar sujeto a generación y corrupción."
-  },
-  {
-    "q": "¿Cómo explica Copérnico el recorrido diario aparente del Sol?",
-    "o": [
-      "Por la rotación terrestre",
-      "Por la traslación anual de la Tierra",
-      "Por la órbita de Venus",
-      "Por la variación de la distancia a las estrellas"
+      "Mediante la demostración.",
+      "Mediante experimentos.",
+      "Mediante encuestas.",
+      "Mediante la observación de los hechos."
     ],
     "a": 0,
-    "e": "Al girar sobre su eje, la Tierra cambia la orientación del observador respecto al cielo."
+    "e": "La lógica y las matemáticas no necesitan observar los hechos."
   },
   {
-    "q": "¿Por qué resultaba difícil observar la paralaje de las estrellas?",
+    "q": "¿Qué es una hipótesis?",
     "o": [
-      "Por su enorme distancia",
-      "Porque la Tierra no gira sobre su eje",
-      "Porque Venus atraviesa todas sus fases",
-      "Por la forma esférica de la Tierra"
-    ],
-    "a": 0,
-    "e": "La misma separación entre dos puntos de observación produce un desplazamiento aparente menor en objetos lejanos."
-  },
-  {
-    "q": "¿Qué compartían Copérnico y Tycho Brahe?",
-    "o": [
-      "La Tierra gira alrededor del Sol.",
-      "La Tierra permanece inmóvil.",
-      "Venus gira alrededor del Sol.",
-      "El Sol gira alrededor de Venus."
-    ],
-    "a": 2,
-    "e": "Sus modelos diferían acerca de la Tierra, pero coincidían en la relación entre Venus y el Sol."
-  },
-  {
-    "q": "¿Qué permitía descartar la observación de Venus casi completamente iluminado?",
-    "o": [
-      "El modelo de Tycho Brahe",
-      "La disposición tradicional de Ptolomeo",
-      "La propuesta de Copérnico",
-      "Cualquier modelo con la Tierra inmóvil"
-    ],
-    "a": 1,
-    "e": "El sistema de Tycho mantenía la Tierra inmóvil y permitía esas fases. La disposición tradicional de Ptolomeo las impedía."
-  },
-  {
-    "q": "¿Qué unificó Newton con la gravitación universal?",
-    "o": [
-      "La lógica y la geometría",
-      "El calor y el color",
-      "La rotación terrestre y la luz como fenómenos idénticos",
-      "La caída terrestre y el movimiento orbital"
+      "Una ley demostrada para siempre.",
+      "Un conjunto de teorías aceptadas.",
+      "Un dato obtenido con un instrumento.",
+      "Una explicación provisional que hay que comprobar."
     ],
     "a": 3,
-    "e": "Una misma ley explica la atracción entre cuerpos terrestres y celestes."
+    "e": "Cuando se contrasta puede quedar apoyada o tener que rechazarse."
   },
   {
-    "q": "¿Qué cambio introdujo la relatividad general?",
+    "q": "¿Cuál de estas expresiones es una proposición?",
     "o": [
-      "Recuperó las esferas de éter.",
-      "Relacionó la gravedad con la geometría del espacio-tiempo.",
-      "Estableció un tiempo absoluto para todos.",
-      "Negó que pudiera medirse el movimiento."
+      "¿Es un metal el cobre?",
+      "El cobre es un metal.",
+      "Trae el cobre.",
+      "¡Ojalá fuera cobre!"
     ],
     "a": 1,
-    "e": "La distribución de materia y energía influye en la geometría del espacio-tiempo."
+    "e": "Solo de la afirmación tiene sentido decir que es verdadera o falsa."
   },
   {
-    "q": "¿Qué permite la mecánica cuántica ante varios resultados posibles?",
+    "q": "«Los metales conducen la electricidad y el cobre es un metal; por tanto, el cobre la conduce». ¿Cuál es la conclusión?",
     "o": [
-      "Calcular probabilidades de los resultados",
-      "Predecir siempre el resultado individual exacto",
-      "Descartar toda regularidad matemática",
-      "Determinar el resultado por mayoría de observadores"
-    ],
-    "a": 0,
-    "e": "Puede haber predicciones probabilísticas precisas aunque un resultado individual sea incierto."
-  },
-  {
-    "q": "¿Cuál de estas expresiones formula una proposición?",
-    "o": [
-      "¿Está abierta la biblioteca?",
-      "Abre la puerta.",
-      "¡Ojalá haya sitio!",
-      "La biblioteca abre a las ocho."
-    ],
-    "a": 3,
-    "e": "La primera clase de enunciado afirma algo que puede comprobarse como verdadero o falso."
-  },
-  {
-    "q": "«Hoy es festivo y los festivos cerramos. Por eso hoy cerramos». ¿Cuál es la conclusión?",
-    "o": [
-      "Hoy es festivo.",
-      "Los festivos cerramos.",
-      "Hoy cerramos.",
-      "Todos los días son festivos."
-    ],
-    "a": 2,
-    "e": "La conclusión es lo que se pretende justificar mediante las otras afirmaciones."
-  },
-  {
-    "q": "¿Qué basta para demostrar que una deducción es inválida?",
-    "o": [
-      "Una premisa falsa en el ejemplo real",
-      "Una conclusión verdadera",
-      "Un caso con todas las proposiciones falsas",
-      "Un caso con premisas verdaderas y conclusión falsa"
-    ],
-    "a": 3,
-    "e": "Un solo contraejemplo muestra que la forma permite pasar de verdades a una falsedad."
-  },
-  {
-    "q": "¿Puede una deducción válida tener una conclusión falsa?",
-    "o": [
-      "Sí, aunque todas sus premisas sean verdaderas.",
-      "Solo si no tiene premisas.",
-      "Sí, si alguna premisa es falsa.",
-      "Nunca, porque la validez garantiza la verdad absoluta."
-    ],
-    "a": 2,
-    "e": "La validez garantiza una conclusión verdadera cuando todas las premisas son verdaderas."
-  },
-  {
-    "q": "Si p es verdadera y q es falsa, ¿cuál es verdadera?",
-    "o": [
-      "p ∨ q",
-      "p ∧ q",
-      "¬p",
-      "p → q"
-    ],
-    "a": 0,
-    "e": "La disyunción inclusiva solo exige que al menos una proposición sea verdadera."
-  },
-  {
-    "q": "¿Cuándo es falsa la proposición p → q?",
-    "o": [
-      "Cuando ambas son verdaderas",
-      "Cuando p es verdadera y q falsa",
-      "Cuando ambas son falsas",
-      "Cuando p es falsa y q verdadera"
+      "El cobre es un metal.",
+      "El cobre conduce la electricidad.",
+      "Los metales conducen la electricidad.",
+      "Todos los metales son cobre."
     ],
     "a": 1,
-    "e": "El condicional se incumple si ocurre lo anunciado como condición y falta la consecuencia."
+    "e": "La expresión «por tanto» introduce lo que se quiere justificar."
   },
   {
-    "q": "Si p → q y sabemos que p, ¿qué conclusión autoriza el modus ponens?",
+    "q": "¿De qué depende que un silogismo sea correcto?",
     "o": [
+      "De quien lo formula.",
+      "De que su conclusión sea verdadera.",
+      "De que hable de seres humanos.",
+      "De su forma."
+    ],
+    "a": 3,
+    "e": "Si se cambian los términos y se conserva la estructura, sigue siendo correcto."
+  },
+  {
+    "q": "¿Cuándo es válido un razonamiento?",
+    "o": [
+      "Cuando no puede tener premisas verdaderas y conclusión falsa.",
+      "Cuando todas sus proposiciones son verdaderas.",
+      "Cuando convence a la mayoría.",
+      "Cuando su conclusión se puede observar."
+    ],
+    "a": 0,
+    "e": "Puede ser válido aunque alguna premisa sea falsa."
+  },
+  {
+    "q": "¿Qué demuestra un contraejemplo?",
+    "o": [
+      "Que todas las premisas son falsas.",
+      "Que la conclusión es siempre verdadera.",
+      "Que una forma de razonar no es válida.",
+      "Que la inducción es segura."
+    ],
+    "a": 2,
+    "e": "Presenta un caso con las premisas verdaderas y la conclusión falsa."
+  },
+  {
+    "q": "¿Qué caracteriza a la inducción?",
+    "o": [
+      "Garantiza la verdad de la conclusión.",
+      "Parte siempre de axiomas.",
+      "Solo se utiliza en geometría.",
+      "Generaliza a partir de casos particulares."
+    ],
+    "a": 3,
+    "e": "Amplía el conocimiento, pero un caso nuevo puede desmentir la conclusión."
+  },
+  {
+    "q": "¿Cuándo es verdadera la conjunción p ∧ q?",
+    "o": [
+      "Cuando lo es al menos una.",
+      "Solo cuando lo son las dos.",
+      "Cuando las dos son falsas.",
+      "Solo cuando p es falsa."
+    ],
+    "a": 1,
+    "e": "Basta con que una de las dos sea falsa para que también lo sea la conjunción."
+  },
+  {
+    "q": "¿Cuándo es falso el condicional p → q?",
+    "o": [
+      "Cuando p es verdadera y q, falsa.",
+      "Cuando p es falsa y q, verdadera.",
+      "Cuando las dos son falsas.",
+      "Cuando las dos son verdaderas."
+    ],
+    "a": 0,
+    "e": "Si no se cumple la condición, la norma no se ha incumplido."
+  },
+  {
+    "q": "Si p → q y sabemos que ¬q, ¿qué se sigue?",
+    "o": [
+      "p",
       "q",
-      "¬q",
       "¬p",
-      "p ∧ ¬q"
-    ],
-    "a": 0,
-    "e": "Al cumplirse el antecedente podemos afirmar el consecuente."
-  },
-  {
-    "q": "Si abre la biblioteca, la sala está disponible. Hay sitio en la sala y deduzco que la biblioteca ha abierto. ¿Qué fallo cometo?",
-    "o": [
-      "Negar el consecuente",
-      "Afirmar el consecuente",
-      "Aplicar el modus ponens",
-      "Confundir una orden con una pregunta"
-    ],
-    "a": 1,
-    "e": "Podría haber otra entrada a la sala. Su disponibilidad no garantiza que la biblioteca haya abierto."
-  },
-  {
-    "q": "¿Qué ocurre si rechazo una propuesta solo porque me cae mal quien la hace?",
-    "o": [
-      "Refuto la propuesta por observación.",
-      "Identifico una contradicción formal.",
-      "Descalifico a la persona sin examinar sus razones.",
-      "Demuestro que la conclusión es falsa."
+      "p ∧ q"
     ],
     "a": 2,
-    "e": "Una valoración personal irrelevante para el argumento deja sus premisas sin examinar."
+    "e": "Es el modus tollens, que permite rechazar una hipótesis."
   },
   {
-    "q": "¿Qué conducta ilustra el sesgo de confirmación?",
+    "q": "«Si llueve, se suspende el partido. Se ha suspendido. Por tanto, llueve». ¿Qué falacia es?",
     "o": [
-      "Registrar cada día con el mismo criterio",
-      "Buscar datos que contradigan mi idea",
-      "Publicar los resultados desfavorables",
-      "Anotar solo los días que apoyan mi propuesta"
-    ],
-    "a": 3,
-    "e": "Seleccionar los casos favorables distorsiona el conjunto de pruebas."
-  },
-  {
-    "q": "Si el cierre temprano explica la baja asistencia, ¿qué predicción permite contrastarlo?",
-    "o": [
-      "La biblioteca es un servicio importante.",
-      "La asistencia de ayer fue baja.",
-      "Al retrasar el cierre deberían acudir más alumnos.",
-      "El horario debe ser justo."
-    ],
-    "a": 2,
-    "e": "La predicción concreta qué cambio observable esperamos si la hipótesis es correcta."
-  },
-  {
-    "q": "Se amplía el horario justo antes de los exámenes. ¿Qué conviene hacer para evaluar su efecto?",
-    "o": [
-      "Comparar periodos con una presión de exámenes semejante",
-      "Atribuir todo el aumento al horario",
-      "Contar solo los días de mayor asistencia",
-      "Preguntar solo a quienes pidieron el cambio"
-    ],
-    "a": 0,
-    "e": "La proximidad de los exámenes también podría aumentar las visitas."
-  },
-  {
-    "q": "¿Qué problema plantea Hume a la inducción?",
-    "o": [
-      "Ningún hecho pasado puede recordarse.",
-      "Todas las generalizaciones son falsas.",
-      "Las deducciones dependen siempre del azar.",
-      "Lo observado no garantiza lógicamente los casos futuros."
-    ],
-    "a": 3,
-    "e": "Es posible imaginar sin contradicción que el próximo caso difiera de los anteriores."
-  },
-  {
-    "q": "¿Cuál de estas afirmaciones es falsable en el sentido de Popper?",
-    "o": [
-      "Mañana habrá visitas o no las habrá.",
-      "Todos los martes lectivos hay más de diez visitas.",
-      "Ocurra lo que ocurra, mi teoría acertará.",
-      "Una fuerza imposible de detectar guía cada visita."
+      "Negación del antecedente.",
+      "Afirmación del consecuente.",
+      "Falso dilema.",
+      "Hombre de paja."
     ],
     "a": 1,
-    "e": "Un martes lectivo con diez visitas o menos contradice la predicción."
+    "e": "El partido puede haberse suspendido por otra causa."
   },
   {
-    "q": "¿Qué significa que una teoría supere una prueba rigurosa según Popper?",
+    "q": "¿En qué consiste la falacia ad hominem?",
     "o": [
-      "Queda verificada para todos los casos futuros.",
-      "Queda corroborada provisionalmente.",
-      "Deja de ser falsable.",
-      "Ya no admite pruebas nuevas."
-    ],
-    "a": 1,
-    "e": "Superar un intento de refutación aporta apoyo sin garantizar el éxito en pruebas futuras."
-  },
-  {
-    "q": "¿Qué hacen los científicos durante la ciencia normal según Kuhn?",
-    "o": [
-      "Reemplazan sus fundamentos en cada experimento.",
-      "Evitan cualquier comparación con los hechos.",
-      "Investigan sin modelos de referencia.",
-      "Resuelven problemas dentro de un paradigma compartido."
+      "En presentar solo dos opciones.",
+      "En generalizar a partir de pocos casos.",
+      "En deformar la opinión del contrario.",
+      "En descalificar a la persona sin responder a sus razones."
     ],
     "a": 3,
-    "e": "El paradigma proporciona problemas, métodos y ejemplos de solución."
+    "e": "Los defectos de quien habla no muestran que su argumento sea incorrecto."
   },
   {
-    "q": "¿Qué puede desencadenar una crisis científica según Kuhn?",
+    "q": "¿Qué es el sesgo de confirmación?",
     "o": [
-      "La persistencia de anomalías importantes",
-      "Cada error aislado de medición",
-      "La repetición de resultados previstos",
-      "El acuerdo sobre una solución conocida"
+      "Prestar más atención a lo que apoya nuestras ideas.",
+      "Rechazar siempre la opinión de la mayoría.",
+      "Repetir un experimento varias veces.",
+      "Confirmar una ley mediante una demostración."
     ],
     "a": 0,
-    "e": "Muchas anomalías se investigan dentro del paradigma. Algunas dificultades persistentes ponen en cuestión sus fundamentos."
+    "e": "Lleva a olvidar los datos que contradicen lo que ya creíamos."
   },
   {
-    "q": "¿Qué ayuda a distinguir una investigación fiable de una colección de testimonios favorables?",
+    "q": "¿Qué movimiento de los planetas resultaba difícil de explicar para los griegos?",
     "o": [
-      "Emplear palabras técnicas",
-      "Mostrar solo los éxitos más llamativos",
-      "Poder revisar los métodos y los intentos fallidos",
-      "Prometer resultados imposibles de comprobar"
+      "La caída hacia la Tierra.",
+      "La rotación sobre su eje.",
+      "El movimiento retrógrado.",
+      "El movimiento rectilíneo."
     ],
     "a": 2,
-    "e": "El registro completo permite evaluar los errores y comprobar si los aciertos superan lo que cabría esperar."
+    "e": "Los planetas parecen retroceder temporalmente respecto a las estrellas fijas."
+  },
+  {
+    "q": "¿Qué ocurre en el mundo sublunar según Aristóteles?",
+    "o": [
+      "Todo está formado por éter.",
+      "Los cuerpos giran en círculos eternos.",
+      "Las cosas nacen, cambian y se corrompen.",
+      "Nada se mueve."
+    ],
+    "a": 2,
+    "e": "Está formado por tierra, agua, aire y fuego."
+  },
+  {
+    "q": "¿Para qué utilizó Ptolomeo los epiciclos?",
+    "o": [
+      "Para demostrar que la Tierra gira.",
+      "Para explicar los movimientos observados sin abandonar el geocentrismo.",
+      "Para medir la distancia a las estrellas.",
+      "Para defender que las órbitas son elípticas."
+    ],
+    "a": 1,
+    "e": "El planeta recorre un círculo pequeño cuyo centro recorre otro mayor."
+  },
+  {
+    "q": "¿Qué defendió Copérnico?",
+    "o": [
+      "Que el Sol gira alrededor de la Tierra.",
+      "Que las órbitas son elípticas.",
+      "Que los planetas están formados por éter.",
+      "Que la Tierra gira alrededor del Sol."
+    ],
+    "a": 3,
+    "e": "Conservó, no obstante, los movimientos circulares y los epiciclos."
+  },
+  {
+    "q": "¿Qué exigencia de la astronomía antigua abandonó Kepler?",
+    "o": [
+      "Que las órbitas fueran circulares.",
+      "Que los planetas se movieran.",
+      "Que hubiera observaciones precisas.",
+      "Que el Sol emitiera luz."
+    ],
+    "a": 0,
+    "e": "Defendió órbitas elípticas y una velocidad variable."
+  },
+  {
+    "q": "¿Qué mostraban las lunas de Júpiter observadas por Galileo?",
+    "o": [
+      "Que el cielo es inmutable.",
+      "Que Júpiter es una estrella.",
+      "Que la Tierra está inmóvil.",
+      "Que no todo gira alrededor de la Tierra."
+    ],
+    "a": 3,
+    "e": "Eran una dificultad para la cosmología antigua."
+  },
+  {
+    "q": "¿Qué unificó la ley de gravitación universal de Newton?",
+    "o": [
+      "La lógica y la geometría.",
+      "El movimiento terrestre y el celeste.",
+      "La fe y la razón.",
+      "El espacio y el tiempo."
+    ],
+    "a": 1,
+    "e": "El mismo principio explica la caída de los cuerpos, las mareas y las órbitas."
+  },
+  {
+    "q": "¿Qué significa pasar de una concepción teleológica a otra mecanicista?",
+    "o": [
+      "Negar que haya leyes naturales.",
+      "Volver a situar la Tierra en el centro.",
+      "Dejar de explicar los fenómenos por sus fines.",
+      "Renunciar a las matemáticas."
+    ],
+    "a": 2,
+    "e": "Los fenómenos se explican mediante cuerpos, fuerzas y causas eficientes."
+  },
+  {
+    "q": "¿Por qué cuestiona la mecánica cuántica el determinismo clásico?",
+    "o": [
+      "Porque a veces solo permite calcular probabilidades.",
+      "Porque niega que se pueda medir.",
+      "Porque demuestra que no hay leyes.",
+      "Porque estudia los planetas."
+    ],
+    "a": 0,
+    "e": "No siempre se puede predecir con exactitud el resultado de un fenómeno."
+  },
+  {
+    "q": "¿Qué pide la regla cartesiana del análisis?",
+    "o": [
+      "Revisar todo el proceso.",
+      "Dividir cada problema en sus partes más simples.",
+      "Aceptar solo lo evidente.",
+      "Reunir muchas observaciones."
+    ],
+    "a": 1,
+    "e": "Después, la síntesis avanza desde lo simple hasta lo complejo."
+  },
+  {
+    "q": "En el método hipotético-deductivo, ¿qué se hace después de proponer la hipótesis?",
+    "o": [
+      "Darla por demostrada.",
+      "Abandonar la observación.",
+      "Buscar una autoridad que la apoye.",
+      "Deducir consecuencias que puedan comprobarse."
+    ],
+    "a": 3,
+    "e": "Esas consecuencias se contrastan después con los hechos."
+  },
+  {
+    "q": "¿Qué problema señala Hume en la inducción?",
+    "o": [
+      "No es posible recordar los casos observados.",
+      "Todas las leyes conocidas son falsas.",
+      "No podemos demostrar que el futuro se parecerá al pasado.",
+      "Las matemáticas dependen de la experiencia."
+    ],
+    "a": 2,
+    "e": "Justificarlo con lo ocurrido hasta ahora es utilizar otra inducción."
+  },
+  {
+    "q": "¿Cuándo es científica una teoría según Popper?",
+    "o": [
+      "Cuando se puede indicar qué hecho la desmentiría.",
+      "Cuando explica cualquier hecho posible.",
+      "Cuando ha sido verificada por completo.",
+      "Cuando la acepta la mayoría."
+    ],
+    "a": 0,
+    "e": "Este es su criterio para resolver el problema de la demarcación."
+  },
+  {
+    "q": "¿Qué es un paradigma según Kuhn?",
+    "o": [
+      "Una hipótesis que nadie ha comprobado.",
+      "Una regla de la lógica proposicional.",
+      "Lo que comparte una comunidad científica en una época.",
+      "Un experimento que refuta una teoría."
+    ],
+    "a": 2,
+    "e": "Incluye teorías, métodos y ejemplos, como sucedió con la física de Newton."
+  },
+  {
+    "q": "¿Por qué tiene sentido confiar en la ciencia?",
+    "o": [
+      "Porque sus teorías no cambian nunca.",
+      "Porque su procedimiento permite descubrir los errores.",
+      "Porque los científicos carecen de sesgos.",
+      "Porque resuelve los problemas morales."
+    ],
+    "a": 1,
+    "e": "Los resultados se publican y otros investigadores los examinan."
   }
 ]

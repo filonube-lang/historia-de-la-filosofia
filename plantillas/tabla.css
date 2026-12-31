@@ -1,0 +1,4 @@
+.tabla{overflow-x:auto;margin:0 0 1.05em}
+.tabla table{border-collapse:collapse;background:var(--white)}
+.tabla :is(th,td){padding:6px clamp(5px,2vw,20px);border:1px solid var(--line);text-align:center;white-space:nowrap}
+.tabla th{background:var(--soft);color:var(--green)}

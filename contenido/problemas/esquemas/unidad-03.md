@@ -1,75 +1,84 @@
 # Lógica y filosofía de la ciencia
-## 1. ¿Por qué confiamos en la ciencia?
-- Observación y explicación
-  - Movimiento aparente del Sol
-  - Explicaciones rivales
+## 1. ¿Qué son la lógica y la filosofía de la ciencia?
+- Objeto
+  - Razonamientos correctos
+  - Conocimiento científico
 - Ciencias formales
   - Lógica y matemáticas
-  - Demostración deductiva
+  - Demostración
 - Ciencias empíricas
-  - Observación y experimentación
-  - Contraste de predicciones
-## 2. Las cosmovisiones científicas
-- Cosmos aristotélico
-  - Tierra inmóvil en el centro
-  - Cambio bajo la Luna
-  - Movimiento circular uniforme en el cielo
-- Copérnico y Tycho
-  - Movimiento terrestre o Tierra inmóvil
-  - Dificultad de observar la paralaje estelar
-- Fases de Venus
-  - Observación de Galileo
-  - Incompatibilidad con la disposición de Ptolomeo
-  - Compatibilidad con Copérnico y Tycho
-- Gravitación universal
-  - Newton y la unidad de las leyes físicas
-  - Concepción mecanicista
-- Relatividad y física cuántica
-  - Gravedad y espacio-tiempo
-  - Predicciones probabilísticas
-## 3. La lógica y la argumentación
-- Premisas y conclusión
-  - Proposiciones que aportan razones
-  - Afirmación que se justifica
+  - Naturales y sociales
+  - Contrastación con los hechos
+- Conceptos
+  - Hipótesis, ley y teoría
+## 2. Los razonamientos y la lógica de Aristóteles
+- Argumento
+  - Proposiciones
+  - Premisas y conclusión
+- Silogismo
+  - Término medio
+  - Importancia de la forma
 - Verdad y validez
   - Verdad de las proposiciones
-  - Validez de la inferencia
+  - Validez del razonamiento
+  - Contraejemplo
+- Tipos de razonamiento
+  - Deducción: conclusión necesaria
+  - Inducción: conclusión probable
+## 3. La lógica simbólica y las falacias
 - Conectivas
-  - Negación
-  - Conjunción y disyunción inclusiva
-- Condicional
-  - Antecedente verdadero y consecuente falso
-  - Única fila falsa en la tabla de verdad
-- Falacias formales
-  - Modus ponens como inferencia válida
-  - Afirmación del consecuente como error
-- Falacias informales y sesgos
-  - Ataque a la persona
+  - Negación, conjunción y disyunción
+  - Condicional y bicondicional
+- Tablas de verdad
+  - Combinaciones posibles
+  - Comprobación de la validez
+- Reglas
+  - Modus ponens
+  - Modus tollens
+  - Silogismo disyuntivo
+- Falacias
+  - Formales: afirmación del consecuente
+  - Informales: ad hominem, falso dilema
+- Sesgos
   - Sesgo de confirmación
-## 4. El método científico
-- Hipótesis y predicción
-  - Explicación provisional
-  - Consecuencia observable
-- Control de variables
-  - Comparación de periodos semejantes
-  - Descarte de explicaciones alternativas
-- Inducción
-  - De casos observados a casos nuevos
-  - Hume y el problema de la justificación
-- Falsabilidad
-  - Popper y la posibilidad de refutación
-  - Corroboración provisional
-- Paradigmas y revoluciones
-  - Kuhn y la ciencia normal
-  - Anomalías y crisis
-  - Cambio de paradigma
-## 5. ¿Qué razones tenemos para confiar en la ciencia?
-- Pruebas independientes
-  - Movimiento aparente del Sol
-  - Péndulo de Foucault y rotación terrestre
-- Revisión pública
-  - Transparencia de los métodos
-  - Comprobación por otros equipos
-- Pseudociencia
-  - Selección interesada de aciertos
-  - Evasión de posibles refutaciones
+## 4. Las cosmovisiones científicas
+- Cosmos griego
+  - Geocentrismo
+  - Mundo sublunar y supralunar
+  - Epiciclos de Ptolomeo
+- Revolución científica
+  - Copérnico y el heliocentrismo
+  - Kepler y las elipses
+  - Galileo, telescopio y matemáticas
+- Newton
+  - Gravitación universal
+  - Mecanicismo y determinismo
+- Física contemporánea
+  - Relatividad
+  - Mecánica cuántica
+## 5. El método y el progreso de la ciencia
+- Búsqueda de un método
+  - Bacon y la inducción
+  - Descartes y las cuatro reglas
+- Método hipotético-deductivo
+  - Problema e hipótesis
+  - Deducción y contrastación
+- Hume
+  - Problema de la inducción
+  - Costumbre
+- Popper
+  - Falsabilidad
+  - Conjeturas y refutaciones
+- Kuhn
+  - Paradigma y ciencia normal
+  - Crisis y revolución
+## 6. La ciencia en la actualidad
+- Confianza
+  - Revisión pública
+  - Pseudociencias y bulos
+- Sociedad
+  - Tecnociencia
+  - Exclusión de las mujeres
+- Límites
+  - Inteligencia artificial
+  - Ética y política

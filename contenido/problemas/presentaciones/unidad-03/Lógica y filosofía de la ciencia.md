@@ -1,124 +1,146 @@
 # Lógica y filosofía de la ciencia
 
 Tema: UNIDAD 3   /   PROBLEMAS FILOSÓFICOS
-Resumen: Cómo distinguir una buena explicación de una que solo lo parece.
+Resumen: Cómo se razona correctamente, cómo ha cambiado la imagen del universo y en qué se apoya el conocimiento científico.
 
-## 1. ¿Por qué confiamos en la ciencia?
+## 1. ¿Qué son la lógica y la filosofía de la ciencia?
 
-### ¿Qué se mueve cuando vemos salir el Sol?
+### Dos ramas de la filosofía
 
-- Desde el patio observamos que cambia la posición del Sol respecto al horizonte.
-- Explicar esa observación exige decidir qué movimiento la produce. ¿Qué otra prueba podríamos buscar?
+- La **lógica** estudia cuándo una conclusión se sigue correctamente de unas razones.
+- La **filosofía de la ciencia** reflexiona sobre cómo se obtiene el conocimiento científico y cuáles son sus límites.
 
-### ¿Cuántos triángulos habría que medir?
+### Ciencias formales y empíricas
 
-- Podemos medir los ángulos de cien triángulos y obtener sumas cercanas a 180 grados.
-- Una **demostración** permite entender por qué la suma vale 180 grados para cualquier triángulo de la geometría euclídea.
+- Las **ciencias formales**, la lógica y las matemáticas, demuestran sus resultados.
+- Las **ciencias empíricas**, naturales o sociales, contrastan sus explicaciones con la experiencia.
 
-### ¿Cómo averiguamos la órbita de Marte?
+### Hipótesis, ley y teoría
 
-- Calculamos dónde debería aparecer el planeta según un modelo y comparamos la predicción con observaciones.
-- Si dos modelos aciertan, necesitamos una prueba en la que predigan resultados distintos.
+- La **hipótesis** es una explicación provisional. La **ley** expresa una relación constante entre fenómenos.
+- La **teoría** reúne leyes e hipótesis para explicar una parte amplia de la realidad.
 
-## 2. Las cosmovisiones científicas
+## 2. Los razonamientos y la lógica de Aristóteles
 
-### ¿Rigen las mismas leyes en la Tierra y en el cielo?
+### Los argumentos
 
-- Para **Aristóteles**, en el mundo sublunar los cuerpos nacen, cambian y perecen.
-- Por encima de la Luna, los astros están hechos de éter y se mueven en círculos uniformes.
+- Una **proposición** puede ser verdadera o falsa.
+- En un **argumento**, las **premisas** ofrecen las razones que apoyan la **conclusión**.
 
-### ¿Por qué cuesta detectar el movimiento terrestre?
+### El silogismo
 
-- Levanta un dedo y alterna el ojo con el que lo miras. Su posición aparente cambia respecto al fondo.
-- Si la Tierra orbita alrededor del Sol, cabría esperar un cambio parecido en las estrellas cercanas. Su enorme distancia dificultaba medirlo.
+- Todos los seres humanos son mortales. Todos los griegos son seres humanos. Por tanto, todos los griegos son mortales.
+- El razonamiento es correcto por su **forma**, no por aquello de lo que habla.
 
-### ¿Qué vio Galileo en Venus?
+### Verdad y validez
 
-- El telescopio reveló fases en las que vemos casi todo el disco iluminado. La disposición tradicional de **Ptolomeo** no lo permitía.
-- Tanto **Copérnico** como **Tycho Brahe** hacían girar Venus alrededor del Sol. ¿Podían esas fases decidir entre ambos?
+- La **verdad** es propia de las proposiciones y la **validez**, de los razonamientos.
+- Un razonamiento es válido si es imposible que las premisas sean verdaderas y la conclusión falsa.
 
-### ¿Qué comparten la Luna y una piedra que cae?
+### Deducción e inducción
 
-- **Newton** explica ambos movimientos mediante la gravitación universal.
-- Una misma ley matemática permite estudiar fenómenos que Aristóteles situaba en regiones distintas del cosmos.
+- En la **deducción**, la conclusión se sigue necesariamente de las premisas.
+- La **inducción** generaliza a partir de casos, que apoyan la conclusión sin garantizarla.
 
-### ¿Qué límites encontró la física clásica?
+## 3. La lógica simbólica y las falacias
 
-- La **relatividad general** relaciona la gravedad con la geometría del espacio-tiempo.
-- La **mecánica cuántica** permite calcular probabilidades para los posibles resultados de una medición.
+### El lenguaje de la lógica
 
-## 3. La lógica y la argumentación
+- **Formalizar** es representar con símbolos la estructura de un razonamiento.
+- Las **conectivas** son la negación (¬), la conjunción (∧), la disyunción (∨), el condicional (→) y el bicondicional (↔).
 
-### ¿Podemos utilizar la sala de estudio?
+### Las tablas de verdad
 
-- Siempre que abre la biblioteca, la sala está disponible. Acabamos de ver que la biblioteca está abierta.
-- Estas dos **premisas** justifican la **conclusión** de que podemos utilizar la sala.
+- Recogen todas las combinaciones de verdad y falsedad.
+- El **condicional** solo es falso cuando el antecedente es verdadero y el consecuente, falso.
 
-### ¿Puede ser válido un argumento con premisas falsas?
+### Las reglas de inferencia
 
-- Todos los planetas son estrellas. La Tierra es un planeta. Por tanto, la Tierra es una estrella.
-- La primera premisa es falsa. Aun así, si las dos fueran verdaderas, la conclusión tendría que serlo.
+- **Modus ponens**: de p → q y p se sigue q.
+- **Modus tollens**: de p → q y ¬q se sigue ¬p.
 
-### ¿Qué representan p y q?
+### Las falacias
 
-- Usemos **p** para «La biblioteca está abierta» y **q** para «La sala está disponible». La negación ¬p indica que la biblioteca está cerrada.
-- La conjunción p ∧ q exige ambas cosas. La disyunción inclusiva p ∨ q admite una, la otra o ambas.
+- Las **formales** tienen una estructura inválida, como la afirmación del consecuente.
+- Las **informales** fallan por su contenido o su uso, como el ataque a la persona y el falso dilema.
 
-### ¿Cuándo se incumple la regla p → q?
+### Los sesgos
 
-- Busca en la **tabla de verdad** la combinación que contradice la promesa de que la sala estará disponible siempre que abra la biblioteca.
-- Solo la incumplimos si p es verdadera y q es falsa. Con la biblioteca cerrada, la regla permite ambas posibilidades.
+- Los **sesgos cognitivos** nos llevan a juzgar mal sin que lo advirtamos.
+- El **sesgo de confirmación** hace que prestemos más atención a lo que apoya nuestras ideas.
 
-### ¿Y si podemos entrar por otra puerta?
+## 4. Las cosmovisiones científicas
 
-- De p → q y p se sigue q. Esta regla se llama **modus ponens**.
-- De p → q y q no se sigue p. La sala puede tener otro acceso. Dar por abierta la biblioteca sería **afirmar el consecuente**.
+### El cosmos griego
 
-### ¿Qué días recordamos mejor?
+- El universo es **geocéntrico**, finito y esférico. Los astros giran alrededor de una Tierra inmóvil.
+- El **movimiento retrógrado** de los planetas era el principal problema que había que explicar.
 
-- Descalificar a quien propone ampliar el horario deja sin examinar sus razones.
-- Recordar solo los días en que faltaron asientos favorece nuestra propuesta. Para evitar el **sesgo de confirmación** podemos registrar la ocupación a diario.
+### Sublunar y supralunar
 
-## 4. El método científico
+- En el mundo **sublunar** todo cambia y cada elemento tiende a su lugar natural.
+- En el **supralunar**, los astros son de éter y describen movimientos circulares y eternos.
 
-### ¿Por qué viene tan poca gente a estudiar?
+### De Ptolomeo a Copérnico
 
-- La **hipótesis** atribuye la baja asistencia al horario. Si acierta, retrasar dos horas el cierre debería atraer a más estudiantes.
-- Antes de cambiarlo, decidimos cómo contar las visitas y qué periodos comparar.
+- **Ptolomeo** explica los movimientos de los planetas con deferentes y epiciclos.
+- **Copérnico** sitúa el Sol en el centro y atribuye movimiento a la Tierra.
 
-### Se duplican las visitas. ¿Qué ha cambiado?
+### Tycho Brahe y Kepler
 
-- También se acerca la semana de exámenes. Quizá el alumnado habría acudido de todas formas.
-- Comparar periodos con una carga de exámenes semejante ayuda a aislar el efecto del horario.
+- **Tycho Brahe** observa cambios en un cielo que se creía inmutable.
+- **Kepler** defiende órbitas elípticas, con el Sol en uno de sus focos.
 
-### ¿Basta con que siempre haya ocurrido así?
+### Galileo
 
-- La **inducción** extiende lo observado a casos nuevos. Las visitas aumentaron en todas las semanas estudiadas. ¿Aumentarán la próxima?
-- **Hume** pregunta qué justifica suponer que el futuro se parecerá al pasado.
+- Las montañas de la Luna, las manchas solares y las lunas de Júpiter contradicen la cosmología antigua.
+- La naturaleza debe estudiarse mediante la observación, la experimentación y las **matemáticas**.
 
-### ¿Qué resultado nos haría cambiar de opinión?
+### Newton
 
-- «Todos los martes aumenta la asistencia» queda en entredicho con un martes bien documentado en el que disminuya.
-- Para **Popper**, una teoría empírica debe excluir algún resultado posible. Superar una prueba le da apoyo provisional.
+- La **gravitación universal** explica con las mismas leyes el cielo y la Tierra.
+- Se pasa de una concepción teleológica a otra **mecanicista**, de la que se deriva el **determinismo**.
 
-### ¿Se abandona una teoría al primer problema?
+### La física contemporánea
 
-- Según **Kuhn**, durante la ciencia normal se resuelven problemas dentro de un **paradigma** compartido.
-- Algunas anomalías persistentes favorecen una crisis. Una alternativa que reorganice la investigación puede dar lugar a una revolución científica.
+- Con la **relatividad**, el espacio y el tiempo dejan de ser absolutos.
+- La **mecánica cuántica** calcula probabilidades y cuestiona el determinismo.
 
-## 5. ¿Qué razones tenemos para confiar en la ciencia?
+## 5. El método y el progreso de la ciencia
 
-### ¿Cómo detectar la rotación sin mirar las estrellas?
+### Bacon y Descartes
 
-- El plano de oscilación de un **péndulo de Foucault** puede cambiar de orientación respecto al suelo a lo largo del día.
-- Esta observación aporta una prueba de la rotación terrestre independiente del recorrido aparente del Sol.
+- **Bacon** apoya el conocimiento en la experiencia y la inducción.
+- **Descartes** propone cuatro reglas: evidencia, análisis, síntesis y enumeración.
 
-### ¿Podemos confiar en un experimento que nunca hemos hecho?
+### El método hipotético-deductivo
 
-- Preguntemos cómo se obtuvieron los datos y si otros equipos pudieron comprobarlos.
-- La **revisión pública** permite que personas con intereses y expectativas diferentes detecten errores.
+- Parte de un problema, propone una **hipótesis**, deduce consecuencias y las contrasta.
+- Una predicción acertada apoya la hipótesis, pero no la demuestra.
 
-### ¿Qué falta en una lista de aciertos?
+### Hume y la inducción
 
-- Una predicción parece impresionante si solo nos enseñan las veces que se cumplió.
-- Antes de aceptarla, pide conocer todos los intentos y el criterio que se utilizó para distinguir aciertos y errores.
+- Suponemos que la naturaleza se comportará como hasta ahora, pero no podemos demostrarlo.
+- Nuestra confianza procede de la **costumbre**.
+
+### Popper y la falsabilidad
+
+- Una teoría es científica si se puede indicar qué hecho la desmentiría.
+- La ciencia avanza mediante **conjeturas y refutaciones**.
+
+### Kuhn y los paradigmas
+
+- En la **ciencia normal**, los científicos trabajan dentro de un paradigma.
+- Las **anomalías** pueden provocar una crisis y una revolución científica.
+
+## 6. La ciencia en la actualidad
+
+### La confianza en la ciencia
+
+- Se apoya en un procedimiento público que permite corregir los errores.
+- Las **pseudociencias** evitan las pruebas que podrían desmentirlas.
+
+### Ciencia y sociedad
+
+- La **tecnociencia** une la investigación, la técnica y los intereses económicos y políticos.
+- La **inteligencia artificial** plantea si una predicción que no se entiende es una explicación.

@@ -1,6 +1,7 @@
 """Exporta las fichas ya validadas a Word sin dependencias externas."""
 import re
 from io import BytesIO
+from itertools import groupby
 from xml.sax.saxutils import escape
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
@@ -155,13 +156,33 @@ def exportar(carpeta, temas, titulos, apuntes):
     guardar(carpeta / "temario-completo.docx", "".join(indice + capitulos))
 
 
+def tabla(filas):
+    """Tabla centrada con bordes. La primera fila es la cabecera."""
+    bordes = "".join(f'<w:{b} w:val="single" w:sz="4" w:space="0" w:color="8CA096"/>'
+                     for b in ("top", "left", "bottom", "right", "insideH", "insideV"))
+    celdas = [[c.strip() for c in fila.split("|")] for fila in filas]
+    ancho = 8500 // len(celdas[0])
+    cuerpo = ""
+    for i, fila in enumerate(celdas):
+        cuerpo += '<w:tr><w:trPr><w:cantSplit/>' + ("<w:tblHeader/>" if i == 0 else "") + "</w:trPr>" + "".join(
+            f'<w:tc><w:tcPr><w:tcW w:w="{ancho}" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:pStyle w:val="Normal"/>'
+            f'<w:spacing w:before="40" w:after="40"/><w:ind w:firstLine="0"/><w:jc w:val="center"/></w:pPr>{texto(c, i == 0)}</w:p></w:tc>'
+            for c in fila) + "</w:tr>"
+    return (f'<w:tbl><w:tblPr><w:tblW w:w="{ancho * len(celdas[0])}" w:type="dxa"/><w:jc w:val="center"/><w:tblBorders>{bordes}</w:tblBorders></w:tblPr>'
+            f'<w:tblGrid>{f"""<w:gridCol w:w="{ancho}"/>""" * len(celdas[0])}</w:tblGrid>{cuerpo}</w:tbl>')
+
+
 def exportar_unidad(ruta, titulo, apartados):
-    """Unidad de 1.º: apartados con sus párrafos («p»), subtítulos («h3») y puntos de lista («li»)."""
+    """Unidad de 1.º: apartados con párrafos («p»), subtítulos («h3»), puntos de lista («li») y filas de tabla («tr»)."""
     ruta.parent.mkdir(parents=True, exist_ok=True)
     cuerpo = [parrafo(titulo, "Heading1")]
     for nombre, bloques in apartados:
         cuerpo.append(parrafo(nombre, "Heading2"))
-        cuerpo += [parrafo("• " + x if tipo == "li" else x, "Heading3" if tipo == "h3" else "Normal") for tipo, x in bloques]
+        for es_tabla, grupo in groupby(bloques, key=lambda b: b[0] == "tr"):
+            if es_tabla:
+                cuerpo.append(tabla([x for _, x in grupo]))
+            else:
+                cuerpo += [parrafo("• " + x if tipo == "li" else x, "Heading3" if tipo == "h3" else "Normal") for tipo, x in grupo]
     guardar(ruta, "".join(cuerpo))
 
 
