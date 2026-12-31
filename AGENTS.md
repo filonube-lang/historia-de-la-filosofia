@@ -57,7 +57,7 @@ Lee `contenido/LEEME.md` para conocer los formatos. Usa UTF-8 y conserva tildes,
 - Ambos usan `plantillas/lectura.html`. Las unidades de 1.º están en `contenido/problemas/` y el índice del manual, en `contenido/manual/indice.md`. El test de 1.º está en `plantillas/test.js`.
 - Las unidades de 1.º tienen el aspecto de los apuntes de 2.º (selector, índice plegable, recursos y buscador) y conservan los resúmenes desplegables al final de cada apartado. Los estilos están en `plantillas/unidad.css` y el buscador, en `plantillas/buscador-unidad.js`.
 - Son seis unidades, organizadas por problemas. No remiten a los temas de 2.º. Bajo el índice van Descargar unidad en Word, Materiales multimedia, Esquemas y Test de autoevaluación, en gris hasta que haya contenido.
-- La redacción de la unidad 1 está terminada. No la reescribas ni la humanices. Las negritas señalan conceptos clave y autores; los términos griegos van en negrita y cursiva.
+- La redacción de la unidad 1 está terminada y humanizada con el visto bueno del profesor. No la reescribas sin que lo pida. Las negritas señalan conceptos clave y autores; los términos griegos van en negrita y cursiva.
 
 ## Simulador y comprobaciones
 
