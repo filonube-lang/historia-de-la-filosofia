@@ -22,6 +22,8 @@ Tenían precedentes en Epicuro, que había puesto el fin de la vida en el placer
 
 Para aplicarlo propone un **cálculo de los placeres**. Antes de decidir debemos tener en cuenta la intensidad del placer, su duración, la seguridad de que se produzca, su proximidad, sus efectos posteriores y el número de personas a las que alcanza. Bentham solo compara cantidades: si dos actividades producen el mismo placer, valen lo mismo, aunque una sea un juego sencillo y la otra la lectura de un poema.
 
+Buscar la mayor felicidad para el mayor número no equivale a contar votos. En el cálculo entran por igual todos los afectados, también los que salen perdiendo, de modo que un pequeño beneficio para la mayoría no compensa cualquier daño a los demás. El propio Bentham advirtió que la fórmula podía servir para justificar el sacrificio de una minoría, y rechazó esa conclusión.
+
 El mismo principio le sirvió para defender muchas reformas. El castigo es un mal, porque causa dolor, y únicamente se justifica cuando evita un daño mayor. Por eso pidió penas más suaves, y diseñó una cárcel, el **panóptico**, en la que un solo vigilante podía observar a todos los presos sin ser visto. Defendió también a los animales, porque lo importante no es si pueden razonar o hablar, sino si pueden sufrir.
 
 > Bentham formuló el principio de utilidad y propuso calcular la cantidad de placer y de dolor que causa cada acción. Con ese criterio pidió la reforma de las leyes y de las penas, y tuvo en cuenta el sufrimiento de los animales.

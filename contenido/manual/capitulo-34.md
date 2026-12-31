@@ -20,7 +20,7 @@ La base de su sistema es una ley sobre la historia. Cada rama del saber, y con e
 
 Las ciencias no han llegado a la vez al estadio positivo, porque unas estudian objetos más sencillos que otras. Comte las ordena de la más simple y general a la más compleja, y cada una necesita de las anteriores. La serie empieza en las matemáticas y sigue con la astronomía, la física, la química y la biología.
 
-Faltaba la última, el estudio científico de la sociedad. Comte la llamó primero física social y después **sociología**, un nombre que inventó él. Debía investigar las condiciones que mantienen unida a una sociedad y las leyes de su desarrollo.
+Faltaba la última, el estudio científico de la sociedad. Comte la llamó primero física social y después **sociología**, un nombre que se difundió gracias a él. Debía investigar las condiciones que mantienen unida a una sociedad, de las que se ocupa la **estática social**, y las leyes de su desarrollo, que estudia la **dinámica social**.
 
 En sus últimos años añadió que la ciencia no basta para unir a las personas, y que hacen falta también los sentimientos. Propuso una **religión de la Humanidad**, sin Dios, con sus fiestas, sus templos y su propio calendario de sabios, pero muchos de sus discípulos, entre ellos Mill, no lo siguieron en ese camino.
 

@@ -10,7 +10,7 @@ Entre sus obras destacan **_La interpretación de los sueños_** (1900), _El yo 
 
 Desde Descartes, la mayoría de los filósofos había identificado la mente con la conciencia, pero Freud sostiene que la conciencia es solo una pequeña parte de ella. La mayor parte está formada por el **inconsciente**, un conjunto de deseos, recuerdos e impulsos que influyen en nuestra conducta sin que lo sepamos.
 
-Esos contenidos no se han olvidado por casualidad, sino que se han apartado de la conciencia porque resultan dolorosos o vergonzosos. Este mecanismo se llama **represión**. Lo reprimido, sin embargo, no desaparece, y se manifiesta de forma disfrazada en los sueños, en los olvidos y equivocaciones de la vida diaria y en los síntomas de la neurosis. El tratamiento consiste en que el paciente hable con libertad, para que lo oculto se haga consciente y pierda su poder.
+Muchos de esos contenidos no se han olvidado por casualidad, sino que se han apartado de la conciencia porque resultan dolorosos o vergonzosos. Este mecanismo se llama **represión**. Lo reprimido, sin embargo, no desaparece, y se manifiesta de forma disfrazada en los sueños, en los olvidos y equivocaciones de la vida diaria y en los síntomas de la neurosis. El tratamiento consiste en que el paciente hable con libertad, para que lo oculto se haga consciente y pierda su poder.
 
 En 1923, Freud propuso distinguir tres instancias en la mente:
 
@@ -18,7 +18,7 @@ En 1923, Freud propuso distinguir tres instancias en la mente:
 
 - **El superyó** contiene las normas y prohibiciones aprendidas de los padres y de la sociedad. Es el origen de los sentimientos de culpa.
 
-- **El yo** intenta poner de acuerdo las exigencias del ello, las del superyó y las de la realidad.
+- **El yo** intenta poner de acuerdo las exigencias del ello, las del superyó y las de la realidad. También una parte de él es inconsciente, porque el paciente puede resistirse a recordar algo sin darse cuenta de que lo hace.
 
 El yo no es, por tanto, el dueño de la casa, como suponía la filosofía moderna. Freud comparaba su descubrimiento con los de Copérnico y Darwin: el primero había quitado a la Tierra el centro del universo, el segundo había incluido al ser humano entre los animales, y el psicoanálisis mostraba que ni siquiera gobernamos nuestra propia mente.
 

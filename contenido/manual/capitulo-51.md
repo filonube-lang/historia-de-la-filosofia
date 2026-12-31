@@ -24,7 +24,7 @@ Karl Popper, Thomas Kuhn, Imre Lakatos y Paul Feyerabend discutieron esta imagen
 
 Popper parte de una dificultad que ya había señalado Hume. Por muchos cisnes blancos que hayamos visto, no podemos concluir que todos lo sean, y bastó con que se descubrieran cisnes negros en Australia para que esa afirmación resultara falsa. Ningún número de casos favorables demuestra una ley que se refiere a todos los casos.
 
-Hay, sin embargo, una diferencia importante entre probar y refutar. Mil observaciones no verifican una ley, pero una sola en contra es suficiente para mostrar que es falsa. La ciencia puede avanzar, por tanto, sin necesidad de la inducción.
+Hay, sin embargo, una diferencia importante entre probar y refutar. Mil observaciones no verifican una ley, pero una sola en contra es suficiente para mostrar que es falsa. La ciencia puede avanzar, por tanto, sin necesidad de la inducción. En la práctica, sin embargo, la refutación no es tan sencilla, porque antes hay que comprobar que la observación contraria no se debe a un error.
 
 ### El falsacionismo
 
@@ -92,7 +92,7 @@ Feyerabend sacó también una conclusión política. La ciencia se ha convertido
 
 Estas discusiones cambiaron la idea de la ciencia. Hoy se acepta que toda observación depende en parte de una teoría, y que las comunidades y sus intereses cuentan. La palabra «paradigma» ha pasado incluso al lenguaje corriente.
 
-Cada posición tiene sus dificultades. Contra Popper se dice que una prueba fallida no indica por sí sola dónde está el error, si en la teoría, en los instrumentos o en alguna suposición. A Kuhn se le ha acusado de relativismo, porque, si no se pueden comparar los paradigmas, no es fácil justificar que uno sea mejor.
+Cada posición tiene sus dificultades. Contra Popper se dice que una prueba fallida no indica por sí sola dónde está el error, si en la teoría, en los instrumentos o en alguna suposición. A Kuhn se le ha acusado de relativismo, porque, si no hay una regla neutral para decidir entre dos paradigmas, no es fácil justificar que uno sea mejor.
 
 A Lakatos se le objeta que solo permite juzgar un programa cuando ya ha pasado el tiempo. Frente a Feyerabend cabe recordar que las vacunas o los aviones funcionan en cualquier cultura, y que no todas las tradiciones consiguen lo mismo.
 
