@@ -10,7 +10,7 @@ Convocatoria extraordinaria | 2026-extraordinaria.pdf | Textos: Irene Vallejo (A
 
 ## 2025
 
-Modelo previo | 2025-modelo.pdf | Textos: Josep Lluís Blasco (el empirismo) y Mary Wollstonecraft (Vindicación de los derechos de las mujeres)
+Ejemplo de examen | 2025-modelo.pdf | Textos: Josep Lluís Blasco (el empirismo) y Mary Wollstonecraft (Vindicación de los derechos de las mujeres)
 Junio | 2025-junio.pdf | Textos: Barnes (los presocráticos) y Olympe de Gouges (Declaración de los derechos de la mujer y la ciudadana)
 Junio (reserva) | 2025-junio-reserva.pdf | Textos: Platón (Carta séptima) y Simone de Beauvoir (El segundo sexo)
 Julio | 2025-julio.pdf | Textos: Descartes (Discurso del método) y Kant (¿Qué es la Ilustración?)
