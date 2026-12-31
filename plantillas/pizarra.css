@@ -19,6 +19,8 @@
   .projecting.legible article, .projecting.legible article * { font-family:Verdana,"DejaVu Sans",sans-serif; letter-spacing:.02em; }
   .projecting.legible article :is(p,ul) + p { margin-top:1.25em; }
   .projecting.legible article li + li { margin-top:.6em; }
+  .projecting article *::highlight(subrayado) { background-color:#ffe45c; color:#17372e; }
+  .projecting.underlining article { cursor:text; touch-action:pan-y pinch-zoom; }
   #board-tools button:disabled { opacity:.4; cursor:default; }
   .projecting aside, .projecting #progreso, .projecting header, .projecting .controls, .projecting #trail { display:none; }
   .projecting main { display:block; padding-top:48px; max-width:1420px; margin:auto; }
