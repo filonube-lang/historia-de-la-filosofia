@@ -654,7 +654,7 @@ if(history.state?.buscar){campo.value=history.state.buscar;buscar()}
     event.currentTarget.setAttribute('aria-pressed', on);
   };
 
-  // Subrayado: se pinta sobre el texto sin modificarlo y dura hasta recargar la página.
+  // Subrayado: se pinta sobre el texto sin modificarlo y se guarda en este navegador.
   const pencil = byId('pencil');
   const canUnderline = 'Highlight' in window && !!CSS.highlights;
   let strokes = [], draft = null, start = null, skipClick = false;
@@ -668,6 +668,51 @@ if(history.state?.buscar){campo.value=history.state.buscar;buscar()}
   function paint() {
     strokes = strokes.filter(range => !range.collapsed);
     CSS.highlights.set('subrayado', new Highlight(...strokes, ...(draft ? [draft] : [])));
+  }
+  // Cada página, y cada tema de los apuntes, guarda los suyos como [posición, texto].
+  const strokesKey = () => 'subrayado:' + location.pathname.split('/').pop().replace(/\.html$/, '')
+    + ':' + (byId('trail-topic').textContent.match(/^\d+/)?.[0] || '');
+  function saveStrokes() {
+    const saved = strokes.map(range => {
+      const before = document.createRange();
+      before.setStart(reader, 0);
+      before.setEnd(range.startContainer, range.startOffset);
+      return [before.toString().length, range.toString()];
+    });
+    try {
+      if (saved.length) localStorage.setItem(strokesKey(), JSON.stringify(saved));
+      else localStorage.removeItem(strokesKey());
+    } catch {} // Sin permiso de almacenamiento, el subrayado dura hasta cambiar de texto.
+  }
+  // Si el texto se ha corregido, busca el fragmento cerca de donde estaba.
+  function locate(all, at, text) {
+    if (all.startsWith(text, at)) return at;
+    let best = -1;
+    for (let i = all.indexOf(text); i >= 0; i = all.indexOf(text, i + 1))
+      if (Math.abs(i - at) < 2000 && (best < 0 || Math.abs(i - at) < Math.abs(best - at))) best = i;
+    return best;
+  }
+  function restoreStrokes() {
+    let saved = [];
+    try { saved = JSON.parse(localStorage.getItem(strokesKey())) || []; } catch {}
+    const nodes = [], walker = document.createTreeWalker(reader, NodeFilter.SHOW_TEXT);
+    let all = '';
+    while (walker.nextNode()) { nodes.push([all.length, walker.currentNode]); all += walker.currentNode.data; }
+    const point = (at, end) => {
+      const [from, node] = nodes.findLast(([from]) => end ? from < at : from <= at);
+      return [node, at - from];
+    };
+    strokes = [];
+    if (Array.isArray(saved)) for (const [at, text] of saved) {
+      const found = text ? locate(all, at, text) : -1;
+      if (found < 0) continue;
+      const range = document.createRange();
+      range.setStart(...point(found));
+      range.setEnd(...point(found + text.length, true));
+      strokes.push(range);
+    }
+    start = draft = null;
+    paint();
   }
   function textAt(x, y) {
     const caret = document.caretPositionFromPoint?.(x, y);
@@ -715,6 +760,7 @@ if(history.state?.buscar){campo.value=history.state.buscar;buscar()}
       const chosen = on && selection.rangeCount && !selection.isCollapsed ? selection.getRangeAt(0) : null;
       if (chosen && reader.contains(chosen.commonAncestorContainer)) {
         strokes.push(wholeWords(chosen.cloneRange()));
+        saveStrokes();
         selection.removeAllRanges();
       }
       setPencil(on);
@@ -735,6 +781,7 @@ if(history.state?.buscar){campo.value=history.state.buscar;buscar()}
       if (!start || !event.isPrimary) return;
       if (draft) { strokes.push(draft); skipClick = true; }
       else skipClick = eraseAt(event.clientX, event.clientY);
+      if (skipClick) saveStrokes();
       start = draft = null;
       paint();
     });
@@ -746,6 +793,10 @@ if(history.state?.buscar){campo.value=history.state.buscar;buscar()}
       event.preventDefault();
       event.stopPropagation();
     }, true);
+    // Al cambiar de tema se vuelve a dibujar el texto; también puede cambiar en otra pestaña.
+    new MutationObserver(restoreStrokes).observe(reader, {childList:true});
+    window.addEventListener('storage', event => { if (event.key === strokesKey()) restoreStrokes(); });
+    restoreStrokes();
   }
 
   byId('smaller').onclick = () => resizeBoard(-10);
