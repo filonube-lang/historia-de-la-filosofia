@@ -53,8 +53,10 @@ small { position:static; display:block }
 .nav-links a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:5px }
 @media(max-width:680px){.nav-links a{font-size:.82rem;line-height:36px}.wrap{padding:18px 0 10px}}
 .exam-links { display:flex; flex-wrap:wrap; justify-content:center; gap:4px 24px; margin-top:clamp(24px, 5vh, 40px) }
-.exam-links a { color:#486058; font-size:.875rem; padding:6px 0; text-decoration-color:#98a99e; text-underline-offset:4px }
+.exam-links a { color:#486058; font-size:1rem; padding:6px 0; text-decoration-color:#98a99e; text-underline-offset:4px }
 .exam-links a:is(:hover,:focus-visible) { color:#17372e; text-decoration-color:currentColor }
+/* Con las cuatro tarjetas en fila, los enlaces crecen con la ventana sin salirse de su línea. */
+@media(min-width:961px){.exam-links{flex-wrap:nowrap;column-gap:min(28px,1.6vw)}.exam-links a{font-size:min(1.0625rem,1.35vw);white-space:nowrap}}
 </style>
 </head>
 <body>
