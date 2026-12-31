@@ -1,13 +1,17 @@
-Para **Heráclito**, el cambio sigue un orden. **Parménides** objeta que nada puede surgir del no ser. Los pluralistas explican el cambio por la combinación de elementos que permanecen.
+La **metafísica** se pregunta qué es la realidad y la **epistemología**, qué es conocer y hasta dónde podemos llegar. Los dos problemas están relacionados.
 
-**Platón** distingue la opinión sobre las cosas sensibles del conocimiento racional de las **Ideas**. La Idea de Bien permite comprender por qué las demás Ideas son inteligibles.
+Los presocráticos buscan el **_arjé_**, el principio de la naturaleza. **Heráclito** afirma que todo cambia y **Parménides**, que el ser es inmóvil. Los **pluralistas** explican el cambio como combinación y separación de elementos que permanecen.
 
-Para **Aristóteles**, la sustancia concreta reúne **materia y forma**. Cambiar consiste en realizar una posibilidad. El entendimiento obtiene lo universal por abstracción a partir de lo que perciben los sentidos.
+**Platón** distingue el mundo sensible, objeto de opinión, y el mundo inteligible de las **Ideas**, objeto de ciencia. Las conocemos porque el alma las recuerda, y la más alta es la Idea de Bien.
 
-**Agustín** explica el conocimiento de verdades eternas mediante la iluminación divina. **Tomás de Aquino** distingue qué es algo de que exista y remite la existencia de los seres contingentes a un ser necesario.
+**Aristóteles** sitúa las esencias en las cosas concretas, que se componen de **materia y forma**. El cambio es el paso de la potencia al acto, y el conocimiento comienza en los sentidos y llega a lo universal por abstracción.
 
-El **racionalismo** busca en la razón un fundamento seguro. El **empirismo** investiga el origen de las ideas en la experiencia. Para **Hume**, la costumbre explica por qué esperamos que a una causa le siga cierto efecto.
+**Agustín** sitúa las Ideas en la mente de Dios y explica por la iluminación el conocimiento de las verdades eternas. **Tomás de Aquino** distingue esencia y existencia. **Ockham** limita lo que la razón puede demostrar.
 
-Según **Kant**, ordenamos lo sensible en el espacio y el tiempo y lo pensamos mediante categorías como la causalidad. Conocemos los **fenómenos**. La cosa en sí queda fuera del alcance de la experiencia.
+El **racionalismo** de Descartes, Spinoza y Leibniz confía en la razón y en las ideas innatas. El **empirismo** de Locke, Berkeley y Hume deriva todas las ideas de la experiencia. Hume concluye que la metafísica carece de fundamento.
 
-Para **Nietzsche**, los conceptos igualan cosas distintas. Su **perspectivismo** invita a examinar desde qué posición interpretamos el devenir y qué aspectos deja fuera cada interpretación.
+Para **Kant**, el conocimiento une los datos de la experiencia y las formas _a priori_ del sujeto. Solo conocemos los **fenómenos**, y por eso la metafísica no puede ser una ciencia.
+
+**Nietzsche** considera que el mundo de las Ideas es una invención nacida del miedo al cambio. Los conceptos son útiles, pero todo conocimiento depende de una **perspectiva**.
+
+La existencia de Dios, los límites de la ciencia, las **realidades virtuales** y la **posverdad** mantienen abiertas las preguntas por la realidad y el conocimiento.

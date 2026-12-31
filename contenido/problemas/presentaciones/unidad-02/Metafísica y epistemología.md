@@ -1,138 +1,177 @@
 # Metafísica y epistemología
 
 Tema: UNIDAD 2   /   PROBLEMAS FILOSÓFICOS
-Resumen: Qué existe, cómo cambia y qué podemos conocer.
+Resumen: Qué es la realidad, cómo cambia y hasta dónde podemos conocerla.
 
-## 1. Los presocráticos y el problema de la realidad
+## 1. La realidad y el conocimiento
 
-### ¿Qué tienen en común el hielo y el vapor?
+### La pregunta por la realidad
 
-- Aunque parezcan distintos, ambos son agua. Los milesios se preguntaron si toda la diversidad natural podría proceder de un mismo **principio**.
-- Tales eligió el agua, Anaximandro lo indeterminado y Anaxímenes el aire.
+- La **metafísica** estudia la realidad en su conjunto y los principios que la explican.
+- Uno de sus problemas es si la **apariencia** coincide con la **realidad**.
 
-### ¿Cómo reconocemos un río si el agua cambia?
+### La pregunta por el conocimiento
 
-- **Heráclito** entiende que el devenir sigue un orden que la razón puede comprender.
-- Para **Parménides**, admitir que algo empieza a ser exige explicar cómo podría proceder de lo que no es.
+- La **epistemología** estudia qué es conocer, de dónde proceden nuestros conocimientos y cuáles son sus límites.
+- Quien conoce, a diferencia de quien opina, puede dar razones de lo que afirma.
 
-### ¿Nace algo al mezclar los ingredientes?
+## 2. Los presocráticos
 
-- **Empédocles** explica la diversidad por las proporciones de tierra, agua, aire y fuego. **Anaxágoras** atribuye al entendimiento el inicio del movimiento.
-- Para **Demócrito**, los átomos se mueven en el vacío. Cambian sus agrupaciones mientras los átomos permanecen.
+### Del mito al _logos_
 
-## 2. Platón y el conocimiento de las Ideas
+- La filosofía nace en Jonia en el siglo VI a. C. Busca razones que puedan discutirse.
+- Los presocráticos investigan la **_physis_** y su principio, el **_arjé_**.
 
-### ¿Podemos dibujar la igualdad perfecta?
+### Los monistas
 
-- Dibuja dos líneas iguales. Al ampliar la imagen quizá descubras una pequeña diferencia.
-- Para reconocer la imperfección de las líneas ya tienes que comprender qué significa **igualdad**.
+- **Tales** propone el agua; **Anaximandro**, el _ápeiron_; y **Anaxímenes**, el aire.
+- Para los **pitagóricos**, el principio de la realidad es el número.
 
-### ¿Qué conoce la razón?
+### Heráclito y Parménides
 
-- Los sentidos muestran líneas concretas y cambiantes. La **razón** comprende la igualdad que sirve de criterio para compararlas.
-- Platón llama **Ideas** a las esencias estables que hacen posible ese conocimiento.
+- **Heráclito**: la realidad es **devenir**, un cambio constante regido por el _logos_.
+- **Parménides**: el ser es uno e inmóvil. Los sentidos engañan y la razón conduce a la verdad.
 
-### ¿Por qué compara Platón el Bien con el sol?
+### Los pluralistas
 
-- La luz del sol hace visibles las cosas y permite al ojo verlas.
-- De modo análogo, el **Bien** hace inteligibles las Ideas y permite que la razón las conozca.
+- El cambio es combinación y separación de elementos que permanecen.
+- **Empédocles** habla de cuatro raíces; **Anaxágoras**, de porciones de todo y del _Nous_; y **Demócrito**, de átomos y vacío.
 
-## 3. Aristóteles y la realidad de las cosas concretas
+## 3. Platón y las Ideas
 
-### ¿Qué cambia al pintar una mesa?
+### Dos mundos
 
-- El color es un **accidente**. Puede variar mientras la mesa sigue siendo la misma.
-- La madera es la **materia** y su organización como mesa es la **forma**.
+- El **mundo sensible** cambia y se percibe con los sentidos.
+- El **mundo inteligible** está formado por las **Ideas**, que son eternas y constituyen la verdadera realidad.
 
-### ¿Qué explica que haya una mesa en clase?
+### Dos formas de conocimiento
 
-- La madera y la estructura de la mesa responden a dos preguntas. ¿De qué está hecha? ¿Qué es?
-- Quien la fabrica es la **causa eficiente**. El uso para el que la construye es la **causa final**.
+- La **opinión** (_doxa_) se refiere a lo sensible. Comprende la imaginación y la creencia.
+- La **ciencia** (_episteme_) se refiere a las Ideas. Comprende el pensamiento y la inteligencia.
 
-### ¿Puede una bellota llegar a ser un olivo?
+### La Idea de Bien
 
-- La bellota es una encina **en potencia**. Sus posibilidades dependen de lo que ya es.
-- Al crecer en condiciones adecuadas, llega a ser una encina **en acto**.
+- Las Ideas son las **esencias** de las cosas, que participan de ellas y las imitan.
+- La **Idea de Bien** ilumina a las demás, como el Sol ilumina las cosas visibles.
 
-### ¿Cómo aprendemos qué es un árbol?
+### Conocer es recordar
 
-- Vemos árboles de tamaños y colores distintos. El entendimiento distingue los rasgos comunes de los que solo pertenecen a cada ejemplar.
-- Aristóteles llama **abstracción** a esta operación.
+- Según la **reminiscencia**, el alma contempló las Ideas antes de unirse al cuerpo.
+- La **alegoría de la caverna** representa el paso de lo sensible a lo inteligible.
 
-## 4. La creación y el conocimiento de la verdad en la filosofía medieval
+## 4. Aristóteles y la sustancia
 
-### ¿En qué se distingue crear de fabricar?
+### Sustancia y accidentes
 
-- Un artesano transforma materiales que ya existen.
-- En la idea cristiana de **creación**, también la existencia de esos materiales depende de Dios.
+- Las esencias están en las cosas concretas y no en un mundo separado.
+- La **sustancia** existe en sí misma. Los **accidentes** solo existen en una sustancia.
 
-### ¿Puede cambiar una verdad porque yo cambie de opinión?
+### Materia, forma y causas
 
-- Hoy puedo corregir una suma que ayer hice mal. La regla que me permite corregirla vale en ambos momentos.
-- Para **Agustín**, la iluminación divina permite a nuestra mente cambiante reconocer verdades eternas.
+- Las sustancias naturales se componen de **materia** y **forma**.
+- Todo se explica por cuatro causas: **material**, **formal**, **eficiente** y **final**.
 
-### ¿Basta definir un árbol para que exista?
+### Potencia y acto
 
-- Saber qué es un árbol equivale a conocer su **esencia**. Saber si hay uno en el patio exige otra comprobación.
-- Para **Tomás**, el árbol podría no existir. Su existencia depende en último término de un ser necesario.
+- El cambio es el paso de la **potencia** al **acto**.
+- Una semilla es un árbol en potencia.
 
-## 5. El racionalismo y el empirismo
+### El conocimiento
 
-### ¿Y si alguien me engaña en todo?
+- Todo conocimiento comienza en los sentidos.
+- Mediante la **abstracción**, el entendimiento capta lo universal en las cosas particulares.
 
-- **Descartes** lleva la duda hasta imaginar que un genio maligno altera sus razonamientos.
-- Incluso entonces tiene que existir quien duda. Así alcanza su primera certeza, **«Pienso, luego existo»**.
+## 5. La filosofía medieval
+
+### Agustín y la creación
+
+- Dios crea el mundo **de la nada**, tomando como modelo las ideas de su mente.
+- Esta doctrina se llama **ejemplarismo**.
+
+### Agustín y la iluminación
+
+- «**Si me equivoco, existo**» es una certeza que resiste al escepticismo.
+- La **iluminación** divina permite que una mente que cambia reconozca verdades eternas.
+
+### Tomás de Aquino
+
+- La **esencia** es lo que una cosa es y la **existencia**, el hecho de que sea real.
+- Los seres **contingentes** reciben la existencia de un **ser necesario**.
+
+### Ockham
+
+- No debemos suponer más realidades de las necesarias: es la **navaja de Ockham**.
+- Muchas verdades de la fe no pueden demostrarse mediante la razón.
+
+## 6. Racionalismo y empirismo
+
+### Dos respuestas al escepticismo
+
+- El **racionalismo** confía en la razón y en las **ideas innatas**.
+- El **empirismo** sostiene que todas las ideas proceden de la **experiencia**.
+
+### Descartes y la duda
+
+- La **duda metódica** alcanza a los sentidos, al sueño y, con el genio maligno, a las matemáticas.
+- «**Pienso, luego existo**» es la primera verdad segura.
 
 ### ¿Cuántas sustancias hay?
 
-- **Descartes** distingue a Dios, la sustancia infinita, de las sustancias creadas, pensante y extensa.
-- **Spinoza** admite una sola sustancia. **Leibniz** defiende una pluralidad de sustancias simples llamadas mónadas.
+- **Descartes** distingue tres: infinita, pensante y extensa.
+- **Spinoza** admite una sola, Dios o la naturaleza. **Leibniz**, infinitas mónadas.
 
-### ¿Qué conocemos de una manzana?
+### Locke y Berkeley
 
-- Para **Locke**, la sensación nos da el color o el sabor. La reflexión nos permite conocer operaciones como recordar.
-- **Berkeley** pregunta qué quedaría de la manzana si elimináramos toda cualidad perceptible. Rechaza un soporte material independiente de toda percepción.
+- Para **Locke**, la mente es al nacer una **hoja en blanco**.
+- Para **Berkeley**, el **ser** de las cosas sensibles es **ser percibido**.
 
-### ¿Es igual saborear que recordar?
+### Hume
 
-- **Hume** llama impresión a la percepción viva que tenemos al probar la fruta. Su recuerdo es una idea menos intensa.
-- Podemos rastrear las ideas simples hasta las impresiones de las que proceden.
+- Una idea solo tiene fundamento si procede de una **impresión**.
+- No percibimos la **conexión necesaria** entre causa y efecto. La esperamos por **costumbre**.
 
-### ¿Qué vemos cuando chocan dos bolas?
+### La crítica de la metafísica
 
-- Vemos el choque y después el movimiento de la segunda bola. ¿Vemos la necesidad que une ambos hechos?
-- La **costumbre** de verlos juntos nos lleva a esperar el segundo al observar el primero.
+- Según Hume, no tenemos impresión de la sustancia, de un yo permanente ni de Dios.
+- La **metafísica** carece, por tanto, de fundamento.
 
-## 6. Kant y los límites del conocimiento
+## 7. Kant y el conocimiento
 
-### ¿Qué ponemos nosotros al conocer?
+### El giro copernicano
 
-- El conocimiento empieza con la experiencia. Para **Kant**, el sujeto aporta las condiciones que permiten organizarla.
-- El espacio y el tiempo son las formas de nuestra sensibilidad.
+- La experiencia da el contenido del conocimiento y el sujeto lo ordena con formas **_a priori_**.
+- Los objetos se adaptan a nuestra forma de conocer.
 
-### ¿Qué distingue un suceso de una sucesión de miradas?
+### Sensibilidad y entendimiento
 
-- Puedo mirar primero el tejado o la puerta. En cambio, las posiciones de una barca que desciende por el río tienen un orden determinado.
-- La **causalidad** permite pensar que un cambio sucede según una regla.
+- La **sensibilidad** ordena lo que recibimos en el **espacio** y el **tiempo**.
+- El **entendimiento** lo piensa mediante **categorías**, como la causalidad.
 
-### ¿Tuvo el universo un comienzo absoluto?
+### Los límites
 
-- Al intentar conocer el mundo como una totalidad, la razón puede defender tesis opuestas. Kant llama **antinomias** a estos conflictos.
-- Las categorías proporcionan conocimiento cuando se aplican a lo que puede darse en la experiencia.
+- Conocemos los **fenómenos**, pero no la **cosa en sí**.
+- El alma, el mundo como totalidad y Dios quedan fuera de la experiencia. La metafísica no puede ser una ciencia.
 
-## 7. Nietzsche y la crítica a la idea de un mundo verdadero
+## 8. Nietzsche y el devenir
 
-### ¿Has visto dos hojas idénticas?
+### El error de Platón
 
-- Compara sus bordes y sus nervios. Para aplicarles el mismo **concepto** prescindimos de muchas diferencias.
-- ¿Qué perderíamos si solo conserváramos la definición de hoja?
+- Solo existe el mundo que percibimos, en el que todo cambia.
+- El mundo de las Ideas es una invención que nace del miedo al **devenir**.
 
-### ¿Dónde está la hoja perfecta?
+### Conceptos y perspectivas
 
-- Platón busca en lo estable el fundamento del saber.
-- **Nietzsche** pregunta si hemos convertido nuestra manera de clasificar las cosas en un supuesto mundo superior al que cambia.
+- Los **conceptos** son útiles, pero dejan de lado las diferencias entre las cosas.
+- Según el **perspectivismo**, todo conocimiento depende de un punto de vista.
 
-### ¿Qué ve cada cual en un bosque?
+## 9. El debate en la actualidad
 
-- Quien investiga una plaga y quien pinta un paisaje atienden a rasgos distintos de los mismos árboles.
-- Comparar **perspectivas** permite reconocer qué destaca cada mirada y qué deja fuera.
+### ¿Qué es real?
+
+- Se discute si solo existe lo que estudia la ciencia y si puede conocerse la existencia de Dios.
+- Las **realidades virtuales** replantean la diferencia entre apariencia y realidad.
+
+### ¿Qué podemos creer?
+
+- En la **posverdad**, los hechos influyen menos que las emociones y las creencias.
+- Sigue siendo necesario distinguir la opinión del conocimiento.

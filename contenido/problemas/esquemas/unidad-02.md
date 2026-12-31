@@ -1,85 +1,102 @@
 # Metafísica y epistemología
-## 1. Los presocráticos y el problema de la realidad
-- El principio de la naturaleza
-  - Tales y el agua
-  - Anaximandro y lo indeterminado
-  - Anaxímenes y el aire
-  - Pitagóricos y proporciones
-- Orden y devenir
-  - Heráclito y el orden del cambio
-  - Parménides y la imposibilidad del no ser
+## 1. La realidad y el conocimiento
+- Metafísica
+  - Qué es la realidad
+  - Apariencia y realidad
+- Epistemología
+  - Qué es conocer
+  - Opinión y conocimiento
+  - Verdad
+## 2. Los presocráticos
+- Monistas
+  - Tales: agua
+  - Anaximandro: ápeiron
+  - Anaxímenes: aire
+  - Pitagóricos: número
+- El cambio
+  - Heráclito: devenir y logos
+  - Parménides: ser uno e inmóvil
+  - Zenón: paradojas
 - Pluralistas
-  - Empédocles y las cuatro raíces
-  - Anaxágoras y el entendimiento ordenador
-  - Demócrito y el movimiento de los átomos en el vacío
-## 2. Platón y el conocimiento de las Ideas
+  - Empédocles: cuatro raíces
+  - Anaxágoras: porciones y Nous
+  - Demócrito: átomos y vacío
+## 3. Platón y las Ideas
 - Mundo sensible
-  - Cosas particulares y cambiantes
-  - Opinión basada en los sentidos
+  - Cosas cambiantes
+  - Opinión: imaginación y creencia
 - Mundo inteligible
-  - Ideas universales y estables
-  - Conocimiento racional de las esencias
+  - Ideas eternas
+  - Ciencia: pensamiento e inteligencia
 - Idea de Bien
-  - El sol hace visibles las cosas
-  - El Bien hace inteligibles las Ideas
-## 3. Aristóteles y la realidad de las cosas concretas
+  - Comparación con el Sol
+- Acceso a las Ideas
+  - Reminiscencia
+  - Dialéctica
+  - Caverna
+## 4. Aristóteles y la sustancia
 - Sustancia y accidentes
-  - Individuo concreto y propiedades variables
-  - Materia y forma
+- Materia y forma
 - Cuatro causas
   - Material y formal
   - Eficiente y final
-- Potencia y acto
-  - Posibilidades de cada ser
-  - Realización de una posibilidad
-- Abstracción
-  - Percepción de individuos
-  - Conocimiento de lo universal
-## 4. La creación y el conocimiento de la verdad en la filosofía medieval
-- Creación
-  - El artesano transforma materiales
-  - La materia también depende del creador
-- Agustín e iluminación
-  - Mente cambiante
-  - Verdades eternas
-- Tomás y la contingencia
+- Cambio
+  - Potencia y acto
+- Conocimiento
+  - Sentidos
+  - Abstracción
+## 5. La filosofía medieval
+- Agustín
+  - Creación de la nada
+  - Ideas en la mente de Dios
+  - Iluminación
+- Tomás de Aquino
   - Esencia y existencia
   - Seres contingentes y ser necesario
-## 5. El racionalismo y el empirismo
-- Duda metódica
-  - Hipótesis del genio maligno
-  - Certeza de existir mientras pienso
-- Sustancias
-  - Descartes y la distinción de mente y cuerpo
-  - Spinoza y la sustancia única
-  - Leibniz y las mónadas
-- Locke y Berkeley
-  - Locke y las ideas de sensación y reflexión
-  - Berkeley y la crítica del soporte material
-- Impresiones e ideas
-  - Vivacidad de la percepción presente
-  - Recuerdo menos intenso
-  - Relaciones de ideas y cuestiones de hecho
-- Hume y la causalidad
-  - Sucesión repetida
-  - Expectativa por costumbre
-## 6. Kant y los límites del conocimiento
+  - Razón y fe
+- Ockham
+  - Navaja
+  - Límites de la razón
+## 6. Racionalismo y empirismo
+- Descartes
+  - Duda metódica
+  - Pienso, luego existo
+  - Tres sustancias
+- Spinoza
+  - Sustancia única
+- Leibniz
+  - Mónadas
+- Locke
+  - Hoja en blanco
+- Berkeley
+  - Ser es ser percibido
+- Hume
+  - Impresiones e ideas
+  - Causalidad y costumbre
+  - Crítica de la metafísica
+## 7. Kant y el conocimiento
 - Giro copernicano
-  - El sujeto aporta condiciones del conocer
-  - Espacio y tiempo
-- Categorías
-  - Causalidad como regla del entendimiento
-  - Orden objetivo de los sucesos
-- Límites de la razón
-  - Fenómeno y cosa en sí
-  - Antinomias de la razón
-## 7. Nietzsche y la crítica a la idea de un mundo verdadero
-- Formación de conceptos
-  - Diferencias entre hojas
-  - Selección de rasgos comunes
-- Crítica a Platón
-  - Preferencia platónica por lo estable
-  - Nietzsche y la reivindicación del devenir
+  - Formas a priori
+  - Juicios sintéticos a priori
+- Facultades
+  - Sensibilidad: espacio y tiempo
+  - Entendimiento: categorías
+  - Razón: alma, mundo y Dios
+- Límites
+  - Fenómeno
+  - Cosa en sí
+## 8. Nietzsche y el devenir
+- Error de Platón
+  - Dos mundos
+  - Miedo al devenir
+- Conceptos
+  - Metáforas olvidadas
 - Perspectivismo
-  - Interpretación situada
-  - Comparación de puntos de vista
+## 9. El debate en la actualidad
+- Realidad
+  - Alcance de la ciencia
+  - Teísmo, ateísmo y agnosticismo
+  - Realidades virtuales
+- Conocimiento
+  - Posverdad
+  - Inteligencia artificial

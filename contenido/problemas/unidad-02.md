@@ -1,10 +1,16 @@
 # Unidad 2. Metafísica y epistemología
 
-## 1. Los presocráticos y el problema de la realidad
+## 1. La realidad y el conocimiento
 
-Si vemos una fotografía de cuando teníamos tres años, probablemente diremos «ese soy yo». Sin embargo, desde que se hizo la fotografía han cambiado nuestro cuerpo, nuestros gustos y hasta nuestra manera de pensar. ¿Qué ha permanecido para que podamos decir que seguimos siendo la misma persona? ¿Cómo hemos llegado a saber que aquel niño y nosotros somos la misma persona si ni siquiera recordamos el día en que nos hicieron la fotografía?
+La **metafísica** es la rama de la filosofía que se pregunta qué es la realidad y cuáles son los principios que la explican. Cada ciencia estudia una parte de lo que existe, como los seres vivos o los astros. La metafísica estudia, en cambio, la realidad en su conjunto, y por eso se ocupa de problemas muy generales, como qué significa existir, qué permanece cuando las cosas cambian o si hay algo más allá de lo material.
 
-La primera pregunta plantea un problema de **metafísica**, la rama de la filosofía que estudia qué es real y cuáles son los principios que permiten explicar lo que existe. La segunda plantea un problema de **epistemología** o teoría del conocimiento, que estudia cómo conocemos, qué razones tenemos para considerar verdadero lo que creemos saber y hasta dónde podemos conocer. Ambas cuestiones aparecen relacionadas desde los comienzos de la filosofía.
+Uno de esos problemas es la diferencia entre **apariencia** y **realidad**. La apariencia es el modo en que las cosas se nos muestran, y no siempre coincide con lo que son. Un remo metido en el agua parece doblado, aunque está recto. Muchos filósofos se han preguntado si ocurre algo semejante con el mundo que percibimos y si la verdadera realidad es distinta de lo que captan los sentidos.
+
+La **epistemología**, o teoría del conocimiento, estudia qué es conocer, de dónde proceden nuestros conocimientos y hasta dónde pueden llegar. Conocer no es lo mismo que opinar. Quien acierta por casualidad tiene una opinión verdadera, pero solo decimos que conoce algo quien puede dar razones de lo que afirma. Según la idea más extendida, una afirmación es **verdadera** cuando se corresponde con la realidad.
+
+Los dos problemas están relacionados, porque lo que podemos conocer depende de cómo es la realidad y, a la vez, solo sabemos cómo es la realidad a través de nuestro conocimiento. Los filósofos antiguos comenzaron preguntándose por la realidad. En la Edad Moderna pasó al primer plano la pregunta por el conocimiento.
+
+## 2. Los presocráticos
 
 La filosofía comienza cuando el ser humano se pregunta por la realidad de manera racional. Antes de la filosofía ya existían explicaciones míticas sobre el origen del cosmos, el papel de los dioses, el destino humano y el significado de los fenómenos naturales. Pero la filosofía introduce una forma distinta de explicar. Ya no se conforma con narrar una historia tradicional sobre el origen de las cosas, sino que busca razones que puedan discutirse, revisarse y tener validez más allá de una comunidad concreta.
 
@@ -44,7 +50,7 @@ Para responder al problema planteado por Parménides, los **pluralistas** sostie
 
 **Demócrito** defiende que la realidad está formada por **átomos y vacío**. Los átomos son partículas materiales, eternas, indivisibles y en movimiento. Se diferencian entre sí por su forma, tamaño y posición. Algunos serían lisos, otros angulosos y otros tendrían formas que facilitarían su unión. Al combinarse, forman los cuerpos que percibimos y, al separarse, estos desaparecen. Así, el cambio no afecta a los átomos mismos, sino a sus agrupaciones. En definitiva, la realidad puede explicarse sin recurrir a fines ni voluntades divinas, sino solo mediante materia, vacío y movimiento.
 
-## 2. Platón y el conocimiento de las Ideas
+## 3. Platón y las Ideas
 
 **Platón** supone un cambio importante respecto a los filósofos presocráticos. Mientras que estos habían intentado explicar la realidad sensible y los elementos que la componen, Platón se pregunta si un mundo sometido al cambio constante puede ser el fundamento del conocimiento verdadero. Si todo lo que percibimos mediante los sentidos cambia continuamente, ¿cómo es posible alcanzar conocimientos verdaderos y universales?
 
@@ -62,7 +68,13 @@ Además, las Ideas están jerarquizadas. En la cúspide se encuentra la **Idea d
 
 Por eso, Platón considera que el mundo físico no es caótico, sino que está ordenado según el modelo de las Ideas, de modo que el cosmos constituye un conjunto armónico, regido por proporciones matemáticas y orientado hacia el bien.
 
-## 3. Aristóteles y la realidad de las cosas concretas
+### La reminiscencia y el ascenso hacia las Ideas
+
+Las Ideas no se perciben con los sentidos, de modo que Platón tiene que explicar cómo llegamos a conocerlas. Su respuesta es la **reminiscencia** o _anámnesis_, según la cual **conocer es recordar**. El alma contempló las Ideas antes de unirse al cuerpo y las olvidó al nacer. Las cosas sensibles, que son copias de las Ideas, ayudan a recuperar ese recuerdo. Nunca hemos visto, por ejemplo, dos objetos perfectamente iguales, pero al comparar los que son casi iguales pensamos en la igualdad perfecta.
+
+El recuerdo no basta por sí solo, sino que exige un esfuerzo de la razón. Platón llama **dialéctica** al método que permite ascender de unas Ideas a otras hasta comprender la Idea de Bien. En la **alegoría de la caverna** representa este proceso mediante unos prisioneros que toman las sombras por la realidad. Uno de ellos sale al exterior y se acostumbra poco a poco a la luz, hasta que puede mirar el Sol. El interior de la caverna simboliza el mundo sensible, y el exterior, el mundo inteligible.
+
+## 4. Aristóteles y la sustancia
 
 **Aristóteles** rechaza la distinción platónica entre el mundo sensible y el mundo inteligible. Aunque estudió durante años en la Academia de Platón, termina considerando que la teoría de las Ideas es innecesaria y problemática. Si las Ideas existen en un mundo separado de las cosas sensibles, ¿cómo pueden explicar la realidad que observamos? ¿Cómo puede una Idea trascendente hacer que algo sea lo que es? Para Aristóteles, separar la realidad en dos mundos no resuelve el problema, sino que lo duplica: además de explicar las cosas sensibles, habría que explicar también la relación que mantienen con las Ideas. Por ello, rechaza el dualismo platónico y defiende que las esencias de las cosas sensibles se encuentran en las propias sustancias concretas.
 
@@ -90,108 +102,125 @@ Del mismo modo que Aristóteles rechaza el dualismo ontológico de Platón, tamb
 
 Por ello, Aristóteles sostiene que todo conocimiento comienza en los sentidos. No nacemos recordando Ideas contempladas antes de venir al mundo, como pensaba Platón. Conocemos primero individuos concretos: árboles, personas, animales u objetos. Después, mediante la memoria, la comparación y la **abstracción**, el entendimiento capta lo universal presente en ellos. Así, el conocimiento avanza de lo particular a lo universal.
 
-## 4. La creación y el conocimiento de la verdad en la filosofía medieval
+## 5. La filosofía medieval
 
-### Agustín de Hipona y las verdades eternas
+El cristianismo planteó un problema que los griegos no habían tratado del mismo modo. Platón y Aristóteles explicaban cómo está ordenado el mundo, pero daban por supuesto que siempre había existido alguna materia. Para los filósofos cristianos, el mundo entero ha sido **creado** por Dios, y hay que explicar por qué existe. Para hacerlo utilizaron los conceptos de la filosofía griega, que adaptaron a su fe.
 
-Al explicar cómo se fabrica una mesa, Aristóteles podía dar por supuesta la existencia de la madera. Si quisiéramos explicar de dónde procede la madera, tendríamos que hablar del árbol y, para explicar el origen de este, de la semilla. Pero ¿por qué existe algo en lugar de nada? Para los filósofos cristianos, hasta la materia con la que se hacen las cosas necesita una explicación.
+### Agustín de Hipona: las ideas en la mente de Dios
 
-Según **Agustín de Hipona**, Dios ha creado el mundo de la nada. Esto significa que, para crearlo, no ha necesitado disponer de una materia anterior. ¿De dónde procede entonces el orden que encontramos en las cosas? Agustín recupera la teoría de las Ideas de Platón y sitúa los modelos eternos de las cosas en la inteligencia divina. De acuerdo con ellos, Dios crea libremente los seres que existen en el tiempo.
+**Agustín de Hipona** (354-430) conserva de Platón la distinción entre las cosas cambiantes y sus modelos eternos, pero la modifica en dos puntos. Las Ideas ya no forman un mundo independiente, sino que se encuentran en la mente de Dios. Además, Dios no ordena una materia anterior, porque lo crea todo libremente y **de la nada** (_ex nihilo_). Esta doctrina recibe el nombre de **ejemplarismo**, ya que Dios crea las cosas tomando sus ideas como ejemplo o modelo.
 
-Esta distinción entre lo eterno y lo temporal plantea también un problema acerca del conocimiento. Imaginemos que dos personas discuten sobre el resultado de una suma. Para decidir quién tiene razón, ambas recurren a una verdad que vale por igual para las dos. Aunque se pusieran de acuerdo en que siete y tres suman once, seguirían estando equivocadas. ¿Cómo puede nuestra inteligencia, que cambia y se equivoca, conocer verdades que permanecen siempre iguales?
+En la teoría del conocimiento, Agustín se enfrenta al **escepticismo**, que niega que podamos alcanzar un conocimiento seguro. Incluso quien se equivoca tiene una certeza, la de que existe, porque para equivocarse hay que existir. Lo resume con la fórmula «**si me equivoco, existo**». Esta primera verdad se encuentra en el interior de uno mismo, y por eso Agustín aconseja buscar la verdad dentro y no en las cosas exteriores.
 
-Agustín invita al ser humano a buscar la verdad en su interior. Incluso quien duda de todo tiene la certeza de que existe, pues, si se engaña, tiene que existir para poder engañarse. Ahora bien, al examinar su interior descubre verdades que son superiores a su propia inteligencia, ya que le permiten juzgar y corregir sus razonamientos. Para explicar cómo las conocemos, Agustín recurre a la **iluminación divina**. Del mismo modo que la luz hace visibles los objetos, Dios hace posible que nuestra inteligencia reconozca la verdad.
+En su interior, la mente descubre también **verdades eternas**. Que siete y tres son diez es verdad siempre, aunque alguien se equivoque al sumar. Nuestra mente cambia y comete errores, así que no puede ser el origen de verdades que no cambian. Agustín no acepta la reminiscencia, porque el alma no existía antes que el cuerpo, y la sustituye por la **iluminación**. Así como la luz permite ver los objetos, Dios ilumina el entendimiento para que reconozca esas verdades.
 
-### Tomás de Aquino y la distinción entre esencia y existencia
+### Tomás de Aquino: esencia y existencia
 
-En el siglo XIII, **Tomás de Aquino** recoge la explicación aristotélica del conocimiento. Para conocer qué es un árbol partimos de los árboles concretos que percibimos y, mediante la abstracción, captamos lo que tienen en común. Tomás advierte, sin embargo, que hay dos preguntas que podemos contestar por separado. Una cosa es preguntar qué es un árbol y otra si existe algún árbol en el patio del instituto.
+En los siglos XII y XIII se tradujeron al latín las obras de Aristóteles que se habían perdido en Occidente. **Tomás de Aquino** (hacia 1225-1274) hace con él lo que Agustín había hecho con Platón. Acepta que el conocimiento comienza en los sentidos y que obtenemos los conceptos mediante la abstracción, y se sirve de la materia y la forma, o de la potencia y el acto, para explicar un mundo creado.
 
-Esta diferencia se advierte mejor si pensamos en un animal del que hemos oído hablar, pero que nunca hemos visto. Podemos entender perfectamente qué es un ave fénix y seguir sin saber si existe. La **esencia** responde a la pregunta por lo que una cosa es. La **existencia** es el acto por el que esa cosa es real. Según Tomás, en los seres creados, conocer su esencia deja abierta la cuestión de su existencia.
+Tomás distingue en las cosas dos aspectos. La **esencia** es lo que una cosa es y la **existencia**, el hecho de que sea real. Podemos entender qué es un ave fénix y no saber si hay alguna. Los seres del mundo son **contingentes**, es decir, existen, pero podrían no haber existido, porque su esencia no incluye la existencia. La han recibido, en último término, de un **ser necesario**, que existe por sí mismo y al que llamamos Dios. Solo en él la esencia y la existencia son lo mismo.
 
-El árbol del patio existe, pero podría no haber existido. A los seres que pueden existir o no existir los llamamos **contingentes**. Para Tomás, ninguno de ellos tiene en sí mismo la razón última de su existencia. En una de sus cinco vías parte de la contingencia de las cosas para defender que tiene que haber un **ser necesario** que fundamente la existencia de los demás. En Dios, a diferencia de lo que sucede en las criaturas, la esencia y la existencia se identifican.
+Este razonamiento muestra cómo entiende Tomás la metafísica. La razón parte de lo que percibimos y puede llegar a demostrar la existencia de Dios, como intenta en sus **cinco vías**. Otras verdades, como la Trinidad, superan la razón y solo se conocen por la fe. La razón y la fe son caminos distintos, pero no pueden contradecirse, porque la verdad es una.
 
-Al razonar de este modo, Tomás parte de la experiencia y llega a afirmar la existencia de una realidad que no percibimos por los sentidos. ¿Hasta dónde podemos llegar por ese camino? ¿Qué garantías tenemos de que nuestras ideas se corresponden con algo que existe fuera de nuestra mente?
+En el siglo XIV, **Guillermo de Ockham** fue más exigente con lo que puede demostrarse. Según el principio conocido como **navaja de Ockham**, no debemos suponer más realidades de las necesarias para explicar algo. Aplicó este rigor a los argumentos sobre Dios y concluyó que muchas de las verdades que la fe enseña sobre él no pueden demostrarse. De este modo separó el campo de la razón del campo de la fe.
 
-## 5. El racionalismo y el empirismo
+## 6. Racionalismo y empirismo
 
-### Descartes y la búsqueda de una primera certeza
+La revolución científica mostró que la imagen del universo aceptada durante siglos era falsa, y esto hizo que resurgiera el escepticismo. Si la humanidad se había equivocado durante tanto tiempo, también podían ser falsas otras creencias. Los filósofos de los siglos XVII y XVIII buscaron por ello un **fundamento seguro** para el conocimiento, y lo hicieron desde dos corrientes:
 
-En el siglo XVII, **René Descartes** se propone averiguar si hay alguna verdad de la que resulte imposible dudar. En lugar de examinar una por una todas sus opiniones, decide revisar los fundamentos en los que se apoyan. Si encuentra algún motivo para dudar de ellos, dejará provisionalmente en suspenso las creencias que dependen de esos fundamentos. Por eso hablamos de **duda metódica**.
+- **Racionalismo.** La razón puede alcanzar por sí misma verdades sobre la realidad. Parte de **ideas innatas**, que la mente posee sin haberlas obtenido de los sentidos, y avanza mediante la deducción, como las matemáticas.
+- **Empirismo.** Todas nuestras ideas proceden de la **experiencia**. No hay ideas innatas, y el conocimiento no puede ir más allá de lo que hemos experimentado.
 
-En ocasiones, una torre que de lejos parece redonda resulta ser cuadrada cuando nos acercamos. Podemos corregir el error mirando la torre desde más cerca. Pero ¿cómo sabemos que ahora estamos despiertos? A veces soñamos que hablamos con alguien y, mientras dura el sueño, estamos convencidos de que esa persona se encuentra delante de nosotros. Si ahora estuviéramos soñando, podríamos equivocarnos incluso al afirmar que tenemos un libro entre las manos.
+### Descartes y la primera certeza
 
-Parece que hay verdades que resisten esta duda. Tanto si estoy despierto como si sueño, dos y tres suman cinco. Descartes lleva entonces la duda hasta el extremo de imaginar que un **genio maligno**, tan poderoso como astuto, consigue que me equivoque cada vez que hago una operación, incluso cuando estoy completamente seguro del resultado.
+**René Descartes** (1596-1650) quiere dar a la filosofía la seguridad de las matemáticas. Para conseguirlo utiliza la **duda metódica**, que consiste en rechazar provisionalmente todo aquello de lo que se pueda dudar. No es un escéptico, porque no duda para quedarse en la duda, sino para encontrar una verdad indudable. La duda avanza en tres pasos:
 
-Hay algo, sin embargo, que ni siquiera ese genio podría conseguir. Para engañarme tiene que haber alguien a quien engañar. Mientras dudo, estoy pensando y, mientras pienso, tengo la certeza de que existo. Descartes expresa esta primera verdad mediante la fórmula **«Pienso, luego existo»**. También Agustín había encontrado una certeza en el hecho de equivocarse. Descartes se propone ahora reconstruir todo el conocimiento a partir de esa primera certeza.
+- **Los sentidos.** Nos han engañado alguna vez, así que no son un fundamento seguro.
+- **El sueño.** Algunos sueños parecen reales, y no podemos descartar que lo que percibimos ahora sea también un sueño.
+- **El genio maligno.** Un ser muy poderoso podría hacer que nos equivocáramos incluso en las matemáticas. Descartes no afirma que exista, pero su mera posibilidad basta para dudar.
 
-### ¿Cuántas sustancias existen?
+Hay algo, sin embargo, que resiste la duda. Quien duda está pensando, y para pensar tiene que existir. «**Pienso, luego existo**» (_cogito, ergo sum_) es la primera verdad segura. De ella obtiene Descartes un criterio, según el cual es verdadero todo lo que la razón percibe con la misma claridad y distinción.
 
-De momento sé que existo como ser que piensa. Todavía puedo dudar de que tenga cuerpo. ¿Cómo pasar de la certeza de mi propio pensamiento al conocimiento de una realidad exterior? Entre las ideas que descubre en su mente, Descartes encuentra la de un ser infinito y perfecto. Según él, un ser finito e imperfecto como el ser humano carece por sí solo de la perfección necesaria para ser la causa de esa idea. De ahí concluye que Dios existe.
+Queda por demostrar que existe algo fuera del pensamiento. Descartes encuentra en su mente la idea innata de un ser infinito y perfecto. Él mismo, que es finito e imperfecto, no puede ser su causa, y concluye que esa idea procede de un ser que realmente es infinito, es decir, Dios. Como un ser perfecto no puede querer engañarnos, podemos confiar en que el mundo material existe. Descartes distingue así tres **sustancias**:
 
-Puesto que el engaño es una imperfección, Descartes considera que Dios garantiza la verdad de aquello que la razón percibe con claridad y distinción. Podemos equivocarnos cuando nos precipitamos al juzgar, pero Dios nos habría hecho sistemáticamente víctimas del engaño si nuestra inclinación natural a atribuir las sensaciones a cuerpos exteriores fuese enteramente falsa.
+- **Sustancia infinita** (_res infinita_). Es Dios, del que dependen las demás.
+- **Sustancia pensante** (_res cogitans_). Es el alma o la mente, cuya esencia es pensar.
+- **Sustancia extensa** (_res extensa_). Son los cuerpos, que ocupan un lugar en el espacio y funcionan según leyes mecánicas.
 
-Descartes distingue así la **sustancia infinita**, que es Dios, y dos tipos de sustancias finitas que dependen de él. Lo propio de la **sustancia pensante** es pensar y lo propio de la **sustancia extensa** es ocupar un lugar en el espacio. Podemos medir la longitud de una mesa, pero ¿cuántos centímetros mide el recuerdo que tenemos de ella?
+### Spinoza y Leibniz: una sustancia o infinitas
 
-Los filósofos **racionalistas** comparten la confianza en que la razón puede alcanzar conocimientos sobre la realidad a partir de principios independientes de la experiencia. Sin embargo, llegaron a conclusiones muy distintas. **Spinoza** se pregunta cómo puede ser sustancia algo que depende de otra cosa para existir. Si llevamos hasta sus últimas consecuencias la exigencia de independencia, solo hay una sustancia infinita, Dios o la naturaleza. Cada uno de nosotros es una manera concreta de ser de esa única realidad, es decir, un modo suyo.
+**Baruch Spinoza** (1632-1677) toma en serio la definición de sustancia. Si es aquello que no necesita nada más para existir, solo puede haber una, que es Dios. Fuera de él no hay nada, de modo que Dios y la naturaleza son lo mismo. Esta doctrina se llama **panteísmo**. El pensamiento y la extensión no son sustancias, sino **atributos** de la única que existe, y cada persona o cada cosa es un **modo**, una manifestación concreta suya.
 
-**Leibniz**, en cambio, considera que, si hay cosas compuestas, tiene que haber unidades simples que las constituyan. Una parte de la materia, por pequeña que sea, siempre tiene extensión y puede dividirse en partes. Por ello, las sustancias verdaderamente simples han de carecer de extensión. Leibniz las llama **mónadas**. Cada una representa el universo desde su propio punto de vista. ¿Cómo decidir entre explicaciones tan distintas si todas pretenden apoyarse en la razón?
+**Gottfried Wilhelm Leibniz** (1646-1716) llega a la conclusión contraria y defiende que hay infinitas sustancias. Las llama **mónadas** y las concibe como unidades simples e inmateriales, porque todo lo material puede dividirse. No influyen unas en otras. Si el mundo está ordenado es porque Dios las ha coordinado desde el principio, como relojes que marcan la misma hora sin estar conectados. A este orden lo llama **armonía preestablecida**.
 
-### Locke y Berkeley ante el origen de las ideas
+Los tres confían en la razón y, sin embargo, obtienen tres imágenes distintas de la realidad. Los empiristas verán en este desacuerdo un motivo para examinar primero de dónde proceden nuestras ideas.
 
-Los defensores del **empirismo** proponen empezar por examinar de dónde proceden nuestras ideas. Para **John Locke**, al nacer, nuestra mente se parece a una hoja en blanco. Todo lo que llegamos a pensar tiene su origen en la experiencia. Mediante la **sensación** conocemos cualidades de los objetos exteriores, como los colores y los sabores. Mediante la **reflexión** conocemos las operaciones de nuestra propia mente, como recordar, comparar o dudar.
+### Locke y Berkeley: el origen de las ideas
 
-Al comer una manzana percibimos su color, su sabor, su olor y su consistencia. Como solemos encontrar juntas esas cualidades, suponemos que pertenecen a una misma cosa que les sirve de soporte. Pero, si prescindimos de todas ellas, ¿qué conocemos de la sustancia que supuestamente las sostiene? Locke admite que suponemos su existencia, aunque apenas sepamos en qué consiste.
+**John Locke** (1632-1704) rechaza las ideas innatas. La mente es al nacer una **hoja en blanco** (_tabula rasa_), y todo lo que contiene procede de la experiencia. Las **ideas simples** se reciben de los sentidos o de la observación de la propia mente, y al combinarlas formamos las **ideas complejas**. De una manzana percibimos el color, el olor o la forma, y suponemos que hay una sustancia que sostiene esas cualidades. Locke cree que el mundo exterior existe, pero admite que no sabemos qué es esa sustancia.
 
-**George Berkeley** lleva más lejos la pregunta. Si todo lo que percibimos de la manzana son cualidades sensibles, ¿qué razón tenemos para añadir una sustancia material que, por definición, nunca percibimos? Para Berkeley, el ser de las cosas sensibles consiste en ser percibidas. ¿Desaparece entonces la manzana cuando salimos de la habitación? Berkeley sostiene que su existencia es independiente de que la percibamos tú o yo, pues Dios la percibe siempre. Distingue así las ideas percibidas de los espíritus que las perciben.
+**George Berkeley** (1685-1753) da un paso más. Si solo percibimos cualidades, no hay razón para suponer una materia que nadie ha percibido. Para las cosas sensibles, **ser es ser percibido**. Berkeley no dice que la manzana sea una ilusión, sino que no existe con independencia de una mente que la perciba. Tampoco desaparece cuando nadie la mira, porque Dios lo percibe todo continuamente. Solo existen, por tanto, Dios, las almas y sus ideas.
 
 ### Hume y la crítica de la metafísica
 
-**David Hume** propone una manera de averiguar si entendemos realmente las palabras que utilizamos. Pensemos en la diferencia entre quemarnos un dedo y recordar al día siguiente el dolor que sentimos. Hume llama **impresiones** a las percepciones más vivas, como el dolor que experimentamos al quemarnos, e **ideas** a las imágenes menos vivas de esas percepciones al pensar o recordar. Cuando dudemos del significado de una idea, conviene preguntarnos de qué impresión procede.
+**David Hume** (1711-1776) lleva el empirismo hasta sus últimas consecuencias. Distingue las **impresiones**, que son percepciones directas y vivas, y las **ideas**, que son copias más débiles de ellas. Sentir una quemadura es una impresión, y recordarla, una idea. De aquí obtiene un criterio para examinar cualquier idea, que consiste en buscar la impresión de la que procede. Si no la hay, la idea carece de fundamento.
 
-Hume distingue entre las **relaciones de ideas** y las **cuestiones de hecho**. Podemos averiguar que tres veces cinco son quince sin consultar lo que ocurre en el mundo. Negarlo supone una contradicción. En cambio, para saber si hay quince alumnos en clase tenemos que comprobarlo. Podría haber catorce sin que ello implicase contradicción alguna.
+Todo lo que podemos conocer pertenece a uno de estos dos tipos:
 
-¿Cómo llegamos entonces a conocer hechos que todavía no hemos observado? Al ver que una bola de billar se dirige hacia otra, anticipamos lo que va a suceder. Vemos el movimiento de la primera, el choque y, a continuación, el movimiento de la segunda. ¿En qué momento hemos percibido la **conexión necesaria** que obliga a la segunda bola a moverse? Según Hume, después de observar muchas veces una sucesión semejante, la **costumbre** hace que, al percibir el primer acontecimiento, esperemos el segundo.
+- **Relaciones de ideas.** Son las verdades de las matemáticas y la lógica. Son necesarias, porque negarlas supone una contradicción, pero no informan de lo que sucede en el mundo.
+- **Cuestiones de hecho.** Se refieren al mundo y solo se conocen por la experiencia. Son contingentes, porque lo contrario siempre es posible. Podemos pensar sin contradicción que mañana no saldrá el Sol.
 
-Hume aplica el mismo análisis al conocimiento de nosotros mismos. Si dirijo la atención a mi interior, encuentro sensaciones, recuerdos, deseos y pensamientos que se suceden. ¿Encuentro además una impresión constante de un yo que permanezca idéntico durante toda mi vida? Descartes había pasado de la certeza de que piensa a afirmar que es una sustancia pensante. Para Hume, la experiencia nos da a conocer la sucesión de nuestras percepciones, pero resulta insuficiente para justificar ese paso.
+Hume aplica su criterio a la **causalidad**, en la que se basa nuestro conocimiento de los hechos. Cuando una bola de billar golpea a otra, vemos que la segunda se mueve después de la primera, pero no vemos ninguna **conexión necesaria** entre ambos sucesos. Como siempre los hemos visto juntos, la **costumbre** nos lleva a esperar que se repitan. Esta confianza es imprescindible para vivir y para hacer ciencia, aunque no hay manera de demostrar que el futuro será igual que el pasado.
 
-## 6. Kant y los límites del conocimiento
+Del mismo modo examina las tres sustancias de Descartes. De los cuerpos solo tenemos impresiones de sus cualidades. Del **yo** no hay una impresión constante, porque al mirar hacia nuestro interior solo encontramos percepciones que se suceden. De Dios no tenemos impresión alguna, y su existencia no puede demostrarse. La **metafísica** carece, por tanto, de fundamento, y la ciencia misma solo alcanza un conocimiento probable.
 
-### ¿Qué aporta el sujeto al conocer?
+## 7. Kant y el conocimiento
 
-A **Immanuel Kant** le preocupa especialmente la crítica de Hume a la causalidad. Si la experiencia solo nos enseña lo que ha ocurrido hasta ahora, ¿con qué derecho afirmamos que todo acontecimiento tiene necesariamente una causa? Por muchas veces que hayamos observado dos hechos seguidos, siempre podemos preguntarnos si sucederá lo mismo la próxima vez.
+**Immanuel Kant** (1724-1804) se formó en el racionalismo y reconoció que Hume lo había despertado de su «sueño dogmático», es decir, de una confianza en la razón que no se había sometido a examen. Tampoco podía aceptar que la ciencia se basara en la costumbre, porque la física de Newton formulaba leyes universales y necesarias. Kant se propone averiguar qué hace posible la ciencia y si también la metafísica puede serlo.
 
-Kant admite que todo nuestro conocimiento comienza con la experiencia, pero se pregunta si todo él procede de ella. Hasta ahora hemos supuesto que, para conocer un objeto, nuestra mente debe ajustarse a él. ¿Qué ocurriría si, para que algo pueda ser conocido por nosotros, tuviera que ajustarse a nuestra manera de conocer? A esta inversión en la forma de plantear el problema se la conoce como el **giro copernicano** de Kant.
+### El giro copernicano
 
-Cuando percibimos una mesa, la situamos a cierta distancia de nosotros, delante de una silla o junto a una ventana. También distinguimos el momento en que entramos en el aula del momento en que nos sentamos. Según Kant, el **espacio y el tiempo** son las formas que tiene nuestra sensibilidad de ordenar lo que percibimos. Son *a priori* porque constituyen condiciones que hacen posible la experiencia. Para reconocer que dos objetos están uno al lado del otro ya tenemos que representarnos el espacio.
+Kant da la razón en parte a las dos corrientes. Todo conocimiento comienza con la experiencia, como decían los empiristas, pero no todo él procede de ella. La experiencia proporciona el contenido, y el sujeto lo ordena mediante unas formas y unos conceptos **_a priori_**, que no se obtienen de la experiencia porque son la condición para tenerla.
 
-### La causalidad y la experiencia
+Hasta entonces se había supuesto que el conocimiento debía adaptarse a los objetos. Kant propone lo contrario, que los objetos, para ser conocidos, se adapten a nuestra forma de conocer. Compara este cambio con el de Copérnico, que explicó mejor el movimiento de los astros al dejar de suponer que giraban alrededor de la Tierra, y por eso se habla de **giro copernicano**. El sujeto no inventa la realidad, pero solo puede conocerla según sus propias condiciones.
 
-Además de recibir impresiones sensibles, necesitamos relacionarlas para comprender lo que sucede. Kant propone comparar dos situaciones. Cuando observo una casa, puedo empezar por el tejado y terminar por la puerta o hacerlo al revés. En ambos casos mis percepciones se suceden en el tiempo, pero de ahí no concluyo que la casa haya experimentado un cambio.
+La ciencia se compone, según Kant, de **juicios sintéticos _a priori_**. Son sintéticos porque amplían lo que sabemos, a diferencia de los **analíticos**, que solo explican lo que ya contiene un concepto, como «el triángulo tiene tres lados». Y son _a priori_ porque valen de manera universal y necesaria, algo que la experiencia no puede garantizar. «Todo lo que sucede tiene una causa» es uno de ellos.
 
-Supongamos ahora que observo un barco que desciende por un río. Primero lo veo junto a un puente y después junto a un molino situado aguas abajo. En esta ocasión entiendo que es el barco el que ha cambiado de lugar. El orden de esas dos posiciones en el trayecto que acabo de observar es independiente de mis preferencias al mirar. ¿Cómo distingo una sucesión de percepciones mías de una sucesión que atribuyo al objeto?
+### La sensibilidad y el entendimiento
 
-Según Kant, para reconocer que ha ocurrido un acontecimiento, entendemos que el estado posterior se sigue del anterior de acuerdo con alguna regla. La **causalidad** es una de las **categorías**, es decir, uno de los conceptos *a priori* mediante los cuales el entendimiento organiza lo que recibimos a través de los sentidos. Que todo cambio tenga una causa es una condición para conocerlo como acontecimiento. Averiguar si el barco se ha desplazado por la corriente, por la acción del motor o por ambas cosas requiere una investigación concreta.
+En el conocimiento intervienen dos facultades que se necesitan mutuamente:
 
-### ¿Es posible la metafísica como ciencia?
+- **Sensibilidad.** Es la capacidad de recibir impresiones. Las ordena en el **espacio** y el **tiempo**, que no son cosas que existan fuera de nosotros, sino las formas de nuestra manera de percibir.
+- **Entendimiento.** Es la capacidad de pensar lo que percibimos. Lo organiza mediante unos conceptos _a priori_ llamados **categorías**, como la sustancia y la causalidad.
 
-Kant llama **fenómeno** al objeto tal como podemos conocerlo mediante nuestra sensibilidad y nuestro entendimiento. La casa que observamos es un fenómeno, aunque nadie se engañe al mirarla. La distinción entre fenómeno y **cosa en sí** se refiere a la diferencia entre las cosas tal como las conocemos y lo que puedan ser independientemente de nuestra manera de conocerlas. El concepto de **noúmeno**, entendido en sentido negativo, señala el límite de nuestro conocimiento sensible.
+Sin la sensibilidad no tendríamos nada que pensar, y sin el entendimiento solo tendríamos sensaciones desordenadas. Con esta teoría responde Kant a Hume. Es cierto que la causalidad no se percibe, pero tampoco es una costumbre, sino una regla que el entendimiento aplica a todo lo que percibimos. Por eso podemos estar seguros de que cualquier suceso tendrá una causa, aunque haga falta la experiencia para averiguar cuál es.
 
-La razón busca una explicación cada vez más completa. Al preguntar por la causa de un acontecimiento, podemos preguntar a su vez por la causa de esa causa. En su búsqueda de un fundamento último, la razón llega a plantearse cuestiones acerca del alma, del mundo considerado como una totalidad y de Dios. El problema surge cuando pretende conocer esas realidades aplicándoles las mismas categorías con las que ordenamos la experiencia.
+### La imposibilidad de la metafísica como ciencia
 
-Podemos investigar cuándo comenzó un acontecimiento concreto. Pero, si preguntamos si el mundo en su conjunto tuvo un comienzo en el tiempo o si ha existido siempre, la razón encuentra argumentos para defender las dos respuestas opuestas. Kant llama **antinomias** a estos conflictos de la razón. La metafísica tradicional, cuando pretende conocer lo que está más allá de toda experiencia posible, carece de las condiciones necesarias para constituirse como ciencia. De esta limitación tampoco se deduce que Dios no exista o que el alma sea mortal.
+De lo anterior se sigue un límite. Kant llama **fenómeno** a la cosa tal como aparece ante nosotros, ordenada por el espacio, el tiempo y las categorías. Llama **noúmeno**, o **cosa en sí**, a lo que esa cosa sería con independencia de nuestra forma de conocer. Solo podemos conocer los fenómenos.
 
-## 7. Nietzsche y la crítica a la idea de un mundo verdadero
+La **razón** busca siempre explicaciones más generales y tiende a ir más allá de la experiencia. Así forma tres ideas, la de **alma**, la de **mundo** como totalidad y la de **Dios**. Ninguna corresponde a algo que podamos percibir, y cuando se pretende conocerlas se cae en razonamientos engañosos. Se puede argumentar, por ejemplo, que el mundo tuvo un comienzo y también que no lo tuvo.
 
-### ¿Qué perdemos al formar un concepto?
+La metafísica no puede ser, por tanto, una ciencia. Esto no significa que Dios no exista o que el alma sea mortal, porque la razón tampoco puede demostrar eso. Kant cree que estas ideas conservan su valor en la moral, y asigna a la metafísica una tarea nueva, la de examinar la razón y señalar sus límites.
 
-En el siglo XIX, **Friedrich Nietzsche** vuelve a plantear una dificultad que ya encontramos al estudiar a los presocráticos. Si todo cambia, ¿por qué damos más valor a lo que permanece idéntico que a lo que se transforma? Recordemos cómo explicaba Aristóteles la formación de los conceptos. Al observar muchos individuos concretos, el entendimiento capta lo que tienen en común. Nietzsche se pregunta qué hemos tenido que dejar de lado para conseguirlo.
+## 8. Nietzsche y el devenir
 
-En *Sobre verdad y mentira en sentido extramoral*, Nietzsche propone el ejemplo de la hoja. Si recogemos varias hojas de un mismo árbol y las comparamos, difícilmente encontraremos dos exactamente iguales. Para aplicarles a todas la palabra «hoja» prescindimos de las diferencias de tamaño, color, forma y nervaduras. Esta operación nos permite reconocer otras hojas y entendernos al hablar. El problema aparece cuando olvidamos cómo hemos formado el concepto y acabamos imaginando que existe una hoja perfecta de la que las hojas concretas serían copias defectuosas.
+Hume y Kant habían discutido si la metafísica podía conocer una realidad superior a la que percibimos. En el siglo XIX, **Friedrich Nietzsche** (1844-1900) plantea otra cuestión, la de por qué los filósofos han necesitado creer en ella.
 
-### La crítica a Platón y el perspectivismo
+### El error de Platón
 
-Según Nietzsche, la filosofía platónica ha dado mayor realidad a las Ideas eternas e inmutables que a las cosas que nacen, cambian y desaparecen. De este modo, el mundo en el que vivimos ha quedado reducido a la condición de apariencia. Nietzsche recupera la importancia que Heráclito había concedido al **devenir**. Si eliminamos la suposición de que existe otro mundo que merece en exclusiva el nombre de verdadero, ¿qué sentido tiene seguir llamando aparente a este?
+Platón dividió la realidad en dos mundos y consideró verdadero el que no cambia. Para Nietzsche, este es el error del que procede toda la metafísica occidental. No hay más mundo que el que percibimos, y en él todo cambia, como había dicho Heráclito. El mundo de las Ideas es una invención que nace del miedo al **devenir**, es decir, al cambio, al sufrimiento y a la muerte. Resulta además perjudicial, porque enseña a despreciar la única vida que tenemos.
 
-También nuestro conocimiento forma parte de esa realidad cambiante. Conocemos desde un cuerpo, con unas necesidades, unos intereses y una historia. A esta manera de entender el conocimiento se la denomina **perspectivismo**. Para Nietzsche, podemos enriquecer nuestra comprensión de las cosas en la medida en que seamos capaces de adoptar perspectivas distintas y de contrastar lo que cada una nos permite apreciar. La pretensión de conocer desde ningún punto de vista resulta tan difícil de entender como la de ver sin ojos.
+### Los conceptos y el perspectivismo
 
-Volvamos a la fotografía de nuestra infancia. Al afirmar que somos la misma persona, ¿qué queremos decir exactamente? Podemos señalar que nuestro cuerpo ha crecido, que conservamos algunos recuerdos o que otras personas han seguido nuestra vida desde entonces. Hume nos preguntaría si entre todas esas experiencias encontramos alguna que permanezca siempre idéntica. Nietzsche nos invitaría a fijarnos en las diferencias que dejamos de lado al decir que seguimos siendo los mismos. Para saber qué permanece a través del cambio tenemos que aclarar también cómo hemos llegado a conocerlo.
+Este error se apoya en una confianza excesiva en los **conceptos**. No hay dos hojas iguales, pero para llamar «hoja» a todas dejamos de lado sus diferencias. Los conceptos son útiles porque nos permiten orientarnos y hablar con los demás. El engaño comienza cuando olvidamos que los hemos creado nosotros y pensamos que existe una hoja perfecta, de la que las demás serían copias. Nietzsche los compara por ello con **metáforas** que, a fuerza de usarse, han dejado de reconocerse como tales.
+
+De esta crítica se deriva el **perspectivismo**, según el cual todo conocimiento depende del punto de vista de quien conoce, de su cuerpo, sus necesidades y sus intereses. No hay una verdad absoluta, válida para todos y desde ninguna perspectiva. Esto no quiere decir que todas las interpretaciones valgan lo mismo, porque unas son más ricas y favorecen la vida más que otras. También la ciencia es, para Nietzsche, una interpretación, que deja fuera lo individual y lo cambiante.
+
+## 9. El debate en la actualidad
+
+Muchos de los problemas anteriores siguen abiertos. Las ciencias explican hoy gran parte de lo que los presocráticos querían saber, y algunos filósofos defienden que solo existe lo que ellas pueden estudiar. Otros responden que la ciencia no contesta a preguntas como por qué existe algo o qué sentido tiene. Tampoco hay acuerdo sobre la existencia de Dios. El **teísmo** la afirma, el **ateísmo** la niega y el **agnosticismo** sostiene que no podemos saberlo.
+
+La diferencia entre apariencia y realidad ha tomado una forma nueva con las **realidades virtuales**. Un entorno creado por ordenador no existe del mismo modo que una mesa, pero en él se producen conversaciones, compras o amistades que tienen efectos reales. Se discute por ello si lo virtual es una simple apariencia o una clase distinta de realidad.
+
+El conocimiento también encuentra dificultades propias de nuestra época. Se habla de **posverdad** cuando los hechos influyen en la opinión pública menos que las emociones y las creencias personales. Las redes sociales y las imágenes generadas mediante **inteligencia artificial** permiten difundir con facilidad noticias falsas. Que toda persona tenga su punto de vista no significa que todas las afirmaciones estén igual de justificadas, y distinguir la opinión del conocimiento, como pedía Platón, sigue siendo necesario.

@@ -1,332 +1,332 @@
 [
   {
-    "q": "¿Qué pregunta pertenece a la epistemología?",
+    "q": "¿De qué se ocupa la metafísica?",
     "o": [
-      "¿Qué sustancias existen?",
-      "¿Qué hace justa una ley?",
-      "¿Cómo justificamos lo que creemos saber?",
-      "¿Qué es el tiempo?"
+      "De los métodos de cada ciencia.",
+      "De las normas de conducta.",
+      "De la realidad en su conjunto.",
+      "De la validez de los razonamientos."
     ],
     "a": 2,
-    "e": "La epistemología examina el origen, la justificación y los límites del conocimiento."
+    "e": "Se pregunta qué es la realidad y cuáles son los principios que la explican."
   },
   {
-    "q": "¿Qué buscaban los milesios al investigar el arjé?",
+    "q": "¿Qué distingue el conocimiento de la opinión acertada?",
     "o": [
-      "Un principio natural que explicase la diversidad",
-      "Una norma para gobernar la ciudad",
-      "Un modelo de demostración matemática",
-      "Una definición universal de justicia"
+      "Poder dar razones de lo que se afirma.",
+      "Compartirla con la mayoría.",
+      "Estar muy convencido de ella.",
+      "Haberla aprendido de niño."
     ],
     "a": 0,
-    "e": "Tales, Anaximandro y Anaxímenes propusieron distintos principios para explicar la naturaleza."
+    "e": "Quien acierta por casualidad tiene una opinión verdadera, pero no conoce."
   },
   {
-    "q": "¿Qué distingue la propuesta de Anaximandro de la de Tales?",
+    "q": "¿Qué buscaban los presocráticos con el arjé?",
     "o": [
-      "El agua origina todas las cosas.",
-      "El aire se condensa y se dilata.",
-      "El vacío permite moverse a los átomos.",
-      "El principio es indeterminado."
+      "La mejor forma de gobierno.",
+      "El origen divino de las leyes.",
+      "La definición de la virtud.",
+      "El principio originario de la naturaleza."
     ],
     "a": 3,
-    "e": "El ápeiron carece de la determinación propia de un elemento concreto como el agua."
+    "e": "Es aquello de lo que proceden y están hechas todas las cosas."
   },
   {
-    "q": "¿Qué expresa la imagen del río en Heráclito?",
+    "q": "¿Por qué rechaza Anaximandro que el principio sea un elemento concreto?",
     "o": [
-      "El movimiento solo existe en la imaginación.",
-      "El cambio puede seguir un orden.",
-      "El agua es el origen de todo.",
-      "La realidad carece de regularidad."
+      "Porque los elementos no existen.",
+      "Porque no explicaría las cualidades opuestas a las suyas.",
+      "Porque solo los dioses pueden ser principio.",
+      "Porque los sentidos no perciben el agua."
     ],
     "a": 1,
-    "e": "Las aguas se renuevan siguiendo un curso. El Logos permite comprender el orden del devenir."
+    "e": "El agua es húmeda y no explica lo seco. Por eso propone el ápeiron, lo indefinido."
   },
   {
-    "q": "¿Qué dificultad plantea Parménides al explicar el nacimiento de algo?",
+    "q": "¿Qué sostiene Heráclito sobre el cambio?",
     "o": [
-      "Cómo se combinan los cuatro elementos",
-      "Cómo podría surgir el ser del no ser",
-      "Qué proporción produce armonía",
-      "Qué fuerza desvía los átomos"
+      "Es una ilusión de los sentidos.",
+      "Es constante y está regido por el Logos.",
+      "Es desordenado e incomprensible.",
+      "Solo afecta a los seres vivos."
     ],
     "a": 1,
-    "e": "Si lo que no es no puede ser, tampoco puede servir de origen a lo que es."
+    "e": "La realidad es un proceso que mantiene en equilibrio fuerzas opuestas."
   },
   {
-    "q": "¿Cómo explicaría Empédocles la aparición de un cuerpo nuevo?",
+    "q": "¿Por qué niega Parménides el cambio?",
     "o": [
-      "Por la creación de materia desde la nada",
-      "Por un cambio en la esencia de los átomos",
-      "Por la condensación del aire como único principio",
-      "Por una nueva mezcla de cuatro raíces"
+      "Porque nadie ha visto cambiar nada.",
+      "Porque los átomos no se mueven.",
+      "Porque el fuego lo destruye todo.",
+      "Porque exigiría pasar del ser al no ser."
     ],
     "a": 3,
-    "e": "Tierra, agua, aire y fuego permanecen mientras cambian sus combinaciones."
+    "e": "El no ser no es, así que nada puede surgir de él ni desaparecer en él."
   },
   {
-    "q": "¿Qué función cumple el vacío en Demócrito?",
+    "q": "¿Cómo explican el cambio los pluralistas?",
     "o": [
-      "Permite el desplazamiento de los átomos.",
-      "Ordena los ingredientes con inteligencia.",
-      "Convierte el aire en agua.",
-      "Da a las cosas su finalidad."
+      "Como combinación y separación de elementos.",
+      "Como creación a partir de la nada.",
+      "Como paso de la potencia al acto.",
+      "Como un engaño de la razón."
     ],
     "a": 0,
-    "e": "Los átomos pueden moverse, agruparse y separarse porque hay espacio vacío."
+    "e": "Los elementos permanecen y lo que cambia es su mezcla."
   },
   {
-    "q": "¿Qué presupone para Platón juzgar dos dibujos casi iguales?",
+    "q": "¿Qué existe, según Demócrito?",
     "o": [
-      "Haber visto dos objetos perfectamente iguales",
-      "Conocer la composición de la tinta",
-      "Comprender la igualdad como criterio",
-      "Identificar la igualdad con una opinión mayoritaria"
+      "Ideas y copias.",
+      "Amor y Discordia.",
+      "Átomos y vacío.",
+      "Materia y forma."
     ],
     "a": 2,
-    "e": "Reconocer que los dibujos se aproximan a la igualdad exige un criterio para juzgarlos."
+    "e": "Los cuerpos se forman y desaparecen al unirse y separarse los átomos."
   },
   {
-    "q": "¿Qué corresponde a la episteme platónica?",
+    "q": "¿Qué afirma el dualismo ontológico de Platón?",
     "o": [
-      "Una impresión sensible intensa",
-      "La opinión más extendida",
-      "El recuerdo de un color",
-      "El conocimiento racional de lo inteligible"
+      "Hay dos principios, el Amor y la Discordia.",
+      "Toda sustancia tiene materia y forma.",
+      "Solo son reales las cosas materiales.",
+      "Hay un mundo sensible y otro inteligible."
     ],
     "a": 3,
-    "e": "El objeto de la ciencia platónica es estable y se comprende mediante la razón."
+    "e": "El mundo inteligible, formado por las Ideas, es la verdadera realidad."
   },
   {
-    "q": "¿Qué relación ilustra la comparación del Bien con el sol?",
+    "q": "¿A qué se refiere la doxa en Platón?",
     "o": [
-      "El Bien ilumina físicamente los objetos.",
-      "El sol crea las Ideas al iluminar las cosas.",
-      "El Bien hace inteligibles las Ideas.",
-      "Cada persona elige su propia Idea de Bien."
-    ],
-    "a": 2,
-    "e": "Así como la luz permite ver, el Bien hace posible el conocimiento de lo inteligible."
-  },
-  {
-    "q": "Un árbol pierde sus hojas. ¿Qué permanece según Aristóteles?",
-    "o": [
-      "El color de la copa",
-      "La sustancia individual",
-      "El número de hojas",
-      "Cada una de sus propiedades"
+      "Al conocimiento de las Ideas.",
+      "A la opinión sobre las cosas sensibles.",
+      "Al razonamiento matemático.",
+      "Al recuerdo de la Idea de Bien."
     ],
     "a": 1,
-    "e": "El mismo árbol puede experimentar cambios accidentales."
+    "e": "Comprende la imaginación y la creencia. La ciencia se refiere a lo inteligible."
   },
   {
-    "q": "¿Cuál es la causa eficiente de una mesa artesanal?",
+    "q": "¿Cómo llegamos a conocer las Ideas, según Platón?",
     "o": [
-      "Quien la fabrica",
-      "La madera",
-      "Su estructura",
-      "Su utilidad para escribir"
-    ],
-    "a": 0,
-    "e": "La causa eficiente explica de dónde procede la transformación que produce la mesa."
-  },
-  {
-    "q": "¿Qué expresa que una bellota sea una encina en potencia?",
-    "o": [
-      "Una encina adulta ya visible",
-      "Una posibilidad fundada en su naturaleza",
-      "Una transformación inevitable",
-      "La capacidad de convertirse en cualquier planta"
-    ],
-    "a": 1,
-    "e": "La potencia puede realizarse si se dan las condiciones adecuadas."
-  },
-  {
-    "q": "¿Cómo explica Aristóteles el paso de muchos árboles al concepto de árbol?",
-    "o": [
-      "Mediante la abstracción",
-      "Mediante el recuerdo de una Idea separada",
-      "Mediante la duda metódica",
-      "Mediante la iluminación divina"
-    ],
-    "a": 0,
-    "e": "El entendimiento capta lo común en los individuos percibidos."
-  },
-  {
-    "q": "¿Qué distingue la creación cristiana de la fabricación de una mesa?",
-    "o": [
-      "Crear requiere madera previa.",
-      "Fabricar da existencia a la materia misma.",
-      "La creación explica también la existencia de la materia.",
-      "Crear consiste en reunir átomos eternos."
+      "Observando muchos casos semejantes.",
+      "Recibiendo la iluminación de Dios.",
+      "Recordando lo que el alma ya contempló.",
+      "Aceptando la opinión de los sabios."
     ],
     "a": 2,
-    "e": "El artesano presupone materiales. La creación da razón de que haya algo con lo que trabajar."
+    "e": "Esta teoría se llama reminiscencia."
+  },
+  {
+    "q": "¿Dónde están las esencias, según Aristóteles?",
+    "o": [
+      "En las propias cosas concretas.",
+      "En un mundo separado.",
+      "En la mente de Dios.",
+      "En el lenguaje."
+    ],
+    "a": 0,
+    "e": "Rechaza que las Ideas existan en un mundo distinto del sensible."
+  },
+  {
+    "q": "El color de una mesa es, para Aristóteles…",
+    "o": [
+      "una sustancia.",
+      "un accidente.",
+      "su causa eficiente.",
+      "su forma."
+    ],
+    "a": 1,
+    "e": "Existe en la mesa y no puede existir separado de ella."
+  },
+  {
+    "q": "¿Cuál es la causa final de una mesa?",
+    "o": [
+      "La madera con la que está hecha.",
+      "El carpintero que la fabricó.",
+      "La estructura que tiene.",
+      "Servir como superficie de apoyo."
+    ],
+    "a": 3,
+    "e": "La causa final responde a para qué existe una cosa."
+  },
+  {
+    "q": "¿Cómo resuelve Aristóteles el problema del cambio?",
+    "o": [
+      "Lo atribuye al choque de los átomos.",
+      "Lo considera una apariencia.",
+      "Lo entiende como paso de la potencia al acto.",
+      "Lo explica por la participación en las Ideas."
+    ],
+    "a": 2,
+    "e": "La semilla no es un árbol en acto, pero sí en potencia."
+  },
+  {
+    "q": "¿Cómo se alcanza lo universal, según Aristóteles?",
+    "o": [
+      "Por abstracción, a partir de lo percibido.",
+      "Por recuerdo de una vida anterior.",
+      "Por ideas innatas.",
+      "Por la fe."
+    ],
+    "a": 0,
+    "e": "El conocimiento avanza de lo particular a lo universal."
+  },
+  {
+    "q": "¿Qué cambia Agustín en la teoría de las Ideas?",
+    "o": [
+      "Las identifica con los números.",
+      "Las reduce a simples palabras.",
+      "Las sitúa en la mente de Dios.",
+      "Las coloca en las cosas materiales."
+    ],
+    "a": 2,
+    "e": "Dios crea el mundo de la nada tomando sus ideas como modelo."
   },
   {
     "q": "¿Qué explica la iluminación en Agustín?",
     "o": [
-      "La percepción visual de colores",
-      "La existencia de ideas menos vivas que las impresiones",
-      "El movimiento de los cuerpos",
-      "El acceso de una mente cambiante a verdades eternas"
+      "Que veamos los colores.",
+      "Que conozcamos verdades eternas.",
+      "Que el alma recuerde otra vida.",
+      "Que los sentidos no se equivoquen."
     ],
-    "a": 3,
-    "e": "La mente puede reconocer verdades cuya validez no cambia con sus opiniones."
+    "a": 1,
+    "e": "Sustituye a la reminiscencia, porque el alma no existía antes que el cuerpo."
   },
   {
-    "q": "Entiendo qué es un unicornio. ¿Qué me falta para afirmar que existe alguno?",
+    "q": "¿Qué es un ser contingente para Tomás de Aquino?",
     "o": [
-      "Añadir rasgos a su definición",
-      "Conocer el origen de la palabra",
-      "Justificar que su esencia se realiza en un individuo",
-      "Imaginarlo con mayor precisión"
-    ],
-    "a": 2,
-    "e": "La distinción de Tomás permite comprender una esencia sin afirmar su existencia efectiva."
-  },
-  {
-    "q": "¿Por qué es contingente el árbol del patio?",
-    "o": [
-      "Porque ignoramos su edad",
-      "Porque resulta imposible definirlo",
-      "Porque cambia de color",
-      "Porque podría no haber existido"
-    ],
-    "a": 3,
-    "e": "La contingencia se refiere a la posibilidad de existir o no existir."
-  },
-  {
-    "q": "¿Qué certeza resiste la hipótesis del genio maligno?",
-    "o": [
-      "Existo mientras estoy dudando.",
-      "Mis sentidos siempre aciertan.",
-      "Mi cuerpo tiene la forma que percibo.",
-      "El mundo exterior es tal como lo imagino."
+      "El que existe, pero podría no existir.",
+      "El que existe por sí mismo.",
+      "El que solo existe en la imaginación.",
+      "El que no puede cambiar."
     ],
     "a": 0,
-    "e": "Para ser engañado tengo que pensar y, por tanto, existir."
+    "e": "Su esencia no incluye la existencia, que ha recibido de un ser necesario."
   },
   {
-    "q": "¿Qué distingue principalmente la mente del cuerpo en Descartes?",
+    "q": "¿Qué recomienda la navaja de Ockham?",
     "o": [
-      "La extensión frente al movimiento",
-      "El pensamiento frente a la extensión",
-      "La materia frente al color",
-      "La sensación frente a la reflexión"
-    ],
-    "a": 1,
-    "e": "Pensar caracteriza a la sustancia pensante y ocupar espacio a la extensa."
-  },
-  {
-    "q": "¿Qué sostiene Spinoza sobre pensamiento y extensión?",
-    "o": [
-      "Son dos sustancias creadas independientes.",
-      "Son dos clases de mónadas.",
-      "Son dos impresiones sensibles.",
-      "Son atributos de una misma sustancia."
+      "Dudar de todas las creencias.",
+      "Aceptar solo lo que dice la fe.",
+      "Dividir cada problema en partes.",
+      "No suponer más realidades de las necesarias."
     ],
     "a": 3,
-    "e": "Spinoza entiende la diversidad desde una única sustancia."
+    "e": "Es un principio de economía en las explicaciones."
   },
   {
-    "q": "¿Cómo llama Leibniz a las sustancias simples?",
+    "q": "¿Para qué duda Descartes?",
     "o": [
-      "Accidentes",
-      "Mónadas",
-      "Categorías",
-      "Fenómenos"
+      "Para demostrar que nada puede saberse.",
+      "Para encontrar una verdad indudable.",
+      "Para negar la existencia de Dios.",
+      "Para defender la confianza en los sentidos."
     ],
     "a": 1,
-    "e": "Las mónadas son las unidades simples que fundamentan la realidad en Leibniz."
+    "e": "La duda metódica es provisional, a diferencia de la escéptica."
   },
   {
-    "q": "¿Qué ejemplo corresponde a la reflexión en Locke?",
+    "q": "¿Qué verdad resiste a la hipótesis del genio maligno?",
     "o": [
-      "Percibir el rojo de una flor",
-      "Sentir frío al salir",
-      "Advertir que estoy recordando algo",
-      "Oír una campana"
+      "Que los sentidos aciertan.",
+      "Que tengo un cuerpo.",
+      "Que existo mientras pienso.",
+      "Que dos y tres son cinco."
     ],
     "a": 2,
-    "e": "La reflexión tiene por objeto las operaciones de nuestra mente."
+    "e": "Para dudar o ser engañado hay que pensar y, por tanto, existir."
   },
   {
-    "q": "¿Qué cuestiona Berkeley cuando analiza una manzana?",
+    "q": "¿En qué se opone Leibniz a Spinoza?",
     "o": [
-      "Un soporte material independiente de toda percepción",
-      "La existencia de percepciones",
-      "La capacidad de recordar sabores",
-      "La diferencia entre colores y olores"
-    ],
-    "a": 0,
-    "e": "Berkeley considera que las cualidades percibidas no justifican añadir una sustancia material imperceptible."
-  },
-  {
-    "q": "¿Qué sería una idea en el sentido de Hume?",
-    "o": [
-      "Recordar el sabor de un limón",
-      "Saborear ahora el limón",
-      "Sentir un pinchazo",
-      "Oír un trueno en este instante"
-    ],
-    "a": 0,
-    "e": "La idea reproduce con menor vivacidad una impresión anterior."
-  },
-  {
-    "q": "¿Por qué esperamos que una bola mueva a otra al chocar, según Hume?",
-    "o": [
-      "Porque vemos la necesidad entre ambas",
-      "Porque negar el efecto implica contradicción lógica",
-      "Por la costumbre adquirida en casos semejantes",
-      "Porque conocemos de nacimiento las leyes del choque"
-    ],
-    "a": 2,
-    "e": "La experiencia muestra sucesiones repetidas y el hábito genera la expectativa."
-  },
-  {
-    "q": "¿Qué aporta la sensibilidad según Kant?",
-    "o": [
-      "El conocimiento de la cosa en sí",
-      "Espacio y tiempo como formas de la intuición",
-      "La categoría de causalidad",
-      "La demostración de la inmortalidad"
-    ],
-    "a": 1,
-    "e": "Espacio y tiempo ordenan lo que se nos da. Las categorías corresponden al entendimiento."
-  },
-  {
-    "q": "¿Qué función tiene la causalidad para Kant?",
-    "o": [
-      "Mostrar la realidad tal como es en sí misma",
-      "Registrar una sensación de necesidad",
-      "Reproducir una imagen del pasado",
-      "Pensar los cambios como sucesos sujetos a reglas"
+      "Niega la existencia de Dios.",
+      "Rechaza el uso de la razón.",
+      "Afirma que solo existe la materia.",
+      "Defiende infinitas sustancias."
     ],
     "a": 3,
-    "e": "El entendimiento permite ordenar objetivamente los sucesos de la experiencia."
+    "e": "Spinoza admite una única sustancia y Leibniz, infinitas mónadas."
   },
   {
-    "q": "¿Cuándo aparecen las antinomias kantianas?",
+    "q": "¿Qué quiere decir Locke con la hoja en blanco?",
     "o": [
-      "Cuando dos personas perciben colores distintos",
-      "Cuando la razón intenta conocer el mundo como totalidad",
-      "Cuando un cálculo contiene una errata",
-      "Cuando olvidamos una impresión"
+      "Que la mente nace sin ideas.",
+      "Que la mente olvida lo aprendido.",
+      "Que nada puede conocerse.",
+      "Que las ideas proceden de Dios."
     ],
-    "a": 1,
-    "e": "Más allá de la experiencia posible, la razón puede argumentar en favor de tesis opuestas."
+    "a": 0,
+    "e": "Todas las ideas proceden de la experiencia."
   },
   {
-    "q": "¿Qué muestra Nietzsche con el concepto de hoja?",
+    "q": "Para Hume, ¿de dónde procede la idea de conexión necesaria entre causa y efecto?",
     "o": [
-      "Cada ejemplar reproduce fielmente un modelo perfecto.",
-      "Las palabras conservan todos los detalles percibidos.",
-      "Para generalizar dejamos de lado diferencias individuales.",
-      "Una definición elimina cualquier perspectiva."
+      "De una impresión de los sentidos.",
+      "De una idea innata.",
+      "De la demostración lógica.",
+      "De la costumbre."
+    ],
+    "a": 3,
+    "e": "Vemos que un suceso sigue a otro, pero no la necesidad que los une."
+  },
+  {
+    "q": "¿Qué son las relaciones de ideas para Hume?",
+    "o": [
+      "Hechos comprobados por la experiencia.",
+      "Recuerdos de impresiones pasadas.",
+      "Verdades necesarias, como las matemáticas.",
+      "Creencias basadas en la costumbre."
     ],
     "a": 2,
-    "e": "El concepto reúne ejemplares distintos al seleccionar rasgos comunes. Nietzsche pregunta qué olvidamos en esa selección."
+    "e": "Negarlas supone una contradicción, a diferencia de las cuestiones de hecho."
+  },
+  {
+    "q": "¿En qué consiste el giro copernicano de Kant?",
+    "o": [
+      "El Sol ocupa el centro del universo.",
+      "Los objetos se adaptan a nuestra forma de conocer.",
+      "El sujeto inventa la realidad.",
+      "Todas las ideas proceden de los sentidos."
+    ],
+    "a": 1,
+    "e": "El sujeto aporta las condiciones que permiten conocer los objetos."
+  },
+  {
+    "q": "¿Qué es la causalidad para Kant?",
+    "o": [
+      "Una categoría del entendimiento.",
+      "Una forma de la sensibilidad.",
+      "Una costumbre de la mente.",
+      "Una propiedad de la cosa en sí."
+    ],
+    "a": 0,
+    "e": "El entendimiento la aplica a lo que percibimos. Así responde a Hume."
+  },
+  {
+    "q": "¿Por qué la metafísica no puede ser una ciencia, según Kant?",
+    "o": [
+      "Porque Dios no existe.",
+      "Porque la razón no sirve para conocer.",
+      "Porque sus objetos quedan fuera de la experiencia.",
+      "Porque aún no ha reunido datos suficientes."
+    ],
+    "a": 2,
+    "e": "Solo conocemos los fenómenos, y el alma, el mundo como totalidad y Dios no lo son."
+  },
+  {
+    "q": "¿Qué sostiene el perspectivismo de Nietzsche?",
+    "o": [
+      "Todas las interpretaciones valen lo mismo.",
+      "Todo conocimiento depende de un punto de vista.",
+      "La ciencia ofrece la verdad absoluta.",
+      "Las Ideas son la verdadera realidad."
+    ],
+    "a": 1,
+    "e": "Niega una verdad absoluta, pero unas interpretaciones son más ricas que otras."
   }
 ]
