@@ -4,7 +4,7 @@
 id: u5-moral
 autor: Ética y moral
 
-La moral es el conjunto de valores, normas y hábitos con los que una persona o una comunidad distingue lo bueno de lo malo y orienta su conducta.
+La moral es el conjunto de valores, normas y hábitos que orientan la conducta de una persona o una comunidad y le sirven para distinguir lo correcto de lo incorrecto.
 
 Las normas suelen hacerse visibles cuando entran en tensión. En una clase puede estar mal visto revelar lo que un amigo ha contado en confianza. Esa norma forma parte de la moral del grupo. ¿Seguiría obligándonos si guardar el secreto pusiera a alguien en peligro? El ejemplo pone de manifiesto que una misma moral puede incluir obligaciones que entren en conflicto, como respetar la confianza y proteger a una persona vulnerable. Aprendemos a valorar ambas cosas al convivir. Cuando intentamos justificar cuál debe prevalecer en ese caso y por qué, pasamos al terreno de la reflexión ética.
 
@@ -12,7 +12,7 @@ Las normas suelen hacerse visibles cuando entran en tensión. En una clase puede
 id: u5-etica
 autor: Ética y moral
 
-La ética es la rama práctica de la filosofía que examina los fundamentos de los juicios morales y pregunta cómo debemos vivir.
+La ética es la rama práctica de la filosofía que investiga cómo debemos vivir y qué razones justifican los valores y las normas que orientan nuestra conducta.
 
 El análisis ético comienza muchas veces con una dificultad práctica. Si una promesa entra en conflicto con el deber de ayudar, conocer ambas normas deja sin resolver qué hacer. La reflexión ética exige buscar razones que permitan justificar ante los afectados por qué damos prioridad a una obligación. Distintas teorías proponen criterios para resolver el conflicto. Kant pregunta si podríamos querer que todos siguieran la regla que nos proponemos adoptar. El utilitarismo examina las consecuencias para el bienestar de quienes sufrirán o disfrutarán los efectos de la decisión. Comparar ambos enfoques permite reconocer de qué depende nuestro propio juicio.
 
@@ -92,9 +92,9 @@ Los cínicos ponen a prueba sus convicciones en la vida cotidiana. Diógenes se 
 id: u5-ataraxia
 autor: Epicuro
 
-La ataraxia es el estado de tranquilidad del ánimo libre de temores y deseos perturbadores. Para Epicuro, junto con la ausencia de dolor corporal, constituye la plenitud del placer.
+La ataraxia es un estado estable de tranquilidad del ánimo en el que los temores y los deseos dejan de perturbarnos.
 
-La búsqueda de placer exige calcular también las consecuencias de nuestras elecciones. La fama promete satisfacción, pero puede obligarnos a vivir pendientes de perderla. Epicuro aconseja valorar qué inquietudes traerá cada placer. Una comida sencilla con amigos puede proporcionar una satisfacción más segura que un banquete costoso. En su clasificación de los deseos distingue los naturales y necesarios, como alimentarse, de los que nacen de opiniones infundadas, como aspirar a una riqueza ilimitada. También combate el miedo a la muerte. Al desaparecer la sensación con la muerte, sostiene Epicuro, desaparece la posibilidad de experimentar ese supuesto mal.
+Para Epicuro, la tranquilidad del ánimo y la ausencia de dolor corporal constituyen la plenitud del placer. Alcanzarla exige aprender a distinguir los deseos. El hambre tiene un límite natural y una comida sencilla puede satisfacerla. En cambio, quien desea ser más rico que los demás siempre puede encontrar a alguien con quien compararse y volver a sentirse insatisfecho. La filosofía ayuda también a examinar temores como el miedo a la muerte. Epicuro razona que, al morir, perdemos la capacidad de sentir y, por tanto, de experimentar como un mal nuestra propia muerte.
 
 ## Apatheia
 id: u5-apatheia
@@ -116,7 +116,7 @@ Para Agustín, el mal puede consistir en preferir unos bienes a otros. El dinero
 id: u5-ley-natural
 autor: Tomás de Aquino
 
-La ley natural es el conjunto de principios morales que la razón humana reconoce al participar en la ley eterna de Dios.
+Para Tomás de Aquino, la ley natural es la participación de la criatura racional en la ley eterna de Dios. Mediante la razón reconocemos los principios que deben guiar nuestra conducta.
 
 El primer principio orienta a hacer el bien y evitar el mal. Tomás relaciona otros preceptos con inclinaciones humanas como conservar la vida, buscar la verdad y convivir. Podemos reconocerlos incluso antes de que se formulen por escrito. Que exista un principio común deja espacio para deliberar sobre su aplicación. Proteger la vida puede exigir medidas distintas según los peligros de cada comunidad. La razón práctica debe pasar de las orientaciones generales a las circunstancias concretas. Esta relación permite a Tomás distinguir entre lo que exige la naturaleza humana y lo que determina cada legislador.
 

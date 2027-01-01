@@ -76,9 +76,9 @@ Se pregunta qué significa existir, qué tipos de realidades hay y qué caracter
 id: u1-antropologia-filosofica
 autor: Las disciplinas teóricas
 
-La antropología filosófica es la rama teórica de la filosofía que estudia al ser humano en su conjunto y trata de comprender qué significa ser humano.
+La antropología filosófica es la rama de la filosofía que estudia al ser humano en su conjunto y examina cómo se relacionan su dimensión corporal, su vida consciente y su existencia en sociedad.
 
-Se ocupa de la relación entre el cuerpo y la mente, la libertad, la identidad personal, la conciencia o lo que nos diferencia de otros animales. Las ciencias estudian aspectos concretos del ser humano, como el funcionamiento de su cuerpo. La antropología filosófica se pregunta por el sentido del conjunto. ¿Soy la misma persona que hace diez años, si mi cuerpo y mis ideas han cambiado? Si la respuesta depende de la memoria, habrá que explicar qué sucede cuando olvido una etapa entera de mi infancia. El ejemplo pone a prueba el criterio elegido.
+La biología investiga cómo evolucionó nuestra especie y la antropología cultural compara las formas de vida de distintas sociedades. La filosofía se apoya en esos conocimientos para examinar los supuestos de nuestras ideas sobre el ser humano. Pensemos en la afirmación de que competir forma parte de nuestra naturaleza. ¿Basta con observar que mucha gente compite por un puesto de trabajo para concluir que hemos nacido así? Habría que aclarar qué entendemos por naturaleza humana, qué papel desempeña el aprendizaje y hasta qué punto podemos modificar las condiciones sociales que favorecen la competencia.
 
 ## Epistemología
 id: u1-epistemologia
@@ -108,7 +108,7 @@ No le corresponde averiguar si las premisas son verdaderas, sino si el paso a la
 id: u1-etica
 autor: Las disciplinas prácticas
 
-La ética es la rama práctica de la filosofía que reflexiona racionalmente sobre la moral y se pregunta si sus normas y valores están justificados.
+La ética es la rama práctica de la filosofía que investiga cómo debemos vivir y qué razones justifican los valores y las normas que orientan nuestra conducta.
 
 Sus conceptos fundamentales son el bien y la felicidad. Se plantea qué hace buena una acción, cómo debemos actuar o en qué consiste una vida feliz. A menudo se confunde con la moral. Una norma como «no se debe mentir» pertenece a la moral. La ética pregunta por qué no se debe mentir y si hay casos en los que estaría justificado. Si alguien miente para proteger a una víctima, podemos valorar la intención, el daño que evita o el deber de decir la verdad. Cada criterio requiere una justificación.
 
@@ -116,7 +116,7 @@ Sus conceptos fundamentales son el bien y la felicidad. Se plantea qué hace bue
 id: u1-moral
 autor: Las disciplinas prácticas
 
-La moral es el conjunto de normas y valores que orientan la conducta de una persona o de una sociedad y que establecen qué se considera correcto o incorrecto.
+La moral es el conjunto de valores, normas y hábitos que orientan la conducta de una persona o una comunidad y le sirven para distinguir lo correcto de lo incorrecto.
 
 El desacuerdo moral puede surgir incluso entre personas que comparten principios. Todos tenemos una moral, aunque nunca hayamos pensado en ella, porque aprendemos normas de la familia, la escuela o la comunidad en que vivimos. La moral nos dice qué debemos hacer. La ética es la reflexión filosófica que examina esas normas y busca razones para mantenerlas o cambiarlas. Pensemos en la lealtad entre amigos. Puede llevarnos a guardar una confidencia, pero también a advertir a un amigo de que está haciendo daño a otra persona. A veces el conflicto nace de cómo entendemos un mismo valor.
 
@@ -132,9 +132,9 @@ Su concepto fundamental es la justicia. Se pregunta qué hace justa a una socied
 id: u1-estetica
 autor: Las disciplinas prácticas
 
-La estética es la rama práctica de la filosofía que reflexiona sobre la belleza, el arte y la experiencia que nos producen.
+La estética es la disciplina filosófica que estudia la belleza, el arte y la experiencia de percibir y valorar las obras artísticas y la naturaleza.
 
-Se pregunta qué hace que algo sea bello, si la belleza depende del gusto de cada uno y qué convierte un objeto en una obra de arte. Cuando dos personas discuten si una canción es buena y dan razones, suponen que no todo se reduce a decir «me gusta». En el lenguaje corriente, «estética» suele referirse al aspecto de algo. En filosofía designa la reflexión sobre esas cuestiones. Podemos reconocer la habilidad con que una película nos hace sentir miedo aunque la experiencia nos resulte desagradable. ¿Coinciden entonces el valor artístico y el placer?
+Dos personas pueden estar de acuerdo en que una película les resultó desagradable y discrepar sobre su valor artístico. Quizá una considere que la inquietud que provoca es precisamente su mayor logro. ¿Qué razones podría ofrecer para convencer a la otra? Podría señalar cómo el encuadre oculta parte de lo que sucede o cómo un silencio prolonga la tensión. La estética pregunta qué distingue un juicio sobre el valor de una obra de la simple expresión de un gusto personal. También estudia por qué podemos encontrar bello un paisaje que nadie ha diseñado.
 
 ## Physis
 id: u1-physis

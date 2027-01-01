@@ -96,11 +96,11 @@ La inducción es una inferencia que, a partir de casos observados, apoya una gen
 
 El paso de una muestra a una población introduce un margen de incertidumbre. Tras observar cientos de cisnes blancos podríamos concluir que todos lo son. Bastaría encontrar uno negro para desmentir la generalización. Hume pregunta qué justifica esperar que los casos futuros se parezcan a los anteriores. Para valorar una inducción importa la variedad de la muestra. Observar cada día los mismos cisnes de un estanque aporta menos información sobre la especie que estudiar poblaciones de regiones diferentes. Ampliar una muestra bien escogida puede reforzar la conclusión, aunque siga siendo posible que una nueva observación obligue a revisarla.
 
-## Silogismo
+## Silogismo categórico
 id: u3-silogismo
 autor: Aristóteles
 
-Un silogismo categórico es un razonamiento deductivo que relaciona dos términos en la conclusión mediante un término medio presente en ambas premisas.
+Un silogismo categórico es un razonamiento deductivo con dos premisas y una conclusión que afirman o niegan relaciones entre clases. Las premisas comparten un término medio que desaparece de la conclusión.
 
 Aristóteles estudió qué combinaciones de premisas garantizan que la conclusión se siga necesariamente de ellas. «Todas las aves son vertebrados. Todos los gorriones son aves. Luego todos los gorriones son vertebrados». El término medio, «aves», enlaza las dos clases y desaparece de la conclusión. El orden de los términos importa. Si solo sabemos que todos los gorriones y todos los mirlos son aves, nada permite concluir que todos los gorriones sean mirlos. En ese caso las dos clases están incluidas en otra mayor, pero las premisas dejan abierta la relación que mantienen entre sí.
 

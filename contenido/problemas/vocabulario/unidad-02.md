@@ -20,9 +20,9 @@ El devenir es el proceso de transformación de lo real que Heráclito explica me
 id: u2-monismo
 autor: Presocráticos
 
-El monismo es la posición filosófica que explica la diversidad de lo real a partir de un único principio.
+El monismo presocrático es la posición filosófica que explica la diversidad de la naturaleza a partir de un único principio originario.
 
-Los primeros filósofos de Mileto compartían una pregunta, aunque dieron respuestas diferentes. Anaxímenes pensaba que el aire, al condensarse o hacerse más ligero, daba lugar a cosas distintas. Para clasificar su propuesta cuenta el número de principios que necesita, aunque admita muchos resultados. La dificultad consiste en explicar cómo se pasa de la unidad a la diversidad sin introducir otro elemento originario. La condensación y la rarefacción ofrecen una respuesta concreta. Una diferencia en la cantidad de aire concentrado en un espacio explicaría diferencias cualitativas como las que percibimos entre el viento, el agua y la tierra.
+Tales y Anaxímenes coinciden en que un solo principio basta para explicar la diversidad de la naturaleza, aunque el primero propone el agua y el segundo, el aire. La dificultad consiste en explicar cómo se originan cosas tan distintas a partir de lo mismo. Anaxímenes recurre a la condensación y la rarefacción. Al condensarse, el aire da lugar al viento, las nubes y el agua. Al hacerse más ligero, se convierte en fuego. Lo que permite clasificar esta explicación como monista es que todas esas transformaciones afectan a un mismo sustrato.
 
 ## Pluralismo
 id: u2-pluralismo
@@ -172,9 +172,9 @@ Hume distingue las percepciones de la mente según la fuerza con que se presenta
 id: u2-causalidad
 autor: Hume
 
-La causalidad es la relación por la que entendemos un hecho como efecto de otro. Hume explica nuestra expectativa de conexión necesaria por el hábito de observarlos unidos.
+La causalidad es la relación de dependencia por la que atribuimos a un hecho, la causa, la producción de otro, el efecto.
 
-La diferencia entre sucesión y necesidad se aprecia en una partida de billar. Vemos que una bola golpea a otra y que la segunda se mueve. ¿Vemos también que tenga que moverse? Según Hume, la repetición crea la costumbre de esperar el efecto, aunque los sentidos nunca muestren la conexión necesaria. Esa expectativa permite orientarnos en la vida cotidiana y hacer predicciones científicas. La dificultad aparece al intentar demostrar que el futuro tiene que parecerse al pasado. Apelar al éxito de las predicciones anteriores presupone ya que lo ocurrido hasta ahora sirve de guía para lo que aún no hemos observado.
+Hume pregunta de dónde procede nuestra idea de conexión necesaria. Al ver por primera vez que una bola de billar golpea a otra, percibimos el choque y el movimiento posterior. ¿Percibimos también que la segunda bola tenga que moverse? Tras observar muchas veces la misma sucesión, la costumbre nos lleva a esperar el movimiento en cuanto vemos el choque. Lo que cambia con la repetición es nuestra disposición a pasar mentalmente de un hecho al otro. Así explica Hume por qué esperamos el efecto sin haber observado en los objetos la necesidad que les atribuimos.
 
 ## Giro copernicano
 id: u2-giro-copernicano
@@ -196,9 +196,9 @@ La experiencia de un objeto requiere tanto recibir datos como relacionarlos. Cua
 id: u2-noumeno
 autor: Kant
 
-El noúmeno, en sentido negativo, es la cosa considerada al margen de nuestra manera sensible de conocerla.
+En sentido negativo, el noúmeno es, para Kant, la cosa considerada al margen de nuestra manera sensible de percibirla.
 
-¿Podríamos conocer las cosas en sí con instrumentos suficientemente precisos? Un microscopio revela detalles antes invisibles, pero seguimos percibiéndolos en el espacio y en el tiempo. Kant usa este concepto para señalar un límite que ningún aumento de la precisión de los instrumentos elimina. Pensar que las cosas pueden considerarse con independencia de nuestra sensibilidad es distinto de conocer qué propiedades poseen así consideradas. Para obtener conocimiento necesitamos que algo nos sea dado en la intuición y que el entendimiento lo piense mediante conceptos. Aplicar las categorías fuera de toda experiencia posible deja sin cumplir la primera condición.
+Un microscopio revela detalles antes invisibles, pero seguimos percibiéndolos en el espacio y en el tiempo. Al pensar qué sería el objeto con independencia de esas condiciones, señalamos un límite del conocimiento humano. Kant distingue también un sentido positivo de noúmeno. Sería el objeto de una intuición intelectual, es decir, de un conocimiento directo que prescindiera de los sentidos. Los seres humanos carecemos de esa facultad. Nuestro entendimiento necesita que la sensibilidad le proporcione aquello que va a conocer. Poder pensar en una forma distinta de conocer tampoco demuestra que exista.
 
 ## Perspectivismo
 id: u2-perspectivismo

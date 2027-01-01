@@ -4,9 +4,9 @@
 id: u4-antropologia-filosofica
 autor: El ser humano
 
-La antropología filosófica es la rama de la filosofía que investiga qué significa ser humano y qué rasgos nos caracterizan.
+La antropología filosófica es la rama de la filosofía que estudia al ser humano en su conjunto y examina cómo se relacionan su dimensión corporal, su vida consciente y su existencia en sociedad.
 
-La biología estudia cómo evolucionó nuestro cerebro y la antropología cultural compara costumbres. A partir de esos conocimientos podemos preguntar si la capacidad de razonar basta para explicar quiénes somos o qué lugar ocupa nuestra libertad. La dificultad se ve al comparar dos preguntas sobre el lenguaje. Podemos investigar qué regiones cerebrales intervienen al hablar. También podemos preguntar qué cambia en nuestra vida cuando somos capaces de prometer algo y responder de ello ante otra persona. Esta segunda pregunta obliga a relacionar capacidades biológicas, vida en común y responsabilidad personal.
+¿Sigo siendo la misma persona que hace diez años si han cambiado mi cuerpo, mis recuerdos y mis proyectos? Para responder hay que explicar qué relación existe entre el cuerpo y la conciencia. Platón identifica nuestro verdadero yo con el alma, capaz de sobrevivir a la muerte corporal. Aristóteles entiende al ser humano como una unidad de cuerpo y alma. La cuestión adquiere otro sentido cuando Freud sostiene que desconocemos algunos motivos de nuestra conducta. Si parte de nuestra vida psíquica es inconsciente, ¿hasta dónde podemos conocernos y dirigir nuestras decisiones?
 
 ## Naturaleza humana
 id: u4-naturaleza-humana
@@ -120,11 +120,11 @@ La praxis es la actividad humana consciente y social que transforma las condicio
 
 Un grupo de trabajadores estudia por qué se producen accidentes y se organiza para cambiar el proceso de producción. Al intervenir sobre el problema modifica también su manera de entenderlo y su capacidad de actuar en común. En las Tesis sobre Feuerbach, Marx cuestiona la imagen de un sujeto que se limita a contemplar una realidad ya hecha. Las instituciones que encontramos al nacer son resultado de actividades humanas anteriores. Precisamente porque se reproducen mediante la acción cotidiana, la acción colectiva puede modificarlas. Esta idea explica la importancia que concede a unir el análisis de la sociedad con su transformación.
 
-## Alienación
+## Alienación laboral
 id: u4-alienacion
 autor: Marx
 
-La alienación laboral es la situación en que la actividad del trabajador y su producto se le vuelven ajenos y quedan bajo el poder de otros.
+En Marx, la alienación laboral es la situación en la que el trabajador pierde el control de su actividad y de su producto, que se le enfrentan como un poder ajeno.
 
 La división del trabajo permite entender esta pérdida de control. Quien fabrica muebles puede pasar la jornada repitiendo un gesto sin decidir qué produce, cómo ni para quién. Marx señala que hasta una actividad capaz de desarrollar la creatividad puede vivirse como un simple medio de subsistencia. En los Manuscritos de 1844 distingue la separación respecto del producto, que pertenece a otro, y respecto de la actividad, que se realiza bajo una dirección ajena. Ambas afectan a la posibilidad de reconocerse como autor de lo que se hace y a la relación con quienes comparten el trabajo.
 

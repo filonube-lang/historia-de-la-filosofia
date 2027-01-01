@@ -60,9 +60,9 @@ En la Atenas clásica, un extranjero podía residir y trabajar en la ciudad dura
 id: u6-nomos
 autor: Sofistas
 
-El nomos es el conjunto de leyes y costumbres que una comunidad establece por convención y cuya autoridad discutieron los sofistas al compararlas con la naturaleza.
+El nomos es el conjunto de leyes y costumbres que regulan la vida de una comunidad y cuya vigencia depende de la convención humana.
 
-Las ciudades griegas tenían leyes distintas sobre quién podía participar en el gobierno. Los sofistas se preguntaron si esas diferencias se fundaban en la naturaleza, la physis, o en acuerdos que los propios ciudadanos podían modificar. Si una ley es fruto de una decisión colectiva, cabe exigir a quienes la defienden que justifiquen por qué debemos conservarla. De ahí nacen dos problemas distintos. Uno consiste en explicar el origen de la norma y otro en valorar su justicia. Saber que una norma fue acordada deja abierta la posibilidad de que beneficie injustamente a un grupo.
+Los sofistas discutieron qué normas se fundan en la naturaleza, la physis, y cuáles dependen de decisiones humanas. Un ciudadano de una ciudad griega podía intervenir en su asamblea y carecer de ese derecho al instalarse en otra. Sus capacidades seguían siendo las mismas. Lo que cambiaba era la ley que determinaba quién contaba como ciudadano. El contraste permite preguntar si una exclusión que parece natural procede en realidad de una costumbre. Reconocer el origen convencional de una norma abre la posibilidad de reformarla, pero todavía debemos justificar por qué sería justo hacerlo.
 
 ## Filósofo-gobernante
 id: u6-filosofo-gobernante
@@ -108,7 +108,7 @@ El uso de la fuerza pública revela a quién sirve el poder. Un gobernante emple
 id: u6-ley-natural
 autor: Tomás de Aquino
 
-La ley natural es el conjunto de principios de justicia y conducta que la razón puede reconocer y que orientan la elaboración de las leyes humanas.
+Para Tomás de Aquino, la ley natural es la participación de la criatura racional en la ley eterna de Dios. Mediante la razón reconocemos los principios que deben guiar nuestra conducta.
 
 Proteger la vida es un principio general. Fijar una velocidad máxima concreta es una decisión del legislador que aplica ese principio. Tomás sostiene que una ley dirigida al provecho privado del gobernante se aparta de la exigencia del bien común. De ahí surge una pregunta sobre la obediencia. Una disposición puede haber sido promulgada por la autoridad competente y carecer de fuerza moral por repartir injustamente las cargas. Tomás distingue esa falta de obligación en conciencia de la conveniencia de evitar, en determinadas circunstancias, un daño mayor a la comunidad.
 
