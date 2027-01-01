@@ -223,3 +223,35 @@ autor: La política actual
 El Estado de derecho es el sistema político en el que todos los poderes públicos están sometidos a normas jurídicas y existen garantías efectivas para proteger los derechos.
 
 Significa que también quienes gobiernan están obligados a cumplir las leyes. Si la administración impone una multa arbitraria, la persona afectada puede recurrir ante un juez independiente, que tiene capacidad para anularla. El Estado de derecho limita incluso a la mayoría. Una ley que prohibiera reunirse a la oposición podría contar con muchos votos y, sin embargo, vulneraría derechos fundamentales. Para que funcione hacen falta normas públicas, separación de poderes y acceso de todos a los tribunales.
+
+## Liberalismo
+id: u6-liberalismo
+autor: Locke
+
+El liberalismo es la doctrina política que defiende los derechos y las libertades del individuo y exige que el poder del Estado sea limitado.
+
+Locke se considera uno de sus fundadores. Sostiene que las personas tienen derechos naturales anteriores al Estado, como la vida, la libertad y la propiedad, y que el gobierno se crea para protegerlos. Para evitar abusos, su poder debe proceder del consentimiento de los ciudadanos, someterse a las leyes y repartirse entre órganos distintos. El liberalismo se opone así al poder absoluto que defendía Hobbes. Marx lo criticará porque, a su juicio, la igualdad ante la ley oculta la desigualdad económica. Los liberales actuales discrepan sobre si el Estado debe intervenir también para reducir esa desigualdad.
+
+## Infraestructura
+id: u6-infraestructura
+autor: Marx
+
+Para Marx, la infraestructura es la base económica de una sociedad, es decir, el modo en que organiza la producción de los bienes que necesita.
+
+Está formada por las fuerzas productivas, como las herramientas, las máquinas y el trabajo humano, y por las relaciones de producción, que se establecen entre quienes poseen los medios de producción y quienes trabajan con ellos. En el capitalismo, esas relaciones enfrentan a la burguesía y al proletariado. Marx sostiene que la infraestructura condiciona la superestructura, formada por las leyes, las instituciones políticas y las ideas. Por eso piensa que para comprender una época hay que estudiar su economía, y que los grandes cambios históricos tienen su origen en ella.
+
+## Superestructura
+id: u6-superestructura
+autor: Marx
+
+Para Marx, la superestructura es el conjunto de las leyes, las instituciones políticas y las ideas de una sociedad, que están condicionadas por su base económica.
+
+Comprende, por ejemplo, el derecho, el Estado, la moral, la religión y la filosofía. Marx niega que se desarrollen con independencia de la economía, a la que llama infraestructura. Las leyes y las ideas que se imponen en una época suelen favorecer a la clase que controla la producción. El Estado no es, por tanto, un árbitro neutral, y las leyes que protegen la propiedad privada benefician sobre todo a la burguesía. Cuando las ideas presentan los intereses de una clase como si fueran los de todos, Marx las llama ideología.
+
+## Comunismo
+id: u6-comunismo
+autor: Marx
+
+Para Marx, el comunismo es la sociedad sin clases en la que los medios de producción son comunes y no pertenecen a unos pocos.
+
+Marx lo concibe como el resultado de la lucha de clases. Las crisis del capitalismo conducirían a una revolución obrera que acabaría con la propiedad privada de los medios de producción. Esto no significa que desaparezcan los bienes personales, como la ropa o los muebles, sino que nadie podría enriquecerse con el trabajo ajeno por ser dueño de las fábricas o de las tierras. Al no haber clases, tampoco sería necesario un Estado que asegurara el dominio de una sobre otra, y el trabajo dejaría de estar alienado. Marx describió pocas veces con detalle cómo sería esa sociedad.

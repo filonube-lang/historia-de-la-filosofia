@@ -207,3 +207,43 @@ autor: Carol Gilligan
 La ética del cuidado es el enfoque moral que destaca las relaciones de dependencia, las necesidades concretas y la responsabilidad de atender a otras personas.
 
 Fue iniciada por Carol Gilligan, que criticó las teorías del desarrollo moral que consideraban menos madura a la persona que, en lugar de aplicar un principio general, atiende al contexto y a sus vínculos con los demás. Todos somos vulnerables y en algún momento dependemos de otros, de modo que los principios generales no bastan. Al cuidar de un familiar, por ejemplo, hay que preguntar qué necesita y cómo quiere recibir ayuda. Esta ética llama también la atención sobre quienes cuidan y cuestiona que esas tareas recaigan siempre en las mismas personas.
+
+## Virtud
+id: u5-virtud
+autor: Ética griega
+
+La virtud, o areté, es la cualidad que permite a un ser realizar bien la función que le es propia. En el ser humano, es la excelencia del carácter o de la inteligencia que le permite vivir bien.
+
+Los filósofos griegos relacionan la virtud con la felicidad, pero la explican de maneras diferentes. Para Sócrates es un conocimiento, porque quien conoce verdaderamente el bien lo practica. Platón asigna una virtud a cada parte del alma, la sabiduría a la racional, la fortaleza a la irascible y la moderación a la apetitiva, y entiende la justicia como la armonía entre ellas. Aristóteles distingue las virtudes éticas, que se adquieren mediante el hábito, como la valentía, de las intelectuales, como la prudencia. Lo contrario de la virtud es el vicio.
+
+## Éticas teleológicas
+id: u5-eticas-teleologicas
+autor: Clasificación de las éticas
+
+Las éticas teleológicas son las teorías que consideran buena una acción cuando conduce al fin que se tiene por valioso.
+
+El nombre procede del griego *télos*, que significa «fin». Estas teorías coinciden en la manera de juzgar las acciones, pero discrepan sobre cuál es el fin. Para Aristóteles es la felicidad, que consiste en vivir conforme a la razón y a la virtud; para Epicuro, el placer, entendido como ausencia de dolor y de inquietud, y para el utilitarismo, la mayor felicidad del mayor número de personas. Se oponen a las éticas deontológicas, como la de Kant, que juzgan las acciones por el deber y no por lo que se consigue con ellas.
+
+## Éticas deontológicas
+id: u5-eticas-deontologicas
+autor: Clasificación de las éticas
+
+Las éticas deontológicas son las teorías que juzgan las acciones por su conformidad con el deber y no por el fin que se alcanza con ellas.
+
+El nombre procede del griego *déon*, que significa «deber». La más importante es la de Kant, para quien una acción solo tiene valor moral si se realiza por deber. Según Kant, mentir es incorrecto aunque con ello se obtenga un buen resultado, porque no podemos querer que todos mientan cuando les conviene. Una ética teleológica, como el utilitarismo, tendría que comparar antes las consecuencias de mentir y de decir la verdad. La dificultad de las éticas deontológicas aparece cuando cumplir un deber produce un daño o cuando dos deberes entran en conflicto.
+
+## Buena voluntad
+id: u5-buena-voluntad
+autor: Kant
+
+Para Kant, la buena voluntad es la que actúa por deber, es decir, porque reconoce mediante la razón lo que debe hacer.
+
+Kant sostiene que es lo único bueno sin restricciones. La inteligencia, la riqueza o la valentía también son valiosas, pero pueden utilizarse para hacer daño, como ocurre con un criminal inteligente, de modo que su valor depende de la voluntad que las dirige. La buena voluntad, en cambio, es buena por su manera de querer y no por lo que consigue. Quien intenta salvar a una persona porque cree que es su deber, y pone todos los medios a su alcance, actúa bien aunque no lo logre. En el lenguaje corriente, «tener buena voluntad» significa tener buenas intenciones, pero Kant exige además que el motivo sea el deber.
+
+## Dignidad
+id: u5-dignidad
+autor: Kant
+
+Para Kant, la dignidad es el valor propio de las personas, que no admite equivalente y no puede cambiarse por ninguna otra cosa.
+
+Kant distingue entre precio y dignidad. Las cosas tienen precio, porque pueden sustituirse por otras de igual valor, mientras que nadie puede reemplazar a una persona. El fundamento de la dignidad es la autonomía, la capacidad de darse a sí mismo la ley moral. Por eso el imperativo categórico exige tratar a cada persona siempre como un fin y nunca solo como un medio. Quien engaña a otro para obtener dinero no respeta su dignidad, porque lo utiliza como un instrumento. Esta idea está presente en la Declaración Universal de los Derechos Humanos.
