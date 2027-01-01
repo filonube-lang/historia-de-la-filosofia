@@ -1152,6 +1152,8 @@ def generar_esquemas_interactivos(mapas, prefijo="tema"):
     destino.mkdir(parents=True, exist_ok=True)
     base = RAIZ / "plantillas"
     plantilla = leer_plantilla("esquema.html")
+    vista = leer(base / "esquema-unidad.js") if prefijo == "unidad" else ""
+    plantilla = plantilla.replace("{{VISTA_UNIDAD}}", vista)
     plantilla = plantilla.replace("{{LECTOR}}", leer(base / "esquema.js"))
     plantilla = plantilla.replace("{{NOTAS}}", leer(base / "notas-esquema.css"))
     bibliotecas = leer(base / "markmap.json").replace("<", "\\u003c")

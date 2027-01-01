@@ -1,9 +1,14 @@
 // Vista de 1.º. Al abrir una rama, cerrar las hermanas para mantener legible el mapa.
 Object.assign(options, {
-  initialExpandLevel: 2, maxInitialScale: 1.55, maxWidth: 240,
-  spacingVertical: 18, spacingHorizontal: 48, fitRatio: .92,
-  color: ['#245544','#a15a32','#337467','#80517b','#38668d','#967126']
+  maxInitialScale: 1.55, maxWidth: 220,
+  spacingVertical: 8, spacingHorizontal: 40, fitRatio: .94
 });
+function plegarRamas(abierta) {
+  for (const rama of root.children) {
+    rama.payload = {...rama.payload, fold: rama === abierta ? 0 : 1};
+  }
+}
+plegarRamas(root.children[0]);
 const estilo = document.createElement('style');
 estilo.textContent = `
   body{display:flex;flex-direction:column;color:#193e37;font:15px/1.45 "Segoe UI",sans-serif}
@@ -56,7 +61,8 @@ const plegar = boton('Plegar', async () => {
     lista.querySelectorAll('details').forEach(d => d.open = false);
     lista.scrollTop = 0;
   } else {
-    await mm.setData(root);
+    plegarRamas();
+    await mm.setData();
     await ajustar();
   }
 }, 'Plegar todas las ramas');
@@ -91,15 +97,7 @@ async function abrirRama(event) {
   event.stopPropagation();
   event.preventDefault();
   if (nodo === root) return plegar.click();
-  if (nodo.payload?.fold) {
-    walk(root, padre => {
-      if (padre.children?.includes(nodo)) {
-        for (const otra of padre.children) {
-          if (otra !== nodo && otra.children?.length) otra.payload = {...otra.payload, fold:1};
-        }
-      }
-    });
-  }
+  if (nodo.payload?.fold && root.children.includes(nodo)) plegarRamas();
   await mm.toggleNode(nodo);
   await ajustar();
 }
@@ -107,7 +105,4 @@ svg.addEventListener('click', abrirRama, true);
 svg.addEventListener('keydown', e => {
   if (e.key === 'Enter' || e.key === ' ') abrirRama(e);
 }, true);
-// Esperar a que el visor termine de medir los nodos antes de cambiar de vista.
-requestAnimationFrame(() => {
-  mostrarLista(innerWidth < 600);
-});
+window.addEventListener('load', () => mostrarLista(innerWidth < 600), {once:true});
