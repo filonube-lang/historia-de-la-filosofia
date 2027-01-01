@@ -1,72 +1,15 @@
 # Política
-## 1. ¿Qué es la filosofía política?
-- Objeto
-  - Vida en común
-  - Sociedad justa
-- Poder
-  - Capacidad de influir
-  - Legitimidad
-- Estado
-  - Instituciones estables
-  - Gobierno temporal
-- Ideas para valorarlo
-  - Justicia y bien común
-  - Libertad e igualdad
-## 2. La política en la Grecia clásica
-- Atenas
-  - Democracia directa
-  - Ciudadanía restringida
-- Sofistas
-  - Physis y nomos
-  - Leyes como acuerdos
-- Platón
-  - Filósofo-gobernante
-  - Justicia como armonía
-  - Educación de los guardianes
-- Aristóteles
-  - Animal político
-  - Gobiernos rectos y desviados
-  - Politeia, clase media y ley
-## 3. El poder político en el cristianismo
-- Agustín
-  - Ciudad de Dios y ciudad terrena
-  - Paz terrena
-- Tomás de Aquino
-  - Poder natural
-  - Ley natural y ley justa
-## 4. El contrato social
-- Estado de naturaleza
-  - Libertad e igualdad
-  - Consentimiento
-- Hobbes
-  - Guerra de todos contra todos
-  - Soberano absoluto
-- Locke
-  - Vida, libertad y propiedad
-  - Gobierno limitado y rebelión
-- Rousseau
-  - Propiedad y desigualdad
-  - Voluntad general
-  - Soberanía del pueblo
-## 5. La igualdad y la crítica del poder
-- Derechos de las mujeres
-  - De Gouges y la participación
-  - Wollstonecraft y la educación
-- Marx
-  - Burguesía y proletariado
-  - Estado y clase dominante
-  - Sociedad sin clases
-- Igualdad real
-  - Sufragismo
-  - Beauvoir
-## 6. La política en la actualidad
-- Democracia
-  - Representación
-  - Derechos de las minorías
-- Estado de derecho
-  - Separación de poderes
-  - Derechos humanos
-- Justicia económica
-  - Rawls
-- Problemas mundiales
-  - Clima y migraciones
+## ¿Quién debe gobernar?
+- Platón: quienes conocen el bien
+- Aristóteles: gobernar por el bien común
+## ¿Por qué aceptar el poder?
+- Hobbes: garantizar la seguridad
+- Locke: proteger los derechos
+- Rousseau: expresar la voluntad general
+## ¿Quién queda excluido?
+- Olympe de Gouges: ciudadanía de las mujeres
+- Marx: desigualdad entre clases
+## ¿Qué protege la democracia?
+- Participación y derechos de las minorías
+- Separación de poderes
+- Igualdad ante la ley

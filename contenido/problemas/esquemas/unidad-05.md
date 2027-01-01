@@ -1,79 +1,15 @@
 # Ética
-## 1. ¿Qué es la ética?
-- Objeto
-  - Reflexión sobre la moral
-  - Cómo debemos vivir
-- Valores y normas
-  - Valores que orientan
-  - Normas que concretan
-- Decisión
-  - Libertad
-  - Responsabilidad
-- Razón
-  - Deliberar
-  - Justificar lo que hacemos
-## 2. La virtud y la felicidad en la ética griega
-- Sofistas
-  - Normas convencionales
-- Sócrates
-  - Virtud es conocimiento
-  - El mal procede de la ignorancia
-- Platón
-  - Sabiduría, fortaleza y moderación
-  - Justicia como armonía del alma
-- Aristóteles
-  - Felicidad como fin último
-  - Hábito y prudencia
-  - Término medio
-  - Bienes exteriores
-## 3. La felicidad, la voluntad y los sentimientos
-- Escuelas helenísticas
-  - Cínicos y la autarquía
-  - Epicuro y la ataraxia
-  - Estoicos y lo que depende de nosotros
-- Agustín
-  - Orden del amor
-  - Libre albedrío, libertad y gracia
-- Tomás de Aquino
-  - Ley natural
-- Sentimientos
-  - Simpatía en Hume
-  - Piedad en Rousseau
-## 4. Kant y la ética del deber
-- Tipos de éticas
-  - Teleológicas
-  - Deontológicas
-- Buena voluntad
-  - Conforme al deber
-  - Por deber
-- Imperativos
-  - Hipotéticos
-  - Categórico
-- Dignidad
-  - Personas como fines
-  - Autonomía y heteronomía
-- Libertad
-  - Postulado de la razón práctica
-  - Problema del determinismo
-## 5. La crítica de los valores en los siglos XIX y XX
-- Utilitarismo
-  - Mayor felicidad para el mayor número
-  - Calidad de los placeres
-- Origen de los valores
-  - Marx y la ideología
-  - Nietzsche y la genealogía
-- Autonomía de las mujeres
-  - Wollstonecraft y la educación
-  - Beauvoir y la situación
-## 6. La ética en la actualidad
-- Pluralismo
-  - Relativismo
-  - Universalismo y derechos humanos
-- Ética del discurso
-  - Todos los afectados
-  - Diálogo libre e igualitario
-- Ética del cuidado
-  - Necesidades concretas
-- Éticas aplicadas
-  - Pobreza y guerra
-  - Medio ambiente y animales
+## ¿Cómo decidir?
+- Los valores orientan la elección
+- Las normas guían la conducta
+- Elegir implica responsabilidad
+## ¿En qué consiste vivir bien?
+- Sócrates: conocer el bien
+- Aristóteles: cultivar la virtud
+- Epicuro: vivir sin perturbación
+## ¿Qué exige el deber?
+- Kant: actuar por principios universales
+- Tratar a cada persona como un fin
+## ¿Cómo atender a los demás?
+- Utilitarismo: buscar el mayor bienestar
+- Ética del cuidado: atender necesidades concretas

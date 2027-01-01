@@ -1,102 +1,14 @@
 # Metafísica y epistemología
-## 1. La realidad y el conocimiento
-- Metafísica
-  - Qué es la realidad
-  - Apariencia y realidad
-- Epistemología
-  - Qué es conocer
-  - Opinión y conocimiento
-  - Verdad
-## 2. Los presocráticos
-- Monistas
-  - Tales: agua
-  - Anaximandro: ápeiron
-  - Anaxímenes: aire
-  - Pitagóricos: número
-- El cambio
-  - Heráclito: devenir y logos
-  - Parménides: ser uno e inmóvil
-  - Zenón: paradojas
-- Pluralistas
-  - Empédocles: cuatro raíces
-  - Anaxágoras: porciones y Nous
-  - Demócrito: átomos y vacío
-## 3. Platón y las Ideas
-- Mundo sensible
-  - Cosas cambiantes
-  - Opinión: imaginación y creencia
-- Mundo inteligible
-  - Ideas eternas
-  - Ciencia: pensamiento e inteligencia
-- Idea de Bien
-  - Comparación con el Sol
-- Acceso a las Ideas
-  - Reminiscencia
-  - Dialéctica
-  - Caverna
-## 4. Aristóteles y la sustancia
-- Sustancia y accidentes
-- Materia y forma
-- Cuatro causas
-  - Material y formal
-  - Eficiente y final
-- Cambio
-  - Potencia y acto
-- Conocimiento
-  - Sentidos
-  - Abstracción
-## 5. La filosofía medieval
-- Agustín
-  - Creación de la nada
-  - Ideas en la mente de Dios
-  - Iluminación
-- Tomás de Aquino
-  - Esencia y existencia
-  - Seres contingentes y ser necesario
-  - Razón y fe
-- Ockham
-  - Navaja
-  - Límites de la razón
-## 6. Racionalismo y empirismo
-- Descartes
-  - Duda metódica
-  - Pienso, luego existo
-  - Tres sustancias
-- Spinoza
-  - Sustancia única
-- Leibniz
-  - Mónadas
-- Locke
-  - Hoja en blanco
-- Berkeley
-  - Ser es ser percibido
-- Hume
-  - Impresiones e ideas
-  - Causalidad y costumbre
-  - Crítica de la metafísica
-## 7. Kant y el conocimiento
-- Giro copernicano
-  - Formas a priori
-  - Juicios sintéticos a priori
-- Facultades
-  - Sensibilidad: espacio y tiempo
-  - Entendimiento: categorías
-  - Razón: alma, mundo y Dios
-- Límites
-  - Fenómeno
-  - Cosa en sí
-## 8. Nietzsche y el devenir
-- Error de Platón
-  - Dos mundos
-  - Miedo al devenir
-- Conceptos
-  - Metáforas olvidadas
-- Perspectivismo
-## 9. El debate en la actualidad
-- Realidad
-  - Alcance de la ciencia
-  - Teísmo, ateísmo y agnosticismo
-  - Realidades virtuales
-- Conocimiento
-  - Posverdad
-  - Inteligencia artificial
+## ¿Qué cambia y qué permanece?
+- Heráclito: unidad en el cambio
+- Parménides: el ser no cambia
+## ¿Qué es real?
+- Platón: las Ideas son estables
+- Aristóteles: materia y forma
+- Nietzsche: la realidad deviene
+## ¿De dónde viene el saber?
+- Descartes: la certeza de la razón
+- Hume: el origen empírico de las ideas
+## ¿Qué podemos conocer?
+- Kant: la mente ordena la experiencia
+- Conocemos los fenómenos

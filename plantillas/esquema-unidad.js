@@ -1,14 +1,8 @@
-// Vista de 1.º. Al abrir una rama, cerrar las hermanas para mantener legible el mapa.
+// Los cuatro apartados del resumen se pueden consultar juntos o por separado.
 Object.assign(options, {
-  maxInitialScale: 1.55, maxWidth: 220,
-  spacingVertical: 8, spacingHorizontal: 40, fitRatio: .94
+  maxInitialScale: 1.55, maxWidth: 315,
+  spacingVertical: 10, spacingHorizontal: 44, fitRatio: .94
 });
-function plegarRamas(abierta) {
-  for (const rama of root.children) {
-    rama.payload = {...rama.payload, fold: rama === abierta ? 0 : 1};
-  }
-}
-plegarRamas(root.children[0]);
 const estilo = document.createElement('style');
 estilo.textContent = `
   body{display:flex;flex-direction:column;color:#193e37;font:15px/1.45 "Segoe UI",sans-serif}
@@ -17,11 +11,8 @@ estilo.textContent = `
   #mindmap [aria-expanded]{cursor:pointer}
   #mindmap [aria-expanded]:hover foreignObject{text-decoration:underline}
   #mindmap [aria-expanded]:focus-visible{outline:2px solid #337467}
-  #barra{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:9px 12px;border-bottom:1px solid #d6ded4}
-  #barra button{font:600 14px/1.5 "Segoe UI",sans-serif;color:#245544;min-height:36px;min-width:36px;border:0;border-radius:6px;background:#e6eee5;cursor:pointer;padding:6px 10px}
-  #barra button:hover{background:#d6e5d7}
-  #barra button:disabled{opacity:.5;cursor:default}
-  #cambiar{margin-right:auto}
+  @media(min-width:600px){#lista{display:none}}
+  @media(max-width:599px){#mindmap{position:absolute;visibility:hidden}}
   #lista{overflow:auto;padding:0 16px 16px;font-size:16px}
   #lista h1{font:normal 1.5rem/1.25 Georgia,serif}
   #lista details{border-top:1px solid #d6ded4}
@@ -30,18 +21,9 @@ estilo.textContent = `
   #lista p{padding:4px 0 10px;font:1rem/1.5 Georgia,serif}
 `;
 document.head.append(estilo);
-const barra = document.createElement('div'), lista = document.createElement('div');
-barra.id = 'barra';
+const lista = document.createElement('div');
 lista.id = 'lista';
-svg.before(barra, lista);
-function boton(texto, accion, etiqueta = texto) {
-  const b = document.createElement('button');
-  b.textContent = texto;
-  b.setAttribute('aria-label', etiqueta);
-  b.onclick = accion;
-  barra.append(b);
-  return b;
-}
+svg.before(lista);
 function crearLista(nodo, padre) {
   const rama = nodo.children?.length;
   const item = document.createElement(rama ? 'details' : 'p');
@@ -54,31 +36,6 @@ function crearLista(nodo, padre) {
 lista.append(document.createElement('h1'));
 lista.firstChild.innerHTML = root.content;
 for (const hijo of root.children) crearLista(hijo, lista);
-const cambiar = boton('', () => mostrarLista(lista.hidden));
-cambiar.id = 'cambiar';
-const plegar = boton('Plegar', async () => {
-  if (!lista.hidden) {
-    lista.querySelectorAll('details').forEach(d => d.open = false);
-    lista.scrollTop = 0;
-  } else {
-    plegarRamas();
-    await mm.setData();
-    await ajustar();
-  }
-}, 'Plegar todas las ramas');
-const menos = boton('−', () => mm.rescale(.8), 'Alejar');
-const mas = boton('+', () => mm.rescale(1.25), 'Acercar');
-const encajar = boton('Ajustar', () => mm.fit(), 'Ajustar el mapa a la pantalla');
-if (document.fullscreenEnabled) boton('⛶', () => document.fullscreenElement
-  ? document.exitFullscreen() : document.documentElement.requestFullscreen(), 'Pantalla completa');
-function mostrarLista(activa) {
-  lista.hidden = !activa;
-  svg.style.display = activa ? 'none' : 'block';
-  cambiar.textContent = activa ? 'Ver mapa' : 'Ver lista';
-  cambiar.setAttribute('aria-label', cambiar.textContent);
-  for (const b of [menos, mas, encajar]) b.hidden = activa;
-  if (!activa) requestAnimationFrame(() => mm.setData().then(ajustar));
-}
 async function ajustar() {
   for (const g of svg.querySelectorAll('g.markmap-node')) {
     const nodo = d3.select(g).datum();
@@ -96,8 +53,12 @@ async function abrirRama(event) {
   if (!nodo.children?.length) return;
   event.stopPropagation();
   event.preventDefault();
-  if (nodo === root) return plegar.click();
-  if (nodo.payload?.fold && root.children.includes(nodo)) plegarRamas();
+  if (nodo === root) {
+    const fold = root.children.some(rama => !rama.payload?.fold) ? 1 : 0;
+    for (const rama of root.children) rama.payload = {...rama.payload, fold};
+    await mm.setData();
+    return ajustar();
+  }
   await mm.toggleNode(nodo);
   await ajustar();
 }
@@ -105,4 +66,4 @@ svg.addEventListener('click', abrirRama, true);
 svg.addEventListener('keydown', e => {
   if (e.key === 'Enter' || e.key === ' ') abrirRama(e);
 }, true);
-window.addEventListener('load', () => mostrarLista(innerWidth < 600), {once:true});
+window.addEventListener('load', ajustar, {once:true});

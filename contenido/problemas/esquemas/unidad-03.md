@@ -1,84 +1,14 @@
 # Lógica y filosofía de la ciencia
-## 1. ¿Qué son la lógica y la filosofía de la ciencia?
-- Objeto
-  - Razonamientos correctos
-  - Conocimiento científico
-- Ciencias formales
-  - Lógica y matemáticas
-  - Demostración
-- Ciencias empíricas
-  - Naturales y sociales
-  - Contrastación con los hechos
-- Conceptos
-  - Hipótesis, ley y teoría
-## 2. Los razonamientos y la lógica de Aristóteles
-- Argumento
-  - Proposiciones
-  - Premisas y conclusión
-- Silogismo
-  - Término medio
-  - Importancia de la forma
-- Verdad y validez
-  - Verdad de las proposiciones
-  - Validez del razonamiento
-  - Contraejemplo
-- Tipos de razonamiento
-  - Deducción: conclusión necesaria
-  - Inducción: conclusión probable
-## 3. La lógica simbólica y las falacias
-- Conectivas
-  - Negación, conjunción y disyunción
-  - Condicional y bicondicional
-- Tablas de verdad
-  - Combinaciones posibles
-  - Comprobación de la validez
-- Reglas
-  - Modus ponens
-  - Modus tollens
-  - Silogismo disyuntivo
-- Falacias
-  - Formales: afirmación del consecuente
-  - Informales: ad hominem, falso dilema
-- Sesgos
-  - Sesgo de confirmación
-## 4. Las cosmovisiones científicas
-- Cosmos griego
-  - Geocentrismo
-  - Mundo sublunar y supralunar
-  - Epiciclos de Ptolomeo
-- Revolución científica
-  - Copérnico y el heliocentrismo
-  - Kepler y las elipses
-  - Galileo, telescopio y matemáticas
-- Newton
-  - Gravitación universal
-  - Mecanicismo y determinismo
-- Física contemporánea
-  - Relatividad
-  - Mecánica cuántica
-## 5. El método y el progreso de la ciencia
-- Búsqueda de un método
-  - Bacon y la inducción
-  - Descartes y las cuatro reglas
-- Método hipotético-deductivo
-  - Problema e hipótesis
-  - Deducción y contrastación
-- Hume
-  - Problema de la inducción
-  - Costumbre
-- Popper
-  - Falsabilidad
-  - Conjeturas y refutaciones
-- Kuhn
-  - Paradigma y ciencia normal
-  - Crisis y revolución
-## 6. La ciencia en la actualidad
-- Confianza
-  - Revisión pública
-  - Pseudociencias y bulos
-- Sociedad
-  - Tecnociencia
-  - Exclusión de las mujeres
-- Límites
-  - Inteligencia artificial
-  - Ética y política
+## ¿Cuándo es válido un argumento?
+- De las premisas se sigue la conclusión
+- Las falacias engañan al razonar
+## ¿Cómo razonamos?
+- Deducción: conclusión necesaria
+- Inducción: conclusión probable
+- Tablas de verdad para comprobar inferencias
+## ¿Cómo se prueba una hipótesis?
+- Deducir predicciones
+- Contrastarlas con la experiencia
+## ¿Cómo avanza la ciencia?
+- Popper: intentar refutar teorías
+- Kuhn: cambios de paradigma

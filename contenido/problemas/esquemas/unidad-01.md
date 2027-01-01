@@ -1,85 +1,15 @@
 # Qué es la filosofía
-## 1. ¿Qué es la filosofía?
-- Dos sentidos
-  - Actividad: preguntar, reflexionar y argumentar
-  - Conocimiento: teorías que resultan de esa actividad
-- Origen
-  - Curiosidad: asombro ante lo que ignoramos
-  - Libertad: decidir cómo vivir
-- Amor a la sabiduría
-  - *Philia* (amor) y *sophia* (sabiduría)
-  - Reconocer la propia ignorancia y cuestionar lo que creemos saber
-## 2. La filosofía y otros saberes
-- Mito
-  - Relato tradicional, colectivo y anónimo
-  - Antropomorfismo: Deméter y Perséfone
-  - Transmite valores y une a la comunidad
-- Del mito al *logos*
-  - Buscar causas y principios
-  - Justificar las explicaciones con razones discutibles
-- Ciencia y filosofía
-  - Ciencia moderna: observación, medición y experimentación
-  - Procedimientos compartidos que favorecen el acuerdo
-  - Filosofía: diversidad de métodos y examen de los argumentos
-- Religión y filosofía
-  - Lo sagrado y lo profano
-  - Fe religiosa y crítica racional
-- Literatura y filosofía
-  - Literatura: representar conflictos con una finalidad estética
-  - Filosofía: buscar la verdad mediante argumentos
-## 3. Las ramas de la filosofía
-- Teóricas: ¿qué podemos conocer?
-  - Metafísica: realidad, ser y existencia
-  - Antropología filosófica: el ser humano
-  - Filosofía del conocimiento: posibilidades y límites del saber
-  - Filosofía de la ciencia: qué distingue al conocimiento científico
-  - Lógica: validez de los razonamientos
-- Prácticas: ¿qué orienta nuestras acciones y valoraciones?
-  - Ética: el bien y la felicidad
-  - Filosofía política: la justicia y la convivencia
-  - Estética: la belleza y el arte
-## 4. Breve historia de la filosofía
-- Orígenes en China, la India y Grecia
-- Antigüedad occidental
-  - Presocráticos: la naturaleza (*physis*) y su principio
-  - Sofistas y Sócrates: el giro hacia el ser humano
-  - Platón y Aristóteles: grandes sistemas filosóficos
-  - Helenismo: la vida buena en el estoicismo y el epicureísmo
-- Edad Media: Dios, fe y razón
-  - Tradiciones cristiana, judía e islámica
-  - Agustín: colaboración con prioridad de la fe
-  - Tomás de Aquino: ámbitos distintos con verdades compartidas
-  - Ockham: mayor separación
-- Modernidad
-  - Renacimiento y antropocentrismo
-  - Revolución científica y límites del conocimiento
-  - Descartes: razón. Locke y Hume: experiencia
-  - Kant: experiencia y estructuras del sujeto
-  - Contractualismo: legitimidad del poder y derechos
-- Época contemporánea
-  - Marx: explotación y desigualdad
-  - Nietzsche: crítica de los valores tradicionales
-  - Existencialismo: libertad y existencia
-  - Filosofía analítica: lenguaje y argumentos
-  - Hermenéutica: interpretación y contexto
-  - Feminismo: poder, identidad e igualdad
-- Actitud común: examinar las respuestas recibidas
-## 5. ¿Es útil la filosofía?
-- Críticas a la filosofía
-  - Falta de acuerdo
-    - Se discuten los mismos problemas sin soluciones definitivas
-  - Residual
-    - Las ciencias se ocupan de los problemas que encuentran solución
-  - Sin interés
-    - Se considera un simple pasatiempo intelectual
-  - Hermética
-    - Se le reprocha que use un lenguaje oscuro
-- Defensa de su utilidad
-  - Problematizadora
-    - Cuestiona lo que damos por supuesto
-  - Interdisciplinar
-    - Relaciona conocimientos de distintos ámbitos
-  - Crítica
-    - Examinar los argumentos nos hace más libres
-  - Necesaria
-    - Necesitamos comprender el mundo y decidir cómo vivir
+## ¿Por qué filosofamos?
+- Nos asombra lo que ignoramos
+- Podemos elegir cómo vivir
+## Del mito al *logos*
+- El mito explica mediante relatos
+- La filosofía pide razones
+- La ciencia contrasta hipótesis
+## ¿Qué preguntas plantea?
+- Metafísica: ¿qué existe?
+- Epistemología: ¿qué puedo conocer?
+- Ética: ¿cómo debo actuar?
+## ¿Para qué sirve?
+- Revisar lo que damos por cierto
+- Formar un criterio propio
