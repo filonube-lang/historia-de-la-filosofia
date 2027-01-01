@@ -161,7 +161,7 @@ function element(tag, value = '', className = '') {
   return node;
 }
 
-const italicTerms = /(?<![\p{L}\p{M}])((?:akras[ií]a|[aá]peiron|arj[eé]|arkh[eé]|aret[eé]|eudaimon[ií]a|epoch[eé]|logos|nomos|nous|phil[ií]a|phr[oó]nesis|physis|politeia|polis|a\s+(?:priori|posteriori)|ex\s+nihilo|tabula\s+rasa|summa\s+theologica)|\p{Script=Greek}[\p{Script=Greek}\p{M}]*)(?![\p{L}\p{M}])/giu;
+const italicTerms = /(?<![\p{L}\p{M}])((?:apatheia|ataraxia|doxa|epist[eé]m[eé]|mythos|ad\s+hominem|modus\s+(?:ponens|tollens)|akras[ií]a|[aá]peiron|arj[eé]|arkh[eé]|aret[eé]|eudaimon[ií]a|epoch[eé]|logos|nomos|nous|phil[ií]a|phr[oó]nesis|physis|politeia|polis|a\s+(?:priori|posteriori)|ex\s+nihilo|tabula\s+rasa|summa\s+theologica)|\p{Script=Greek}[\p{Script=Greek}\p{M}]*)(?![\p{L}\p{M}])/giu;
 const workTitles = /(?<![\p{L}\p{M}])((?:(?:[Ll]a\s+)?República|Política|Fedón|Menón|Teeteto|Gorgias|(?<=diálogo\s)Protágoras|Acerca del alma|Sobre el no ser|Ética a Nicómaco|Enéadas|Discurso del método|Discurso sobre el origen de la desigualdad|Meditaciones(?: metafísicas)?|Ensayo sobre el entendimiento humano|Reglas para la dirección del espíritu|Crítica de la razón pura|Fundamentación de la metafísica de las costumbres|Declaración de los Derechos de la Mujer y de la Ciudadana|Declaración de los Derechos del Hombre y del Ciudadano|Segundo tratado sobre el gobierno civil|El espíritu de las leyes|Vindicación de los derechos de la mujer|Manuscritos de 1844|La genealogía de la moral|La ideología alemana|Tesis sobre Feuerbach|El segundo sexo|El género en disputa|(?<=\b[Ee]n\s)El (?:contrato social|capital)))(?![\p{L}\p{M}])/gu;
 function appendVocabularyText(node, value) {
   return styled(node, value, appendVocabularyTerms);
@@ -377,7 +377,7 @@ function renderCard(entry) {
   for (const variant of entry.variants) {
     if (pendingOnly.checked && practiceState(variant).done) continue;
     const section = element('section', '', 'concept-variant');
-    const author = styled(element('h3', '', 'variant-author'), variant.attribution);
+    const author = appendVocabularyText(element('h3', '', 'variant-author'), variant.attribution);
     author.id = 'autor-' + variant.id;
     section.setAttribute('aria-labelledby', variant.attribution ? author.id : title.id);
 
