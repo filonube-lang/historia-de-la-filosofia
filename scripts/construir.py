@@ -693,8 +693,8 @@ def escribir_guia_primero(actividad, destino):
         for linea in filter(None, lineas):
             clase = ' class="criterio"' if linea.startswith("> ") else ""
             parrafos.append(f'<p{clase}>{con_formato(linea.removeprefix("> "))}</p>')
-        paneles.append(f'<details id="paso-{n}"><summary>{etiqueta}</summary>'
-                       + "\n".join(parrafos) + '</details>')
+        paneles.append(f'<section id="paso-{n}"><h2>{etiqueta}</h2>'
+                       + "\n".join(parrafos) + '</section>')
     texto = leer_plantilla("guia-problemas.html")
     for marca, valor in {
         "TITULO": nombre, "DESTINO": destino,

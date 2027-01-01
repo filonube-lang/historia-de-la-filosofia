@@ -1,0 +1,62 @@
+.help-page {
+  overflow-wrap:anywhere;
+}
+.help-content h2 {
+  margin:1.75em 0 .55em;
+  color:var(--green);
+  font:normal 1.4rem/1.22 Georgia,serif;
+  letter-spacing:-.02em;
+  text-wrap:balance;
+  break-after:avoid;
+}
+.help-content section { scroll-margin-top:2rem; }
+.help-content p, .help-content li { font:1rem/1.72 Georgia,serif; }
+.help-content p { margin:.55em 0 0; }
+.help-content .criteria, .help-content .criterio {
+  margin:18px 0 8px;
+  padding:14px clamp(12px,1.5vw,20px);
+  background:var(--soft);
+  border-left:3px solid var(--green);
+  border-radius:4px;
+}
+.back-end { margin-top:18px; padding-top:10px; border-top:1px solid var(--line); }
+.back-end a { color:var(--green); font:500 .875rem "Segoe UI",sans-serif; text-underline-offset:4px; }
+@media print {
+  header, .sumario, .back-end { display:none; }
+  body { background:white; }
+}
+@media screen {
+  .help-page {
+    display:grid;
+    grid-template-columns:clamp(215px,22vw,280px) minmax(0,1fr);
+    align-items:start;
+    gap:0 clamp(15px,2.5vw,32px);
+    padding:22px clamp(14px,3vw,44px) 50px;
+  }
+  .sumario { display:grid; padding:12px 0; }
+  .sumario::before {
+    content:"Índice";
+    color:var(--muted);
+    font-size:.75rem;
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    margin-bottom:8px;
+  }
+  .sumario a { color:var(--ink); font:600 .9rem/1.4 "Segoe UI",sans-serif; text-decoration:none; padding:6px 8px; border-radius:6px; }
+  .sumario a[aria-current] { background:var(--soft); color:var(--green); }
+  .sumario a:hover { color:var(--green); text-decoration:underline; }
+  .help-content, .back-end { grid-column:2; margin-inline:clamp(4px,2vw,28px); }
+  .help-content { padding-top:12px; }
+  .help-content > p:first-child { margin-top:0; }
+}
+@media screen and (min-width:701px) and (min-height:681px) {
+  .sumario { position:sticky; top:12px; }
+}
+@media screen and (max-width:700px) {
+  .help-page { display:block; padding-top:8px; }
+  .sumario { display:flex; flex-wrap:wrap; gap:0 16px; border-bottom:1px solid var(--line); }
+  .sumario::before { width:100%; margin:0; }
+  .sumario a { font-size:.875rem; padding:5px 8px; }
+  .help-content, .back-end { margin-inline:0; }
+  .help-content h2 { font-size:1.25rem; }
+}

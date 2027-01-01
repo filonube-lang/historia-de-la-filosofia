@@ -41,27 +41,13 @@ h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 h3, h4 { font-size:1rem; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 .action:is(:hover,:focus-visible):not(:disabled) { text-decoration-color:currentColor; }
-.help-page { margin:20px clamp(8px,3vw,48px) 40px; padding:clamp(12px,2vw,26px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
-details { margin-top:10px; scroll-margin-top:16px; }
-summary { background:#dfeee1; cursor:pointer; padding:12px 14px; border-radius:5px; }
-summary h2 { display:inline; font:650 1rem/1.5 "Segoe UI",sans-serif; }
-summary:hover { filter:brightness(.97); }
-summary:focus-visible { outline:3px solid var(--green); outline-offset:2px; }
-.panel { padding:5px clamp(2px,1vw,14px) 14px; }
-.criteria { margin:18px 0 8px; padding:14px clamp(12px,1.5vw,20px); background:#edf6ed; border-left:3px solid #80aa8a; border-radius:5px; }
 .help-content .criteria h3 { margin:0; }
 .help-content > p { margin-bottom:18px; }
-.help-content p { margin-top:.55em; }
 .help-content :is(p, dd):not(td p) { font:1rem/1.72 Georgia,serif; }
 .help-content h3 { margin:1.3em 0 0; color:var(--green,#245544); }
-.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:14px; }
 @media print {
-  .sumario { display:none; }
-  summary, .help-content h3 { break-after:avoid; }
-  summary { display:block; padding:0; }
+  .help-content h3 { break-after:avoid; }
 }
-.back-end { display:flex; flex-wrap:wrap; gap:4px 24px; margin-top:18px; padding-top:10px; border-top:1px solid var(--line); }
-@media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
 #saberes ol { margin:.6em 0; padding-left:1.75em; font:1rem/1.72 Georgia,serif; }
@@ -85,6 +71,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style>
+<link rel="stylesheet" href="guias.css">
 </head>
 <body>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
@@ -110,8 +97,8 @@ main#contenido-principal:focus { outline:none; }
 <a class="action" href="#saberes">Saberes básicos</a>
 </nav><div class="help-content">
 <p>El examen PAU de Historia de la filosofía tiene tres preguntas. El comentario de texto vale 4 puntos, el concepto 2 y la redacción 4.</p>
-<details id="comentario">
-<summary><h2>1. Comentario de texto · 4 puntos</h2></summary>
+<section id="comentario">
+<h2>1. Comentario de texto · 4 puntos</h2>
 <div class="panel">
 <p>“Elija uno de los dos textos propuestos (a o b), léalo detenidamente y conteste las tres cuestiones siguientes:</p>
 <p>1.1. Especifique el tema y/o problemática del texto (1 punto). (1 o 2 frases)</p>
@@ -137,9 +124,9 @@ main#contenido-principal:focus { outline:none; }
 </section>
 <a class="action" href="ayuda-comentario.html">Cómo se hace un comentario</a>
 </div>
-</details>
-<details id="concepto">
-<summary><h2>2. Concepto · 2 puntos</h2></summary>
+</section>
+<section id="concepto">
+<h2>2. Concepto · 2 puntos</h2>
 <div class="panel">
 <p>“Elija uno de estos conceptos y defínalo teniendo en cuenta su época/s y/o autor/a/es de referencia.” (100 palabras, aprox.)</p>
 <p>El alumnado elegirá uno de los cuatro conceptos propuestos y lo definirá.</p>
@@ -150,9 +137,9 @@ main#contenido-principal:focus { outline:none; }
 </section>
 <a class="action" href="ayuda-vocabulario.html">Cómo se define un concepto</a>
 </div>
-</details>
-<details id="redaccion">
-<summary><h2>3. Redacción · 4 puntos</h2></summary>
+</section>
+<section id="redaccion">
+<h2>3. Redacción · 4 puntos</h2>
 <div class="panel">
 <p><strong>3.a/b.1.</strong></p>
 <p>“Elija y desarrolle uno de los dos siguientes temas (a o b) y conteste separadamente la pregunta que lo acompaña.”</p>
@@ -174,16 +161,16 @@ main#contenido-principal:focus { outline:none; }
 </section>
 <a class="action" href="ayuda-redaccion.html">Cómo se hace una redacción</a>
 </div>
-</details>
-<details id="observaciones">
-<summary><h2>Observaciones generales</h2></summary>
+</section>
+<section id="observaciones">
+<h2>Observaciones generales</h2>
 <div class="panel">
 <p>• Si el/la estudiante contesta más ítems de los requeridos, solo se corregirá la primera respuesta.</p>
 <p>• Se recomienda ajustar la extensión, pero el exceso o defecto no penaliza si el contenido es correcto.</p>
 </div>
-</details>
-<details id="deducciones">
-<summary><h2>Deducciones por errores ortográficos, léxicos y gramaticales · Hasta 1 punto</h2></summary>
+</section>
+<section id="deducciones">
+<h2>Deducciones por errores ortográficos, léxicos y gramaticales · Hasta 1 punto</h2>
 <div class="panel">
 <p>El criterio de descuento será el recogido en:</p>
 <p>• Documento “Propuesta de acuerdos mínimos…” de la CRUE.</p>
@@ -196,9 +183,9 @@ main#contenido-principal:focus { outline:none; }
 <p>• Además, se podrá deducir hasta –0,5 puntos por problemas de redacción, presentación, coherencia, cohesión, léxico o gramática.</p>
 <p>• La penalización máxima conjunta será de –1 punto.</p>
 </div>
-</details>
-<details id="saberes">
-<summary><h2>Saberes básicos</h2></summary>
+</section>
+<section id="saberes">
+<h2>Saberes básicos</h2>
 <div class="panel">
   <h3>Bloque 1 · Antigua</h3>
   <ol>
@@ -232,31 +219,12 @@ main#contenido-principal:focus { outline:none; }
     <li><a href="apuntes.html#tema-12">El desarrollo del feminismo: Simone de Beauvoir.</a></li>
   </ol>
 </div>
-</details>
+</section>
 </div>
 <div class="back-end">
   <a class="action" href="simulador.html">Ir al simulador de examen PAU →</a>
 </div>
 </main>
-<script>
-function openPanel(hash) {
-  const panel = document.getElementById(hash.slice(1));
-  if (panel instanceof HTMLDetailsElement) panel.open = true;
-}
-document.querySelectorAll('.sumario a').forEach(link => {
-  link.addEventListener('click', () => openPanel(link.hash));
-});
-window.addEventListener('hashchange', () => openPanel(location.hash));
-openPanel(location.hash);
-
-// Al imprimir, incluir también los apartados que estaban cerrados.
-let closedPanels = [];
-window.addEventListener('beforeprint', () => {
-  closedPanels = [...document.querySelectorAll('details:not([open])')];
-  closedPanels.forEach(panel => panel.open = true);
-});
-window.addEventListener('afterprint', () => {
-  closedPanels.forEach(panel => panel.open = false);
-});
-</script>
+<script src="../plantillas/lateral.js"></script>
+<script src="guias.js"></script>
 </body></html>

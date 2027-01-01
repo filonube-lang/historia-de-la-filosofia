@@ -41,18 +41,6 @@ header .nav-links .guia { color:#f1ce96; }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
 h1{margin:0;text-wrap:balance}
-main{max-width:980px;margin:auto;padding:24px clamp(16px,4vw,48px) 56px}
-p{font:1rem/1.72 Georgia,serif;margin:0 0 1em}
-a{color:var(--green);text-underline-offset:4px;text-decoration-color:#8ba89c}
-.indice{display:flex;flex-wrap:wrap;gap:8px 24px;margin:18px 0 26px;font-size:.94rem}
-details{margin:12px 0;border-radius:8px;background:var(--white);border:1px solid var(--line);scroll-margin-top:16px}
-summary{cursor:pointer;background:var(--green);color:var(--white);border-radius:7px;padding:13px 18px;font-weight:600}
-details[open] summary{border-radius:7px 7px 0 0}
-details p{margin:16px 20px}
-.criterio{background:var(--soft);border-left:3px solid var(--green);padding:12px 16px}
-.volver{display:inline-block;margin-top:14px;font-weight:600}
-@media print{nav,.volver{display:none!important}.masthead,main{padding:0}header,body,summary{background:white;color:black}
-details{border:none}details p,summary{margin:8px 0;padding:0}summary{break-after:avoid}.criterio{break-inside:avoid}}
 
 .salto-contenido {
   position:fixed; z-index:10000; left:1rem; top:1rem;
@@ -67,6 +55,7 @@ details{border:none}details p,summary{margin:8px 0;padding:0}summary{break-after
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style>
+<link rel="stylesheet" href="guias.css">
 </head>
 <body>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
@@ -80,52 +69,34 @@ main#contenido-principal:focus { outline:none; }
       <a class="action" href="problemas.html">← Inicio</a>
   </nav>
 </div></header>
-<main id="contenido-principal" tabindex="-1">
-<p>Definir un concepto es explicar qué significa y qué lo distingue de otros conceptos cercanos. Empieza por una frase clara y después muestra cómo se utiliza. Vamos a probarlo con la palabra «mito».</p>
-<nav class="indice" aria-label="Apartados de la guía"><a href="#paso-1">1. Elegir la categoría</a>
+<main class="help-page" id="contenido-principal" tabindex="-1">
+<nav class="sumario" aria-label="Apartados de la guía"><a href="#paso-1">1. Elegir la categoría</a>
 <a href="#paso-2">2. Buscar los rasgos distintivos</a>
 <a href="#paso-3">3. Situar el concepto en su contexto</a>
 <a href="#paso-4">4. Practicar y revisar</a></nav>
-<details id="paso-1"><summary>1. Elegir la categoría</summary><p>Pregúntate qué clase de cosa es el término que quieres definir. Esa categoría se llama <strong>género próximo</strong>. Elige la más precisa que conozcas. Para «mito», decir «es algo que se cuenta» aporta poca información. «Es un relato tradicional» ya orienta al lector.</p>
+<div class="help-content">
+<p>Definir un concepto es explicar qué significa y qué lo distingue de otros conceptos cercanos. Empieza por una frase clara y después muestra cómo se utiliza. Vamos a probarlo con la palabra «mito».</p>
+<section id="paso-1"><h2>1. Elegir la categoría</h2><p>Pregúntate qué clase de cosa es el término que quieres definir. Esa categoría se llama <strong>género próximo</strong>. Elige la más precisa que conozcas. Para «mito», decir «es algo que se cuenta» aporta poca información. «Es un relato tradicional» ya orienta al lector.</p>
 <p>Si el término es «ética», puedes empezar por «rama práctica de la filosofía». Si es «argumento», por «conjunto de razones».</p>
-<p class="criterio"><strong>Evita las definiciones circulares.</strong> Decir que la lógica estudia lo lógico deja sin explicar precisamente la palabra que queremos comprender.</p></details>
-<details id="paso-2"><summary>2. Buscar los rasgos distintivos</summary><p>La <strong>diferencia específica</strong> es el rasgo que permite distinguir el concepto de otros de su misma categoría. Una leyenda o un cuento también pueden ser relatos tradicionales. ¿Qué función cumple un mito? ¿Cómo explica lo que sucede?</p>
+<p class="criterio"><strong>Evita las definiciones circulares.</strong> Decir que la lógica estudia lo lógico deja sin explicar precisamente la palabra que queremos comprender.</p></section>
+<section id="paso-2"><h2>2. Buscar los rasgos distintivos</h2><p>La <strong>diferencia específica</strong> es el rasgo que permite distinguir el concepto de otros de su misma categoría. Una leyenda o un cuento también pueden ser relatos tradicionales. ¿Qué función cumple un mito? ¿Cómo explica lo que sucede?</p>
 <p><strong>Mito.</strong> Relato tradicional que explica algún aspecto del mundo o de la vida humana mediante las acciones de dioses, héroes u otros seres extraordinarios.</p>
-<p class="criterio"><strong>Prueba los límites de la definición.</strong> Si dices que un mito es cualquier historia, también cabría una anécdota de ayer. Si exiges que explique las estaciones del año, dejarías fuera los mitos sobre el origen de los seres humanos.</p></details>
-<details id="paso-3"><summary>3. Situar el concepto en su contexto</summary><p>Indica con qué problema de la unidad se relaciona el término. Si aparece asociado a un autor o a una corriente, aclara qué sentido tiene allí. Puedes contrastarlo con otro concepto cercano.</p>
+<p class="criterio"><strong>Prueba los límites de la definición.</strong> Si dices que un mito es cualquier historia, también cabría una anécdota de ayer. Si exiges que explique las estaciones del año, dejarías fuera los mitos sobre el origen de los seres humanos.</p></section>
+<section id="paso-3"><h2>3. Situar el concepto en su contexto</h2><p>Indica con qué problema de la unidad se relaciona el término. Si aparece asociado a un autor o a una corriente, aclara qué sentido tiene allí. Puedes contrastarlo con otro concepto cercano.</p>
 <p>En la unidad 1 estudiamos el mito al preguntarnos cómo explicamos la realidad. El relato de Deméter y Perséfone explica el cambio de las estaciones a través de lo que les ocurre a sus protagonistas. Con el <strong><em>logos</em></strong> se buscan causas y se dan razones que otras personas pueden examinar y discutir.</p>
-<p class="criterio"><strong>Distingue el ejemplo de la definición.</strong> El relato de Deméter ilustra un mito. Tu definición debe servir también para reconocer otros.</p></details>
-<details id="paso-4"><summary>4. Practicar y revisar</summary><p>Elige un concepto, oculta la explicación e intenta definirlo por escrito. Después compara tu respuesta con la ficha. ¿Has indicado la categoría, el rasgo distintivo y la relación con la unidad? ¿Sabrías inventar un ejemplo y explicar por qué encaja?</p>
-<p>Marca <strong>Estudiado</strong> cuando puedas explicarlo con tus palabras. Si aparecen varias interpretaciones del mismo concepto, marca cada una por separado. El contador sumará el concepto cuando las hayas trabajado todas.</p></details>
-<a class="volver" href="problemas-vocabulario.html">← Volver al vocabulario</a>
+<p class="criterio"><strong>Distingue el ejemplo de la definición.</strong> El relato de Deméter ilustra un mito. Tu definición debe servir también para reconocer otros.</p></section>
+<section id="paso-4"><h2>4. Practicar y revisar</h2><p>Elige un concepto, oculta la explicación e intenta definirlo por escrito. Después compara tu respuesta con la ficha. ¿Has indicado la categoría, el rasgo distintivo y la relación con la unidad? ¿Sabrías inventar un ejemplo y explicar por qué encaja?</p>
+<p>Marca <strong>Estudiado</strong> cuando puedas explicarlo con tus palabras. Si aparecen varias interpretaciones del mismo concepto, marca cada una por separado. El contador sumará el concepto cuando las hayas trabajado todas.</p></section>
+</div>
+<p class="back-end"><a href="problemas-vocabulario.html">← Volver al vocabulario</a></p>
 </main>
+<script src="../plantillas/lateral.js"></script>
+<script src="guias.js"></script>
 <script>
 const origen = new URLSearchParams(location.search).get('volver');
 if (origen?.startsWith('#')) {
   for (const enlace of document.querySelectorAll('a[href="problemas-vocabulario.html"]')) enlace.hash = origen;
 }
-function abrir(hash) {
-  const panel = document.getElementById(hash.slice(1));
-  if (panel instanceof HTMLDetailsElement) panel.open = true;
-}
-for (const enlace of document.querySelectorAll('.indice a')) {
-  enlace.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    abrir(enlace.hash);
-    history.replaceState(null, '', enlace.hash);
-    document.querySelector(enlace.hash + ' summary').focus({preventScroll:true});
-    document.querySelector(enlace.hash).scrollIntoView();
-  });
-}
-abrir(location.hash);
-addEventListener('hashchange', () => abrir(location.hash));
-let cerrados = [];
-addEventListener('beforeprint', () => {
-  cerrados = [...document.querySelectorAll('details:not([open])')];
-  cerrados.forEach(panel => panel.open = true);
-});
-addEventListener('afterprint', () => cerrados.forEach(panel => panel.open = false));
 </script>
 </body>
 </html>

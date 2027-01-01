@@ -41,27 +41,13 @@ h2 { font-size:var(--heading); font-weight:normal; line-height:1.2; }
 h3, h4 { font-size:1rem; }
 .action { display:inline-flex; align-items:center; min-height:32px; padding:4px 0; border:0; background:transparent; color:var(--green,#245544); font-size:var(--small); font-weight:500; text-decoration:underline; text-decoration-color:#8ba89c; text-underline-offset:4px; }
 .action:is(:hover,:focus-visible):not(:disabled) { text-decoration-color:currentColor; }
-.help-page { margin:20px clamp(8px,3vw,48px) 40px; padding:clamp(12px,2vw,26px); background:var(--white); border:1px solid var(--line); border-radius:6px; }
-details { margin-top:10px; scroll-margin-top:16px; }
-summary { background:#dfeee1; cursor:pointer; padding:12px 14px; border-radius:5px; }
-summary h2 { display:inline; font:650 1rem/1.5 "Segoe UI",sans-serif; }
-summary:hover { filter:brightness(.97); }
-summary:focus-visible { outline:3px solid var(--green); outline-offset:2px; }
-.panel { padding:5px clamp(2px,1vw,14px) 14px; }
-.criteria { margin:18px 0 8px; padding:14px clamp(12px,1.5vw,20px); background:#edf6ed; border-left:3px solid #80aa8a; border-radius:5px; }
 .help-content .criteria h3 { margin:0; }
 .help-content > p { margin-bottom:18px; }
-.help-content p { margin-top:.55em; }
 .help-content :is(p, dd):not(td p) { font:1rem/1.72 Georgia,serif; }
 .help-content h3 { margin:1.3em 0 0; color:var(--green,#245544); }
-.sumario { display:flex; flex-wrap:wrap; gap:0 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:14px; }
 @media print {
-  .sumario { display:none; }
-  summary, .help-content h3 { break-after:avoid; }
-  summary { display:block; padding:0; }
+  .help-content h3 { break-after:avoid; }
 }
-.back-end { margin-top:18px; padding-top:10px; border-top:1px solid var(--line); }
-@media print { header, .back-end { display:none; } body { background:#fff; } .help-page { border:0; margin:0; padding:0; max-width:none; } }
 header a.action { display:inline-flex; align-items:center; min-height:40px; padding:6px 9px; color:#e1ebe4; font-weight:400; border:0; background:transparent; text-decoration:none; }
 header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; background:transparent; text-decoration:underline; text-underline-offset:5px; outline-color:white; }
 #ejemplo h3 { font:1.35rem/1.3 Georgia,serif; margin-top:.6em; }
@@ -79,6 +65,7 @@ header a.action:is(:hover,:focus-visible):not(:disabled) { color:white; backgrou
 main#contenido-principal:focus { outline:none; }
 @media print { .salto-contenido { display:none; } }
 </style>
+<link rel="stylesheet" href="guias.css">
 </head>
 <body>
 <a class="salto-contenido" href="#contenido-principal" onclick="document.getElementById(&quot;contenido-principal&quot;).focus(); return false">Saltar al contenido</a>
@@ -96,16 +83,16 @@ main#contenido-principal:focus { outline:none; }
   </div>
 </header>
 <main class="help-page" id="contenido-principal" tabindex="-1">
-  <div class="help-content">
-    <nav class="sumario" aria-label="Apartados de la guía">
+  <nav class="sumario" aria-label="Apartados de la guía">
       <a class="action" href="#pregunta">Redacción- 3 puntos</a>
       <a class="action" href="#actualidad">La cuestión de actualidad</a>
       <a class="action" href="#revision">Revisión final</a>
       <a class="action" href="#ejemplo">Ejemplo de redacción</a>
     </nav>
+  <div class="help-content">
     <p>La pregunta 3 vale 4 puntos. El desarrollo del tema aporta 3 puntos y la respuesta a la cuestión de actualidad, 1.</p>
-    <details id="pregunta">
-      <summary><h2>Redacción- 3 puntos</h2></summary>
+    <section id="pregunta">
+      <h2>Redacción- 3 puntos</h2>
       <div class="panel">
       <p>La pregunta 3 contiene dos respuestas diferentes que deben redactarse por separado: el desarrollo de un tema filosófico y la respuesta a su cuestión de actualidad asociada. Debes elegir la opción a o b y contestar los dos apartados correspondientes. La extensión orientativa total es de unas 800 palabras, distribuidas aproximadamente en 600 para el tema y 200 para la cuestión de actualidad.</p>
       <p>Ambos apartados comparten un mismo problema filosófico, pero cumplen funciones distintas. En el primero debes demostrar que comprendes el tema y que sabes explicar las respuestas filosóficas pertinentes. En el segundo debes utilizar ese problema y los conceptos filosóficos expuestos para analizar una cuestión actual. La relación con el presente debe construirse a partir del tema o problema filosófico, no de semejanzas superficiales ni de cualquier asunto relacionado con el autor.</p>
@@ -133,9 +120,9 @@ main#contenido-principal:focus { outline:none; }
       <h3>Distribución orientativa</h3>
       <p>Como orientación para unas 600 palabras, puedes reservar alrededor de 80 para la introducción, 450 para el desarrollo y 70 para la conclusión. No se trata de una distribución obligatoria; lo importante es que el núcleo del tema reciba el espacio suficiente.</p>
       </div>
-    </details>
-    <details id="actualidad">
-      <summary><h2>La cuestión de actualidad · 1 punto</h2></summary>
+    </section>
+    <section id="actualidad">
+      <h2>La cuestión de actualidad · 1 punto</h2>
       <div class="panel">
       <p>La relación del problema filosófico con la actualidad consiste en un análisis breve, de unas 200 palabras, que responde a la cuestión asociada al tema. No se trata de repetir el desarrollo anterior ni de añadir noticias. Debes explicar cómo ese problema filosófico aparece, se transforma o ayuda a comprender una situación actual. Cuando la pregunta plantee un debate, tendrás que defender una posición razonada; cuando pida explicar una relación o un impacto, deberás sostener una idea central mediante argumentos.</p>
       <section class="criteria">
@@ -158,16 +145,16 @@ main#contenido-principal:focus { outline:none; }
       <h3>Distribución orientativa</h3>
       <p>Para unas 200 palabras, puedes dedicar aproximadamente 35 al planteamiento, 140 al análisis y 25 al cierre. La respuesta puede organizarse en tres o cuatro párrafos; no es necesario reservar uno para cada argumento o matiz. Esta distribución es solo una orientación destinada a dar espacio al razonamiento.</p>
       </div>
-    </details>
-    <details id="revision">
-      <summary><h2>Revisión final</h2></summary>
+    </section>
+    <section id="revision">
+      <h2>Revisión final</h2>
       <div class="panel">
       <p>Al terminar, revisa primero el contenido. Comprueba que el tema responde al título y desarrolla lo necesario, y que la cuestión de actualidad contesta la pregunta planteada manteniendo la conexión con el mismo problema. Verifica también que las tesis atribuidas a los autores sean correctas y que los ejemplos no conduzcan a conclusiones más amplias de lo que permiten.</p>
       <p>Después revisa la estructura y la expresión escrita. La introducción debe plantear el problema, el desarrollo debe hacerlo avanzar y la conclusión debe recoger una respuesta. Corrige los errores gramaticales y ortográficos, elimina repeticiones innecesarias y simplifica las frases excesivamente recargadas. Puedes expresar tus ideas de forma directa sin recurrir a fórmulas como «yo creo» o «en mi opinión», aunque su uso no constituye por sí mismo un error.</p>
       </div>
-    </details>
-    <details id="ejemplo">
-      <summary><h2>Ejemplo de redacción</h2></summary>
+    </section>
+    <section id="ejemplo">
+      <h2>Ejemplo de redacción</h2>
       <div class="panel">
       <h3>El trabajo del intelectual y la acción política</h3>
       <p>En esta redacción se nos plantea el problema de la relación entre el intelectual y la política, entre la filosofía y la política. ¿Debe el intelectual permanecer al margen de los problemas políticos y sociales de su tiempo, contentándose con analizar la realidad a distancia y sin intentar cambiarla? ¿O, por el contrario, debe de implicarse en los problemas de su entorno, proponer soluciones y tomar partido? A lo largo de la historia del pensamiento ha habido diversas posturas frente a estas cuestiones. Sin duda Platón elige la segunda alternativa. Pero si optamos por ella surgen a su vez nuevos interrogantes: ¿por qué razones debe el intelectual comprometerse políticamente? ¿De qué manera debe incidir el trabajo del intelectual en la acción política? A lo largo de esta redacción trataremos de exponer la postura de Platón en relación con estas cuestiones. El núcleo de nuestra exposición será la doctrina platónica del filósofo-gobernante, que será necesario encuadrar dentro de la filosofía platónica en general y, fundamentalmente, dentro del marco de la Teoría de las Ideas.</p>
@@ -178,37 +165,13 @@ main#contenido-principal:focus { outline:none; }
       <p>Por otra parte, Platón critica la tendencia del intelectual a contentarse con el puro conocimiento sin pasar a la acción. Por eso afirma que hay que obligar a los filósofos a que se ocupen de los demás y asuman la dirección política del Estado: el filósofo debe ser, a la vez, hombre de conocimiento y hombre de acción. El mito de la caverna lo refleja muy bien: el prisionero liberado, después de alcanzar la visión clara de la verdadera realidad, debe ser obligado a descender al interior de la caverna, seleccionar y educar a las mejores naturalezas, y gobernar al resto, a la luz del conocimiento de la verdadera justicia y del verdadero bien. El filósofo debe ponerse al servicio de la comunidad, el bien general, e incluso sacrificar su propio bien individual, convirtiéndose en reformador político y social, aun cuando para ello ponga en peligro su propia vida, como refleja también el mito.</p>
       <p>En conclusión, Platón, en respuesta a la situación política de su tiempo,  considera que es vital para el funcionamiento del Estado la formación filosófica, moral e intelectual de los gobernantes, lo cual requiere el conocimiento de las Ideas eternas. De ahí que en el "Libro VII" de República nos exponga con detalle cómo proceder para seleccionar y educar a los mejores. ¿Quiénes, sino los mejores y más sabios, deben de ocuparse de la política, de algo tan importante como la dirección del Estado, aunque ello les suponga renuncias y sacrificios? En definitiva, Platón plantea una cuestión muy actual, la de si los intelectuales deben asumir compromisos políticos. Y responde que existe una indisoluble unión entre filosofía y política, entre trabajo intelectual y acción política. Hemos visto cómo no sólo su obra, sino también su vida, son una clara muestra de esto. Para Platón, el pensamiento y la filosofía sirven de bien poco si no aspiran también a cambiar y a mejorar la realidad.</p>
       </div>
-    </details>
+    </section>
   </div>
   <p class="back-end"><a class="action" href="redacciones.html">← Volver a las redacciones</a></p>
 </main>
+<script src="../plantillas/lateral.js"></script>
+<script src="guias.js"></script>
 <script>
-function openPanel(hash) {
-  const panel = document.getElementById(hash.slice(1))?.closest('details');
-  if (panel instanceof HTMLDetailsElement) panel.open = true;
-}
-window.addEventListener('hashchange', () => openPanel(location.hash));
-openPanel(location.hash);
-
-// Al imprimir, incluir también los apartados que estaban cerrados.
-let closedPanels = [];
-window.addEventListener('beforeprint', () => {
-  closedPanels = [...document.querySelectorAll('details:not([open])')];
-  closedPanels.forEach(panel => panel.open = true);
-});
-window.addEventListener('afterprint', () => {
-  closedPanels.forEach(panel => panel.open = false);
-});
-
-// Los saltos del índice no deben interponerse en la vuelta al ejercicio.
-document.querySelectorAll('.sumario a').forEach(link => {
-  link.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    openPanel(link.hash);
-    location.replace(link.href);
-  });
-});
 // Si el alumno viene de la app, «volver» regresa a ella tal y como la dejó (mismo texto y tema).
 document.querySelectorAll('#volver, .back-end a').forEach(back => back.addEventListener('click', event => {
   if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
