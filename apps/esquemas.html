@@ -259,7 +259,9 @@ function render() {
         if (recurso !== active) continue;
       }
       const item = diagram(n, filename);
-      if (active === 'mapa') item.querySelector('.diagram')?.classList.add('lamina');
+      if (active === 'mapa' || filename === 'La Grecia de Sócrates.png') {
+        item.querySelector('.diagram')?.classList.add('lamina');
+      }
       list.append(item);
     }
     return;
