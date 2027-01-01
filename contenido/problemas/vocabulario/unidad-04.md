@@ -6,7 +6,7 @@ autor: El ser humano
 
 La antropología filosófica es la rama de la filosofía que estudia al ser humano en su conjunto y examina cómo se relacionan su dimensión corporal, su vida consciente y su existencia en sociedad.
 
-¿Sigo siendo la misma persona que hace diez años si han cambiado mi cuerpo, mis recuerdos y mis proyectos? Para responder hay que explicar qué relación existe entre el cuerpo y la conciencia. Platón identifica nuestro verdadero yo con el alma, capaz de sobrevivir a la muerte corporal. Aristóteles entiende al ser humano como una unidad de cuerpo y alma. La cuestión adquiere otro sentido cuando Freud sostiene que desconocemos algunos motivos de nuestra conducta. Si parte de nuestra vida psíquica es inconsciente, ¿hasta dónde podemos conocernos y dirigir nuestras decisiones?
+Uno de sus problemas principales es la relación entre el cuerpo y la mente, y las respuestas han cambiado a lo largo de la historia. Platón identifica nuestro verdadero yo con el alma, capaz de sobrevivir a la muerte corporal, mientras que Aristóteles entiende al ser humano como una unidad de cuerpo y alma. También se pregunta qué nos hace ser la misma persona a lo largo de la vida, aunque cambien nuestro cuerpo y nuestros recuerdos, y si somos libres. Freud añadió otra dificultad al sostener que desconocemos algunos motivos de nuestra conducta.
 
 ## Naturaleza humana
 id: u4-naturaleza-humana
@@ -14,7 +14,7 @@ autor: Naturaleza y cultura
 
 La naturaleza humana es el conjunto de rasgos y capacidades que nos corresponden por pertenecer a la especie humana.
 
-Tenemos la capacidad biológica de aprender una lengua. Que hablemos valenciano, castellano o ambas lenguas depende del entorno en que crecemos. El ejemplo muestra cómo una capacidad natural se desarrolla mediante el aprendizaje social. Una dificultad clásica consiste en averiguar si un rasgo muy extendido es innato o si se repite porque muchas sociedades educan de manera parecida. Rousseau propone distinguir mediante un experimento mental lo que pertenece a la constitución humana de lo que ha producido la convivencia histórica. Así cuestiona que la competencia por el prestigio sea inevitable.
+La naturaleza se distingue de la cultura, que es lo que aprendemos en sociedad. Tenemos, por ejemplo, la capacidad natural de hablar, pero que hablemos valenciano, castellano o ambas lenguas depende del entorno en que crecemos. No siempre es fácil separar los dos aspectos, porque un rasgo muy extendido puede ser innato o deberse a que muchas sociedades educan de manera parecida. Rousseau intentó imaginar cómo sería el ser humano sin la influencia de la sociedad y concluyó que la competencia por el prestigio no es natural, sino un resultado de la vida social.
 
 ## Cultura
 id: u4-cultura
@@ -22,7 +22,7 @@ autor: Naturaleza y cultura
 
 La cultura es el conjunto de saberes, costumbres, normas y técnicas que aprendemos y transmitimos en sociedad.
 
-Necesitamos alimentarnos, pero aprendemos qué cuenta como desayuno y cómo se comparte una mesa. Comparar sociedades ayuda a descubrir el origen aprendido de hábitos que en casa parecen completamente naturales. La transmisión cultural permite que cada generación parta de lo que aprendieron las anteriores. Una técnica para conservar alimentos puede difundirse, perfeccionarse y perderse sin que cambie por ello la herencia biológica. También podemos examinar las costumbres recibidas y decidir transformarlas. Esta posibilidad de revisar lo aprendido plantea la pregunta por el margen de libertad que tenemos frente al entorno.
+A diferencia de los rasgos biológicos, la cultura no se hereda, sino que se aprende. Necesitamos alimentarnos por naturaleza, pero la sociedad nos enseña qué se come y cómo se comparte una mesa. Gracias a la transmisión cultural, cada generación parte de lo que aprendieron las anteriores. Comparar sociedades ayuda a descubrir que muchos hábitos que parecen naturales son aprendidos. Como no están fijados por la biología, también podemos examinarlos y decidir cambiarlos.
 
 ## Razón
 id: u4-razon
@@ -30,15 +30,15 @@ autor: El ser humano
 
 La razón es la facultad de relacionar ideas, examinar motivos y extraer conclusiones.
 
-Al discutir si una norma del aula es justa podemos preguntar qué razones la apoyan y si las aceptaríamos en otra situación. Aristóteles relaciona esta capacidad de deliberar en común con el logos. El lenguaje permite comunicar algo más que una sensación de agrado o dolor. Podemos formular un criterio de justicia, escuchar una objeción y modificar nuestra opinión. La tradición filosófica ha discutido hasta qué punto esa capacidad dirige efectivamente nuestra conducta. Freud, por ejemplo, sospecha que a veces ofrecemos razones conscientes para justificar decisiones cuyos motivos más profundos desconocemos.
+Muchos filósofos han considerado que la razón es el rasgo que distingue al ser humano de los demás animales. Aristóteles la relaciona con el logos, que significa a la vez razón y palabra. Gracias a él podemos comunicar algo más que agrado o dolor y discutir con otros sobre lo justo y lo injusto. También se ha debatido hasta qué punto la razón dirige nuestra conducta. Freud, por ejemplo, sostiene que a veces damos razones para justificar decisiones cuyos verdaderos motivos desconocemos.
 
 ## Voluntad
 id: u4-voluntad
 autor: Agustín de Hipona
 
-La voluntad es la facultad de orientar la conducta hacia fines que se desean y de decidir entre posibilidades que el entendimiento presenta a la elección.
+Para Agustín de Hipona, la voluntad es la facultad de querer, que dirige nuestro amor hacia unos bienes u otros.
 
-Puedo reconocer que debería disculparme y, aun así, resistirme por orgullo. Para Agustín, esa distancia entre conocer el bien y querer realizarlo explica por qué la educación de la inteligencia resulta insuficiente para vivir bien. Su análisis de la voluntad dividida explica por qué alguien puede querer cambiar de vida y seguir aferrado a sus hábitos. Lo que hemos querido repetidamente acaba pesando sobre nuestras decisiones futuras. Agustín interpreta ese conflicto desde el cristianismo y considera que la voluntad herida por el pecado necesita la gracia para querer el bien con firmeza.
+Los filósofos griegos habían dado más importancia a la razón. Agustín concede la primacía a la voluntad, porque conocer el bien no basta para hacerlo. Una persona puede saber que debería disculparse y no hacerlo por orgullo, o querer cambiar de vida y seguir aferrada a sus hábitos. Lo que somos depende, por tanto, de lo que amamos más que de lo que sabemos. Agustín interpreta este conflicto desde el cristianismo. El pecado original ha debilitado la voluntad, que necesita la ayuda de Dios, la gracia, para querer el bien con firmeza.
 
 ## Dualismo antropológico
 id: u4-dualismo-antropologico
@@ -46,23 +46,23 @@ autor: Platón
 
 El dualismo antropológico platónico es la teoría según la cual el ser humano está compuesto de un cuerpo material y mortal y un alma inmaterial que puede existir separada de él.
 
-Platón identifica nuestro verdadero yo con el alma, que puede sobrevivir a la muerte corporal. Aprender a gobernar los deseos y buscar la verdad forma parte de su preparación para vivir desligada del cuerpo. La distinción tiene una dimensión moral y otra relativa al conocimiento. Los sentidos nos muestran cosas cambiantes, mientras que la razón puede conocer Ideas estables. En el Fedón, Platón presenta la actividad filosófica como un ejercicio de separación respecto de las distracciones corporales. Aristóteles discutirá esa independencia al entender el alma como forma de un cuerpo vivo.
+Las dos partes no tienen el mismo valor. El cuerpo pertenece al mundo sensible y muere, mientras que el alma es semejante a las Ideas, es inmortal y constituye nuestro verdadero yo. Su unión es, por tanto, pasajera. Los deseos del cuerpo apartan al alma de la sabiduría, y por eso Platón presenta la filosofía en el Fedón como una purificación que la prepara para vivir separada de él. Aristóteles rechaza este dualismo y entiende el alma como la forma de un cuerpo vivo.
 
 ## Alma racional
 id: u4-alma-racional
 autor: Platón
 
-El alma racional es la parte del alma encargada de conocer la verdad y dirigir la conducta mediante la deliberación.
+Para Platón, el alma racional es la parte del alma que conoce la verdad y debe dirigir a las demás.
 
-En la imagen del carro alado, el auriga representa a la razón. Ha de orientar dos fuerzas distintas, el ánimo de la parte irascible y los deseos de la apetitiva. Gobernar consiste en coordinar esas fuerzas para seguir un rumbo. Podemos sentir sed y decidir esperar porque sabemos que el agua está contaminada. El deseo persiste mientras la razón juzga que satisfacerlo sería perjudicial. Platón se apoya en conflictos de este tipo para distinguir funciones en el alma. A la parte racional le corresponde considerar el bien del conjunto, y su virtud propia es la sabiduría.
+Platón distingue en el alma tres partes, la racional, la irascible, de la que proceden el valor y la indignación, y la apetitiva, de la que proceden los deseos corporales. Lo justifica por los conflictos que experimentamos. Quien tiene sed puede abstenerse de beber porque sabe que el agua está contaminada, de modo que una parte desea y otra lo impide. En el mito del carro alado, la razón es el auriga que guía a los otros dos elementos, representados por caballos. Su virtud propia es la sabiduría.
 
 ## Principio vital
 id: u4-principio-vital
 autor: Aristóteles
 
-Para Aristóteles, el principio vital es la forma de un cuerpo natural organizado que lo capacita para nutrirse, crecer y realizar las demás funciones de su especie.
+Para Aristóteles, el principio vital es el alma, entendida como la forma que hace que un cuerpo esté vivo y pueda realizar las funciones de su especie.
 
-¿Qué tienen en común una encina, un perro y una persona? Aristóteles llama alma a este principio. También las plantas tienen alma porque se nutren y crecen. Los animales añaden la sensibilidad y en los seres humanos aparece además la capacidad de razonar. Estas funciones se ordenan de manera que las superiores presuponen otras más básicas. Para percibir hay que estar vivo y poder mantenerse con vida. Una planta, en cambio, puede nutrirse sin percibir. Esta clasificación permite estudiar qué comparten los seres vivos antes de preguntar por la capacidad que distingue al ser humano de los demás animales.
+El alma no es, por tanto, exclusiva del ser humano, ya que todos los seres vivos la tienen. Aristóteles distingue tres funciones. La vegetativa permite nutrirse, crecer y reproducirse, y es la única que poseen las plantas. La sensitiva, propia de los animales, permite percibir y desear. La racional permite pensar y, entre los seres vivos, solo la posee el ser humano. Las superiores presuponen las inferiores, porque para percibir hay que estar vivo, pero una planta puede nutrirse sin percibir.
 
 ## Unión sustancial
 id: u4-union-sustancial
@@ -70,15 +70,15 @@ autor: Aristóteles
 
 La unión sustancial es la relación por la que el cuerpo, como materia, y el alma, como forma, constituyen un único individuo vivo en la filosofía de Aristóteles.
 
-La relación entre un órgano y su función permite entender la del cuerpo con el alma. Si el ojo fuera un animal, explica Aristóteles, la vista sería su alma. Un ojo de piedra conserva el aspecto exterior, pero carece de la capacidad que hace de un órgano un ojo vivo. La comparación aclara por qué importa la organización de la materia. Los mismos componentes dispersos carecen de las capacidades que poseen cuando forman un organismo. Frente a la imagen platónica del alma que habita temporalmente un cuerpo, Aristóteles estudia cómo el viviente entero se alimenta, percibe y actúa gracias a su forma.
+Con esta teoría, Aristóteles rechaza el dualismo de Platón. El cuerpo y el alma no son dos cosas que se hayan juntado, sino dos aspectos de una sola sustancia. Lo aclara con una comparación. Si el ojo fuera un animal, su alma sería la vista, y un ojo de piedra, que no puede ver, solo es un ojo de nombre. Del mismo modo, un cuerpo sin alma ya no es propiamente un ser vivo. Una consecuencia es que resulta difícil admitir que el alma personal sobreviva a la muerte del cuerpo.
 
 ## Libre albedrío
 id: u4-libre-albedrio
 autor: Agustín de Hipona
 
-El libre albedrío es la capacidad de la voluntad para elegir entre distintas posibilidades, incluido hacer el bien o apartarse de él.
+Para Agustín de Hipona, el libre albedrío es la capacidad de la voluntad para elegir entre distintas posibilidades, incluido hacer el bien o apartarse de él.
 
-¿Por qué concedería Dios a las personas una facultad que permite obrar mal? Agustín lo utiliza para explicar por qué somos responsables del mal que hacemos. Poder elegir también permite elegir mal. Para orientar de manera plena la voluntad hacia el bien considera necesaria la ayuda divina, la gracia. Esta distinción responde a una dificultad del cristianismo. Si Dios es bueno y ha creado todo cuanto existe, ¿cómo se explica la maldad de una acción? Agustín sitúa el origen del mal moral en el uso desordenado que hacemos de una capacidad que, en sí misma, es buena.
+Este concepto responde a una dificultad del cristianismo. Si Dios es bueno y ha creado todo cuanto existe, hay que explicar de dónde procede el mal. Agustín sostiene que el mal moral no viene de Dios, sino del mal uso que hacemos del libre albedrío, que en sí mismo es un bien. Como podemos elegir, somos responsables de nuestros actos. El pecado original, sin embargo, inclina la voluntad al mal, y por eso necesitamos la ayuda de Dios, la gracia, para querer el bien y realizarlo.
 
 ## Dualismo cartesiano
 id: u4-dualismo-cartesiano
@@ -86,7 +86,7 @@ autor: Descartes
 
 El dualismo cartesiano es la teoría que distingue dos sustancias en el ser humano, la mente, cuyo atributo esencial es el pensamiento, y el cuerpo, cuyo atributo es la extensión.
 
-El problema de la interacción aparece en dos experiencias corrientes. Decido levantar una mano y la mano se mueve. Al quemarme, siento dolor. Estos hechos cotidianos plantean una dificultad para Descartes. ¿Cómo pueden influirse en ambas direcciones dos sustancias de naturaleza tan distinta? Podemos describir la mano por su tamaño, posición y movimiento. Un pensamiento, en cambio, tiene un contenido del que somos conscientes, pero carece de longitud y anchura. Descartes llama extensión al atributo principal del cuerpo y pensamiento al de la mente. Su distinción explica el interés por estudiar mecánicamente las funciones corporales.
+La mente piensa y no ocupa espacio, mientras que el cuerpo ocupa espacio y no piensa. Como el cuerpo es solo extensión, Descartes lo concibe como una máquina que funciona según leyes mecánicas, y reserva la libertad para la mente. Su teoría plantea el problema de la relación entre ambas sustancias. Cuando alguien decide levantar una mano, la mano se mueve, y cuando se quema, siente dolor, pero no resulta fácil entender cómo pueden influirse dos realidades que no tienen nada en común.
 
 ## Determinismo
 id: u4-determinismo
@@ -94,7 +94,7 @@ autor: Spinoza
 
 El determinismo es la tesis de que todo acontecimiento, incluidas las decisiones humanas, se sigue necesariamente de sus causas.
 
-Sabemos que deseamos algo y a menudo ignoramos qué ha producido ese deseo. Spinoza explica así la creencia en el libre albedrío. Comprender las causas de una pasión puede ayudarnos a actuar con mayor libertad. Spinoza imagina una piedra que, una vez lanzada, fuese consciente del esfuerzo con que continúa moviéndose e ignorase el impulso recibido. Creería que se mueve por decisión propia. La comparación muestra el límite de la conciencia inmediata. Para Spinoza, actuamos más libremente en la medida en que comprendemos lo que nos determina y obramos guiados por ideas adecuadas.
+Spinoza aplica esta tesis al ser humano, que forma parte de la naturaleza y está sometido a sus leyes. Creemos que elegimos libremente porque conocemos nuestros deseos, pero ignoramos las causas que los producen. Lo explica con la imagen de una piedra lanzada que, si fuera consciente, creería que se mueve por decisión propia. Spinoza no renuncia, sin embargo, a la palabra «libertad». Una persona es más libre cuanto mejor comprende lo que la determina, porque entonces actúa guiada por la razón y no arrastrada por las pasiones.
 
 ## Educación
 id: u4-educacion
@@ -102,23 +102,23 @@ autor: Mary Wollstonecraft
 
 La educación es el proceso de formación de capacidades, hábitos y criterios mediante la enseñanza y la práctica social.
 
-Wollstonecraft observa que, si se enseña a las niñas a agradar y a los niños a juzgar por sí mismos, las diferencias posteriores tienen una explicación educativa. Sería circular usarlas para justificar que se mantenga esa enseñanza desigual. En Vindicación de los derechos de la mujer sostiene que la virtud requiere ejercitar la razón y aprender a decidir. Si la sociedad exige responsabilidad moral a las mujeres, debe ofrecerles oportunidades de adquirir independencia de juicio. La educación aparece así como condición de la libertad y como posible instrumento para perpetuar la dependencia.
+Para Mary Wollstonecraft, la educación explica buena parte de las diferencias entre hombres y mujeres. La razón es común a todos los seres humanos, pero a las niñas se les enseña a agradar y no a pensar por sí mismas. La supuesta debilidad femenina es, por tanto, un resultado de esa enseñanza y no puede utilizarse para justificarla. En Vindicación de los derechos de la mujer sostiene que la virtud exige ejercitar la razón. Si la sociedad pide responsabilidad a las mujeres, debe ofrecerles una educación que les permita ser independientes.
 
 ## Trabajo
 id: u4-trabajo
 autor: Marx
 
-El trabajo es la actividad consciente mediante la cual los seres humanos transforman la naturaleza para satisfacer necesidades y desarrollan sus propias capacidades.
+Para Marx, el trabajo es la actividad consciente mediante la cual los seres humanos transforman la naturaleza para satisfacer sus necesidades y desarrollan sus propias capacidades.
 
-Al construir una casa se transforma el entorno, pero también se aprende a planear, cooperar y manejar herramientas. Marx se pregunta qué ocurre cuando quien realiza esa actividad pierde el control sobre su finalidad y su resultado. El trabajo tiene también una dimensión histórica. Los instrumentos disponibles y la manera de organizar la producción condicionan lo que cada generación puede hacer. Un taller artesanal y una fábrica pueden producir objetos parecidos y, sin embargo, exigir formas de cooperación muy distintas. Para comprender a las personas hay que estudiar esas relaciones materiales en las que desarrollan su actividad.
+Marx considera que el trabajo es lo que mejor define al ser humano. Una abeja construye el panal por instinto, mientras que un arquitecto imagina el edificio antes de levantarlo. Al construir una casa se transforma el entorno, pero también se aprende a planear, cooperar y manejar herramientas. El trabajo debería ser, por tanto, una forma de realizarse. En la sociedad capitalista ocurre lo contrario, porque el trabajador no decide qué produce ni es dueño del resultado. Marx llama alienación a esta situación.
 
 ## Praxis
 id: u4-praxis
 autor: Marx
 
-La praxis es la actividad humana consciente y social que transforma las condiciones de vida y a quienes intervienen en ellas.
+Para Marx, la praxis es la actividad humana consciente y social que transforma las condiciones de vida y a quienes intervienen en ellas.
 
-Un grupo de trabajadores estudia por qué se producen accidentes y se organiza para cambiar el proceso de producción. Al intervenir sobre el problema modifica también su manera de entenderlo y su capacidad de actuar en común. En las Tesis sobre Feuerbach, Marx cuestiona la imagen de un sujeto que se limita a contemplar una realidad ya hecha. Las instituciones que encontramos al nacer son resultado de actividades humanas anteriores. Precisamente porque se reproducen mediante la acción cotidiana, la acción colectiva puede modificarlas. Esta idea explica la importancia que concede a unir el análisis de la sociedad con su transformación.
+Marx critica a los filósofos que se limitan a contemplar la realidad como si ya estuviera hecha. En las Tesis sobre Feuerbach defiende que también hay que transformarla. La sociedad es el resultado de actividades humanas anteriores y, por eso, puede modificarse mediante la acción colectiva. Cuando un grupo de trabajadores se organiza para evitar los accidentes en su fábrica, por ejemplo, cambia sus condiciones de trabajo y cambia también él, porque comprende mejor su situación y aprende a actuar en común. La teoría y la acción van, por tanto, unidas.
 
 ## Alienación laboral
 id: u4-alienacion
@@ -126,39 +126,39 @@ autor: Marx
 
 En Marx, la alienación laboral es la situación en la que el trabajador pierde el control de su actividad y de su producto, que se le enfrentan como un poder ajeno.
 
-La división del trabajo permite entender esta pérdida de control. Quien fabrica muebles puede pasar la jornada repitiendo un gesto sin decidir qué produce, cómo ni para quién. Marx señala que hasta una actividad capaz de desarrollar la creatividad puede vivirse como un simple medio de subsistencia. En los Manuscritos de 1844 distingue la separación respecto del producto, que pertenece a otro, y respecto de la actividad, que se realiza bajo una dirección ajena. Ambas afectan a la posibilidad de reconocerse como autor de lo que se hace y a la relación con quienes comparten el trabajo.
+El trabajo debería servir para desarrollar las capacidades humanas, pero en la sociedad capitalista el trabajador lo vive como algo ajeno. La alienación le afecta en varios sentidos. Respecto al producto, lo que fabrica no le pertenece y enriquece a otro. Respecto a su actividad, realiza una tarea repetitiva que otros dirigen y que solo soporta por el salario. Respecto a su condición humana, una actividad que debería ser creativa se reduce a un medio para sobrevivir. Marx concluye que para superar la alienación hay que cambiar la organización del trabajo.
 
 ## Voluntad de poder
 id: u4-voluntad-de-poder
 autor: Nietzsche
 
-La voluntad de poder es la tendencia de la vida a desplegar sus fuerzas, superar resistencias y crear nuevas formas de existencia.
+Para Nietzsche, la voluntad de poder es la tendencia de la vida a desplegar sus fuerzas, superar resistencias y crear nuevas formas de existencia.
 
-Un artista que abandona una fórmula de éxito para explorar otra forma de pintar pone en juego su capacidad de superarse. El ejemplo ayuda a entender por qué el poder puede expresarse en la creación sin exigir el dominio de otras personas. Nietzsche utiliza esta idea para interpretar también la moral. Ante un valor como la humildad, pregunta qué fuerzas se expresan al ensalzarlo y si favorece el desarrollo de nuevas posibilidades o sirve para desacreditar las capacidades ajenas. El punto de partida es una concepción dinámica del ser humano, capaz de transformar incluso los criterios con los que se juzga.
+No consiste simplemente en dominar a otros. Es el impulso de superarse, de crear y de vivir con más intensidad, como el de un artista que abandona una fórmula de éxito para explorar otra. Con este concepto, Nietzsche se opone a la tradición que define al ser humano por su razón, ya que lo que lo mueve es la vida misma, con sus instintos. También lo utiliza para interpretar la moral. Ante un valor como la humildad, pregunta si favorece la vida o si nace de la debilidad y el resentimiento.
 
 ## Superhombre
 id: u4-superhombre
 autor: Nietzsche
 
-El superhombre es la figura que representa la posibilidad de superar los valores heredados y crear otros que afirmen la vida.
+Para Nietzsche, el superhombre es la figura que representa a quien supera los valores heredados y crea otros que afirman la vida.
 
-En las tres metamorfosis, el camello acepta cargas y el león aprende a decir que no. Falta aún la capacidad del niño para inventar un juego y darle reglas. Esa creación explica qué hay más allá de la rebeldía. La muerte de Dios plantea el problema de cómo orientar la existencia cuando los valores tradicionales han perdido su fundamento. En *Así habló Zaratustra*, la respuesta exige asumir la responsabilidad de valorar y aceptar la vida con su incertidumbre y su dolor. La superación en juego afecta al modo de vivir y de valorar, no a pertenecer a una raza superior.
+La muerte de Dios significa que los valores tradicionales han perdido su fundamento, y el superhombre es quien asume la tarea de crear otros. En Así habló Zaratustra, Nietzsche representa el camino hacia él con tres metamorfosis. El camello carga con los valores impuestos, el león se rebela contra ellos y el niño crea los suyos con la inocencia de quien juega. El superhombre acepta la vida entera, incluidos la incertidumbre y el dolor. No se trata de una raza superior, como pretendió el nazismo al manipular su pensamiento.
 
 ## Inconsciente
 id: u4-inconsciente
 autor: Freud
 
-El inconsciente es el ámbito de la vida psíquica cuyos contenidos escapan a la conciencia e influyen en la conducta.
+Para Freud, el inconsciente es la parte de la vida psíquica cuyos contenidos escapan a la conciencia e influyen en la conducta.
 
-Freud interpreta algunos sueños y lapsus como vías por las que se expresan deseos o conflictos que la persona desconoce. Desde esta perspectiva, conocer los motivos de una decisión exige a veces algo más que preguntarnos qué quisimos hacer. Esta hipótesis cuestiona la identificación entre mente y conciencia. Hay recuerdos que ahora no tengo presentes pero puedo recuperar sin dificultad. Otros contenidos encuentran una resistencia que impide reconocerlos directamente. El psicoanálisis se interesa especialmente por estos últimos e intenta reconstruir su sentido a partir de las asociaciones que establece la persona al hablar.
+Freud niega que la mente se identifique con la conciencia, que es solo una pequeña parte de ella. El inconsciente contiene deseos, recuerdos e impulsos que no conocemos y que no podemos recuperar con un simple esfuerzo de memoria, porque algo en nosotros se resiste a reconocerlos. Se manifiestan de forma indirecta, por ejemplo, en los sueños y en los lapsus. El psicoanálisis intenta descubrirlos a partir de lo que la persona cuenta. No somos, en consecuencia, tan dueños de nosotros mismos como creía la filosofía moderna.
 
 ## Represión
 id: u4-represion
 autor: Freud
 
-La represión es el mecanismo psíquico inconsciente que mantiene fuera de la conciencia representaciones ligadas a conflictos difíciles de admitir.
+Para Freud, la represión es el mecanismo inconsciente que mantiene fuera de la conciencia deseos y recuerdos difíciles de admitir.
 
-Freud distingue la defensa inconsciente de la decisión de ocultar algo. Callar deliberadamente un secreto supone saber qué se oculta. En la represión, la propia persona desconoce el contenido apartado, aunque, según Freud, este puede seguir actuando y manifestarse de forma indirecta en un síntoma. El mecanismo cumple una función defensiva al evitar el malestar que produciría reconocer un deseo incompatible con la imagen que tenemos de nosotros mismos. Sin embargo, mantenerlo apartado no resuelve el conflicto. Freud intenta explicar así por qué una reacción puede repetirse incluso cuando quien la padece comprende que resulta desproporcionada ante la situación presente.
+La represión no es lo mismo que guardar un secreto. Quien calla algo sabe lo que oculta, mientras que quien reprime un deseo desconoce que lo tiene. Es un mecanismo de defensa, porque evita el malestar que produciría reconocer algo incompatible con la imagen que tenemos de nosotros mismos. Lo reprimido, sin embargo, no desaparece. Según Freud, sigue actuando desde el inconsciente y puede manifestarse en un sueño, en un lapsus o en un síntoma. Por eso una persona puede repetir una reacción que ella misma considera desproporcionada.
 
 ## Género
 id: u4-genero
@@ -166,23 +166,23 @@ autor: Simone de Beauvoir
 
 El género es el conjunto de papeles, expectativas y significados que una sociedad atribuye a las personas en función del sexo.
 
-La distinción ayuda a interpretar la tesis de Beauvoir sobre cómo se llega a ser mujer. Si desde pequeñas se encarga a las niñas cuidar de los demás, la práctica puede acabar pareciendo una inclinación innata. En El segundo sexo, Beauvoir investiga cómo la educación y las instituciones presentan al varón como modelo de lo humano y sitúan a la mujer como la Otra. Hablar de género permite preguntar qué parte de las diferencias observadas cambiaría si se distribuyeran de otra manera las oportunidades de estudiar, trabajar y decidir sobre la propia vida.
+El género es cultural y se distingue del sexo, que se refiere a lo biológico. El concepto se relaciona con la tesis de Simone de Beauvoir «no se nace mujer, se llega a serlo». En El segundo sexo muestra que la sociedad construye sobre las diferencias corporales unas tareas y limitaciones que se aprenden desde la infancia. Si se encarga siempre a las niñas cuidar de los demás, esa tarea acaba pareciendo una inclinación natural. Beauvoir no emplea el término «género» en este sentido. Fue el feminismo posterior el que lo utilizó para expresar una idea semejante.
 
 ## Trascendencia
 id: u4-trascendencia
 autor: Simone de Beauvoir
 
-La trascendencia es la capacidad humana de ir más allá de la situación presente mediante proyectos elegidos.
+En Beauvoir, la trascendencia es la capacidad humana de ir más allá de la situación presente mediante proyectos elegidos.
 
-Aprender un oficio para construir una vida independiente abre posibilidades nuevas. Beauvoir estudia cómo la dependencia económica y el reparto desigual de obligaciones pueden impedir que una persona disponga del tiempo y los recursos para realizar sus proyectos. El existencialismo entiende que las personas se definen en parte por lo que hacen con las condiciones que reciben. La libertad está situada. Dos jóvenes pueden tener el mismo derecho formal a estudiar y posibilidades efectivas muy distintas si solo una dispone de ingresos y tiempo. Esta diferencia explica por qué la emancipación requiere también cambios materiales.
+Beauvoir pertenece al existencialismo, según el cual el ser humano no tiene una esencia fijada, sino que se hace mediante sus decisiones. Aprender un oficio para vivir con independencia, por ejemplo, abre posibilidades nuevas. Hombres y mujeres son igualmente capaces de trascendencia, pero no siempre disponen de las mismas oportunidades. Dos jóvenes pueden tener el mismo derecho a estudiar y posibilidades muy distintas si solo una cuenta con ingresos y tiempo. Por eso la libertad real de las mujeres exige también cambiar las condiciones económicas y sociales.
 
 ## Inmanencia
 id: u4-inmanencia
 autor: Simone de Beauvoir
 
-En Beauvoir, la inmanencia es la dimensión de la existencia que se agota en mantener y reproducir la vida presente sin abrir posibilidades nuevas mediante proyectos propios.
+En Beauvoir, la inmanencia es la situación de quien queda encerrado en la repetición de las tareas que mantienen la vida, sin poder abrir posibilidades nuevas mediante proyectos propios.
 
-El problema político aparece en el reparto desigual de tareas y oportunidades. Preparar la comida o mantener la casa son tareas necesarias. Beauvoir denuncia que se encierre a las mujeres exclusivamente en ellas mientras otros disponen de libertad para emprender proyectos propios. La dificultad surge cuando esa distribución se presenta como destino natural y se impide elegir otra forma de vida. La misma persona que cuida a su familia puede querer estudiar, crear o participar en política. Contraponer inmanencia y trascendencia permite preguntar quién sostiene las condiciones de la vida diaria y quién dispone de ellas para abrirse un futuro.
+Se opone a la trascendencia, que es la capacidad de proyectarse hacia el futuro. Cocinar o mantener una casa son tareas necesarias, pero se repiten cada día y no abren por sí mismas nuevos proyectos. Beauvoir no critica esas tareas, sino que la sociedad las haya reservado a las mujeres y haya presentado ese reparto como un destino natural. Mientras ellas quedaban encerradas en la inmanencia, los varones disponían de tiempo y libertad para estudiar, crear o participar en la política.
 
 ## Transhumanismo
 id: u4-transhumanismo
@@ -190,4 +190,4 @@ autor: Debates actuales
 
 El transhumanismo es la corriente que propone emplear la ciencia y la tecnología para ampliar las capacidades humanas y superar límites biológicos.
 
-Imagina un implante que permitiera recordar mucho más que cualquier persona sana. El debate pasa de cómo tratar una enfermedad a qué capacidades deseamos adquirir, quién podría acceder a ellas y cómo cambiarían nuestra idea de ser humano. La antropología filosófica pregunta además qué entendemos por mejorar. Recordar todos los detalles de una experiencia dolorosa podría dificultar que alguien rehaga su vida. Antes de concluir que una capacidad mayor es preferible, necesitamos decidir qué papel desempeña en una vida buena. La posibilidad técnica de intervenir sobre nosotros mismos abre así una discusión sobre los fines de esa intervención.
+Los transhumanistas consideran que la técnica debe servir para curar enfermedades y también para mejorar a las personas sanas, por ejemplo, con un implante que ampliara la memoria o un tratamiento que retrasara el envejecimiento. Sus críticos advierten que estas mejoras podrían aumentar la desigualdad si solo algunos pudieran pagarlas. La antropología filosófica se pregunta además qué significa mejorar. Recordarlo todo, por ejemplo, podría impedir que alguien superase una experiencia dolorosa. Que algo sea técnicamente posible no demuestra, por tanto, que sea deseable.

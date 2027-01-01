@@ -70,7 +70,7 @@ autor: Las disciplinas teóricas
 
 La ontología es la parte de la metafísica que investiga qué significa ser, qué clases de entidades existen y cómo se relacionan entre sí.
 
-Se pregunta qué significa existir, qué tipos de realidades hay y qué características generales tienen. Una mesa existe, pero ¿existen del mismo modo el número tres o un personaje de novela? La metafísica es más amplia, porque se ocupa también de problemas como la libertad o la existencia de Dios. Podemos romper la mesa y destruir el libro donde aparece el personaje. ¿Desaparece entonces el personaje? ¿Y qué ocurriría con el tres si borrásemos todas las cifras que lo representan? Distinguir un objeto de su representación ayuda a precisar el problema.
+Se pregunta qué significa existir, qué tipos de realidades hay y qué características generales tienen. La metafísica es más amplia, porque se ocupa también de problemas como la libertad o la existencia de Dios. Una mesa, el número tres y un personaje de novela parecen existir de maneras diferentes. La mesa puede romperse, mientras que el número tres no desaparece aunque borremos todas las cifras que lo representan. El ejemplo muestra que conviene distinguir un objeto de su representación, y la ontología intenta aclarar qué clase de realidad tiene cada uno.
 
 ## Antropología filosófica
 id: u1-antropologia-filosofica
@@ -78,7 +78,7 @@ autor: Las disciplinas teóricas
 
 La antropología filosófica es la rama de la filosofía que estudia al ser humano en su conjunto y examina cómo se relacionan su dimensión corporal, su vida consciente y su existencia en sociedad.
 
-La biología investiga cómo evolucionó nuestra especie y la antropología cultural compara las formas de vida de distintas sociedades. La filosofía se apoya en esos conocimientos para examinar los supuestos de nuestras ideas sobre el ser humano. Pensemos en la afirmación de que competir forma parte de nuestra naturaleza. ¿Basta con observar que mucha gente compite por un puesto de trabajo para concluir que hemos nacido así? Habría que aclarar qué entendemos por naturaleza humana, qué papel desempeña el aprendizaje y hasta qué punto podemos modificar las condiciones sociales que favorecen la competencia.
+También las ciencias estudian al ser humano. La biología investiga cómo evolucionó nuestra especie y la antropología cultural compara las formas de vida de distintas sociedades. La filosofía se apoya en esos conocimientos para examinar los supuestos de nuestras ideas sobre el ser humano. Cuando se afirma, por ejemplo, que competir forma parte de nuestra naturaleza, no basta con observar que mucha gente compite por un puesto de trabajo. Hay que aclarar qué entendemos por naturaleza humana, qué se debe al aprendizaje y hasta qué punto podemos modificar las condiciones sociales que favorecen la competencia.
 
 ## Epistemología
 id: u1-epistemologia
@@ -118,7 +118,7 @@ autor: Las disciplinas prácticas
 
 La moral es el conjunto de valores, normas y hábitos que orientan la conducta de una persona o una comunidad y le sirven para distinguir lo correcto de lo incorrecto.
 
-El desacuerdo moral puede surgir incluso entre personas que comparten principios. Todos tenemos una moral, aunque nunca hayamos pensado en ella, porque aprendemos normas de la familia, la escuela o la comunidad en que vivimos. La moral nos dice qué debemos hacer. La ética es la reflexión filosófica que examina esas normas y busca razones para mantenerlas o cambiarlas. Pensemos en la lealtad entre amigos. Puede llevarnos a guardar una confidencia, pero también a advertir a un amigo de que está haciendo daño a otra persona. A veces el conflicto nace de cómo entendemos un mismo valor.
+Todos tenemos una moral, aunque nunca hayamos pensado en ella, porque aprendemos normas de la familia, la escuela o la comunidad en que vivimos. La moral nos dice qué debemos hacer, mientras que la ética es la reflexión filosófica que examina esas normas y busca razones para mantenerlas o cambiarlas. El desacuerdo moral puede surgir incluso entre personas que comparten principios, ya que un mismo valor admite interpretaciones distintas. La lealtad entre amigos, por ejemplo, puede llevarnos a guardar una confidencia, pero también a advertir a un amigo de que está haciendo daño a otra persona.
 
 ## Filosofía política
 id: u1-filosofia-politica
@@ -134,7 +134,7 @@ autor: Las disciplinas prácticas
 
 La estética es la disciplina filosófica que estudia la belleza, el arte y la experiencia de percibir y valorar las obras artísticas y la naturaleza.
 
-Dos personas pueden estar de acuerdo en que una película les resultó desagradable y discrepar sobre su valor artístico. Quizá una considere que la inquietud que provoca es precisamente su mayor logro. ¿Qué razones podría ofrecer para convencer a la otra? Podría señalar cómo el encuadre oculta parte de lo que sucede o cómo un silencio prolonga la tensión. La estética pregunta qué distingue un juicio sobre el valor de una obra de la simple expresión de un gusto personal. También estudia por qué podemos encontrar bello un paisaje que nadie ha diseñado.
+Su concepto fundamental es la belleza. Se pregunta qué hace que algo sea bello, si la belleza depende de nuestros gustos o tiene algún carácter objetivo y qué convierte un objeto en una obra de arte. También estudia por qué podemos encontrar bello un paisaje que nadie ha diseñado. Uno de sus problemas es distinguir el juicio sobre el valor de una obra de la expresión de un gusto personal. Dos personas pueden estar de acuerdo en que una película les resultó desagradable y discrepar sobre su valor artístico, pero para convencer a la otra cada una tendrá que dar razones.
 
 ## Physis
 id: u1-physis

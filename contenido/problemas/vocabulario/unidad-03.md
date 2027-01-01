@@ -6,7 +6,7 @@ autor: Tipos de ciencia
 
 Las ciencias formales son disciplinas que demuestran relaciones entre entidades abstractas a partir de definiciones, axiomas y reglas de inferencia.
 
-La diferencia entre comprobar y demostrar se aprecia en aritmética. En matemáticas podemos probar que la suma de dos números pares siempre es par. Comprobar mil sumas daría ejemplos favorables. La demostración explica por qué vale para cualquier par de números pares. Si escribimos ambos números como el doble de un entero, su suma será el doble de la suma de esos enteros y, por tanto, par. El argumento funciona sin elegir números concretos. Al revisar una demostración de este tipo examinamos si cada paso se sigue de los anteriores y si se han respetado las definiciones de partida.
+La lógica y las matemáticas son ciencias formales. Sus afirmaciones no se comprueban mediante la observación, sino que se demuestran. Comprobar mil sumas de números pares ofrece ejemplos favorables, pero solo una demostración explica por qué el resultado es siempre par. Si escribimos ambos números como el doble de un entero, su suma será el doble de la suma de esos enteros y, por tanto, par. Para revisar una demostración se examina si cada paso se sigue de los anteriores. Las ciencias empíricas, en cambio, necesitan contrastar sus explicaciones con los hechos.
 
 ## Ciencias empíricas
 id: u3-ciencias-empiricas
@@ -14,7 +14,7 @@ autor: Tipos de ciencia
 
 Las ciencias empíricas son disciplinas que contrastan sus explicaciones de la realidad mediante la observación o la experimentación.
 
-¿Basta con que una explicación sea coherente para considerarla científicamente aceptable? Para averiguar si la luz afecta a la germinación hay que estudiar semillas reales. Una deducción ayuda a precisar qué deberíamos observar si acertamos, pero hace falta comparar esa predicción con los datos. En biología se pueden controlar algunas condiciones en un laboratorio. En astronomía, en cambio, resulta imposible manipular la órbita de un planeta a voluntad. Los astrónomos calculan dónde debería aparecer y comparan su cálculo con las observaciones. Lo que comparten ambas disciplinas es la exigencia de exponer sus afirmaciones a pruebas que podrían obligarlas a corregirse.
+La física, la química y la biología son ciencias empíricas. En ellas no basta con que una explicación sea coherente, porque además debe concordar con los datos. Para averiguar si la luz afecta a la germinación, por ejemplo, hay que estudiar semillas reales. No todas emplean los mismos procedimientos. Un biólogo puede modificar las condiciones en un laboratorio, mientras que un astrónomo no puede alterar la órbita de un planeta y tiene que comparar sus cálculos con las observaciones. Comparten, sin embargo, la exigencia de someter sus afirmaciones a pruebas que podrían obligar a corregirlas.
 
 ## Hipótesis
 id: u3-hipotesis
@@ -22,7 +22,7 @@ autor: Método científico
 
 Una hipótesis científica es una explicación provisional de un problema de la que se pueden deducir consecuencias observables.
 
-La investigación suele comenzar con una observación que nos sorprende. Si sospechamos que unas semillas no germinan por el frío, podemos comparar dos grupos a distinta temperatura. Conviene mantener constantes la humedad y la luz para saber qué diferencia estamos poniendo a prueba. Conviene decidir antes del ensayo qué resultado contaría en contra. Si ambos grupos germinan por igual, tendremos motivos para revisar la explicación. Si aparecen diferencias, habrá que comprobar que se repiten con otras muestras. Una conjetura adquiere interés científico cuando permite distinguir entre resultados que cabría esperar de ella y otros que resultarían sorprendentes.
+La hipótesis es el punto de partida de la investigación, pero aún no se sabe si es correcta. Tiene interés científico cuando permite deducir qué debería observarse si fuera verdadera y qué resultado contaría en su contra. Si se supone que unas semillas no germinan por el frío, pueden compararse dos grupos a distinta temperatura y mantener iguales la humedad y la luz. Si ambos germinan por igual, habrá que revisar la hipótesis. Si aparecen diferencias, será necesario comprobar que se repiten con otras muestras antes de aceptarla.
 
 ## Ley científica
 id: u3-ley-cientifica
@@ -30,7 +30,7 @@ autor: Tipos de conocimiento científico
 
 Una ley científica es un enunciado general que expresa una regularidad entre fenómenos bajo condiciones determinadas.
 
-La ley de Boyle relaciona la presión y el volumen de una cantidad fija de gas ideal a temperatura constante. Esas condiciones importan para decidir cuándo podemos aplicar la ley y qué predicción permite hacer. Si reducimos a la mitad el volumen en esas condiciones, esperamos que la presión se duplique. La relación permite calcular un resultado que todavía no hemos medido. Para explicar por qué se cumple podemos acudir a la teoría cinética y considerar los choques de las partículas contra las paredes del recipiente. La ley y la teoría cumplen aquí funciones distintas.
+Muchas leyes se formulan matemáticamente y permiten hacer predicciones. La ley de Boyle relaciona la presión y el volumen de una cantidad fija de gas ideal a temperatura constante. En esas condiciones, si el volumen se reduce a la mitad, la presión se duplica. La ley describe la regularidad, pero no explica por sí sola por qué se cumple. Para explicarla hay que acudir a una teoría, en este caso la cinética, que atribuye la presión a los choques de las partículas contra las paredes del recipiente.
 
 ## Teoría científica
 id: u3-teoria-cientifica
@@ -38,7 +38,7 @@ autor: Tipos de conocimiento científico
 
 Una teoría científica es un sistema organizado de conceptos, principios y leyes que explica un conjunto de fenómenos y permite formular predicciones.
 
-El alcance de una teoría se aprecia en la diversidad de hechos que conecta. La gravitación de Newton permite entender conjuntamente la caída de una piedra y la órbita de la Luna. Su fuerza explicativa reside en relacionar fenómenos que a primera vista parecen muy distintos. En el lenguaje cotidiano llamar teoría a una afirmación suele sugerir que apenas cuenta con pruebas. En ciencia, una teoría puede haber superado contrastaciones muy exigentes. Tampoco se convierte en ley al acumular confirmaciones. Una teoría puede explicar varias leyes y, al aplicarla a circunstancias nuevas, permitir que se deduzcan hipótesis que todavía están por comprobar.
+El valor de una teoría depende en gran parte de la variedad de hechos que relaciona. La gravitación de Newton explica a la vez la caída de una piedra y la órbita de la Luna, que parecían fenómenos muy distintos. En el lenguaje cotidiano se llama «teoría» a una afirmación con pocas pruebas, pero una teoría científica puede haber superado comprobaciones muy exigentes. Tampoco es una ley que aún no se ha confirmado. Las leyes expresan regularidades y las teorías las explican, y de estas pueden deducirse además nuevas hipótesis.
 
 ## Proposición
 id: u3-proposicion
@@ -46,7 +46,7 @@ autor: Lógica
 
 Una proposición es el contenido de un enunciado declarativo que afirma o niega algo y que, en lógica clásica, puede ser verdadero o falso.
 
-Para analizar un argumento hay que decidir primero qué se afirma en él. «La ventana está abierta» expresa una proposición aunque ignoremos si es verdadera. «Abre la ventana» expresa una orden. Puede cumplirse o desobedecerse, pero carece de valor de verdad. Dos oraciones de idiomas diferentes pueden expresar la misma proposición. Incluso en un mismo idioma, «Ana abrió la puerta» y «la puerta fue abierta por Ana» pueden transmitir el mismo contenido. Al formalizar un argumento es importante reconocer estas equivalencias para asignar la misma letra a lo que se afirma dos veces con palabras distintas.
+Los argumentos se componen de proposiciones, porque solo lo que puede ser verdadero o falso sirve como premisa o conclusión. «La ventana está abierta» expresa una proposición, aunque ignoremos si es verdadera. «Abre la ventana», en cambio, es una orden, que puede cumplirse o no, pero carece de valor de verdad. Tampoco debe confundirse la proposición con la oración. Dos oraciones distintas, como «Ana abrió la puerta» y «la puerta fue abierta por Ana», pueden expresar la misma proposición, y por eso se representan con la misma letra al formalizar un argumento.
 
 ## Premisa
 id: u3-premisa
@@ -54,7 +54,7 @@ autor: Lógica
 
 Una premisa es una proposición que se toma como punto de partida de una inferencia y aporta, por sí sola o con otras, una razón para aceptar la conclusión.
 
-La función de una premisa se reconoce por el apoyo que presta a otra afirmación. «El camino está cortado, así que tendremos que dar un rodeo». El corte del camino es la razón que se aporta. Si invertimos el orden y decimos «daremos un rodeo porque el camino está cortado», la premisa sigue siendo la misma. A veces una razón queda implícita porque contamos con que el interlocutor la acepta. Aquí se presupone que necesitamos llegar al destino y que la única alternativa disponible exige desviarse. Hacer explícitos esos supuestos ayuda a discutir el argumento. Quizá podamos esperar a que abran el paso.
+Las premisas se reconocen por su función, no por el lugar que ocupan. En «el camino está cortado, así que tendremos que dar un rodeo», el corte del camino es la premisa, y lo sigue siendo si decimos «daremos un rodeo porque el camino está cortado». A veces una premisa queda implícita porque se supone que todos la aceptan. En este caso se da por supuesto que no hay otra vía disponible. Hacer explícitos esos supuestos ayuda a valorar el argumento, ya que el desacuerdo puede estar precisamente en ellos.
 
 ## Conclusión
 id: u3-conclusion
@@ -62,7 +62,7 @@ autor: Lógica
 
 La conclusión es la proposición que se presenta como resultado de una inferencia y cuya aceptación se pretende justificar mediante las premisas del argumento.
 
-Para encontrar la conclusión podemos empezar preguntando qué quiere que aceptemos quien argumenta. En «debe de haber llovido porque las calles están mojadas», la conclusión aparece al principio. Identificarla permite preguntar si las razones bastan. Un camión de riego también podría haber mojado las calles. Una misma proposición puede desempeñar papeles diferentes en una cadena de razonamientos. Si después digo «como ha llovido, hoy podemos ahorrar el riego», lo que antes trataba de establecer funciona ahora como premisa. Para distinguir ambas funciones conviene reconstruir qué afirmación apoya a cuál en cada paso.
+La conclusión puede aparecer al final o al principio del argumento. En «debe de haber llovido porque las calles están mojadas», está al principio. Identificarla permite preguntar si las razones bastan, porque un camión de riego también podría haber mojado las calles. En una cadena de razonamientos, una misma proposición puede ser conclusión en un paso y premisa en el siguiente. Si después se dice «como ha llovido, hoy podemos ahorrar el riego», lo que antes se intentaba justificar sirve ahora como razón para aceptar otra cosa.
 
 ## Validez
 id: u3-validez
@@ -70,7 +70,7 @@ autor: Lógica
 
 La validez es la propiedad de un argumento deductivo que hace imposible que sus premisas sean verdaderas y su conclusión falsa a la vez.
 
-La lógica distingue dos preguntas que a menudo confundimos al discutir. «Todos los peces vuelan. El atún es un pez. Luego el atún vuela». La primera premisa es falsa, pero si aceptáramos ambas tendríamos que aceptar la conclusión. La verdad se atribuye a las proposiciones y la validez al razonamiento. Para examinar la forma podemos sustituir los términos por letras. Si todos los miembros de una clase pertenecen a otra y un individuo pertenece a la primera, tiene que pertenecer también a la segunda. Cambiar los ejemplos conserva esa relación, incluso cuando elegimos datos absurdos.
+La validez depende de la forma del argumento y no de que sus premisas sean verdaderas. «Todos los peces vuelan; el atún es un pez; luego el atún vuela» es un argumento válido, aunque la primera premisa sea falsa, porque quien aceptara las dos premisas tendría que aceptar la conclusión. La verdad se atribuye a las proposiciones y la validez, al razonamiento. Si se sustituyen los términos por letras, se comprueba que cualquier argumento con la misma forma es también válido, sea cual sea su contenido.
 
 ## Solidez
 id: u3-solidez
@@ -78,7 +78,7 @@ autor: Lógica
 
 La solidez es la propiedad de un argumento deductivo que reúne dos condiciones, la validez de la inferencia y la verdad de todas sus premisas.
 
-Para aceptar una conclusión deductiva con fundamento hay que superar dos pruebas. «Todos los mamíferos son vertebrados. El delfín es mamífero. Luego es vertebrado». Podemos revisar por separado la forma de la inferencia y la información biológica. Aquí se cumplen las dos condiciones. Si alguien negara la conclusión, tendría que rechazar al menos una premisa o mostrar un fallo en la deducción. En cambio, que una conclusión resulte verdadera dice por sí solo muy poco sobre la calidad de las razones ofrecidas. También podemos acertar al final de un argumento que contiene una premisa falsa o un salto injustificado.
+Un argumento válido puede partir de premisas falsas, y por eso la validez no garantiza que la conclusión sea verdadera. Sí la garantiza la solidez. «Todos los mamíferos son vertebrados; el delfín es mamífero; luego el delfín es vertebrado» es un argumento sólido, porque la conclusión se sigue de las premisas y ambas son verdaderas. Quien negara la conclusión tendría que rechazar una premisa o mostrar un fallo en la deducción. Que una conclusión sea verdadera no demuestra, en cambio, que el argumento sea sólido, ya que se puede acertar a partir de razones equivocadas.
 
 ## Deducción
 id: u3-deduccion
@@ -86,15 +86,15 @@ autor: Lógica
 
 La deducción es una inferencia que pretende obtener una conclusión necesaria a partir de unas premisas.
 
-Si hoy es martes y el museo cierra todos los martes, se sigue que hoy cierra. Para discutir una deducción así podemos comprobar el calendario y el horario o examinar si la conclusión se sigue de lo supuesto. Una deducción puede partir de premisas singulares. De «Ana llegó antes que Luis» y «Luis llegó antes que Eva» se sigue que Ana llegó antes que Eva. Lo que distingue la deducción de la inducción es la necesidad del vínculo que se pretende establecer, con independencia de lo generales que sean sus premisas.
+Cuando la deducción es válida, la conclusión no puede ser falsa si las premisas son verdaderas. Si el museo cierra todos los martes y hoy es martes, se sigue necesariamente que hoy cierra. Suele decirse que la deducción va de lo general a lo particular, pero no siempre es así. De «Ana llegó antes que Luis» y «Luis llegó antes que Eva» se sigue que Ana llegó antes que Eva, y las dos premisas se refieren a casos particulares. Lo que la distingue de la inducción es que pretende una conclusión necesaria y no solo probable.
 
 ## Inducción
 id: u3-induccion
 autor: Lógica
 
-La inducción es una inferencia que, a partir de casos observados, apoya una generalización o una predicción sin garantizar necesariamente su verdad.
+La inducción es una inferencia que, a partir de casos observados, apoya una generalización o una predicción sin garantizar su verdad.
 
-El paso de una muestra a una población introduce un margen de incertidumbre. Tras observar cientos de cisnes blancos podríamos concluir que todos lo son. Bastaría encontrar uno negro para desmentir la generalización. Hume pregunta qué justifica esperar que los casos futuros se parezcan a los anteriores. Para valorar una inducción importa la variedad de la muestra. Observar cada día los mismos cisnes de un estanque aporta menos información sobre la especie que estudiar poblaciones de regiones diferentes. Ampliar una muestra bien escogida puede reforzar la conclusión, aunque siga siendo posible que una nueva observación obligue a revisarla.
+La inducción permite ampliar nuestro conocimiento, pero su conclusión es solo probable, porque afirma más de lo que se ha observado. Tras ver cientos de cisnes blancos podría concluirse que todos lo son, y bastaría encontrar uno negro para desmentirlo. El apoyo de una inducción depende de la cantidad y la variedad de los casos. Estudiar cisnes de regiones diferentes aporta más información que observar cada día los de un mismo estanque. Hume planteó además qué justifica esperar que los casos futuros se parezcan a los anteriores, cuestión que se conoce como problema de la inducción.
 
 ## Silogismo categórico
 id: u3-silogismo
@@ -102,7 +102,7 @@ autor: Aristóteles
 
 Un silogismo categórico es un razonamiento deductivo con dos premisas y una conclusión que afirman o niegan relaciones entre clases. Las premisas comparten un término medio que desaparece de la conclusión.
 
-Aristóteles estudió qué combinaciones de premisas garantizan que la conclusión se siga necesariamente de ellas. «Todas las aves son vertebrados. Todos los gorriones son aves. Luego todos los gorriones son vertebrados». El término medio, «aves», enlaza las dos clases y desaparece de la conclusión. El orden de los términos importa. Si solo sabemos que todos los gorriones y todos los mirlos son aves, nada permite concluir que todos los gorriones sean mirlos. En ese caso las dos clases están incluidas en otra mayor, pero las premisas dejan abierta la relación que mantienen entre sí.
+Aristóteles estudió qué combinaciones de premisas garantizan que la conclusión se siga necesariamente de ellas. En «todas las aves son vertebrados; todos los gorriones son aves; luego todos los gorriones son vertebrados», el término medio es «aves», que enlaza las otras dos clases y desaparece de la conclusión. El orden de los términos importa. Si solo sabemos que todos los gorriones y todos los mirlos son aves, no podemos concluir que los gorriones sean mirlos, porque las premisas no dicen qué relación mantienen ambas clases entre sí.
 
 ## Contraejemplo
 id: u3-contraejemplo
@@ -110,7 +110,7 @@ autor: Lógica
 
 Un contraejemplo es un caso que desmiente una afirmación general o muestra que una inferencia admite premisas verdaderas y conclusión falsa.
 
-El método consiste en conservar la estructura del argumento y elegir contenidos que pongan de manifiesto el fallo. Considera «todos los gatos son mamíferos y todos los perros son mamíferos, luego todos los perros son gatos». Las dos premisas son verdaderas. La falsedad de la conclusión demuestra que esa forma de razonar falla. Para rechazar la validez basta un único caso así, porque la validez exige que la verdad se conserve en todos los casos posibles. Si queremos criticar otro argumento mediante este ejemplo, tendremos que comprobar que ambos comparten exactamente la misma estructura, aunque hablen de asuntos diferentes.
+Para desmentir una afirmación general basta un solo caso que no la cumpla. Con los argumentos se procede de manera semejante. Se conserva la forma y se cambia el contenido hasta encontrar un caso con premisas verdaderas y conclusión falsa. «Todos los gatos son mamíferos; todos los perros son mamíferos; luego todos los perros son gatos» demuestra que esa forma de razonar no es válida, porque la validez exige que la verdad se conserve siempre. El contraejemplo solo sirve contra otro argumento si ambos tienen exactamente la misma forma.
 
 ## Conectiva
 id: u3-conectiva
@@ -118,7 +118,7 @@ autor: Lógica proposicional
 
 Una conectiva es un operador lógico que forma una proposición compuesta y determina su valor de verdad a partir de los valores de sus componentes.
 
-Una pequeña variación del lenguaje puede cambiar las condiciones de verdad de un enunciado. En «Leo y tomo notas», la conjunción exige que se cumplan ambas cosas. Si sustituimos «y» por la disyunción inclusiva «o», basta con que se cumpla una y también pueden cumplirse las dos. La negación actúa sobre una sola proposición e invierte su valor. El condicional y el bicondicional relacionan dos proposiciones de manera distinta. El primero establece una condición suficiente y el segundo exige además la relación inversa. Elegir bien la conectiva resulta decisivo al traducir una frase cotidiana al lenguaje de la lógica proposicional.
+Las conectivas principales son la negación, la conjunción, la disyunción, el condicional y el bicondicional. La negación actúa sobre una sola proposición e invierte su valor, y las demás enlazan dos. La conjunción «leo y tomo notas» es verdadera solo si se cumplen ambas cosas, mientras que para la disyunción inclusiva «leo o tomo notas» basta con una. El condicional afirma que una proposición es condición suficiente de otra, y el bicondicional exige además la relación inversa. Como cada conectiva tiene sus propias condiciones de verdad, hay que elegirla bien al formalizar una frase.
 
 ## Tabla de verdad
 id: u3-tabla-de-verdad
@@ -126,7 +126,7 @@ autor: Lógica proposicional
 
 Una tabla de verdad es una representación que recoge el valor de una fórmula para todas las combinaciones posibles de verdad y falsedad de sus proposiciones simples.
 
-El número de filas se duplica con cada nueva proposición simple que añadimos. Con dos proposiciones hay cuatro combinaciones. Al construir la tabla del condicional «si p, entonces q», solo encontramos una fila falsa, aquella en que p es verdadera y q es falsa. Para evaluar un argumento colocamos sus premisas y su conclusión en columnas distintas. Después nos fijamos solo en las filas en las que todas las premisas son verdaderas. Si en alguna de ellas la conclusión es falsa, hemos encontrado un contraejemplo. Si no aparece ninguna fila así, el argumento es válido.
+Cada fila representa una combinación posible, de modo que con una proposición simple hay dos filas, con dos hay cuatro y con tres, ocho. En la tabla del condicional «si p, entonces q» solo hay una fila falsa, aquella en que p es verdadera y q es falsa. Las tablas permiten también comprobar si un argumento es válido. Se buscan las filas en las que todas las premisas son verdaderas y, si en alguna de ellas la conclusión es falsa, hay un contraejemplo. Si no existe ninguna fila así, el argumento es válido.
 
 ## Modus ponens
 id: u3-modus-ponens
@@ -134,7 +134,7 @@ autor: Reglas de inferencia
 
 El modus ponens es la regla que permite afirmar el consecuente de un condicional cuando se afirma su antecedente.
 
-El nombre latino alude a que se afirma el antecedente del condicional. Si un número es múltiplo de cuatro, es par. Doce es múltiplo de cuatro. Por tanto, doce es par. La regla sigue la dirección del condicional. Invertirla llevaría a clasificar erróneamente el seis como múltiplo de cuatro. La primera premisa establece que ser múltiplo de cuatro es condición suficiente para ser par. La segunda asegura que en este caso se cumple esa condición. Podemos comprobar la regla en una tabla de verdad. La única fila con antecedente verdadero y consecuente falso hace falso el propio condicional y queda descartada.
+El nombre latino indica que se procede afirmando. El condicional establece que el antecedente es condición suficiente del consecuente, de modo que, si se cumple el primero, tiene que cumplirse el segundo. Si un número es múltiplo de cuatro, es par; doce es múltiplo de cuatro; por tanto, doce es par. La regla no puede aplicarse a la inversa. Del hecho de que seis sea par no se sigue que sea múltiplo de cuatro, y quien razona así comete la falacia de la afirmación del consecuente.
 
 ## Modus tollens
 id: u3-modus-tollens
@@ -142,7 +142,7 @@ autor: Reglas de inferencia
 
 El modus tollens es la regla que permite negar el antecedente de un condicional cuando se niega su consecuente.
 
-La expresión latina da nombre a una inferencia que procede por negación. Si un número es múltiplo de cuatro, es par. Nueve es impar. Luego nueve no es múltiplo de cuatro. Esta misma estructura sirve para revisar una hipótesis cuando falla una consecuencia necesaria de ella. En una investigación real, la predicción suele depender también de supuestos sobre los instrumentos y las condiciones del ensayo. Si la predicción falla, la lógica indica que el conjunto de supuestos no puede ser verdadero. Averiguar cuál conviene abandonar requiere nuevas pruebas y una revisión del procedimiento seguido.
+El nombre latino indica que se procede negando. Si un número es múltiplo de cuatro, es par; nueve no es par; luego nueve no es múltiplo de cuatro. Esta regla se utiliza para revisar una hipótesis cuando no se cumple lo que se había deducido de ella. En una investigación real, sin embargo, la predicción suele depender también de supuestos sobre los instrumentos y las condiciones del ensayo. Si falla, la lógica indica que algo es falso en ese conjunto, pero hacen falta nuevas pruebas para averiguar qué hay que abandonar.
 
 ## Falacia
 id: u3-falacia
@@ -150,7 +150,7 @@ autor: Errores de argumentación
 
 Una falacia es un razonamiento que parece justificar su conclusión, aunque sus premisas no le prestan el apoyo que se les atribuye.
 
-La semejanza con una regla válida explica el atractivo de algunos errores. «Si llueve, el patio se moja. Está mojado, luego ha llovido». Afirmar el consecuente deja abiertas otras explicaciones. En las falacias informales, en cambio, hay que examinar también el contenido y el contexto. Por ejemplo, presentar dos únicas opciones cuando existe una tercera introduce un falso dilema. Para descubrirlo hay que conocer las alternativas disponibles. Una falacia puede cometerse de buena fe y conducir por casualidad a una conclusión verdadera. Lo que debemos mostrar al criticarla es por qué las razones ofrecidas resultan insuficientes para justificar esa conclusión.
+Las falacias formales fallan por su estructura, que se parece a la de una regla válida. Ocurre en «si llueve, el patio se moja; está mojado, luego ha llovido», que no tiene en cuenta otras explicaciones. En las falacias informales hay que examinar también el contenido y el contexto. El falso dilema, por ejemplo, presenta solo dos opciones cuando existen más. Una falacia puede cometerse de buena fe y su conclusión puede ser verdadera por casualidad. Lo que se critica es que las razones ofrecidas no bastan para justificarla.
 
 ## Ad hominem
 id: u3-ad-hominem
@@ -158,7 +158,7 @@ autor: Falacias informales
 
 La falacia ad hominem es el error de dar por refutada una tesis mediante un ataque irrelevante a quien la defiende.
 
-El nombre latino alude a la persona contra la que se dirige el argumento. Si alguien propone ampliar el horario de la biblioteca y respondemos que siempre llega tarde a clase, su propuesta sigue sin examinar. Para valorarla habría que preguntar, por ejemplo, cuántas personas aprovecharían el nuevo horario. La credibilidad personal sí importa cuando lo que se aporta es un testimonio. Si alguien afirma haber presenciado un hecho, preguntar si estaba allí es pertinente. La clave para distinguir ambos casos consiste en averiguar si el dato sobre la persona afecta realmente al valor de la prueba que presenta.
+La expresión latina significa «contra la persona». Quien comete esta falacia no examina las razones de una propuesta, sino que desacredita a su autor. Si alguien pide ampliar el horario de la biblioteca y se le responde que siempre llega tarde a clase, su propuesta sigue sin examinar. No toda referencia a la persona es, sin embargo, una falacia. La credibilidad importa cuando alguien aporta un testimonio, y es razonable preguntar si estaba presente cuando ocurrió lo que cuenta. El error consiste en utilizar un dato que no afecta al valor de sus razones.
 
 ## Sesgo de confirmación
 id: u3-sesgo-de-confirmacion
@@ -166,7 +166,7 @@ autor: Sesgos cognitivos
 
 El sesgo de confirmación es la tendencia a buscar, interpretar o recordar preferentemente los datos que apoyan nuestras creencias previas.
 
-Si pienso que tengo mala suerte en los sorteos de clase, recordaré cada vez que me toque salir. Anotar todos los sorteos, incluidos aquellos en que salieron otros, permite revisar esa impresión. También puede influir en la ciencia al seleccionar qué resultados se publican o qué anomalías se atribuyen a errores de medida. Fijar de antemano los criterios de evaluación y permitir que otros equipos repitan las pruebas ayuda a reducir su efecto. Una falacia se detecta en un argumento. El sesgo afecta a cómo reunimos y valoramos la información.
+Nos fijamos más en lo que confirma nuestras ideas que en lo que las contradice, y solemos hacerlo sin darnos cuenta. Quien cree que tiene mala suerte en los sorteos recuerda las veces que ha salido elegido y olvida las demás. El sesgo no es lo mismo que una falacia, que es un error del argumento, porque afecta a la manera de reunir y valorar la información. También puede influir en la ciencia. Para reducir su efecto, los investigadores fijan de antemano los criterios de evaluación y permiten que otros equipos repitan las pruebas.
 
 ## Geocentrismo
 id: u3-geocentrismo
@@ -174,7 +174,7 @@ autor: Cosmovisiones
 
 El geocentrismo es el modelo cosmológico que, en la tradición de Aristóteles y Ptolomeo, sitúa la Tierra inmóvil en el centro del universo y explica respecto de ella los movimientos celestes.
 
-Desde la Tierra vemos al Sol recorrer el cielo. Para explicar además por qué ciertos planetas parecen retroceder, Ptolomeo combinó movimientos circulares. El reto consistía en dar cuenta de esas observaciones desde una Tierra inmóvil. El modelo encajaba además con la física aristotélica. Los cuerpos pesados tendían hacia el centro del universo y la Tierra ocupaba ese lugar. Por eso desplazarla exigía revisar tanto los cálculos astronómicos como la explicación de fenómenos cotidianos. Si la Tierra se mueve, ¿por qué una piedra soltada desde una torre cae junto a su base?
+El modelo se apoyaba en la experiencia, porque no notamos que la Tierra se mueva y vemos al Sol recorrer el cielo. Encajaba además con la física de Aristóteles, según la cual los cuerpos pesados tienden hacia el centro del universo. Algunos planetas, sin embargo, parecen retroceder durante un tiempo, y Ptolomeo lo explicó mediante una combinación de movimientos circulares. Abandonar el geocentrismo exigía revisar también la física. Había que explicar, por ejemplo, por qué una piedra soltada desde una torre cae junto a su base si la Tierra se mueve.
 
 ## Heliocentrismo
 id: u3-heliocentrismo
@@ -182,7 +182,7 @@ autor: Revolución científica
 
 El heliocentrismo es el modelo astronómico que explica los movimientos planetarios situando al Sol en el centro del sistema y a la Tierra entre los planetas que lo orbitan.
 
-¿Cómo puede un planeta parecer que cambia de dirección sin invertir realmente el sentido de su órbita? Cuando adelantamos a otro vehículo parece que retrocede. De manera semejante, Copérnico explica el retroceso aparente de Marte teniendo en cuenta que nosotros también nos movemos alrededor del Sol. El cambio permite interpretar como efecto del punto de observación lo que parecía un giro real del planeta. Copérnico conservó la preferencia por los movimientos circulares. Más tarde, Kepler comparó los cálculos con las observaciones de Tycho Brahe y propuso órbitas elípticas, modificando otro supuesto de la astronomía antigua.
+Copérnico lo defendió en el siglo XVI frente al geocentrismo de Ptolomeo. Su modelo explica de manera más sencilla el retroceso aparente de algunos planetas. Cuando la Tierra adelanta a Marte en su recorrido alrededor del Sol, nos parece que Marte retrocede, del mismo modo que parece ir hacia atrás un vehículo al que adelantamos. Lo que se consideraba un movimiento real del planeta es, por tanto, un efecto del lugar desde el que observamos. Copérnico conservó los movimientos circulares, que Kepler sustituyó más tarde por órbitas elípticas a partir de las observaciones de Tycho Brahe.
 
 ## Método hipotético-deductivo
 id: u3-metodo-hipotetico-deductivo
@@ -190,20 +190,20 @@ autor: Método científico
 
 El método hipotético-deductivo es un procedimiento de investigación que propone hipótesis, deduce predicciones y las contrasta con la experiencia.
 
-El procedimiento puede reconstruirse a partir de una investigación cotidiana. Si una lámpara falla por la bombilla, debería encenderse al sustituirla por otra que funcione, siempre que el resto esté en buen estado. Si continúa apagada, habrá que revisar la explicación y los supuestos sobre el circuito. La deducción interviene al extraer de la hipótesis una consecuencia comprobable. El experimento decide si esa consecuencia se cumple. Si la lámpara se enciende, la explicación gana apoyo, aunque quizá al cambiar la bombilla hayamos corregido también un mal contacto. Un resultado favorable admite a veces más de una explicación.
+Este método combina la razón y la experiencia. Ante un problema se propone una hipótesis, se deduce qué debería observarse si fuera verdadera y se comprueba si ocurre. Si una lámpara no funciona y se supone que la bombilla está fundida, debería encenderse al cambiarla por otra. Si continúa apagada, hay que revisar la hipótesis o alguno de los supuestos, como el buen estado del circuito. Si se enciende, la hipótesis gana apoyo, pero no queda demostrada, porque un mismo resultado puede tener más de una explicación.
 
 ## Falsabilidad
 id: u3-falsabilidad
 autor: Popper
 
-La falsabilidad es la propiedad de una teoría que permite indicar qué observación posible sería incompatible con ella.
+Para Popper, la falsabilidad es la propiedad de una teoría que permite indicar qué observación posible sería incompatible con ella.
 
-«Todos los metales se dilatan al calentarse en estas condiciones» corre el riesgo de encontrar una excepción. Para Popper, exponerse a esa prueba distingue una teoría científica de una explicación capaz de acomodar cualquier resultado. Una teoría falsable puede ser verdadera. El término indica que sabemos qué contaría en su contra, aunque todavía no hayamos encontrado nada semejante. Cuando supera pruebas exigentes decimos que está corroborada. Las pruebas futuras conservan la capacidad de ponerla en dificultades porque ninguna serie finita de casos favorables demuestra por sí sola una ley universal.
+Popper la propone como criterio para distinguir la ciencia de lo que no lo es. Una teoría científica se arriesga a ser desmentida, mientras que una explicación capaz de acomodar cualquier resultado no es científica. «Todos los metales se dilatan al calentarse» es falsable, porque bastaría encontrar un metal que no lo hiciera. Falsable no significa falso, sino que sabemos qué contaría en contra. Cuando una teoría supera pruebas exigentes queda corroborada, aunque nunca demostrada, ya que ningún número de casos favorables garantiza que una ley universal se cumpla siempre.
 
 ## Paradigma
 id: u3-paradigma
 autor: Kuhn
 
-Un paradigma es el conjunto de modelos, problemas ejemplares y criterios de investigación que comparte una comunidad científica en una época.
+Para Kuhn, un paradigma es el conjunto de modelos, problemas ejemplares y criterios de investigación que comparte una comunidad científica en una época.
 
-Durante la ciencia normal, los investigadores aprenden a resolver problemas siguiendo ejemplos aceptados. Si ciertos resultados se resisten una y otra vez, esas anomalías pueden contribuir a una crisis y abrir paso a una revolución científica. Un astrónomo formado en el geocentrismo pregunta qué combinación de movimientos explica el retroceso de Marte alrededor de la Tierra. Un copernicano empieza por calcular el movimiento de la propia Tierra. El cambio de paradigma modifica así la manera de plantear el problema, los recursos para abordarlo y lo que se considera una solución satisfactoria.
+Durante los periodos de ciencia normal, los investigadores resuelven problemas dentro del paradigma y no lo ponen en duda. Si ciertos resultados, llamados anomalías, se resisten una y otra vez, puede producirse una crisis y, después, una revolución científica, en la que un paradigma sustituye a otro. Así ocurrió con el paso del geocentrismo al heliocentrismo. El cambio no consiste solo en añadir conocimientos, porque modifica las preguntas, los procedimientos y lo que se considera una buena solución. Frente a Popper, Kuhn destaca que los científicos no abandonan una teoría en cuanto falla una predicción.
