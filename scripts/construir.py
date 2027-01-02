@@ -387,12 +387,25 @@ SECCIONES_PRIMERO = (
 GUIAS = {
     "problemas-comentario.html": ("problemas-ayuda-comentario.html", "Cómo se hace un comentario"),
     "problemas-vocabulario.html": ("problemas-ayuda-vocabulario.html", "Cómo se define un concepto"),
-    "simulador.html": ("instrucciones-pau.html", "Instrucciones del examen"),
-    "instrucciones-pau.html": ("simulador.html", "Simulador de examen PAU"),
     "comentario-texto-pau.html": ("ayuda-comentario.html", "Cómo se hace un comentario"),
     "vocabulario-filosofia-pau.html": ("ayuda-vocabulario.html", "Cómo se define un concepto"),
     "redacciones.html": ("ayuda-redaccion.html", "Cómo se hace una redacción"),
 }
+
+
+# Las instrucciones se editan a mano y llevan su copia de esta navegación.
+PAGINAS_EXAMEN = (
+    ("instrucciones-pau.html", "Instrucciones"),
+    ("examenes.html", "Exámenes anteriores"),
+    ("simulador.html", "Simulador"),
+)
+
+
+def insertar_examen(texto, destino):
+    enlaces = "\n".join(f'  <a href="{ruta}"{" aria-current=" + chr(34) + "page" + chr(34) if ruta == destino else ""}>{nombre}</a>'
+                        for ruta, nombre in PAGINAS_EXAMEN)
+    texto = texto.replace("{{NAV_EXAMEN_CSS}}", leer(RAIZ / "plantillas" / "nav-examen.css").strip())
+    return texto.replace("{{NAV_EXAMEN}}", f'<nav class="nav-examen" aria-label="Preparación del examen">\n{enlaces}\n</nav>')
 
 
 def navegacion(destino, prefijo=""):
@@ -464,6 +477,8 @@ def escribir_app(plantilla, destino, datos, extra=None):
     texto = texto.replace("{{MENU_TEMA}}", leer(RAIZ / "plantillas" / "menu-tema.js"))
     cargado = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     texto = texto.replace("{{NAV}}", navegacion(destino))
+    if plantilla == "simulador.html":
+        texto = insertar_examen(texto, destino)
     if plantilla == "banco.html":
         texto = insertar_pizarra(texto, "" if destino == "apuntes.html" else None, seccion=("apuntes.html", "Apuntes"))
         texto = texto.replace("{{CABECERA}}", titulo_cabecera(extra.get("CABECERA", extra["TITULO"])))
@@ -922,6 +937,7 @@ def escribir_examenes(anios):
                 f'target="_blank" rel="noopener">{html.escape(e["titulo"])}</a></p>{descripcion}\n'
                 f'<p class="meta">PDF · {e["kb"]} KB</p></li>')
         bloques.append(f'<section>\n<h2>{html.escape(anio["titulo"])}</h2>\n<ul>\n' + "\n".join(filas) + "\n</ul>\n</section>")
+    texto = insertar_examen(texto, "examenes.html")
     texto = texto.replace("{{NAV}}", navegacion("examenes.html")).replace("{{LISTA}}", "\n".join(bloques))
     guardar(RAIZ / "apps" / "examenes.html", texto)
 
