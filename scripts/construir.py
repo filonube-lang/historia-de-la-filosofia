@@ -755,7 +755,7 @@ def portadilla_unidad(u):
 
 
 def escribir_problemas(unidades, tests, mapas, presentaciones):
-    estilos = leer(RAIZ / "plantillas" / "unidad.css") + leer(RAIZ / "plantillas" / "portadilla.css") + leer(RAIZ / "plantillas" / "pie-manual.css")
+    estilos = leer(RAIZ / "plantillas" / "unidad.css") + leer(RAIZ / "plantillas" / "portadilla.css") + leer(RAIZ / "plantillas" / "pie-manual.css") + leer(RAIZ / "plantillas" / "movil-unidad.css")
     publicadas = [(u["n"], u["nombre"], f'problemas-{u["n"]:02d}') for u in unidades if u["apartados"]]
     pies = manual_capitulos.pies_lectura(publicadas, "Unidades de Problemas filosóficos")
 
@@ -815,7 +815,7 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
         enlaces_visores = "".join(
             f'<a href="{clave}-esquemas.html#{ident}">{html.escape(nombre)} →</a>'
             for ident, nombre, _ in vistas if ident.startswith("presentacion") or nombre == "Esquema interactivo")
-        recursos = ('<div class="recursos" role="group" aria-label="Recursos de la unidad">'
+        recursos = ('<div class="recursos" id="panel-recursos" role="group" aria-label="Recursos de la unidad">'
             f'<a href="word/{clave}.docx" download="Problemas-filosoficos-unidad-{u["n"]:02d}.docx">'
             f'Descargar unidad {u["n"]} en Word ↓</a>'
             + ('<a href="#resumen">' if general or resumenes else '<a aria-disabled="true">') + 'Resumen →</a>'
@@ -845,11 +845,15 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
             f'<option value="{archivo}.html"{" selected" if archivo == clave else ""}>{n}. {html.escape(nombre)}</option>'
             for n, nombre, archivo in publicadas)
         pagina(f'{clave}.html', u["nombre"],
-               '<div class="layout"><aside><label for="selector">Unidad</label>'
+               '<div class="layout"><aside data-panel=""><label for="selector">Unidad</label>'
                f'<select id="selector">{opciones}</select>'
-               '<details class="temario" open><summary>Índice de la unidad</summary>'
+               '<div class="mobile-tools">'
+               '<button type="button" data-panel="indice" aria-controls="panel-indice" aria-expanded="false">Índice</button>'
+               '<button type="button" data-panel="recursos" aria-controls="panel-recursos" aria-expanded="false">Recursos</button>'
+               '<button type="button" data-panel="buscar" aria-controls="panel-buscar" aria-expanded="false">Buscar</button></div>'
+               '<details class="temario" id="panel-indice" open><summary>Índice de la unidad</summary>'
                f'<nav id="indice" aria-label="Contenido">{"".join(indice)}</nav></details>{recursos}{enlaces_manual}'
-               '<div role="search"><label for="buscar">Buscar en los apuntes</label>'
+               '<div role="search" id="panel-buscar"><label for="buscar">Buscar en los apuntes</label>'
                '<input id="buscar" type="search" placeholder="Unidad, autor o palabra clave">'
                '<div role="status" id="cuenta"></div><div id="resultados"></div></div>'
                '</aside><script defer src="problemas-buscador.js"></script><article>'

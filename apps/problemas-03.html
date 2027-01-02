@@ -236,6 +236,25 @@ aside #resultados span{display:block;font-weight:400;color:var(--ink)}
 .pie-manual a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:540px){.pie-manual{flex-direction:column;gap:6px}.pie-manual a{max-width:100%}}
 @media print{.pie-manual{display:none}}
+/* Unidades de 1.º en el móvil: índice, recursos y buscador tras tres botones, como en Apuntes de 2.º. */
+.mobile-tools{display:none}
+@media screen and (max-width:760px){
+ main{padding-top:10px}
+ #trail{display:none}
+ label[for=selector]{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ aside[data-panel]{padding-top:0;border-bottom:0}
+ aside #selector{margin-bottom:4px}
+ .mobile-tools{display:flex;border-bottom:1px solid var(--line)}
+ .mobile-tools button{flex:1;min-height:44px;padding:0;border:0;background:none;color:var(--green);font:600 .9rem "Segoe UI",sans-serif}
+ .mobile-tools button[aria-expanded=true]{background:var(--soft);box-shadow:inset 0 -2px var(--green)}
+ aside:not([data-panel=indice]) #panel-indice,
+ aside:not([data-panel=recursos]) :is(.recursos,#panel-indice~.temario),
+ aside:not([data-panel=buscar]) #panel-buscar,
+ #panel-indice>summary{display:none}
+ #panel-indice,aside .recursos{border-top:0}
+ #indice a,aside .recursos a{padding-block:10px}
+ #panel-buscar{padding-top:10px}
+}
 .tabla{overflow-x:auto;margin:0 0 1.05em}
 .tabla table{border-collapse:collapse;background:var(--white)}
 .tabla :is(th,td){padding:6px clamp(5px,2vw,20px);border:1px solid var(--line);text-align:center;white-space:nowrap}
@@ -275,7 +294,7 @@ main#contenido-principal:focus { outline:none; }
 </div>
 
 <main id="contenido-principal" tabindex="-1">
-<div class="layout"><aside><label for="selector">Unidad</label><select id="selector"><option value="problemas-01.html">1. Qué es la filosofía</option><option value="problemas-02.html">2. Metafísica y epistemología</option><option value="problemas-03.html" selected>3. Lógica y filosofía de la ciencia</option><option value="problemas-04.html">4. Antropología</option><option value="problemas-05.html">5. Ética</option><option value="problemas-06.html">6. Política</option></select><details class="temario" open><summary>Índice de la unidad</summary><nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Qué son la lógica y la filosofía de la ciencia?</a><a href="#apartado-2">2. Los razonamientos y la lógica de Aristóteles</a><a href="#apartado-3">3. La lógica simbólica y las falacias</a><a href="#apartado-4">4. Las cosmovisiones científicas</a><a href="#apartado-5">5. El método y el progreso de la ciencia</a><a href="#apartado-6">6. La ciencia en la actualidad</a></nav></details><div class="recursos" role="group" aria-label="Recursos de la unidad"><a href="word/problemas-03.docx" download="Problemas-filosoficos-unidad-03.docx">Descargar unidad 3 en Word ↓</a><a href="#resumen">Resumen →</a><a href="problemas-03-esquemas.html#presentacion">Presentación →</a><a href="problemas-03-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div></div><details class="temario" id="manual" open><summary>Ampliación (4)</summary><nav aria-label="Ampliación" class="seguido"><span><a href="aristoteles.html">Aristóteles</a> ·</span> <span><a href="capitulo-18.html">La revolución científica</a> ·</span> <span><a href="hume.html">Hume</a> ·</span> <span><a href="capitulo-51.html">La filosofía de la ciencia</a></span></nav></details><div role="search"><label for="buscar">Buscar en los apuntes</label><input id="buscar" type="search" placeholder="Unidad, autor o palabra clave"><div role="status" id="cuenta"></div><div id="resultados"></div></div></aside><script defer src="problemas-buscador.js"></script><article><div class="hero" style="--fondo:#dfe9ef; --acento:#b6d2e3"><div class="retratos"><span><svg class="dibujo" viewBox="0 0 72 64" aria-hidden="true"><circle class="disco" cx="36" cy="32" r="24"/>
+<div class="layout"><aside data-panel=""><label for="selector">Unidad</label><select id="selector"><option value="problemas-01.html">1. Qué es la filosofía</option><option value="problemas-02.html">2. Metafísica y epistemología</option><option value="problemas-03.html" selected>3. Lógica y filosofía de la ciencia</option><option value="problemas-04.html">4. Antropología</option><option value="problemas-05.html">5. Ética</option><option value="problemas-06.html">6. Política</option></select><div class="mobile-tools"><button type="button" data-panel="indice" aria-controls="panel-indice" aria-expanded="false">Índice</button><button type="button" data-panel="recursos" aria-controls="panel-recursos" aria-expanded="false">Recursos</button><button type="button" data-panel="buscar" aria-controls="panel-buscar" aria-expanded="false">Buscar</button></div><details class="temario" id="panel-indice" open><summary>Índice de la unidad</summary><nav id="indice" aria-label="Contenido"><a href="#apartado-1">1. ¿Qué son la lógica y la filosofía de la ciencia?</a><a href="#apartado-2">2. Los razonamientos y la lógica de Aristóteles</a><a href="#apartado-3">3. La lógica simbólica y las falacias</a><a href="#apartado-4">4. Las cosmovisiones científicas</a><a href="#apartado-5">5. El método y el progreso de la ciencia</a><a href="#apartado-6">6. La ciencia en la actualidad</a></nav></details><div class="recursos" id="panel-recursos" role="group" aria-label="Recursos de la unidad"><a href="word/problemas-03.docx" download="Problemas-filosoficos-unidad-03.docx">Descargar unidad 3 en Word ↓</a><a href="#resumen">Resumen →</a><a href="problemas-03-esquemas.html#presentacion">Presentación →</a><a href="problemas-03-esquemas.html#esquema-1">Esquema interactivo →</a><a id="test-link" href="#test">Test de autoevaluación →</a><div id="notas"></div></div><details class="temario" id="manual" open><summary>Ampliación (4)</summary><nav aria-label="Ampliación" class="seguido"><span><a href="aristoteles.html">Aristóteles</a> ·</span> <span><a href="capitulo-18.html">La revolución científica</a> ·</span> <span><a href="hume.html">Hume</a> ·</span> <span><a href="capitulo-51.html">La filosofía de la ciencia</a></span></nav></details><div role="search" id="panel-buscar"><label for="buscar">Buscar en los apuntes</label><input id="buscar" type="search" placeholder="Unidad, autor o palabra clave"><div role="status" id="cuenta"></div><div id="resultados"></div></div></aside><script defer src="problemas-buscador.js"></script><article><div class="hero" style="--fondo:#dfe9ef; --acento:#b6d2e3"><div class="retratos"><span><svg class="dibujo" viewBox="0 0 72 64" aria-hidden="true"><circle class="disco" cx="36" cy="32" r="24"/>
     <ellipse cx="36" cy="32" rx="32" ry="12"/>
     <ellipse cx="36" cy="32" rx="32" ry="12" transform="rotate(60 36 32)"/>
     <ellipse cx="36" cy="32" rx="32" ry="12" transform="rotate(-60 36 32)"/>

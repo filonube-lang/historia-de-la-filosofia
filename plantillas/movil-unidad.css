@@ -1,0 +1,19 @@
+/* Unidades de 1.º en el móvil: índice, recursos y buscador tras tres botones, como en Apuntes de 2.º. */
+.mobile-tools{display:none}
+@media screen and (max-width:760px){
+ main{padding-top:10px}
+ #trail{display:none}
+ label[for=selector]{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ aside[data-panel]{padding-top:0;border-bottom:0}
+ aside #selector{margin-bottom:4px}
+ .mobile-tools{display:flex;border-bottom:1px solid var(--line)}
+ .mobile-tools button{flex:1;min-height:44px;padding:0;border:0;background:none;color:var(--green);font:600 .9rem "Segoe UI",sans-serif}
+ .mobile-tools button[aria-expanded=true]{background:var(--soft);box-shadow:inset 0 -2px var(--green)}
+ aside:not([data-panel=indice]) #panel-indice,
+ aside:not([data-panel=recursos]) :is(.recursos,#panel-indice~.temario),
+ aside:not([data-panel=buscar]) #panel-buscar,
+ #panel-indice>summary{display:none}
+ #panel-indice,aside .recursos{border-top:0}
+ #indice a,aside .recursos a{padding-block:10px}
+ #panel-buscar{padding-top:10px}
+}

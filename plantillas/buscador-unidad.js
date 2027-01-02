@@ -35,3 +35,27 @@ campo.addEventListener('keydown', e => {
   if (e.key === 'Enter') lista.firstElementChild?.click();
 });
 addEventListener('pageshow', buscarUnidad);
+
+
+// En el móvil, cada botón abre o cierra su parte del lateral.
+const botones = document.querySelector('.mobile-tools');
+const estrecho = matchMedia('(max-width:760px)');
+function abrirPanel(panel = '') {
+  botones.parentElement.dataset.panel = panel;
+  for (const boton of botones.children) boton.setAttribute('aria-expanded', String(boton.dataset.panel === panel));
+  if (!estrecho.matches) return;
+  document.querySelector('#panel-indice').open = panel === 'indice';
+  if (panel === 'buscar') campo.focus();
+}
+botones.addEventListener('click', event => {
+  const panel = event.target.dataset.panel;
+  if (panel) abrirPanel(botones.parentElement.dataset.panel === panel ? '' : panel);
+});
+// Se cierra antes de saltar al apartado, para que el salto acabe en su sitio.
+botones.parentElement.addEventListener('click', event => {
+  if (estrecho.matches && event.target.closest('a[href*="#"]')) abrirPanel();
+});
+estrecho.addEventListener('change', () => {
+  abrirPanel();
+  if (!estrecho.matches) document.querySelector('#panel-indice').open = true;
+});
