@@ -158,3 +158,17 @@ El papel de la religión y el derecho como realización objetiva del ideal moral
 Para García Morente, Kant halla en la religión y el derecho las disciplinas objetivas que expresan el ideal moral de la voluntad pura y procuran su realización.
 
 García Morente plantea que la ética tiene su punto de llegada en las disciplinas morales y que hay que probar que la voluntad pura es un ideal real. Esa prueba está, según Kant, en la religión y el derecho, y el texto desarrolla la primera. Sus dogmas expresan el ideal moral: el de la divinidad refleja la fe en un orden moral del universo. El de la inmortalidad responde a que el hombre no realiza el ideal en la experiencia y necesita creer que la muerte no es un término. Esa fe evita el pesimismo.
+
+## Immanuel Kant: Crítica de la razón pura, «Lógica trascendental», introducción, I (A51–52/B75–76), trad. de Manuel García Morente, Victoriano Suárez, Madrid, 1928.
+id: 9.11
+
+### Texto
+Llamaremos sensibilidad a la receptividad de nuestro espíritu para recibir representaciones, en cuanto éste es afectado de alguna manera; llamaremos en cambio entendimiento a la facultad de producir nosotros mismos representaciones, o a la espontaneidad del conocimiento. Nuestra naturaleza lleva consigo que la intuición no pueda ser nunca más que sensible, es decir, que encierre sólo el modo como somos afectados por objetos. En cambio es el entendimiento la facultad de pensar el objeto de la intuición sensible. Ninguna de estas propiedades ha de preferirse a la otra. Sin sensibilidad, no nos sería dado objeto alguno; y sin entendimiento, ninguno sería pensado. Pensamientos sin contenido son vanos, intuiciones sin conceptos son ciegas. Por eso es tan necesario hacerse sensibles los conceptos (es decir, añadirles el objeto en la intuición), como hacerse comprensibles las intuiciones (es decir, traerlas bajo conceptos). Ambas facultades o capacidades no pueden tampoco trocar sus funciones. El entendimiento no puede intuir nada, y los sentidos no pueden pensar nada. Sólo de su unión puede originarse conocimiento. No por eso, sin embargo, es lícito confundir la aportación de cada uno, sino que hay fuertes motivos para separar y distinguir cuidadosamente unos y otros. Por eso distinguimos la ciencia de las reglas de la sensibilidad en general, es decir, la estética, de la ciencia de las reglas del entendimiento en general, es decir, la lógica.
+
+### 1.1 Tema y problema
+¿Qué aporta cada una de las dos facultades, sensibilidad y entendimiento, al conocimiento de un objeto?
+
+### 1.2 Tesis y estructura
+Para Kant, el conocimiento humano exige la colaboración de la sensibilidad y el entendimiento, porque cada facultad cumple una función que la otra no puede realizar.
+
+Por la sensibilidad se nos da un objeto y mediante conceptos podemos pensarlo. Kant muestra la necesidad de ambas operaciones examinando qué ocurriría si faltase una de ellas. Un concepto por sí solo carecería de contenido y una intuición aislada quedaría sin comprender. Precisamente porque las dos funciones son necesarias y diferentes, conviene estudiar sus reglas por separado. De ahí procede la distinción final entre estética y lógica.
