@@ -349,7 +349,12 @@ function selectText(entry) {
   }
   if (window.innerWidth <= 700) card.querySelector('h2').focus({ preventScroll: true });
 }
-function applyAddress() {
+<!--SI primero--><!--SINO primero-->// Los apuntes enlazan con las actividades de su tema (#tema-7).
+function temaDelEnlace() {
+  const numero = Number(location.hash.match(/^#tema-(\d+)$/)?.[1]);
+  return data.topics[numero - 1] ? numero : 1;
+}
+<!--FIN primero-->function applyAddress() {
   const hash = location.hash;
   const entry = entries.find(item => fragmentLink(item) === hash)
     || entries.find(item => '#ficha-' + item.code === hash);
@@ -358,7 +363,7 @@ function applyAddress() {
   }
   if (entry && practiceState(entry).done) pendingOnly.checked = false;
   selected = entry?.code || entries[0]?.code;
-  <!--SI primero-->topic = entry?.topics[0] ?? unidadActual();<!--SINO primero-->topic = entry?.topics[0] || 1;<!--FIN primero-->
+  <!--SI primero-->topic = entry?.topics[0] ?? unidadActual();<!--SINO primero-->topic = entry?.topics[0] || temaDelEnlace();<!--FIN primero-->
   query.value = '';
   renderTopics();
   renderResults();
