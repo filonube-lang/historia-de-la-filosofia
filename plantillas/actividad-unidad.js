@@ -10,6 +10,9 @@ function actualizarUnidad(numero) {
     if (enlace.classList.contains('guia') || enlace.hasAttribute('aria-current')) continue;
     if (/problemas-(comentario|vocabulario)\.html$/.test(enlace.pathname)) {
       enlace.setAttribute('href', enlace.getAttribute('href').split('#')[0] + destino);
+    } else if (/problemas(-\d+)?\.html$/.test(enlace.pathname)) {
+      // «Apuntes» vuelve a la unidad; si se ven todas, a la lista.
+      enlace.setAttribute('href', numero ? 'problemas-' + String(numero).padStart(2, '0') + '.html' : 'problemas.html');
     }
   }
 }

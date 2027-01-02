@@ -131,13 +131,14 @@ function diagram(n, filename, interactive = false) {
   item.append(link);
   return item;
 }
-function render() {
+{{MENU_TEMA}}function render() {
   const match = location.hash.match(/^#tema-([0-9]+)(?:-(linea|mapa|geografia|esquema))?$/);
   const n = match && topics[Number(match[1])-1] ? Number(match[1]) : 1;
   select.value = String(n);
   const back = 'apuntes.html#tema-' + n;
   byId('back').href = back;
   document.querySelector('.nav-links a').href = back;
+  enlazarMenu(n);
   byId('number').textContent = '{{TITULO}} · Tema ' + n;
   byId('title').replaceChildren();
   styled(byId('title'), topics[n-1].replace(/[.]$/, ''));

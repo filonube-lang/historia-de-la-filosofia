@@ -423,8 +423,6 @@ def navegacion(destino, prefijo=""):
         enlaces.append(f'<a class="action" href="{prefijo}{ruta}"{atributo}>{nombre}</a>')
     if destino == "index.html":
         enlaces.append('<a class="action" href="index.html" aria-current="page">← Inicio</a>')
-    elif destino.startswith("problemas-"):
-        enlaces.append('<a class="action" href="problemas.html">← Inicio</a>')
     else:
         enlaces.append('<a class="action" href="../index.html">← Inicio</a>')
     return "\n      ".join(enlaces)
@@ -578,7 +576,7 @@ def escribir_lectura(destino, titulo, rotulo, seccion, enlaces, cuerpo, estilos=
     """Página de lectura con índice lateral. La usan Problemas filosóficos y el manual."""
     nav = navegacion(destino) if enlaces is None else "".join(f'<a class="action" href="{h}"' + (' aria-current="true"' if t == "Apuntes" else "")
                   + f">{t}</a>" for h, t in enlaces)
-    texto = insertar_pizarra(leer_plantilla("lectura.html"), ruta_unidad, "problemas.html")
+    texto = insertar_pizarra(leer_plantilla("lectura.html"), ruta_unidad, seccion=("problemas.html", "Problemas filosóficos"))
     descripcion = ("Índice del manual de Historia de la Filosofía, por épocas y autores." if destino == "manual.html" else
                    f"{titulo.partition(' · ')[0]}. Materiales de Filosofía para 1.º de Bachillerato.")
     for marca, valor in {"TITULO": html.escape(titulo), "DESCRIPCION": html.escape(descripcion), "ROTULO": f'<span class="topic">{rotulo}</span>' if rotulo else "", "SECCION": seccion, "NAV": nav,
@@ -772,9 +770,11 @@ def escribir_problemas(unidades, tests, mapas, presentaciones):
         unidad = re.match(r"problemas-(\d+)", destino)
         enlaces = [(ruta + (f"#unidad-{int(unidad[1])}" if unidad and ruta != "problemas.html" else ""), nombre)
                    for ruta, nombre in SECCIONES_PRIMERO]
+        if unidad and destino != f"problemas-{unidad[1]}.html":  # Los esquemas vuelven a su unidad.
+            enlaces[0] = (f"problemas-{unidad[1]}.html", "Apuntes")
         escribir_lectura(destino, f"{titulo} · Problemas de filosofía", rotulo,
                          html.escape(seccion) if rotulo else titulo_cabecera(seccion),
-                         [*enlaces, ("problemas.html", "← Inicio")], cuerpo, css,
+                         [*enlaces, ("../index.html", "← Inicio")], cuerpo, css,
                          f"Unidad {int(unidad[1])}. {html.escape(titulo)}" if unidad and not rotulo else None)
 
     escribir_portada_problemas(unidades)

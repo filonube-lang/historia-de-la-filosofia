@@ -199,6 +199,15 @@ function diagram(n, filename, interactive = false) {
   item.append(link);
   return item;
 }
+// El menú superior de 2.º lleva a las demás secciones en el tema que se está viendo.
+function enlazarMenu(tema) {
+  for (const enlace of document.querySelectorAll('.nav-links a:not([aria-current])')) {
+    const ruta = enlace.getAttribute('href').split('#')[0];
+    if (/^(apuntes|comentario-texto-pau|vocabulario-filosofia-pau|redacciones)\.html$/.test(ruta)) {
+      enlace.setAttribute('href', ruta + (tema ? '#tema-' + tema : ''));
+    }
+  }
+}
 function render() {
   const match = location.hash.match(/^#tema-([0-9]+)(?:-(linea|mapa|geografia|esquema))?$/);
   const n = match && topics[Number(match[1])-1] ? Number(match[1]) : 1;
@@ -206,6 +215,7 @@ function render() {
   const back = 'apuntes.html#tema-' + n;
   byId('back').href = back;
   document.querySelector('.nav-links a').href = back;
+  enlazarMenu(n);
   byId('number').textContent = 'Materiales multimedia · Tema ' + n;
   byId('title').replaceChildren();
   styled(byId('title'), topics[n-1].replace(/[.]$/, ''));
