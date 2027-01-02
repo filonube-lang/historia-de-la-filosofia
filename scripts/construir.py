@@ -461,6 +461,7 @@ def escribir_app(plantilla, destino, datos, extra=None):
         error(RAIZ / "plantillas" / plantilla, None, "la plantilla no contiene la marca {{DATOS}}")
         return False
     texto = texto.replace("{{FORMATO}}", leer(RAIZ / "plantillas" / "formato.js"))
+    texto = texto.replace("{{MENU_TEMA}}", leer(RAIZ / "plantillas" / "menu-tema.js"))
     cargado = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     texto = texto.replace("{{NAV}}", navegacion(destino))
     if plantilla == "banco.html":

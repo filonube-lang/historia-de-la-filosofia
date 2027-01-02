@@ -322,7 +322,10 @@ function showingTopic() {
   return topicView.checked && !topicView.disabled;
 }
 function showSelected() {
-  for (const link of textList.children) {
+<!--SI primero--><!--SINO primero-->  // Al buscar o ver todos los temas, cuenta el de la ficha seleccionada.
+  const leida = entries.find(entry => entry.code === selected);
+  enlazarMenu(!normalize(query.value) && topic || leida?.topics[0] || topic);
+<!--FIN primero-->  for (const link of textList.children) {
     if (link.dataset.code === selected) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
   }
@@ -349,7 +352,7 @@ function selectText(entry) {
   }
   if (window.innerWidth <= 700) card.querySelector('h2').focus({ preventScroll: true });
 }
-<!--SI primero--><!--SINO primero-->// Los apuntes enlazan con las actividades de su tema (#tema-7).
+<!--SI primero--><!--SINO primero-->{{MENU_TEMA}}// Las demás secciones enlazan con un tema (#tema-7).
 function temaDelEnlace() {
   const numero = Number(location.hash.match(/^#tema-(\d+)$/)?.[1]);
   return data.topics[numero - 1] ? numero : 1;

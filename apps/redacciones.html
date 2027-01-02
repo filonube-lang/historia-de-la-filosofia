@@ -541,13 +541,16 @@ function render() {
     topicIndex.dataset.state = state;
     if (searching) byId('manual').open = false;
     markSection();
-    linkActivities();
   }
+  enlazarMenu(topic);
 }
-// El menú de los apuntes lleva a las actividades del tema que se está leyendo.
-function linkActivities() {
-  for (const link of document.querySelectorAll('.nav-links a')) {
-    if (/\/(comentario-texto-pau|vocabulario-filosofia-pau|redacciones)\.html$/.test(link.pathname)) link.hash = '#tema-' + topic;
+// El menú superior de 2.º lleva a las demás secciones en el tema que se está viendo.
+function enlazarMenu(tema) {
+  for (const enlace of document.querySelectorAll('.nav-links a:not([aria-current])')) {
+    const ruta = enlace.getAttribute('href').split('#')[0];
+    if (/^(apuntes|comentario-texto-pau|vocabulario-filosofia-pau|redacciones)\.html$/.test(ruta)) {
+      enlace.setAttribute('href', ruta + (tema ? '#tema-' + tema : ''));
+    }
   }
 }
 
